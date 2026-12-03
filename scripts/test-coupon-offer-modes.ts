@@ -15,9 +15,12 @@ import { filterCouponHubStores } from '../src/components/coupons/CouponHubContro
 import { MAX_AUTO_STORE_RELATED, resolveStoreRelatedContent } from '../src/lib/couponRelatedContent';
 import type { Review } from '../src/lib/data';
 import mediaMap from '../src/lib/generated/media-delivery-map.json';
-import { getBrasiliaDate, getCouponMetaTitle, getOfferMonth } from '../src/lib/offerMonth';
+import { getBrasiliaDate, getCouponMetaTitle, getOfferMonth, META_TITLE_MAX_LENGTH } from '../src/lib/offerMonth';
 import { foldSearchText } from '../src/lib/reviewsShelf';
 import { parseActiveCouponSlugsFromSource } from './submit-indexnow.mjs';
+
+// Até onde o código pode terminar no título para não cair no corte do Google.
+const META_TITLE_CODE_END = 42;
 
 const shein = COUPONS.find((coupon) => coupon.slug === 'shein');
 assert.ok(shein && shein.offerMode === 'affiliate-link', 'SHEIN deve existir como affiliate-link');
@@ -104,14 +107,14 @@ const newPartners = [
   { slug: 'la-ganexa', code: 'CECILIA', discountNumber: 10, hubCategory: 'alimentacao', offerUrl: 'https://lojalaganexa.com.br/' },
   { slug: 'baw', code: 'BAWEMCASACOMCECILIA', discountNumber: 10, hubCategory: 'moda', offerUrl: 'https://www.bawclothing.com.br/' },
   { slug: 'lamazonie', code: 'CECILIA', discountNumber: 5, hubCategory: 'beleza', offerUrl: 'https://www.lamazonie.com.br/' },
-  { slug: 'rituaria', code: 'EMCASA', discountNumber: 15, hubCategory: 'saude', offerUrl: 'https://www.rituaria.com.br/' },
+  { slug: 'rituaria', code: 'EMCASA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.rituaria.com.br/' },
   { slug: 'adaptogen', code: 'CECILIA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.adaptogen.com.br/?parceiro=CECILIA' },
-  { slug: 'barbours', code: 'CECILIALINHARES', discountNumber: 15, hubCategory: 'beleza', offerUrl: 'https://barbours.gogroup.com.br/emcasacomcecilia' },
+  { slug: 'barbours', code: 'CECILIALINHARES', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://barbours.gogroup.com.br/emcasacomcecilia' },
   { slug: 'bold', code: 'CECILIA15', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.boldsnacks.com.br/discount/CECILIA15' },
   { slug: 'pinkcheeks', code: 'PNK-EMCASACOMCECILIA', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://pinkcheeks.com.br/' },
-  { slug: 'gocase', code: 'CECILIAA', discountNumber: 5, hubCategory: 'diversos', offerUrl: 'https://gocase.gogroup.com.br/emcasacomcecilia' },
+  { slug: 'gocase', code: 'CECILIAA', discountNumber: 12, hubCategory: 'diversos', offerUrl: 'https://gocase.gogroup.com.br/emcasacomcecilia' },
   { slug: 'colaedecora', code: 'EMCASACOMCECILIA', discountNumber: 10, hubCategory: 'casa', offerUrl: 'https://www.lojacolaedecora.com.br/' },
-  { slug: 'denavita', code: 'EMCASA', discountNumber: 15, hubCategory: 'saude', offerUrl: 'https://denavita.gogroup.com.br/emcasacomcecilia' },
+  { slug: 'denavita', code: 'EMCASA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://denavita.gogroup.com.br/emcasacomcecilia' },
   { slug: 'biobio', code: 'EMCASABIOBIO', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://biobio.com.br/' },
   { slug: 'oceane', code: 'EMCASA', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://www.oceane.com.br/?utmi_pc=emcasa' },
   { slug: 'zz-mall', code: 'ZZCUPOM43177', discountNumber: 15, hubCategory: 'moda', offerUrl: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia' },
@@ -397,8 +400,22 @@ assert.equal(getCouponMetaTitle({ metaTitle: 'Cupom X', metaTitleMonth: true }, 
 assert.equal(getCouponMetaTitle({ metaTitle: 'Cupom X', metaTitleMonth: true }, Date.parse('2026-11-20T15:00:00Z')), 'Cupom X (dez/2026)');
 assert.equal(getCouponMetaTitle({ metaTitle: 'Cupom X', metaTitleMonth: true }, Date.parse('2026-12-28T15:00:00Z')), 'Cupom X (jan/2027)');
 assert.equal(getCouponMetaTitle({ metaTitle: 'Cupom X' }, Date.parse('2026-12-28T15:00:00Z')), 'Cupom X');
+// O mês só entra quando o título inteiro cabe em 60 caracteres: com 49, " (dez/2026)" leva a 60; com 50, fica sem mês.
+assert.equal(getCouponMetaTitle({ metaTitle: 'A'.repeat(49), metaTitleMonth: true }, Date.parse('2026-12-01T15:00:00Z')), `${'A'.repeat(49)} (dez/2026)`);
+assert.equal(getCouponMetaTitle({ metaTitle: 'A'.repeat(50), metaTitleMonth: true }, Date.parse('2026-12-01T15:00:00Z')), 'A'.repeat(50));
 for (const coupon of COUPONS) {
   assert.doesNotMatch(coupon.metaTitle, /\([a-z]{3}\/\d{4}\)$/, `${coupon.slug}: mês fixo no título; use metaTitleMonth`);
+  // Nenhum título passa de 60 caracteres, e não há lista de exceções. O mês só entra quando cabe (getCouponMetaTitle).
+  assert.ok(coupon.metaTitle.length <= META_TITLE_MAX_LENGTH, `${coupon.slug}: metaTitle com ${coupon.metaTitle.length} caracteres (máximo ${META_TITLE_MAX_LENGTH})`);
+  // Loja de código único: "Cupom <Loja>: <CÓDIGO> <benefício>". O código vem logo depois dos dois-pontos e termina
+  // até o caractere 42, para aparecer inteiro no resultado da busca (docs/MANUTENCAO-MENSAL.md).
+  if (coupon.offerMode === 'discount-code' && !coupon.codeKind && !coupon.tiers?.length) {
+    assert.ok(coupon.metaTitle.includes(`: ${coupon.code} `), `${coupon.slug}: o código não vem logo depois de "<Loja>: " no metaTitle`);
+    assert.ok(
+      coupon.metaTitle.indexOf(coupon.code) + coupon.code.length <= META_TITLE_CODE_END,
+      `${coupon.slug}: o código termina depois do caractere ${META_TITLE_CODE_END} do metaTitle`,
+    );
+  }
   // A data do teste no carrinho fica em "Como testamos", não no snippet.
   assert.doesNotMatch(coupon.metaDescription, /testad[oa] em \d/i, `${coupon.slug}: data do teste na metaDescription`);
   assert.doesNotMatch(coupon.longDescription, /testad[oa] em \d/i, `${coupon.slug}: data do teste no texto do topo`);
@@ -652,6 +669,26 @@ assert.deepEqual(
   const manualItem = { title: 'Curado', url: '/reviews/curado', type: 'review' as const, publishedAt: '2026-10-01' };
   const curatedPt = resolveStoreRelatedContent({ slug: 'loja-teste', relatedContent: [manualItem] }, 'pt', synthetic);
   assert.deepEqual(curatedPt.items, [manualItem], 'relatedContent manual deve prevalecer sobre o fallback');
+
+  // Item curado sem title: mostra o H1 atual do artigo em português da url; com title, o rótulo escrito.
+  const untitled = { url: '/reviews/exclusivo-2', type: 'review' as const, publishedAt: '2026-11-12' };
+  assert.deepEqual(
+    resolveStoreRelatedContent({ slug: 'loja-teste', relatedContent: [untitled, manualItem] }, 'pt', synthetic).items,
+    [{ ...untitled, title: 'Título exclusivo-2' }, manualItem],
+    'item curado sem title deve ganhar o H1 do artigo'
+  );
+  for (const url of ['/reviews/nao-existe', '/reviews/rascunho', '/reviews/ingles-1', '/en/reviews/ingles-1', '/cupons/loja-teste']) {
+    assert.throws(
+      () =>
+        resolveStoreRelatedContent(
+          { slug: 'loja-teste', relatedContent: [{ url, type: 'review', publishedAt: '2026-11-01' }] },
+          'pt',
+          synthetic
+        ),
+      /relatedContent de "loja-teste"/,
+      `item curado sem title e sem artigo publicado em português (${url}) deve parar o build`
+    );
+  }
   assert.equal(curatedPt.articlesHref, '/reviews/loja/loja-teste', 'loja curada com >= 3 artigos segue com link para /reviews/loja/<marca>');
 
   const twoOnly = resolveStoreRelatedContent({ slug: 'loja-teste' }, 'pt', synthetic.slice(1, 3));
@@ -665,6 +702,15 @@ assert.deepEqual(
     'página em inglês só lista artigos do idioma'
   );
   assert.equal(autoEn.articlesHref, undefined, 'fora do PT não existe /reviews/loja/<marca>');
+}
+
+// O "Leia antes de comprar" curado de cada loja de verdade: todo item sem title resolve para um artigo publicado em
+// português (senão o resolvedor lança, e o build para), e nenhum item sai sem título.
+for (const coupon of COUPONS) {
+  if (!coupon.relatedContent?.length) continue;
+  for (const item of resolveStoreRelatedContent(coupon, 'pt').items) {
+    assert.ok(item.title.trim(), `${coupon.slug}: item do "Leia antes de comprar" sem título (${item.url})`);
+  }
 }
 
 console.log("✅ coupon offer modes: SHEIN, Let's Eat It, Insider, Probiótica, Max Titanium, Dr. Peanut, Black Skull, Lejour, Cléa Store, Belive, Mais Mu, Skelt, Bagaggio, Toda Up, Simple Organic, HolyFoods, Petz, Prohall, La Ganexa, BAW Clothing, L'Amazonie, Rituária, Adaptogen, Barbour's Beauty, BOLD Snacks, Pink Cheeks, Gocase, Cola e Decora, Denavita, Hostinger, Starlink, BioBio, Océane e prateleiras do hub conferidos.");

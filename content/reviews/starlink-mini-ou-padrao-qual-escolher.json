@@ -3,7 +3,7 @@
   "slug": "starlink-mini-ou-padrao-qual-escolher",
   "translationKey": "starlink-mini-ou-padrao",
   "locale": "pt",
-  "title": "Starlink Mini (Mini X) ou Padrão (Standard V4)? Diferenças, roteador, consumo e qual escolher",
+  "title": "Starlink Mini ou Padrão: qual escolher?",
   "seoTitle": "Starlink Mini ou Padrão (Standard): qual escolher?",
   "type": "Comparativo",
   "category": "guias-praticos-utilidade",
@@ -22,11 +22,11 @@
       "initials": "BL"
     }
   ],
-  "description": "Compare Starlink Mini (Mini X) e Padrão (Standard V4): roteador embutido ou externo, Wi-Fi, consumo em nobreak, onde cada kit aparece no pedido e bônus de R$ 200.",
+  "description": "Compare Starlink Mini (Mini X) e Padrão (Standard 4 X): roteador embutido ou externo, Wi-Fi, consumo em nobreak, onde cada kit aparece no pedido e bônus de R$ 200.",
   "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
   "publishedAt": "24 de novembro de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -37,7 +37,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
+        "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard 4 X, que a Starlink também chama de V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
       ],
       "links": [
         {
@@ -98,17 +98,17 @@
       }
     },
     {
-      "heading": "Diferenças técnicas oficiais: Mini vs Standard V4 + Router 3",
+      "heading": "Diferenças técnicas oficiais: Mini vs Standard 4 X + Router 3",
       "paragraphs": [
         "A loja informa: a diferença central entre os dois kits está em integrar o roteador na própria antena ou deixá-lo separado dentro de casa, além do consumo elétrico e do tamanho do prato.",
-        "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como a Starlink não publica ficha separada para Mini X, registramos apenas o que a tela e a etiqueta mostram."
+        "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard 4 X), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). A central de ajuda da Starlink define o [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como uma Starlink Mini com um Router Mini, e a [ficha de especificações do Mini X](https://starlink.com/public-files/specification_sheet_mini_x_pt-BR.pdf) descreve a antena como Mini, com os mesmos 1,10 kg e consumo de 25 a 40 W. Na tela de pedido que consultamos no Brasil, o Mini Roteador aparecia como item opcional; confira na sua o que vem na caixa."
       ],
       "comparisonTable": {
-        "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard V4 com Router 3.",
+        "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard 4 X com Router 3.",
         "headers": [
           "Especificação",
           "Starlink Mini (Mini X)",
-          "Starlink Padrão (Standard V4 + Router 3)"
+          "Starlink Padrão (Standard 4 X + Router 3)"
         ],
         "rows": [
           [
@@ -286,7 +286,7 @@
       "heading": "Veredito: Starlink Mini ou Padrão?",
       "paragraphs": [
         "Para backup de internet em nobreak, sítio com energia solar, instalação rápida ou para contratar o plano de 100 Mbps sem fidelidade no Brasil, a Starlink Mini (Mini X) é a escolha mais equilibrada. Ela pesa 1,10 kg, gasta de 25 a 40 W e resolve bem casas menores que 112 m² ou quem já pretende ligar um roteador próprio.",
-        "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard V4 com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
+        "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
       ],
       "emphasis": "Para economizar energia no nobreak ou evitar contrato de 12 meses no Brasil pelo 100 Mbps, a Mini resolve com folga; já para cobrir casa grande com Wi-Fi 6 forte sem comprar roteador extra, a Padrão com Router 3 entrega uma rede mais completa."
     },
@@ -298,7 +298,7 @@
         "Qual gasta menos energia no nobreak durante quedas de luz? A Starlink Mini consome em média de 25 a 40 W (e aceita USB-C PD de pelo menos 100 W com cabo oficial), enquanto a Starlink Padrão consome de 75 a 100 W. Na prática, a Mini consome menos e tende a durar mais na mesma bateria.",
         "Posso ligar cabo Ethernet e roteador próprio nas duas? Sim. A Mini tem 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte; usar RJ45 comum remove a proteção IP67), e o Router 3 da Padrão traz duas portas LAN. Ambas aceitam Modo Bypass para usar roteador próprio via cabo (na Mini, sair do Bypass exige redefinição de fábrica) e suportam o mesh oficial Starlink (compatível com Router Mini, Router 3 e Router 2ª geração, até 3 nós; incompatível com mesh de terceiros).",
         "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos.",
-        "Qual a diferença entre Starlink Mini e Starlink Mini X? Na página oficial de especificações da marca o equipamento aparece como Starlink Mini, enquanto a tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Como a empresa não publica uma ficha separando Mini e Mini X, descrevemos apenas o que a tela de pedido e a caixa mostram, sem concluir que todo lote ou país siga a mesma revisão."
+        "Qual a diferença entre Starlink Mini e Starlink Mini X? Pela central de ajuda da Starlink, Mini X é o nome do kit: uma Starlink Mini com um Router Mini. A antena é a mesma Mini, e a ficha de especificações do Mini X repete os dados dela. A tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Na tela de pedido que consultamos no Brasil, o Mini Roteador aparecia como item opcional, então confira na sua o que vem na caixa."
       ]
     }
   ],

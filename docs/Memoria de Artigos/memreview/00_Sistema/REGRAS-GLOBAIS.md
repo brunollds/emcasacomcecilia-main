@@ -13,21 +13,37 @@
 
 ---
 
-## 2. Diretriz de Títulos Honestos & Anti-Clickbait (H1 e SEO Title)
-- **Proibido usar fórmulas vagas e genéricas:**
-  - ❌ *"Nutren Just Protein: tudo o que você precisa saber"*
-  - ❌ *"Dolce Gusto: o guia definitivo"*
-  - ❌ *"Descubra o segredo do..."*
-  - **Exceção autorizada (`Anexo-E-Boa-Vale-a-Pena.md`):** nos guias panorâmicos da Trilha A (`<marca>-e-boa` / `<marca>-vale-a-pena`) que realmente cobrem origem, linhas, produtos-chave, preços e cupom, é autorizado usar `"<Marca> é boa? Tudo que você precisa saber antes de comprar"` ou `"<Marca> é boa? História, principais linhas, o que comprar e cupom"`.
-- **Proibido usar sufixos defensivos no H1:** nunca fechar H1 com *"pelo que a loja informa"*, *"o que dá para conferir antes de comprar"*, *"pelo rótulo, um a um"* ou *"o que a página mostra"*.
-- **Obrigatório usar títulos específicos e orientados à dor:**
-  - ✅ *"Nutren Just Protein: para que serve, como usar em receitas e tabela nutricional"*
-  - ✅ *"Tabela de medidas Dolce Gusto: quantos ml saem em cada nível?"*
-  - ✅ *"Como descalcificar a Dolce Gusto passo a passo e apagar a luz amarela"*
-  - ✅ *"Océane é boa? Tudo que você precisa saber antes de comprar"*
-- **Diferenciação entre `title` e `seoTitle`:**
-  - `title`: H1 principal da página, humano, descritivo e claro.
-  - `seoTitle`: Title tag da SERP (máx ~60 caracteres). Usado para recuar quando houver risco de canibalizar a página transacional `/cupons/<marca>`.
+## 2. Títulos: a dúvida do leitor no título, o método no subtítulo (H1 e título de busca)
+
+**Princípio.** O título diz a dúvida de quem procura ou a resposta do artigo. O caminho até a resposta (rótulo, ficha, tabela, preço por grama) vai no subtítulo (`description`, até 180 caracteres). O título só promete o que o artigo entrega: se pergunta "qual escolher?", o artigo tem o quadro "Leve se / Passe se" ou um capítulo que decide entre as opções citadas.
+
+- **Como o título abre:**
+  - Artigo de produto, comparativo e reputação: marca e produto abrem.
+    - ✅ *"BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?"*
+  - Guia de dor ou de tarefa: a dor ou a tarefa abre, nas palavras de quem busca. O nome da loja nunca abre.
+    - ✅ *"Cachorro com medo de fogos no réveillon: o que fazer e como a Petz pode ajudar"*
+- **Pergunta direta, com ponto de interrogação:** "qual escolher?" e "qual vale a pena?" quando o artigo decide; "qual a diferença?" quando ele compara sem escolher; "o que fazer?" no guia de dor. "Qual compensa?" pesa o custo total, o benefício do código, a reputação e a disponibilidade, e não só o preço. "Qual custa menos?" só entra quando o artigo faz a conta e responde, e não entra em comparativo da parceira com outra loja.
+- **Lista no título só quando a lista é a resposta:** nota e reclamações num artigo de Reclame Aqui, calorias e ingredientes numa ficha de cápsula, os produtos da marca num guia "é boa". Lista de critérios de comparação não é resposta.
+- **Proibido fechar o título com o método ou com defesa,** no H1 e no título de busca: "pelo rótulo", "pela ficha", "pela tabela", "pelo preço por grama", "pelo que a loja informa", "o que a página mostra", "o que dá para conferir antes de comprar", "um a um".
+  - ❌ *"BOLD, Bendu ou Mais Mu: qual barra de proteína escolher pelo rótulo e pelo preço por grama"*
+  - ❌ *"Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g"*
+  - **Exceção, fórmula e composto de 1 a 3 anos:** o título fica preso ao rótulo ("o que diz o rótulo", "diferenças") e não pergunta "qual escolher?". A indicação é do pediatra.
+- **Proibido usar fórmula que serve em qualquer artigo:** "tudo o que você precisa saber", "o guia definitivo", "descubra o segredo", "para sua necessidade", "a melhor para você", "veja como ajudar".
+  - **Exceção autorizada (`Anexo-E-Boa-Vale-a-Pena.md`):** nos guias panorâmicos da Trilha A (`<marca>-e-boa` / `<marca>-vale-a-pena`) que realmente cobrem origem, linhas, produtos-chave, preços e cupom, o H1 pode usar `"<Marca> é boa? Tudo que você precisa saber antes de comprar"` ou `"<Marca> é boa? História, principais linhas, o que comprar e cupom"`. O formato mais usado na série hoje é `"<Marca> é boa? <linhas> e o que vale comprar da marca"`. No título de busca a fórmula não entra: ele lista os produtos-chave.
+- **Forma:** a marca escrita como a marca escreve (BOLD, DAMIE, SHEIN), minúscula depois dos dois-pontos, sem maiúscula em cada palavra e sem travessão.
+- **`title` e `seoTitle`:**
+  - `title`: o H1 da página. Leva a pergunta e, quando ajuda, as opções pelo nome. Não tem limite de tamanho.
+  - `seoTitle`: o título do resultado de busca. Faz a mesma promessa do H1 em menos palavras. O Google corta por largura, e não por número de caracteres: o `<title>` final cabe em **590 px em Google Sans 22 px**. Em geral isso dá até 55 caracteres; maiúscula e letra larga pesam mais, e um título de 57 caracteres já mediu 638 px. Para medir: `npm run title:width -- "<título>"`.
+  - O nome do site (" - Em Casa com Cecília", 227 px) entra sozinho no `<title>` quando o título com ele cabe em 590 px (`getReviewDocumentTitle`); quando não cabe, o título sai sem o nome. Quem escreve confere só a largura do próprio título.
+  - Acima de 600 px o corte já acontece, sem padrão: em 02/12, de 7 títulos entre 601 e 605 px, 3 apareceram inteiros e 4, cortados. De 615 px em diante o Google corta com reticências, corta no dois-pontos ou troca o título pelo H1. O build barra título acima de 600 px (`validate:content`); os que já passavam disso em 02/12 ficam em `scripts/review-title-width-baseline.json` até a correção.
+  - O `seoTitle` continua servindo para recuar quando o artigo disputa "cupom <marca>" com `/cupons/<marca>`. As regras desse caso e do artigo de primeira compra estão em `docs/CONTRATO-ARTIGO-AFILIADO.md`, seção 3.
+- **Antes de trocar um título que está no ar:** artigo com 30 dias ou mais de dados passa pelo Search Console, e as palavras do título que trazem busca ficam. A trava de 30 dias do `PROGRAMA.md` (seção 2.3) continua valendo para o `seoTitle`, salvo quando o título passa de 600 px ou aparece cortado no resultado.
+- **Exemplos aprovados:**
+  - ✅ *"Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?"*
+  - ✅ *"Max Titanium ou Dark Lab: qual whey e qual creatina escolher?"*
+  - ✅ *"Tabela de medidas Dolce Gusto: quantos ml saem em cada nível?"* (a tabela é o que a pessoa procura)
+  - ✅ *"Como descalcificar a Dolce Gusto: passo a passo por modelo e o que fazer com a luz laranja"* (guia de tarefa)
+  - ✅ *"Océane é boa? Tudo que você precisa saber antes de comprar"* (exceção da Trilha A)
 
 ---
 

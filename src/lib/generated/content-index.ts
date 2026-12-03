@@ -28802,7 +28802,7 @@ const reviewsChunk0: unknown[] = [
     "id": 1473,
     "slug": "barra-bold-bendu-ou-mais-mu",
     "locale": "pt",
-    "title": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher pelo rótulo e pelo preço por grama",
+    "title": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?",
     "seoTitle": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?",
     "type": "Comparativo de Snacks",
     "category": "guias-praticos-utilidade",
@@ -29138,7 +29138,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "protetor-solar-creamy-oceane-ou-pink-cheeks",
     "locale": "pt",
     "title": "Protetor solar Creamy, Océane ou Pink Cheeks: fluido sem cor ou bastão com cor",
-    "seoTitle": "Protetor solar Creamy, Océane ou Pink Cheeks: qual escolher?",
+    "seoTitle": "Protetor solar: Creamy, Océane ou Pink Cheeks?",
     "type": "Comparativo de Skincare",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -29507,8 +29507,8 @@ const reviewsChunk0: unknown[] = [
     "id": 1475,
     "slug": "creamy-simple-organic-ou-lamazonie",
     "locale": "pt",
-    "title": "Creamy, Simple Organic ou L’Amazonie: qual sérum escolher por ativo, fragrância e preço",
-    "seoTitle": "Creamy, Simple Organic ou L’Amazonie: qual sérum escolher?",
+    "title": "Creamy, Simple Organic ou L’Amazonie: qual sérum de vitamina C, niacinamida ou retinol escolher?",
+    "seoTitle": "Creamy, Simple Organic ou L’Amazonie: qual sérum levar?",
     "type": "Comparativo de Skincare",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -29933,8 +29933,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 232,
     "slug": "poltrona-damie-e-boa",
-    "title": "Poltrona Damie é boa? Minha experiência com a nova versão 2.0",
-    "seoTitle": "Poltrona Damie é boa? Minha experiência com a versão 2.0",
+    "title": "Poltrona DAMIE é boa? Minha experiência com a nova versão 2.0",
+    "seoTitle": "Poltrona DAMIE é boa? Minha experiência com a versão 2.0",
     "type": "Móveis & Conforto",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -30249,8 +30249,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 25,
     "slug": "sofa-damie-modular-vale-a-pena",
-    "title": "Sofá Damie Modular: vale a pena? Entrega, puff, tecido e o que observar antes de comprar",
-    "seoTitle": "Sofá modular Damie vale a pena? Entrega, puff e tecido",
+    "title": "Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado",
+    "seoTitle": "Sofá modular DAMIE vale a pena? Entrega em caixas e puff",
     "type": "Móveis & Conforto",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -30685,7 +30685,7 @@ const reviewsChunk0: unknown[] = [
     "id": 234,
     "slug": "como-encontrar-cupons-yesstyle-validos",
     "title": "Como achar e combinar os cupons da YesStyle com o CECILIA010",
-    "seoTitle": "Como achar e combinar os cupons da YesStyle com o CECILIA010",
+    "seoTitle": "Como achar cupons da YesStyle e somar com o CECILIA010",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -31661,7 +31661,7 @@ const reviewsChunk0: unknown[] = [
         "Vous cherchez un code qui remplace le coupon de la boutique : CECILIA010 se cumule avec un seul coupon et ne le remplace pas."
       ]
     },
-    "seoTitle": "Code récompense YesStyle CECILIA010 : comment l’utiliser (5 %)"
+    "seoTitle": "Code récompense YesStyle CECILIA010 : comment l’utiliser"
   },
   {
     "id": 24,
@@ -34087,8 +34087,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 11,
     "slug": "poltrona-levita-o-topo-da-tecnologia-e-conforto",
-    "title": "Poltrona Levita Damie: vale pagar pelos dois motores?",
-    "seoTitle": "Poltrona Levita Damie: vale a pena pelos dois motores?",
+    "title": "Poltrona Levita DAMIE: vale pagar pelos dois motores?",
+    "seoTitle": "Poltrona Levita DAMIE: vale a pena pelos dois motores?",
     "type": "Móveis de Luxo",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -34313,7 +34313,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 10,
     "slug": "sofa-damie-na-caixa-vale-a-pena-o-modular",
-    "title": "Sofá Damie na Caixa: Vale a pena o modular?",
+    "title": "Sofá DAMIE na Caixa vale a pena? Mais de um ano com o modular na sala",
     "type": "Praticidade & Conforto",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -34531,7 +34531,7 @@ const reviewsChunk0: unknown[] = [
         ]
       }
     ],
-    "seoTitle": "Sofá Damie na Caixa vale a pena? Mais de 1 ano de uso",
+    "seoTitle": "Sofá DAMIE na Caixa vale a pena? Mais de 1 ano de uso",
     "editorialNote": "Recebemos o sofá da DAMIE em parceria. Link afiliado: comissão sem custo extra.",
     "relatedArticles": [
       {
@@ -34548,7 +34548,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 9,
     "slug": "poltrona-moon-design-que-parece-obra-de-arte",
-    "title": "Poltrona Moon da Damie vale a pena? Design giratório, materiais e para quem é",
+    "title": "Poltrona Moon da DAMIE saiu do site: mais de um ano de uso e o que comprar no lugar",
     "type": "Decoração & Design",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -34751,7 +34751,7 @@ const reviewsChunk0: unknown[] = [
         ]
       }
     ],
-    "seoTitle": "Poltrona Moon Damie: saiu do site? Uso real e alternativas",
+    "seoTitle": "Poltrona Moon DAMIE saiu do site: o que comprar no lugar",
     "editorialNote": "Recebemos a Moon da DAMIE em parceria. Link afiliado: comissão sem custo extra.",
     "relatedArticles": [
       {
@@ -34768,8 +34768,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 8,
     "slug": "poltronas-reclinaveis-damie-vale-o-investimento",
-    "title": "Poltrona reclinável Damie vale o investimento? Uso diário, tecido e amamentação",
-    "seoTitle": "Poltrona reclinável Damie vale a pena? Mais de 1 ano",
+    "title": "Poltrona reclinável DAMIE vale o investimento? Uso diário, tecido e amamentação",
+    "seoTitle": "Poltrona reclinável DAMIE vale a pena? Mais de 1 ano",
     "type": "Móveis & Conforto",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -35476,8 +35476,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 218,
     "slug": "melhores-capsulas-dolce-gusto-2026",
-    "title": "Qual sabor de cápsula Dolce Gusto escolher: guia por perfil, Original e NEO",
-    "seoTitle": "Sabores de cápsulas Dolce Gusto: qual escolher por perfil",
+    "title": "Qual sabor de cápsula Dolce Gusto escolher, na Original e na NEO?",
+    "seoTitle": "Sabores de cápsulas Dolce Gusto: qual escolher?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -35517,7 +35517,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Cápsulas Compatíveis com Dolce Gusto: O Que Serve na Sua Máquina",
+            "label": "Cápsulas compatíveis com Dolce Gusto: o que serve na sua máquina",
             "href": "/reviews/dolce-gusto-capsulas-compativeis-guia"
           },
           {
@@ -35534,7 +35534,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
@@ -35655,7 +35655,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO, pelo seu jeito de tomar café",
+            "label": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO?",
             "href": "/reviews/dolce-gusto-maquinas-qual-escolher"
           }
         ]
@@ -35775,7 +35775,7 @@ const reviewsChunk0: unknown[] = [
             "href": "/cupons/dolce-gusto"
           },
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
@@ -36015,8 +36015,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 219,
     "slug": "dolce-gusto-maquinas-qual-escolher",
-    "title": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO, pelo seu jeito de tomar café",
-    "seoTitle": "Qual Dolce Gusto comprar: Mini Me, Genio S ou NEO",
+    "title": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO?",
+    "seoTitle": "Qual Dolce Gusto comprar: Mini Me, Genio S ou NEO?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -36276,11 +36276,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
-            "label": "Qual sabor de cápsula Dolce Gusto escolher: guia por perfil, Original e NEO",
+            "label": "Qual sabor de cápsula Dolce Gusto escolher, na Original e na NEO?",
             "href": "/reviews/melhores-capsulas-dolce-gusto-2026"
           }
         ]
@@ -36393,7 +36393,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 229,
     "slug": "dolce-gusto-e-confiavel",
-    "title": "Dolce Gusto é confiável? O que observar antes de comprar",
+    "title": "Dolce Gusto é confiável? CNPJ da Nestlé, prazo de entrega, devolução e assistência das máquinas",
     "seoTitle": "Dolce Gusto é confiável? CNPJ, entrega e assistência",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -36533,6 +36533,7 @@ const reviewsChunk0: unknown[] = [
     "id": 221,
     "slug": "i-wanna-sleep-e-confiavel",
     "title": "I Wanna Sleep é confiável? O que observar antes de comprar",
+    "seoTitle": "I Wanna Sleep é confiável? CNPJ, lojas físicas e Sleeptest",
     "type": "Editorial",
     "reviewKind": "editorial",
     "author": {
@@ -36831,7 +36832,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 227,
     "slug": "i-wanna-sleep-cobertor-igloo-ficha-tecnica",
-    "title": "Cobertor Igloo da I Wanna Sleep: lado gelado, lado quente e primeira noite",
+    "title": "Cobertor Igloo da I Wanna Sleep é bom? Lado gelado, lado quente e a nossa primeira noite",
     "seoTitle": "Cobertor Igloo IWS é bom? Dupla face e tamanhos",
     "type": "Editorial",
     "category": "produtos-experiencias",
@@ -37191,7 +37192,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 228,
     "slug": "nestle-nutre-e-confiavel",
-    "title": "Nestlé Nutre é confiável? O que observar antes de comprar",
+    "title": "Nestlé Nutre é confiável? É a loja oficial da Nestlé: CNPJ, SAC, entrega e devolução",
     "seoTitle": "Nestlé Nutre é confiável? É a loja oficial da Nestlé",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -37391,7 +37392,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 224,
     "slug": "nestle-nutre-produtos-para-que-servem",
-    "title": "Qual Nutren escolher: Senior, Protein, Control ou Active, para que serve cada um",
+    "title": "Qual Nutren escolher? Senior, Protein, Control ou Active e para que serve cada um",
     "seoTitle": "Qual Nutren escolher? Senior, Protein, Control ou Active",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -37584,7 +37585,7 @@ const reviewsChunk0: unknown[] = [
         },
         "links": [
           {
-            "label": "Nutren Protein ou whey protein: como escolher pelo rótulo, com YoPRO e Nutren Senior",
+            "label": "Nutren Protein ou whey protein: qual a diferença e qual escolher?",
             "href": "/reviews/nutren-protein-ou-whey"
           }
         ]
@@ -37810,7 +37811,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 225,
     "slug": "nutren-senior-zero-lactose-ficha-tecnica",
-    "title": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+    "title": "Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "editorial",
@@ -37822,7 +37823,7 @@ const reviewsChunk0: unknown[] = [
       "url": "/sobre"
     },
     "description": "O Nutren Senior Zero Lactose vem em lata de 740 g, sem sabor ou baunilha. Veja rendimento, preparo, a diferença entre as versões e as regras do cupom CECI no checkout.",
-    "seoTitle": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+    "seoTitle": "Nutren Senior Zero Lactose: sem sabor ou baunilha?",
     "metaDescription": "Nutren Senior Zero Lactose, com o cupom CECI de 10% OFF na Nestlé Nutre: a lata de 740 g, o preparo com água e a diferença entre sem sabor e baunilha.",
     "publishedAt": "17 de agosto de 2026",
     "publishedAtISO": "2026-08-17",
@@ -38539,7 +38540,7 @@ const reviewsChunk0: unknown[] = [
     "id": 231,
     "slug": "magazine-voce-e-confiavel",
     "title": "Magazine Você é confiável? É golpe? Como funciona a loja de influenciador do Magalu",
-    "seoTitle": "Magazine Você (Magalu) é confiável? Como funciona e cupons",
+    "seoTitle": "Magazine Você (Magalu) é confiável? Como funciona",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -38758,7 +38759,7 @@ const reviewsChunk0: unknown[] = [
     "id": 233,
     "slug": "dolce-gusto-genio-s-touch-vale-a-pena",
     "title": "Dolce Gusto Genio S Touch vale a pena? Review após o primeiro uso",
-    "seoTitle": "Dolce Gusto Genio S Touch vale a pena? Primeiro uso e veredito",
+    "seoTitle": "Dolce Gusto Genio S Touch vale a pena? Primeiro uso",
     "type": "Teste de Cozinha",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -39475,7 +39476,7 @@ const reviewsChunk0: unknown[] = [
         "Piensas sumar dos cupones de la tienda: YesStyle acepta un solo Coupon Code por pedido, y solo CECILIA010 va en un campo aparte."
       ]
     },
-    "seoTitle": "Cómo encontrar y combinar cupones de YesStyle con CECILIA010"
+    "seoTitle": "Cómo encontrar cupones de YesStyle y sumar CECILIA010"
   },
   {
     "id": 237,
@@ -39919,7 +39920,7 @@ const reviewsChunk0: unknown[] = [
         "Sie wollen zwei Shop-Gutscheine kombinieren: YesStyle akzeptiert nur einen Coupon Code pro Bestellung, und nur CECILIA010 kommt in ein separates Feld."
       ]
     },
-    "seoTitle": "YesStyle-Gutscheine finden & mit CECILIA010 kombinieren (5 %)"
+    "seoTitle": "YesStyle-Gutscheine finden & mit CECILIA010 kombinieren"
   },
   {
     "id": 239,
@@ -41025,8 +41026,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 244,
     "slug": "yesstyle-e-confiavel",
-    "title": "YesStyle é confiável? O que observar antes de comprar",
-    "seoTitle": "YesStyle é confiável? Dados da empresa e o que conferir",
+    "title": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
+    "seoTitle": "YesStyle é confiável? De onde é, originais e devolução",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -41215,7 +41216,7 @@ const reviewsChunk0: unknown[] = [
       "url": "/sobre"
     },
     "description": "Como funciona a Assinatura NESCAFÉ Dolce Gusto: Geração 1 e NEO, pedido mínimo, frequência, 25% de desconto, frete grátis, cartão recusado, como pular uma entrega e como cancelar.",
-    "seoTitle": "Assinatura Dolce Gusto: Como Funciona e Como Cancelar",
+    "seoTitle": "Assinatura Dolce Gusto: como funciona e como cancelar",
     "metaDescription": "Assinatura Dolce Gusto com o cupom CECI (10% OFF a partir de R$ 100): 25% de desconto, frete grátis, mínimo de 3 caixas e como cancelar.",
     "publishedAt": "3 de agosto de 2026",
     "publishedAtISO": "2026-08-03",
@@ -43731,7 +43732,7 @@ const reviewsChunk0: unknown[] = [
     "id": 259,
     "slug": "i-wanna-sleep-reclame-aqui-nota-reputacao",
     "title": "I Wanna Sleep no Reclame Aqui: nota, reclamações e o que os dados mostram",
-    "seoTitle": "I Wanna Sleep no Reclame Aqui: RA1000, nota e reclamações",
+    "seoTitle": "I Wanna Sleep no Reclame Aqui: RA1000, nota e queixas",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -43969,7 +43970,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 260,
     "slug": "melatonina-liquida-iws-ficha-tecnica",
-    "title": "Melatonina Líquida IWS 30 ml: ficha do rótulo e preço",
+    "title": "Melatonina Líquida IWS 30 ml: mg por gota, quanto rende e preço",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "editorial",
@@ -43981,7 +43982,7 @@ const reviewsChunk0: unknown[] = [
       "url": "/sobre"
     },
     "description": "Ficha da Melatonina Líquida IWS (30 ml, sabor maracujá): 0,21 mg por gota, cerca de 750 gotas, ingredientes, cuidados de rótulo, preço e cupom CECIEMCASA.",
-    "seoTitle": "Melatonina Líquida IWS 30 ml: ficha e preço",
+    "seoTitle": "Melatonina Líquida IWS 30 ml: mg por gota e preço",
     "metaDescription": "Melatonina Líquida IWS 30 ml com o cupom CECIEMCASA e 10% OFF: 0,21 mg por gota, sabor maracujá, ingredientes e os cuidados do rótulo.",
     "publishedAt": "20 de agosto de 2026",
     "publishedAtISO": "2026-08-20",
@@ -44145,7 +44146,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 261,
     "slug": "dolce-gusto-mini-me-2-0-vale-a-pena",
-    "title": "NESCAFÉ Dolce Gusto Mini Me 2.0 é Boa? Teste Real",
+    "title": "NESCAFÉ Dolce Gusto Mini Me 2.0 é boa? Teste real",
     "authors": [
       {
         "name": "Cecília Mauad",
@@ -44166,7 +44167,7 @@ const reviewsChunk0: unknown[] = [
     "reviewKind": "produto",
     "draft": false,
     "description": "Review da Dolce Gusto Mini Me 2.0 Terracota no teste do Bruno: uso na bancada, Lungo e Matinal, aquecimento, plugue de 20A, pingamento e compatibilidade com cápsulas.",
-    "seoTitle": "NESCAFÉ Dolce Gusto Mini Me 2.0 é Boa? Review Real",
+    "seoTitle": "NESCAFÉ Dolce Gusto Mini Me 2.0 é boa? Review real",
     "metaDescription": "O cupom CECI dá 10% OFF na loja oficial a partir de R$ 100. Review da Mini Me 2.0 Terracota: controles, Lungo e Matinal e o aquecimento.",
     "publishedAt": "12 de agosto de 2026",
     "publishedAtISO": "2026-08-12",
@@ -44393,7 +44394,7 @@ const reviewsChunk0: unknown[] = [
       "url": "/sobre"
     },
     "description": "Minha primeira lava e seca, a Samsung 13 kg: a secagem de quatro toalhas funcionou bem, mas a porta de 80 cm e o encanamento pedem planejamento. Veja unboxing e primeiro uso.",
-    "seoTitle": "Lava e seca Samsung 13 kg: unboxing e primeiras impressões",
+    "seoTitle": "Lava e seca Samsung 13 kg: unboxing e primeiro uso",
     "metaDescription": "Testei minha primeira lava e seca Samsung 13 kg (WD13FG): unboxing, instalação, como usar na primeira vez, app SmartThings e o primeiro ciclo com secagem.",
     "publishedAt": "17 de agosto de 2026",
     "publishedAtISO": "2026-08-17",
@@ -44949,7 +44950,7 @@ const reviewsChunk0: unknown[] = [
     "id": 264,
     "slug": "dolce-gusto-genio-s-basic-vs-plus-vs-touch",
     "title": "Genio S Basic, Plus ou Touch: qual vale mais a pena?",
-    "seoTitle": "Genio S Basic vs Plus vs Touch: Diferenças e Comparativo",
+    "seoTitle": "Genio S Basic, Plus ou Touch: diferenças e qual vale a pena?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -45340,7 +45341,7 @@ const reviewsChunk0: unknown[] = [
             "href": "/reviews/codigo-cecilia010-yesstyle-como-usar"
           },
           {
-            "label": "YesStyle é confiável? O que observar antes de comprar",
+            "label": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
             "href": "/reviews/yesstyle-e-confiavel"
           },
           {
@@ -46615,8 +46616,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 274,
     "slug": "sofa-modular-ou-retratil-qual-escolher",
-    "title": "Sofá Modular ou Retrátil: Qual Escolher em 2026? Comparativo Real de Espaço e Conforto",
-    "seoTitle": "Sofá modular ou retrátil: qual escolher? Comparativo 2026",
+    "title": "Sofá modular ou retrátil: qual escolher?",
+    "seoTitle": "Sofá modular ou retrátil: qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -46865,7 +46866,7 @@ const reviewsChunk0: unknown[] = [
     "id": 275,
     "slug": "melatonina-gummy-iws-para-que-serve-como-tomar",
     "title": "Melatonina Gummy IWS: para que serve, como tomar e cuidados",
-    "seoTitle": "Melatonina Gummy IWS: Para que Serve e Como Tomar",
+    "seoTitle": "Melatonina Gummy IWS: para que serve e como tomar",
     "type": "Guia de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -47105,8 +47106,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 276,
     "slug": "nutren-creatina-e-boa-comparativo-growth-ftw-cimed",
-    "title": "Nutren Creatina é Boa? Comparativo com Growth, FTW e Cimed (Lavitan)",
-    "seoTitle": "Nutren Creatina é Boa? Comparativo vs Growth, FTW e Cimed",
+    "title": "Nutren Creatina é boa? Comparativo com Growth, FTW e Cimed (Lavitan)",
+    "seoTitle": "Nutren Creatina é boa? Growth, FTW e Cimed (Lavitan)",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -47387,8 +47388,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 277,
     "slug": "dolce-gusto-vs-nespresso-vs-3-coracoes",
-    "title": "Dolce Gusto, Nespresso ou 3 Corações: custo por 100 ml e qual escolher",
-    "seoTitle": "Dolce Gusto, Nespresso ou TRES: custo por 100 ml",
+    "title": "Dolce Gusto, Nespresso ou 3 Corações: qual escolher?",
+    "seoTitle": "Dolce Gusto, Nespresso ou 3 Corações: qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -47721,7 +47722,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 278,
     "slug": "poltrona-charles-eames-design-iconico-e-alternativas",
-    "title": "Como Escolher uma Poltrona Decorativa: da Eames à Aurora e Levita",
+    "title": "Como escolher uma poltrona decorativa: Aurora ou Levita da DAMIE, com a Eames como referência",
     "seoTitle": "Poltrona decorativa: Eames, Aurora ou Levita?",
     "type": "Guia de Design",
     "category": "produtos-experiencias",
@@ -48035,8 +48036,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 279,
     "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep",
-    "title": "Qual travesseiro escolher? Guia das linhas I Wanna Sleep por posição, material e altura",
-    "seoTitle": "Qual travesseiro escolher? Guia das linhas IWS",
+    "title": "Qual travesseiro escolher na I Wanna Sleep? Pela posição de dormir, altura e material, não pela linha",
+    "seoTitle": "Qual travesseiro escolher na I Wanna Sleep?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -48493,8 +48494,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 280,
     "slug": "dolce-gusto-vs-nespresso-qual-escolher",
-    "title": "Dolce Gusto ou Nespresso: qual compensa pelo custo da cápsula e pelas bebidas",
-    "seoTitle": "Dolce Gusto ou Nespresso: cápsula, bebidas e custo",
+    "title": "Dolce Gusto ou Nespresso: qual cafeteira de cápsula escolher?",
+    "seoTitle": "Dolce Gusto ou Nespresso: qual cafeteira escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -48907,8 +48908,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 281,
     "slug": "qual-cobertor-escolher-guia-linhas-i-wanna-sleep",
-    "title": "Qual Cobertor Escolher? As opções da I Wanna Sleep",
-    "seoTitle": "Qual Cobertor Escolher? Igloo, Huggy, Puffer ou Cozy",
+    "title": "Qual cobertor escolher na I Wanna Sleep? Igloo, Huggy, Puffer Ultralight ou Cozy",
+    "seoTitle": "Qual cobertor escolher? Igloo, Huggy, Puffer ou Cozy",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -52620,8 +52621,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 313,
     "slug": "dolce-gusto-descalcificacao-passo-a-passo",
-    "title": "Como Descalcificar a Dolce Gusto: Passo a Passo por Modelo e o que Fazer com a Luz Laranja",
-    "seoTitle": "Descalcificação Dolce Gusto: Passo a Passo por Modelo [2026]",
+    "title": "Como descalcificar a Dolce Gusto: passo a passo por modelo e o que fazer com a luz laranja",
+    "seoTitle": "Descalcificação Dolce Gusto: passo a passo por modelo",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -52888,8 +52889,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 314,
     "slug": "sleepspray-kidz-iws-como-funciona-ritual-do-sono",
-    "title": "SleepSpray Kidz IWS: Como Funciona o Spray para Travesseiro e o Ritual do Sono Infantil",
-    "seoTitle": "SleepSpray Kidz IWS: Como Funciona e Ritual do Sono Infantil",
+    "title": "SleepSpray Kidz IWS: como funciona o spray para travesseiro e o ritual do sono infantil",
+    "seoTitle": "SleepSpray Kidz IWS: como funciona e o ritual do sono",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -53157,7 +53158,7 @@ const reviewsChunk0: unknown[] = [
     "id": 315,
     "slug": "nutren-senior-como-tomar-sem-empelotar",
     "title": "Como tomar Nutren Senior sem empelotar",
-    "seoTitle": "Como tomar Nutren Senior sem empelotar, com leite ou água",
+    "seoTitle": "Como tomar Nutren Senior sem empelotar: leite ou água?",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -53505,7 +53506,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 316,
     "slug": "dolce-gusto-capsulas-compativeis-guia",
-    "title": "Cápsulas Compatíveis com Dolce Gusto: O Que Serve na Sua Máquina",
+    "title": "Cápsulas compatíveis com Dolce Gusto: o que serve na sua máquina",
     "seoTitle": "Cápsulas compatíveis Dolce Gusto: Original e NEO",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -53808,7 +53809,7 @@ const reviewsChunk0: unknown[] = [
     "id": 318,
     "slug": "fibermais-como-usar-em-receitas-e-bebidas",
     "title": "FiberMais Nestlé: como usar em receitas e bebidas quentes ou frias",
-    "seoTitle": "Como Usar FiberMais em Receitas e Bebidas: Guia Prático",
+    "seoTitle": "Como usar FiberMais em receitas e bebidas",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -54123,7 +54124,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 319,
     "slug": "lets-eat-it-e-confiavel",
-    "title": "Let's Eat It é confiável? CNPJ, políticas e o que observar antes de comprar",
+    "title": "Let's Eat It é confiável? CNPJ, localizador da Le Creuset, regras de devolução e pós-venda",
     "seoTitle": "Let's Eat It é confiável? CNPJ, Le Creuset e políticas",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -54943,7 +54944,7 @@ const reviewsChunk0: unknown[] = [
     "id": 322,
     "slug": "pillow-top-magnum-iws-colchao-dor-nas-costas",
     "title": "Pillow Top Magnum IWS vale a pena? Guia para colchão duro",
-    "seoTitle": "Pillow Top Magnum IWS: Vale a Pena para Colchão Duro? [2026]",
+    "seoTitle": "Pillow Top Magnum IWS vale a pena para colchão duro?",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -55174,7 +55175,7 @@ const reviewsChunk0: unknown[] = [
     "id": 323,
     "slug": "guia-linha-ninho-nestle-leite-vs-composto-lacteo",
     "title": "Leite Ninho: tipos, qual usar no bolo e onde comprar com desconto",
-    "seoTitle": "Leite Ninho: tipos, bolo, recheio e onde comprar com cupom",
+    "seoTitle": "Leite Ninho: tipos e qual usar no bolo e no recheio",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -55452,7 +55453,7 @@ const reviewsChunk0: unknown[] = [
     "id": 324,
     "slug": "assinatura-dolce-gusto-vale-a-pena",
     "title": "Assinatura Dolce Gusto vale a pena? Valor, cupom CECI e máquina grátis",
-    "seoTitle": "Assinatura Dolce Gusto Vale a Pena? Valor e Máquina Grátis",
+    "seoTitle": "Assinatura Dolce Gusto vale a pena? Valor e máquina grátis",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -55791,7 +55792,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "insider-store-e-confiavel",
     "bodyDatesReason": "reclame-aqui",
     "title": "Insider Store é confiável? CNPJ, loja física, trocas e reputação",
-    "seoTitle": "Insider Store é confiável? O que checamos antes de comprar",
+    "seoTitle": "Insider Store é confiável? CNPJ, loja física e trocas",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -56041,7 +56042,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "insider-store-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
     "title": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
-    "seoTitle": "Insider Store no Reclame Aqui: nota, reclamações e pós-venda",
+    "seoTitle": "Insider Store no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -56626,7 +56627,7 @@ const reviewsChunk0: unknown[] = [
     "id": 328,
     "slug": "poltrona-de-amamentacao-como-escolher",
     "title": "Poltrona de amamentação: como escolher entre com puff, com balanço e reclinável",
-    "seoTitle": "Poltrona de amamentação: como escolher a melhor para você",
+    "seoTitle": "Poltrona de amamentação: como escolher a sua",
     "type": "Guia de Escolha",
     "category": "produtos-experiencias",
     "reviewKind": "guia",
@@ -57957,7 +57958,7 @@ const reviewsChunk0: unknown[] = [
           "**E a Moon?** Saiu de linha e não está mais no catálogo do site. Se você buscava uma poltrona de desenho, a Aurora é a alternativa que está à venda."
         ],
         "postParagraphs": [
-          "O que os dois motores mudam no uso está em [Poltrona Levita Damie: vale pagar pelos dois motores?](/reviews/poltrona-levita-o-topo-da-tecnologia-e-conforto)."
+          "O que os dois motores mudam no uso está em [Poltrona Levita DAMIE: vale pagar pelos dois motores?](/reviews/poltrona-levita-o-topo-da-tecnologia-e-conforto)."
         ],
         "images": [
           {
@@ -57987,7 +57988,7 @@ const reviewsChunk0: unknown[] = [
           "[Poltrona Cinema 2.0](https://www.damie.com.br/products/poltrona-cinema-damie-2-0): fileira reclinável de 2 a 9 lugares. A de 2 lugares parte de R$ 5.438 no site, R$ 4.785,44 com o CECILIA12 e R$ 4.306,90 com o cupom e o Pix. A de 3 lugares parte de R$ 8.457."
         ],
         "postParagraphs": [
-          "Escolha o número de lugares pela sala e por quem senta nela, e não pelo desconto de uma configuração maior. Entrega, puff e tecido do sofá estão em [Sofá Damie Modular: vale a pena? Entrega, puff, tecido e o que observar antes de comprar](/reviews/sofa-damie-modular-vale-a-pena)."
+          "Escolha o número de lugares pela sala e por quem senta nela, e não pelo desconto de uma configuração maior. Entrega, puff e tecido do sofá estão em [Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado](/reviews/sofa-damie-modular-vale-a-pena)."
         ],
         "images": [
           {
@@ -58382,7 +58383,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Cor fora da promoção custa o preço cheio: se a cor importa mais que o desconto, compare as duas contas antes de decidir. Peça marcada como pré-venda tem prazo de envio próprio, informado na página do produto.",
-          "Como escolher o tamanho está em [Le Creuset 20 ou 24 cm: qual tamanho escolher (e quando o buffet faz sentido)](/reviews/le-creuset-qual-tamanho-escolher). Os cuidados de uso estão em [Le Creuset vale a pena? Indução, forno, lava-louças e queimado](/reviews/le-creuset-vale-a-pena), e como reconhecer a peça, em [Le Creuset original: como saber e onde comprar](/reviews/le-creuset-original-como-saber)."
+          "Como escolher o tamanho está em [Le Creuset 20 ou 24 cm: qual tamanho escolher e quando o buffet faz sentido?](/reviews/le-creuset-qual-tamanho-escolher). Os cuidados de uso estão em [Le Creuset vale a pena? Indução, forno, lava-louças e queimado](/reviews/le-creuset-vale-a-pena), e como reconhecer a peça, em [Le Creuset original: como saber e onde comprar](/reviews/le-creuset-original-como-saber)."
         ],
         "links": [
           {
@@ -58501,7 +58502,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Várias cores de aparelho esgotaram (Arauco, Shimeji Gold, Lua Gold e Forest Gold), e as que sobraram estão em pré-venda: confira a disponibilidade da cor na página antes de planejar a mesa em torno dela.",
-          "Os guias de cada peça: [Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno](/reviews/porto-brasil-e-boa), [Faqueiro Laguiole La Maison: qual escolher (12, 18 ou 30 peças)](/reviews/faqueiro-laguiole-la-maison-qual-escolher), [Taça base esfera: conjunto ou unidade, e qual cor escolher](/reviews/taca-base-esfera-e-tacas-coloridas), [Jogo americano de tecido: qual tamanho e cor escolher](/reviews/jogo-americano-tecido-tamanho-cor) e [Guardanapo de tecido: quantos por pessoa e qual tamanho escolher](/reviews/guardanapo-de-tecido-quantos-tamanho). Para a mesa completa, [Mesa posta de Natal: o que precisa, quanto custa e como montar](/reviews/mesa-posta-natal-o-que-precisa-quanto-custa) e [Mesa posta do dia a dia: o que comprar primeiro](/reviews/mesa-posta-dia-a-dia-o-que-comprar)."
+          "Os guias de cada peça: [Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno](/reviews/porto-brasil-e-boa), [Faqueiro Laguiole La Maison: qual escolher (12, 18 ou 30 peças)](/reviews/faqueiro-laguiole-la-maison-qual-escolher), [Taça base esfera: conjunto ou unidade, e qual cor escolher](/reviews/taca-base-esfera-e-tacas-coloridas), [Jogo americano de tecido: qual tamanho e cor escolher?](/reviews/jogo-americano-tecido-tamanho-cor) e [Guardanapo de tecido: quantos por pessoa e qual tamanho escolher](/reviews/guardanapo-de-tecido-quantos-tamanho). Para a mesa completa, [Mesa posta de Natal: o que precisa, quanto custa e como montar](/reviews/mesa-posta-natal-o-que-precisa-quanto-custa) e [Mesa posta do dia a dia: o que comprar primeiro](/reviews/mesa-posta-dia-a-dia-o-que-comprar)."
         ],
         "links": [
           {
@@ -60024,7 +60025,7 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "A conta completa por forma de compra está em [Nutren Senior: qual tamanho e qual forma de compra compensam](/reviews/nutren-senior-kit-combo-ou-assinatura). A lista de ingredientes e a tabela nutricional da Zero Lactose estão em [Nutren Senior Zero Lactose: o que saber antes de comprar](/reviews/nutren-senior-zero-lactose-ficha-tecnica), e o preparo, em [Como tomar Nutren Senior sem empelotar](/reviews/nutren-senior-como-tomar-sem-empelotar)."
+          "A conta completa por forma de compra está em [Nutren Senior: qual tamanho e qual forma de compra compensam](/reviews/nutren-senior-kit-combo-ou-assinatura). A lista de ingredientes e a tabela nutricional da Zero Lactose estão em [Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata](/reviews/nutren-senior-zero-lactose-ficha-tecnica), e o preparo, em [Como tomar Nutren Senior sem empelotar](/reviews/nutren-senior-como-tomar-sem-empelotar)."
         ],
         "links": [
           {
@@ -60183,7 +60184,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Nestlé Nutre é confiável? O que observar antes de comprar",
+            "label": "Nestlé Nutre é confiável? É a loja oficial da Nestlé: CNPJ, SAC, entrega e devolução",
             "href": "/reviews/nestle-nutre-e-confiavel"
           }
         ]
@@ -76196,8 +76197,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 357,
     "slug": "nutren-senior-ensure-ou-sustagen-senior",
-    "title": "Nutren Senior, Ensure ou Sustagen Senior: qual escolher pelo rótulo de cada um",
-    "seoTitle": "Nutren Senior, Ensure ou Sustagen: comparação pelo rótulo",
+    "title": "Nutren Senior, Ensure ou Sustagen Senior: qual a diferença?",
+    "seoTitle": "Nutren Senior, Ensure ou Sustagen: qual a diferença?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -76324,7 +76325,7 @@ const reviewsChunk0: unknown[] = [
         },
         "links": [
           {
-            "label": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+            "label": "Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata",
             "href": "/reviews/nutren-senior-zero-lactose-ficha-tecnica"
           },
           {
@@ -76507,7 +76508,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 358,
     "slug": "porto-brasil-e-boa",
-    "title": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e comparação com a Oxford",
+    "title": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e a comparação com a Oxford",
     "seoTitle": "Porto Brasil é boa? Cerâmica, forno e micro-ondas",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -76751,8 +76752,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 359,
     "slug": "travesseiro-i-wanna-sleep-ou-emma",
-    "title": "Travesseiro I Wanna Sleep ou Emma (e Ortobom): qual escolher pelo seu jeito de dormir",
-    "seoTitle": "Travesseiro I Wanna Sleep ou Emma: qual escolher [2026]",
+    "title": "Travesseiro I Wanna Sleep, Emma ou Ortobom: qual escolher?",
+    "seoTitle": "Travesseiro I Wanna Sleep ou Emma: qual escolher?",
     "type": "Comparativo de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -77045,7 +77046,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 360,
     "slug": "le-creuset-vale-a-pena",
-    "title": "Le Creuset vale a pena? Indução, forno, lava-louças e queimado, e a comparação com Staub",
+    "title": "Le Creuset vale a pena? Indução, forno, lava-louças, panela queimada e a comparação com a Staub",
     "seoTitle": "Le Creuset vale a pena? Indução, forno e limpeza",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -78341,7 +78342,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 362,
     "slug": "insider-vale-a-pena",
-    "title": "Insider vale a pena? O que a marca entrega, quanto custa e para quem compensa",
+    "title": "Insider vale a pena? Garantia de cor da Tech T-Shirt, regras de troca e para quem a marca compensa",
     "seoTitle": "Insider vale a pena? Tech, cuecas e linha feminina",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -78579,8 +78580,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 363,
     "slug": "nutren-protein-ou-whey",
-    "title": "Nutren Protein ou whey protein: como escolher pelo rótulo, com YoPRO e Nutren Senior",
-    "seoTitle": "Nutren Protein ou whey: comparação com YoPRO e Senior",
+    "title": "Nutren Protein ou whey protein: qual a diferença e qual escolher?",
+    "seoTitle": "Nutren Protein ou whey protein: qual a diferença?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -78810,7 +78811,7 @@ const reviewsChunk0: unknown[] = [
         },
         "links": [
           {
-            "label": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+            "label": "Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata",
             "href": "/reviews/nutren-senior-zero-lactose-ficha-tecnica"
           }
         ]
@@ -78979,7 +78980,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 364,
     "slug": "quanto-custa-capsula-dolce-gusto",
-    "title": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+    "title": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
     "seoTitle": "Quanto custa uma cápsula Dolce Gusto? Preço por bebida",
     "type": "Guia de custo",
     "category": "guias-praticos-utilidade",
@@ -79174,7 +79175,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Qual sabor de cápsula Dolce Gusto escolher: guia por perfil, Original e NEO",
+            "label": "Qual sabor de cápsula Dolce Gusto escolher, na Original e na NEO?",
             "href": "/reviews/melhores-capsulas-dolce-gusto-2026"
           }
         ]
@@ -79187,7 +79188,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO, pelo seu jeito de tomar café",
+            "label": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO?",
             "href": "/reviews/dolce-gusto-maquinas-qual-escolher"
           }
         ]
@@ -79211,7 +79212,7 @@ const reviewsChunk0: unknown[] = [
             "href": "/reviews/adaptador-neo-start-o-que-e"
           },
           {
-            "label": "Cápsulas Compatíveis com Dolce Gusto: O Que Serve na Sua Máquina",
+            "label": "Cápsulas compatíveis com Dolce Gusto: o que serve na sua máquina",
             "href": "/reviews/dolce-gusto-capsulas-compativeis-guia"
           }
         ]
@@ -82664,7 +82665,7 @@ const reviewsChunk0: unknown[] = [
     "id": 385,
     "slug": "shein-ou-shopee-temu",
     "locale": "pt",
-    "title": "SHEIN ou Shopee: qual escolher para comprar roupa (prazo, devolução e imposto)",
+    "title": "SHEIN ou Shopee: qual escolher para comprar roupa?",
     "seoTitle": "SHEIN ou Shopee: qual escolher para comprar roupa?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -83080,7 +83081,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-ou-temu-qual-escolher",
     "locale": "pt",
     "translationKey": "shein-vs-shopee-temu",
-    "title": "SHEIN ou Temu: qual escolher (frete, prazo, devolução e imposto)",
+    "title": "SHEIN ou Temu: qual escolher?",
     "seoTitle": "SHEIN ou Temu: qual escolher para comprar?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -87082,7 +87083,7 @@ const reviewsChunk0: unknown[] = [
         },
         "links": [
           {
-            "label": "YesStyle ou Stylevana: entrega, frete, imposto e devolução lado a lado, com Olive Young, StyleKorean e Jolse",
+            "label": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse: quem entrega no Brasil e em Portugal?",
             "href": "/reviews/yesstyle-ou-stylevana"
           }
         ]
@@ -87201,7 +87202,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle é confiável? O que observar antes de comprar",
+            "label": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
             "href": "/reviews/yesstyle-e-confiavel"
           }
         ]
@@ -89599,8 +89600,8 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-ou-stylevana",
     "locale": "pt",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle ou Stylevana: entrega, frete, imposto e devolução lado a lado, com Olive Young, StyleKorean e Jolse",
-    "seoTitle": "YesStyle ou Stylevana: frete, prazo e devolução por país",
+    "title": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse: quem entrega no Brasil e em Portugal?",
+    "seoTitle": "YesStyle ou Stylevana: quem entrega no Brasil?",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -89815,7 +89816,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "StyleKorean: frete, limite e devolução",
         "paragraphs": [
           "Na StyleKorean, o frete é calculado por peso e os pedidos saem de um armazém na Coreia. O frete grátis vale só para produtos de beleza e, na tabela da página de frete, começa em US$ 60 a US$ 100, conforme o país; em Portugal, em US$ 80. O pedido tem limite de US$ 500, sem contar o frete. A devolução por desistência pede produto lacrado e sem uso, e o frete do envio é descontado do reembolso.",
-          "Para ver a StyleKorean ao lado da YesStyle, com preços, frete, imposto e devolução, leia [YesStyle ou StyleKorean: qual compensa pro seu bolso? Comparação direta](/reviews/yesstyle-ou-stylekorean)."
+          "Para ver a StyleKorean ao lado da YesStyle, com preços, frete, imposto e devolução, leia [YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?](/reviews/yesstyle-ou-stylekorean)."
         ],
         "links": [
           {
@@ -89837,7 +89838,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle é confiável? O que observar antes de comprar",
+            "label": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
             "href": "/reviews/yesstyle-e-confiavel"
           }
         ]
@@ -95068,8 +95069,8 @@ const reviewsChunk0: unknown[] = [
     "bodyDatesReason": "reclame-aqui",
     "id": 428,
     "slug": "sofa-na-caixa-inflow-ou-damie",
-    "title": "Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher",
-    "seoTitle": "Sofá na Caixa, Inflow ou DAMIE: diferença e qual escolher",
+    "title": "Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "seoTitle": "Sofá na Caixa, Inflow ou DAMIE: diferença e qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -95520,7 +95521,7 @@ const reviewsChunk0: unknown[] = [
           "Quem pergunta se sofá na caixa dura está juntando dois produtos que chegam do mesmo jeito e são feitos de formas diferentes.",
           "O primeiro é a **espuma compactada**. A Inflow descreve o sofá assim: a espuma \"chega compactada na caixa e ganha forma diante dos seus olhos\". Você abre a embalagem, a espuma se expande e o sofá toma forma; a marca diz: sem montagem e sem ferramentas. A Sofá na Caixa também vende sofás modulares entregues compactados em caixas.",
           "O segundo são **módulos pré-estruturados para encaixar**. É o caso da DAMIE: a página do sofá modular fala em módulos \"pré-estruturados\", enviados em \"caixas reforçadas compactas\" e ligados por encaixe, em menos de 10 minutos. Na DAMIE, o que vem na caixa é um módulo com estrutura de madeira e molas, que não depende de a espuma voltar ao tamanho original.",
-          "Não há número confiável de anos para nenhum dos dois tipos, nem sinal publicado de que a espuma compactada perca volume. O que dá para fazer é comparar a ficha. Para ver as marcas lado a lado, com regras de teste, devolução e preço, o comparativo é [Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher](/reviews/sofa-na-caixa-inflow-ou-damie)."
+          "Não há número confiável de anos para nenhum dos dois tipos, nem sinal publicado de que a espuma compactada perca volume. O que dá para fazer é comparar a ficha. Para ver as marcas lado a lado, com regras de teste, devolução e preço, o comparativo é [Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher?](/reviews/sofa-na-caixa-inflow-ou-damie)."
         ]
       },
       {
@@ -97279,7 +97280,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 89,90 no refil de 900 g (R$ 80,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 54,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
-          "Sabores, versões e a tabela completa estão em [Whey Black Skull: qual escolher entre 80% HD, 100% HD, 3W Core, Gourmet e Turbo](/reviews/whey-black-skull-qual-escolher)."
+          "Sabores, versões e a tabela completa estão em [Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?](/reviews/whey-black-skull-qual-escolher)."
         ]
       },
       {
@@ -97324,7 +97325,7 @@ const reviewsChunk0: unknown[] = [
           "[Creatine Turbo](https://www.blackskullusa.com.br/creatine-turbo--300g/p): só para quem quer a creatina já misturada com carboidrato. Cada porção custa cerca de 2,7 vezes a porção do refil da Creator."
         ],
         "postParagraphs": [
-          "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual pote compensa](/reviews/creatina-black-skull-qual-escolher)."
+          "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?](/reviews/creatina-black-skull-qual-escolher)."
         ]
       },
       {
@@ -97368,7 +97369,7 @@ const reviewsChunk0: unknown[] = [
           "**Potes de 150 g:** o [BOPE](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) sai por R$ 21,51 e o [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p) por R$ 32,31 com o código. São a quantidade para provar um sabor, com a porção mais cara que no pote de 300 g."
         ],
         "postParagraphs": [
-          "O BOPE e o Bone Crusher já levam 3 g de creatina por porção: quem usa creatina à parte deve somar as duas fontes na conta do dia. A tabela completa dos rótulos está em [Pré-treino Black Skull: BOPE ou Bone Crusher, pela tabela do rótulo e pelo preço por dose](/reviews/pre-treino-black-skull-bope-ou-bone-crusher)."
+          "O BOPE e o Bone Crusher já levam 3 g de creatina por porção: quem usa creatina à parte deve somar as duas fontes na conta do dia. A tabela completa dos rótulos está em [Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?](/reviews/pre-treino-black-skull-bope-ou-bone-crusher)."
         ]
       },
       {
@@ -98293,7 +98294,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "Os combos \"Comprou, Ganhou\" trazem um alfajor de brinde com o pote de 250 g, pelo mesmo preço do pote avulso. O brinde não baixa o preço da pasta, mas serve para provar o snack.",
-          "Todas as pastas da Dr. Peanut declaram lactose e levam edulcorantes. Quem procura pasta só de amendoim, vegana ou sem lactose encontra essas opções em [Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher](/reviews/dr-peanut-ou-la-ganexa). A comparação sabor a sabor está em [Dr. Peanut: qual o melhor sabor?](/reviews/dr-peanut-melhor-sabor).",
+          "Todas as pastas da Dr. Peanut declaram lactose e levam edulcorantes. Quem procura pasta só de amendoim, vegana ou sem lactose encontra essas opções em [Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher?](/reviews/dr-peanut-ou-la-ganexa). A comparação sabor a sabor está em [Dr. Peanut: qual o melhor sabor?](/reviews/dr-peanut-melhor-sabor).",
           "Pedido pequeno paga frete: num carrinho com um pote, o frete para São Paulo custava mais que o desconto do cupom. Se a ideia é só provar, vale juntar os sabores num combo."
         ],
         "image": {
@@ -98368,7 +98369,7 @@ const reviewsChunk0: unknown[] = [
           "Quem leva pasta de 600 g ainda entra no \"Comprou, ganhou\": 3 alfajores de brinde, pelo preço da pasta. Nos combos de 600 g, além das linhas Cookies Lovers e Bueníssimo em Duo, Trio e Quarteto, há misturas pelo mesmo preço por quantidade, como Best Sellers, Elite, Banoffee Lovers e Dream Team.",
           "O combo de 3 potes de 600 g é o caso para olhar com calma. Sem o cupom, ele passa do mínimo e o frete sai grátis no Sul e no Sudeste. Com o cupom, cai para R$ 142,30 e a loja cobra o frete: no nosso carrinho, com entrega em São Paulo, o total ficou em R$ 154,78, ainda R$ 3,33 abaixo do pedido sem o código. Em outro CEP a diferença muda, e pode inverter. Compare os dois totais antes de pagar.",
           "No Centro-Oeste, no Nordeste e no Norte, o mínimo é de R$ 199,90, e o cuidado vale para o combo de 4 potes de 600 g: sem o cupom ele passa do mínimo, e com o cupom fica abaixo. O combo maior só compensa para quem vai consumir os potes. Levar um a mais apenas para alcançar o frete grátis aumenta o gasto.",
-          "No Pix, o checkout mostrou 3% sobre o valor dos produtos já com o cupom: o pote de 600 g saiu de R$ 53,90 para R$ 52,28, antes do frete. A conta por tamanho, com todos os combos, está em [Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa](/reviews/dr-peanut-qual-tamanho-compensa)."
+          "No Pix, o checkout mostrou 3% sobre o valor dos produtos já com o cupom: o pote de 600 g saiu de R$ 53,90 para R$ 52,28, antes do frete. A conta por tamanho, com todos os combos, está em [Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?](/reviews/dr-peanut-qual-tamanho-compensa)."
         ],
         "image": {
           "src": "/images/reviews/dr-peanut/dr-peanut-e-boa-pasta-pistache-600g.webp",
@@ -98721,7 +98722,7 @@ const reviewsChunk0: unknown[] = [
           "[Iso Pro Whey](https://www.probiotica.com.br/iso-pro-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): a maior concentração de proteína da tabela, 26 g em 30 g, e o maior preço. Isolado não é automaticamente zero lactose: o rótulo do Iso Pro avisa que contém lactose."
         ],
         "postParagraphs": [
-          "A escolha entre os cinco wheys por perfil está em [Whey Probiótica: qual escolher](/reviews/whey-probiotica-qual-escolher). A comparação com outra marca pelo mesmo critério está em [Probiótica ou Integralmédica: whey e creatina pelo rótulo](/reviews/probiotica-ou-integralmedica), e a escolha por objetivo, em [Melhor whey em 2026: qual escolher para cada objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo)."
+          "A escolha entre os cinco wheys por perfil está em [Whey Probiótica: qual escolher](/reviews/whey-probiotica-qual-escolher). A comparação com outra marca pelo mesmo critério está em [Probiótica ou Integralmédica: qual whey e creatina levar?](/reviews/probiotica-ou-integralmedica), e a escolha por objetivo, em [Melhor whey em 2026: qual escolher para cada objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo)."
         ],
         "images": [
           {
@@ -98802,7 +98803,7 @@ const reviewsChunk0: unknown[] = [
           "[Monodose](https://www.probiotica.com.br/creatina-monodose/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): o sachê é a dose pronta para levar. A praticidade custa mais que o dobro da porção do pote de 300 g."
         ],
         "postParagraphs": [
-          "A conta por 100 g de cada versão está em [Creatina Probiótica: qual versão compensa pelo preço por 100 g e pelo rótulo](/reviews/creatina-probiotica-qual-compensa), e a do sachê, em [Monodose Probiótica: sachê ou pote, qual compensa pelo preço por 100 g](/reviews/monodose-probiotica-sache-ou-pote)."
+          "A conta por 100 g de cada versão está em [Creatina Probiótica: qual versão compensa?](/reviews/creatina-probiotica-qual-compensa), e a do sachê, em [Monodose Probiótica: sachê ou pote, qual compensa?](/reviews/monodose-probiotica-sache-ou-pote)."
         ],
         "images": [
           {
@@ -99125,7 +99126,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O brinde entra por cima dessa conta. Com qualquer peça na sacola, o bloco \"Brindes disponíveis\" libera uma T-Shirt Oversized Algodão por R$ 0,00, e você escolhe cor e tamanho. Quem compra a Comfort, portanto, leva também uma oversized. A loja não publica as regras do brinde além da faixa do site: confira se ele aparece na sacola antes de pagar.",
-          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Tecido, modelagem, tamanhos, kit e preço por peça](/reviews/camiseta-clea-store-e-boa)."
+          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?](/reviews/camiseta-clea-store-e-boa)."
         ]
       },
       {
@@ -99176,7 +99177,7 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "Os bodies já tinham desconto em outubro, então só é desconto novo o que ficou abaixo daquela régua. O Gola Alta ficou. O Ombro Único está no mesmo valor, e o Frente Única aparecia mais caro que em outubro. No Regata Duplo, a página da campanha e a sacola mostravam R$ 111,30, e a página do produto, R$ 127,20: vale o valor que a sacola mostrar.",
           "Para quem vai levar três do mesmo modelo, a opção de 3 unidades baixa o preço de cada um: R$ 101,40 no Gola Alta e R$ 95,40 no Regata Duplo, os mesmos valores de outubro, e R$ 106,00 no Frente Única. Com um ou dois bodies no plano, a conta é a da unidade.",
-          "O body veste justo, e as faixas de busto de M e G não se encostam. Antes de escolher, passe pela [tabela de medidas da Cléa Store](/reviews/clea-store-tabela-de-medidas-como-escolher-tamanho). O comparativo completo dos modelos está em [Body Cléa Store Second Skin: qual modelo escolher por uso, tamanho e preço](/reviews/body-clea-store-second-skin-qual-escolher)."
+          "O body veste justo, e as faixas de busto de M e G não se encostam. Antes de escolher, passe pela [tabela de medidas da Cléa Store](/reviews/clea-store-tabela-de-medidas-como-escolher-tamanho). O comparativo completo dos modelos está em [Body Cléa Store Second Skin: qual modelo escolher para cada uso?](/reviews/body-clea-store-second-skin-qual-escolher)."
         ]
       },
       {
@@ -99190,7 +99191,7 @@ const reviewsChunk0: unknown[] = [
           "**Grade:** na nossa leitura, várias peças tinham um ou dois tamanhos e algumas estavam esgotadas. Antes de escolher o blazer, confira se a parte de baixo existe no seu tamanho."
         ],
         "postParagraphs": [
-          "A alfaiataria só é vendida no site oficial. No Mercado Livre, a loja anuncia camisetas e parte dos bodies, e o cupom não vale lá: a comparação está em [Cléa Store no Mercado Livre ou no site: onde sai mais barato](/reviews/clea-store-mercado-livre-ou-site)."
+          "A alfaiataria só é vendida no site oficial. No Mercado Livre, a loja anuncia camisetas e parte dos bodies, e o cupom não vale lá: a comparação está em [Cléa Store no Mercado Livre ou no site: onde sai mais barato?](/reviews/clea-store-mercado-livre-ou-site)."
         ]
       },
       {
@@ -100544,8 +100545,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 444,
     "slug": "black-skull-ou-max-titanium",
-    "title": "Black Skull ou Max Titanium: whey e creatina comparados pelo rótulo, preço por dose e cupom",
-    "seoTitle": "Black Skull ou Max Titanium: qual whey e creatina comprar",
+    "title": "Black Skull ou Max Titanium: qual whey e qual creatina comprar?",
+    "seoTitle": "Black Skull ou Max Titanium: qual whey e creatina comprar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -101128,8 +101129,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 445,
     "slug": "max-titanium-ou-probiotica",
-    "title": "Max Titanium ou Probiótica: whey e creatina lado a lado (proteína por dose, preço por 100 g e cupom)",
-    "seoTitle": "Max Titanium ou Probiótica: qual whey e creatina escolher",
+    "title": "Max Titanium ou Probiótica: qual whey e qual creatina escolher?",
+    "seoTitle": "Max Titanium ou Probiótica: qual whey e creatina escolher?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -101745,7 +101746,7 @@ const reviewsChunk0: unknown[] = [
     "id": 446,
     "slug": "dr-peanut-melhor-sabor",
     "title": "Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey",
-    "seoTitle": "Dr. Peanut: qual o melhor sabor? Rótulo e preço",
+    "seoTitle": "Dr. Peanut: qual o melhor sabor de pasta e de whey?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -102342,8 +102343,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 447,
     "slug": "lejour-ou-icasei",
-    "title": "Lejour, iCasei ou Casar.com: taxas, planos e quanto o casal recebe numa lista de R$ 20 mil",
-    "seoTitle": "Lejour ou iCasei (e Casar.com): taxas e planos [2026]",
+    "title": "Lejour, iCasei ou Casar.com: quanto o casal recebe numa lista de R$ 20 mil?",
+    "seoTitle": "Lejour, iCasei ou Casar.com: quanto o casal recebe?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -102844,7 +102845,7 @@ const reviewsChunk0: unknown[] = [
     "id": 448,
     "slug": "i-wanna-sleep-ou-ortobom",
     "title": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher por material, altura e jeito de dormir",
-    "seoTitle": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher [2026]",
+    "seoTitle": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher?",
     "type": "Comparativo de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -103001,7 +103002,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "As páginas do [Original Látex](https://www.iwannasleep.com.br/products/travesseiro-iws-original-latex) e do [Airgelly](https://www.iwannasleep.com.br/products/travesseiro-airgelly) não indicam altura por posição de dormir. Nesses dois, a escolha é pela altura que você já usa: 11, 13 ou 15 cm no Original Látex, e 9 cm de um lado e 11 cm do outro no Airgelly.",
-          "Os detalhes do Snow ficam em [Travesseiro I Wanna Sleep ou Emma (e Ortobom): qual escolher pelo seu jeito de dormir](/reviews/travesseiro-i-wanna-sleep-ou-emma), e as linhas da I Wanna Sleep estão em [Qual Travesseiro Escolher? O Guia das Linhas I Wanna Sleep](/reviews/qual-travesseiro-escolher-guia-linhas-i-wanna-sleep)."
+          "Os detalhes do Snow ficam em [Travesseiro I Wanna Sleep, Emma ou Ortobom: qual escolher?](/reviews/travesseiro-i-wanna-sleep-ou-emma), e as linhas da I Wanna Sleep estão em [Qual Travesseiro Escolher? O Guia das Linhas I Wanna Sleep](/reviews/qual-travesseiro-escolher-guia-linhas-i-wanna-sleep)."
         ]
       },
       {
@@ -103228,7 +103229,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Quem vende a Belive, o CNPJ, as trocas e o frete, com o cupom MAUAD de 10% OFF no site oficial.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/belive-e-confiavel-capa-v2.webp",
@@ -103238,7 +103239,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [
       "CNPJ ativo nos dados públicos, o mesmo do rodapé do site, com matriz e filial em Uberaba (MG)",
       "7 dias corridos para desistir da compra, com o frete de devolução por conta da Belive",
-      "Reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,2, e Boa em 12 meses",
+      "Reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,5, e Boa em 12 meses",
       "Frete grátis a partir de R$ 170 em SP, MG, RJ, DF e GO, contado sem o cupom",
       "Pix com 5% de desconto, que soma com o cupom MAUAD"
     ],
@@ -103273,7 +103274,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Belive é operada pela NHD Foods e tem CNPJ ativo. No Reclame Aqui, a reputação é Ótima na aba de 6 meses, com nota 8,2, e Boa em 12 meses. Antes de pagar, confira as faixas de frete da sua região e as condições de devolução. O cupom Belive MAUAD dá 10% OFF no site oficial."
+          "A Belive é operada pela NHD Foods e tem CNPJ ativo. No Reclame Aqui, a reputação é Ótima na aba de 6 meses, com nota 8,5, e Boa em 12 meses. Antes de pagar, confira as faixas de frete da sua região e as condições de devolução. O cupom Belive MAUAD dá 10% OFF no site oficial."
         ]
       },
       {
@@ -103377,15 +103378,15 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O limite conta o valor sem o cupom: aplicar o MAUAD não faz o pedido perder o frete grátis. Se a FAQ do site mostrar outra faixa, vale a página de regras de frete. Confirme o valor no checkout antes de pagar.",
-          "No pagamento, a loja aceita Visa, Mastercard, Hipercard, American Express e Elo, em até 2x sem juros e mais parcelas a partir de R$ 30. Também aceita boleto e Pix com 5% de desconto. O processamento é do parceiro Pagar.me/Stone. Se a operadora não autorizar o pagamento, o pedido é cancelado."
+          "No pagamento, a loja aceita Visa, Mastercard, Hipercard, American Express e Elo, em até 2x sem juros e mais parcelas a partir de R$ 35. Também aceita boleto e Pix com 5% de desconto. O processamento é do parceiro Pagar.me/Stone. Se a operadora não autorizar o pagamento, o pedido é cancelado."
         ]
       },
       {
         "heading": "E a reputação no Reclame Aqui?",
         "paragraphs": [
-          "No perfil Belive Be Free, a reputação é Ótima na aba de 6 meses, com nota 8,2, e Boa na aba de 12 meses, com nota 7,6. A Belive respondeu 100% das reclamações nas quatro abas do perfil, e o tempo médio de resposta no semestre foi de 1 dia e 6 horas.",
-          "Entre as reclamações finalizadas e avaliadas, 81,3% aparecem como resolvidas no semestre e 77,4% em 12 meses. Esses índices valem só para quem avaliou: são 16 avaliadas no semestre e 31 em 12 meses, base pequena. As 37 reclamações do semestre e as 71 de 12 meses são números absolutos, e sem o total de pedidos não viram proporção.",
-          "O perfil está no Reclame Aqui há 10 anos e não tem os selos Empresa Verificada nem RA1000. Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 30,12%, e o atraso na entrega aparece com 4,22% entre os problemas nomeados.",
+          "No perfil Belive Be Free, a reputação é Ótima na aba de 6 meses, com nota 8,5, e Boa na aba de 12 meses, com nota 7,5. A Belive respondeu 100% das reclamações nas quatro abas do perfil, e o tempo médio de resposta no semestre foi de 1 dia e 8 horas.",
+          "Entre as reclamações finalizadas e avaliadas, 85,7% aparecem como resolvidas no semestre e 76,7% em 12 meses. Esses índices valem só para quem avaliou: são 14 avaliadas no semestre e 30 em 12 meses, base pequena. As 37 reclamações do semestre e as 74 de 12 meses são números absolutos, e sem o total de pedidos não viram proporção.",
+          "O perfil está no Reclame Aqui há 10 anos e não tem os selos Empresa Verificada nem RA1000. Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 29,88%, e o atraso na entrega aparece com 4,88% entre os problemas nomeados.",
           "A tabela completa, com as quatro abas, está no [artigo sobre a reputação da Belive no Reclame Aqui](/reviews/belive-reclame-aqui-nota-reputacao)."
         ]
       },
@@ -103441,11 +103442,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Reputação Ótima e nota 8,2 na aba de 6 meses, Boa e 7,6 em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
-    "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a nota 8,2 da Belive no Reclame Aqui, a resposta às reclamações e as principais queixas.",
+    "description": "Reputação Ótima na aba de 6 meses e Boa em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
+    "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a reputação da Belive no Reclame Aqui, as principais queixas e como a loja responde.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/belive-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -103453,15 +103454,15 @@ const reviewsChunk0: unknown[] = [
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [
-      "Reputação Ótima, nota 8,2, na aba de 6 meses",
+      "Reputação Ótima, nota 8,5, na aba de 6 meses",
       "100% das reclamações respondidas nas quatro abas, com nenhuma aguardando resposta",
-      "Tempo médio de resposta de 1 dia e 6 horas no semestre",
-      "Perfil com 10 anos no Reclame Aqui e 7º lugar entre as melhores de Alimentos Diet e Light"
+      "Tempo médio de resposta de 1 dia e 8 horas no semestre",
+      "Perfil com 10 anos no Reclame Aqui e 6º lugar entre as melhores de Alimentos Diet e Light"
     ],
     "cons": [
-      "Em 12 meses a reputação é Boa, com nota 7,6 e 67,7% de quem avaliou dizendo que voltaria a comprar",
-      "A nota média dos consumidores (7,06 no semestre, 6,42 em 12 meses) fica abaixo da nota da plataforma",
-      "Base pequena: só 16 reclamações avaliadas no semestre",
+      "Em 12 meses a reputação é Boa, com nota 7,5 e 66,7% de quem avaliou dizendo que voltaria a comprar",
+      "A nota média dos consumidores (7,5 no semestre, 6,3 em 12 meses) fica abaixo da nota da plataforma",
+      "Base pequena: só 14 reclamações avaliadas no semestre",
       "O perfil não tem o selo Empresa Verificada nem o RA1000"
     ],
     "cta": {
@@ -103488,7 +103489,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,2, e Boa em 12 meses, com nota 7,6. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
+          "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,5, e Boa em 12 meses, com nota 7,5. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
         ]
       },
       {
@@ -103497,7 +103498,7 @@ const reviewsChunk0: unknown[] = [
           "A tabela reúne os indicadores do [perfil Belive Be Free](https://www.reclameaqui.com.br/empresa/belive-be-free/) em quatro abas do Reclame Aqui. Cada coluna é uma janela diferente, descrita na legenda, e as janelas se sobrepõem em parte: os números de uma coluna não se somam com os de outra."
         ],
         "comparisonTable": {
-          "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de maio a outubro de 2026; 12 meses, de novembro de 2025 a outubro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de novembro de 2023 a novembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
+          "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de junho a novembro de 2026; 12 meses, de dezembro de 2025 a novembro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de dezembro de 2023 a dezembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -103515,17 +103516,17 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Nota",
-              "8,2",
-              "7,6",
+              "8,5",
               "7,5",
-              "7,5"
+              "7,5",
+              "7,6"
             ],
             [
               "Reclamações recebidas",
               "37",
-              "71",
+              "74",
               "59",
-              "165"
+              "164"
             ],
             [
               "Respondidas",
@@ -103543,38 +103544,38 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 6 horas",
+              "1 dia e 8 horas",
               "1 dia e 15 horas",
               "1 dia e 23 horas",
-              "3 dias e 18 horas"
+              "3 dias e 19 horas"
             ],
             [
               "Avaliadas",
-              "16",
-              "31",
+              "14",
+              "30",
               "32",
-              "89"
+              "86"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "81,3%",
-              "77,4%",
+              "85,7%",
+              "76,7%",
               "75%",
-              "77,5%"
+              "76,7%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "81,3%",
-              "67,7%",
+              "85,7%",
+              "66,7%",
               "68,8%",
-              "66,3%"
+              "68,6%"
             ],
             [
               "Nota média do consumidor",
-              "7,06",
-              "6,42",
+              "7,5",
+              "6,3",
               "6,22",
-              "6,29"
+              "6,3"
             ]
           ]
         },
@@ -103588,8 +103589,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que a nota e a reputação medem, e o que não medem",
         "paragraphs": [
-          "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,2, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
-          "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,06 no semestre, 6,42 em 12 meses, 6,22 em 2025 e 6,29 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
+          "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,5, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
+          "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,5 no semestre, 6,3 em 12 meses, 6,22 em 2025 e 6,3 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
           "O perfil não tem o selo Empresa Verificada nem o RA1000, a reputação mais alta do Reclame Aqui. Por isso este artigo não mostra recorte de selo: o que o perfil prova está na tabela."
         ]
       },
@@ -103599,28 +103600,28 @@ const reviewsChunk0: unknown[] = [
           "O perfil mostra estes pontos a favor da Belive:"
         ],
         "bullets": [
-          "Reputação Ótima, com nota 8,2, na aba de 6 meses.",
+          "Reputação Ótima, com nota 8,5, na aba de 6 meses.",
           "A empresa respondeu 100% das reclamações nas quatro abas, e nenhuma aguardava resposta.",
-          "O tempo médio de resposta no semestre foi de 1 dia e 6 horas.",
-          "No semestre, 81,3% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 81,3% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 16 avaliadas, não para todos os clientes.",
-          "O perfil está no Reclame Aqui há 10 anos e aparece em 7º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
+          "O tempo médio de resposta no semestre foi de 1 dia e 8 horas.",
+          "No semestre, 85,7% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 85,7% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 14 avaliadas, não para todos os clientes.",
+          "O perfil está no Reclame Aqui há 10 anos e aparece em 6º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
         ],
         "postParagraphs": [
-          "As 37 reclamações do semestre, as 71 de 12 meses, as 59 de 2025 e as 165 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 16 no semestre e 31 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
+          "As 37 reclamações do semestre, as 74 de 12 meses, as 59 de 2025 e as 164 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 14 no semestre e 30 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Na aba de 12 meses, a reputação é Boa, com nota 7,6. Nessa janela, o perfil mostra 31 reclamações avaliadas, com 77,4% de solução e 67,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 81,3% nas três primeiras abas.",
-          "O tempo de resposta também varia: 1 dia e 6 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 18 horas na aba Geral.",
-          "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 30,12% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,22%. A categoria mais citada não diz qual foi o problema."
+          "Na aba de 12 meses, a reputação é Boa, com nota 7,5. Nessa janela, o perfil mostra 30 reclamações avaliadas, com 76,7% de solução e 66,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 85,7% nas três primeiras abas.",
+          "O tempo de resposta também varia: 1 dia e 8 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 19 horas na aba Geral.",
+          "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 29,88% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,88%. A categoria mais citada não diz qual foi o problema."
         ],
         "images": [
           {
             "src": "/images/reviews/belive/belive-reclame-aqui-principais-problemas-2026-11.webp",
-            "alt": "Principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral: categoria Não encontrei meu problema com 30,12% e atraso na entrega com 4,22%",
-            "caption": "Principais problemas comentados no perfil, na aba Geral, que soma até três anos: \"Não encontrei meu problema\", com 30,12%, e atraso na entrega, com 4,22%. Fonte: Reclame Aqui.",
+            "alt": "Quadro de principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral, com Não encontrei meu problema e Atraso na entrega",
+            "caption": "Quadro de principais problemas do perfil Belive Be Free no Reclame Aqui, na aba Geral, numa consulta anterior à da leitura atual. Fonte: Reclame Aqui.",
             "objectFit": "contain",
             "aspectRatio": 1.5218
           }
@@ -103643,17 +103644,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Belive?",
         "paragraphs": [
-          "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 81,3% das avaliadas. Do outro, em 12 meses a reputação é Boa, só 67,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
+          "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 85,7% das avaliadas. Do outro, em 12 meses a reputação é Boa, 66,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
           "Para quem já decidiu pelos produtos, o caminho é comprar no site oficial, conferir o frete pelo CEP e guardar nota e número do pedido. O [cupom Belive](/cupons/belive) MAUAD dá 10% OFF em todo o site, e o passo a passo está em [como usar o cupom MAUAD na Belive](/reviews/cupom-belive-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,2, com reputação Ótima. Na aba de 12 meses, 7,6, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
+          "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,5, com reputação Ótima. Na aba de 12 meses, 7,5, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
           "A Belive tem selo RA1000 ou Empresa Verificada? Não. O perfil Belive Be Free mostra reputação Ótima no semestre e Boa nas outras janelas, sem os dois selos.",
-          "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 6 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 81,3% aparecem como resolvidas no semestre e 77,4% em 12 meses.",
-          "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 30,12%. Entre os problemas nomeados, o atraso na entrega aparece com 4,22%.",
+          "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 8 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 85,7% aparecem como resolvidas no semestre e 76,7% em 12 meses.",
+          "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 29,88%. Entre os problemas nomeados, o atraso na entrega aparece com 4,88%.",
           "Existe cupom para a Belive? Sim, o [cupom Belive](/cupons/belive) MAUAD dá 10% OFF no site oficial, para cliente novo e antigo, e soma com o desconto do Pix. Não vale no Mercado Livre."
         ]
       }
@@ -103678,7 +103679,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O código MAUAD dá 10% OFF em todo o site da Belive. Veja como aplicar, quanto sai com o Pix e o frete grátis por região.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/cupom-belive-como-usar-capa-v2.webp",
@@ -103706,6 +103707,9 @@ const reviewsChunk0: unknown[] = [
     "affiliate": "belive",
     "editorialNote": "Cupom testado no carrinho oficial. Podemos receber comissão pelo MAUAD.",
     "relatedArticles": [
+      {
+        "slug": "cupom-belive-primeira-compra"
+      },
       {
         "slug": "belive-e-confiavel"
       },
@@ -103768,7 +103772,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto sai com o cupom: a conta do nosso teste",
         "paragraphs": [
-          "Refizemos o teste em 11/11/2026: num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
+          "Num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
         ],
         "comparisonTable": {
           "caption": "Teste de checkout do cupom MAUAD no site da Belive",
@@ -103819,7 +103823,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O Pix dá mais 5% sobre o total já com cupom",
         "paragraphs": [
           "O desconto de 5% do Pix entra depois dos 10% do MAUAD, sobre o valor que sobrou. Os dois são sucessivos: 0,90 vezes 0,95 dá 0,855, ou seja, 14,5% de desconto sobre o valor dos produtos, e não 15%, como daria a soma simples. No carrinho do teste, R$ 576,82 viraram R$ 493,18.",
-          "Num teste mais recente, o [Kit 3 Panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/) custava R$ 175,90. Com o MAUAD, caiu R$ 17,59, para R$ 158,31, e o total no Pix, com os 5%, ficou em R$ 150,39."
+          "Em 02/12/2026, o [Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) estava em oferta por R$ 165,50 (de R$ 194,70). Com o MAUAD, caiu R$ 16,55, para R$ 148,95, e o total no Pix, com os 5%, ficou em R$ 141,50."
         ]
       },
       {
@@ -103849,7 +103853,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 22/11, com CEP de São Paulo, o Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31 com o cupom, abaixo dos R$ 170, e o frete econômico seguiu grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
+          "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 02/12/2026, com CEP de São Paulo, três panetones avulsos de R$ 179,70 caíram para R$ 161,73 com o cupom, abaixo dos R$ 170, e seguiram com frete grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
         ]
       },
       {
@@ -103898,7 +103902,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Promoções, primeira compra e Mercado Livre",
         "bullets": [
           "**Promoções:** o cupom soma com as promoções do site. No teste, entrou em quatro combos e kits que já estavam em oferta. O valor que vale é o do resumo do pedido.",
-          "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou.",
+          "**Um código por pedido:** o carrinho aceita apenas um cupom por compra.",
+          "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou; veja os detalhes em [cupom Belive primeira compra](/reviews/cupom-belive-primeira-compra).",
           "**Mercado Livre:** a Belive também vende no Mercado Livre, onde é a loja oficial. O cupom não vale lá: o preço é o do [anúncio da Belive no Mercado Livre](https://meli.la/2xDjP2k)."
         ]
       },
@@ -103931,8 +103936,8 @@ const reviewsChunk0: unknown[] = [
     "id": 452,
     "slug": "black-friday-belive",
     "bodyDatesReason": "campanha",
-    "title": "Black Friday Belive 2026: o que comprar na Black November, avulso ou kit, e quanto fica com o cupom MAUAD",
-    "seoTitle": "Black Friday Belive 2026: o que comprar e cupom MAUAD",
+    "title": "Black Friday Belive 2026: como foi a Black November e quanto fica com o cupom MAUAD",
+    "seoTitle": "Black Friday Belive 2026: como foi e cupom MAUAD",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -103943,11 +103948,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black November da Belive anuncia até 30% OFF no site. Veja o que levar em doces, salgadinhos, pães e panetone, avulso ou kit, e a conta com o cupom MAUAD e o Pix.",
-    "metaDescription": "O cupom MAUAD dá 10% OFF na Belive e soma com o Pix. Black Friday 2026: o que comprar em doces, salgadinhos, pães e panetone, avulso ou em kit.",
+    "description": "A Black November da Belive saiu da vitrine, mas kits, pães e panetones seguem em oferta. Veja o balanço dos preços e quanto fica com o cupom MAUAD e o Pix.",
+    "metaDescription": "O cupom MAUAD dá 10% OFF na Belive e soma com o Pix. Veja como foi a Black Friday 2026 em doces, salgadinhos, pães e panetone e quanto sai hoje.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/black-friday-belive-capa-v2.webp",
@@ -103958,13 +103963,13 @@ const reviewsChunk0: unknown[] = [
       "O cupom MAUAD dá 10% em todo o site, em qualquer forma de pagamento",
       "Soma com o Pix de 5%: os dois, um depois do outro, tiram 14,5% do valor dos produtos",
       "Kits e combos de doces, snacks e pães saem cerca de 7% mais baratos que as unidades somadas",
-      "O frete grátis conta o valor antes do cupom: o Kit 3 Panetones seguiu com frete zero depois do MAUAD",
+      "O frete grátis conta o valor antes do cupom: três panetones avulsos seguiram com frete zero depois do MAUAD",
       "Cartão em até 2x sem juros, boleto e Pix"
     ],
     "cons": [
-      "O \"até 30%\" da campanha é o teto: o desconto muda de produto para produto",
-      "A loja não publicou data de fim nem regra da Black November",
-      "No kit de 3 panetones, a economia sobre três avulsos é pequena",
+      "O \"até 30%\" da Black November era o teto: o desconto variou de produto para produto",
+      "A loja não publicou regulamento nem data de encerramento durante a campanha",
+      "Com o kit de 3 panetones a R$ 165,50, o pedido sozinho fica abaixo do piso de R$ 170 do frete grátis",
       "Frete grátis só a partir de R$ 250 no Sul e R$ 300 nos demais estados"
     ],
     "cta": {
@@ -103991,24 +103996,24 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black November da Belive anuncia até 30% OFF em todo o site e desconto extra no Pix. Com o [cupom Belive](/cupons/belive) MAUAD (10% OFF) e o Pix, o preço já em oferta caiu mais 14,5% no nosso teste. Na tabela, os kits de 10 pães de mel ou brownies saem cerca de 7% mais baratos que dez unidades."
+          "A Black November da Belive saiu da vitrine principal, mas os kits de 10 doces, os pães e os panetones seguiram com desconto na releitura pós-campanha. Com o [cupom Belive](/cupons/belive) MAUAD (10% OFF) e o Pix (5%), o valor em oferta cai mais 14,5% em sequência no site oficial."
         ]
       },
       {
-        "heading": "O que está no ar na Black November da Belive",
+        "heading": "Como foi a Black November e o que mudou depois",
         "paragraphs": [
-          "A faixa do site da Belive anuncia a Black November: até 30% OFF em todo o site e desconto extra no Pix. A loja não publicou data de fim nem regra da campanha; a Black Friday do calendário é em 27 de novembro. O \"até 30%\" é o teto, e o desconto muda por produto.",
-          "Os preços deste artigo são os de página dos produtos, na consulta de 22/11. A campanha pode baixar o valor na sacola, e o total final, com cupom e Pix, aparece nela antes do pagamento."
+          "Em novembro, a faixa do site da Belive anunciou a Black November com até 30% OFF e desconto extra no Pix, sem regulamento nem data de fim publicados; a Black Friday do calendário caiu em 27 de novembro. Na releitura de 02/12, a Black November já havia saído do ar.",
+          "Os doces e salgadinhos mantiveram em 02/12 os mesmos preços de 22/11 (cerca de 7% de desconto nos kits de 10). Já os pães entraram em oferta de 10% a 25%, e os kits de 3 panetones baixaram de R$ 175,90 para R$ 165,50."
         ],
         "image": {
           "src": "/images/reviews/belive/belive-black-november-pagina-2026-10-19.webp",
           "alt": "Página Black November do site da Belive, com o logo e a faixa Receba ofertas exclusivas na Black November da Belive",
-          "caption": "A página Black November da Belive em outubro: o convite para receber as ofertas, antes de a campanha entrar no ar.",
+          "caption": "A página Black November da Belive antes de a campanha entrar no ar.",
           "objectFit": "contain",
           "aspectRatio": 3.3333
         },
         "postParagraphs": [
-          "Em outubro, a página Black November era só um cadastro para receber as ofertas, sem preços nem datas."
+          "Em outubro, antes da campanha, a página da Black November era apenas um cadastro de e-mail para receber as ofertas."
         ]
       },
       {
@@ -104103,7 +104108,7 @@ const reviewsChunk0: unknown[] = [
           "**Combos:** vêm com os quatro sabores em quantidades fixas. Se você quer só um sabor, monte a sacola com o avulso e confira o total."
         ],
         "postParagraphs": [
-          "A comparação pelo rótulo está em [Snack proteico ou snack de arroz da Belive: qual compensa por grama de proteína](/reviews/snack-proteico-ou-snack-de-arroz-belive)."
+          "A comparação pelo rótulo está em [Snack proteico ou snack de arroz da Belive: qual compensa?](/reviews/snack-proteico-ou-snack-de-arroz-belive)."
         ]
       },
       {
@@ -104111,8 +104116,8 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "[Bolinho sem açúcar, 40 g](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/): R$ 5,39 a unidade e R$ 50,13 o [kit de 10](https://belivebefree.com.br/produto/kit-10-bolinhos-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/). Com MAUAD e Pix, o kit sai por R$ 42,86, ou R$ 4,29 por bolinho.",
           "[Kit Lanche Escolar com 25 bolinhos](https://belivebefree.com.br/produto/kit-lanche-escolar-bolinho-sem-gluten-belive/): R$ 124,90 e R$ 106,79 com MAUAD e Pix, R$ 4,27 por bolinho. O preço por unidade é quase o do kit de 10: escolha pela quantidade que a lancheira consome antes do vencimento.",
-          "[Pão sem glúten Tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) ou [Multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/): R$ 22,90 o pacote, ou R$ 19,58 com MAUAD e Pix. O [combo de 4 pacotes tradicionais](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/) custa R$ 83,90, contra R$ 91,60 de quatro avulsos.",
-          "[Panetone de frutas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/) ou [de chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/), 420 g: R$ 59,90 cada, ou R$ 51,21 com MAUAD e Pix. O [kit de 3 panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/), o [de 3 chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/) e o [kit de 1 panetone e 2 chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) custam R$ 175,90, R$ 3,80 a menos que três avulsos. O kit também passa do mínimo de R$ 170 do frete grátis em SP, MG, RJ, DF e GO."
+          "[Pão sem glúten Tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) ou [Multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/): R$ 20,61 o pacote em oferta (de R$ 22,90), ou R$ 17,62 com MAUAD e Pix. O [combo de 4 pacotes tradicionais](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/) tem tabela cheia de R$ 83,90.",
+          "[Panetone de frutas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/) ou [de chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/), 420 g: R$ 59,90 cada (de R$ 64,90), ou R$ 51,21 com MAUAD e Pix. Os kits de 2 saem a R$ 114,22, e o [kit de 3 panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/), o [de 3 chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/) e o [kit de 1 panetone e 2 chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) baixaram para R$ 165,50, R$ 14,20 a menos que três avulsos. Sozinho, porém, o kit de 3 fica abaixo do mínimo de R$ 170 do frete grátis em SP, MG, RJ, DF e GO."
         ],
         "images": [
           {
@@ -104123,7 +104128,7 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "Os guias de cada produto: [Bolinho kids da Belive para a lancheira](/reviews/bolinho-kids-belive-lancheira), [Bolinho sem açúcar: Belive ou Suavipan, pelo rótulo de cada um](/reviews/bolinho-sem-acucar-belive-ou-suavipan) e [Panetone Belive é bom? Chocotone, zero açúcar e sem glúten pelo rótulo](/reviews/panetone-belive-e-bom)."
+          "Os guias de cada produto: [Bolinho kids da Belive para a lancheira](/reviews/bolinho-kids-belive-lancheira), [Bolinho Belive ou Suavipan: sem açúcar ou zero adição de açúcar?](/reviews/bolinho-sem-acucar-belive-ou-suavipan) e [Panetone Belive é bom? Chocotone, zero açúcar adicionado e sem glúten](/reviews/panetone-belive-e-bom)."
         ]
       },
       {
@@ -104146,10 +104151,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preços de referência",
         "paragraphs": [
-          "A tabela registra os preços de página na consulta de 22/11, com o preço riscado entre parênteses quando havia. A coluna Pix aplica 5%; a coluna MAUAD aplica 10%; a última aplica primeiro o cupom e depois o Pix, como no teste de checkout."
+          "A tabela registra os preços de página na releitura de 02/12, com o preço riscado entre parênteses quando havia. A coluna Pix aplica 5%; a coluna MAUAD aplica 10%; a última aplica primeiro o cupom e depois o Pix, como no teste de checkout."
         ],
         "comparisonTable": {
-          "caption": "Preços de página dos produtos da Belive na consulta de 22/11, com Pix, MAUAD e os dois sucessivos.",
+          "caption": "Preços de página dos produtos da Belive na consulta de 02/12, com Pix, MAUAD e os dois sucessivos.",
           "headers": [
             "Produto",
             "Preço de página",
@@ -104174,17 +104179,17 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "[Pão sem glúten tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) (pão de forma)",
-              "R$ 22,90",
-              "R$ 21,76",
-              "R$ 20,61",
-              "R$ 19,58"
+              "R$ 20,61 (de R$ 22,90)",
+              "R$ 19,58",
+              "R$ 18,55",
+              "R$ 17,62"
             ],
             [
               "[Pãozinho de batata sem glúten](https://belivebefree.com.br/produto/pao-de-batata-sem-gluten-sem-leite-sem-lactose-paozinho-belive/), pacote",
-              "R$ 20,90",
-              "R$ 19,86",
-              "R$ 18,81",
-              "R$ 17,87"
+              "R$ 18,81 (de R$ 20,90)",
+              "R$ 17,87",
+              "R$ 16,93",
+              "R$ 16,08"
             ],
             [
               "[Bolinho de chocolate fit sem açúcar](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/), 1 un.",
@@ -104231,35 +104236,35 @@ const reviewsChunk0: unknown[] = [
         "heading": "Quanto fica com o MAUAD e com o Pix",
         "paragraphs": [
           "O cupom MAUAD dá 10% em todo o site, em qualquer forma de pagamento, para cliente novo e antigo. Ele soma com as ofertas do site e com o Pix de 5%, e não vale no Mercado Livre, onde a Belive também vende.",
-          "Os dois descontos são sucessivos: 10% sobre o preço e depois 5% sobre o que sobrou, 0,90 vezes 0,95, que dá 14,5% sobre o valor dos produtos. No carrinho de 22/11, o [Kit 3 Panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/) ficou assim:"
+          "Os dois descontos são sucessivos: 10% sobre o preço e depois 5% sobre o que sobrou, 0,90 vezes 0,95, que dá 14,5% sobre o valor dos produtos. Na releitura pós-campanha, o [Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) ficou assim:"
         ],
         "comparisonTable": {
-          "caption": "Teste de checkout do cupom MAUAD no site da Belive, com o Kit 3 Panetones.",
+          "caption": "Teste de carrinho do cupom MAUAD no site da Belive, com o Kit 1 Panetone de Frutas + 2 Chocotones.",
           "headers": [
             "Etapa",
             "Valor"
           ],
           "rows": [
             [
-              "Kit 3 Panetones, preço do site",
-              "R$ 175,90"
+              "Kit 1 Panetone + 2 Chocotones, em oferta (de R$ 194,70)",
+              "R$ 165,50"
             ],
             [
               "Desconto do MAUAD, 10%",
-              "-R$ 17,59"
+              "-R$ 16,55"
             ],
             [
               "Total com o MAUAD",
-              "R$ 158,31"
+              "R$ 148,95"
             ],
             [
               "Total no Pix, com os 5% sobre o valor restante",
-              "R$ 150,39"
+              "R$ 141,50"
             ]
           ]
         },
         "postParagraphs": [
-          "O cupom entrou sobre o preço do kit, e o \"Total no PIX (5% de desconto)\" do carrinho mostrou o valor da última linha. As regras atuais do cupom ficam na [página do cupom da Belive](/cupons/belive), e o passo a passo no carrinho está em [Cupom Belive: como usar o MAUAD](/reviews/cupom-belive-como-usar)."
+          "O cupom entrou sobre o preço em oferta do kit, e o \"Total no PIX (5% de desconto)\" do carrinho mostrou o valor da última linha. As regras atuais do cupom ficam na [página do cupom da Belive](/cupons/belive), e o passo a passo no carrinho está em [Cupom Belive: como usar o MAUAD](/reviews/cupom-belive-como-usar)."
         ]
       },
       {
@@ -104273,16 +104278,16 @@ const reviewsChunk0: unknown[] = [
           "Demais estados: a partir de R$ 300."
         ],
         "postParagraphs": [
-          "O mínimo conta o valor da sacola antes do cupom. No teste de 22/11, com um CEP de São Paulo, o Kit 3 Panetones de R$ 175,90 tinha frete grátis; com o MAUAD, o total caiu para R$ 158,31, e o frete econômico seguiu grátis.",
+          "O mínimo conta o valor da sacola antes do cupom. No teste pós-campanha com CEP de São Paulo, três panetones avulsos somaram R$ 179,70 e tinham frete grátis; com o MAUAD, o total caiu para R$ 161,73, e o frete seguiu grátis. Já o kit de 3 panetones sozinho, a R$ 165,50, ficou abaixo do piso de R$ 170 e cobrou R$ 17,41 de frete no mesmo CEP; ao somar um bolinho de R$ 5,39 (subtotal bruto de R$ 170,89, caindo para R$ 153,80 com o MAUAD), o frete voltou a ficar grátis.",
           "A faixa do topo do site fala em frete grátis a partir de R$ 170: esse valor vale para SP, MG, RJ, DF e GO. Confira o frete do seu CEP no carrinho, e só complete a sacola para chegar ao mínimo com produto que já estava na sua lista.",
           "A loja aceita cartão em até 2x sem juros, boleto e Pix."
         ]
       },
       {
-        "heading": "Na Black November: o que conferir",
+        "heading": "Depois da Black November: o que conferir",
         "bullets": [
-          "Coloque o produto na sacola para ver o preço final: o da campanha pode ser menor que o da página.",
-          "Compare a unidade avulsa com o kit ou combo, pelo preço por unidade.",
+          "Coloque o produto na sacola para ver o preço vigente e compare com o valor cheio.",
+          "Compare a unidade avulsa com o kit ou combo, pelo preço por unidade e pelo impacto no frete.",
           "Digite o MAUAD e confira a linha de descontos.",
           "Confira o frete pelo CEP antes de pagar.",
           "Escolha o Pix por último, para ver o total final."
@@ -104295,15 +104300,15 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Quando começa e quanto dura a Black Friday da Belive? A Black November já está no ar, com até 30% OFF em todo o site e desconto extra no Pix, segundo a faixa da loja. A loja não publicou data de fim; a Black Friday do calendário é a última sexta-feira de novembro.",
-          "O cupom MAUAD vale na Black Friday? Vale. O cupom Belive MAUAD dá 10% em todas as formas de pagamento e soma com as ofertas do site e com o Pix. Ele tira 10% do total, já com os preços da campanha.",
-          "O MAUAD soma com o Pix? Sim. No teste de checkout, o Pix de 5% entrou depois do cupom: no total, 14,5% sobre o valor dos produtos.",
+          "A Black November da Belive já acabou? Sim. A faixa da Black November, que anunciava até 30% OFF em novembro sem data de fim publicada, já saiu do site, mas kits, pães e panetones continuam com descontos próprios na vitrine.",
+          "O cupom MAUAD valeu na Black Friday e segue funcionando? Sim. O cupom Belive MAUAD tirou 10% sobre os preços da campanha e continua ativo em todo o site oficial, somando com as ofertas vigentes e com o Pix.",
+          "O MAUAD soma com o Pix? Sim. No teste de carrinho, o Pix de 5% entrou depois do cupom: no total, 14,5% sobre o valor dos produtos.",
           "O MAUAD vale no Mercado Livre? Não. Lá a Belive também vende, mas o cupom não vale.",
-          "Quanto é o desconto da Black November da Belive? Até 30% em todo o site, mais desconto extra no Pix, segundo a faixa da loja. O percentual muda por produto, então confira o preço final na sacola.",
-          "Kit da Belive compensa na Black Friday? Pelos preços de página, sim, mas pouco: o kit ou combo de doces, snacks e pães sai cerca de 7% mais barato que as unidades somadas, e o kit de 3 panetones, R$ 3,80 mais barato que três avulsos.",
-          "Tem panetone à venda? Tem. Os panetones de frutas e de chocolate custam R$ 59,90 cada, e o kit de 3, R$ 175,90.",
+          "Quanto foi o desconto da Black November da Belive? A faixa da loja anunciou até 30% em todo o site, mais os 5% do Pix, variando conforme o produto.",
+          "Kit da Belive compensa fora da Black Friday? Nos doces e snacks, o kit ou combo sai cerca de 7% mais barato que as unidades somadas. Nos panetones, o kit de 3 por R$ 165,50 economiza R$ 14,20 sobre três avulsos, mas pede atenção ao mínimo do frete grátis.",
+          "Tem panetone à venda? Tem. Os panetones de frutas e de chocolate saem por R$ 59,90 cada, os kits de 2 por R$ 114,22 e os kits de 3 por R$ 165,50.",
           "Os produtos da Belive servem para quem tem alergia? Depende da alergia e do produto. A loja declara os produtos sem glúten, sem leite e sem lactose, mas o bloco de alérgicos de cada rótulo lista soja, ovo e, nos panetones, amêndoas. Leia a frase \"ALÉRGICOS\" do sabor que vai comprar.",
-          "O cupom tira o frete grátis? No nosso teste, não: o mínimo contou o valor antes do cupom. O Kit 3 Panetones, de R$ 175,90, seguiu com frete grátis na capital paulista depois de cair para R$ 158,31 com o MAUAD."
+          "O cupom tira o frete grátis? No nosso teste, não: o mínimo contou o valor antes do cupom. Três panetones avulsos de R$ 179,70 seguiram com frete grátis na capital paulista depois de caírem para R$ 161,73 com o MAUAD."
         ]
       }
     ]
@@ -105395,7 +105400,7 @@ const reviewsChunk0: unknown[] = [
     "id": 456,
     "slug": "nanlac-supreme-pro-ou-comfor",
     "title": "Nanlac Supreme Pro ou Nanlac Comfor HMO: diferenças de rótulo e preço (1 a 3 anos)",
-    "seoTitle": "Nanlac Supreme Pro ou Comfor HMO: diferenças (1 a 3 anos)",
+    "seoTitle": "Nanlac Supreme Pro ou Comfor: diferenças (1 a 3 anos)",
     "type": "Comparativo de Fórmula Infantil",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -106169,7 +106174,7 @@ const reviewsChunk0: unknown[] = [
     "id": 458,
     "slug": "nanlac-supreme-ou-ninho-fases",
     "title": "Nanlac Supreme Pro ou Ninho Fases 1+: o que o rótulo de cada fórmula de 1 a 3 anos mostra e quanto custa",
-    "seoTitle": "Nanlac Supreme Pro ou Ninho Fases 1+: comparação pelo rótulo",
+    "seoTitle": "Nanlac Supreme Pro ou Ninho Fases 1+: o que diz o rótulo",
     "type": "Comparativo de Fórmula Infantil",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -106529,8 +106534,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 459,
     "slug": "nutren-a-z-ou-centrum",
-    "title": "Nutren A-Z ou Centrum A a Zinco: o que muda no rótulo de cada multivitamínico e quanto custa por dia",
-    "seoTitle": "Nutren A-Z ou Centrum: comparação pelo rótulo",
+    "title": "Nutren A-Z ou Centrum A a Zinco: qual a diferença e quanto custa por dia?",
+    "seoTitle": "Nutren A-Z ou Centrum: qual a diferença e quanto custa?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -106892,8 +106897,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 460,
     "slug": "nutren-senior-ou-nutridrink",
-    "title": "Nutren Senior ou Nutridrink Protein Senior: o que muda entre os dois rótulos",
-    "seoTitle": "Nutren Senior ou Nutridrink: comparação de rótulo e preço",
+    "title": "Nutren Senior ou Nutridrink Protein Senior: qual a diferença?",
+    "seoTitle": "Nutren Senior ou Nutridrink: qual a diferença?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -107086,7 +107091,7 @@ const reviewsChunk0: unknown[] = [
           "Quem quer menos açúcares totais: o Nutren Senior Baunilha traz 5,7 g na porção, contra 11 g no Nutridrink."
         ],
         "postParagraphs": [
-          "Em qualquer caso, fale com o médico ou o nutricionista antes de trocar um produto pelo outro ou de definir a quantidade por dia. O Zero Lactose está em [Nutren Senior Zero Lactose: o que saber antes de comprar](/reviews/nutren-senior-zero-lactose-ficha-tecnica)."
+          "Em qualquer caso, fale com o médico ou o nutricionista antes de trocar um produto pelo outro ou de definir a quantidade por dia. O Zero Lactose está em [Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata](/reviews/nutren-senior-zero-lactose-ficha-tecnica)."
         ]
       },
       {
@@ -107149,8 +107154,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 461,
     "slug": "isosource-1-5-ou-trophic-1-5",
-    "title": "Isosource 1.5 ou Trophic 1.5: o que muda entre os dois rótulos e o preço por 1.000 kcal",
-    "seoTitle": "Isosource 1.5 ou Trophic 1.5: rótulo e preço",
+    "title": "Isosource 1.5 ou Trophic 1.5: qual a diferença entre as duas fórmulas?",
+    "seoTitle": "Isosource 1.5 ou Trophic 1.5: qual a diferença?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -107775,7 +107780,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 464,
     "slug": "caramelo-salgado-dolce-gusto",
-    "title": "Caramelo Salgado Dolce Gusto: ingredientes, calorias e o que a loja informa sobre cafeína",
+    "title": "Caramelo Salgado Dolce Gusto: ingredientes, calorias e se tem cafeína",
     "seoTitle": "Caramelo Salgado Dolce Gusto: ingredientes e calorias",
     "type": "Ficha de cápsula",
     "category": "guias-praticos-utilidade",
@@ -108721,8 +108726,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 467,
     "slug": "brownie-sem-acucar-belive",
-    "title": "Brownie sem açúcar da Belive: sabores, o que diz o rótulo e preço por unidade",
-    "seoTitle": "Brownie sem açúcar Belive: rótulo e preço por unidade",
+    "title": "Brownie sem açúcar da Belive: comum ou proteico, e quanto custa cada sabor?",
+    "seoTitle": "Brownie sem açúcar Belive: comum ou proteico?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -109110,8 +109115,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 468,
     "slug": "bolinho-sem-acucar-belive-ou-suavipan",
-    "title": "Bolinho sem açúcar: Belive ou Suavipan, pelo rótulo de cada um",
-    "seoTitle": "Bolinho sem açúcar ou zero açúcar: Belive ou Suavipan",
+    "title": "Bolinho Belive ou Suavipan: sem açúcar ou zero adição de açúcar?",
+    "seoTitle": "Bolinho zero açúcar ou zero adição? Belive ou Suavipan",
     "type": "Comparativo de Produto",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -109126,7 +109131,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom Belive MAUAD dá 10% OFF em todo o site. Bolinho sem açúcar, Belive ou Suavipan: rótulo de cada um, adoçantes, glúten, leite e preço por unidade.",
     "publishedAt": "17 de outubro de 2026",
     "publishedAtISO": "2026-10-17",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/bolinho-sem-acucar-belive-ou-suavipan-capa-v2.webp",
@@ -109147,7 +109152,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Belive:** [Bolinho de Chocolate Sem Açúcar Sem Glúten Sem Leite](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/), no site oficial da marca, em unidade e em [kit de 10](https://belivebefree.com.br/produto/kit-10-bolinhos-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/).",
-          "**Suavipan:** Bolinho Zero Chocolate com Recheio de Chocolate, em kit de 12 no site oficial da marca e em unidade nas farmácias."
+          "**Suavipan:** Bolinho Zero Chocolate com Recheio de Chocolate, em kit de 12 na loja oficial da marca no Mercado Livre e em unidade nas farmácias."
         ],
         "postParagraphs": [
           "Os dois aparecem juntos na busca por \"bolinho sem açúcar\" e por \"bolinho zero açúcar\". A Belive tem outros sabores na mesma linha, como baunilha, coco, laranja e banana, todos com 40 g."
@@ -109165,15 +109170,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os dois lado a lado",
         "paragraphs": [
-          "Dados das páginas oficiais e, no caso da Suavipan, da página do produto na Drogasil."
+          "Dados da página oficial da Belive, da loja oficial da Suavipan no Mercado Livre e, na unidade avulsa, da Drogasil."
         ],
-        "image": {
-          "src": "/images/reviews/suavipan/suavipan-kit-12-bolinhos-zero-chocolate-pagina-2026-10-19.webp",
-          "alt": "Página do Kit 12 Bolinhos Zero Adição de Açúcar sabor Chocolate no site da Suavipan, com as fotos da embalagem, o preço de R$ 62,90 e o botão Comprar",
-          "caption": "A página do kit de 12 bolinhos Zero de chocolate no site da Suavipan, por R$ 62,90.",
-          "objectFit": "contain",
-          "aspectRatio": 2.459
-        },
         "comparisonTable": {
           "headers": [
             "",
@@ -109189,7 +109187,7 @@ const reviewsChunk0: unknown[] = [
             [
               "Tabela nutricional",
               "Publicada: 0 g de açúcares totais e adicionados",
-              "Publicada no site da marca, sem a linha de açúcares"
+              "Publicada pela marca, sem a linha de açúcares"
             ],
             [
               "Calorias e carboidratos por bolinho de 40 g",
@@ -109224,7 +109222,7 @@ const reviewsChunk0: unknown[] = [
             [
               "Preço no kit, por unidade",
               "R$ 5,01 (kit de 10)",
-              "R$ 5,24 (kit de 12)"
+              "R$ 6,08 (kit de 12)"
             ]
           ]
         },
@@ -109349,7 +109347,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preço por unidade",
         "paragraphs": [
-          "Os preços da Belive são os do site oficial na consulta de 22/11. Os da Suavipan, o kit no site da marca e a unidade na Drogasil, são de outubro de 2026 e não foram reconsultados: confira antes de comparar. Conta nossa, com o preço de cada kit dividido pelas unidades: entre os kits, a Belive tinha o menor preço por unidade, e a unidade da Suavipan na Drogasil custava menos que a da Belive."
+          "Os preços da Belive no site oficial e do kit da Suavipan na loja oficial do Mercado Livre foram lidos em 02/12. O da unidade avulsa na Drogasil é de outubro de 2026 e não foi reconsultado: confira antes de comparar. Conta nossa, com o preço de cada kit dividido pelas unidades: entre os kits, a Belive tem o menor preço por unidade, e a unidade da Suavipan na Drogasil custava menos que a da Belive."
         ],
         "comparisonTable": {
           "headers": [
@@ -109384,10 +109382,10 @@ const reviewsChunk0: unknown[] = [
               "R$ 4,29"
             ],
             [
-              "Suavipan, site oficial",
+              "Suavipan, loja oficial no Mercado Livre",
               "Kit de 12",
-              "R$ 62,90",
-              "R$ 5,24"
+              "R$ 72,90",
+              "R$ 6,08"
             ],
             [
               "Drogasil",
@@ -109397,8 +109395,14 @@ const reviewsChunk0: unknown[] = [
             ]
           ]
         },
+        "links": [
+          {
+            "label": "Ver kit de 12 na loja oficial da Suavipan no Mercado Livre →",
+            "href": "https://www.mercadolivre.com.br/kit-12-bolinhos-zero-adicao-de-acucar-chocolate-suavipan/up/MLBU732234812"
+          }
+        ],
         "postParagraphs": [
-          "Na Drogasil, a disponibilidade e o preço dependem do CEP. A Suavipan dava 5% no Pix no site oficial e frete grátis a partir de R$ 399 na consulta que fizemos. Os R$ 4,61 são os R$ 5,39 com o cupom e o Pix aplicados; compare o total com frete no carrinho.",
+          "Na Drogasil, a disponibilidade e o preço dependem do CEP. No Mercado Livre, o frete depende do CEP e da conta do comprador. Os R$ 4,61 são os R$ 5,39 com o cupom e o Pix aplicados; compare o total com frete no carrinho.",
           "Na Belive, o cupom Belive **MAUAD** dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com as ofertas e com os 5% do Pix, em sequência: 10% e depois 5% sobre o que sobrou, ou 14,5% sobre o valor dos produtos. As condições estão na [página do cupom da Belive](/cupons/belive). O frete é grátis acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados, e o mínimo conta antes do cupom. A Suavipan não tem cupom nosso."
         ]
       },
@@ -109474,8 +109478,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 469,
     "slug": "pao-de-mel-sem-acucar-belive",
-    "title": "Pão de mel sem açúcar da Belive: comum ou proteico, o que diz o rótulo",
-    "seoTitle": "Pão de mel sem açúcar Belive: comum ou proteico no rótulo",
+    "title": "Pão de mel sem açúcar da Belive: comum ou proteico, qual escolher?",
+    "seoTitle": "Pão de mel sem açúcar Belive: comum ou proteico?",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -109732,8 +109736,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 470,
     "slug": "black-skull-ou-growth",
-    "title": "Black Skull ou Growth: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Black Skull ou Growth: qual whey e qual creatina compensam",
+    "title": "Black Skull ou Growth: qual whey e qual creatina compensam?",
+    "seoTitle": "Black Skull ou Growth: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -110063,8 +110067,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 471,
     "slug": "max-titanium-ou-growth",
-    "title": "Max Titanium ou Growth: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Max Titanium ou Growth: qual whey e creatina compensam",
+    "title": "Max Titanium ou Growth: qual whey e qual creatina compensam?",
+    "seoTitle": "Max Titanium ou Growth: whey e creatina, qual compensa?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -110511,8 +110515,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 472,
     "slug": "probiotica-ou-growth",
-    "title": "Probiótica ou Growth: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Probiótica ou Growth: whey e creatina por dose",
+    "title": "Probiótica ou Growth: qual whey e qual creatina compensam?",
+    "seoTitle": "Probiótica ou Growth: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -110806,7 +110810,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-e-confiavel",
     "locale": "pt",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger é confiável? Empresa, reembolso, renovação e o que checar antes de contratar",
+    "title": "Hostinger é confiável? Empresa, 30 dias para pedir reembolso e renovação automática",
     "seoTitle": "Hostinger é confiável? Reembolso e renovação",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -110837,7 +110841,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom SONAR20 dá 20% OFF na Hostinger em compra nova de plano. A Hostinger é confiável? Quem cobra, o reembolso de 30 dias e o preço da renovação.",
     "publishedAt": "19 de outubro de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-e-confiavel-capa-pt-v2.webp",
@@ -110907,7 +110911,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Para pedir, abra um chamado pelo botão no canto inferior direito do site, com o número da fatura (que começa com HBR) e o motivo. O valor volta para o meio de pagamento usado, exceto nos que só devolvem em saldo da conta. Se você escolher o saldo da conta, a devolução vira crédito e não volta para o cartão. A política também avisa que recusa pedidos repetidos ou em massa."
+          "Para pedir, abra um chamado pelo botão no canto inferior direito do site, com o número da fatura (que começa com HBR) e o motivo. O valor volta para o meio de pagamento usado. Quem pagou por boleto recebe por transferência para uma conta corrente e precisa enviar os documentos do titular. Se você escolher o saldo da conta, a devolução vira crédito e não volta para o cartão. A política também avisa que recusa pedidos repetidos ou em massa."
         ],
         "images": [
           {
@@ -111066,7 +111070,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Is Hostinger legit? See who bills you, the 30-day refund and its exceptions, automatic renewal at a new price and what to check before you sign up.",
     "publishedAt": "October 19, 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -111133,7 +111137,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "To request a refund, open a ticket with the button in the bottom-right corner of the site, with the invoice number and the reason. The money goes back to the payment method you used, except for methods that only refund to account balance. If you choose account credit, the refund becomes credit and does not return to your card. The policy also says Hostinger refuses repeated or mass requests."
+          "To request a refund, open a ticket with the button in the bottom-right corner of the site, with the invoice number and the reason. The money goes back to the payment method you used. If you choose account credit, the refund becomes credit and does not return to your card. The policy also says Hostinger refuses repeated or mass requests."
         ],
         "images": [
           {
@@ -111292,7 +111296,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "¿Es confiable Hostinger? Mira quién cobra, el reembolso de 30 días y sus excepciones, la renovación automática con precio nuevo y qué revisar antes de contratar.",
     "publishedAt": "19 de octubre de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -111359,7 +111363,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Para pedirlo, abre un ticket con el botón de la esquina inferior derecha del sitio, con el número de factura y el motivo. El dinero vuelve al medio de pago que usaste, salvo en los que solo devuelven a saldo de la cuenta. Si eliges crédito en la cuenta, el reembolso se convierte en saldo y no vuelve a tu tarjeta. La política también dice que Hostinger rechaza las solicitudes repetidas o masivas."
+          "Para pedirlo, abre un ticket con el botón de la esquina inferior derecha del sitio, con el número de factura y el motivo. El dinero vuelve al medio de pago que usaste. Si eliges crédito en la cuenta, el reembolso se convierte en saldo y no vuelve a tu tarjeta. La política también dice que Hostinger rechaza las solicitudes repetidas o masivas."
         ],
         "images": [
           {
@@ -111518,7 +111522,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger est-il fiable ? Voyez qui facture, le remboursement sous 30 jours et ses exceptions, le renouvellement automatique à un nouveau prix et ce qu'il faut vérifier avant de souscrire.",
     "publishedAt": "19 octobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -111585,7 +111589,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pour demander un remboursement, ouvrez un ticket avec le bouton en bas à droite du site, en indiquant le numéro de facture et le motif. Le montant revient sur le moyen de paiement utilisé, sauf pour ceux qui ne remboursent qu'en crédit sur le compte. Si vous choisissez un avoir sur le compte, le remboursement devient un crédit et ne revient pas sur la carte. La politique précise aussi que Hostinger refuse les demandes répétées ou en masse."
+          "Pour demander un remboursement, ouvrez un ticket avec le bouton en bas à droite du site, en indiquant le numéro de facture et le motif. Le montant revient sur le moyen de paiement utilisé. Si vous choisissez un avoir sur le compte, le remboursement devient un crédit et ne revient pas sur la carte. La politique précise aussi que Hostinger refuse les demandes répétées ou en masse."
         ],
         "images": [
           {
@@ -111744,7 +111748,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Ist Hostinger seriös? Hier erfahren Sie, wer abrechnet, wie die 30-Tage-Erstattung samt Ausnahmen funktioniert, was die automatische Verlängerung zum neuen Preis bedeutet und was Sie vor dem Kauf prüfen sollten.",
     "publishedAt": "19. Oktober 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -111811,7 +111815,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Um eine Erstattung zu beantragen, öffnen Sie ein Ticket über den Button unten rechts auf der Website und geben die Rechnungsnummer und den Grund an. Der Betrag geht an das verwendete Zahlungsmittel zurück, außer bei Zahlungsmitteln, die nur auf das Kontoguthaben erstatten. Wenn Sie stattdessen Guthaben im Konto wählen, wird die Erstattung zu Guthaben und nicht auf die Karte zurückgebucht. Die Richtlinie besagt außerdem, dass Hostinger wiederholte oder massenhafte Anfragen ablehnt."
+          "Um eine Erstattung zu beantragen, öffnen Sie ein Ticket über den Button unten rechts auf der Website und geben die Rechnungsnummer und den Grund an. Der Betrag geht an das verwendete Zahlungsmittel zurück. Wenn Sie stattdessen Guthaben im Konto wählen, wird die Erstattung zu Guthaben und nicht auf die Karte zurückgebucht. Die Richtlinie besagt außerdem, dass Hostinger wiederholte oder massenhafte Anfragen ablehnt."
         ],
         "images": [
           {
@@ -111970,7 +111974,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger è affidabile? Scopri chi addebita, il rimborso di 30 giorni e le eccezioni, il rinnovo automatico a un prezzo nuovo e cosa controllare prima di acquistare.",
     "publishedAt": "19 ottobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -112037,7 +112041,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Per chiedere il rimborso, apri un ticket con il pulsante in basso a destra del sito, indicando il numero di fattura e il motivo. L'importo torna sul metodo di pagamento usato, tranne che nei metodi che rimborsano solo in credito sull'account. Se scegli il credito sull'account, il rimborso diventa credito e non torna sulla carta. La politica precisa anche che Hostinger rifiuta richieste ripetute o di massa."
+          "Per chiedere il rimborso, apri un ticket con il pulsante in basso a destra del sito, indicando il numero di fattura e il motivo. L'importo torna sul metodo di pagamento usato. Se scegli il credito sull'account, il rimborso diventa credito e non torna sulla carta. La politica precisa anche che Hostinger rifiuta richieste ripetute o di massa."
         ],
         "images": [
           {
@@ -112196,7 +112200,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "호스팅어는 믿을 만한가요? 결제 주체, 30일 환불과 예외, 새 가격으로 이어지는 자동 갱신, 가입 전에 확인할 점을 살펴보세요.",
     "publishedAt": "2026년 10월 19일",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -112263,7 +112267,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "환불을 요청하려면 사이트 오른쪽 아래의 버튼으로 문의를 열고 청구서 번호와 사유를 적으세요. 금액은 사용한 결제 수단으로 돌아갑니다(계정 잔액으로만 환불되는 수단은 제외). 계정 크레딧을 선택하면 환불은 크레딧이 되며 카드로 돌아가지 않습니다. 정책은 반복적이거나 대량의 요청을 거절한다고도 밝히고 있습니다."
+          "환불을 요청하려면 사이트 오른쪽 아래의 버튼으로 문의를 열고 청구서 번호와 사유를 적으세요. 금액은 사용한 결제 수단으로 돌아갑니다. 계정 크레딧을 선택하면 환불은 크레딧이 되며 카드로 돌아가지 않습니다. 정책은 반복적이거나 대량의 요청을 거절한다고도 밝히고 있습니다."
         ],
         "images": [
           {
@@ -112422,7 +112426,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostingerは信頼できる？ 請求元、30日間の返金と例外、新しい価格での自動更新、契約前に確認することを紹介します。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -112489,7 +112493,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "返金を申請するには、サイト右下のボタンからチケットを開き、請求書番号と理由を記入します。返金は利用した支払い方法に戻ります（アカウントの残高にしか戻せない支払い方法を除く）。アカウントのクレジットを選ぶと、返金はクレジットとなりカードには戻りません。ポリシーでは、繰り返しの申請や大量の申請は受け付けないともされています。"
+          "返金を申請するには、サイト右下のボタンからチケットを開き、請求書番号と理由を記入します。返金は利用した支払い方法に戻ります。アカウントのクレジットを選ぶと、返金はクレジットとなりカードには戻りません。ポリシーでは、繰り返しの申請や大量の申請は受け付けないともされています。"
         ],
         "images": [
           {
@@ -112648,7 +112652,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger 可靠嗎？看看誰來扣款、30 天退款與例外、以新價格自動續訂，以及下單前要確認什麼。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -112715,7 +112719,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "申請退款時，請使用網站右下角的按鈕開立工單，並附上帳單編號與原因。款項會退回你付款所用的方式（只能退到帳戶餘額的付款方式除外）。若選擇退回帳戶額度，退款會變成額度，不會退回信用卡。政策也說明會拒絕重複或大量的申請。"
+          "申請退款時，請使用網站右下角的按鈕開立工單，並附上帳單編號與原因。款項會退回你付款所用的方式。若選擇退回帳戶額度，退款會變成額度，不會退回信用卡。政策也說明會拒絕重複或大量的申請。"
         ],
         "images": [
           {
@@ -112874,7 +112878,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger 靠谱吗？看看谁来扣款、30 天退款及例外、按新价格自动续费，以及下单前要确认什么。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -112941,7 +112945,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "申请退款时，请使用网站右下角的按钮提交工单，并附上账单编号和原因。款项会退回你付款所用的方式（只能退到账户余额的支付方式除外）。若选择退回账户额度，退款会变成额度，不会退回银行卡。政策还说明会拒绝重复或大量的申请。"
+          "申请退款时，请使用网站右下角的按钮提交工单，并附上账单编号和原因。款项会退回你付款所用的方式。若选择退回账户额度，退款会变成额度，不会退回银行卡。政策还说明会拒绝重复或大量的申请。"
         ],
         "images": [
           {
@@ -116185,7 +116189,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "en",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Hostinger coupon SONAR20: 20% off, where to enter the code and what it covers",
-    "seoTitle": "How to Use Hostinger Coupon & Referral Code SONAR20 (20% Off)",
+    "seoTitle": "How to Use Hostinger Coupon SONAR20 (20% Off)",
     "type": "Coupon Guide",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -116493,7 +116497,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "fr",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Code promo Hostinger SONAR20 : 20 % de réduction, où le saisir et ce qu'il couvre",
-    "seoTitle": "Comment utiliser le code promo et parrainage Hostinger SONAR20",
+    "seoTitle": "Comment utiliser le code promo Hostinger SONAR20 (20 %)",
     "type": "Guide du code promo",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -116647,7 +116651,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "de",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Hostinger-Gutschein SONAR20: 20 % Rabatt, wo der Code hingehört und was er abdeckt",
-    "seoTitle": "Hostinger Gutschein & Empfehlungscode SONAR20 einlösen (20 %)",
+    "seoTitle": "Hostinger-Gutschein SONAR20 einlösen: so geht es",
     "type": "Gutschein-Ratgeber",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -120987,8 +120991,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 513,
     "slug": "cafeteira-escritorio-qual-escolher-custo-mes",
-    "title": "Cafeteira para escritório: qual escolher e quanto custa por mês para a equipe",
-    "seoTitle": "Cafeteira para escritório: qual e quanto custa por mês",
+    "title": "Cafeteira para escritório: qual escolher e quanto custa por mês para a equipe?",
+    "seoTitle": "Cafeteira para escritório: qual escolher e quanto custa?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -122968,8 +122972,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 518,
     "slug": "body-clea-store-second-skin-qual-escolher",
-    "title": "Body Cléa Store Second Skin: qual modelo escolher por uso, tamanho e preço",
-    "seoTitle": "Body Cléa Store Second Skin: 6 modelos e qual escolher",
+    "title": "Body Cléa Store Second Skin: qual modelo escolher para cada uso?",
+    "seoTitle": "Body Cléa Store Second Skin: qual modelo escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -123523,8 +123527,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 520,
     "slug": "clea-store-mercado-livre-ou-site",
-    "title": "Cléa Store no Mercado Livre ou no site: onde sai mais barato",
-    "seoTitle": "Cléa Store: Mercado Livre ou site, onde sai mais barato",
+    "title": "Cléa Store no Mercado Livre ou no site: onde sai mais barato?",
+    "seoTitle": "Cléa Store: Mercado Livre ou site, onde sai mais barato?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -123766,8 +123770,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 521,
     "slug": "dr-peanut-e-saudavel",
-    "title": "Dr. Peanut é saudável? O que a pasta, o alfajor, a Doctor Bar, a Doctor Wafer e o whey trazem no rótulo",
-    "seoTitle": "Dr. Peanut é saudável? O que o rótulo mostra, por produto",
+    "title": "Dr. Peanut é saudável? Açúcar, adoçantes, lactose e glúten da pasta, das barras e do whey",
+    "seoTitle": "Dr. Peanut é saudável? Açúcar, adoçantes, lactose e glúten",
     "type": "Guia de ingredientes",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -124157,7 +124161,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 522,
     "slug": "cueca-insider-comfort-ou-performance",
-    "title": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher",
+    "title": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher?",
     "seoTitle": "Cueca Insider: qual escolher? Comfort, Performance e mais",
     "type": "Guia de compra",
     "category": "guias-praticos-utilidade",
@@ -124452,8 +124456,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 523,
     "slug": "undershirt-insider-qual-escolher-funciona",
-    "title": "Undershirt Insider: Leve, Moderado ou Block, qual escolher para o seu nível de suor",
-    "seoTitle": "Undershirt Insider: Leve, Moderado ou Block",
+    "title": "Undershirt Insider: Leve, Moderado ou Block, qual escolher para o seu nível de suor?",
+    "seoTitle": "Undershirt Insider: Leve, Moderado ou Block?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -125327,8 +125331,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 525,
     "slug": "black-skull-ou-dux",
-    "title": "Black Skull ou Dux: qual whey e qual creatina compensam pelo rótulo, dose e preço",
-    "seoTitle": "Black Skull ou Dux: whey e creatina por dose",
+    "title": "Black Skull ou Dux: qual whey e qual creatina compensam?",
+    "seoTitle": "Black Skull ou Dux: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -125656,8 +125660,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 526,
     "slug": "max-titanium-ou-dux",
-    "title": "Max Titanium ou Dux: whey, creatina, multivitamínico e pré-treino comparados por dose, proteína e preço",
-    "seoTitle": "Max Titanium ou Dux: whey, creatina e pré-treino",
+    "title": "Max Titanium ou Dux: qual whey, qual creatina e qual pré-treino compensam?",
+    "seoTitle": "Max Titanium ou Dux: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -126147,8 +126151,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 527,
     "slug": "probiotica-ou-dux",
-    "title": "Probiótica ou Dux: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Probiótica ou Dux: whey e creatina por dose e preço",
+    "title": "Probiótica ou Dux: qual whey e qual creatina compensam?",
+    "seoTitle": "Probiótica ou Dux: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -127487,8 +127491,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 532,
     "slug": "mais-mu-ou-growth",
-    "title": "Mais Mu ou Growth: qual whey e qual creatina compensam pelo rótulo, dose e preço",
-    "seoTitle": "Mais Mu ou Growth: whey e creatina por 100 g, com preço",
+    "title": "Mais Mu ou Growth: qual whey e qual creatina compensam?",
+    "seoTitle": "Mais Mu ou Growth: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -127801,8 +127805,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 533,
     "slug": "mais-mu-ou-dux",
-    "title": "Mais Mu ou Dux: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Mais Mu ou Dux: whey e creatina por 100 g, com preço",
+    "title": "Mais Mu ou Dux: qual whey e qual creatina compensam?",
+    "seoTitle": "Mais Mu ou Dux: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -128179,8 +128183,8 @@ const reviewsChunk0: unknown[] = [
     "bodyDatesReason": "prazo-entrega",
     "locale": "pt",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle ou Olive Young: quem entrega no seu país, frete, imposto e devolução",
-    "seoTitle": "YesStyle ou Olive Young: entrega, frete e devolução",
+    "title": "YesStyle ou Olive Young: qual entrega no seu país e qual escolher?",
+    "seoTitle": "YesStyle ou Olive Young: qual entrega no seu país?",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -130847,7 +130851,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-gerenciado-ou-vps",
     "locale": "pt",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw na Hostinger: gerenciado ou VPS? Preço, o que cada um exige e para quem serve",
+    "title": "OpenClaw na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
     "seoTitle": "OpenClaw Hostinger: gerenciado ou VPS? Preço e escolha",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -137277,7 +137281,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-ou-hermes-agent",
     "locale": "pt",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw ou Hermes Agent: qual escolher e como rodar cada um na Hostinger",
+    "title": "OpenClaw ou Hermes Agent: qual escolher e onde rodar cada um na Hostinger?",
     "seoTitle": "OpenClaw ou Hermes Agent: qual escolher em 2026?",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -143838,7 +143842,7 @@ const reviewsChunk0: unknown[] = [
     "id": 593,
     "slug": "presente-de-natal-para-casa-moveis",
     "title": "Presente de Natal para a casa: sofá, poltrona, cinema em casa e área de piscina",
-    "seoTitle": "Presente de Natal para casa: guia de móveis 2026",
+    "seoTitle": "Presente de Natal para a casa: qual móvel dar?",
     "type": "Guia de Presente",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -144034,7 +144038,7 @@ const reviewsChunk0: unknown[] = [
           "Até 27/11, a [página de ofertas da DAMIE](https://www.damie.com.br/pages/cupons) dá a quem compra uma poltrona a massagem, a entrada USB (tipo A e tipo C) e o porta-copos como brinde da campanha, e o preço das poltronas já vem com R$ 1.000 de desconto. A massagem avulsa tem 20% OFF, e os outros opcionais estão com preço de campanha: mesa de apoio por R$ 490, carregador de celular por indução por R$ 590 e motor do apoio de cabeça por R$ 1.000. O encosto fixo mais alto, para quem tem mais de 1,85 m, custa R$ 450 no configurador. Confira no carrinho os brindes que entram no seu pedido.",
           "Para quem compra mais de uma, como o par para os pais, os consultores da DAMIE no WhatsApp dão desconto por quantidade nas reclináveis e na Poltrona Cinema: R$ 500 em 2 poltronas, R$ 1.000 em 3, R$ 1.500 em 4 e R$ 2.000 em 5. Esse desconto soma com o CECILIA12; confirme com o consultor como ele entra no pedido.",
           "Com o CECILIA12, a elétrica com giro e balanço, a partir de R$ 4.299, sai por R$ 3.783,12 no cartão. No Pix, pela nossa conta, aplicando um desconto sobre o outro, cai para R$ 3.404,81.",
-          "Nas primeiras semanas de uso, contamos como foi a nossa, elétrica com giro e balanço em corino importado caramelo, no artigo [Poltrona Damie é boa? Minha experiência com a nova versão 2.0](/reviews/poltrona-damie-e-boa). Ela foi usada todos os dias por todos em casa e pelas visitas, e a massagem foi o opcional favorito da Cecília. A [experiência com as reclináveis DAMIE](/reviews/poltronas-reclinaveis-damie-vale-o-investimento) tem a entrega, a montagem e o tecido. Para quem compra pensando nos pais, o subdomínio da DAMIE tem três guias: [poltrona reclinável para idosos](https://damie.emcasacomcecilia.com/guias/poltrona-reclinavel-para-idosos), [a melhor poltrona para o seu pai](https://damie.emcasacomcecilia.com/guias/melhor-poltrona-para-o-seu-pai-dia-dos-pais) e [poltrona do papai com massagem](https://damie.emcasacomcecilia.com/guias/poltrona-do-papai-com-massagem)."
+          "Nas primeiras semanas de uso, contamos como foi a nossa, elétrica com giro e balanço em corino importado caramelo, no artigo [Poltrona DAMIE é boa? Minha experiência com a nova versão 2.0](/reviews/poltrona-damie-e-boa). Ela foi usada todos os dias por todos em casa e pelas visitas, e a massagem foi o opcional favorito da Cecília. A [experiência com as reclináveis DAMIE](/reviews/poltronas-reclinaveis-damie-vale-o-investimento) tem a entrega, a montagem e o tecido. Para quem compra pensando nos pais, o subdomínio da DAMIE tem três guias: [poltrona reclinável para idosos](https://damie.emcasacomcecilia.com/guias/poltrona-reclinavel-para-idosos), [a melhor poltrona para o seu pai](https://damie.emcasacomcecilia.com/guias/melhor-poltrona-para-o-seu-pai-dia-dos-pais) e [poltrona do papai com massagem](https://damie.emcasacomcecilia.com/guias/poltrona-do-papai-com-massagem)."
         ],
         "image": {
           "src": "/images/reviews/poltrona-levita-cecilia-sala-4x5.webp",
@@ -144280,8 +144284,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 594,
     "slug": "autobronzeador-skelt-qual-escolher",
-    "title": "Autobronzeador Skelt: qual escolher entre mousse, água, gel, bifásico e Dark",
-    "seoTitle": "Autobronzeador Skelt: qual escolher (mousse, água ou Dark)",
+    "title": "Autobronzeador Skelt: mousse, água, gel, bifásico ou Dark, qual escolher?",
+    "seoTitle": "Autobronzeador Skelt: mousse, água ou Dark?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -145353,8 +145357,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 596,
     "slug": "skelt-ou-best-bronze",
-    "title": "Skelt ou Best Bronze: qual autobronzeador escolher (mousse, transparente e preço por ml)",
-    "seoTitle": "Skelt ou Best Bronze: qual autobronzeador escolher",
+    "title": "Skelt ou Best Bronze: qual autobronzeador escolher?",
+    "seoTitle": "Skelt ou Best Bronze: qual autobronzeador escolher?",
     "type": "Comparativo de Beleza",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -145688,7 +145692,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 597,
     "slug": "creatina-black-skull-qual-escolher",
-    "title": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual pote compensa",
+    "title": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?",
     "seoTitle": "Creatina Black Skull: Creator, Creatine ou Turbo?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -145976,8 +145980,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 598,
     "slug": "body-splash-skelt-qual-escolher",
-    "title": "Body splash Skelt: qual escolher por fragrância, com hidratantes e kits",
-    "seoTitle": "Body splash Skelt: qual escolher por fragrância",
+    "title": "Body splash Skelt: qual fragrância escolher?",
+    "seoTitle": "Body splash Skelt: qual fragrância escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -146440,8 +146444,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 599,
     "slug": "camiseta-clea-store-e-boa",
-    "title": "Camiseta Cléa Store é boa? Tecido, modelagem, tamanhos, kit e preço por peça",
-    "seoTitle": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
+    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?",
+    "seoTitle": "Camiseta Cléa Store é boa? Oversized, Comfort e kits",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -146748,8 +146752,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 600,
     "slug": "pre-treino-black-skull-bope-ou-bone-crusher",
-    "title": "Pré-treino Black Skull: BOPE ou Bone Crusher, pela tabela do rótulo e pelo preço por dose",
-    "seoTitle": "Pré-treino Black Skull: BOPE ou Bone Crusher",
+    "title": "Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?",
+    "seoTitle": "Pré-treino Black Skull: BOPE ou Bone Crusher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -147015,8 +147019,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 601,
     "slug": "whey-black-skull-qual-escolher",
-    "title": "Whey Black Skull: qual escolher entre 80% HD, 100% HD, 3W Core, Gourmet e Turbo",
-    "seoTitle": "Whey Black Skull: qual escolher (80% HD, 100% HD, 3W)",
+    "title": "Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?",
+    "seoTitle": "Whey Black Skull: 80% HD, 100% HD ou 3W?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -147445,8 +147449,8 @@ const reviewsChunk0: unknown[] = [
     "id": 602,
     "slug": "black-skull-ou-dark-lab",
     "locale": "pt",
-    "title": "Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço",
-    "seoTitle": "Black Skull ou Dark Lab: whey e creatina pelo rótulo",
+    "title": "Black Skull ou Dark Lab: qual whey e qual creatina compensam?",
+    "seoTitle": "Black Skull ou Dark Lab: qual whey e creatina compensam?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -147698,8 +147702,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 603,
     "slug": "snacks-dr-peanut-qual-escolher",
-    "title": "Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher (proteína, açúcar e preço por unidade)",
-    "seoTitle": "Dr. Peanut: Doctor Bar, alfajor ou wafer? Proteína",
+    "title": "Doctor Bar, alfajor ou Doctor Wafer: qual snack da Dr. Peanut escolher?",
+    "seoTitle": "Dr. Peanut: Doctor Bar, alfajor ou Doctor Wafer?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -148080,8 +148084,8 @@ const reviewsChunk0: unknown[] = [
     "id": 604,
     "slug": "dr-peanut-qual-tamanho-compensa",
     "locale": "pt",
-    "title": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa",
-    "seoTitle": "Dr. Peanut: qual tamanho compensa (250 g, 600 g, kit)",
+    "title": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?",
+    "seoTitle": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -148844,8 +148848,8 @@ const reviewsChunk0: unknown[] = [
     "id": 606,
     "slug": "creatina-com-sabor-qual-escolher",
     "locale": "pt",
-    "title": "Creatina com sabor: qual escolher, pelo rótulo e pelo preço por grama",
-    "seoTitle": "Creatina com sabor: qual escolher e o que o rótulo diz",
+    "title": "Creatina com sabor: o que muda em relação à sem sabor e qual escolher?",
+    "seoTitle": "Creatina com sabor: o que muda e qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -149100,8 +149104,8 @@ const reviewsChunk0: unknown[] = [
     "id": 607,
     "slug": "black-skull-ou-integralmedica",
     "locale": "pt",
-    "title": "Black Skull ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
-    "seoTitle": "Black Skull ou Integralmédica: whey e creatina pelo rótulo",
+    "title": "Black Skull ou Integralmédica: qual whey e qual creatina compensam?",
+    "seoTitle": "Black Skull ou Integralmédica: qual whey e creatina levar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -149345,8 +149349,8 @@ const reviewsChunk1: unknown[] = [
     "id": 608,
     "slug": "dr-peanut-ou-la-ganexa",
     "locale": "pt",
-    "title": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)",
-    "seoTitle": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher",
+    "title": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher?",
+    "seoTitle": "Dr. Peanut ou La Ganexa: qual pasta de amendoim levar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -150306,7 +150310,7 @@ const reviewsChunk1: unknown[] = [
     "id": 610,
     "slug": "pre-treino-exquenta-mais-mu-e-bom",
     "title": "Pré-treino Exquenta Mais Mu é bom? Sabores, sachê, versão sem cafeína e dose",
-    "seoTitle": "Exquenta Mais Mu: cafeína, taurina e preço por dose",
+    "seoTitle": "Pré-treino Exquenta Mais Mu é bom? Cafeína e sabores",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -150697,8 +150701,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 611,
     "slug": "whey-mais-mu-qual-escolher",
-    "title": "Whey Mais Mu: qual sabor e qual versão escolher (pote, refil, sachê e isolado)",
-    "seoTitle": "Whey Mais Mu: qual sabor e versão escolher [2026]",
+    "title": "Whey Mais Mu: pote, refil, sachê ou isolado, qual versão e qual sabor escolher?",
+    "seoTitle": "Whey Mais Mu: qual sabor e versão escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -151151,8 +151155,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 612,
     "slug": "barra-de-proteina-mais-mu-qual-escolher",
-    "title": "Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar e Chocowheyfer, qual escolher (proteína, açúcar e preço por unidade)",
-    "seoTitle": "Barras Mais Mu: Mukebar, Crush Bar ou Chocowheyfer",
+    "title": "Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar ou Chocowheyfer, qual escolher?",
+    "seoTitle": "Barras Mais Mu: Mukebar, Crush Bar ou Chocowheyfer?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -151533,8 +151537,8 @@ const reviewsChunk1: unknown[] = [
     "id": 613,
     "slug": "valley-inflow-ou-damie",
     "locale": "pt",
-    "title": "Valley Modular, Inflow ou DAMIE: qual a diferença e qual escolher",
-    "seoTitle": "Valley Modular, Inflow ou DAMIE: qual escolher",
+    "title": "Valley Modular, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "seoTitle": "Valley Modular, Inflow ou DAMIE: qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -151935,8 +151939,8 @@ const reviewsChunk1: unknown[] = [
     "id": 614,
     "slug": "le-creuset-qual-tamanho-escolher",
     "locale": "pt",
-    "title": "Le Creuset 20 ou 24 cm: qual tamanho escolher (e quando o buffet faz sentido)",
-    "seoTitle": "Le Creuset 20 ou 24 cm: qual tamanho escolher",
+    "title": "Le Creuset 20 ou 24 cm: qual tamanho escolher e quando o buffet faz sentido?",
+    "seoTitle": "Le Creuset 20 ou 24 cm: qual tamanho escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -154328,7 +154332,7 @@ const reviewsChunk1: unknown[] = [
     "id": 623,
     "slug": "hipercalorico-black-skull-qual-escolher",
     "locale": "pt",
-    "title": "Hipercalórico Black Skull: Masstodon 3 kg ou Monstrous 2,7 kg, pelo rótulo e pelo preço por 100 g de proteína",
+    "title": "Hipercalórico Black Skull: Masstodon ou Monstrous, qual escolher?",
     "seoTitle": "Hipercalórico Black Skull: Masstodon ou Monstrous?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -154735,8 +154739,8 @@ const reviewsChunk1: unknown[] = [
     "id": 624,
     "slug": "black-skull-mercado-livre-ou-site",
     "locale": "pt",
-    "title": "Black Skull no Mercado Livre ou no site: onde sai mais barato",
-    "seoTitle": "Black Skull: Mercado Livre ou site, onde sai mais barato",
+    "title": "Black Skull no Mercado Livre ou no site: onde sai mais barato?",
+    "seoTitle": "Black Skull: Mercado Livre ou site, onde sai mais barato?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -155040,8 +155044,8 @@ const reviewsChunk1: unknown[] = [
     "id": 625,
     "slug": "insider-mercado-livre-ou-site",
     "locale": "pt",
-    "title": "Insider no Mercado Livre ou no site: onde sai mais barato",
-    "seoTitle": "Insider: Mercado Livre ou site, onde sai mais barato",
+    "title": "Insider no Mercado Livre ou no site: onde sai mais barato?",
+    "seoTitle": "Insider: Mercado Livre ou site, onde sai mais barato?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -155381,7 +155385,7 @@ const reviewsChunk1: unknown[] = [
     "id": 626,
     "slug": "nutren-senior-kit-combo-ou-assinatura",
     "locale": "pt",
-    "title": "Nutren Senior: qual tamanho e qual forma de compra compensam (370 g, 740 g, kit, combo ou assinatura)",
+    "title": "Nutren Senior de 370 g ou 740 g, kit, combo ou assinatura: qual compensa?",
     "seoTitle": "Nutren Senior 370 g ou 740 g: kit ou assinatura compensa?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -155624,8 +155628,8 @@ const reviewsChunk1: unknown[] = [
     "id": 627,
     "slug": "cookies-sem-acucar-belive",
     "locale": "pt",
-    "title": "Cookies sem açúcar da Belive: qual sabor escolher e quanto sai cada um",
-    "seoTitle": "Cookies sem açúcar da Belive: qual sabor e quanto sai",
+    "title": "Cookies sem açúcar da Belive: qual sabor escolher e quanto sai cada um?",
+    "seoTitle": "Cookies sem açúcar da Belive: qual sabor e quanto sai?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -155638,7 +155642,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "description": "Cookies sem açúcar da Belive comparados por 100 g: rótulo, adoçantes, alérgenos, kits de 10, preço e o cupom Belive MAUAD, a partir da loja oficial.",
@@ -155755,8 +155759,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto sai cada um",
         "paragraphs": [
-          "Na consulta de 22/11, cada pacote custava R$ 8,97 nos quatro sabores, no cartão. O kit traz 10 pacotes de um só sabor, com 4 cookies cada, e custa R$ 83,42 no cartão (de R$ 89,70), ou R$ 79,25 no Pix. Dá cerca de R$ 8,34 por pacote, contra R$ 8,97 do pacote avulso. Os kits de 10: [chocolate](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-fit-sem-gluten-sem-acucar-sem-leite-belive/), [baunilha e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-fit-baunilha-e-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), [chocolate e avelã](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-avela-sem-gluten-sem-acucar-sem-leite-belive/) e [castanhas e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-sem-gluten-sem-acucar-sem-leite-castanhas-e-chocolate-belive/).",
-          "O cupom Belive MAUAD tira mais 10% do pacote e do kit. O site anuncia a campanha Black November, com \"até 30%\" em todo o site. Os preços podem mudar; confira o total no carrinho."
+          "Na consulta de 02/12, cada pacote custava R$ 8,97 nos quatro sabores, no cartão. O kit traz 10 pacotes de um só sabor, com 4 cookies cada, e custa R$ 83,42 no cartão (de R$ 89,70), ou R$ 79,25 no Pix. Dá cerca de R$ 8,34 por pacote, contra R$ 8,97 do pacote avulso. Os kits de 10: [chocolate](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-fit-sem-gluten-sem-acucar-sem-leite-belive/), [baunilha e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-fit-baunilha-e-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), [chocolate e avelã](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-avela-sem-gluten-sem-acucar-sem-leite-belive/) e [castanhas e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-sem-gluten-sem-acucar-sem-leite-castanhas-e-chocolate-belive/).",
+          "O cupom Belive MAUAD tira mais 10% do pacote e do kit. Os preços podem mudar; confira o total no carrinho."
         ]
       },
       {
@@ -155903,7 +155907,7 @@ const reviewsChunk1: unknown[] = [
     "id": 628,
     "slug": "snack-proteico-ou-snack-de-arroz-belive",
     "locale": "pt",
-    "title": "Snack proteico ou snack de arroz da Belive: qual compensa por grama de proteína",
+    "title": "Snack proteico ou snack de arroz da Belive: qual compensa?",
     "seoTitle": "Snack proteico ou de arroz da Belive: qual compensa?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -155917,10 +155921,10 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
-    "description": "Os oito sabores dos snacks proteicos e de arroz da Belive, com preço, rótulo, ingredientes e a conta por grama de proteína, em 22/11/2026.",
+    "description": "Os oito sabores dos snacks proteicos e de arroz da Belive, com preço, rótulo, ingredientes e a conta por grama de proteína.",
     "metaDescription": "Snack proteico ou de arroz da Belive, com o cupom MAUAD de 10% OFF: o proteico tem 10 g de proteína por pacote e o preço por grama.",
     "image": "/images/reviews/belive/snack-proteico-ou-snack-de-arroz-belive-capa-v2.webp",
     "imageAlt": "Montagem de duas fotos oficiais Belive: snack proteico em tigela amarela à esquerda e snack de arroz em tigela branca à direita.",
@@ -155968,7 +155972,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os oito sabores e o preço",
         "paragraphs": [
-          "No cartão, na consulta de 22/11/2026, o proteico de 35 g sai a R$ 7,97 e o de arroz a R$ 5,19."
+          "No cartão, na consulta de 02/12/2026, o proteico de 35 g sai a R$ 7,97 e o de arroz a R$ 5,19."
         ],
         "comparisonTable": {
           "headers": [
@@ -156056,7 +156060,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No Pix, o proteico sai por R$ 7,57 e o de arroz por R$ 4,93. O [cupom MAUAD da Belive](/cupons/belive) tira mais 10% e soma com o desconto do Pix. A faixa do site anuncia \"Black November, até 30%\", então confira o preço antes de pagar.",
+          "No Pix, o proteico sai por R$ 7,57 e o de arroz por R$ 4,93. O [cupom MAUAD da Belive](/cupons/belive) tira mais 10% e soma com o desconto do Pix. Confira o preço no carrinho antes de pagar.",
           "A Belive também tem o Com Vitaminas e o GoodSoy, de 25 g."
         ],
         "image": {
@@ -156150,8 +156154,8 @@ const reviewsChunk1: unknown[] = [
     "id": 629,
     "slug": "bolinho-kids-belive-lancheira",
     "locale": "pt",
-    "title": "Bolinho kids da Belive para a lancheira: sabores, preço e o que diz o rótulo",
-    "seoTitle": "Bolinho kids da Belive para a lancheira: preço e rótulo",
+    "title": "Bolinho kids da Belive para a lancheira: calorias, açúcar, adoçantes e preço",
+    "seoTitle": "Bolinho kids da Belive na lancheira: calorias, açúcar e preço",
     "type": "Guia de Produto",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -156316,7 +156320,7 @@ const reviewsChunk1: unknown[] = [
           "Os preços abaixo são os de cartão no site da Belive."
         ],
         "comparisonTable": {
-          "caption": "Preço de cartão no site da Belive, conferido em 22/11",
+          "caption": "Preço de cartão no site da Belive, conferido em 02/12",
           "headers": [
             "Item",
             "Peso",
@@ -156371,8 +156375,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "O morango tem o mesmo preço do brigadeiro, na unidade e no kit de 10. O [bolinho adulto Special de chocolate](https://belivebefree.com.br/produto/bolinho-de-chocolate-com-cobertura-sem-gluten-sem-acucar-sem-leite-belive/), com cobertura e 45 g, também custa R$ 6,97.",
-          "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive).",
-          "A loja anuncia \"Black November, até 30%\" na página inicial. Confira se o desconto vale para estes bolinhos antes de comprar."
+          "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive)."
         ],
         "image": {
           "src": "/images/reviews/belive/bolinho-kids-belive-fotos-2810.webp",
@@ -156414,7 +156417,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 630,
@@ -167158,8 +167161,8 @@ const reviewsChunk1: unknown[] = [
     "id": 650,
     "slug": "probiotica-ou-integralmedica",
     "locale": "pt",
-    "title": "Probiótica ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
-    "seoTitle": "Probiótica ou Integralmédica: whey e creatina pelo rótulo",
+    "title": "Probiótica ou Integralmédica: qual whey e qual creatina compensam?",
+    "seoTitle": "Probiótica ou Integralmédica: qual whey e creatina levar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -167440,8 +167443,8 @@ const reviewsChunk1: unknown[] = [
     "id": 651,
     "slug": "creatina-probiotica-qual-compensa",
     "locale": "pt",
-    "title": "Creatina Probiótica: qual versão compensa pelo preço por 100 g e pelo rótulo",
-    "seoTitle": "Creatina Probiótica: qual versão compensa por grama",
+    "title": "Creatina Probiótica: qual versão compensa?",
+    "seoTitle": "Creatina Probiótica: qual versão compensa?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -167682,7 +167685,7 @@ const reviewsChunk1: unknown[] = [
           "**Prefere dose pronta:** a [monodose de 30 sachês](https://www.probiotica.com.br/creatina-monodose/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 2,33 por dose. Custa mais que o dobro do pote de 300 g pela mesma creatina."
         ],
         "postParagraphs": [
-          "Quem tem objetivo de saúde, usa medicamento ou tem restrição alimentar fala com um nutricionista ou médico antes de escolher. Para comparar a creatina da Probiótica com a de outras marcas pelo preço por 100 g, veja [Probiótica ou Integralmédica: whey e creatina pelo rótulo](/reviews/probiotica-ou-integralmedica), [creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher) e o [guia da creatina Black Skull](/reviews/creatina-black-skull-qual-escolher)."
+          "Quem tem objetivo de saúde, usa medicamento ou tem restrição alimentar fala com um nutricionista ou médico antes de escolher. Para comparar a creatina da Probiótica com a de outras marcas pelo preço por 100 g, veja [Probiótica ou Integralmédica: qual whey e creatina levar?](/reviews/probiotica-ou-integralmedica), [creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher) e o [guia da creatina Black Skull](/reviews/creatina-black-skull-qual-escolher)."
         ],
         "emphasis": "Pelos números da tabela, para quem toma uma porção por dia a escolha é o pote de 300 g, porque tem o menor custo por grama, cerca de R$ 1 por porção de 5 g."
       },
@@ -167745,8 +167748,8 @@ const reviewsChunk1: unknown[] = [
     "id": 652,
     "slug": "monodose-probiotica-sache-ou-pote",
     "locale": "pt",
-    "title": "Monodose Probiótica: sachê ou pote, qual compensa pelo preço por 100 g",
-    "seoTitle": "Monodose Probiótica: sachê ou pote, qual compensa",
+    "title": "Monodose Probiótica: sachê ou pote, qual compensa?",
+    "seoTitle": "Monodose Probiótica: sachê ou pote, qual compensa?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -168205,8 +168208,8 @@ const reviewsChunk1: unknown[] = [
     "id": 654,
     "slug": "pre-treino-max-titanium-horus-ou-egide",
     "locale": "pt",
-    "title": "Pré-treino Max Titanium: Hórus ou Égide, pela cafeína no rótulo e pelo preço por dose",
-    "seoTitle": "Pré-treino Max Titanium: Hórus, Égide ou Night Train",
+    "title": "Pré-treino Max Titanium: Hórus, Égide ou Night Train, qual escolher?",
+    "seoTitle": "Pré-treino Max Titanium: Hórus, Égide ou Night Train?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -168544,8 +168547,8 @@ const reviewsChunk1: unknown[] = [
     "id": 655,
     "slug": "max-titanium-ou-integralmedica",
     "locale": "pt",
-    "title": "Max Titanium ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
-    "seoTitle": "Max Titanium ou Integralmédica: whey e creatina no rótulo",
+    "title": "Max Titanium ou Integralmédica: qual whey e qual creatina compensam?",
+    "seoTitle": "Max Titanium ou Integralmédica: qual whey compensa?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -168831,7 +168834,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-horizons-vale-a-pena",
     "locale": "pt",
     "translationKey": "hostinger-ai-builder",
-    "title": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou WordPress?",
+    "title": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou é melhor ir de WordPress?",
     "seoTitle": "Hostinger Horizons vale a pena? Site sem programar",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -172088,8 +172091,8 @@ const reviewsChunk1: unknown[] = [
     "slug": "dominio-hostinger-comprar-transferir-ou-fora",
     "locale": "pt",
     "translationKey": "hostinger-dominio",
-    "title": "Domínio na Hostinger: comprar ali, transferir ou registrar em outro lugar? Preço, renovação e o que checar",
-    "seoTitle": "Domínio na Hostinger: comprar, transferir ou fora",
+    "title": "Domínio na Hostinger: comprar ali, transferir ou registrar em outro lugar?",
+    "seoTitle": "Domínio Hostinger: comprar, transferir ou registrar fora?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -174251,8 +174254,8 @@ const reviewsChunk1: unknown[] = [
     "slug": "vps-ou-hospedagem-compartilhada-qual-escolher",
     "locale": "pt",
     "translationKey": "hostinger-vps-ou-compartilhada",
-    "title": "VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger",
-    "seoTitle": "VPS ou hospedagem compartilhada: qual escolher",
+    "title": "VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger?",
+    "seoTitle": "VPS ou hospedagem compartilhada: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -181137,8 +181140,8 @@ const reviewsChunk1: unknown[] = [
     "id": 708,
     "slug": "conjunto-de-malas-bagaggio-compensa",
     "locale": "pt",
-    "title": "Conjunto de malas Bagaggio compensa? A soma das peças, conta por conta",
-    "seoTitle": "Conjunto de malas Bagaggio compensa? Soma das peças em 2026",
+    "title": "Conjunto de malas Bagaggio compensa? Somamos as peças avulsas",
+    "seoTitle": "Conjunto de malas Bagaggio: quando compensa comprar?",
     "type": "Comparativo de Conjuntos",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -181343,8 +181346,8 @@ const reviewsChunk1: unknown[] = [
     "id": 709,
     "slug": "hidratante-corporal-skelt-qual-fragrancia",
     "locale": "pt",
-    "title": "Hidratante corporal Skelt: qual fragrância escolher e quanto sai por 100 g",
-    "seoTitle": "Hidratante corporal Skelt: fragrância e preço por 100 g",
+    "title": "Hidratante corporal Skelt: qual fragrância escolher?",
+    "seoTitle": "Hidratante corporal Skelt: qual fragrância escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -182061,7 +182064,7 @@ const reviewsChunk1: unknown[] = [
     "id": 712,
     "slug": "faqueiro-laguiole-la-maison-qual-escolher",
     "locale": "pt",
-    "title": "Faqueiro Laguiole La Maison: qual escolher (12, 18 ou 30 peças) e se vale a pena",
+    "title": "Faqueiro Laguiole La Maison de 12, 18 ou 30 peças: qual escolher e quando vale a pena?",
     "seoTitle": "Faqueiro Laguiole La Maison: 12, 18 ou 30 peças?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -182889,8 +182892,8 @@ const reviewsChunk1: unknown[] = [
     "id": 715,
     "slug": "jogo-americano-tecido-tamanho-cor",
     "locale": "pt",
-    "title": "Jogo americano de tecido: qual tamanho e cor escolher",
-    "seoTitle": "Jogo americano de tecido: qual tamanho e cor escolher",
+    "title": "Jogo americano de tecido: qual tamanho e cor escolher?",
+    "seoTitle": "Jogo americano de tecido: qual tamanho e cor escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -183166,7 +183169,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-reach-ou-mailchimp-brevo",
     "locale": "pt",
     "translationKey": "hostinger-reach-ou-mailchimp-brevo",
-    "title": "Hostinger Reach, Mailchimp ou Brevo: qual escolher para e-mail marketing",
+    "title": "Hostinger Reach vale a pena para e-mail marketing ou é melhor ir de Mailchimp ou Brevo?",
     "seoTitle": "Hostinger Reach vale a pena? Reach vs Mailchimp e Brevo",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -185706,7 +185709,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "hostinger-ou-hostgator",
     "title": "Hostinger ou HostGator: qual compensa para hospedar um site?",
-    "seoTitle": "Hostinger ou HostGator: qual compensa? Preço e recursos",
+    "seoTitle": "Hostinger ou HostGator: qual compensa?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -185918,7 +185921,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "E se for VPS?",
         "paragraphs": [
-          "Se você ainda não sabe se precisa de VPS ou de hospedagem compartilhada, comece por [VPS ou hospedagem compartilhada: qual escolher](/reviews/vps-ou-hospedagem-compartilhada-qual-escolher). Para quem já decidiu pelo VPS, os planos de entrada lado a lado:"
+          "Se você ainda não sabe se precisa de VPS ou de hospedagem compartilhada, comece por [VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger?](/reviews/vps-ou-hospedagem-compartilhada-qual-escolher). Para quem já decidiu pelo VPS, os planos de entrada lado a lado:"
         ],
         "comparisonTable": {
           "headers": [
@@ -188398,7 +188401,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Se você não quer WordPress",
         "paragraphs": [
-          "Se prefere reduzir a manutenção de temas e plugins, compare o Criador com IA com WordPress. Escolha pelas funções necessárias, integrações e forma de manter o site; saber o nome de um plugin não decide sozinho. Veja a comparação por projeto em [Criador com IA da Hostinger (antigo Horizons): vale a pena ou WordPress?](/reviews/hostinger-horizons-vale-a-pena)."
+          "Se prefere reduzir a manutenção de temas e plugins, compare o Criador com IA com WordPress. Escolha pelas funções necessárias, integrações e forma de manter o site; saber o nome de um plugin não decide sozinho. Veja a comparação por projeto em [Criador com IA da Hostinger (antigo Horizons): vale a pena ou é melhor ir de WordPress?](/reviews/hostinger-horizons-vale-a-pena)."
         ]
       },
       {
@@ -190348,8 +190351,8 @@ const reviewsChunk1: unknown[] = [
     "id": 747,
     "slug": "mala-de-bordo-bagaggio-qual-compensa",
     "locale": "pt",
-    "title": "Mala de bordo Bagaggio: qual compensa em preço, medida e selo",
-    "seoTitle": "Mala de bordo Bagaggio: qual compensa em preço e medida",
+    "title": "Mala de bordo Bagaggio: qual compensa?",
+    "seoTitle": "Mala de bordo Bagaggio: qual compensa?",
     "type": "Comparativo de Malas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -190596,8 +190599,8 @@ const reviewsChunk1: unknown[] = [
     "id": 748,
     "slug": "tamanho-mala-bagaggio-p-m-g",
     "locale": "pt",
-    "title": "Qual tamanho de mala comprar: 10 kg, 23 kg ou 32 kg (P, M e G) na Bagaggio",
-    "seoTitle": "Qual tamanho de mala comprar: P, M ou G na Bagaggio",
+    "title": "Qual tamanho de mala comprar na Bagaggio: 10 kg, 23 kg ou 32 kg (P, M ou G)?",
+    "seoTitle": "Qual tamanho de mala comprar na Bagaggio: P, M ou G?",
     "type": "Guia de Tamanho",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -190869,8 +190872,8 @@ const reviewsChunk1: unknown[] = [
     "id": 749,
     "slug": "mochila-notebook-bagaggio-qual-escolher",
     "locale": "pt",
-    "title": "Mochila para notebook Bagaggio: qual escolher por preço e uso",
-    "seoTitle": "Mochila para notebook Bagaggio: qual escolher em 2026",
+    "title": "Mochila para notebook Bagaggio: qual escolher?",
+    "seoTitle": "Mochila para notebook Bagaggio: qual escolher?",
     "type": "Comparativo de Mochilas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -191371,8 +191374,8 @@ const reviewsChunk1: unknown[] = [
     "id": 751,
     "slug": "mochila-escolar-bagaggio",
     "locale": "pt",
-    "title": "Mochila escolar Bagaggio: qual escolher por linha e preço",
-    "seoTitle": "Mochila escolar Bagaggio: linhas, preços e medidas",
+    "title": "Mochila escolar Bagaggio: qual escolher?",
+    "seoTitle": "Mochila escolar Bagaggio: qual escolher?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -191575,8 +191578,8 @@ const reviewsChunk1: unknown[] = [
     "id": 752,
     "slug": "bronzeado-instantaneo-skelt-ou-autobronzeador",
     "locale": "pt",
-    "title": "Bronzeado instantâneo Skelt: qual usar para hoje (e o que muda do autobronzeador)",
-    "seoTitle": "Bronzeado instantâneo ou autobronzeador Skelt: qual usar",
+    "title": "Bronzeado instantâneo ou autobronzeador Skelt: qual usar para hoje e qual para a semana?",
+    "seoTitle": "Skelt: bronzeado instantâneo ou autobronzeador?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -192126,8 +192129,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 755,
     "slug": "camiseta-insider-qual-escolher",
-    "title": "Camiseta masculina Insider: qual escolher entre Tech, Heavy, Core, Daily, Polo e Henley",
-    "seoTitle": "Camiseta masculina Insider: qual escolher (Tech, Heavy)",
+    "title": "Camiseta masculina Insider: Tech, Heavy, Core, Daily, Polo ou Henley, qual escolher?",
+    "seoTitle": "Camiseta masculina Insider: Tech, Heavy, Core ou Daily?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -192649,8 +192652,8 @@ const reviewsChunk1: unknown[] = [
     "id": 756,
     "slug": "sutia-toda-up-qual-escolher",
     "locale": "pt",
-    "title": "Sutiã Toda Up: Comfort Up, Comfort Line ou Comfort Slim, qual escolher",
-    "seoTitle": "Sutiã Toda Up: Comfort Up, Line ou Slim, qual escolher",
+    "title": "Sutiã Toda Up: Comfort Up, Comfort Line ou Comfort Slim, qual escolher?",
+    "seoTitle": "Sutiã Toda Up: Comfort Up, Line ou Slim, qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -193035,8 +193038,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 757,
     "slug": "kit-insider-quando-compensa",
-    "title": "Kit Insider: quando compensa mais que comprar peças avulsas (conta por peça)",
-    "seoTitle": "Kit Insider: quando compensa (conta por peça)",
+    "title": "Kit Insider: quando compensa mais que comprar as peças avulsas?",
+    "seoTitle": "Kit Insider: quando compensa mais que o avulso?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -193526,8 +193529,8 @@ const reviewsChunk1: unknown[] = [
     "id": 758,
     "slug": "glutamina-qual-escolher-black-skull-max-probiotica",
     "locale": "pt",
-    "title": "Glutamina: Black Skull, Max Titanium ou Probiótica, qual compensa pelo rótulo e pelo preço por 100 g",
-    "seoTitle": "Glutamina: qual compensa, Black Skull, Max ou Probiótica",
+    "title": "Glutamina: Black Skull, Max Titanium ou Probiótica, qual compensa?",
+    "seoTitle": "Glutamina: Black Skull, Max ou Probiótica, qual compensa?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -194056,8 +194059,8 @@ const reviewsChunk1: unknown[] = [
     "id": 760,
     "slug": "camiseta-feminina-insider-qual-escolher",
     "locale": "pt",
-    "title": "Camiseta feminina Insider: qual escolher entre Tech, Gola V, Manga Longa, Daily, NEXTECH e Perfect Top",
-    "seoTitle": "Camiseta feminina Insider: qual escolher (Tech, Gola V)",
+    "title": "Camiseta feminina Insider: Tech, Gola V, Manga Longa, Daily, NEXTECH ou Perfect Top, qual escolher?",
+    "seoTitle": "Camiseta feminina Insider: Tech, Gola V ou Daily?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -199672,7 +199675,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "mochila-de-viagem-bagaggio-qual-escolher",
     "locale": "pt",
     "title": "Mochila de viagem Bagaggio: qual escolher e qual vai como bagagem de mão",
-    "seoTitle": "Mochila de viagem Bagaggio: qual vai como bagagem de mão",
+    "seoTitle": "Mochila Bagaggio: qual vai como bagagem de mão?",
     "type": "Comparativo de Mochilas de Viagem",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -199968,8 +199971,8 @@ const reviewsChunk1: unknown[] = [
     "id": 773,
     "slug": "skinup-ou-cotton-up-toda-up",
     "locale": "pt",
-    "title": "SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up",
-    "seoTitle": "Toda Up: SkinUp ou Cotton Up, segunda pele ou algodão",
+    "title": "SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up?",
+    "seoTitle": "Toda Up: SkinUp ou Cotton Up, segunda pele ou algodão?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -200694,8 +200697,8 @@ const reviewsChunk1: unknown[] = [
     "id": 774,
     "slug": "kit-toda-up-quando-compensa",
     "locale": "pt",
-    "title": "Kits da Toda Up: quando compensam (conta por peça)",
-    "seoTitle": "Kits Toda Up: quando compensam (conta por peça)",
+    "title": "Kits da Toda Up: quando compensam mais que as peças avulsas?",
+    "seoTitle": "Kits Toda Up: quando compensam mais que o avulso?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -201048,7 +201051,7 @@ const reviewsChunk1: unknown[] = [
     "id": 776,
     "slug": "black-skull-e-boa",
     "title": "Black Skull é boa? O whey, a creatina e o que vale comprar da marca",
-    "seoTitle": "Black Skull é boa? Whey, creatina e pré-treino pelo rótulo",
+    "seoTitle": "Black Skull é boa? Whey, creatina e pré-treino da marca",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -201442,7 +201445,7 @@ const reviewsChunk1: unknown[] = [
     "id": 777,
     "slug": "max-titanium-e-boa",
     "title": "Max Titanium é boa? O whey, a creatina e o que vale comprar da marca",
-    "seoTitle": "Max Titanium é boa? Whey e creatina pelo rótulo",
+    "seoTitle": "Max Titanium é boa? Whey, creatina e pré-treino da marca",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -202959,7 +202962,7 @@ const reviewsChunk1: unknown[] = [
     "id": 784,
     "slug": "mais-mu-e-boa",
     "title": "Mais Mu é boa? O whey, o Exquenta, as barras e o que vale comprar da marca",
-    "seoTitle": "Mais Mu é boa? Whey, Exquenta e barras pelo rótulo",
+    "seoTitle": "Mais Mu é boa? Whey, Exquenta, barras e creatina",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -203329,7 +203332,7 @@ const reviewsChunk1: unknown[] = [
     "id": 785,
     "slug": "dr-peanut-e-boa",
     "title": "Dr. Peanut é boa? A pasta de amendoim, o whey, os snacks e o que vale comprar da marca",
-    "seoTitle": "Dr. Peanut é boa? Pasta, whey e snacks pelo rótulo",
+    "seoTitle": "Dr. Peanut é boa? Pasta de amendoim, whey e snacks",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -203631,7 +203634,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom MAUAD dá 10% OFF em todo o site da Belive. Doces, snacks e pães sem glúten pelo rótulo, preço e frete por região: para quem compensa.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/belive-e-boa-capa-v2.webp",
@@ -203652,8 +203655,8 @@ const reviewsChunk1: unknown[] = [
           "As linhas, com o capítulo de cada uma abaixo:"
         ],
         "bullets": [
-          "**Doces sem açúcar:** brownies comuns e proteicos, pão de mel, bolinhos (inclusive os infantis), cookies e dois bolos inteiros.",
-          "**Panetone e chocotone:** dois panetones zero açúcar e os kits de 3, de época.",
+          "**Doces sem açúcar:** brownies comuns e proteicos, pão de mel, bolinhos (inclusive os infantis), cookies e bolos inteiros.",
+          "**Panetone e chocotone:** panetones zero açúcar de chocolate e de frutas, avulsos ou em kits de 2 e de 3, de época.",
           "**Salgadinhos e snacks:** o snack proteico, o snack de arroz, o salgadinho de milho de 25 g, os GoodSoy e os chips de batata-doce e de mandioca.",
           "**Pães:** pão de forma tradicional, multigrãos e de batata-doce, pãezinhos de batata, cebola, cenoura e brioche de coco, e bisnaguinha.",
           "**Combos e kits:** caixas de 10, combos de 4 pacotes de pão, kits de lanche escolar (como o [Kit Lanche Escolar de 25 bolinhos](https://belivebefree.com.br/produto/kit-lanche-escolar-bolinho-sem-gluten-belive/)) e os combos de doces, de 16 a 40 unidades, como o [Combo Doces 16](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-belive/) e o [Combo Doces Completão 30](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-completao-belive/)."
@@ -203727,10 +203730,10 @@ const reviewsChunk1: unknown[] = [
               "[Bolo de Chocolate, inteiro](https://belivebefree.com.br/produto/bolo-de-chocolate-sem-gluten-sem-acucar-sem-leite-sem-lactose-belive/)",
               "1 bolo",
               "R$ 31,90",
-              "—"
+              "sem kit"
             ]
           ],
-          "caption": "Preços do site na consulta de 22/11, sem o MAUAD e sem o desconto do Pix."
+          "caption": "Preços cheios de página na consulta de 02/12, sem ofertas relâmpago, sem o MAUAD e sem o desconto do Pix."
         },
         "postParagraphs": [
           "Pelos preços da tabela, o kit de 10 sai cerca de 7% mais barato por unidade que o avulso: no brownie de chocolate, 10 unidades avulsas somam R$ 69,70 e o kit custa R$ 64,82. Vale levar a caixa quando você já ia comprar essa quantidade.",
@@ -203749,9 +203752,23 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
+        "heading": "Bolos inteiros sem açúcar",
+        "paragraphs": [
+          "A Belive não vende misturas em pó para bolo: a linha de bolos tamanho família é de bolo pronto para fatiar, declarado sem glúten, sem leite, sem lactose e zero açúcar. As opções do catálogo são o [Bolo de Chocolate](https://belivebefree.com.br/produto/bolo-de-chocolate-sem-gluten-sem-acucar-sem-leite-sem-lactose-belive/), com preço de tabela de R$ 31,90, e o [Bolo de Cenoura com Cobertura de Chocolate](https://belivebefree.com.br/produto/bolo-de-cenoura-com-cobertura-de-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), de 290 g e preço de tabela de R$ 34,90.",
+          "No Bolo de Chocolate, a massa combina farinha de arroz, amido modificado, farinha integral de soja, farinha de quinoa e fécula de mandioca, com gotas sabor chocolate amargo, cacau em pó, polidextrose e edulcorantes maltitol e glicosídeos de esteviol, além de sorbitol e glicerol. Na porção de 60 g (duas fatias), a tabela nutricional informa 182 kcal, 24 g de carboidratos, 0 g de açúcares totais e adicionados, 3,3 g de proteínas, 4,5 g de gorduras saturadas e 3,5 g de fibras. A embalagem traz a lupa frontal de alto em gordura saturada, e a lista de alérgenos marca ovo e derivados de soja."
+        ]
+      },
+      {
+        "heading": "Combos e kits de doces: quando compensam",
+        "paragraphs": [
+          "Enquanto as caixas de 10 unidades repetem um único sabor com cerca de 7% de desconto sobre o avulso, os combos mistos reúnem vários doces sem açúcar num pacote só. O [Combo Doces 16](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-belive/) custa R$ 104,90 (R$ 6,56 por item) e junta pão de mel, brownies de chocolate e de nozes, bolinhos fit e cookies; com o MAUAD e o Pix em sequência, cai para R$ 89,69, ou R$ 5,61 por unidade.",
+          "Para quem divide em casa ou quer testar quase toda a vitrine doce, o [Combo Doces Completão 30](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-completao-belive/) custa R$ 179,90 (R$ 6,00 por unidade), distribuídos entre pão de mel, quatro sabores de brownie, seis sabores de bolinho fit, três de bolinho com cobertura e dois de cookie. Com o código e o Pix, sai por R$ 153,81 (R$ 5,13 por item) e, pelo valor bruto acima de R$ 170, já alcança sozinho o piso de frete grátis em SP, MG, RJ, DF e GO. Quem prefere misturar doces, salgadinhos e pães encontra também o [Combo Experimentação Completão](https://belivebefree.com.br/produto/combo-experimentacao-completao-produtos-sem-gluten-sem-lactose-sem-leite-belive-e-goodsoy/), por R$ 217,90."
+        ]
+      },
+      {
         "heading": "Panetone e chocotone sem glúten",
         "paragraphs": [
-          "O panetone da Belive é de época e vem em dois sabores: chocolate, com recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; e frutas cristalizadas, com uva-passa e amêndoas laminadas. Os dois são declarados sem glúten, sem leite e sem lactose, com zero de açúcares adicionados e adoçados com maltitol e glicosídeos de esteviol. O de frutas tem 1,5 g de açúcares totais por 100 g. A frase “zero risco de contaminação cruzada” é uma declaração da fabricante na página desse sabor. Há kits de três unidades, iguais ou mistos. A comparação completa está em [panetone Belive é bom?](/reviews/panetone-belive-e-bom)."
+          "O panetone da Belive é de época e vem nos sabores de chocolate, com recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate, e de frutas cristalizadas, com uva-passa e amêndoas laminadas. Os dois são declarados sem glúten, sem leite e sem lactose, com zero de açúcares adicionados e adoçados com maltitol e glicosídeos de esteviol. O de frutas tem 1,5 g de açúcares totais por 100 g. A frase “zero risco de contaminação cruzada” é uma declaração da fabricante na página desse sabor. Há kits de duas e de três unidades, iguais ou mistos. A comparação completa está em [panetone Belive é bom?](/reviews/panetone-belive-e-bom)."
         ],
         "comparisonTable": {
           "headers": [
@@ -203768,16 +203785,28 @@ const reviewsChunk1: unknown[] = [
               "R$ 59,90"
             ],
             [
+              "[Kit 1 Panetone de Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/)",
+              "R$ 114,22"
+            ],
+            [
+              "[Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/)",
+              "R$ 114,22"
+            ],
+            [
+              "[Kit 2 Panetones de Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/)",
+              "R$ 114,22"
+            ],
+            [
               "[Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ],
             [
               "[Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ],
             [
               "[Kit 3 Panetones de Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ]
           ]
         },
@@ -203789,7 +203818,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Salgadinhos e snacks",
         "paragraphs": [
           "O salgadinho da Belive se escolhe pela proteína e pelo tamanho do pacote, não pelas calorias: as cinco linhas ficam entre 100 kcal e 139 kcal por pacote nas que declaram o número. O snack proteico de 35 g traz 10 g de proteína, e ela é isolada de soja, não whey. O snack de arroz, do mesmo tamanho, tem 3 g de proteína e, em média, menos sódio; o sódio é o que mais separa as duas linhas depois da proteína, de 180 mg a 310 mg no proteico contra 87 mg a 209 mg no de arroz.",
-          "As outras três linhas são de lanche pequeno. O salgadinho de milho de 25 g é o da lancheira: a página o declara assado, 100% vegetal e com 9 vitaminas e minerais. O GoodSoy, também de 25 g, é a bolinha de soja da marca irmã, que a página declara com 100 kcal por pacote. Os chips de batata-doce e de mandioca, de 50 g, são fatias crocantes com temperos da BR Spices (sal rosa, chimichurri, lemon pepper, barbecue, sweet chilli), feitos em Minas Gerais."
+          "Nos pacotes pequenos de 25 g, há duas propostas pelo mesmo preço avulso (R$ 3,97). O salgadinho de milho é voltado à lancheira, assado, 100% vegetal e enriquecido com 9 vitaminas e minerais, em sabores como Queijo, Presunto, Requeijão, Queijo Nacho e Legumes (com combo de 30 unidades a R$ 131,90 e kit escolar a R$ 109,90). Já o GoodSoy, da marca irmã fabricada no mesmo grupo, é uma bolinha assada de soja e arroz que declara 100 kcal por pacote e traz derivados de soja nos alérgenos, em sabores como Queijo, Peito de Peru, Requeijão, Bacon, Ervas Finas e Churrasco (combo de 20 por R$ 74,90, ou R$ 3,75 cada). Acima deles, os chips de batata-doce e de mandioca de 50 g usam temperos da BR Spices (sal rosa, lemon pepper, barbecue, sweet chilli), feitos em Minas Gerais."
         ],
         "comparisonTable": {
           "headers": [
@@ -203800,31 +203829,31 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Snack Proteico, 4 sabores](https://belivebefree.com.br/produto/snack-proteico-sabor-queijo-salgadinho-sem-gluten-sem-leite-zero-lactose-belive-35g/)",
+              "[Snack Proteico](https://belivebefree.com.br/produto/snack-proteico-sabor-queijo-salgadinho-sem-gluten-sem-leite-zero-lactose-belive-35g/)",
               "35 g",
               "R$ 7,97",
               "[16 por R$ 119,90](https://belivebefree.com.br/produto/combo-snacks-proteicos-salgadinhos-sem-gluten-sem-leite-zero-lactose-belive-35g-16-unid/)"
             ],
             [
-              "[Snack de Arroz, 4 sabores](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-snack-de-arroz-belive/)",
+              "[Snack de Arroz](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-snack-de-arroz-belive/)",
               "35 g",
               "R$ 5,19",
               "[20 por R$ 95,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-sem-leite-snacks-de-arroz-belive/)"
             ],
             [
-              "[Salgadinho de milho com vitaminas, 4 sabores](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-com-vitaminas-belive-25g/)",
+              "[Salgadinho de milho com vitaminas](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-com-vitaminas-belive-25g/)",
               "25 g",
               "R$ 3,97",
               "[30 por R$ 131,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-sem-lactose-sem-leite-belive-30-unid/)"
             ],
             [
-              "[GoodSoy, 7 sabores](https://belivebefree.com.br/produto/goodsoy-snacks-salgadinho-de-queijo-sem-gluten-sem-leite-sem-lactose/)",
+              "[GoodSoy](https://belivebefree.com.br/produto/goodsoy-snacks-salgadinho-de-queijo-sem-gluten-sem-leite-sem-lactose/)",
               "25 g",
               "R$ 3,97",
               "[20 por R$ 74,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-snacks-goodsoy/)"
             ],
             [
-              "[Chips de batata-doce e de mandioca, 5 sabores](https://belivebefree.com.br/produto/chips-de-batata-doce-sem-gluten-belive-temperados-com-sal-rosa-do-himalaia/)",
+              "[Chips de batata-doce e de mandioca](https://belivebefree.com.br/produto/chips-de-batata-doce-sem-gluten-belive-temperados-com-sal-rosa-do-himalaia/)",
               "50 g",
               "R$ 7,97",
               "[18 por R$ 131,90](https://belivebefree.com.br/produto/combo-chips-de-batata-doce-e-mandioca-sem-gluten-com-temperos-naturais-belive/)"
@@ -203924,7 +203953,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Quanto custa com o código, e onde comprar",
         "paragraphs": [
           "Com o código da Belive, todo o site sai 10% mais barato, em todas as formas de pagamento, na primeira compra e nas seguintes, e o desconto soma com as promoções da loja e com os 5% do Pix. No teste do cupom, um carrinho com quatro combos em oferta, de R$ 576,82, caiu para R$ 519,14 com o código e para R$ 493,18 no Pix. O código vai no campo \"Código do cupom\" do carrinho, com o botão \"Aplicar cupom\"; a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
-          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. Abaixo disso, o frete é calculado no checkout. O frete grátis considera o subtotal antes do código. Compare o custo do frete com o de acrescentar produtos que você realmente vai consumir.",
+          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. Abaixo disso, o frete é calculado no checkout. O frete grátis considera o subtotal antes do código: no nosso teste, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. Compare o custo do frete com o de acrescentar produtos que você realmente vai consumir.",
           "A Belive também vende no [Mercado Livre](https://meli.la/2xDjP2k), onde o código não vale e o preço é o do anúncio. Compare a mesma quantidade e os mesmos produtos, incluindo frete. No site oficial, aplique o código e a condição de pagamento escolhida antes de comparar o total."
         ]
       },
@@ -204353,8 +204382,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 788,
     "slug": "panetone-belive-e-bom",
-    "title": "Panetone Belive é bom? Chocotone, zero açúcar e sem glúten pelo rótulo",
-    "seoTitle": "Panetone Belive é bom? Zero açúcar e sem glúten pelo rótulo",
+    "title": "Panetone Belive é bom? Chocotone, zero açúcar adicionado e sem glúten",
+    "seoTitle": "Panetone Belive é bom? Sem glúten e açúcar adicionado",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -204369,7 +204398,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom Belive MAUAD dá 10% OFF no panetone. Chocolate e frutas pelo rótulo: ingredientes, tabela nutricional, o que é o chocotone e o preço dos kits.",
     "publishedAt": "4 de novembro de 2026",
     "publishedAtISO": "2026-11-04",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/panetone-belive-e-bom-capa-v2.webp",
@@ -204380,13 +204409,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "É bom, sim: pelo rótulo, os dois panetones da Belive são sem glúten, sem leite de vaca e sem açúcar adicionado, opção para quem evita esses ingredientes na ceia e quer tabela clara. O chocotone é o de chocolate nos kits. Compare abaixo carboidratos e gorduras com o nutricionista; o cupom Belive MAUAD dá 10% OFF."
+          "É bom, sim: pelo rótulo, os dois panetones da Belive são sem glúten, sem leite de vaca e sem açúcar adicionado, opção para quem evita esses ingredientes na ceia e quer tabela clara. O chocotone é o de chocolate em parte dos kits. Compare abaixo carboidratos e gorduras com o nutricionista; o cupom Belive MAUAD dá 10% OFF."
         ]
       },
       {
         "heading": "O que a Belive vende em panetone, e o que é o chocotone",
         "paragraphs": [
-          "São dois panetones e três kits, e nada mais: não existe chocotone avulso. O panetone de chocolate tem recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; o de frutas cristalizadas leva uva-passa e amêndoas laminadas. Os dois vêm em caixa de 420 g. Nos kits de 3, a loja chama o de chocolate de \"chocotone\": [Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/), [Kit 1 Panetone Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) e [Kit 3 Panetones Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/). Quem procura \"chocotone Belive\" está procurando o panetone de chocolate, e a página dele é a mesma.",
+          "A linha parte dos panetones avulsos de chocolate e de frutas cristalizadas, ambos em caixa de 420 g: não existe chocotone avulso. O panetone de chocolate tem recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; o de frutas cristalizadas leva uva-passa e amêndoas laminadas. Nos kits da loja, o sabor de chocolate aparece como \"chocotone\" em parte dos nomes: [Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/), [Kit 1 Panetone Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/), [Kit 2 Panetones Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/), [Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/), [Kit 1 Panetone Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) e [Kit 3 Panetones Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/). Quem procura \"chocotone Belive\" está procurando o panetone de chocolate, e a página dele é a mesma.",
           "Para servir, a marca sugere aquecer a fatia no micro-ondas ou na frigideira."
         ]
       },
@@ -204471,7 +204500,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os kits: quanto custa cada panetone",
         "paragraphs": [
-          "O kit de três sai um pouco mais barato que três avulsos: R$ 175,90 contra R$ 179,70, uma diferença de R$ 3,80. O misto traz os dois sabores. A vantagem de frete depende do subtotal e da região."
+          "Nos preços da temporada, os kits de 2 e de 3 reduzem o valor por caixa sobre o avulso: o kit de 2 sai a R$ 114,22 (R$ 57,11 por panetone) e o de 3 sai a R$ 165,50 (R$ 55,17 por panetone, ou R$ 14,20 a menos que três avulsos de R$ 59,90, que somam R$ 179,70). Os kits mistos trazem os dois sabores."
         ],
         "comparisonTable": {
           "headers": [
@@ -204483,40 +204512,55 @@ const reviewsChunk1: unknown[] = [
             [
               "[Panetone Zero Açúcar de Chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/)",
               "1, de 420 g",
-              "R$ 59,90"
+              "R$ 59,90 (de R$ 64,90)"
             ],
             [
               "[Panetone Zero Açúcar de Frutas Cristalizadas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/)",
               "1, de 420 g",
-              "R$ 59,90"
+              "R$ 59,90 (de R$ 64,90)"
+            ],
+            [
+              "[Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/)",
+              "2 de chocolate",
+              "R$ 114,22 (de R$ 129,80)"
+            ],
+            [
+              "[Kit 1 Panetone de Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/)",
+              "1 de frutas e 1 de chocolate",
+              "R$ 114,22 (de R$ 129,80)"
+            ],
+            [
+              "[Kit 2 Panetones de Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/)",
+              "2 de frutas",
+              "R$ 114,22 (de R$ 129,80)"
             ],
             [
               "[Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/)",
               "3 de chocolate",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ],
             [
               "[Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/)",
               "1 de frutas e 2 de chocolate",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ],
             [
               "[Kit 3 Panetones de Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/)",
               "3 de frutas",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ]
           ],
-          "caption": "Preço da página de cada produto na consulta de 22/11, sem o cupom. O preço riscado era R$ 64,90 nos panetones avulsos e R$ 194,70 nos kits."
+          "caption": "Preço da página de cada produto na consulta de 02/12, sem o cupom e sem o Pix."
         },
         "postParagraphs": [
-          "Para um panetone só, compre o avulso, a R$ 59,90. O kit faz sentido para quem quer três unidades: por panetone, sai a R$ 58,63, e o misto leva um de frutas e dois de chocolate."
+          "Para um panetone só, compre o avulso, a R$ 59,90. Para duas unidades, o kit de 2 sai a R$ 57,11 por caixa; para três, o kit de 3 baixa para R$ 55,17 por unidade, e os mistos permitem combinar frutas e chocolate."
         ]
       },
       {
         "heading": "Quanto custa com o código, e o frete",
         "paragraphs": [
-          "Com o cupom Belive MAUAD, o panetone sai 10% mais barato, em todas as formas de pagamento. O desconto soma com o do Pix: são dois descontos em sequência, 10% e depois 5% sobre o que sobrou, o que dá 14,5% sobre o valor dos produtos. O código vai no campo \"Código do cupom\" do carrinho, e a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
-          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. O frete grátis considera o subtotal antes do código. O mínimo conta antes do cupom: no nosso teste, o Kit 3 Panetones (R$ 175,90) foi a R$ 158,31 com o MAUAD e o frete econômico seguiu grátis na faixa dos cinco estados. No Sul e no resto do país, o kit sozinho não chega ao mínimo, e o carrinho pede mais itens. Compare o frete com o custo de itens extras antes de aumentar o pedido. Os doces, os pães e os salgadinhos estão no guia [Belive é boa?](/reviews/belive-e-boa)."
+          "Com o cupom Belive MAUAD, o panetone sai 10% mais barato, em todas as formas de pagamento. O desconto soma com o do Pix: são dois descontos em sequência, 10% e depois 5% sobre o que sobrou, o que dá 14,5% sobre o valor dos produtos. No teste de 02/12, o Kit 1 Panetone de Frutas + 2 Chocotones caiu de R$ 165,50 para R$ 148,95 com o MAUAD e para R$ 141,50 no Pix. O código vai no campo \"Código do cupom\" do carrinho, e a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
+          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. O mínimo conta antes do cupom: no nosso teste, três panetones avulsos somaram R$ 179,70, caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. Já o kit de 3 sozinho fica um pouco abaixo do mínimo do frete grátis desses cinco estados, e incluir um item pequeno completa o pedido. No Sul e no resto do país, o kit também pede mais itens para chegar ao mínimo: compare o frete cobrado com o custo de itens extras antes de aumentar a sacola. Os doces, os pães e os salgadinhos estão no guia [Belive é boa?](/reviews/belive-e-boa)."
         ]
       },
       {
@@ -204528,19 +204572,19 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Qual levar: chocolate ou frutas",
         "paragraphs": [
-          "Pelos números da tabela, quem escolhe pela gordura saturada fica no de frutas, porque ele tem pouco mais da metade da do de chocolate com quase a mesma quantidade de carboidrato; quem escolhe pela sobremesa fica no de chocolate, porque é o recheado. Para quem conta carboidrato, nenhum dos dois é a resposta sozinho: são 42 g a 43 g por 100 g, e a conta é com o nutricionista. Se você quer três unidades e os dois sabores, há o kit misto."
+          "Pelos números da tabela, quem escolhe pela gordura saturada fica no de frutas, porque ele tem pouco mais da metade da do de chocolate com quase a mesma quantidade de carboidrato; quem escolhe pela sobremesa fica no de chocolate, porque é o recheado. Para quem conta carboidrato, nenhum dos dois é a resposta sozinho: são 42 g a 43 g por 100 g, e a conta é com o nutricionista. Se você quer os dois sabores, há kits mistos com duas ou três unidades."
         ],
-        "emphasis": "Para quem quer três panetones, o kit com um de frutas e dois de chocolate reúne os dois sabores e sai um pouco mais barato por unidade que os avulsos."
+        "emphasis": "Para quem quer três panetones, o kit com um de frutas e dois de chocolate reúne os dois sabores e reduz o preço por unidade em relação aos avulsos."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "O panetone Belive é bom? É bom, sim: pelo rótulo, os dois sabores são sem glúten, sem leite de vaca e sem açúcar adicionado, com ingredientes e tabela nutricional publicados na página; compare os números por 100 g na tabela acima.",
-          "O chocotone da Belive é o de chocolate? É: \"chocotone\" é o nome que a loja dá ao panetone de chocolate nos kits de 3, e não existe chocotone avulso.",
+          "O chocotone da Belive é o de chocolate? É: \"chocotone\" é o nome que a loja usa para o panetone de chocolate em parte dos kits, e não existe chocotone avulso.",
           "A Belive tem panetone sem açúcar? Tem, nos dois sabores: zero açúcar adicionado, adoçados com maltitol e glicosídeos de esteviol; o de frutas tem o açúcar da própria fruta, como mostra o capítulo dele.",
           "O panetone Belive tem leite ou glúten? O rótulo diz \"não contém glúten\" e a marca declara os dois sem leite e sem lactose; os dois levam leite de coco em pó e trazem amêndoas, ovo e soja na lista de alérgenos.",
           "O panetone Belive é saudável? O rótulo não responde isso: ele mostra calorias, carboidratos, açúcares e gordura de cada sabor, e a conta para o seu caso é com o nutricionista ou o médico.",
-          "Onde comprar o panetone Belive? No site oficial, avulso ou em kit de 3, com o cupom Belive MAUAD de 10%; o frete grátis muda por região, como mostra o capítulo do preço."
+          "Onde comprar o panetone Belive? No site oficial, avulso ou em kits de 2 e de 3 unidades, com o cupom Belive MAUAD de 10%; o frete grátis muda por região, como mostra o capítulo do preço."
         ]
       }
     ],
@@ -205032,7 +205076,7 @@ const reviewsChunk1: unknown[] = [
     "id": 790,
     "slug": "i-wanna-sleep-e-boa",
     "title": "I Wanna Sleep é boa? Travesseiros, melatonina e o que vale comprar da marca",
-    "seoTitle": "I Wanna Sleep é boa? Travesseiro Snow, cervical e melatonina",
+    "seoTitle": "I Wanna Sleep é boa? Travesseiros e melatonina",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -205409,7 +205453,7 @@ const reviewsChunk1: unknown[] = [
     "id": 791,
     "slug": "clea-store-e-boa",
     "title": "Cléa Store é boa? As camisetas, os bodies, a alfaiataria e o que vale comprar da marca",
-    "seoTitle": "Cléa Store é boa? Camiseta, bodies e alfaiataria pelo site",
+    "seoTitle": "Cléa Store é boa? Camisetas, bodies e alfaiataria de linho",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -206582,7 +206626,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "shein-vale-a-pena",
     "title": "SHEIN vale a pena? Quando compensa comprar e quando é melhor passar",
-    "seoTitle": "SHEIN vale a pena? Prazo, imposto e devolução antes de pagar",
+    "seoTitle": "SHEIN vale a pena? Prazo, imposto e devolução",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -208221,7 +208265,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "shein-tamanho",
     "title": "Tamanho na SHEIN: qual letra pedir, o tamanho brasileiro e como ler o guia de cada peça",
-    "seoTitle": "Tabela de tamanho SHEIN: P, M, G no Brasil (XS a XXL em cm)",
+    "seoTitle": "Tabela de tamanho SHEIN: P, M, G no Brasil (XS a XXL)",
     "type": "Guia de Tamanho",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -210985,8 +211029,8 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-renovacao-cupom-sonar20",
     "locale": "pt",
     "translationKey": "hostinger-renovacao-cupom",
-    "title": "Renovação Hostinger: preço, cupom SONAR20 e reembolso antes de pagar",
-    "seoTitle": "Renovação Hostinger: preço, SONAR20 e reembolso",
+    "title": "O cupom SONAR20 vale na renovação da Hostinger? Preço e reembolso",
+    "seoTitle": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
     "type": "Guia de Decisão",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -211256,7 +211300,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "en",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Hostinger renewal: price, SONAR20 coupon and refund before you pay",
-    "seoTitle": "Hostinger renewal: price, SONAR20 and refund",
+    "seoTitle": "Hostinger renewal with SONAR20? Read before renewing",
     "type": "Decision Guide",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -211520,7 +211564,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "es",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Renovación de Hostinger: precio, cupón SONAR20 y reembolso antes de pagar",
-    "seoTitle": "Renovación de Hostinger: precio, SONAR20 y reembolso",
+    "seoTitle": "¿Renovación Hostinger con SONAR20? Lee antes de renovar",
     "type": "Guía de decisión",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -211791,7 +211835,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "fr",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Renouvellement Hostinger : prix, code SONAR20 et remboursement avant de payer",
-    "seoTitle": "Renouvellement Hostinger : prix, SONAR20, remboursement",
+    "seoTitle": "Renouvellement Hostinger avec SONAR20 ? Avant de payer",
     "type": "Guide de décision",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -212055,7 +212099,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "de",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Hostinger-Verlängerung: Preis, Code SONAR20 und Erstattung vor dem Zahlen",
-    "seoTitle": "Hostinger-Verlängerung: Preis, SONAR20, Erstattung",
+    "seoTitle": "Hostinger-Verlängerung mit SONAR20? Vorher prüfen",
     "type": "Entscheidungsratgeber",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -212319,7 +212363,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "it",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Rinnovo Hostinger: prezzo, codice SONAR20 e rimborso prima di pagare",
-    "seoTitle": "Rinnovo Hostinger: prezzo, SONAR20 e rimborso",
+    "seoTitle": "Rinnovo Hostinger con SONAR20? Leggi prima di rinnovare",
     "type": "Guida alla decisione",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -212583,7 +212627,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ko",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "호스팅어 갱신: 가격, SONAR20 코드, 결제 전 환불 확인",
-    "seoTitle": "호스팅어 갱신: 가격, SONAR20, 환불",
+    "seoTitle": "Hostinger 갱신 전, SONAR20 되나요?",
     "type": "결정 가이드",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -212847,7 +212891,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ja",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Hostinger の更新：料金、SONAR20、支払う前の返金条件",
-    "seoTitle": "Hostinger の更新：料金・SONAR20・返金",
+    "seoTitle": "HostingerのSONAR20は更新に使える？",
     "type": "判断ガイド",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -213111,7 +213155,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hant",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Hostinger 續訂：價格、SONAR20 優惠碼與付款前的退款確認",
-    "seoTitle": "Hostinger 續訂：價格、SONAR20 與退款",
+    "seoTitle": "Hostinger 續訂能用 SONAR20？先看再續",
     "type": "決策指南",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -213375,7 +213419,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hans",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "Hostinger 续费：价格、SONAR20 优惠码与付款前的退款确认",
-    "seoTitle": "Hostinger 续费：价格、SONAR20 与退款",
+    "seoTitle": "Hostinger续费能用SONAR20吗？先看再续",
     "type": "决策指南",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -214197,7 +214241,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que a loja vende",
         "paragraphs": [
-          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. A Super Aveia, nos dois sabores, estava esgotada na consulta mais recente e por isso não tem link de compra aqui. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e, para a campanha, no artigo de Black Friday entre os relacionados."
+          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e nos guias entre os relacionados."
         ],
         "comparisonTable": {
           "headers": [
@@ -214258,7 +214302,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Entrega e frete",
         "paragraphs": [
-          "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. Na Black, o frete grátis depende de um mínimo de compra que muda por estado: R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS; nos outros estados, o frete sai pelo CEP no checkout. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; hoje a loja não mostra desconto extra no Pix.",
+          "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. O frete também é calculado pelo CEP, na etapa Entrega do checkout, depois da identificação: é lá que aparece o valor para a sua região. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; nos nossos testes a loja não mostrava desconto extra no Pix.",
           "Esse é o ponto que mais pesa. No Reclame Aqui, o problema mais citado na aba Geral do perfil da HolyFoods, que soma até 3 anos, é \"produto não recebido\", e as reclamações recentes falam de atraso, pedido marcado como entregue sem ter chegado, mercadoria faltando e cancelamento com reembolso. O que fazer:"
         ],
         "bullets": [
@@ -214284,7 +214328,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "Na consulta de novembro de 2026, a HolyFoods tinha nota 7,6, reputação Boa, na aba de 6 meses. Das 252 reclamações recebidas, 141 tinham avaliação; entre as avaliadas, 91,4% foram resolvidas e 52,1% declararam intenção de voltar a fazer negócio. Todas as recebidas nessa aba tinham resposta. Em 2025, a nota era 8,1, Ótima. Os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
+          "Na consulta de dezembro de 2026, referente à janela de junho a novembro de 2026 (aba de 6 meses), a HolyFoods tinha nota 7,2, reputação Boa. Das 215 reclamações recebidas, 212 foram respondidas (98,6%, com 3 aguardando resposta) e 113 tinham avaliação; entre as avaliadas, 86,7% foram resolvidas e 47,8% declararam intenção de voltar a fazer negócio. Em 2025, a nota fechou em 8,1, Ótima. Todos os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -214298,14 +214342,14 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras com o código EMCASA, que dá 15% OFF em todo o site da loja online. As condições vigentes estão na página do [cupom HolyFoods](/cupons/holyfoods).",
           "O código entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e cole nessa tela. Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
-          "A loja está com a Black da Holy, 30% de desconto no site todo, enquanto a campanha estiver no ar. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. O kit da Black entra na sacola como itens avulsos, e fora da campanha a loja tem desconto progressivo por quantidade; nesses dois casos, confira a linha de desconto antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os 30% e os kits estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
+          "Na Black da Holy, a loja deu 30% de desconto no site todo. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. Fora da campanha, não testamos o EMCASA com o desconto progressivo por quantidade que a loja tinha antes dela: confira a linha \"Descontos\" antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os preços e os kits da Black estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
         ]
       },
       {
         "heading": "HolyFoods é confiável? O que pesa",
         "paragraphs": [
-          "Pelos dados públicos, dá para comprar: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita unidade provada. Do lado do Reclame Aqui, a empresa responde a todas as reclamações e resolve cerca de nove em cada dez das avaliadas nos últimos 6 meses (91,4%).",
-          "O ponto de atenção é a entrega: a queixa mais citada é pedido que não chegou, e a nota de 2025 para cá caiu. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
+          "Pelos dados públicos, dá para comprar, com acompanhamento próximo da entrega: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita uma unidade provada. No Reclame Aqui, a empresa respondeu 98,6% das reclamações dos últimos 6 meses e resolveu 86,7% das avaliadas.",
+          "O ponto de atenção é a entrega e a queda recente nos indicadores: a queixa mais citada na aba Geral é pedido que não chegou (29,07%), a nota recuou de 8,1 em 2025 para 7,2 nos 6 meses e menos da metade de quem avaliou no semestre (47,8%) disse que voltaria a comprar. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
           "Se for comprar, entre pelo holyfoods.com.br, confira o CNPJ no rodapé, guarde o número do pedido e veja o desconto antes de pagar."
         ]
       },
@@ -214355,7 +214399,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/cSGGCKqv4VU",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "bodyDatesReason": "reclame-aqui",
@@ -214373,10 +214417,10 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "HolyFoods no Reclame Aqui: reputação Boa nos últimos 6 meses, nota 7,6 e 91,4% das avaliadas resolvidas. Veja as queixas mais comuns e o que conferir se o pedido atrasar.",
-    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. No Reclame Aqui: reputação Boa, nota 7,6, 91,4% das avaliadas resolvidas e as queixas mais comuns.",
+    "description": "HolyFoods no Reclame Aqui: veja a reputação atual, os indicadores das quatro abas do perfil, as queixas mais comuns de entrega e o que conferir se o pedido atrasar.",
+    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. Veja a reputação da marca no Reclame Aqui, as principais queixas de entrega e como a loja responde.",
     "publishedAt": "5 de novembro de 2026",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "publishedAtISO": "2026-11-05",
     "draft": false,
     "isNew": true,
@@ -214388,13 +214432,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, com atenção à entrega: nos 6 meses até outubro de 2026, a HolyFoods tem reputação Boa, nota 7,6, 100% das reclamações respondidas e 91,4% de solução entre as avaliadas. O principal ponto de atenção é a entrega: produto não recebido lidera os problemas da aba Geral. O EMCASA dá 15% OFF no site da loja."
+          "Dá para comprar, mas com atenção redobrada à entrega: nos 6 meses de junho a novembro de 2026, a HolyFoods mantém reputação Boa (nota 7,2), com 98,6% das reclamações respondidas e 86,7% de solução entre as avaliadas, mas só 47,8% de quem avaliou diz que voltaria a fazer negócio. Produto não recebido lidera o histórico da aba Geral (29,07%). No site oficial, o EMCASA dá 15% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "A tabela reúne as quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em novembro de 2026. As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
+          "A tabela reúne quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em dezembro de 2026 (há também a aba encerrada de 2024, Ótima, nota 8,2). As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
         ],
         "comparisonTable": {
           "headers": [
@@ -214414,80 +214458,80 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
-              "7,6",
-              "7,6",
+              "7,2",
+              "7,5",
               "8,1",
-              "7,9"
+              "7,8"
             ],
             [
               "Reclamações recebidas",
-              "252",
-              "525",
-              "292",
-              "1.015"
+              "215",
+              "532",
+              "291",
+              "1.032"
             ],
             [
               "Respondidas",
+              "98,6%",
+              "99,4%",
               "100%",
-              "100%",
-              "100%",
-              "99,8%"
+              "99,4%"
             ],
             [
               "Aguardando resposta",
+              "3",
+              "3",
               "0",
-              "0",
-              "0",
-              "2"
+              "6"
             ],
             [
               "Avaliadas",
-              "141",
-              "313",
-              "218",
-              "675"
+              "113",
+              "312",
+              "217",
+              "680"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "91,4%",
-              "87,2%",
-              "88,1%",
-              "87,7%"
+              "86,7%",
+              "86,8%",
+              "88,0%",
+              "87,5%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "52,1%",
-              "56,7%",
-              "67,9%",
-              "63,2%"
+              "47,8%",
+              "55,9%",
+              "67,7%",
+              "62,9%"
             ],
             [
               "Nota média do consumidor",
-              "5,96",
-              "6",
-              "7,11",
+              "5,73",
+              "6,01",
+              "7,12",
               "6,59"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 15 h",
+              "1 dia e 16 h",
               "2 dias e 17 h",
               "1 dia e 9 h",
-              "2 dias e 5 h"
+              "2 dias e 4 h"
             ]
           ],
-          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de maio a outubro de 2026. 12 meses: de novembro de 2025 a outubro de 2026. 2025: o ano inteiro. Geral: até 3 anos, de novembro de 2023 a novembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
+          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de junho a novembro de 2026. 12 meses: de dezembro de 2025 a novembro de 2026. 2025: o ano inteiro. Geral: até 3 anos, até o começo de dezembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
         },
         "postParagraphs": [
-          "As 252 reclamações dos 6 meses, as 525 de 12 meses e as 1.015 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
+          "As 215 reclamações dos 6 meses, as 532 de 12 meses e as 1.032 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
         ]
       },
       {
         "heading": "O que a nota e a faixa medem (e o que não medem)",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende as reclamações registradas na plataforma. Ela não mede o sabor, a composição nem a qualidade dos produtos, e muda com o tempo: confira o perfil no dia em que for comprar.",
-          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e na Ótima em 2025. O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
-          "A nota 7,6 é a que a plataforma calcula para o período. A nota média do consumidor, 5,96 nos 6 meses, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 141 nos 6 meses, e não para todos os clientes da loja."
+          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e fechou na Ótima em 2024 (8,2) e em 2025 (8,1). O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
+          "A nota 7,2 é a que a plataforma calcula para os 6 meses. A nota média do consumidor, 5,73 no mesmo recorte, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 113 nos 6 meses, e não para todos os clientes da loja."
         ]
       },
       {
@@ -214496,19 +214540,19 @@ const reviewsChunk1: unknown[] = [
           "O perfil mostra estes pontos a favor da HolyFoods:"
         ],
         "bullets": [
-          "Reputação Boa e nota 7,6 nos 6 meses, e reputação Ótima com nota 8,1 em 2025.",
-          "100% das reclamações respondidas nos 6 meses, nos 12 meses e em 2025, sem nenhuma aguardando. Na aba Geral, são 99,8% respondidas e 2 aguardando resposta.",
-          "Tempo médio de resposta de 1 dia e 15 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
-          "Entre as 141 reclamações avaliadas nos 6 meses, 91,4% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
-          "Na aba Geral, 63,2% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
+          "Reputação Boa e nota 7,2 nos 6 meses, após encerrar 2024 (8,2) e 2025 (8,1) como Ótima.",
+          "Índice alto de resposta: 98,6% nos 6 meses (212 de 215, com 3 aguardando), 99,4% nos 12 meses e na aba Geral, e 100% em 2025.",
+          "Tempo médio de resposta de 1 dia e 16 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
+          "Entre as 113 reclamações avaliadas nos 6 meses, 86,7% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
+          "Na aba Geral, 62,9% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
           "O perfil informa que a empresa está no Reclame Aqui há 5 anos e a coloca em 9º lugar no ranking de melhor empresa da categoria Alimentos Diet e Light."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Nos 6 meses, a nota (7,6), a nota média do consumidor (5,96) e a parcela que voltaria a fazer negócio (52,1% das avaliadas) ficam abaixo das de 2025 (8,1, 7,11 e 67,9%). A tabela mostra a queda, mas não explica o motivo.",
-          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,26%; produto Outro Tipo de produto/Serviço, com 9,46%; e categoria Não categorizado, com 8,87%. Esses percentuais são da aba Geral e não se aplicam aos 6 meses. O Reclame Aqui publica só o agrupamento, e não quantas pessoas se queixam de cada coisa dentro dele.",
+          "Nos 6 meses, a nota (7,2), a nota média do consumidor (5,73) e a parcela que voltaria a fazer negócio (47,8% das avaliadas, abaixo da metade) recuaram em relação a 2025 (8,1, 7,12 e 67,7%). Também passaram a constar 3 reclamações aguardando resposta nos 6 meses. A tabela mostra a queda, mas não explica sozinha o motivo.",
+          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,07% (300 registros), seguido de Atraso na entrega (244); produto Outro Tipo de produto/Serviço, com 9,69% (100); e categoria Não categorizado, com 9,21% (95). Esses percentuais são da aba Geral e não se aplicam isoladamente aos 6 meses.",
           "Para quem compra, o recado prático é a entrega: confira o rastreio e as quantidades ao receber, como no próximo capítulo."
         ]
       },
@@ -214538,20 +214582,20 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na HolyFoods?",
         "paragraphs": [
-          "De um lado, reputação Boa, todas as reclamações dos 6 meses respondidas e 91,4% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral, e a nota e a vontade de voltar a comprar caíram em relação a 2025. Dá para comprar com o pedido acompanhado de perto.",
+          "De um lado, reputação Boa (7,2), 98,6% das reclamações dos 6 meses respondidas e 86,7% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral e menos da metade de quem avaliou nos últimos 6 meses (47,8%) disse que voltaria a fazer negócio, abaixo do patamar de 2025. Dá para comprar, mas com folga de prazo e o pedido acompanhado de perto.",
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras feitas com o EMCASA, o [cupom HolyFoods](/cupons/holyfoods). Os números deste artigo vêm do perfil público no Reclame Aqui e não mudam por causa disso.",
-          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e cole nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
+          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando no campo \"Cupom (opcional)\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e digite nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
           "A Cecília comprou um kit da HolyFoods pelo TikTok Shop antes da parceria: a abertura da caixa e o risoto feito em casa estão no vídeo do fim do artigo."
         ],
-        "emphasis": "Loja que responde a tudo e resolve a maior parte das avaliadas passa no teste. O cuidado que fica é com a entrega: acompanhe o pedido do começo ao fim."
+        "emphasis": "A HolyFoods responde quase tudo e resolve a maior parte das queixas avaliadas, mas a entrega pesa e menos da metade voltaria a comprar nos últimos 6 meses: compre com folga de prazo e acompanhe o rastreio do começo ao fim."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações e produto não recebido lidera os problemas da aba Geral.",
-          "Qual a nota da HolyFoods no Reclame Aqui? Nos 6 meses e nos 12 meses, 7,6; em 2025, 8,1; na aba Geral, 7,9. A nota muda com o tempo, então confira o perfil.",
-          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação aparece como Boa nos 6 meses e como Ótima em 2025.",
-          "A HolyFoods responde e resolve as reclamações? Respondeu 100% nos 6 meses, em média em 1 dia e 15 horas. Entre as 141 avaliadas, 91,4% aparecem como resolvidas; o índice vale só para as avaliadas.",
+          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações, mas menos da metade de quem avaliou nesse recorte voltaria a comprar e produto não recebido lidera os problemas da aba Geral.",
+          "Qual a nota da HolyFoods no Reclame Aqui? Na leitura mais recente, a nota é 7,2 na aba de 6 meses, 7,5 na de 12 meses e 7,8 na Geral, todas na faixa Boa. A nota muda com o tempo, então confira o perfil.",
+          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação atual da janela de 6 meses aparece como Boa.",
+          "A HolyFoods responde e resolve as reclamações? Na aba de 6 meses, respondeu 98,6% das reclamações (212 de 215), em média em 1 dia e 16 horas. Entre as 113 avaliadas, 86,7% aparecem como resolvidas e 47,8% voltariam a fazer negócio.",
           "O que fazer se o pedido da HolyFoods não chegou? Consulte o rastreio e fale com a loja pelo WhatsApp ou por contato@holyfoods.com.br, com o número do pedido. A garantia de 30 dias trata de produto já recebido."
         ]
       }
@@ -214627,30 +214671,30 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que é o EMCASA",
         "paragraphs": [
           "Se a compra é no site oficial da HolyFoods, o cupom HolyFoods da parceria é o EMCASA: 15% OFF em todo o site, de sopa e macarrão a risoto e pack. A HolyFoods vende refeições para preparar em casa, que se guardam fechadas na despensa; o cupom é o benefício para quem acompanha o Em Casa com Cecília.",
-          "O cupom vale para tudo o que a loja vende: as sopas [Canja da Mamãe](https://www.holyfoods.com.br/products/canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Sopa da Vovó](https://www.holyfoods.com.br/products/sopa-da-vovo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Sopa Low Carb](https://www.holyfoods.com.br/products/sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os macs [Queijo](https://www.holyfoods.com.br/products/novo-mac-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Alfredo](https://www.holyfoods.com.br/products/novo-mac-alfredo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Bolonha](https://www.holyfoods.com.br/products/mac-bolonha?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Caipira](https://www.holyfoods.com.br/products/mac-caipira?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os risotos [Funghi](https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Al Mare](https://www.holyfoods.com.br/products/risoto-al-mare?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e os packs de sopa, como o [Pack Canja da Mamãe](https://www.holyfoods.com.br/products/pack-canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e o [Pack Sopa Low Carb](https://www.holyfoods.com.br/products/pack-sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz). Na consulta mais recente, cada avulso estava por R$ 13,93 e cada pack por R$ 41,93, já com os 30% da campanha da loja.",
+          "O cupom vale para tudo o que a loja vende: as sopas [Canja da Mamãe](https://www.holyfoods.com.br/products/canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Sopa da Vovó](https://www.holyfoods.com.br/products/sopa-da-vovo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Sopa Low Carb](https://www.holyfoods.com.br/products/sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os macs [Queijo](https://www.holyfoods.com.br/products/novo-mac-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Alfredo](https://www.holyfoods.com.br/products/novo-mac-alfredo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Bolonha](https://www.holyfoods.com.br/products/mac-bolonha?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Caipira](https://www.holyfoods.com.br/products/mac-caipira?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os risotos [Funghi](https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Al Mare](https://www.holyfoods.com.br/products/risoto-al-mare?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e os packs de sopa, como o [Pack Canja da Mamãe](https://www.holyfoods.com.br/products/pack-canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e o [Pack Sopa Low Carb](https://www.holyfoods.com.br/products/pack-sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz). Na Black da loja, cada avulso estava por R$ 13,93 e cada pack por R$ 41,93, já com os 30% da campanha.",
           "Quem busca cupom de primeira compra encontra aqui o nosso código e nenhum outro: o EMCASA é o que a parceria dá, e é o que a linha de desconto vai mostrar. O botão desta página leva à loja, mas não aplica o código: você copia o EMCASA e digita na hora de finalizar.",
-          "O desconto sai do preço que está no carrinho. Nos dois testes da Black, os 15% foram aplicados ao preço que já tinha a promoção da loja. Confira o valor descontado e o total antes de pagar.",
+          "O desconto sai do preço que está no carrinho. Nos dois testes, feitos na Black da loja, os 15% foram aplicados ao preço que já tinha a promoção. Confira o valor descontado e o total antes de pagar.",
           "No vídeo do fim do artigo, a Cecília prepara o Mac Queijo na panela."
         ]
       },
       {
         "heading": "1. Monte o carrinho e clique em \"Finalizar compra\"",
         "paragraphs": [
-          "Escolha o que quer e abra o carrinho. O carrinho lateral mostra os itens, o aviso da promoção da loja e o frete, mas não tem campo de cupom. O código é digitado na tela seguinte.",
+          "Escolha o que quer e abra o carrinho. O carrinho lateral mostra os itens, mas não tem campo de cupom nem o valor do frete. O código é digitado na tela seguinte.",
           "Clique em \"Finalizar compra\". O endereço muda para seguro.holyfoods.com.br, e é assim mesmo: o checkout é da própria loja, com o mesmo carrinho."
         ]
       },
       {
         "heading": "2. Digite o EMCASA e clique em \"Adicionar\"",
         "paragraphs": [
-          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo do pedido. Ao clicar, abre o campo \"Código do cupom\": digite EMCASA, sem espaço antes ou depois, e clique em \"Adicionar\". Copiar pelo botão desta página evita erro de digitação. Não use o campo \"Cartão-presente\": ele não aceita o EMCASA.",
+          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo do pedido. Ao clicar, abre o campo \"Cupom (opcional)\": digite EMCASA, sem espaço antes ou depois, e clique em \"Adicionar\". Copiar pelo botão desta página evita erro de digitação.",
           "Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido; em outro, a loja abriu com um cupom de campanha no campo, e foi preciso tirá-lo."
         ]
       },
       {
         "heading": "3. Confira o desconto antes de pagar",
         "paragraphs": [
-          "Confira três coisas no resumo do pedido: a linha de desconto (nos nossos testes, \"Cupom de desconto\" ou \"Descontos\"), o valor de cada item e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
+          "Confira três coisas no resumo do pedido: a linha \"Descontos\", o valor de cada item e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
         ],
         "image": "/images/reviews/holyfoods/cupom-holyfoods-checkout-com-cupom.webp",
         "imageAlt": "Resumo da compra na HolyFoods com a linha Descontos e o aviso Cupom EMCASA adicionado",
@@ -214661,14 +214705,14 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Por que o carrinho não aceita o código",
         "paragraphs": [
-          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. No carrinho lateral, o que existe é o aviso da promoção e o frete; o cupom só é lido na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
+          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. O carrinho lateral só lista os itens; o cupom só é lido na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
           "Na dúvida, o caminho é sempre o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA, \"Adicionar\"."
         ]
       },
       {
         "heading": "Onde o código valeu",
         "paragraphs": [
-          "Nos dois carrinhos de teste, o EMCASA entrou sobre produtos que já estavam com 30% OFF da Black da loja. A tabela mostra o total antes do cupom, o desconto que o checkout mostrou e o total final."
+          "Nos dois carrinhos de teste, feitos na Black da loja, o EMCASA entrou sobre produtos que já estavam com 30% OFF. A tabela mostra o total antes do cupom, o desconto que o checkout mostrou e o total final."
         ],
         "comparisonTable": {
           "headers": [
@@ -214685,7 +214729,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 59,32"
             ],
             [
-              "Dois packs de sopa + 18 massas e risotos, a composição do [Despensa Cheia](https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com frete grátis",
+              "Dois packs de sopa + 18 massas e risotos, a composição do [Despensa Cheia](https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz)",
               "R$ 334,60",
               "−R$ 50,19",
               "R$ 284,41"
@@ -214707,17 +214751,17 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Soma com a Black; o desconto progressivo não foi testado",
+        "heading": "Somou com a Black; o desconto progressivo não foi testado",
         "paragraphs": [
-          "Com a Black, somou: nos dois testes, o código entrou por cima dos 30% que já estavam no preço. Nesta campanha, os 30% ficam no lugar do desconto progressivo por quantidade.",
-          "Fora da Black, o desconto progressivo volta, e se o EMCASA soma com ele não foi testado. Se você comprar depois da campanha, a linha de desconto no checkout é quem diz: o que ela mostrar vale mais que este texto."
+          "Com a Black, somou: nos dois testes, o código entrou por cima dos 30% que já estavam no preço. Na campanha, os 30% ficaram no lugar do desconto progressivo por quantidade.",
+          "Fora da Black, não testamos o EMCASA com o desconto progressivo por quantidade que a loja tinha antes dela. Se você comprar depois da campanha, a linha \"Descontos\" no checkout é quem diz: o que ela mostrar vale mais que este texto."
         ]
       },
       {
-        "heading": "Frete grátis e kits",
+        "heading": "Frete e kits",
         "paragraphs": [
-          "O cupom não dá frete grátis: o frete grátis é da loja, por um mínimo de cada região, e o EMCASA só tira 15% dos produtos. A loja informa: na Black, o frete é grátis a partir de R$ 199 em SP; R$ 249 em RJ, MG, DF e PR; R$ 289 em GO, SC, ES e RS. Nos demais estados, o frete e o prazo aparecem no checkout. Não conseguimos confirmar se o mínimo conta o valor antes ou depois do EMCASA: o frete só aparece depois de CPF e endereço, e o valor para o seu CEP está no checkout.",
-          "Os kits da Black (Descoberta, Rotina Resolvida e Despensa Cheia) não têm página de produto: o botão da home põe cada item avulso no carrinho. O segundo teste da tabela tem exatamente a composição e o preço do Despensa Cheia, e o código entrou. Os outros dois kits entram do mesmo jeito, como itens avulsos, mas não passaram pelo nosso checkout: a linha de desconto é quem confirma."
+          "O cupom não dá frete grátis: o EMCASA só tira 15% dos produtos. O frete e o prazo são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. É lá que aparece o valor para a sua região. A loja leva até 3 dias úteis para preparar e postar o pedido.",
+          "Os kits da Black (Descoberta, Rotina Resolvida e Despensa Cheia) não tinham página de produto: o botão da home punha cada item avulso no carrinho. O segundo teste da tabela tinha exatamente a composição e o preço do Despensa Cheia, e o código entrou. Em kit que entra no carrinho como itens avulsos, a linha \"Descontos\" é quem confirma o cupom."
         ],
         "images": [
           {
@@ -214733,7 +214777,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Pix e parcelamento",
         "paragraphs": [
           "A HolyFoods aceita Pix e cartão de crédito. No cartão, o parcelamento vai até 3x sem juros: num pedido de R$ 205,80, por exemplo, o checkout mostrou 3x de R$ 68,60 sem juros.",
-          "Hoje a loja não mostra desconto extra no Pix, então não some um Pix ao EMCASA: o desconto do seu pedido é o dos 15% do cupom, mais a promoção que já estiver no preço. Se a loja passar a mostrar um desconto no Pix, ele aparece na hora do pagamento, e a conta vale o que o checkout mostrar."
+          "Nos nossos testes a loja não mostrava desconto extra no Pix, então não some um Pix ao EMCASA: o desconto do seu pedido é o dos 15% do cupom, mais a promoção que já estiver no preço. Se a loja passar a mostrar um desconto no Pix, ele aparece na hora do pagamento, e a conta vale o que o checkout mostrar."
         ]
       },
       {
@@ -214749,11 +214793,10 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Digitou no carrinho.** O carrinho lateral não tem campo de cupom. Vá em \"Finalizar compra\" e use \"Inserir cupom de desconto\".",
-          "**Colou no campo \"Cartão-presente\".** Ele só aceita cartão-presente. O EMCASA vai em \"Inserir cupom de desconto\", no campo \"Código do cupom\".",
           "**Esqueceu de clicar em \"Adicionar\".** Só digitar não basta: o desconto aparece no resumo depois do clique.",
           "**Código com espaço.** Digite EMCASA sem espaço antes ou depois. O botão de copiar desta página evita isso.",
           "**Entrou pelo link da parceria e esperou o código pronto.** O link abre a loja, mas não aplica o cupom: copie o EMCASA e digite no checkout.",
-          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, remova-o e cole o EMCASA em \"Código do cupom\".",
+          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, remova-o e cole o EMCASA em \"Cupom (opcional)\".",
           "**Aviso de uso.** Se o checkout mostrar aviso de que o cupom já foi usado, a recusa vem da loja: não prometemos que o código vale mais de uma vez no mesmo e-mail.",
           "**Loja física, revenda ou Mercado Livre.** O código é da loja online."
         ],
@@ -214764,7 +214807,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quando o cupom vale a pena",
         "paragraphs": [
-          "Na compra pelo site oficial, o EMCASA dá 15% de desconto sobre os produtos. Aplique na tela de finalizar e confira o desconto. Os preços e os kits da campanha estão no [guia de Black Friday da HolyFoods](/reviews/black-friday-holyfoods).",
+          "Na compra pelo site oficial, o EMCASA dá 15% de desconto sobre os produtos. Aplique na tela de finalizar e confira o desconto. Os preços e os kits da Black estão no [guia de Black Friday da HolyFoods](/reviews/black-friday-holyfoods).",
           "Passe do cupom quando a compra é na loja física, na revenda ou no Mercado Livre, ou quando o checkout não mostra a linha do desconto. Para quem compra pela primeira vez, a garantia de satisfação de 30 dias da loja aceita uma unidade aberta, desde que as demais estejam fechadas."
         ],
         "emphasis": "Nos dois testes, o EMCASA descontou R$ 10,47 e R$ 50,19. Para o seu pedido, compare o total com produtos e frete depois de aplicar o código."
@@ -214773,11 +214816,11 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Tem cupom de primeira compra na HolyFoods? O nosso é o EMCASA: 15% OFF em todo o site, digitado na tela \"Finalizar compra\". Não prometemos outro código; o passo a passo está acima.",
-          "O cupom EMCASA soma com a Black da HolyFoods? Nos nossos testes, sim: o código entrou sobre os 30% da campanha. Os números estão em \"Onde o código valeu\".",
-          "O EMCASA vale nos kits da HolyFoods? Os kits entram no carrinho como itens avulsos, e um carrinho com a composição do Despensa Cheia aceitou o código. Confira a linha de desconto no checkout.",
-          "O que faço se já aparecer outro cupom no checkout? Remova o código que estiver aplicado, abra \"Inserir cupom de desconto\", cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+          "O cupom EMCASA soma com a Black da HolyFoods? Nos nossos testes, somou: o código entrou sobre os 30% da campanha. Os números estão em \"Onde o código valeu\".",
+          "O EMCASA vale nos kits da HolyFoods? Os kits da Black entravam no carrinho como itens avulsos, e um carrinho com a composição do Despensa Cheia aceitou o código. Confira a linha de desconto no checkout.",
+          "O que faço se já aparecer outro cupom no checkout? Remova o código que estiver aplicado, abra \"Inserir cupom de desconto\", cole o EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\".",
           "Onde coloco o cupom na HolyFoods? Na tela \"Finalizar compra\", em \"Inserir cupom de desconto\". O carrinho lateral não tem esse campo.",
-          "Posso pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então não conte com um Pix somado ao EMCASA.",
+          "Posso pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então não conte com um Pix somado ao EMCASA.",
           "O cupom vale na loja física ou no Mercado Livre? Não: o EMCASA é da loja online. No Mercado Livre vale o preço do anúncio, que você vê [pelo link da marca](https://meli.la/2mjWEVp)."
         ]
       }
@@ -214815,7 +214858,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/EFJy5dJudpw",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 829,
@@ -214833,11 +214876,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e o mínimo do frete grátis.",
-    "metaDescription": "Black Friday HolyFoods: use o cupom EMCASA e tire mais 15% por cima dos 30% do site, na tela de finalizar a compra. Veja os kits, o frete e a garantia.",
+    "description": "A Black da HolyFoods deu 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja os kits da campanha, a conta das sopas por 100 g e como era o frete.",
+    "metaDescription": "O cupom EMCASA tirou mais 15% por cima dos 30% da Black Friday da HolyFoods, na tela de finalizar a compra. Veja os kits da campanha, o frete e a garantia.",
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/black-friday-holyfoods-capa-v2.webp",
@@ -214848,21 +214891,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A HolyFoods está na Black: são 30% no site todo, já aplicados nos preços, sem cupom. O [cupom HolyFoods](/cupons/holyfoods) EMCASA tira mais 15% e, nos nossos testes, somou com esses 30%, mas só entra na tela de finalizar a compra. A loja não publicou o fim da campanha, então o que decide é qual kit levar: veja a comparação abaixo."
+          "A Black da HolyFoods, com 30% no site todo já aplicados nos preços, foi até 03/12. O [cupom HolyFoods](/cupons/holyfoods) EMCASA segue ativo, com 15% OFF em todo o site, e nos nossos testes somou com esses 30% na tela de finalizar a compra. Os preços e os kits abaixo são o registro da campanha."
         ]
       },
       {
-        "heading": "O que é a Black da Holy e até quando vale",
+        "heading": "O que foi a Black da Holy",
         "paragraphs": [
-          "A Black da Holy já está no ar e não pede cupom: a faixa do topo da loja anuncia 30% OFF no site todo, e os 30% já estão no preço, nos avulsos e nos kits. Na sacola aparece o aviso \"30% OFF já aplicado nos preços\".",
-          "A loja informa: nesta campanha, os 30% substituem o desconto progressivo por quantidade que ela tem fora da Black. Ou seja, o preço das tabelas abaixo já é o da Black; o que se soma por cima é o EMCASA, no capítulo do cupom.",
-          "A faixa traz um contador, mas ele não marca data, e a loja não publicou o fim: a Black vale enquanto a campanha estiver no ar. Quem precisa do pedido até um dia certo confere o preço na loja na hora de fechar."
+          "A Black da Holy não pedia cupom: a faixa do topo da loja anunciava 30% OFF no site todo, e os 30% já estavam no preço, nos avulsos e nos kits. Na sacola aparecia o aviso \"30% OFF já aplicado nos preços\".",
+          "A loja informou que, na campanha, os 30% ficaram no lugar do desconto progressivo por quantidade que ela tinha fora da Black. Ou seja, o preço das tabelas abaixo é o da Black; o que se somou por cima foi o EMCASA, no capítulo do cupom. Não testamos o EMCASA com o desconto progressivo.",
+          "A faixa trazia um contador sem data. Com a campanha encerrada, o preço que vale é o que a loja mostra na hora de fechar o pedido."
         ]
       },
       {
-        "heading": "Os kits da Black: o que vem em cada um e quanto custa por refeição",
+        "heading": "Os kits da Black: o que vinha em cada um e quanto custava por refeição",
         "paragraphs": [
-          "Kit maior não é desconto maior: os três custam a soma dos avulsos já com os 30%, e o que muda é a quantidade e se vem sopa. Eles ficam na home da loja, na seção \"Escolha seu kit da Black\", e para quem nunca pediu a loja indica o Descoberta. O nome de cada kit abaixo leva à página de kits da loja, e cada item entra na sacola como avulso. O link não aplica o cupom."
+          "Kit maior não era desconto maior: os três custavam a soma dos avulsos já com os 30%, e o que mudava era a quantidade e se vinha sopa. Eles ficavam na home da loja, na seção \"Escolha seu kit da Black\", e para quem nunca tinha pedido a loja indicava o Descoberta. O nome de cada kit abaixo leva à página de kits da loja, e cada item entrava na sacola como avulso. O link não aplica o cupom."
         ],
         "comparisonTable": {
           "headers": [
@@ -214898,16 +214941,16 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da loja no começo de novembro, iguais em meados do mês, já com os 30%; o \"de\" é o preço de lista e o \"por refeição\" é a conta da loja, que conta cada sachê de pack como uma refeição."
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços da tabela: multiplique o avulso pelo número de itens e chega no preço de cada kit, nem um centavo a menos. Massa e risoto custam R$ 13,93 a unidade em qualquer kit, e cada unidade é uma refeição.",
-          "A média de R$ 8,81 do Despensa Cheia mistura duas coisas. Dos R$ 334,60, R$ 250,74 são as 18 massas e risotos, a R$ 13,93 cada, e R$ 83,86 são os dois packs de sopa, com 20 sachês a R$ 4,19. Quem não quer sopa não ganha nada no kit grande; quem quer sopa pode comprar só os packs.",
-          "A home da loja também mostra o [Projeto 30 Dias](https://www.holyfoods.com.br/products/projeto-30-dias?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com três packs de sopa: são 30 sachês por R$ 125,79, os mesmos R$ 4,19 por sachê do pack avulso.",
-          "O Mac Queijo vem nos três kits; no vídeo do fim do artigo, a Cecília prepara um na panela."
+          "Conta nossa, pelos preços da tabela: multiplique o avulso pelo número de itens e chega no preço de cada kit, nem um centavo a menos. Massa e risoto custavam R$ 13,93 a unidade em qualquer kit, e cada unidade é uma refeição.",
+          "A média de R$ 8,81 do Despensa Cheia misturava duas coisas. Dos R$ 334,60, R$ 250,74 eram as 18 massas e risotos, a R$ 13,93 cada, e R$ 83,86 eram os dois packs de sopa, com 20 sachês a R$ 4,19. Quem não queria sopa não ganhava nada no kit grande; quem queria sopa podia comprar só os packs.",
+          "A home da loja também mostrava o [Projeto 30 Dias](https://www.holyfoods.com.br/products/projeto-30-dias?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com três packs de sopa: eram 30 sachês por R$ 125,79, os mesmos R$ 4,19 por sachê do pack avulso.",
+          "O Mac Queijo vinha nos três kits; no vídeo do fim do artigo, a Cecília prepara um na panela."
         ],
         "images": [
           {
             "src": "/images/reviews/holyfoods/black-friday-holyfoods-risoto-funghi.webp",
             "alt": "Prato de Risoto Funghi da HolyFoods com a caixa do produto ao fundo, em foto oficial da loja",
-            "caption": "Risoto Funghi servido, um dos sabores dos kits da Black. Foto oficial da HolyFoods.",
+            "caption": "Risoto Funghi servido, um dos sabores que vinham nos kits da Black. Foto oficial da HolyFoods.",
             "objectFit": "square",
             "href": "https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz"
           }
@@ -214916,7 +214959,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Avulsos e packs: o que cada embalagem rende",
         "paragraphs": [
-          "Fora dos kits, as sopas avulsas, o risoto e o mac custam o mesmo na Black, então o que decide é o que cada embalagem rende."
+          "Fora dos kits, as sopas avulsas, o risoto e o mac custavam o mesmo na Black, então o que decidia era o que cada embalagem rende."
         ],
         "comparisonTable": {
           "headers": [
@@ -214978,8 +215021,8 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da loja no começo de novembro, iguais em meados do mês, com os 30% já no preço; o rendimento é o da página de cada produto."
         },
         "postParagraphs": [
-          "Sopa avulsa e pack não se comparam pela porção, porque as porções têm tamanhos diferentes: a avulsa rende 4 porções de 250 g, a R$ 3,48 cada, e o sachê do pack rende uma porção de 350 ml, a R$ 4,19. A régua que vale é o peso da mistura seca. A Sopa da Vovó avulsa traz 130 g de mistura e o pack, 430 g: por 100 g, a avulsa sai a R$ 10,72 e o pack, a R$ 9,75, cerca de 9% a menos. Pelo rendimento preparado, a conta aponta para o mesmo lado: R$ 13,93 por litro na avulsa e R$ 11,98 por litro no pack.",
-          "O pack só compensa para quem vai tomar os dez sachês; para provar um sabor, a avulsa custa um terço do pack. A conta por sabor está em [HolyFoods é boa?](/reviews/holyfoods-e-boa).",
+          "Sopa avulsa e pack não se comparam pela porção, porque as porções têm tamanhos diferentes: a avulsa rende 4 porções de 250 g, a R$ 3,48 cada na campanha, e o sachê do pack rende uma porção de 350 ml, a R$ 4,19. A régua que vale é o peso da mistura seca. A Sopa da Vovó avulsa traz 130 g de mistura e o pack, 430 g: por 100 g, a avulsa saía a R$ 10,72 e o pack, a R$ 9,75, cerca de 9% a menos. Pelo rendimento preparado, a conta aponta para o mesmo lado: R$ 13,93 por litro na avulsa e R$ 11,98 por litro no pack.",
+          "O pack só compensa para quem vai tomar os dez sachês; para provar um sabor, a avulsa custava um terço do pack. A conta por sabor está em [HolyFoods é boa?](/reviews/holyfoods-e-boa).",
           "Risoto e mac são uma refeição por embalagem, com 20 g de proteína. Ficam fechados na despensa, sem congelador, e o preparo é de 15 a 20 minutos no fogão."
         ],
         "images": [
@@ -215007,20 +215050,20 @@ const reviewsChunk1: unknown[] = [
           "[Risoto de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz): \"ALÉRGICOS: CONTÉM DERIVADOS DE LEITE. PODE CONTER DERIVADOS DE SOJA, OVOS, PEIXES, CRUSTÁCEOS (CAMARÃO), AVEIA (SEM GLÚTEN) E AMENDOIM. NÃO CONTÉM GLÚTEN. CONTÉM LACTOSE.\""
         ],
         "postParagraphs": [
-          "Isso pesa na escolha do kit: os três trazem Mac Queijo, Mac Alfredo e Risoto Al Mare, e a Rotina Resolvida ainda traz o Risoto de Queijo. Quem evita leite, lactose, peixe ou camarão monta o pedido pelos avulsos, que custam o mesmo."
+          "Isso pesava na escolha do kit: os três traziam Mac Queijo, Mac Alfredo e Risoto Al Mare, e a Rotina Resolvida ainda trazia o Risoto de Queijo. Quem evita leite, lactose, peixe ou camarão monta o pedido pelos avulsos."
         ]
       },
       {
         "heading": "O cupom EMCASA na Black: o que os testes mostraram",
         "paragraphs": [
-          "O EMCASA tirou 15% por cima dos 30% da Black nos cinco testes que fizemos, e só entra numa tela: a de finalizar a compra, no endereço seguro.holyfoods.com.br, que é o checkout da própria loja. No carrinho ele não entra, e o link da parceria também não o aplica: ele abre a loja, mas o código você copia e cola.",
+          "O EMCASA tirou 15% por cima dos 30% da Black nos cinco testes que fizemos. Ele só entra numa tela: a de finalizar a compra, no endereço seguro.holyfoods.com.br, que é o checkout da própria loja. No carrinho ele não entra, e o link da parceria também não o aplica: ele abre a loja, mas o código você copia e cola.",
           "Os cinco testes feitos nessa tela estão na tabela, e o passo a passo vem logo abaixo:"
         ],
         "bullets": [
           "Monte o carrinho com os itens ou com o kit e clique em \"Finalizar compra\".",
           "Na tela seguinte, procure \"Inserir cupom de desconto\".",
           "Se aparecer outro código já aplicado no resumo, remova-o antes de colar o EMCASA.",
-          "Cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+          "Cole o EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\".",
           "Confira a linha \"Descontos\" antes de pagar."
         ],
         "comparisonTable": {
@@ -215071,15 +215114,15 @@ const reviewsChunk1: unknown[] = [
           "caption": "Testes na tela \"Finalizar compra\", em novembro, com os 30% da Black já nos preços. Os carrinhos de sopas e do Despensa Cheia são do começo do mês; os do Descoberta, da Rotina Resolvida e do Projeto 21 Dias, de meados em diante."
         },
         "postParagraphs": [
-          "Nos cinco, o desconto foi de 15% sobre o preço que já tinha os 30%. Como todo kit entra na sacola como itens avulsos, o cupom age do mesmo jeito num kit ou num carrinho montado por você. Com o EMCASA, a massa ou o risoto sai por R$ 11,84 a unidade, e o sachê do pack de sopa, por R$ 3,56. Confira a linha \"Descontos\" no checkout antes de pagar.",
-          "Pagamento: a loja aceita Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje a loja não mostra desconto extra no Pix, então a conta com o cupom é só a dos 15%: não some um Pix ao EMCASA.",
-          "Os dois descontos não dão 45%: o preço final fica 40,5% abaixo do de lista. As condições do dia estão na página do [cupom HolyFoods](/cupons/holyfoods), e o passo a passo com as soluções para o código que não entra, em [Como usar o cupom da HolyFoods](/reviews/cupom-holyfoods-como-usar). O EMCASA é da loja online: no Mercado Livre vale o preço do anúncio."
+          "Nos cinco, o desconto foi de 15% sobre o preço que já tinha os 30%. Como todo kit entrava na sacola como itens avulsos, o cupom agiu do mesmo jeito num kit ou num carrinho montado à mão. Com o EMCASA, a massa ou o risoto saiu por R$ 11,84 a unidade, e o sachê do pack de sopa, por R$ 3,56. Confira a linha \"Descontos\" no checkout antes de pagar.",
+          "Pagamento: a loja aceita Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então a conta com o cupom é só a dos 15%: não some um Pix ao EMCASA.",
+          "Os dois descontos não davam 45%: o preço final ficava 40,5% abaixo do de lista. As condições do dia estão na página do [cupom HolyFoods](/cupons/holyfoods), e o passo a passo com as soluções para o código que não entra, em [Como usar o cupom da HolyFoods](/reviews/cupom-holyfoods-como-usar). O EMCASA é da loja online: no Mercado Livre vale o preço do anúncio."
         ]
       },
       {
-        "heading": "Frete grátis na Black: o mínimo de cada região",
+        "heading": "Frete: os mínimos da Black e a regra de hoje",
         "paragraphs": [
-          "O frete grátis da Black depende do estado e do valor do pedido. Os mínimos, pelo FAQ da home da loja:"
+          "Hoje o frete e o prazo são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação: a loja desativou a tabela de frete grátis por estado. Na Black, o frete grátis dependia do estado e do valor do pedido. Os mínimos da campanha, pelo FAQ da home da loja, eram:"
         ],
         "comparisonTable": {
           "headers": [
@@ -215104,12 +215147,12 @@ const reviewsChunk1: unknown[] = [
               "Frete e prazo no checkout"
             ]
           ],
-          "caption": "Mínimos da campanha da Black, no FAQ da home da loja."
+          "caption": "Mínimos da campanha da Black, no FAQ da home da loja. A tabela não vale mais."
         },
         "postParagraphs": [
-          "Pelos preços de tabela, o Descoberta fica abaixo dos três mínimos, a Rotina Resolvida passa só o de SP e a Despensa Cheia passa os três. O que não conseguimos confirmar é se o mínimo conta o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
-          "Decida pelo total entregue, com produtos, cupom e frete. Um carrinho pouco abaixo do mínimo pode sair mais caro que o mesmo carrinho com um item a mais, mas só complete com o que você vai comer: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
-          "Frete grátis não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
+          "Pelos preços da campanha, o Descoberta ficava abaixo dos três mínimos, a Rotina Resolvida passava só o de SP e a Despensa Cheia passava os três. Não conseguimos confirmar se o mínimo contava o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
+          "Decida pelo total entregue, com produtos, cupom e frete: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
+          "Frete não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
         ]
       },
       {
@@ -215122,13 +215165,13 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Qual kit levar na Black",
+        "heading": "Qual kit valia levar na Black",
         "paragraphs": [
           "Pelos números das tabelas, o perfil decide:",
-          "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. Ele fica abaixo dos três mínimos publicados do frete grátis, então some o frete na conta.",
-          "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA. Só vale para quem vai comer as 15: a unidade custa o mesmo no avulso, então dá para montar um carrinho menor com os sabores que você prefere.",
-          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA. Antes do cupom, é o que passa os três mínimos publicados do frete grátis. A média por refeição menor vem das sopas.",
-          "**Só sopa:** os packs. Por 100 g de mistura, o pack sai cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
+          "**Primeira vez na loja:** o Descoberta. Era o menor, a loja o indicava para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. É o pedido menor, então some o frete do seu CEP na conta.",
+          "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA no nosso teste. Só valia para quem ia comer as 15: a unidade custava o mesmo no avulso, então dava para montar um carrinho menor com os sabores preferidos.",
+          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA no nosso teste. A média por refeição menor vinha das sopas.",
+          "**Só sopa:** os packs. Por 100 g de mistura, o pack saía cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
           "Antes de pagar:"
         ],
         "bullets": [
@@ -215137,21 +215180,21 @@ const reviewsChunk1: unknown[] = [
           "Veja a linha \"Descontos\" e o frete antes de pagar.",
           "Guarde o número do pedido: você vai precisar dele no rastreio e na garantia."
         ],
-        "emphasis": "Massa e risoto custam o mesmo em qualquer kit e no avulso. O tamanho do pedido se decide pelo que você vai comer e pelo frete, e não pela média por refeição.",
+        "emphasis": "Massa e risoto custavam o mesmo em qualquer kit e no avulso. O tamanho do pedido se decide pelo que você vai comer e pelo frete, e não pela média por refeição.",
         "emphasisAfterParagraph": 1
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Precisa de cupom para ter os 30% da Black da HolyFoods? Não: os 30% já estão no preço, nos avulsos e nos kits. O EMCASA é um desconto a mais, na tela de finalizar a compra.",
-          "Até quando vai a Black Friday da HolyFoods? A loja não publicou a data de fim: vale enquanto a campanha estiver no ar, e o capítulo da campanha diz como conferir.",
-          "O cupom EMCASA vale na Black Friday? Vale. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
-          "O cupom EMCASA vale nos kits da Black da HolyFoods? Vale. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
-          "Qual kit da Black da HolyFoods escolher para começar? A loja indica o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit levar\".",
-          "A HolyFoods tem frete grátis na Black? Tem, a partir de um mínimo que muda por estado; a tabela está no capítulo do frete.",
-          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Código do cupom\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
-          "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então o desconto do pedido é o dos 30% da Black mais os 15% do EMCASA.",
-          "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack sai cerca de 9% abaixo da avulsa. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
+          "Precisava de cupom para ter os 30% da Black da HolyFoods? Não: os 30% já estavam no preço, nos avulsos e nos kits. O EMCASA foi um desconto a mais, na tela de finalizar a compra.",
+          "Até quando foi a Black Friday da HolyFoods? A campanha foi até o começo de dezembro e já saiu do ar. O cupom EMCASA segue ativo, com 15% OFF em todo o site.",
+          "O cupom EMCASA valeu na Black Friday? Valeu. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
+          "O cupom EMCASA valeu nos kits da Black da HolyFoods? Valeu. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
+          "Qual kit da Black da HolyFoods era o de começar? A loja indicava o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit valia levar na Black\".",
+          "A HolyFoods tinha frete grátis na Black? Tinha, a partir de um mínimo que mudava por estado. Hoje o frete e o prazo saem pelo CEP no checkout, na etapa Entrega.",
+          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Cupom (opcional)\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
+          "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então o desconto do pedido é o dos 15% do EMCASA.",
+          "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack saía cerca de 9% abaixo da avulsa nos preços da campanha. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
           "Qual a diferença entre a garantia de 30 dias da HolyFoods e o direito de arrependimento? O arrependimento é da lei: 7 dias corridos do recebimento para desistir da compra online. A garantia é da loja: 30 dias, com uma unidade aberta e as demais fechadas."
         ]
       }
@@ -215160,12 +215203,12 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você vai pedir massas, risotos e sopas em quantidade e quer o EMCASA por cima dos 30%, aplicado na tela de finalizar a compra.",
+        "Você vai pedir massas, risotos e sopas em quantidade e quer os 15% do EMCASA, aplicado na tela de finalizar a compra.",
         "É a sua primeira vez na loja: a garantia de 30 dias deixa abrir uma unidade e devolver as outras fechadas."
       ],
       "skipIf": [
         "Você espera que o cupom entre pelo carrinho ou pelo link da parceria: o código só entra na tela de finalizar, e você precisa copiá-lo.",
-        "Não quer sopa: a média por refeição menor do Despensa Cheia vem dos sachês de sopa. Massa e risoto custam o mesmo em qualquer kit e no avulso.",
+        "Não quer sopa: a média por refeição menor do Despensa Cheia vinha dos sachês de sopa. Massa e risoto custavam o mesmo em qualquer kit e no avulso.",
         "Precisa da entrega num dia certo: a preparação leva até 3 dias úteis e o transporte soma a isso."
       ]
     },
@@ -215687,8 +215730,8 @@ const reviewsChunk1: unknown[] = [
     "id": 833,
     "slug": "whey-dr-peanut-max-titanium",
     "locale": "pt",
-    "title": "Whey Dr. Peanut: Max Titanium ou Dr. Peanut, onde sai mais barato",
-    "seoTitle": "Whey Dr. Peanut: Max ou Dr. Peanut, onde compensa",
+    "title": "Whey Dr. Peanut: na Max Titanium ou na Dr. Peanut, onde compensa comprar?",
+    "seoTitle": "Whey Dr. Peanut: Max ou Dr. Peanut, onde compensa?",
     "type": "Comparativo de lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -215883,8 +215926,8 @@ const reviewsChunk1: unknown[] = [
     "id": 832,
     "slug": "fita-up-ou-blumi-ou-lib",
     "locale": "pt",
-    "title": "Fita Up ou Blumi (ou Lib)? Empresa, formato e onde comprar cada uma",
-    "seoTitle": "Fita Up ou Blumi ou Lib: qual escolher e onde comprar",
+    "title": "Fita Up, Blumi ou Lib: qual a diferença e qual escolher?",
+    "seoTitle": "Fita Up, Blumi ou Lib: qual a diferença e qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -216094,8 +216137,8 @@ const reviewsChunk1: unknown[] = [
     "id": 834,
     "slug": "insider-ou-minimal-club",
     "locale": "pt",
-    "title": "Insider ou Minimal Club: qual camiseta básica masculina escolher",
-    "seoTitle": "Insider ou Minimal Club: qual camiseta básica escolher",
+    "title": "Insider ou Minimal Club: qual camiseta básica masculina escolher?",
+    "seoTitle": "Insider ou Minimal Club: qual camiseta básica escolher?",
     "type": "Comparativo de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -216358,7 +216401,7 @@ const reviewsChunk1: unknown[] = [
     "id": 835,
     "slug": "whey-max-titanium-qual-escolher",
     "locale": "pt",
-    "title": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença",
+    "title": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença e qual escolher?",
     "seoTitle": "Qual o melhor Whey Max Titanium? 100%, Pro, 3W ou Iso",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -216735,8 +216778,8 @@ const reviewsChunk1: unknown[] = [
     "id": 836,
     "slug": "whey-probiotica-qual-escolher",
     "locale": "pt",
-    "title": "Whey Probiótica: qual escolher entre 100% Pure, Zero Lactose, Hiper e Iso Pro",
-    "seoTitle": "Whey Probiótica: qual escolher pelo rótulo e preço",
+    "title": "Whey Probiótica: 100% Pure, Zero Lactose, Hiper ou Iso Pro, qual escolher?",
+    "seoTitle": "Whey Probiótica: Pure, Zero Lactose, Hiper ou Iso Pro?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -216984,7 +217027,7 @@ const reviewsChunk1: unknown[] = [
           "Já tem o pote em casa: compare o refil do 100% Pure Whey, que custa menos com a mesma proteína declarada por porção na tabela."
         ],
         "postParagraphs": [
-          "Para comparar o 100% Pure Whey com outra marca nacional pelo mesmo critério de proteína na embalagem, veja [Probiótica ou Integralmédica: whey e creatina pelo rótulo](/reviews/probiotica-ou-integralmedica)."
+          "Para comparar o 100% Pure Whey com outra marca nacional pelo mesmo critério de proteína na embalagem, veja [Probiótica ou Integralmédica: qual whey e creatina levar?](/reviews/probiotica-ou-integralmedica)."
         ]
       },
       {
@@ -217261,7 +217304,7 @@ const reviewsChunk1: unknown[] = [
     "id": 838,
     "slug": "fita-up-cuidados-cola-pele-agua",
     "locale": "pt",
-    "title": "Fita Up não cola ou descola? Pele, alergia, suor, água e quanto dura",
+    "title": "Fita Up não cola ou descola? Por que acontece, se dá alergia, se pode molhar e quanto tempo dura",
     "seoTitle": "Fita Up descola? Alergia, suor, água e quanto dura",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -217937,8 +217980,8 @@ const reviewsChunk1: unknown[] = [
     "id": 841,
     "slug": "toda-up-ou-zee-rucci",
     "locale": "pt",
-    "title": "Toda Up ou Zee Rucci: fita, sutiã adesivo e protetor de mamilo",
-    "seoTitle": "Toda Up ou Zee Rucci: fita, sutiã adesivo e protetor",
+    "title": "Toda Up ou Zee Rucci: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "seoTitle": "Toda Up ou Zee Rucci: qual fita e sutiã adesivo escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -218481,8 +218524,8 @@ const reviewsChunk1: unknown[] = [
     "id": 843,
     "slug": "toda-up-ou-intimissimi",
     "locale": "pt",
-    "title": "Toda Up ou Intimissimi: fita, sutiã adesivo e protetor de mamilo",
-    "seoTitle": "Toda Up ou Intimissimi: fita, sutiã adesivo e protetor",
+    "title": "Toda Up ou Intimissimi: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "seoTitle": "Toda Up ou Intimissimi: qual fita e sutiã adesivo escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -222272,7 +222315,7 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Podemos receber comissão pelos links e pelo cupom. Não vestimos a camisa; testamos o desconto no carrinho.",
     "id": 855,
     "slug": "camisa-social-insider-masculina",
-    "title": "Camisa social Insider masculina: corte, tamanho, tecido e o preço com o cupom",
+    "title": "Camisa social Insider masculina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
     "seoTitle": "Camisa social Insider masculina é boa? Tamanho e 15% OFF",
     "description": "A FutureForm é a camisa social da Insider para homens, alongada e oversized segundo a loja. Veja o que a tabela mostra, como acertar o tamanho e quanto ela saiu com o cupom.",
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider e valeu na camisa FutureForm masculina no carrinho. Corte, tecido, tamanho e preço com o cupom.",
@@ -222550,7 +222593,7 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Podemos receber comissão pelos links e pelo cupom. Não vestimos a camisa; testamos o desconto no carrinho.",
     "id": 856,
     "slug": "camisa-social-insider-feminina",
-    "title": "Camisa social Insider feminina: corte, tamanho, tecido e o preço com o cupom",
+    "title": "Camisa social Insider feminina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
     "seoTitle": "Camisa social Insider feminina é boa? Tamanho e cupom",
     "description": "A Camisa Oversized FutureForm é a camisa social da Insider para mulheres, comprida e solta. Veja o que a tabela mostra, como acertar o tamanho e quanto ela saiu com o cupom.",
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider e valeu na camisa FutureForm feminina no carrinho. Corte, tecido, tamanho e preço com o cupom.",
@@ -226794,8 +226837,8 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-ou-stylekorean",
     "locale": "pt",
     "translationKey": "yesstyle-vs-stylekorean",
-    "title": "YesStyle ou StyleKorean: qual compensa pro seu bolso? Comparação direta",
-    "seoTitle": "YesStyle ou StyleKorean: qual compensa? Preços e frete",
+    "title": "YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?",
+    "seoTitle": "YesStyle ou StyleKorean: qual compensa?",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -230635,7 +230678,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "stylekorean-trust",
     "title": "StyleKorean é confiável? A empresa é real; as queixas são de entrega, taxa e reembolso",
-    "seoTitle": "StyleKorean é confiável? Nota, queixas e o que conferir",
+    "seoTitle": "StyleKorean é confiável? De quem é, nota e queixas",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "guia",
@@ -236323,8 +236366,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 891,
     "slug": "poltrona-do-papai-couro-ou-corino",
-    "title": "Poltrona do papai de couro ou corino: qual escolher e como saber o que você está levando",
-    "seoTitle": "Poltrona do papai de couro ou corino: qual escolher",
+    "title": "Poltrona do papai de couro ou corino: qual escolher e como saber o que você está levando?",
+    "seoTitle": "Poltrona do papai de couro ou corino: qual escolher?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -237370,8 +237413,8 @@ const reviewsChunk1: unknown[] = [
     "id": 894,
     "slug": "simple-organic-ou-principia",
     "locale": "pt",
-    "title": "Simple Organic ou Principia: niacinamida, retinol, vitamina C e gel de limpeza",
-    "seoTitle": "Simple Organic ou Principia: qual sérum e gel escolher",
+    "title": "Simple Organic ou Principia: qual sérum e qual gel de limpeza escolher?",
+    "seoTitle": "Simple Organic ou Principia: qual sérum e gel escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -238086,7 +238129,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. Veja sopas, risotos e macs com proteína, calorias, sódio, ingredientes e preço calculado pelo código.",
     "publishedAt": "10 de novembro de 2026",
     "publishedAtISO": "2026-11-10",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-e-boa-capa-v2.webp",
@@ -238373,11 +238416,11 @@ const reviewsChunk1: unknown[] = [
           "O EMCASA tira 15% também do preço em promoção. O quadro mostra o valor da compra e o que cada embalagem rende. Para comparar os dois formatos da mesma sopa, o capítulo seguinte usa o peso da mistura."
         ],
         "comparisonTable": {
-          "caption": "Preços de 22/11, com os 30% da campanha da loja e os 15% do EMCASA, sem frete.",
+          "caption": "Preços de 22/11, com os 30% da Black da loja e os 15% do EMCASA, sem frete.",
           "headers": [
             "Produto",
             "Embalagem e rendimento informado",
-            "Preço com o código"
+            "Na Black, com o código"
           ],
           "rows": [
             [
@@ -238408,8 +238451,8 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Esses preços valem com a campanha no ar. Se os produtos voltarem aos preços de referência que a loja mostra e o EMCASA continuar válido, o avulso sairia por cerca de R$ 16,92 e o pack por cerca de R$ 50,92. O preço depois da campanha depende da oferta que estiver no site.",
-          "Para aplicar o código, clique em \"Finalizar compra\", abra \"Inserir cupom de desconto\", cole EMCASA em \"Código do cupom\" e clique em \"Adicionar\". Na garantia de 30 dias da loja, dá para provar uma unidade e devolver as outras fechadas sem custo. O frete entra à parte: confira o total para o seu CEP antes de pagar."
+          "Esses preços são os da Black da loja. A preço de lista, de R$ 19,90 o avulso e R$ 59,90 o pack, os 15% do EMCASA dão cerca de R$ 16,92 e R$ 50,92. Fora da campanha, o preço depende da oferta que estiver no site.",
+          "Para aplicar o código, clique em \"Finalizar compra\", abra \"Inserir cupom de desconto\", cole EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\". Na garantia de 30 dias da loja, dá para provar uma unidade e devolver as outras fechadas sem custo. O frete entra à parte e é calculado pelo CEP no checkout: confira o total antes de pagar."
         ],
         "links": [
           {
@@ -238478,8 +238521,8 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "A HolyFoods é boa? Compensa, sim, para quem busca sopas, risotos e macarrões de preparo rápido na despensa, sem depender de freezer, comparando proteína, sódio e ingredientes pelo rótulo com 15% OFF no código EMCASA.",
           "HolyFoods é saudável? A resposta depende da receita e de como ela entra na sua alimentação. O rótulo mostra ingredientes e nutrientes, mas ausência de conservantes e presença de proteína não bastam para avaliar uma dieta. Para orientação individual, converse com nutricionista ou médico.",
-          "Qual é o cupom da HolyFoods? É o EMCASA, com 15% OFF em todo o site ao inserir o código em \"Código do cupom\" na tela Finalizar compra; as regras completas estão na página do [cupom HolyFoods](/cupons/holyfoods).",
-          "O cupom EMCASA soma com a promoção da loja? Soma: nos testes no checkout, os 15% saíram do preço que já estava com os 30% da campanha. Confira a linha de desconto antes de pagar.",
+          "Qual é o cupom da HolyFoods? É o EMCASA, com 15% OFF em todo o site ao inserir o código em \"Cupom (opcional)\" na tela Finalizar compra; as regras completas estão na página do [cupom HolyFoods](/cupons/holyfoods).",
+          "O cupom EMCASA soma com a promoção da loja? Soma: nos testes no checkout, os 15% saíram do preço que já estava com os 30% da Black da loja. Confira a linha \"Descontos\" antes de pagar.",
           "Dá para fazer HolyFoods no micro-ondas? A ficha de risotos e macs traz o preparo no micro-ondas. Para as sopas, a loja indica o fogão.",
           "HolyFoods tem glúten? As listas dos onze produtos declaram não conter glúten. Para outras alergias ou restrições, confira as linhas contém e pode conter na embalagem escolhida."
         ]
@@ -238686,7 +238729,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "kit-skincare-presente-simple-organic",
     "locale": "pt",
     "title": "Kit de skincare para presente: como escolher na Simple Organic",
-    "seoTitle": "Kit skincare para presente Simple Organic: qual escolher",
+    "seoTitle": "Kit skincare para presente Simple Organic: qual escolher?",
     "type": "Guia de Presente",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -240831,8 +240874,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 904,
     "slug": "assinatura-petz-ou-cupom",
-    "title": "Assinatura Petz ou cupom EMCASA: qual sai mais barato",
-    "seoTitle": "Assinatura Petz ou cupom: qual sai mais barato",
+    "title": "Assinatura Petz ou cupom EMCASA: qual sai mais barato?",
+    "seoTitle": "Assinatura Petz ou cupom: qual sai mais barato?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -241021,8 +241064,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 905,
     "slug": "petz-ou-cobasi",
-    "title": "Petz ou Cobasi: qual é mais barata com o mesmo produto",
-    "seoTitle": "Petz ou Cobasi: qual é mais barata no mesmo produto?",
+    "title": "Petz ou Cobasi: qual compensa no mesmo produto?",
+    "seoTitle": "Petz ou Cobasi: qual compensa no mesmo produto?",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -241282,8 +241325,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 906,
     "slug": "petz-ou-petlove",
-    "title": "Petz ou Petlove: preço, assinatura e entrega com o mesmo produto",
-    "seoTitle": "Petz ou Petlove: qual é melhor e qual sai mais barata",
+    "title": "Petz ou Petlove: qual compensa no mesmo produto?",
+    "seoTitle": "Petz ou Petlove: qual compensa no mesmo produto?",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -241540,7 +241583,7 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 907,
     "slug": "petz-entrega-expressa-ou-retirar-na-loja",
-    "title": "Entrega Expressa ou Retire na Loja na Petz: prazo, custo e desconto",
+    "title": "Entrega Expressa, Agendada ou Retire na Loja: qual escolher na Petz?",
     "seoTitle": "Petz: entrega expressa, agendada ou retirar na loja?",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
@@ -242389,8 +242432,8 @@ const reviewsChunk1: unknown[] = [
     "id": 910,
     "slug": "cueca-para-academia",
     "locale": "pt",
-    "title": "Cueca para academia: qual tecido e qual modelo escolher para treinar",
-    "seoTitle": "Cueca para academia: melhor tecido e modelo para treinar",
+    "title": "Cueca para academia: qual tecido e qual modelo escolher para treinar?",
+    "seoTitle": "Cueca para academia: qual tecido e modelo escolher?",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -242718,7 +242761,7 @@ const reviewsChunk1: unknown[] = [
     "id": 911,
     "slug": "cupom-damie-primeira-compra",
     "title": "Cupom DAMIE primeira compra: CECILIA12 dá 12% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom DAMIE primeira compra: 12% OFF com CECILIA12",
+    "seoTitle": "Use CECILIA12: 12% OFF na 1ª compra da DAMIE",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -242899,7 +242942,7 @@ const reviewsChunk1: unknown[] = [
     "id": 912,
     "slug": "cupom-skelt-primeira-compra",
     "title": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA, até 10%",
+    "seoTitle": "Use SKEMCASACOMCECILIA na 1ª compra da Skelt",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243075,7 +243118,7 @@ const reviewsChunk1: unknown[] = [
     "id": 913,
     "slug": "cupom-probiotica-primeira-compra",
     "title": "Cupom Probiótica primeira compra: PRO10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Probiótica 1ª compra: até 10% com PRO10EMCASACOMCECILIA",
+    "seoTitle": "PRO10EMCASACOMCECILIA na 1ª compra da Probiótica",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243281,7 +243324,7 @@ const reviewsChunk1: unknown[] = [
     "id": 914,
     "slug": "cupom-insider-primeira-compra",
     "title": "Cupom Insider primeira compra: EMCASACOMCECILIA dá 15% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Insider primeira compra: 15% OFF com EMCASACOMCECILIA",
+    "seoTitle": "Use EMCASACOMCECILIA na 1ª compra da Insider",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243464,7 +243507,7 @@ const reviewsChunk1: unknown[] = [
     "id": 915,
     "slug": "cupom-bagaggio-primeira-compra",
     "title": "Cupom Bagaggio primeira compra: CECILIA10 dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Bagaggio primeira compra: 10% OFF com CECILIA10",
+    "seoTitle": "Use CECILIA10: 10% OFF na 1ª compra da Bagaggio",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243635,7 +243678,7 @@ const reviewsChunk1: unknown[] = [
     "id": 916,
     "slug": "cupom-mais-mu-primeira-compra",
     "title": "Cupom Mais Mu primeira compra: MMEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Mais Mu primeira compra: 10% com MMEMCASACOMCECILIA",
+    "seoTitle": "Use MMEMCASACOMCECILIA na 1ª compra da Mais Mu",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243815,7 +243858,7 @@ const reviewsChunk1: unknown[] = [
     "id": 917,
     "slug": "cupom-black-skull-primeira-compra",
     "title": "Cupom Black Skull primeira compra: CECILIA10 dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Black Skull primeira compra: 10% OFF com CECILIA10",
+    "seoTitle": "Use CECILIA10: 10% OFF na 1ª compra da Black Skull",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243990,7 +244033,7 @@ const reviewsChunk1: unknown[] = [
     "id": 918,
     "slug": "cupom-toda-up-primeira-compra",
     "title": "Cupom Toda Up primeira compra: MAUAD dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Toda Up primeira compra: 10% OFF com MAUAD",
+    "seoTitle": "Use MAUAD: 10% OFF na primeira compra da Toda Up",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244175,7 +244218,7 @@ const reviewsChunk1: unknown[] = [
     "id": 919,
     "slug": "cupom-nestle-nutre-primeira-compra",
     "title": "Cupom Nestlé Nutre primeira compra: CECI dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Nestlé Nutre primeira compra: 10% OFF com CECI",
+    "seoTitle": "Use CECI: 10% OFF na 1ª compra da Nestlé Nutre",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244367,7 +244410,7 @@ const reviewsChunk1: unknown[] = [
     "id": 920,
     "slug": "cupom-dolce-gusto-primeira-compra",
     "title": "Cupom Dolce Gusto primeira compra: CECI dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Dolce Gusto primeira compra: 10% OFF com CECI",
+    "seoTitle": "Use CECI: 10% OFF na 1ª compra da Dolce Gusto",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244553,7 +244596,7 @@ const reviewsChunk1: unknown[] = [
     "id": 921,
     "slug": "cupom-max-titanium-primeira-compra",
     "title": "Cupom Max Titanium primeira compra: MAX10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Max Titanium 1ª compra: até 10% com MAX10EMCASACOMCECILIA",
+    "seoTitle": "MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244732,7 +244775,7 @@ const reviewsChunk1: unknown[] = [
     "id": 922,
     "slug": "cupom-dr-peanut-primeira-compra",
     "title": "Cupom Dr. Peanut primeira compra: DREMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Dr. Peanut primeira compra: 10% com DREMCASACOMCECILIA",
+    "seoTitle": "Use DREMCASACOMCECILIA na 1ª compra da Dr. Peanut",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244917,7 +244960,7 @@ const reviewsChunk1: unknown[] = [
     "id": 923,
     "slug": "cupom-belive-primeira-compra",
     "title": "Cupom Belive primeira compra: MAUAD dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Belive primeira compra: 10% OFF com MAUAD",
+    "seoTitle": "Use MAUAD: 10% OFF na primeira compra da Belive",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244932,7 +244975,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "MAUAD dá 10% OFF em todo o site da Belive na primeira compra. O mesmo código vale para quem já comprou e soma com as ofertas e com os 5% do Pix.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/cupom-belive-primeira-compra-capa-v2.webp",
@@ -245000,7 +245043,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: aplicar o MAUAD não tira o frete grátis que o pedido já tinha. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
+          "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: no teste de 02/12/2026, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
           "Pedido perto do valor da sua região? Aplique o código, informe o CEP e confira no resumo se há cobrança de frete."
         ]
       },
@@ -245085,7 +245128,7 @@ const reviewsChunk1: unknown[] = [
     "id": 924,
     "slug": "cupom-holyfoods-primeira-compra",
     "title": "Cupom HolyFoods primeira compra: EMCASA dá 15% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom HolyFoods primeira compra: 15% OFF com EMCASA",
+    "seoTitle": "Use EMCASA: 15% OFF na 1ª compra da HolyFoods",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245100,7 +245143,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "EMCASA dá 15% OFF em todo o site da HolyFoods na primeira compra, inclusive em produtos já em promoção. O mesmo código vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/cupom-holyfoods-primeira-compra-capa-v2.webp",
@@ -245130,7 +245173,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, no campo de cupom; o campo “Cartão-presente” não aceita EMCASA."
+          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, em “Inserir cupom de desconto”."
         ]
       },
       {
@@ -245148,8 +245191,8 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Na tela “Finalizar compra”.** É nela que o campo do cupom aparece. O botão desta página abre a loja sem aplicar o código.",
-          "**Campo certo.** Clique em “Inserir cupom de desconto”. O campo “Cartão-presente” não aceita o código.",
-          "**Frete grátis por estado.** Na campanha da Black, o mínimo é de R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS. Nos outros estados, o frete sai pelo CEP no checkout.",
+          "**Campo certo.** Clique em “Inserir cupom de desconto” e cole o código em “Cupom (opcional)”.",
+          "**Frete pelo CEP.** O frete e o prazo aparecem no checkout, na etapa Entrega, depois da identificação. A loja leva até 3 dias úteis para preparar e postar o pedido.",
           "**Só no site oficial.** O código não vale no Mercado Livre."
         ],
         "postParagraphs": [
@@ -245157,7 +245200,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Sopas em promoção: preço com o EMCASA",
+        "heading": "Sopas na Black: preço com o EMCASA",
         "paragraphs": [
           "O EMCASA entra sobre o preço que a loja já baixou. No teste do cupom de 05/11/2026, registrado na nossa página de cupom, um Pack Sopa da Vovó e duas [Sopas Detox](https://www.holyfoods.com.br/products/sopa-detox?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os três com desconto da loja, ficaram assim:"
         ],
@@ -245183,7 +245226,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os 15% saíram inteiros do preço promocional. A loja aceita Pix e cartão de crédito, em até 3x sem juros no cartão, e o código vale nas duas formas. Hoje a loja não mostra desconto extra no Pix, então a conta do pedido é a dos 15%. Confira o total antes de pagar."
+          "Os 15% saíram inteiros do preço promocional. A loja aceita Pix e cartão de crédito, em até 3x sem juros no cartão, e o código vale nas duas formas. Nos nossos testes a loja não mostrava desconto extra no Pix, então a conta do pedido é a dos 15%. Confira o total antes de pagar."
         ],
         "images": [
           {
@@ -245199,7 +245242,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "E na segunda compra?",
         "paragraphs": [
           "O EMCASA vale de novo para quem já comprou, com os mesmos 15%. O código não é só de primeira compra: a nossa página de cupom o traz tanto para quem pede pela primeira vez quanto para quem já é cliente, e é o mesmo código nos dois casos.",
-          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA no campo \"Código do cupom\" e \"Adicionar\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
+          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA no campo \"Cupom (opcional)\" e \"Adicionar\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
           "Quanto ao número de usos, vale a regra da loja. Se o checkout recusar o código, a recusa vem da loja, e a linha de desconto no resumo é quem confirma se ele entrou. Como em qualquer pedido, o EMCASA só vale no site oficial, e não no Mercado Livre."
         ]
       },
@@ -245210,7 +245253,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "Coloque os produtos no carrinho do site oficial e siga até a tela “Finalizar compra”.",
-          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, remova-o; no campo “Código do cupom”, digite EMCASA e clique em “Adicionar”.",
+          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, remova-o; no campo “Cupom (opcional)”, digite EMCASA e clique em “Adicionar”.",
           "Confira no resumo se o EMCASA foi adicionado e se o desconto apareceu antes de pagar."
         ],
         "postParagraphs": [
@@ -245233,7 +245276,7 @@ const reviewsChunk1: unknown[] = [
     "id": 925,
     "slug": "cupom-petz-primeira-compra",
     "title": "Cupom Petz primeira compra: EMCASA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Petz primeira compra: 10% OFF com EMCASA",
+    "seoTitle": "Use EMCASA: 10% OFF na primeira compra da Petz",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245419,7 +245462,7 @@ const reviewsChunk1: unknown[] = [
     "id": 926,
     "slug": "cupom-letseatit-primeira-compra",
     "title": "Cupom Let's Eat It primeira compra: MAUAD dá 5% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Let's Eat It primeira compra: 5% OFF com MAUAD",
+    "seoTitle": "Use MAUAD: 5% OFF na 1ª compra da Let's Eat It",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245596,7 +245639,7 @@ const reviewsChunk1: unknown[] = [
     "id": 927,
     "slug": "cupom-i-wanna-sleep-primeira-compra",
     "title": "Cupom I Wanna Sleep primeira compra: CECIEMCASA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom I Wanna Sleep 1ª compra: CECIEMCASA dá 10% OFF",
+    "seoTitle": "Use CECIEMCASA: 10% na 1ª compra da I Wanna Sleep",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245755,7 +245798,7 @@ const reviewsChunk1: unknown[] = [
     "id": 928,
     "slug": "cupom-simple-organic-primeira-compra",
     "title": "Cupom Simple Organic primeira compra: S-EMCASACOMCECILIA dá 5% OFF e vale nas compras seguintes",
-    "seoTitle": "Simple Organic primeira compra: 5% OFF com S-EMCASACOMCECILIA",
+    "seoTitle": "S-EMCASACOMCECILIA na 1ª compra da Simple Organic",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245957,7 +246000,7 @@ const reviewsChunk1: unknown[] = [
     "id": 929,
     "slug": "cupom-clea-store-primeira-compra",
     "title": "Cupom Cléa Store primeira compra: CSEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Cléa Store 1ª compra: 10% com CSEMCASACOMCECILIA",
+    "seoTitle": "Use CSEMCASACOMCECILIA na 1ª compra da Cléa Store",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -246727,7 +246770,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "cupom-prohall-primeira-compra",
     "locale": "pt",
     "title": "Cupom Prohall primeira compra: CECILIAMC dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Prohall primeira compra: até 10% OFF com CECILIAMC",
+    "seoTitle": "Use CECILIAMC: até 10% OFF na 1ª compra da Prohall",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -247254,7 +247297,7 @@ const reviewsChunk1: unknown[] = [
     "id": 936,
     "slug": "prohall-e-boa",
     "locale": "pt",
-    "title": "Prohall é boa? As linhas da marca, cuidados e para quem vale a pena",
+    "title": "Prohall é boa? Select One, Burix One e as linhas de tratamento: para quem vale a pena",
     "seoTitle": "Prohall é boa? Linhas, cuidados e se vale a pena",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -248256,7 +248299,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "cupom-la-ganexa-primeira-compra",
     "locale": "pt",
     "title": "Cupom La Ganexa primeira compra: CECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom La Ganexa primeira compra: 10% OFF com CECILIA",
+    "seoTitle": "Use CECILIA: 10% OFF na 1ª compra da La Ganexa",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -248792,7 +248835,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "hostinger-primeira-compra",
     "title": "Cupom Hostinger primeira compra: SONAR20 dá 20% no primeiro período do plano",
-    "seoTitle": "Cupom Hostinger primeira compra: SONAR20 dá 20%",
+    "seoTitle": "Use SONAR20: 20% OFF na 1ª compra da Hostinger",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -248990,7 +249033,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "shein-primeira-compra",
     "title": "Cupom da SHEIN na primeira compra: o que o código de indicação 4CW5Y faz no primeiro pedido",
-    "seoTitle": "Cupom SHEIN primeira compra: o que o 4CW5Y faz",
+    "seoTitle": "4CW5Y na 1ª compra da SHEIN: busca no app e cupons",
     "type": "Guia do Código de Indicação",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -249130,7 +249173,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "pt",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle primeira compra: some o cupom da loja com os 5% do código CECILIA010",
-    "seoTitle": "YesStyle 1ª compra: cupom da loja + 5% com o código CECILIA010",
+    "seoTitle": "CECILIA010 na 1ª compra YesStyle: +5% e cupom da loja",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -249296,7 +249339,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "en",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostinger coupon for your first purchase: SONAR20 takes 20% off the first billing period",
-    "seoTitle": "Hostinger coupon first time: SONAR20 gives 20% off",
+    "seoTitle": "Use SONAR20: 20% off your first Hostinger plan",
     "type": "Coupon Guide",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -249484,7 +249527,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "es",
     "translationKey": "hostinger-primeira-compra",
     "title": "Cupón Hostinger primera compra: SONAR20 da 20% en el primer período del plan",
-    "seoTitle": "Cupón Hostinger primera compra: SONAR20 da 20%",
+    "seoTitle": "Usa SONAR20: 20 % en tu primera compra de Hostinger",
     "type": "Guía & Cupones",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -249671,7 +249714,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "fr",
     "translationKey": "hostinger-primeira-compra",
     "title": "Code promo Hostinger premier achat : SONAR20 donne 20 % sur la première période du forfait",
-    "seoTitle": "Code promo Hostinger premier achat : SONAR20, 20 %",
+    "seoTitle": "Utilisez SONAR20 : 20 % sur le 1er achat Hostinger",
     "type": "Guide du code promo",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -249859,7 +249902,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "de",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostinger-Gutschein für den ersten Kauf: SONAR20 gibt 20 % auf den ersten Zeitraum",
-    "seoTitle": "Hostinger-Gutschein erster Kauf: SONAR20 gibt 20 %",
+    "seoTitle": "Code SONAR20: 20 % Rabatt auf den ersten Hostinger-Plan",
     "type": "Gutschein-Ratgeber",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250046,7 +250089,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "it",
     "translationKey": "hostinger-primeira-compra",
     "title": "Coupon Hostinger primo acquisto: SONAR20 dà il 20% sul primo periodo del piano",
-    "seoTitle": "Coupon Hostinger primo acquisto: SONAR20 dà il 20%",
+    "seoTitle": "Usa SONAR20: 20% di sconto sul primo acquisto Hostinger",
     "type": "Guida e coupon",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250231,7 +250274,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ja",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostingerのはじめての購入にクーポン：SONAR20で最初の期間が20%オフ",
-    "seoTitle": "Hostingerはじめての購入：SONAR20で20%オフ",
+    "seoTitle": "SONAR20でHostinger初回20%オフ",
     "type": "クーポンガイド",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250419,7 +250462,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ko",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostinger 첫 구매 쿠폰: SONAR20으로 플랜 첫 기간 20% 할인",
-    "seoTitle": "Hostinger 첫 구매 쿠폰: SONAR20 20% 할인",
+    "seoTitle": "SONAR20: 호스팅어 첫 구매 20% 할인",
     "type": "쿠폰 가이드",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250607,7 +250650,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hant",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostinger 首次購買優惠碼：SONAR20 為方案首期打 8 折",
-    "seoTitle": "Hostinger 首次購買優惠碼：SONAR20 首期 20% 折扣",
+    "seoTitle": "SONAR20：Hostinger 首購首期 20%折扣",
     "type": "指南與優惠碼",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250795,7 +250838,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hans",
     "translationKey": "hostinger-primeira-compra",
     "title": "Hostinger 首次购买优惠码：SONAR20 让套餐首个计费周期减 20%",
-    "seoTitle": "Hostinger 首次购买优惠码：SONAR20 减 20%",
+    "seoTitle": "使用SONAR20：Hostinger首购立减20%",
     "type": "指南与优惠码",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -250982,7 +251025,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "en",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle first order: stack a store coupon with 5% off from Reward Code CECILIA010",
-    "seoTitle": "YesStyle first order: store coupon + 5% with CECILIA010",
+    "seoTitle": "CECILIA010 on YesStyle 1st order: +5% & store coupon",
     "type": "Guide & Coupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251149,7 +251192,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "es",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle primera compra: suma el cupón de la tienda al 5 % del código CECILIA010",
-    "seoTitle": "YesStyle 1.ª compra: cupón de la tienda + 5 % con CECILIA010",
+    "seoTitle": "CECILIA010 en 1.ª compra YesStyle: 5 % y cupón de tienda",
     "type": "Guía & Cupones",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251316,7 +251359,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "fr",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle première commande : le coupon de la boutique + 5 % avec le code CECILIA010",
-    "seoTitle": "YesStyle 1re commande : coupon + 5 % avec le code CECILIA010",
+    "seoTitle": "CECILIA010 à la 1re commande YesStyle : +5 % et coupon",
     "type": "Guide & Coupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251483,7 +251526,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "de",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle erste Bestellung: Gutschein vom Shop plus 5 % mit dem Reward Code CECILIA010",
-    "seoTitle": "YesStyle erste Bestellung: Gutschein + 5 % mit CECILIA010",
+    "seoTitle": "CECILIA010 bei YesStyle-Erstbestellung: +5 % & Gutschein",
     "type": "Ratgeber & Gutscheine",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251650,7 +251693,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "it",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle primo ordine: somma il coupon del negozio al 5% del codice CECILIA010",
-    "seoTitle": "YesStyle primo ordine: coupon + 5% con il codice CECILIA010",
+    "seoTitle": "CECILIA010 al 1º ordine YesStyle: +5% e coupon dello shop",
     "type": "Guida e coupon",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251817,7 +251860,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ja",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle初回購入：クーポンにCECILIA010のリワードコード5%を重ねる方法",
-    "seoTitle": "YesStyle初回購入：クーポン＋CECILIA010で5%",
+    "seoTitle": "CECILIA010でYesStyle初回5%＋クーポン",
     "type": "ガイド＆クーポン",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -251984,7 +252027,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ko",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle 첫 구매: 쿠폰에 CECILIA010 리워드 코드 5%를 함께 쓰는 법",
-    "seoTitle": "YesStyle 첫 구매: 쿠폰 + CECILIA010 리워드 코드 5%",
+    "seoTitle": "리워드 코드 CECILIA010: YesStyle 첫 구매 +5%",
     "type": "가이드 & 쿠폰",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252151,7 +252194,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hant",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle 首購優惠：優惠券再疊加 CECILIA010 獎勵碼 5%",
-    "seoTitle": "YesStyle 首購：優惠券 + CECILIA010 獎勵碼 5%",
+    "seoTitle": "獎勵碼CECILIA010：YesStyle首購+5%",
     "type": "指南與優惠碼",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252318,7 +252361,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hans",
     "translationKey": "yesstyle-primeira-compra",
     "title": "YesStyle 首单：优惠券叠加奖励码 CECILIA010 的额外 5%",
-    "seoTitle": "YesStyle 首单：优惠券 + 奖励码 CECILIA010 额外 5%",
+    "seoTitle": "奖励码CECILIA010：YesStyle首单+5%",
     "type": "指南与优惠码",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252484,7 +252527,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "en",
     "translationKey": "shein-primeira-compra",
     "title": "SHEIN first order coupon: what referral code 4CW5Y does on your first purchase",
-    "seoTitle": "SHEIN first order coupon: what 4CW5Y does",
+    "seoTitle": "4CW5Y on SHEIN first order: app search & coupons",
     "type": "Referral Code Guide",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252625,7 +252668,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "es",
     "translationKey": "shein-primeira-compra",
     "title": "Cupón SHEIN primera compra: qué hace el código de referido 4CW5Y en tu primer pedido",
-    "seoTitle": "Cupón SHEIN primera compra: qué hace el 4CW5Y",
+    "seoTitle": "4CW5Y en tu 1.ª compra en SHEIN: búscalo en la app",
     "type": "Guía del código de referido",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252766,7 +252809,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "fr",
     "translationKey": "shein-primeira-compra",
     "title": "Code promo SHEIN première commande : ce que fait le code de parrainage 4CW5Y",
-    "seoTitle": "Code promo SHEIN première commande : le 4CW5Y",
+    "seoTitle": "4CW5Y à la 1re commande SHEIN : à chercher dans l’appli",
     "type": "Guide du code de parrainage",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -252907,7 +252950,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "de",
     "translationKey": "shein-primeira-compra",
     "title": "SHEIN-Gutschein für die Erstbestellung: was der Empfehlungscode 4CW5Y bei der ersten Bestellung bewirkt",
-    "seoTitle": "SHEIN-Gutschein Erstbestellung: was 4CW5Y bewirkt",
+    "seoTitle": "4CW5Y bei SHEIN-Erstbestellung: App-Suche & Gutscheine",
     "type": "Empfehlungscode-Ratgeber",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253048,7 +253091,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "it",
     "translationKey": "shein-primeira-compra",
     "title": "Codice sconto SHEIN primo ordine: cosa fa il codice invito 4CW5Y al primo acquisto",
-    "seoTitle": "Codice sconto SHEIN primo ordine: cosa fa il 4CW5Y",
+    "seoTitle": "4CW5Y al primo ordine su SHEIN: cercalo nell'app",
     "type": "Guida al codice invito",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253189,7 +253232,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ja",
     "translationKey": "shein-primeira-compra",
     "title": "SHEINの初回クーポン：紹介コード4CW5Yが最初の注文でできること",
-    "seoTitle": "SHEINの初回クーポン：4CW5Yでできること",
+    "seoTitle": "4CW5YでSHEIN初回：アプリ検索とクーポン",
     "type": "紹介コードガイド",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253330,7 +253373,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ko",
     "translationKey": "shein-primeira-compra",
     "title": "SHEIN 첫 구매 쿠폰: 추천 코드 4CW5Y는 첫 주문에서 무엇을 해 주나요",
-    "seoTitle": "SHEIN 첫 구매 쿠폰: 추천 코드 4CW5Y 사용법",
+    "seoTitle": "4CW5Y SHEIN 첫 구매: 앱 검색과 쿠폰",
     "type": "추천 코드 가이드",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253471,7 +253514,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hant",
     "translationKey": "shein-primeira-compra",
     "title": "SHEIN 首購優惠：推薦碼 4CW5Y 在第一筆訂單能做什麼",
-    "seoTitle": "SHEIN 首購優惠：推薦碼 4CW5Y 的用法",
+    "seoTitle": "4CW5Y SHEIN 首購：App 搜尋與優惠券",
     "type": "推薦碼指南",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253612,7 +253655,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "zh-hans",
     "translationKey": "shein-primeira-compra",
     "title": "SHEIN 首单优惠：推荐码 4CW5Y 在首次下单时有什么用",
-    "seoTitle": "SHEIN 首单优惠：推荐码 4CW5Y 的用法",
+    "seoTitle": "4CW5Y：SHEIN首单应用内搜索与优惠券",
     "type": "推荐码指南",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -253752,7 +253795,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "damie-mercado-livre-ou-site",
     "locale": "pt",
     "title": "Onde é melhor comprar sua nova DAMIE: no site oficial ou no Mercado Livre?",
-    "seoTitle": "DAMIE: site oficial ou Mercado Livre, onde comprar",
+    "seoTitle": "DAMIE: site oficial ou Mercado Livre, onde comprar?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -254274,7 +254317,7 @@ const reviewsChunk1: unknown[] = [
     "id": 975,
     "slug": "damie-prazo-de-entrega",
     "title": "Prazo de entrega da DAMIE: quanto demora e como consultar",
-    "seoTitle": "Prazo de entrega da DAMIE: quanto demora e como consultar",
+    "seoTitle": "Prazo de entrega DAMIE: quanto demora e como consultar",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -255107,8 +255150,8 @@ const reviewsChunk1: unknown[] = [
     "id": 978,
     "slug": "wafer-proteico-qual-escolher",
     "locale": "pt",
-    "title": "Wafer proteico: qual escolher por preço, porção e composição",
-    "seoTitle": "Wafer proteico: Mais Mu ou Dr. Peanut? Preço e rótulo",
+    "title": "Wafer proteico: Mais Mu ou Dr. Peanut, qual escolher?",
+    "seoTitle": "Wafer proteico: Mais Mu ou Dr. Peanut, qual escolher?",
     "type": "Comparativo de Snacks",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -255455,8 +255498,8 @@ const reviewsChunk1: unknown[] = [
     "id": 979,
     "slug": "salgadinho-proteico-qual-escolher",
     "locale": "pt",
-    "title": "Salgadinho proteico: qual escolher por preço e composição",
-    "seoTitle": "Salgadinho proteico: qual escolher",
+    "title": "Salgadinho proteico: Belive ou Mais Mu, qual escolher?",
+    "seoTitle": "Salgadinho proteico: Belive ou Mais Mu, qual escolher?",
     "type": "Comparativo de Snacks",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -255727,8 +255770,8 @@ const reviewsChunk1: unknown[] = [
     "id": 980,
     "slug": "barra-de-proteina-qual-escolher",
     "locale": "pt",
-    "title": "Barra de proteína: qual escolher por grama de proteína, açúcar e preço",
-    "seoTitle": "Barra de proteína: qual escolher e quanto custa",
+    "title": "Barra de proteína: Probiótica, Black Skull, Dr. Peanut ou Mais Mu, qual escolher?",
+    "seoTitle": "Barra de proteína: qual escolher e quanto custa?",
     "type": "Comparativo de Snacks",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -256510,7 +256553,7 @@ const reviewsChunk1: unknown[] = [
     "imageFit": "contain",
     "imageAspect": "landscape",
     "editorialNote": "Recebemos o aparelho para teste. Não há contrato, pagamento nem cupom, e a marca não leu este texto antes da publicação. Os links para Amazon e Mercado Livre são de afiliado e podemos receber comissão, sem custo extra para você.",
-    "title": "Haier é boa marca? De onde é, o que vende no Brasil e como é o atendimento",
+    "title": "Haier é boa marca? De onde é, o que vende no Brasil e como procurar a assistência",
     "seoTitle": "Haier é boa marca? De onde é e o que vende no Brasil",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -256662,8 +256705,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 983,
     "slug": "bagaggio-ou-sestini-qual-mala-compensa",
-    "title": "Bagaggio ou Sestini: qual mala compensa, tamanho por tamanho",
-    "seoTitle": "Bagaggio ou Sestini: qual mala compensa por tamanho",
+    "title": "Bagaggio ou Sestini: qual mala compensa em cada tamanho?",
+    "seoTitle": "Bagaggio ou Sestini: qual mala compensa?",
     "type": "Comparativo de Marcas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -257801,7 +257844,7 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 985,
     "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato",
-    "title": "Kit La Ganexa ou pote avulso: qual sai mais barato com o cupom CECILIA",
+    "title": "Kit La Ganexa ou avulso: qual sai mais barato com o cupom CECILIA?",
     "seoTitle": "Kit La Ganexa ou avulso: qual sai mais barato?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -259150,7 +259193,7 @@ const reviewsChunk1: unknown[] = [
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
     "title": "Cupom BAW primeira compra: BAWEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom BAW primeira compra: 10% OFF com BAWEMCASACOMCECILIA",
+    "seoTitle": "Use BAWEMCASACOMCECILIA na 1ª compra da BAW",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na BAW Clothing e nos seguintes, a conta do nosso teste e o que conferir antes de comprar roupa pela primeira vez na loja.",
     "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na primeira compra da BAW e nas seguintes, no site e no app. Soma com promoções e Pix; veja como aplicar.",
@@ -259332,8 +259375,8 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
-    "title": "BAW Clothing é boa? Tecidos, medidas e cuidados antes de comprar",
-    "seoTitle": "BAW Clothing é boa? Tecidos, tamanhos e troca",
+    "title": "BAW Clothing é boa? Camisetas e moletons de streetwear: para quem vale a pena",
+    "seoTitle": "BAW Clothing é boa? Camisetas e moletons de streetwear",
     "type": "Guia de Marca",
     "description": "Veja para quem a BAW Clothing vale a pena, compare tecidos de camisetas e moletons, confira medidas de regular e oversized e use o cupom BAWEMCASACOMCECILIA.",
     "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW Clothing. Veja para quem vale, tecidos, medidas regular e oversized em centímetros e troca por crédito.",
@@ -260376,7 +260419,7 @@ const reviewsChunk1: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "lamazonie",
     "title": "Cupom L’Amazonie primeira compra: CECILIA dá 5% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom L’Amazonie primeira compra: 5% OFF com CECILIA",
+    "seoTitle": "Use CECILIA: 5% OFF na 1ª compra da L’Amazonie",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na L’Amazonie e nos seguintes, a conta do nosso teste, onde digitar e o que conferir antes de pagar.",
     "metaDescription": "CECILIA dá 5% OFF na primeira compra na L’Amazonie e nas seguintes. Veja onde digitar, o teste em kit em promoção e o que conferir antes de pagar.",
@@ -266626,7 +266669,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-ou-aliexpress-qual-escolher",
     "locale": "pt",
     "translationKey": "shein-vs-aliexpress",
-    "title": "SHEIN ou AliExpress: qual escolher (frete, prazo, devolução e imposto)",
+    "title": "SHEIN ou AliExpress: qual escolher?",
     "seoTitle": "SHEIN ou AliExpress: qual escolher para comprar?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -273950,8 +273993,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "rituaria",
     "type": "Guia de Marca",
-    "title": "Rituária é boa? Composição, rendimento, preços e cupom",
-    "seoTitle": "Rituária é boa? Composição, porções e preços",
+    "title": "Rituária é boa? 4Mag, Prebiótica, NAC e o que vale comprar da marca",
+    "seoTitle": "Rituária é boa? 4Mag, Prebiótica e NAC",
     "description": "Veja para quem a Rituária vale a pena, as linhas de suplementos e skincare, a composição e o rendimento de 4Mag, Prebiótica e NAC e o cupom EMCASA.",
     "metaDescription": "EMCASA dá 10% OFF na Rituária. Veja para quem a marca vale a pena, a composição e o custo por porção de 4Mag, Prebiótica e NAC.",
     "image": "/images/reviews/rituaria/rituaria-e-boa-capa-v2.webp",
@@ -274278,7 +274321,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "rituaria",
     "title": "Cupom Rituária primeira compra: EMCASA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Rituária primeira compra: 10% OFF com EMCASA",
+    "seoTitle": "Use EMCASA na primeira compra no site da Rituária",
     "type": "Guia & Cupons",
     "description": "O cupom EMCASA dá 10% OFF no primeiro pedido na Rituária e continua valendo nos seguintes. Antes de pagar, confira a linha Descontos no resumo do checkout.",
     "metaDescription": "Na primeira compra da Rituária, use EMCASA: 10% OFF no site oficial. O mesmo código vale para quem já comprou e entra sobre o preço promocional.",
@@ -275230,7 +275273,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "adaptogen",
     "title": "Cupom Adaptogen primeira compra: CECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Adaptogen primeira compra: 10% OFF com CECILIA",
+    "seoTitle": "Use CECILIA: 10% OFF na 1ª compra da Adaptogen",
     "type": "Guia & Cupons",
     "description": "Qual cupom usar no primeiro pedido da Adaptogen, a conta de dois carrinhos testados, o que muda na segunda compra e o que conferir de frete, prazo e devolução.",
     "metaDescription": "Na primeira compra da Adaptogen, use CECILIA: 10% OFF no site oficial. Vale também para quem já comprou e, nos testes, entrou sobre o preço promocional.",
@@ -275427,7 +275470,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os dois carrinhos e o passo a passo."
+          "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os três carrinhos e o passo a passo."
         ]
       },
       {
@@ -275449,7 +275492,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/barbours/cupom-barbours-checkout-com-cupom.webp",
             "alt": "Resumo da compra no checkout da Barbour's Beauty com o código CECILIALINHARES no campo Cupom (opcional), a linha Descontos com R$ 21,98 a menos e o total de R$ 197,82",
-            "caption": "O CECILIALINHARES aplicado no resumo do checkout. A linha Descontos mostra quanto o cupom tirou do pedido.",
+            "caption": "O CECILIALINHARES aplicado no resumo do checkout, num pedido de teste anterior. A linha Descontos mostra quanto o cupom tirou do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.79
           }
@@ -275458,10 +275501,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira nos testes",
         "paragraphs": [
-          "Conta nossa: nos dois carrinhos testados em 18 de novembro, o cupom tirou 10% do total dos produtos, como mostra a tabela. No reteste de 21 de novembro, o kit sozinho deu o mesmo desconto."
+          "Nos três carrinhos que testamos em 2 de dezembro de 2026, durante a campanha de Natal da loja, o cupom tirou exatos 10% do subtotal dos produtos, tanto no frasco avulso quanto no kit promocional e no carrinho misto:"
         ],
         "comparisonTable": {
-          "caption": "Carrinhos testados, com 10% sobre o total dos produtos",
+          "caption": "Carrinhos testados no checkout oficial, com 10% sobre o total dos produtos, antes do frete",
           "headers": [
             "Carrinho",
             "Produtos",
@@ -275470,16 +275513,22 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 209,70 por R$ 109,90",
-              "R$ 109,90",
-              "− R$ 10,99",
-              "R$ 98,91"
+              "[Body Splash Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) avulso (200 ml)",
+              "R$ 59,90",
+              "− R$ 5,99",
+              "R$ 53,91"
             ],
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight)",
-              "R$ 219,80",
-              "− R$ 21,98",
-              "R$ 197,82"
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 179,70 por R$ 139,90",
+              "R$ 139,90",
+              "− R$ 13,99",
+              "R$ 125,91"
+            ],
+            [
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml)",
+              "R$ 199,80",
+              "− R$ 19,98",
+              "R$ 179,82"
             ]
           ]
         },
@@ -275490,7 +275539,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp",
             "alt": "Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja",
-            "caption": "O Kit Clássicos Masculinos, que entrou nos dois carrinhos do teste. Foto oficial da loja.",
+            "caption": "O Kit Clássicos Masculinos, incluído nos testes do checkout. Foto oficial da loja.",
             "objectFit": "square",
             "href": "https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme"
           }
@@ -275499,10 +275548,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O cupom soma com promoção e com kit?",
         "paragraphs": [
-          "Nos nossos testes, o cupom somou com a promoção. O primeiro carrinho era o [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), que estava de R$ 209,70 por R$ 109,90, e os 10% saíram sobre o preço promocional.",
-          "No segundo carrinho, o kit em promoção entrou junto com a [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight), sem promoção, a R$ 109,90. Os 10% saíram sobre os R$ 219,80 do carrinho, nos dois produtos.",
-          "A conta vale também para produto avulso: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), por R$ 39,90 na vitrine, sairia por R$ 35,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
-          "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para a Black Friday, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
+          "Nos nossos testes, o cupom somou com os descontos já aplicados nos produtos. No [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), anunciado de R$ 179,70 por R$ 139,90, os 10% saíram inteiros sobre os R$ 139,90.",
+          "No carrinho misto, o kit em promoção entrou junto com um frasco avulso de R$ 59,90, e os 10% incidiram sobre os R$ 199,80 totais, fechando em R$ 179,82.",
+          "Em outras categorias da vitrine a lógica é a mesma: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), a R$ 49,90 na mesma leitura, sairia por R$ 44,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
+          "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para o histórico da campanha de novembro, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
         ]
       },
       {
@@ -275547,14 +275596,14 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom: com o kit de R$ 109,90, ela avisava que faltavam R$ 10 para o frete grátis. A política não diz se o checkout refaz a conta depois do desconto, então confira o frete com o seu CEP no resumo. A loja informa prazo médio de 7 a 10 dias úteis."
+          "Os valores acima vêm da página de política de frete grátis e da central de ajuda da loja. Como a sacola não tem simulador de CEP e o cálculo só abre na etapa de entrega do checkout (depois da identificação), confira o frete grátis e o prazo para o seu CEP no resumo antes de pagar. A loja informa prazo médio de 7 a 10 dias úteis."
         ]
       },
       {
         "heading": "Pix e cartão",
         "paragraphs": [
           "A loja aceita Pix e cartão, e o cupom vale com as duas formas de pagamento. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix.",
-          "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 109,90 aparecia em até 3x de R$ 36,63."
+          "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 139,90 aparecia em até 4x sem juros."
         ]
       },
       {
@@ -275582,7 +275631,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1060,
@@ -275610,8 +275659,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Black Friday Barbour's Beauty 2026: as promoções da loja e como o cupom CECILIALINHARES entra",
     "seoTitle": "Black Friday Barbour's 2026: ofertas e CECILIALINHARES",
     "type": "Guia & Cupons",
-    "description": "As ofertas anunciadas na Black Week da Barbour's Beauty, os dois carrinhos com CECILIALINHARES testado sobre o preço promocional e o que conferir de frete e prazo.",
-    "metaDescription": "CECILIALINHARES dá 10% OFF na Barbour's Beauty e entrou sobre um kit em promoção no nosso teste. Veja o que a loja mostrou na Black Week e o que conferir.",
+    "description": "O que a Barbour's Beauty anunciou na Black Week de 2026, os dois carrinhos em que o CECILIALINHARES entrou sobre o preço promocional e o que segue valendo no checkout.",
+    "metaDescription": "CECILIALINHARES dá 10% OFF na Barbour's Beauty e somou com kit em promoção nos testes da Black Week. Veja o balanço da campanha e o que segue valendo.",
     "image": "/images/reviews/barbours/black-friday-barbours-capa-v2.webp",
     "imageAlt": "Três frascos do Kit Clássicos Masculinos da Barbour’s Beauty, de imagem oficial, sobre uma bancada escura em um cenário ilustrativo com luz dourada. A capa traz o logo Barbour’s Beauty, a chamada “Black Friday — 2026” e o cupom CECILIALINHARES.",
     "cta": {
@@ -275636,31 +275685,31 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black Week da Barbour's Beauty, o cupom Barbour's CECILIALINHARES dá 10% OFF e entrou sobre o preço promocional do Kit Clássicos Masculinos nos nossos testes. O código vai no checkout aberto por Finalizar a compra. Abaixo estão as ofertas que a loja mostrava e os dois carrinhos testados; confira o total com frete antes de pagar."
+          "A Black Week da Barbour's Beauty de 2026 já encerrou, e a vitrine passou para a campanha de Natal. Fora da Black Friday, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES segue dando 10% OFF no checkout aberto por Finalizar a compra, inclusive sobre os kits promocionais vigentes. Abaixo ficam o registro das ofertas que a loja praticou em novembro e o que conferir hoje antes de pagar."
         ]
       },
       {
-        "heading": "O cupom vale na Black Friday?",
+        "heading": "Como o cupom funcionou na Black Friday",
         "paragraphs": [
-          "CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. As condições conhecidas ficam na página do [cupom Barbour's](/cupons/barbours).",
-          "Nos nossos testes, os 10% entraram também sobre um kit que já estava em promoção. Não testamos todos os itens da loja.",
-          "Não encontramos regulamento nem data de fim para a Black Week nas páginas consultadas. Isso não amplia o teste para todos os produtos: confira a aplicação do código no seu pedido."
+          "CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. As condições vigentes hoje ficam na página do [cupom Barbour's](/cupons/barbours).",
+          "Nos testes feitos durante a Black Week, os 10% entraram também sobre um kit que já estava em promoção, e o mesmo comportamento se repetiu nos testes pós-campanha, em dezembro.",
+          "A loja não publicou regulamento nem data oficial de término da Black Week nas páginas consultadas; na leitura de 2 de dezembro de 2026, os banners da campanha já tinham dado lugar às seleções de presentes de fim de ano."
         ]
       },
       {
-        "heading": "O que a loja mostrava em promoção",
+        "heading": "O que a loja mostrou em promoção na Black Week",
         "paragraphs": [
-          "A home ganhou banners Black Week em 18 de novembro e seguia com eles, com os mesmos preços, em 21 de novembro. Os banners não trazem datas nem regulamento."
+          "A home ganhou banners Black Week em 18 de novembro e manteve os mesmos valores na leitura de 21 de novembro, sem calendário publicado:"
         ],
         "bullets": [
-          "**Body splashes femininos** a R$ 39,90, de R$ 69,90, com exceção dos lançamentos, como o [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8).",
-          "**Body splashes masculinos** a R$ 39,90, os da [coleção Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme).",
-          "**Perfume para cabelo** a R$ 34,90, como o [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6).",
-          "**Kit com três body splashes** a R$ 109,90, de R$ 209,70, o equivalente a R$ 36,63 cada, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84).",
-          "**Iluminador mais body splash** a R$ 79,90, como o [Kit Glow](https://www.thebarboursbeauty.com.br/products/kit-glow-golden-glow-iluminador-hidratante-e-shimmer-body-splash-golden-tropic-glow), com o iluminador Golden Glow."
+          "**Body splashes femininos** saíram a R$ 39,90 (de R$ 69,90), como o [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8).",
+          "**Body splashes masculinos** saíram a R$ 39,90 na [coleção Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme).",
+          "**Perfume para cabelo** saiu a R$ 34,90, como o [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6).",
+          "**Kit com três body splashes** saiu a R$ 109,90 (de R$ 209,70, ou R$ 36,63 cada), como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84).",
+          "**Iluminador mais body splash** saiu a R$ 79,90, como o [Kit Glow](https://www.thebarboursbeauty.com.br/products/kit-glow-golden-glow-iluminador-hidratante-e-shimmer-body-splash-golden-tropic-glow), com o iluminador Golden Glow."
         ],
         "postParagraphs": [
-          "Os banners chamam os preços de menor preço do ano; não temos histórico de preço da loja para conferir isso. Como a campanha não tem data de fim publicada, o preço da vitrine pode mudar sem aviso. Vale o que aparecer no carrinho no dia da compra.",
+          "Encerrada a Black Week, os body splashes avulsos passaram a R$ 59,90 e os trios principais a R$ 139,90 na leitura de 2 de dezembro de 2026, na campanha de Natal. Como a vitrine muda conforme a ação comercial do momento, vale sempre o valor exibido no carrinho no dia da compra.",
           "Para escolher as fragrâncias do kit, o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes) traz as notas de cada uma."
         ],
         "images": [
@@ -275731,8 +275780,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete, prazo e pagamento",
         "paragraphs": [
-          "O frete sai grátis acima de um valor que muda por região: R$ 119 em São Paulo e R$ 259 no Norte. Os valores das outras regiões estão no [guia do cupom](/reviews/cupom-barbours-como-usar).",
-          "A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom, e a política não diz se o checkout refaz a conta depois do desconto. O prazo médio é de 7 a 10 dias úteis, e a desistência vale em até 7 dias após o recebimento.",
+          "Na página de política de frete grátis e na central de ajuda, a loja publica pisos por região: R$ 119 em São Paulo, R$ 149 no restante do Sudeste, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte. Os valores detalhados estão no [guia do cupom](/reviews/cupom-barbours-como-usar).",
+          "Como o cálculo por CEP só abre na etapa de entrega do checkout (depois da identificação), confira o frete grátis e o prazo para o seu CEP no resumo antes de pagar. O prazo médio informado pela política é de 7 a 10 dias úteis, e a desistência vale em até 7 dias após o recebimento.",
           "A loja aceita Pix e cartão, com até 4x sem juros conforme o valor. Não vimos desconto extra para o Pix nas páginas de produto nem no começo do checkout."
         ]
       },
@@ -275740,22 +275789,22 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que conferir antes de pagar",
         "bullets": [
           "**A linha Descontos.** Ela precisa mostrar o desconto do cupom sobre os produtos.",
-          "**O total com o seu CEP.** O frete grátis depende da região.",
+          "**O total com o seu CEP.** Confira o frete grátis e o prazo na etapa de entrega do checkout.",
           "**O prazo mostrado no checkout.** Pode ser diferente do prazo médio que a loja informa."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Tem cupom Barbour's na Black Friday? É o cupom de sempre, CECILIALINHARES, com 10% OFF no site oficial. Sobre a campanha, veja a seção de preços.",
-          "O cupom soma com kit em promoção? Sim, nos nossos testes. O detalhe está na seção A conta com o cupom.",
-          "A Barbour's Beauty dá frete grátis na Black Friday? O frete sai grátis acima de um valor que muda por região. Não encontramos regra específica da campanha publicada.",
+          "A Black Friday da Barbour's Beauty já acabou? Sim: os banners de Black Week saíram da home e deram lugar à campanha de Natal, mas o cupom CECILIALINHARES segue dando 10% OFF no site oficial.",
+          "O cupom soma com kit em promoção? Sim, tanto nos testes da Black Week quanto nos testes pós-campanha. O detalhe está na seção A conta com o cupom.",
+          "A Barbour's Beauty teve frete grátis na Black Friday? Não houve regra específica da campanha publicada; vale a política regional da loja, conferida pelo CEP na etapa de entrega do checkout.",
           "Qual o prazo de entrega? O prazo médio é de 7 a 10 dias úteis. Vale o prazo mostrado no checkout para o seu pedido."
         ]
       }
     ],
     "bodyDatesReason": "campanha",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1061,
@@ -275780,7 +275829,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
-    "title": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução antes de comprar",
+    "title": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução",
     "seoTitle": "Barbour's Beauty é confiável? CNPJ, nota e devolução",
     "type": "Análise de Reputação",
     "description": "O site oficial da Barbour's Beauty, a reputação RA1000 no Reclame Aqui, as empresas que aparecem no site, o prazo de entrega e como funciona a devolução.",
@@ -275809,7 +275858,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Barbour's Beauty vende pelo site oficial thebarboursbeauty.com.br e tem reputação RA1000, com nota 9,1, no Reclame Aqui. O CNPJ do checkout, 60.453.162/0001-07, é o mesmo do perfil na plataforma. Se decidir comprar, o cupom Barbour's CECILIALINHARES dá 10% OFF; antes de pagar, confira o prazo para o seu CEP."
+          "A Barbour's Beauty vende pelo site oficial thebarboursbeauty.com.br e mantém reputação RA1000, com nota 9,0, no Reclame Aqui. O CNPJ do checkout, 60.453.162/0001-07, é o mesmo do perfil na plataforma. Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF; antes de pagar, confira o frete e o prazo para o seu CEP na etapa de entrega do checkout."
         ]
       },
       {
@@ -275846,15 +275895,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "No semestre de maio a outubro, o perfil da Barbours Beauty tinha reputação RA1000 e nota 9,1. A loja respondeu 100% das reclamações recebidas, com tempo médio de 3 dias e 19 horas, e o perfil tem o selo de empresa verificada.",
-          "Entre as reclamações que os consumidores encerraram e avaliaram, 97,9% foram consideradas resolvidas e 80,8% dos autores voltariam a fazer negócio. Esses dois índices valem para quem reclamou e avaliou, não para todos os clientes.",
-          "O ponto de atenção está na aba geral, que reúne até três anos: produto não recebido é o problema mais citado, com 32,6% dos principais problemas. Os números completos estão na [análise da reputação no Reclame Aqui](/reviews/barbours-reclame-aqui-nota-reputacao)."
+          "No semestre de junho a novembro de 2026, o perfil da Barbours Beauty mantinha reputação RA1000 e nota 9,0. A loja respondeu 98,6% das 1.256 reclamações recebidas (com 17 aguardando resposta na leitura), em tempo médio de 3 dias e 22 horas, e o perfil exibe o selo de empresa verificada.",
+          "Entre as 787 reclamações que os consumidores encerraram e avaliaram, 97,6% foram consideradas resolvidas e 79,6% dos autores voltariam a fazer negócio. Esses dois índices valem para quem reclamou e avaliou, não para todos os clientes.",
+          "O ponto de atenção está na aba geral, que reúne até três anos: produto não recebido é o problema mais citado, com 32,57% dos principais problemas. Os números completos estão na [análise da reputação no Reclame Aqui](/reviews/barbours-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Quanto tempo demora a entrega",
         "paragraphs": [
-          "A política da loja informa prazo médio de 7 a 10 dias úteis. O prazo exato sai pelo CEP antes de finalizar a compra, e as entregas são feitas pelos Correios (Sedex e PAC) e por transportadoras parceiras.",
+          "A política da loja informa prazo médio de 7 a 10 dias úteis. Tanto o prazo exato quanto o frete grátis saem pelo CEP na etapa de entrega do checkout, depois da identificação, e as entregas são feitas pelos Correios (Sedex e PAC) e por transportadoras parceiras.",
           "Como produto não recebido lidera as queixas da aba geral do Reclame Aqui, vale guardar o número do pedido, acompanhar o rastreio desde a postagem e fotografar a caixa e os produtos ao abrir. Vazamento e item faltando aparecem entre as reclamações recentes do perfil."
         ]
       },
@@ -275862,13 +275911,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Devolução e troca",
         "paragraphs": [
           "A loja informa prazo de até 7 dias após o recebimento para solicitar desistência. Para pedidos já enviados, a política orienta recusar a entrega e aguardar o retorno do pacote para reembolso. As trocas passam por um portal próprio.",
-          "Pela política, o reembolso no cartão aparece em até duas faturas. No Pix, o dinheiro volta por depósito em conta."
+          "Pela política, o reembolso no cartão aparece em até duas faturas. No Pix, o dinheiro volta em até 7 dias úteis."
         ]
       },
       {
         "heading": "Formas de pagamento e onde entra o cupom",
         "paragraphs": [
-          "A loja aceita Pix e cartões. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o parcelamento sem juros vai até 4x conforme o valor, e um kit de R$ 109,90 aparecia em 3x.",
+          "A loja aceita Pix e cartões. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o parcelamento sem juros vai até 4x conforme o valor, e os trios de R$ 139,90 apareciam em 4x sem juros.",
           "O cupom entra no checkout próprio da loja, depois do botão Finalizar a compra do carrinho: abra Inserir cupom de desconto, digite o código no campo Cupom (opcional) e clique em Adicionar.",
           "Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. Os carrinhos testados estão em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar), e quem vai fazer o primeiro pedido encontra o caminho em [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra)."
         ],
@@ -275885,7 +275934,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Então, é confiável?",
         "paragraphs": [
-          "Os sinais que dá para conferir são favoráveis: site oficial com checkout identificado, o mesmo CNPJ no checkout e no Reclame Aqui, reputação RA1000 com todas as reclamações respondidas e política de devolução publicada. O cuidado que o perfil indica é com a entrega: acompanhe o rastreio e fotografe a caixa ao receber.",
+          "Os sinais que dá para conferir são favoráveis: site oficial com checkout identificado, o mesmo CNPJ no checkout e no Reclame Aqui, reputação RA1000 com quase todas as reclamações respondidas e política de devolução publicada. O cuidado que o perfil indica é com a entrega: acompanhe o rastreio e fotografe a caixa ao receber.",
           "Para saber se os produtos agradam, veja [se a Barbour's Beauty é boa](/reviews/barbours-e-boa) e o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes)."
         ]
       },
@@ -275900,7 +275949,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1062,
@@ -275926,9 +275975,9 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
     "title": "Barbour's Beauty no Reclame Aqui: a nota, o selo RA1000 e o que mais gera reclamação",
-    "seoTitle": "Barbour's Beauty no Reclame Aqui: nota 9,1 e selo RA1000",
+    "seoTitle": "Barbour's Beauty no Reclame Aqui: nota e selo RA1000",
     "type": "Análise de Reputação",
-    "description": "O perfil da Barbour's Beauty no Reclame Aqui: RA1000 e nota 9,1, os pontos positivos, a queixa mais citada e o que conferir antes do primeiro pedido na loja.",
+    "description": "O perfil da Barbour's Beauty no Reclame Aqui: o selo RA1000, os indicadores do semestre, a queixa mais citada e o que conferir antes do primeiro pedido na loja.",
     "metaDescription": "CECILIALINHARES dá 10% de desconto na Barbour's Beauty. Veja a nota no Reclame Aqui, o selo RA1000, as reclamações resolvidas e o que mais gera reclamação.",
     "image": "/images/reviews/barbours/barbours-reclame-aqui-nota-reputacao-capa-v3.webp",
     "imageAlt": "Body splashes Good Graces, Very Sexy e My Sweet Delight da Barbour's Beauty, em foto oficial da loja. Na faixa, o topo do perfil da Barbours Beauty no Reclame Aqui, com a reputação RA 1000 e o selo de empresa verificada, e a chamada Reputação no Reclame Aqui.",
@@ -275954,16 +276003,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Barbour's Beauty tinha reputação RA1000 e nota 9,1 no Reclame Aqui no semestre de maio a outubro, com 100% das reclamações respondidas e 97,9% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, é produto não recebido. Se decidir comprar, o cupom Barbour's CECILIALINHARES dá 10% OFF."
+          "A Barbour's Beauty mantém reputação RA1000 e nota 9,0 no Reclame Aqui no semestre de junho a novembro de 2026, com 98,6% das reclamações respondidas e 97,6% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, segue sendo produto não recebido. Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do semestre",
         "paragraphs": [
-          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 21 de novembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de maio a outubro de 2026, e é dela que saem a reputação e a nota."
+          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 2 de dezembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de junho a novembro de 2026, e é dela que saem a reputação e a nota."
         ],
         "comparisonTable": {
-          "caption": "Indicadores da aba de seis meses (maio a outubro) no perfil da Barbours Beauty no Reclame Aqui. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
+          "caption": "Indicadores da aba de seis meses (junho a novembro de 2026) no perfil da Barbours Beauty no Reclame Aqui. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
           "headers": [
             "Indicador",
             "Valor"
@@ -275975,44 +276024,44 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota",
-              "9,1 de 10"
+              "9,0 de 10"
             ],
             [
               "Reclamações recebidas",
-              "1.176"
+              "1.256"
             ],
             [
               "Respondidas",
-              "100%"
+              "98,6%"
             ],
             [
               "Aguardando resposta",
-              "0"
+              "17"
             ],
             [
               "Avaliadas",
-              "825"
+              "787"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "97,9%"
+              "97,6%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "80,8%"
+              "79,6%"
             ],
             [
               "Nota média do consumidor",
-              "8,55"
+              "8,52"
             ],
             [
               "Tempo médio de resposta",
-              "3 dias e 19 horas"
+              "3 dias e 22 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Quando publicamos este artigo, uma reclamação aguardava resposta. Na consulta mais recente, nenhuma."
+          "Das 1.256 reclamações abertas no semestre, 17 aguardavam resposta no momento da leitura."
         ]
       },
       {
@@ -276020,13 +276069,13 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede cheiro, fixação, embalagem nem a qualidade dos produtos, e muda conforme novas reclamações entram e são avaliadas.",
           "O RA1000 é a reputação mais alta da plataforma. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), a empresa precisa cumprir cinco critérios ao mesmo tempo, na mesma aba de período: pelo menos 50 avaliações, 90% ou mais de reclamações respondidas, 90% ou mais de solução, nota do consumidor de 7 ou mais e 70% ou mais de consumidores que voltariam a fazer negócio. No semestre consultado, a Barbour's passou dos cinco.",
-          "Há duas notas diferentes no perfil. A de 9,1 é a nota geral, calculada pela plataforma com os indicadores da tabela. A de 8,55 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação."
+          "Há duas notas diferentes no perfil. A de 9,0 é a nota geral, calculada pela plataforma com os indicadores da tabela. A de 8,52 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação."
         ],
         "images": [
           {
             "src": "/images/reviews/barbours/barbours-reclame-aqui-ra1000.webp",
-            "alt": "Bloco Desempenho do perfil da Barbour's Beauty no Reclame Aqui, na aba de seis meses, com a reputação RA1000 e a nota 9,1/10",
-            "caption": "A reputação RA1000 e a nota 9,1 na aba de seis meses do perfil. Fonte: Reclame Aqui.",
+            "alt": "Bloco Desempenho do perfil da Barbour's Beauty no Reclame Aqui, na aba de seis meses, com a reputação RA1000 e nota 9,1/10 da leitura inicial",
+            "caption": "Bloco do selo RA1000 na aba de seis meses do perfil, na captura da leitura inicial (9,1/10); na consulta atual da tabela, a nota é 9,0/10. Fonte: Reclame Aqui.",
             "objectFit": "contain",
             "aspectRatio": 3.41
           }
@@ -276038,22 +276087,22 @@ const reviewsChunk2: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostrava:"
         ],
         "bullets": [
-          "**Reputação estável.** O histórico do perfil mostra RA1000 em todos os seis meses do semestre, de maio a outubro.",
-          "**Resposta.** 100% das 1.176 reclamações do semestre tiveram resposta, e nenhuma aguardava resposta na consulta. O tempo médio foi de 3 dias e 19 horas.",
-          "**Solução e recompra, nas avaliadas.** Entre as 825 reclamações que os consumidores encerraram e avaliaram, 97,9% foram consideradas resolvidas e 80,8% dos autores disseram que voltariam a fazer negócio com a loja. Os dois índices não valem para todos os clientes, só para quem reclamou e avaliou.",
+          "**Reputação estável.** O perfil mantém o selo RA1000 nos 6 meses (9,0), nos 12 meses (8,6) e no fechado de 2025 (8,6).",
+          "**Resposta alta.** 98,6% das 1.256 reclamações do semestre tiveram resposta (com 17 aguardando na leitura). O tempo médio foi de 3 dias e 22 horas.",
+          "**Solução e recompra, nas avaliadas.** Entre as 787 reclamações que os consumidores encerraram e avaliaram, 97,6% foram consideradas resolvidas e 79,6% dos autores disseram que voltariam a fazer negócio com a loja. Os dois índices não valem para todos os clientes, só para quem reclamou e avaliou.",
           "**Empresa verificada.** O perfil tem o selo de empresa verificada, que o Reclame Aqui dá às empresas aprovadas na verificação mensal de que existem de fato.",
           "**Tempo de casa.** O perfil está no Reclame Aqui há 6 anos, e a descrição escrita pela própria loja diz que a marca existe desde 2018.",
           "**Ranking.** Na consulta, o perfil aparecia em 2º lugar entre as melhores empresas da categoria Perfumarias."
         ],
         "postParagraphs": [
-          "As 1.176 reclamações são um número absoluto do semestre. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
+          "As 1.256 reclamações são um número absoluto do semestre. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Os motivos de reclamação ficam na aba geral do perfil, que reúne até três anos, e não no semestre da tabela. Nessa aba, produto não recebido é o problema mais citado, com 32,6% dos principais problemas. Na lista por produto, a categoria Higiene e Limpeza Pessoal aparece com 14,1%.",
-          "Entre as últimas reclamações listadas na consulta, todas respondidas, os temas eram estes:"
+          "Os motivos de reclamação ficam na aba geral do perfil, que reúne até três anos (7.470 reclamações, reputação Ótima, nota 8,2), e não no semestre da tabela. Nessa aba, produto não recebido é o problema mais citado, com 32,57% dos principais problemas, seguido por atraso na entrega. Na lista por categoria, Higiene e Limpeza Pessoal lidera com 14,38%.",
+          "Entre as reclamações recentes listadas na consulta, os temas recorrentes eram estes:"
         ],
         "bullets": [
           "**Produto vazado.** Frasco que chegou vazando e manchou o resto da caixa.",
@@ -276084,23 +276133,23 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale a pena comprar na Barbour's Beauty?",
         "paragraphs": [
-          "Pelo Reclame Aqui, o atendimento a quem reclama é forte: RA1000 em todos os meses do semestre, todas as reclamações respondidas e solução alta entre as avaliadas. O ponto fraco que o perfil mostra está na entrega, com produto não recebido no topo da aba geral, e vale acompanhar o rastreio e fotografar a caixa ao receber.",
+          "Pelo Reclame Aqui, o atendimento a quem reclama é forte: selo RA1000 mantido no semestre e nos 12 meses, 98,6% das reclamações respondidas e solução de 97,6% entre as avaliadas. O ponto fraco que o perfil mostra está na entrega, com produto não recebido no topo da aba geral, e vale acompanhar o rastreio e fotografar a caixa ao receber.",
           "Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. O passo a passo do checkout está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Barbour's Beauty no Reclame Aqui? A nota da aba de seis meses é 9,1 de 10, com reputação RA1000. A média que os consumidores deram ao atendimento é 8,55.",
+          "Qual a nota da Barbour's Beauty no Reclame Aqui? Na leitura mais recente, a nota da aba de seis meses é 9,0 de 10, com reputação RA1000. A média que os consumidores deram ao atendimento é 8,52.",
           "O que é o selo RA1000? É a reputação mais alta do Reclame Aqui. A empresa precisa de pelo menos 50 avaliações e de 90% ou mais de respostas e de solução, nota do consumidor de 7 ou mais e 70% ou mais de quem voltaria a fazer negócio, tudo na mesma aba de período.",
-          "A Barbour's Beauty responde e resolve as reclamações? No semestre consultado, respondeu 100% das reclamações recebidas, e 97,9% das avaliadas foram consideradas resolvidas.",
+          "A Barbour's Beauty responde e resolve as reclamações? No semestre consultado, respondeu 98,6% das reclamações recebidas (com 17 aguardando), e 97,6% das avaliadas foram consideradas resolvidas.",
           "A Barbour's Beauty demora para entregar? A loja informa prazo médio de 7 a 10 dias úteis. Na aba geral do Reclame Aqui, a queixa mais citada é produto não recebido, então vale acompanhar o rastreio.",
           "Tem cupom de desconto na Barbour's Beauty? Tem. O cupom CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo, e entrou também sobre kits em promoção no nosso teste."
         ]
       }
     ],
     "bodyDatesReason": "reclame-aqui",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1063,
@@ -276178,7 +276227,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "As linhas de body splash e formatos de 200 ml",
         "paragraphs": [
           "O carro-chefe da marca é o body splash de 200 ml, classificado pela loja como desodorante colônia. No [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), a ficha traz lichia, ruibarbo e bergamota na saída, rosa turca e peônia no corpo e cedro com vetiver ao fundo.",
-          "Além das linhas femininas e da coleção Feliz no Simples by Theodoro, o catálogo inclui itens de cuidado corporal (geleia, body cream, óleo de banho e roll-on) e a [coleção masculina Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme), com opções como [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) e [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) no mesmo frasco de 200 ml."
+          "Além das linhas femininas e da coleção Feliz no Simples by Theodoro, o catálogo inclui itens de cuidado corporal (geleia, body cream, óleo de banho e iluminador) e a [coleção masculina Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme), com opções como [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) e [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) no mesmo frasco de 200 ml."
         ],
         "images": [
           {
@@ -276201,8 +276250,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custam os avulsos e trios com o código",
         "paragraphs": [
-          "Na vitrine oficial, a maior parte dos body splashes avulsos de 200 ml aparece por R$ 39,90, com opções como o [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) a R$ 34,90. Os trios, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84) (Good Graces, Very Sexy e My Sweet Delight), saem por R$ 109,90 antes do código, reduzindo o preço unitário frente a três avulsos de R$ 39,90.",
-          "Aplicando CECILIALINHARES pelo botão Finalizar a compra do carrinho (no checkout seguro da loja, já que o /checkout direto não aceita cupom), o desconto é de 10% para clientes novos e antigos. No teste em carrinho do [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), o trio de R$ 109,90 caiu para R$ 98,91. A política de frete grátis varia por região (a partir de R$ 119 em SP, R$ 149 no restante do Sudeste, R$ 169 no Sul e Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte), com prazo médio de 7 a 10 dias úteis. Confira detalhes no [cupom Barbour's](/cupons/barbours) e em [como usar o cupom](/reviews/cupom-barbours-como-usar)."
+          "Na leitura de 2 de dezembro de 2026, na campanha de Natal da loja, os body splashes avulsos de 200 ml das linhas feminina padrão e masculina Homme saíam por R$ 59,90 (de R$ 69,90), enquanto a coleção Feliz no Simples by Theodoro saía por R$ 79,90. Nos pacotes, os duos apareciam a R$ 99,90 e os trios principais, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84) e os dois trios da linha Homme, a R$ 139,90 antes do código, reduzindo o valor por frasco frente a três avulsos.",
+          "Aplicando CECILIALINHARES pelo botão Finalizar a compra do carrinho (no checkout seguro da loja, já que o /checkout direto não aceita cupom), o desconto é de 10% para clientes novos e antigos. Nos nossos testes da mesma leitura, um frasco avulso de R$ 59,90 caiu para R$ 53,91 e o [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) passou de R$ 139,90 para R$ 125,91. A página de política de frete grátis informa mínimos por região (de R$ 119 em SP a R$ 259 no Norte), com prazo médio de 7 a 10 dias úteis; confira o frete grátis e o prazo para o seu CEP na etapa de entrega do checkout. Detalhes no [cupom Barbour's](/cupons/barbours) e em [como usar o cupom](/reviews/cupom-barbours-como-usar)."
         ]
       },
       {
@@ -276229,7 +276278,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1064,
@@ -276255,7 +276304,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
     "title": "Cupom Barbour's primeira compra: CECILIALINHARES dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Barbour's primeira compra: 10% com CECILIALINHARES",
+    "seoTitle": "Use CECILIALINHARES na 1ª compra da Barbour's",
     "type": "Guia & Cupons",
     "description": "Qual cupom usar no primeiro pedido da Barbour's Beauty, quanto ele tira em dois carrinhos testados, o que muda na segunda compra e o que checar de frete, prazo e devolução.",
     "metaDescription": "Na primeira compra da Barbour's Beauty, use CECILIALINHARES: 10% OFF no site oficial. O mesmo código vale para quem já comprou e soma com kit em promoção.",
@@ -276297,13 +276346,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Por onde começar",
         "paragraphs": [
           "Quem nunca comprou na marca costuma escolher entre um body splash avulso e um kit. O [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes) mostra a linha inteira, com as notas de cada fragrância, e ajuda a escolher a primeira.",
-          "Na vitrine da Black Week, estes eram os preços de alguns produtos de entrada:"
+          "Na vitrine da campanha de Natal, em 2 de dezembro de 2026, estes eram os preços de alguns produtos de entrada:"
         ],
         "bullets": [
-          "**Body splash de 200 ml.** O [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), o mais avaliado da loja, sai por R$ 39,90, preço da maior parte dos body splashes.",
-          "**Perfume para cabelo.** O [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6) sai por R$ 34,90.",
-          "**Óleo de banho.** O [Divine Bath My Sweet Delight](https://www.thebarboursbeauty.com.br/products/divine-bath-sabonete-liquido-oleo-de-banho-my-sweet-delight-120ml), de 120 ml, sai por R$ 49,90.",
-          "**Kit para presente.** A [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight) sai por R$ 109,90, sem desconto de vitrine."
+          "**Body splash de 200 ml.** O [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), o mais avaliado da loja, saía por R$ 59,90, valor da maior parte dos body splashes avulsos.",
+          "**Perfume para cabelo.** O [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6) saía por R$ 49,90.",
+          "**Óleo de banho.** O [Divine Bath My Sweet Delight](https://www.thebarboursbeauty.com.br/products/divine-bath-sabonete-liquido-oleo-de-banho-my-sweet-delight-120ml), de 120 ml, saía por R$ 39,90.",
+          "**Kit de três frascos.** O [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) saía por R$ 139,90, abaixo da soma de três avulsos."
         ],
         "postParagraphs": [
           "Os 10% do cupom entram sobre esses preços. O valor final é o da linha Descontos no resumo do seu pedido."
@@ -276312,7 +276361,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira em dois carrinhos testados",
         "paragraphs": [
-          "Em 18 de novembro, montamos dois carrinhos no checkout do site oficial, sem finalizar a compra. Nos dois, o desconto foi de 10% sobre o subtotal dos produtos, inclusive sobre o kit em promoção. No reteste de 21 de novembro, o kit sozinho deu o mesmo resultado."
+          "Na mesma leitura, montamos dois carrinhos no checkout do site oficial, sem finalizar a compra. Nos dois, o desconto foi de 10% sobre o subtotal dos produtos, tanto no frasco avulso quanto no kit em promoção."
         ],
         "comparisonTable": {
           "caption": "Valores observados no resumo dos dois carrinhos, sem frete. A entrega depende do CEP.",
@@ -276324,34 +276373,34 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 209,70 por R$ 109,90",
-              "R$ 109,90",
-              "− R$ 10,99",
-              "R$ 98,91"
+              "[Body Splash Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) avulso (200 ml)",
+              "R$ 59,90",
+              "− R$ 5,99",
+              "R$ 53,91"
             ],
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight)",
-              "R$ 219,80",
-              "− R$ 21,98",
-              "R$ 197,82"
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 179,70 por R$ 139,90",
+              "R$ 139,90",
+              "− R$ 13,99",
+              "R$ 125,91"
             ]
           ]
         },
         "postParagraphs": [
-          "O preço de vitrine muda. Vale o que aparece no resumo do checkout do seu pedido."
+          "O preço de vitrine muda conforme a campanha ativa. Vale o que aparece no resumo do checkout do seu pedido."
         ],
         "images": [
           {
             "src": "/images/reviews/barbours/cupom-barbours-primeira-compra-kit-necessaire-my-sweet-delight.webp",
             "alt": "Kit Necessaire + Perfume + Body My Sweet Delight da Barbour's Beauty: necessaire bege, body splash de 200 ml e perfume, em foto oficial da loja",
-            "caption": "A Necessaire + Perfume + Body My Sweet Delight, o produto pelo preço cheio do segundo carrinho. Foto oficial da loja.",
+            "caption": "Kit Necessaire + Perfume + Body My Sweet Delight, uma das opções presenteáveis da marca. Foto oficial da loja.",
             "objectFit": "square",
             "href": "https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight"
           },
           {
             "src": "/images/reviews/barbours/cupom-barbours-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Barbour's Beauty com o cupom CECILIALINHARES aplicado e a linha Descontos no pedido",
-            "caption": "Linha Descontos do segundo carrinho, com o CECILIALINHARES aplicado.",
+            "caption": "Linha Descontos num pedido de teste anterior, com o CECILIALINHARES aplicado.",
             "objectFit": "contain",
             "aspectRatio": 0.79
           }
@@ -276376,8 +276425,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "E na segunda compra?",
         "paragraphs": [
           "O código é o mesmo. O CECILIALINHARES é o cupom da parceria com o Em Casa com Cecília e vale para cliente novo e antigo: não é um desconto de boas-vindas que some depois do primeiro pedido.",
-          "Na recompra, ele também entra sobre o preço de kit em promoção. No nosso teste, o Kit Clássicos Masculinos estava de R$ 209,70 por R$ 109,90, e o cupom tirou mais R$ 10,99, fechando em R$ 98,91.",
-          "O cupom vale no Pix e no cartão. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o kit de R$ 109,90 aparecia em até 3x sem juros, e a loja anuncia parcelamento em até 4x conforme o valor."
+          "Na recompra, ele também entra sobre o preço de kit em promoção. No nosso teste da campanha de Natal, o Kit Clássicos Masculinos estava de R$ 179,70 por R$ 139,90, e o cupom tirou mais R$ 13,99, fechando em R$ 125,91.",
+          "O cupom vale no Pix e no cartão. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o kit de R$ 139,90 aparecia em até 4x sem juros, limite máximo anunciado pela loja conforme o valor."
         ]
       },
       {
@@ -276386,8 +276435,8 @@ const reviewsChunk2: unknown[] = [
           "Sobre frete, prazo e devolução, a loja informa:"
         ],
         "bullets": [
-          "**Frete.** É grátis acima de um valor que muda por região, de R$ 119 em São Paulo a R$ 259 no Norte. A tabela completa está no [guia de como usar](/reviews/cupom-barbours-como-usar).",
-          "**Frete e cupom.** A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom. A política não diz se o checkout refaz a conta depois do desconto; confira o frete no resumo com o seu CEP.",
+          "**Frete.** Na página de política de frete grátis e na central de ajuda, os mínimos variam por região, de R$ 119 em São Paulo a R$ 259 no Norte. A tabela completa está no [guia de como usar](/reviews/cupom-barbours-como-usar).",
+          "**Frete pelo CEP.** A sacola não traz calculadora de CEP; confira o frete grátis e o prazo para o seu endereço na etapa de entrega do checkout antes de pagar.",
           "**Prazo.** Em média, 7 a 10 dias úteis.",
           "**Desistência.** Você pode desistir em até 7 dias do recebimento.",
           "**Pedido enviado.** Segundo a política da loja, recuse a entrega e aguarde a devolução do pacote para o reembolso.",
@@ -276404,14 +276453,14 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1065,
     "slug": "adaptogen-ou-dux",
     "locale": "pt",
-    "title": "Adaptogen ou Dux: whey comparado por dose, proteína e preço",
-    "seoTitle": "Adaptogen ou Dux: qual whey, por dose, proteína e preço",
+    "title": "Adaptogen ou Dux: qual whey compensa?",
+    "seoTitle": "Adaptogen ou Dux: qual whey compensa?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -276718,8 +276767,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "adaptogen",
     "type": "Comparativo de Suplemento",
-    "title": "Adaptogen ou Growth: preço dos wheys, lactose e outras proteínas",
-    "seoTitle": "Adaptogen ou Growth: preço dos wheys e lactose",
+    "title": "Adaptogen ou Growth: qual whey compensa?",
+    "seoTitle": "Adaptogen ou Growth: qual whey compensa?",
     "description": "Os wheys das duas marcas lado a lado pelo rótulo: proteína, calorias e carboidratos por dose, lactose, proteína de carne, sabores e o que cada loja cobra.",
     "metaDescription": "Adaptogen ou Growth? O CECILIA dá 10% OFF na Adaptogen. Compare o custo por proteína, o zero lactose e os sabores; carne e ervilha ficam à parte.",
     "image": "/images/reviews/adaptogen/adaptogen-ou-growth-capa-v2.webp",
@@ -277869,8 +277918,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia de Marca",
-    "title": "Barra BOLD é boa? O que o rótulo entrega e quanto custa a proteína",
-    "seoTitle": "Barra BOLD é boa? O que o rótulo e a conta mostram",
+    "title": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube: qual linha vale a pena?",
+    "seoTitle": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube",
     "description": "O que o rótulo da barra BOLD entrega em cada linha, quanto custa a proteína de cada uma e para quem a conta fecha, com o resultado do cupom no nosso carrinho.",
     "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja o rótulo da barra BOLD, o preço por proteína e para quem a conta fecha.",
     "image": "/images/reviews/bold/barra-bold-e-boa-capa-v2.webp",
@@ -278005,21 +278054,21 @@ const reviewsChunk2: unknown[] = [
         "heading": "A barra BOLD tem açúcar?",
         "paragraphs": [
           "A loja informa “zero açúcar adicionado”, e a tabela de cada sabor mostra os açúcares totais, de 1,6 g a 5,3 g por barra. As duas medidas são diferentes, e quem precisa de zero açúcares lê a linha de açúcares totais.",
-          "A leitura por linha, com os adoçantes da lista de ingredientes, está em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "A leitura por linha, com os adoçantes da lista de ingredientes, está em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
         "heading": "A barra BOLD é saudável?",
         "paragraphs": [
           "Saudável não é uma palavra do rótulo. Para avaliar a barra na sua alimentação, compare a porção, as calorias, os açúcares e os ingredientes do sabor. A loja recomenda uso adulto e até duas unidades por dia, ou conforme o profissional de saúde, e as dúvidas de quantidade vão ao nutricionista ou ao médico.",
-          "O que o rótulo permite dizer, linha por linha, está em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "O que o rótulo permite dizer, linha por linha, está em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
         "heading": "A barra BOLD tem glúten e lactose?",
         "paragraphs": [
           "O alerta de cada sabor diz “contém lactose” e “contém glúten”, junto de leite e soja. O FAQ do BOLD 21 g atribui o glúten ao ambiente de fabricação, mas o alerta segue dizendo que contém, e vale o que está impresso na embalagem do sabor escolhido.",
-          "O “pode conter” de cada linha e a pergunta sobre barra vegana estão em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "O “pode conter” de cada linha e a pergunta sobre barra vegana estão em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
@@ -278104,7 +278153,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "A barra BOLD é boa? É boa, sim, para quem escolhe pela tabela e pelo formato: o BOLD 21 g tem o menor custo por proteína declarada, o 14 g entrega porção menor, e Wafer e Tube custam menos por barra. Confira na lista de ingredientes se a presença de colágeno e alérgenos atende ao que você procura.",
           "A barra BOLD vale a pena? Vale para quem compara o custo por proteína com o cupom CECILIA15: o BOLD 21 g custa menos por 100 g de proteína que Crunch, Wafer e Tube, e nas ofertas da loja a diferença por proteína entre 21 g e 14 g diminui.",
-          "A barra BOLD é saudável? Saudável não é uma palavra do rótulo: o que se compara é proteína, calorias, açúcares e ingredientes de cada sabor, e o guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo) mostra essa leitura por linha.",
+          "A barra BOLD é saudável? Saudável não é uma palavra do rótulo: o que se compara é proteína, calorias, açúcares e ingredientes de cada sabor, e o guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo) mostra essa leitura por linha.",
           "A barra BOLD tem açúcar? A loja informa “zero açúcar adicionado”, e a tabela mostra açúcares totais de 1,6 g a 5,3 g por barra, conforme o sabor; a leitura por linha está no [guia do rótulo da barra BOLD](/reviews/barra-bold-saudavel-rotulo).",
           "A barra BOLD tem glúten e lactose? O alerta de alérgicos de cada sabor diz que contém os dois. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde; o “pode conter” de cada linha está no [guia do rótulo da barra BOLD](/reviews/barra-bold-saudavel-rotulo).",
           "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
@@ -278138,7 +278187,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "title": "Cupom BOLD Snacks primeira compra: CECILIA15 dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom BOLD Snacks primeira compra: 10% OFF com CECILIA15",
+    "seoTitle": "Use CECILIA15: 10% OFF na 1ª compra da BOLD Snacks",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na BOLD Snacks e nos seguintes, a conta do nosso teste, onde digitar o código e o que conferir no total antes de pagar.",
     "metaDescription": "Na primeira compra da BOLD Snacks, use CECILIA15: 10% OFF no site oficial. Vale para quem já comprou e, no nosso teste, entrou sobre preço em promoção.",
@@ -279107,8 +279156,8 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1075,
     "slug": "skelt-ou-episol-gold",
-    "title": "Skelt ou Episol Gold: qual água autobronzeadora escolher",
-    "seoTitle": "Skelt ou Episol Gold: qual água autobronzeadora escolher",
+    "title": "Skelt ou Episol Gold: qual água autobronzeadora escolher?",
+    "seoTitle": "Skelt ou Episol Gold: qual água autobronzeadora escolher?",
     "type": "Comparativo de Beleza",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -280919,8 +280968,8 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1081,
     "slug": "novasource-proline-ou-impact",
-    "title": "Novasource Proline ou Impact: o que muda na tabela e no preço das duas fórmulas da Nestlé",
-    "seoTitle": "Novasource Proline ou Impact: tabela e preço lado a lado",
+    "title": "Novasource Proline ou Impact: qual a diferença entre as duas fórmulas da Nestlé?",
+    "seoTitle": "Novasource Proline ou Impact: qual a diferença?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -281254,8 +281303,8 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1082,
     "slug": "novasource-proline-ou-cubitan",
-    "title": "Novasource Proline ou Cubitan: tabela nutricional e preço das duas fórmulas de 200 ml",
-    "seoTitle": "Novasource Proline ou Cubitan: tabela e preço lado a lado",
+    "title": "Novasource Proline ou Cubitan: qual a diferença entre as duas fórmulas de 200 ml?",
+    "seoTitle": "Novasource Proline ou Cubitan: qual a diferença?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -281604,7 +281653,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1083,
     "slug": "dolce-gusto-neo-vale-a-pena",
     "title": "Dolce Gusto NEO vale a pena? Como é usar a máquina em casa",
-    "seoTitle": "Dolce Gusto NEO vale a pena? Cápsulas, app e preço com CECI",
+    "seoTitle": "Dolce Gusto NEO vale a pena? Cápsulas, app e preço",
     "type": "Review de Produto",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -286136,7 +286185,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
     "title": "Cupom Pink Cheeks na primeira compra: 10% OFF com PNK-EMCASACOMCECILIA",
-    "seoTitle": "Cupom Pink Cheeks primeira compra: PNK-EMCASACOMCECILIA",
+    "seoTitle": "PNK-EMCASACOMCECILIA na 1ª compra da Pink Cheeks",
     "type": "Guia & Cupons",
     "description": "Saiba onde achar o cupom PNK-EMCASACOMCECILIA na primeira compra na Pink Cheeks, em qual campo aplicar os 10% e o que conferir sobre frete e devolução antes de pagar.",
     "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na primeira compra da Pink Cheeks e também para quem já é cliente. Veja como aplicar e o que soma no carrinho.",
@@ -286236,7 +286285,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286247,9 +286296,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "gocase",
     "type": "Guia & Cupons",
     "title": "Cupom Gocase: como aplicar o CECILIAA no checkout e com o que ele soma",
-    "seoTitle": "Como usar o cupom CECILIAA na Gocase, 5% OFF",
-    "description": "Saiba onde digitar o CECILIAA na Gocase, veja os três carrinhos em que o cupom deu 5% e confira a exceção da oferta de capinhas e a regra do frete grátis.",
-    "metaDescription": "O cupom CECILIAA dá 5% OFF na Gocase, para cliente novo e antigo, e somou com os preços da Black Friday. Veja onde digitar e a conta dos testes.",
+    "seoTitle": "Como usar o cupom CECILIAA na Gocase, 12% OFF",
+    "description": "Saiba onde digitar o CECILIAA na Gocase, veja o carrinho em que o cupom deu 12% e confira o valor mínimo, a exceção da oferta de capinhas e a regra do frete grátis.",
+    "metaDescription": "O cupom CECILIAA dá 12% OFF na Gocase em compras a partir de R$ 99,90, para cliente novo e antigo. Veja onde digitar e a conta do nosso teste.",
     "image": "/images/reviews/gocase/cupom-gocase-como-usar-capa-v2.webp",
     "imageAlt": "Três copos térmicos Life da Gocase, em lavanda, branco e preto, sobre fundo azul em imagem oficial. A capa traz o logo Gocase e a chamada “Como usar o cupom”, com o cupom CECILIAA.",
     "cta": {
@@ -286272,7 +286321,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você vai comprar no site oficial da Gocase e quer 5% a menos, mesmo em produto que já está em promoção.",
+        "Você vai comprar no site oficial da Gocase e quer 12% a menos, mesmo em produto que já está em promoção.",
         "Você é cliente novo ou antigo: o código vale para os dois."
       ],
       "skipIf": [
@@ -286284,7 +286333,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 5% OFF no site oficial da Gocase, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. Nos nossos testes, o desconto também entrou sobre os preços da Black Friday."
+          "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 12% OFF no site oficial da Gocase em compras a partir de R$ 99,90, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. No nosso teste, o desconto também entrou sobre produtos em promoção."
         ]
       },
       {
@@ -286302,54 +286351,58 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71",
-            "caption": "O CECILIAA aplicado no resumo do checkout. A linha de desconto mostra quanto o cupom tirou do pedido.",
+            "caption": "O CECILIAA aplicado no resumo do checkout, num teste de novembro, quando o código dava 5%. A linha de desconto mostra quanto o cupom tirou do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.65
           }
         ]
       },
       {
-        "heading": "Quanto o CECILIAA descontou nos nossos carrinhos",
+        "heading": "Quanto o CECILIAA descontou no nosso carrinho",
         "paragraphs": [
-          "Testamos três carrinhos. O CECILIAA tirou 5% do valor dos produtos em todos eles."
+          "No teste mais recente, o CECILIAA tirou 12% do valor dos produtos, num carrinho com dois itens em promoção."
         ],
         "comparisonTable": {
-          "caption": "Carrinhos testados, com 5% sobre o total dos produtos",
+          "caption": "Carrinho testado, com 12% sobre o total dos produtos",
           "headers": [
-            "Carrinho",
-            "Produtos",
-            "Desconto (5%)",
-            "Produtos com o cupom"
+            "Item do carrinho",
+            "Valor"
           ],
           "rows": [
             [
-              "Quatro produtos com preço da GoBlack",
-              "R$ 789,60",
-              "− R$ 39,48",
-              "R$ 750,12"
+              "Copo Térmico Life de 880 ml, em promoção",
+              "R$ 99,90"
             ],
             [
-              "Dois [Copos Térmicos Moove](https://www.gocase.com.br/copo-termico-moove-clear/p/14346) a preço cheio e a [Tote Mini](https://www.gocase.com.br/tote-mini-clear/p/7894) em promoção",
-              "R$ 379,70",
-              "− R$ 18,99",
-              "R$ 360,71"
+              "Organizador Tote Bag, em promoção",
+              "R$ 39,90"
             ],
             [
-              "Pedido com frete grátis",
-              "R$ 319,70",
-              "− R$ 15,99",
-              "R$ 303,71"
+              "Base de Silicone Fit",
+              "R$ 29,90"
+            ],
+            [
+              "Total dos produtos",
+              "R$ 169,70"
+            ],
+            [
+              "Desconto (CECILIAA)",
+              "− R$ 20,36"
+            ],
+            [
+              "Produtos com o cupom",
+              "R$ 149,34"
             ]
           ]
         },
         "postParagraphs": [
-          "No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
+          "O cupom vale em compras a partir de R$ 99,90. Em novembro, com 5%, o desconto também entrou nos três carrinhos que testamos. No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
         ],
         "images": [
           {
             "src": "/images/reviews/gocase/gocase-copo-termico-moove.webp",
             "alt": "Copo Térmico Moove Clear da Gocase, em foto oficial da loja",
-            "caption": "Copo Térmico Moove, um dos itens do segundo carrinho. Foto da loja.",
+            "caption": "Copo Térmico Moove, um dos itens do carrinho de novembro que aparece no print. Foto da loja.",
             "href": "https://www.gocase.com.br/copo-termico-moove-clear/p/14346",
             "objectFit": "contain",
             "aspectRatio": 1
@@ -286357,11 +286410,11 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "O cupom soma com a Black Friday e com promoção?",
+        "heading": "O cupom soma com promoção e somou com a Black Friday?",
         "paragraphs": [
-          "Nos nossos testes, sim. No primeiro carrinho, todos os produtos eram da GoBlack, a campanha de Black Friday da loja, e os 5% saíram sobre o preço deles. No segundo, a Tote Mini estava em promoção, de R$ 219,90 por R$ 149,90, e também ganhou o desconto.",
+          "Nos nossos testes, sim. No carrinho mais recente, o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, estavam em promoção e entraram no desconto. Em novembro, o código também entrou sobre os preços da GoBlack, a campanha de Black Friday da loja, e sobre a Tote Mini em promoção, de R$ 219,90 por R$ 149,90.",
           "O [regulamento do Compre 1 e Leve 2](https://gocase.goconnect360.com.br/hc/gocase/articles/1752173798-promocao-compre-1-e-leve-2-entenda-como-funciona) exclui o uso de cupons nessa oferta de capinhas. Na vitrine ela aparece como “Leve 2, Pague 1”.",
-          "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
+          "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha de novembro, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
         ]
       },
       {
@@ -286375,10 +286428,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se o código não entrar",
         "paragraphs": [
-          "Se o desconto não aparecer, confira três coisas antes de pagar."
+          "Se o desconto não aparecer, confira quatro coisas antes de pagar."
         ],
         "bullets": [
           "**A grafia.** CECILIAA, com dois A, tudo junto e sem espaço antes ou depois.",
+          "**O valor mínimo.** O código vale em compras a partir de R$ 99,90.",
           "**A identificação.** O campo só aceita o código depois da identificação no checkout.",
           "**A linha de desconto.** Ela aparece no resumo do pedido, como Desconto (CECILIAA), quando o cupom entra."
         ],
@@ -286389,9 +286443,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale usar o CECILIAA?",
         "paragraphs": [
-          "Nos três carrinhos, o código deu 5% sobre os produtos, inclusive sobre preços da GoBlack e sobre uma bolsa em promoção. A exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
+          "No nosso carrinho, o código deu 12% sobre os produtos, inclusive sobre os que estavam em promoção. Ele pede compra a partir de R$ 99,90, e a exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
         ],
-        "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
+        "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial a partir de R$ 99,90, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
         "links": [
           {
             "label": "Ver o Copo Térmico Moove na Gocase",
@@ -286403,11 +286457,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira os 5% no resumo do pedido.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, sim: os 5% entraram sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
-          "O cupom vale para quem já comprou? Sim. O CECILIAA dá 5% OFF no site oficial para cliente novo e antigo.",
-          "O cupom Gocase dá frete grátis? O CECILIAA dá 5% OFF nos produtos do site oficial. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira a linha Desconto (CECILIAA) no resumo do pedido.",
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, sim: o desconto entrou sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
+          "O cupom vale para quem já comprou? Sim. O CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para cliente novo e antigo.",
+          "O cupom Gocase dá frete grátis? O CECILIAA dá 12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
           "O cupom vale no Mercado Livre? O CECILIAA é um código do site oficial da Gocase e entra no checkout de lá. Não conferimos marketplaces nem o TikTok Shop."
         ]
       }
@@ -286428,7 +286482,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286441,7 +286495,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Black Friday Gocase 2026: preços de garrafas, copos e bolsas com o CECILIAA",
     "seoTitle": "Black Friday Gocase 2026: cupom CECILIAA e ofertas",
     "description": "Compare os preços de garrafas, copos e bolsas na Black Friday da Gocase, veja a conta com o CECILIAA e confira a regra do Leve 2, Pague 1.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase e somou com preços de Black Friday nos nossos testes. Compare garrafas, copos e bolsas e confira o frete.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase em compras a partir de R$ 99,90 e somou com os preços de Black Friday nos nossos testes. Veja garrafas, copos e bolsas.",
     "image": "/images/reviews/gocase/black-friday-gocase-capa-v2.webp",
     "imageAlt": "Três garrafas térmicas Fresh da Gocase com estampas florais e de borboletas, em cena oficial com luz alaranjada. A capa traz o logo Gocase e a chamada “Black Friday — O que vale?”, com o cupom CECILIAA.",
     "cta": {
@@ -286465,7 +286519,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você quer garrafa, copo ou bolsa e topa conferir o preço da cor e do modelo no carrinho.",
-        "Você quer 5% a menos por cima dos preços da GoBlack."
+        "Você quer o desconto do código por cima dos preços em promoção."
       ],
       "skipIf": [
         "Você vai comprar capinhas: a oferta de leve 2 tem regra própria.",
@@ -286476,17 +286530,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black Friday da Gocase, o [cupom Gocase](/cupons/gocase) CECILIAA deu mais 5% OFF em produtos já em promoção nos nossos testes. Veja os preços de garrafas, copos e bolsas com o código, a Fresh por cor, e confira o frete e o checkout antes de pagar."
+          "Na Black Friday da Gocase, que já terminou, o [cupom Gocase](/cupons/gocase) CECILIAA entrou sobre produtos já em promoção nos nossos testes. Hoje ele dá 12% OFF em compras a partir de R$ 99,90. Veja os preços de garrafas, copos e bolsas na campanha, a Fresh por cor, e confira o frete e o checkout antes de pagar."
         ]
       },
       {
         "heading": "Garrafas e copos: quanto saem com o CECILIAA",
         "paragraphs": [
           "Entre os três térmicos que comparamos, a Urban de 500 ml tem o menor preço. A Fresh de 650 ml muda de preço com a cor: a Melancia e a Amarela custam menos, e as demais cores custam mais. O Life de 880 ml vem com alça e canudo.",
-          "Os preços são da leitura de 22/11. Nas duas tabelas, calculamos 5% de desconto sobre o valor anunciado, com o desconto arredondado ao centavo como nos carrinhos testados. O frete depende do seu CEP."
+          "Os preços são da leitura de 22/11. Nas duas tabelas, a coluna do código usa os 5% que o CECILIAA dava naquela data, com o desconto arredondado ao centavo como nos carrinhos testados. Hoje o código dá 12% em compras a partir de R$ 99,90: confira o preço do dia e o desconto no carrinho. O frete depende do seu CEP."
         ],
         "comparisonTable": {
-          "caption": "Preço anunciado e simulação com 5% OFF no valor dos produtos.",
+          "caption": "Preço anunciado na leitura e simulação com os 5% que o código dava na data.",
           "headers": [
             "Produto",
             "Preço na loja",
@@ -286516,7 +286570,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o código, a economia estimada é de R$ 5,00 na Fresh Melancia ou Amarela e no Life, de R$ 6,00 nas cores da Fresh a R$ 119,90 e de R$ 4,50 na Urban. Confira tamanho, cor e total no checkout."
+          "Naquela conta, a economia estimada era de R$ 5,00 na Fresh Melancia ou Amarela e no Life, de R$ 6,00 nas cores da Fresh a R$ 119,90 e de R$ 4,50 na Urban. Confira tamanho, cor e total no checkout."
         ],
         "images": [
           {
@@ -286552,7 +286606,7 @@ const reviewsChunk2: unknown[] = [
           "A Tote Mini e a Moove Manuscrita têm o mesmo preço nesta leitura, mas a Bolsa Moove aparecia esgotada nessa consulta: confirme a disponibilidade na página antes de contar com ela. Se quer levar notebook, confira as medidas da bolsa e do compartimento no [guia de produtos da Gocase](/reviews/gocase-e-boa)."
         ],
         "comparisonTable": {
-          "caption": "Preço anunciado na versão indicada e simulação com 5% OFF.",
+          "caption": "Preço anunciado na versão indicada e simulação com os 5% que o código dava na data.",
           "headers": [
             "Produto",
             "Preço na loja",
@@ -286619,13 +286673,13 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A [vitrine do Piscou Perdeu](https://www.gocase.com.br/lp/piscou-perdeu-bf26/garrafa-fresh) separa as ofertas por produto. Use as abas para encontrar seu modelo e confira o preço da cor ou estampa que vai comprar.",
           "No [Leve 2, Pague 1 das capinhas](https://gocase.goconnect360.com.br/hc/gocase/articles/1752173798-promocao-compre-1-e-leve-2-entenda-como-funciona), coloque duas capinhas participantes no mesmo carrinho. A loja desconta automaticamente a de menor preço. O regulamento exclui cupons nessa oferta.",
-          "A Gocase exibe um contador na vitrine, mas as páginas consultadas não traziam uma data de fim da campanha. Abra a oferta do modelo que você quer e confirme o preço no carrinho."
+          "A Gocase exibia um contador na vitrine, mas as páginas consultadas não traziam uma data de fim da campanha. Abra a página do modelo que você quer e confirme o preço do dia no carrinho."
         ]
       },
       {
         "heading": "O cupom soma com a Black Friday e onde digitar",
         "paragraphs": [
-          "Nos nossos testes, o cupom CECILIAA deu 5% sobre preços de Black Friday. Em um carrinho, a Tote Mini em promoção fazia parte de um pedido de R$ 379,70 em produtos. Com o código, o valor dos produtos caiu para R$ 360,71."
+          "Nos nossos testes de novembro, o cupom CECILIAA entrou sobre preços de Black Friday, com os 5% que dava na época: em um carrinho, a Tote Mini em promoção fazia parte de um pedido de R$ 379,70 em produtos, que caiu para R$ 360,71. No teste mais recente, já com 12%, um carrinho de R$ 169,70 com produtos em promoção caiu para R$ 149,34."
         ],
         "bullets": [
           "Abra a loja, monte o carrinho e clique em “Finalizar compra”.",
@@ -286647,9 +286701,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale comprar na Black Friday da Gocase?",
         "paragraphs": [
-          "Os preços da campanha são os da vitrine de Black Friday, e o CECILIAA entrou por cima deles nos nossos testes. Pesam contra as regras próprias de cada oferta, que vale conferir antes de pagar."
+          "Os preços da campanha eram os da vitrine de Black Friday, e o CECILIAA entrou por cima deles nos nossos testes. Pesam contra as regras próprias de cada oferta, que vale conferir antes de pagar."
         ],
-        "emphasis": "Para gastar menos, eu escolheria a Garrafa Urban, a R$ 85,40 com o CECILIAA, e, entre as bolsas, a Tote Mini, a R$ 142,40, que custa o mesmo que a Moove e aparecia disponível.",
+        "emphasis": "Para gastar menos, eu escolheria a Garrafa Urban, a R$ 89,90 na leitura, sem o código, e, entre as bolsas, a Tote Mini, a R$ 149,90, que custava o mesmo que a Moove e aparecia disponível.",
         "links": [
           {
             "label": "Ver a Garrafa Urban Futurist na Gocase",
@@ -286661,11 +286715,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "A Gocase tem Black Friday? A vitrine da Gocase mostra o Esquenta Black Friday e o Piscou Perdeu, com ofertas em térmicos e bolsas, entre outras linhas.",
-          "Até quando vai a Black Friday da Gocase? As páginas consultadas exibiam um contador, sem data de fim publicada. Confira o preço do seu modelo no carrinho.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, os 5% do CECILIAA entraram sobre preços de Black Friday. O regulamento do Leve 2, Pague 1 das capinhas exclui cupons nessa oferta.",
-          "O cupom Gocase dá frete grátis? O CECILIAA dá 5% OFF nos produtos do site oficial. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar."
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "A Gocase tem Black Friday? Teve em novembro: a vitrine da Gocase mostrou o Esquenta Black Friday e o Piscou Perdeu, com ofertas em térmicos e bolsas, entre outras linhas.",
+          "Até quando vai a Black Friday da Gocase? A campanha já terminou. As páginas consultadas exibiam um contador, sem data de fim publicada. Confira o preço do dia do seu modelo no carrinho.",
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, o desconto do CECILIAA entrou sobre preços de Black Friday. O regulamento do Leve 2, Pague 1 das capinhas exclui cupons nessa oferta.",
+          "O cupom Gocase dá frete grátis? O CECILIAA dá 12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar."
         ]
       }
     ]
@@ -286685,7 +286739,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286698,7 +286752,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "Gocase é confiável? Reclame Aqui, entrega e trocas",
     "type": "Editorial",
     "description": "Confira quem vende no site da Gocase, a nota no Reclame Aqui, onde ficam as lojas físicas e as políticas de entrega, personalização, troca e garantia.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Antes, veja quem vende, de onde é a marca, a nota no Reclame Aqui, o prazo de entrega e as regras de troca.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Antes, veja quem vende, de onde é a marca, a nota no Reclame Aqui, o prazo de entrega e as regras de troca.",
     "image": "/images/reviews/gocase/gocase-e-confiavel-capa-v2.webp",
     "imageAlt": "Fachada e interior da loja Gocase no ParkShopping Brasília, em fotografia institucional publicada pela marca. A capa traz o logo Gocase e a chamada “É confiável?”, com o cupom CECILIAA.",
     "cta": {
@@ -286723,7 +286777,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Gocase tem matriz em Fortaleza, filial em Extrema e três lojas físicas. No Reclame Aqui, teve reputação Ótima, com nota 8,5 nos últimos seis meses. Antes de comprar, confira a previsão de entrega para o seu CEP e revise a estampa, o nome ou a foto; a loja restringe devolução por arrependimento de personalizados. No site oficial, o cupom CECILIAA dá 5% OFF."
+          "A Gocase tem matriz em Fortaleza, filial em Extrema e três lojas físicas. No Reclame Aqui, teve reputação Ótima, com nota 8,5 nos últimos seis meses. Antes de comprar, confira a previsão de entrega para o seu CEP e revise a estampa, o nome ou a foto; a loja restringe devolução por arrependimento de personalizados. No site oficial, o cupom CECILIAA dá 12% OFF em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -286787,14 +286841,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se decidir comprar",
         "paragraphs": [
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial, para cliente novo e antigo. Para ele entrar, identifique-se com e-mail e CPF no checkout; o passo a passo está em [como usar o cupom CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para cliente novo e antigo. Para ele entrar, identifique-se com e-mail e CPF no checkout; o passo a passo está em [como usar o cupom CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Eu compraria no site oficial da Gocase e, para poder trocar, escolheria a versão Clear; o item com nome, foto ou estampa eu deixaria para quando tivesse certeza do pedido."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "A Gocase é brasileira? Sim. A matriz da empresa fica em Fortaleza, no Ceará.",
           "A Gocase é de qual estado? A matriz, pela consulta pública do CNPJ, fica em Fortaleza, no Ceará. O CNPJ do rodapé do site é de uma filial em Extrema, em Minas Gerais.",
           "A Gocase tem loja física? Sim. A loja lista três: no Shopping Iguatemi Fortaleza, no ParkShopping, em Brasília, e no Shopping Anália Franco, em São Paulo.",
@@ -286819,7 +286873,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286830,9 +286884,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "gocase",
     "type": "Guia de Marca",
     "title": "Gocase é boa? Como escolher garrafa térmica, bolsa e capinha",
-    "seoTitle": "Gocase é boa? Garrafa, bolsa e capinha pela ficha",
+    "seoTitle": "Gocase é boa? Garrafa térmica, bolsa e capinha",
     "description": "Compare a capacidade das garrafas, as medidas das bolsas e a garantia das capinhas da Gocase. Veja o que a loja informa para escolher cada produto.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Compare capacidades da Fresh e da Urban, espaço para notebook nas bolsas e garantia das capinhas.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Compare capacidades da Fresh e da Urban, espaço para notebook nas bolsas e garantia das capinhas.",
     "image": "/images/reviews/gocase/gocase-e-boa-capa-v2.webp",
     "imageAlt": "Modelo carrega no ombro uma Tote Daily clara da Gocase, em ambiente externo, em imagem oficial da loja. A capa traz o logo Gocase e a chamada “Vale a pena?”, com o cupom CECILIAA.",
     "cta": {
@@ -286867,7 +286921,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Vale a pena, sim, sobretudo para quem quer garrafas, bolsas ou capinhas personalizáveis com ficha clara. A Fresh vem em três tamanhos e a Urban em 500 ml, com conservação térmica declarada, e as bolsas trazem medidas do compartimento de notebook. O cupom CECILIAA dá 5% OFF no site. Veja abaixo capacidades e regras de troca."
+          "Vale a pena, sim, sobretudo para quem quer garrafas, bolsas ou capinhas personalizáveis com ficha clara. A Fresh vem em três tamanhos e a Urban em 500 ml, com conservação térmica declarada, e as bolsas trazem medidas do compartimento de notebook. O cupom CECILIAA dá 12% OFF no site, em compras a partir de R$ 99,90. Veja abaixo capacidades e regras de troca."
         ]
       },
       {
@@ -287069,7 +287123,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Qual escolher e o cupom",
         "paragraphs": [
           "Se a prioridade é uma garrafa que cabe na bolsa, olhe a Fresh de 650 ml ou a Urban; para beber de canudo, o Life; para notebook, escolha a bolsa pelas medidas do compartimento. Para capinha, confirme o modelo exato do celular antes de escolher a linha.",
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no pedido, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código, porque sem isso o campo Tem um cupom? não aceita. Os preços da campanha estão na [Black Friday da Gocase](/reviews/black-friday-gocase), e o passo a passo, em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no pedido, em compras a partir de R$ 99,90 e em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código, porque sem isso o campo Tem um cupom? não aceita. Os preços da campanha de novembro estão na [Black Friday da Gocase](/reviews/black-friday-gocase), e o passo a passo, em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Para levar notebook e peso, eu escolheria a Joy Pro, de maior carga da tabela, depois de medir o aparelho contra o compartimento; para a garrafa, eu partiria da Fresh de 650 ml e usaria o CECILIAA no site oficial.",
         "links": [
@@ -287083,7 +287137,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Quanto tempo a Fresh da Gocase mantém a bebida gelada? A Gocase informa até 24 horas para bebidas frias e até 12 horas para quentes nas condições da ficha.",
           "A Gocase tem garantia? Na Central de Ajuda, os térmicos têm um ano contra defeitos de fabricação e seis meses contra descascamento. Nas capinhas e nas bolsas, o prazo depende do defeito. Confira a cobertura do modelo que escolher.",
           "Produto personalizado da Gocase tem troca? A política da Gocase restringe a troca por arrependimento de itens com estampa, nome ou foto. Se houver defeito ou problema na entrega, acione o atendimento.",
@@ -287108,7 +287162,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287121,7 +287175,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "Gocase no Reclame Aqui: nota, reputação e reclamações",
     "type": "Análise de Reputação",
     "description": "Veja a nota da Gocase no Reclame Aqui, o que muda entre os recortes de seis e doze meses, quais queixas aparecem e como acionar o atendimento.",
-    "metaDescription": "Na Gocase, CECILIAA dá 5% OFF. No Reclame Aqui, a loja teve nota 8,5 e reputação Ótima. Veja as queixas mais citadas.",
+    "metaDescription": "Na Gocase, CECILIAA dá 12% OFF. No Reclame Aqui, a loja teve nota 8,5 e reputação Ótima. Veja as queixas mais citadas.",
     "image": "/images/reviews/gocase/gocase-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Mochila Pop preta da Gocase com estampa de corações coloridos, de uma foto oficial montada sobre bancada lilás ilustrativa. A capa traz o logo Gocase e a chamada “Reclame Aqui — Nota e queixas”, com o cupom CECILIAA.",
     "cta": {
@@ -287146,7 +287200,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Gocase tem reputação Ótima no Reclame Aqui, com nota 8,5, nos últimos 6 e 12 meses, e o selo Empresa Verificada. No semestre, respondeu a 99,7% das reclamações, e 85,7% das avaliadas foram resolvidas. No histórico de três anos, a queixa mais citada é produto com defeito. O cupom CECILIAA dá 5% OFF no site oficial."
+          "A Gocase tem reputação Ótima no Reclame Aqui, com nota 8,5, nos últimos 6 e 12 meses, e o selo Empresa Verificada. No semestre, respondeu a 99,7% das reclamações, e 85,7% das avaliadas foram resolvidas. No histórico de três anos, a queixa mais citada é produto com defeito. O cupom CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -287261,14 +287315,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Vale a pena comprar na Gocase?",
         "paragraphs": [
           "Nos recortes de 6 e 12 meses, o perfil mostra reputação Ótima, selo de empresa verificada e quase todas as reclamações respondidas. Na aba Geral, que cobre três anos, produto com defeito é a queixa mais citada.",
-          "Se a compra faz sentido, o [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código; o passo a passo está em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "Se a compra faz sentido, o [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código; o passo a passo está em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Eu compraria na Gocase com o CECILIAA e, se a entrega passasse do prazo, abriria a solicitação assim que a loja permite, com o número do pedido à mão."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Qual a nota da Gocase no Reclame Aqui? Nos últimos 6 e nos últimos 12 meses, a reputação é Ótima, com nota 8,5 de 10.",
           "O que é o selo Empresa Verificada? Segundo o Reclame Aqui, ele assegura que a empresa existe, com checagem mensal. Não mede a qualidade do produto.",
           "A Gocase responde e resolve as reclamações? No semestre, respondeu a 99,7%. Entre as reclamações avaliadas, 85,7% foram resolvidas.",
@@ -287293,7 +287347,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287303,10 +287357,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIAA",
     "affiliate": "gocase",
     "type": "Guia & Cupons",
-    "title": "Cupom Gocase na primeira compra: 5% OFF com CECILIAA",
-    "seoTitle": "Cupom Gocase primeira compra: 5% OFF com CECILIAA",
+    "title": "Cupom Gocase na primeira compra: 12% OFF com CECILIAA",
+    "seoTitle": "Use CECILIAA na primeira compra no site da Gocase",
     "description": "Encontre o cupom de primeira compra da Gocase, saiba onde aplicar o CECILIAA no checkout e confira o frete e as condições de troca antes de personalizar.",
-    "metaDescription": "O CECILIAA dá 5% OFF na primeira compra da Gocase e também para quem já é cliente. Veja como aplicar, o frete grátis e a troca de personalizado.",
+    "metaDescription": "O CECILIAA dá 12% OFF na primeira compra da Gocase, em compras a partir de R$ 99,90, e também para quem já é cliente. Veja como aplicar e o frete.",
     "image": "/images/reviews/gocase/cupom-gocase-primeira-compra-capa-v2.webp",
     "imageAlt": "Garrafa térmica Urban preta da Gocase com alça e a inscrição de exemplo “SEU NOME”, em imagem oficial montada sobre uma bancada ilustrativa. A capa traz o logo Gocase e a chamada “Cupom na primeira compra”, com o cupom CECILIAA.",
     "cta": {
@@ -287329,7 +287383,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você nunca comprou na Gocase e quer 5% OFF no primeiro pedido do site oficial.",
+        "Você nunca comprou na Gocase e quer 12% OFF no primeiro pedido do site oficial.",
         "Você já é cliente: o código vale do mesmo jeito."
       ],
       "skipIf": [
@@ -287341,20 +287395,20 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na primeira compra no site da Gocase, use CECILIAA, com dois A no fim, para ter 5% OFF. Você encontra o código na [página do cupom Gocase](/cupons/gocase). Depois de informar e-mail e CPF no checkout, cole em “Tem um cupom?” e confira o desconto no resumo do pedido."
+          "Na primeira compra no site da Gocase, use CECILIAA, com dois A no fim, para ter 12% OFF em compras a partir de R$ 99,90. Você encontra o código na [página do cupom Gocase](/cupons/gocase). Depois de informar e-mail e CPF no checkout, cole em “Tem um cupom?” e confira o desconto no resumo do pedido."
         ]
       },
       {
         "heading": "Onde achar o cupom da Gocase na primeira compra",
         "paragraphs": [
           "A Gocase é uma marca brasileira de capinhas, garrafas térmicas e bolsas, com opções de personalização. Se ainda está escolhendo o produto, compare tamanhos de garrafa, medidas de bolsa e linhas de capinha no [guia de produtos da Gocase](/reviews/gocase-e-boa).",
-          "Use CECILIAA, com dois A no fim: ele dá 5% OFF no site oficial para clientes novos e antigos. Num carrinho que testamos, os produtos passaram de R$ 379,70 para R$ 360,71 com o código."
+          "Use CECILIAA, com dois A no fim: ele dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos. No nosso teste mais recente, já com 12%, os produtos passaram de R$ 169,70 para R$ 149,34 com o código."
         ],
         "images": [
           {
             "src": "/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71",
-            "caption": "O CECILIAA aplicado no resumo do checkout, com a linha de desconto do pedido.",
+            "caption": "O CECILIAA aplicado no resumo do checkout, num teste de novembro, quando o código dava 5%, com a linha de desconto do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.65
           },
@@ -287403,7 +287457,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale usar o CECILIAA na primeira compra?",
         "paragraphs": [
-          "O código dá 5% OFF no site oficial também para quem já comprou, e nos nossos testes entrou sobre preços de Black Friday. Antes de pagar, vale conferir o nome, a foto ou a estampa, porque a devolução por arrependimento de item personalizado é restrita."
+          "O código dá 12% OFF no site oficial também para quem já comprou, e nos nossos testes entrou sobre produtos em promoção. Antes de pagar, vale conferir o nome, a foto ou a estampa, porque a devolução por arrependimento de item personalizado é restrita."
         ],
         "emphasis": "Na primeira compra, eu usaria o CECILIAA no site oficial, depois de informar e-mail e CPF, e só personalizaria nome ou estampa depois de conferir tudo.",
         "links": [
@@ -287417,10 +287471,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "O cupom Gocase vale para quem já comprou? Sim. O CECILIAA dá 5% OFF no site oficial para clientes novos e antigos.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "O cupom Gocase vale para quem já comprou? Sim. O CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos.",
           "A primeira compra da Gocase tem frete grátis? O frete grátis da entrega Normal segue a regra para o CEP e o valor do pedido depois dos descontos. Simule com seu CEP e confira o total depois de aplicar CECILIAA.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, os 5% do CECILIAA entraram sobre preços de Black Friday. O regulamento do Compre 1 e Leve 2 das capinhas exclui o uso de cupons nessa oferta."
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, o desconto do CECILIAA entrou sobre preços de Black Friday. O regulamento do Compre 1 e Leve 2 das capinhas exclui o uso de cupons nessa oferta."
         ]
       }
     ]
@@ -287440,7 +287494,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "isNew": true,
     "bodyDatesReason": "prazo-entrega",
     "imageFit": "contain",
@@ -287453,7 +287507,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar e se chega a tempo",
     "seoTitle": "Gocase personalizada para o Natal: prazo e troca",
     "description": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar, quanto custa, o prazo de produção declarado e como conferir a entrega.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Copo e capinha com nome grátis, garrafa Fresh e capinhas com foto, e o prazo de produção de cada item.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Copo e capinha com nome grátis, garrafa Fresh e capinhas com foto, e o prazo de produção de cada item.",
     "image": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
     "imageAlt": "Garrafa Fresh branca com ramos, laços e a inscrição “Seu Nome”, ao lado da capinha Run Club com o mesmo campo de personalização. Imagens oficiais da Gocase, com o cupom CECILIAA.",
     "cta": {
@@ -287563,7 +287617,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Quanto custa personalizar",
         "paragraphs": [
           "Nome no copo Lemon Fruit e na capinha Run Club é grátis, pela página de cada um.",
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial e vale em todas as formas de pagamento, inclusive sobre produtos em promoção. Pela conta do preço de vitrine, sai cerca de R$ 4 no copo de R$ 79,90 e cerca de R$ 9 na bolsa de R$ 179,90. O código vai no campo Tem um cupom? do checkout, depois que você informa e-mail e CPF: antes disso, o campo não aceita o código, que tem dois A no fim.",
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90 e vale em todas as formas de pagamento, inclusive sobre produtos em promoção. Pela conta do preço de vitrine, sai cerca de R$ 22 na bolsa de R$ 179,90. O copo de R$ 79,90 sozinho fica abaixo do mínimo: o código entra quando o pedido chega a R$ 99,90. O código vai no campo Tem um cupom? do checkout, depois que você informa e-mail e CPF: antes disso, o campo não aceita o código, que tem dois A no fim.",
           "As páginas da mala, da bolsa e da garrafa Fresh não mostram preço separado para a versão com nome: o valor final é o do carrinho.",
           "Se o presente for kit, a garrafa Flow aparece em kit com a bolsa Daily, e a página diz que os itens extras do kit vão sem personalização."
         ]
@@ -287667,7 +287721,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? É o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento.",
+          "Qual é o cupom da Gocase? É o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento.",
           "Dá para personalizar com nome na Gocase? Sim. O copo Lemon Fruit e a capinha Run Club levam nome grátis, e a garrafa Fresh grava nome, iniciais ou arte própria.",
           "Chega a tempo do Natal? Depende do pagamento até a data-limite do produto e do frete do seu CEP, que aparece no carrinho antes de pagar.",
           "Dá para trocar se errar o nome? Não por arrependimento. Com defeito ou diferença no pedido, a loja analisa com fotos e vídeo, por isso confira o nome antes de pagar.",
@@ -288134,7 +288188,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
     "title": "Cama montessoriana Cola e Decora: qual modelo cabe no seu quarto?",
-    "seoTitle": "Cama montessoriana Cola e Decora: compare os modelos",
+    "seoTitle": "Cama montessoriana Cola e Decora: qual cabe no quarto?",
     "type": "Guia de Marca",
     "description": "Compare sete camas montessorianas da Cola e Decora por tamanho do colchão, medidas externas, grades, material e preço. Veja qual cabe no quarto e o que conferir na compra.",
     "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare sete camas montessorianas por tamanho, colchão, grades, material e preço.",
@@ -288779,7 +288833,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
     "title": "Cupom Cola e Decora na primeira compra: 10% OFF com EMCASACOMCECILIA",
-    "seoTitle": "Cupom Cola e Decora 1ª compra: EMCASACOMCECILIA 10% OFF",
+    "seoTitle": "Use EMCASACOMCECILIA na 1ª compra da Cola e Decora",
     "type": "Guia & Cupons",
     "description": "Aplique o EMCASACOMCECILIA no carrinho da Cola e Decora, veja peças de entrada com o preço já com 10% OFF e confira o frete grátis e a entrega pelo CEP.",
     "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na primeira compra da Cola e Decora e nas seguintes. Veja onde aplicar no carrinho, móveis de entrada e frete grátis.",
@@ -289703,8 +289757,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Guia de Marca",
-    "title": "Denavita é boa? Compare os suplementos pelo rótulo e pelo preço por dia",
-    "seoTitle": "Denavita é boa? Rótulo, preço por dia e kits",
+    "title": "Denavita é boa? Suplementos, kits e o que vale comprar da marca",
+    "seoTitle": "Denavita é boa? Laranja Moro, Trio Magnésio e kits",
     "description": "Veja para quem a Denavita compensa: compare tamanho do pote, porção diária, economia dos kits e o custo por dia de seis suplementos com o cupom EMCASA da Denavita.",
     "metaDescription": "EMCASA dá 10% OFF na Denavita. Compare o preço por dia de seis suplementos e veja a diferença entre avulsos e kits.",
     "image": "/images/reviews/denavita/denavita-e-boa-hero-pt-v2.webp",
@@ -290334,7 +290388,7 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "denavita",
     "type": "Guia & Cupons",
     "title": "Cupom Denavita na primeira compra: 10% OFF com EMCASA",
-    "seoTitle": "Cupom Denavita primeira compra: EMCASA dá 10% OFF",
+    "seoTitle": "Use EMCASA na primeira compra no site da Denavita",
     "description": "Veja onde aplicar o EMCASA na primeira compra da Denavita, quanto cada suplemento de entrada sai com os 10% OFF e como conferir o desconto antes de pagar.",
     "metaDescription": "O EMCASA dá 10% OFF na primeira compra da Denavita e nas seguintes. Veja onde aplicar no checkout, os suplementos mais buscados e os kits.",
     "image": "/images/reviews/denavita/cupom-denavita-primeira-compra-hero-pt-v2.webp",
@@ -291706,7 +291760,7 @@ const reviewsChunk2: unknown[] = [
     "translationKey": "starlink-trust-guide",
     "locale": "pt",
     "title": "Starlink é confiável? Como achar o site oficial e conferir quem vende",
-    "seoTitle": "Starlink é confiável? Site oficial e golpes",
+    "seoTitle": "Starlink é confiável? Site oficial e quem vende",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -292180,7 +292234,7 @@ const reviewsChunk2: unknown[] = [
     "translationKey": "starlink-indicacao",
     "locale": "en",
     "title": "Get $100 in Starlink bill credit on your first subscription",
-    "seoTitle": "Starlink referral: $100 in US bill credit",
+    "seoTitle": "Starlink referral link: credit in the US and UK",
     "type": "Referral Code Guide",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -308252,7 +308306,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASABIOBIO",
     "affiliate": "biobio",
     "type": "Editorial",
-    "title": "BioBio é confiável? Quem vende, o que o Reclame Aqui mostra, entrega e trocas",
+    "title": "BioBio é confiável? Quem vende, Reclame Aqui, entrega e trocas",
     "seoTitle": "BioBio é confiável? Reclame Aqui, entrega e trocas",
     "description": "Quem vende a BioBio, o que o Reclame Aqui mostra do atendimento e da entrega, como reconhecer o site oficial e como funcionam as trocas e o reembolso.",
     "metaDescription": "EMCASABIOBIO dá 10% OFF na BioBio. Veja quem vende, o que o Reclame Aqui mostra, como achar o site oficial, a entrega e as trocas.",
@@ -308393,7 +308447,7 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "biobio",
     "type": "Guia & Cupons",
     "title": "Cupom BioBio primeira compra: o EMCASABIOBIO no primeiro pedido",
-    "seoTitle": "Cupom BioBio primeira compra: EMCASABIOBIO dá 10% OFF",
+    "seoTitle": "Use EMCASABIOBIO: 10% OFF na 1ª compra da BioBio",
     "description": "O EMCASABIOBIO vale na primeira compra da BioBio e nas seguintes: onde aplicar no checkout, o cashback que já vale para a segunda, o frete e as trocas.",
     "metaDescription": "O EMCASABIOBIO dá 10% OFF na primeira compra da BioBio e nas seguintes. Veja onde aplicar, o cashback, o frete grátis e por onde começar.",
     "image": "/images/reviews/biobio/cupom-biobio-primeira-compra-capa-v2.webp",
@@ -308566,8 +308620,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia de Marca",
-    "title": "Whey BOLD é bom? O rótulo do 3W, 450 g ou 900 g e o preço por dose com o cupom",
-    "seoTitle": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
+    "title": "Whey BOLD é bom? 450 g, 900 g ou sachê: qual compensa?",
+    "seoTitle": "Whey BOLD é bom? 450 g, 900 g ou sachê?",
     "description": "O que o rótulo do whey BOLD 3W mostra, quanta proteína vem em cada dose, se compensa o pacote de 450 g, o de 900 g ou o sachê e quanto sai com o código.",
     "metaDescription": "CECILIA15 dá 10% OFF no whey BOLD. Veja o rótulo do 3W, a proteína por dose, 450 g ou 900 g e o preço por dose com o código.",
     "image": "/images/reviews/bold/whey-bold-e-bom-capa-v2.webp",
@@ -308953,8 +309007,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia de Compra",
-    "title": "Barra BOLD 21 g ou 14 g? A tabela de cada linha, Crunch, Wafer e Tube, e o preço por proteína",
-    "seoTitle": "Barra BOLD 21 g ou 14 g? Tabela e preço por linha",
+    "title": "Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?",
+    "seoTitle": "Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?",
     "description": "A barra BOLD 21 g, a 14 g, o Crunch, o Wafer e o Tube lado a lado: proteína, calorias e açúcares de cada sabor e quanto custa a proteína com o código.",
     "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja a tabela nutricional da barra BOLD 21 g, 14 g, Crunch, Wafer e Tube, sabor a sabor, e quanto custa a proteína.",
     "image": "/images/reviews/bold/barra-bold-21g-ou-14g-capa-v2.webp",
@@ -309255,7 +309309,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O rótulo também muda de um sabor para outro. O Chocomalte 21 g declara cevada em “contém”, por causa do malte. O Wafer traz trigo, e o Tube Pistache declara amendoim, pistache e trigo, além de leite e soja. A leitura dos alérgenos por linha está no guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "O rótulo também muda de um sabor para outro. O Chocomalte 21 g declara cevada em “contém”, por causa do malte. O Wafer traz trigo, e o Tube Pistache declara amendoim, pistache e trigo, além de leite e soja. A leitura dos alérgenos por linha está no guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
@@ -309660,7 +309714,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Glúten, lactose e quantas por dia",
         "paragraphs": [
-          "O alerta de alérgicos de todos os sabores diz “contém lactose” e “contém glúten”, com leite e soja e uma lista de “pode conter”. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde. Nas páginas que trazem a recomendação, a loja indica uso adulto, a partir de 19 anos, de até duas unidades ao dia ou conforme orientação profissional. O açúcar, os adoçantes e o “pode conter” de cada linha estão no guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "O alerta de alérgicos de todos os sabores diz “contém lactose” e “contém glúten”, com leite e soja e uma lista de “pode conter”. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde. Nas páginas que trazem a recomendação, a loja indica uso adulto, a partir de 19 anos, de até duas unidades ao dia ou conforme orientação profissional. O açúcar, os adoçantes e o “pode conter” de cada linha estão no guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
@@ -309699,7 +309753,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. Projeto 21 Dias: o que vem no kit, a tabela de cada sachê, o preço por sachê e como preparar.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-projeto-21-dias-capa-v2.webp",
@@ -309750,7 +309804,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. Na oferta, o pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
+          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. O pack de um sabor e o Projeto 30 Dias custam menos por sachê, e o de 21 pede um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão, e no site oficial o cupom EMCASA dá 15% OFF."
         ]
       },
       {
@@ -309775,12 +309829,12 @@ const reviewsChunk2: unknown[] = [
           "O Projeto 21 Dias tem o menor total entre as duas opções com três sabores. O Projeto 30 Dias custa mais no pedido, mas cobra menos por sachê e traz dez unidades de cada sabor."
         ],
         "comparisonTable": {
-          "caption": "Preços de 22/11, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
+          "caption": "Preços de 22/11, na Black da HolyFoods, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
           "headers": [
             "Opção",
-            "Preço da campanha",
+            "Preço na Black",
             "Por sachê",
-            "Com EMCASA"
+            "Black + EMCASA"
           ],
           "rows": [
             [
@@ -309804,8 +309858,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No teste no checkout, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% dariam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
-          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. O kit maior empata por sachê com o pack de um sabor.",
+          "No teste no checkout, na Black da loja, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% davam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
+          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias, o kit maior, que empata por sachê com o pack de um sabor. Com os 15% do EMCASA sobre a lista, a conta dá R$ 5,95 e R$ 5,09.",
           "Se você quer começar por uma sopa, o [guia da HolyFoods](/reviews/holyfoods-e-boa) compara as versões avulsas."
         ],
         "images": [
@@ -309900,7 +309954,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O que o 21 Dias do nome quer dizer? É o número de sachês do kit, sete de cada sopa, e o nome não promete resultado. A tabela mostra de 111 a 175 kcal por sachê seco, e só. A orientação sobre alimentação é de nutricionista ou médico.",
-          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da campanha. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
+          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da Black da loja. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
           "Dá para comprar um sabor só do Projeto 21 Dias? No kit, não: ele traz sete sachês de cada um dos três sabores. Para um sabor só, a loja vende o pack de sopa, com dez sachês.",
           "Precisa de sal na sopa do Projeto 21 Dias? A loja indica sal a gosto na panela. Como o sal muda o sódio do prato, a tabela do sachê não cobre o que você acrescentar."
         ]
@@ -309911,8 +309965,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1189,
     "slug": "holyfoods-ou-mexidona",
     "locale": "pt",
-    "title": "HolyFoods ou Mexidona: sopas, risotos e macs pela tabela e pelo preço por 100 g",
-    "seoTitle": "HolyFoods ou Mexidona: sopas, risotos e macs pelo rótulo",
+    "title": "HolyFoods ou Mexidona: qual escolher? Sopa, risoto e mac lado a lado",
+    "seoTitle": "HolyFoods ou Mexidona: qual escolher? Sopa, risoto e mac",
     "type": "Comparativo de Marcas",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -309923,11 +309977,11 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, com e sem a campanha da HolyFoods e com o EMCASA.",
+    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, a preço de lista e na Black da HolyFoods, com o EMCASA.",
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. HolyFoods ou Mexidona? Sopa, risoto e mac pelo rótulo: porção, proteína, sódio e preço por 100 g de mistura.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-ou-mexidona-capa-v2.webp",
@@ -309938,14 +309992,14 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Leve a HolyFoods se você quer a proteína declarada mais barata com a campanha no ar e prefere uma embalagem que já é uma refeição.",
+        "Leve a HolyFoods se você quer o risoto com a proteína declarada mais barata e prefere uma embalagem que já é uma refeição.",
         "Leve a Mexidona se você quer o risoto de queijo anunciado como zero lactose ou o mac com mais proteína e menos sódio na tabela.",
         "Leve a Mexidona também se você prefere um pacote que rende várias porções e um mac de preparo curto."
       ],
       "skipIf": [
         "Passe o Risoto de Queijo e o Mac Queijo da HolyFoods se você evita lactose: os dois levam leite.",
-        "Passe a Mexidona se a sua conta é o preço por proteína com a campanha da HolyFoods no ar.",
-        "Passe a HolyFoods se você vai comprar o risoto depois da campanha: a preço de lista, o da Mexidona sai mais barato."
+        "Passe a Mexidona se a sua conta é o preço por proteína declarada no risoto: com o EMCASA, o da HolyFoods sai mais barato.",
+        "Passe a HolyFoods se a sua conta no risoto é o peso da mistura: a preço de lista, o da Mexidona sai mais barato."
       ]
     },
     "cta": {
@@ -309978,7 +310032,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o EMCASA e a campanha, a HolyFoods sai mais barata por 100 g de mistura nos pares comparados. Fora da campanha, a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote. A Mexidona declara zero lactose no seu risoto sabor queijo."
+          "A preço de lista e com o EMCASA, a HolyFoods sai mais barata por 100 g de mistura na sopa e no mac, e a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote, e a Mexidona declara zero lactose no seu risoto sabor queijo."
         ]
       },
       {
@@ -310158,18 +310212,18 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Quanto custa com a campanha da HolyFoods",
+        "heading": "Quanto custava na Black da HolyFoods",
         "paragraphs": [
-          "A HolyFoods está com a Black da Holy, que a loja anuncia como 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saem a R$ 13,93, contra R$ 19,90 de lista, e o cartão parcela em até 3x sem juros. A loja não publica data de fim da campanha.",
-          "O EMCASA entra por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tira 15% do preço que já está com a Black, e o avulso de R$ 13,93 passa a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Hoje a loja não mostra desconto extra no Pix, então a conta não soma Pix ao cupom.",
+          "Na Black da Holy, a loja anunciou 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saíam a R$ 13,93, contra R$ 19,90 de lista. O cartão parcela em até 3x sem juros.",
+          "O EMCASA entrou por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tirou 15% do preço que já estava com a Black, e o avulso de R$ 13,93 passou a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Nos nossos testes a loja não mostrava desconto extra no Pix, então a conta não soma Pix ao cupom.",
           "Os pares comparados são Vovó e Sopa Amarela, os dois risotos de queijo e Mac Queijo e Mac Frango. Do lado da Mexidona, a conta usa o preço no Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços de 20/11, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
+          "caption": "Preços de 20/11, na Black da HolyFoods, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
           "headers": [
             "Conta",
-            "HolyFoods em oferta",
-            "Oferta + EMCASA",
+            "HolyFoods na Black",
+            "Black + EMCASA",
             "Mexidona no Pix"
           ],
           "rows": [
@@ -310206,7 +310260,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o EMCASA, o risoto da HolyFoods fica abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganha nessa unidade."
+          "Na Black, com o EMCASA, o risoto da HolyFoods ficava abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganhava nessa unidade."
         ],
         "links": [
           {
@@ -310218,7 +310272,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa sem a campanha da HolyFoods",
         "paragraphs": [
-          "Os preços de lista permitem ver o que muda se a campanha acabar e o EMCASA continuar disponível."
+          "A conta abaixo usa o preço de lista, sem a campanha, com os 15% do EMCASA."
         ],
         "comparisonTable": {
           "caption": "Em R$, antes do frete. A conta usa o preço de lista da HolyFoods, com e sem 15% de EMCASA, e simula 5% de Pix na Mexidona. Arredondamento por pacote.",
@@ -310281,19 +310335,19 @@ const reviewsChunk2: unknown[] = [
           "Escolha pelo formato, pelas informações do rótulo e pelo preço do dia."
         ],
         "bullets": [
-          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, inclusive na simulação sem campanha.",
+          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, também a preço de lista.",
           "Quer uma embalagem que já é uma refeição: HolyFoods. A Mexidona vende pacote de três porções no risoto e na sopa.",
           "Quer evitar lactose no risoto de queijo: Mexidona, que anuncia zero lactose; confira a embalagem.",
           "Quer o mac com menos sódio e mais proteína na tabela, e o preparo mais curto: Mexidona.",
-          "Vai comprar fora da campanha: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
+          "Compare pelo preço de lista: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
         ],
-        "emphasis": "Com EMCASA fora da campanha, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
+        "emphasis": "Com EMCASA e a preço de lista, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Mexidona é saudável? O rótulo mostra calorias, proteína, fibra e sódio por porção, e isso não basta para avaliar uma dieta. Para orientação individual, converse com nutricionista ou médico.",
-          "A HolyFoods é melhor que a Mexidona? Com a campanha e o EMCASA, a HolyFoods custa menos por peso da mistura nos três pares. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
+          "A HolyFoods é melhor que a Mexidona? A preço de lista e com o EMCASA, a HolyFoods custa menos por peso da mistura na sopa e no mac, e a Mexidona, no risoto. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
           "O cupom EMCASA vale na Mexidona? Não. O EMCASA é o código da HolyFoods, com 15% OFF, digitado na tela Finalizar compra da própria HolyFoods.",
           "Quanta proteína tem nos produtos da Mexidona? A tabela do risoto de queijo declara 7 g por porção de 60 g, e a loja informa 20 g no pacote. O Mac Frango declara 24 g no pacote, que rende um prato."
         ]
@@ -310553,8 +310607,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1191,
     "slug": "hipercalorico-max-titanium-mass-17500",
     "locale": "pt",
-    "title": "Hipercalórico Max Titanium: Mass 17500 de 3 kg, 1,4 kg ou “zero lactose”, pelo rótulo e pelo preço",
-    "seoTitle": "Hipercalórico Max Titanium Mass 17500: rótulo e preço",
+    "title": "Hipercalórico Max Titanium Mass 17500: 3 kg, 1,4 kg ou “zero lactose”, qual escolher?",
+    "seoTitle": "Hipercalórico Max Titanium Mass 17500: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -310775,8 +310829,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1192,
     "slug": "termogenico-max-titanium-qual-escolher",
     "locale": "pt",
-    "title": "Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção",
-    "seoTitle": "Termogênico Max Titanium: cafeína e preço por porção",
+    "title": "Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo Max, qual escolher?",
+    "seoTitle": "Termogênico Max Titanium: 2Hot ou Shot Dry?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -310998,8 +311052,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1193,
     "slug": "kit-max-titanium-quando-compensa",
     "locale": "pt",
-    "title": "Kit Max Titanium: quando compensa mais que comprar avulso",
-    "seoTitle": "Kit Max Titanium: quando compensa (conta por item)",
+    "title": "Kit Max Titanium: quando compensa mais que comprar avulso?",
+    "seoTitle": "Kit Max Titanium: quando compensa mais que o avulso?",
     "type": "Guia de Kit",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -311306,8 +311360,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1194,
     "slug": "bcaa-max-titanium-qual-escolher",
     "locale": "pt",
-    "title": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó, pelo rótulo e pelo preço por dose",
-    "seoTitle": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó",
+    "title": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó, qual escolher?",
+    "seoTitle": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -311513,7 +311567,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1195,
     "slug": "aparelho-de-jantar-quantas-pecas-escolher",
     "locale": "pt",
-    "title": "Aparelho de jantar: 16, 30 ou 42 peças, para quantas pessoas cada um serve",
+    "title": "Aparelho de jantar de 16, 30 ou 42 peças: para quantas pessoas cada um serve?",
     "seoTitle": "Aparelho de jantar de 16, 30 ou 42 peças: quantas pessoas?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -311730,7 +311784,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1196,
     "slug": "faqueiro-wolff-qual-escolher",
     "locale": "pt",
-    "title": "Faqueiro Wolff: 24, 54, 101 ou 130 peças, para quantas pessoas e qual linha escolher",
+    "title": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: para quantas pessoas cada um serve e qual escolher?",
     "seoTitle": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -312416,7 +312470,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1198,
     "slug": "le-creuset-travessa-qual-escolher",
     "locale": "pt",
-    "title": "Travessa Le Creuset: qual tamanho escolher, com ou sem tampa e o que a ficha diz do forno",
+    "title": "Travessa Le Creuset: qual tamanho escolher, com ou sem tampa e se vai ao forno",
     "seoTitle": "Travessa Le Creuset: tamanho, tampa e uso no forno",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -312714,8 +312768,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1199,
     "slug": "select-one-ou-burix-one",
     "locale": "pt",
-    "title": "Select One ou Burix One: qual escolher, pelo que a Prohall declara e pelo preço por ml",
-    "seoTitle": "Select One ou Burix One: qual escolher e preço por ml",
+    "title": "Select One ou Burix One, da Prohall: qual a diferença e quanto custa cada tamanho?",
+    "seoTitle": "Select One ou Burix One, da Prohall: qual a diferença?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -313748,8 +313802,8 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1204,
     "slug": "skelt-ou-panvel-glow",
-    "title": "Skelt ou Panvel Glow: qual autobronzeador escolher",
-    "seoTitle": "Skelt ou Panvel Glow: qual autobronzeador escolher",
+    "title": "Skelt ou Panvel Glow: qual autobronzeador escolher?",
+    "seoTitle": "Skelt ou Panvel Glow: qual autobronzeador escolher?",
     "type": "Comparativo de Beleza",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -314018,8 +314072,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1205,
     "slug": "simple-organic-retinol-like-ou-retinol",
     "locale": "pt",
-    "title": "Retinol ou Retinol-Like na Simple Organic: qual sérum escolher",
-    "seoTitle": "Retinol ou Retinol-Like: qual escolher na Simple Organic",
+    "title": "Retinol ou Retinol-Like na Simple Organic: qual sérum escolher?",
+    "seoTitle": "Retinol ou Retinol-Like: qual escolher na Simple Organic?",
     "type": "Comparativo de Skincare",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -314258,8 +314312,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1206,
     "slug": "simple-organic-vitamina-c-ou-niacinamida",
     "locale": "pt",
-    "title": "Vitamina C ou niacinamida na Simple Organic: qual escolher, para quê e em que ordem",
-    "seoTitle": "Vitamina C ou niacinamida na Simple Organic: qual escolher",
+    "title": "Vitamina C ou niacinamida na Simple Organic: qual escolher e para quê?",
+    "seoTitle": "Simple Organic: vitamina C ou niacinamida, qual escolher?",
     "type": "Comparativo de Skincare",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -314946,8 +315000,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1208,
     "slug": "simple-organic-para-acne",
     "locale": "pt",
-    "title": "Simple Organic para acne: o que cada produto declara e quanto custa",
-    "seoTitle": "Simple Organic para acne: o que cada produto declara",
+    "title": "Simple Organic para acne: quais produtos a marca vende, como usar e quanto custa?",
+    "seoTitle": "Simple Organic para acne: quais produtos a marca vende?",
     "type": "Guia de Skincare",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -315425,7 +315479,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1210,
     "slug": "queda-de-cabelo-ozempic",
     "locale": "pt",
-    "title": "Ozempic causa queda de cabelo? O que fazer e como deixar os fios mais fortes",
+    "title": "Ozempic causa queda de cabelo? O que a bula diz e como cuidar dos fios finos e fracos nessa fase",
     "seoTitle": "Ozempic causa queda de cabelo? O que fazer pelos fios",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -315973,7 +316027,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1213,
     "slug": "cabelo-fino-e-fraco-qual-linha-prohall",
     "locale": "pt",
-    "title": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher",
+    "title": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher?",
     "seoTitle": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -316465,8 +316519,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
-    "title": "BAW ou Pace? Preço, peças, tênis e para quem é cada marca de streetwear",
-    "seoTitle": "BAW ou Pace? Preço, tênis e para quem é cada uma",
+    "title": "BAW ou Pace: qual marca de streetwear escolher?",
+    "seoTitle": "BAW ou Pace: qual marca de streetwear escolher?",
     "type": "Comparativo",
     "description": "BAW e Pace lado a lado: quanto custam camiseta, calça e tênis em cada marca, o que as fichas dos tênis dizem e para quem faz mais sentido cada uma delas.",
     "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW. BAW ou Pace: veja quanto custam camiseta, calça e tênis em cada marca e para quem cada uma faz mais sentido.",
@@ -319847,7 +319901,7 @@ const reviewsChunk2: unknown[] = [
     "locale": "ar",
     "translationKey": "hostinger-primeira-compra",
     "title": "كوبون Hostinger لأول عملية شراء: SONAR20 يمنح خصم 20% على أول فترة فوترة",
-    "seoTitle": "كوبون Hostinger لأول مرة: SONAR20 يمنح خصم 20%",
+    "seoTitle": "استخدم SONAR20: خصم 20% على أول شراء من Hostinger",
     "type": "دليل",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -320284,7 +320338,7 @@ const reviewsChunk2: unknown[] = [
     "locale": "ar",
     "translationKey": "hostinger-renovacao-cupom",
     "title": "تجديد Hostinger: السعر وكوبون SONAR20 واسترداد المبلغ قبل أن تدفع",
-    "seoTitle": "تجديد Hostinger: السعر وSONAR20 والاسترداد",
+    "seoTitle": "تجديد Hostinger مع SONAR20؟ افهم قبل أن تجدد",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -320870,7 +320924,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "هل Hostinger جديرة بالثقة؟ اطلع على من يحاسبك، والاسترداد خلال 30 يومًا واستثناءاته، والتجديد التلقائي بسعر جديد، وما يجب التحقق منه قبل التسجيل.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -320937,7 +320991,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "لطلب الاسترداد، افتح تذكرة بالزر في الزاوية السفلية اليمنى من الموقع، مع رقم الفاتورة والسبب. ويعود المال إلى وسيلة الدفع التي استخدمتها، باستثناء الوسائل التي تردّ إلى رصيد الحساب فقط. وإن اخترت رصيد الحساب، يتحول الاسترداد إلى رصيد ولا يعود إلى بطاقتك. وتنص السياسة أيضًا على أن Hostinger ترفض الطلبات المتكررة أو الجماعية."
+          "لطلب الاسترداد، افتح تذكرة بالزر في الزاوية السفلية اليمنى من الموقع، مع رقم الفاتورة والسبب. ويعود المال إلى وسيلة الدفع التي استخدمتها. وإن اخترت رصيد الحساب، يتحول الاسترداد إلى رصيد ولا يعود إلى بطاقتك. وتنص السياسة أيضًا على أن Hostinger ترفض الطلبات المتكررة أو الجماعية."
         ],
         "images": [
           {
@@ -324128,7 +324182,7 @@ const reviewsChunk2: unknown[] = [
     "locale": "ar",
     "translationKey": "shein-primeira-compra",
     "title": "كوبون أول طلب من SHEIN: ماذا يفعل رمز الإحالة 4CW5Y في أول عملية شراء",
-    "seoTitle": "كوبون أول طلب من SHEIN: ماذا يفعل 4CW5Y",
+    "seoTitle": "4CW5Y في أول طلب من SHEIN: بحث في التطبيق وكوبونات",
     "type": "دليل رمز الإحالة",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -329551,7 +329605,7 @@ const reviewsChunk2: unknown[] = [
     "locale": "ar",
     "translationKey": "yesstyle-primeira-compra",
     "title": "أول طلب من YesStyle: اجمع كوبون المتجر مع خصم 5% من رمز المكافأة CECILIA010",
-    "seoTitle": "أول طلب من YesStyle: كوبون المتجر + 5% مع CECILIA010",
+    "seoTitle": "CECILIA010 في أول طلب من YesStyle: +5% وكوبون المتجر",
     "type": "دليل وكوبونات",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -331764,8 +331818,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "adaptogen",
     "type": "Guia de Produto",
-    "title": "Tasty Iso da Adaptogen vale a pena? Rótulo e custo por 100 g de proteína",
-    "seoTitle": "Tasty Iso da Adaptogen vale a pena? Rótulo e preço",
+    "title": "Tasty Iso da Adaptogen vale a pena? Para quem compensa pagar mais pelo whey isolado",
+    "seoTitle": "Whey isolado Tasty Iso da Adaptogen vale a pena?",
     "description": "O Tasty Iso da Adaptogen pela página oficial: 25 g de proteína por dose, sete sabores, pote de 900 g e o preço por 100 g de proteína com o cupom CECILIA.",
     "metaDescription": "CECILIA dá 10% OFF na Adaptogen. Veja o que a loja informa do Tasty Iso: 25 g de proteína por dose, sabores e o preço por 100 g de proteína.",
     "image": "/images/reviews/adaptogen/tasty-iso-adaptogen-vale-a-pena-capa-v2.webp",
@@ -331995,7 +332049,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "rituaria",
     "type": "Guia de Produto",
-    "title": "Rituária Brain+: para que serve, o que vem no frasco e quanto custa",
+    "title": "Rituária Brain+ para que serve? O que vem no frasco e quanto custa",
     "seoTitle": "Rituária Brain+ para que serve? Composição e preço",
     "description": "O Brain+ da Rituária pela página da loja: para que serve, composição com doses, 2 cápsulas ao dia, fórmula sem cafeína e o preço por dia com o EMCASA.",
     "metaDescription": "EMCASA dá 10% OFF na Rituária. Brain+: para que serve segundo a loja, composição, sem cafeína e quanto sai por dia no avulso e nos kits.",
@@ -332461,7 +332515,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -332568,7 +332622,7 @@ const reviewsChunk2: unknown[] = [
           "São seis fragrâncias florais e frutadas em frasco de 200 ml. Na penúltima coluna estão as principais notas listadas na página de cada body splash."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na página de cada body splash em 21 de novembro de 2026, frasco de 200 ml. A referência é o que a loja indica no campo “Cheiro inspirado por”.",
+          "caption": "Preço de venda na página de cada body splash em 2 de dezembro de 2026, na campanha de Natal, frasco de 200 ml. A referência é o que a loja indica no campo “Cheiro inspirado por”.",
           "headers": [
             "Body splash",
             "Referência que a loja indica",
@@ -332580,37 +332634,37 @@ const reviewsChunk2: unknown[] = [
               "[My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8)",
               "Delina - Parfums de Marly",
               "Lichia, ruibarbo, bergamota, rosa turca, peônia, cedro e vetiver do Haiti",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Living Grace](https://www.thebarboursbeauty.com.br/products/body-splash-la-vie-deo-colonia-69480977f018b)",
               "La Vie est Belle - Lancôme",
               "Groselha preta, pera, íris, jasmim, flor de laranjeira, pralinê, baunilha e fava tonka",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Soft Breeze](https://www.thebarboursbeauty.com.br/products/body-splash-soft-breeze-desodorante-colonia-200ml-694828df72f1c)",
               "Light Blue - Dolce & Gabbana",
               "Limão siciliano, maçã, bambu, jasmim, rosa branca, almíscar e âmbar",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Very Sexy](https://www.thebarboursbeauty.com.br/products/body-splash-very-sexy-deo-colonia)",
               "J'adore - Dior",
               "Pera, melão, pêssego, jasmim, tuberosa, rosa, baunilha e almíscar, entre outras",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Endless Soul](https://www.thebarboursbeauty.com.br/products/body-splash-endless-soul-69481e18de96f)",
               "Libre - YSL",
               "Mandarina, groselha preta, folha de figo, rosa, peônia, jasmim, baunilha e âmbar",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Affair](https://www.thebarboursbeauty.com.br/products/body-splash-affair-deo-colonia-6947ebb08b116)",
               "Scandal - Jean-Paul Gaultier",
               "Mandarina, mel, gardênia, jasmim, pêssego, caramelo e patchouli, entre outras",
-              "R$ 39,90"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332657,54 +332711,54 @@ const reviewsChunk2: unknown[] = [
             [
               "[Roses](https://www.thebarboursbeauty.com.br/products/body-splash-roses-deo-col-6947ef11ed6cb)",
               "212 VIP Rose - C. Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Alter Ego](https://www.thebarboursbeauty.com.br/products/body-splash-alter-ego-deo-colonia-6947ceb34346f)",
               "Good Girl - C. Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Good Graces](https://www.thebarboursbeauty.com.br/products/body-splash-good-graces-desodorante-colonia-200ml-69482a05844a2)",
               "English Pear & Freesia - Jo Malone",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Icon](https://www.thebarboursbeauty.com.br/products/body-splash-icon-deo-colonia-ref-idole-69482064afdc6)",
               "Idole - Lancôme",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Rich](https://www.thebarboursbeauty.com.br/products/body-splash-rich-deo-colonia-ref-olfativa-chloe-694824730f322)",
               "Chloé Eau de Parfum - Chloé",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Flowers](https://www.thebarboursbeauty.com.br/products/body-splash-flowers-deo-colonia-6947efaa19678)",
               "L'Interdit - Givenchy",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Sienna Glow](https://www.thebarboursbeauty.com.br/products/body-splash-sienna-glow-694825eb0737a)",
               "Coco Mademoiselle - Chanel",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Celestial Glow](https://www.thebarboursbeauty.com.br/products/body-splash-angelical-deo-colonia-6948c96697fbc)",
               "Angel - T. Mugler",
-              "R$ 39,90 (esgotado na consulta)"
+              "R$ 59,90"
             ],
             [
               "[Senseless](https://www.thebarboursbeauty.com.br/products/body-splash-senseless-deo-colonia-ref-olfativa-paradoxe-6948252f250f4)",
               "Paradoxe - Prada",
-              "R$ 39,90 (esgotado na consulta)"
+              "R$ 59,90"
             ]
           ]
         },
         "postParagraphs": [
-          "O Living Grace também é vendido na versão [Living Grace perfume para cabelo](https://www.thebarboursbeauty.com.br/products/new-perfume-para-cabelo-finalizador-termoativo-la-vie-694275e1e6ead) (R$ 34,90 na consulta), e a página dele traz a mesma referência do body splash.",
-          "O Celestial Glow era vendido como Angelical, e o endereço da página ainda traz esse nome. Ele e o Senseless também existem como [perfume para cabelo Celestial Glow](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-angelical-finalizador-termoativo-ref-olfativa-angel-69480185443bb) (R$ 34,90, esgotado na consulta) e [perfume para cabelo Senseless](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-senseless-finalizador-termoativo-6947fecfb122d) (R$ 34,90), com a mesma referência do body splash.",
-          "O [perfume para cabelo Tropic Sun](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-tropic-sun) (R$ 34,90) cita Cheirosa 62, da Sol de Janeiro. A loja não tem body splash com esse nome."
+          "O Living Grace também é vendido na versão [Living Grace perfume para cabelo](https://www.thebarboursbeauty.com.br/products/new-perfume-para-cabelo-finalizador-termoativo-la-vie-694275e1e6ead) (R$ 49,90 na consulta), e a página dele traz a mesma referência do body splash.",
+          "O Celestial Glow era vendido como Angelical, e tanto o endereço da página quanto a busca interna da loja ainda levam a esse mesmo frasco. Ele e o Senseless também existem como [perfume para cabelo Celestial Glow](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-angelical-finalizador-termoativo-ref-olfativa-angel-69480185443bb) e [perfume para cabelo Senseless](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-senseless-finalizador-termoativo-6947fecfb122d) (R$ 49,90), com a mesma referência do body splash.",
+          "O [perfume para cabelo Tropic Sun](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-tropic-sun) (R$ 49,90) cita Cheirosa 62, da Sol de Janeiro. A loja não tem body splash com esse nome."
         ]
       },
       {
@@ -332723,17 +332777,17 @@ const reviewsChunk2: unknown[] = [
             [
               "[Vanilla Rum](https://www.thebarboursbeauty.com.br/products/bodysplash-vanilla-rum-oriental-sweetness-69482d78224d4)",
               "Khamrah Lattafa",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Pink Chantilly](https://www.thebarboursbeauty.com.br/products/bodysplash-pink-chantilly-oriental-sweetness-69482b6da81dc)",
               "Yara de Lattafa",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Caramel Kiss](https://www.thebarboursbeauty.com.br/products/bodysplash-vanilla-kiss-oriental-sweetness-69482e59ed2cb)",
               "Eclaire Lattafa",
-              "R$ 39,90 (indisponível na consulta)"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332764,37 +332818,37 @@ const reviewsChunk2: unknown[] = [
             [
               "[Pure Grace](https://www.thebarboursbeauty.com.br/products/body-splash-pure-grace-desodorante-colonia-200ml)",
               "Inspirada em Palatine - Parfums de Marly",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Fine Touch](https://www.thebarboursbeauty.com.br/products/body-splash-fine-touch-desodorante-colonia-200ml)",
               "Inspirada em Valaya - Parfums de Marly",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Kiss in Paradise](https://www.thebarboursbeauty.com.br/products/body-splash-kiss-in-paradise-desodorante-colonia-200ml)",
               "Love, Don’t Be Shy - Kilian (a página grafa “Love don´t be shy by Killian”)",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Amber Mystic, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-amber-mystic-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Baccarat Rouge 540 MFK",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Citrus Nectar, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-citrus-nectar-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Erba Pura Xerjoff",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Golden Vanille, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-golden-vanille-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Libre Vanille Couture YSL",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Rose Intense, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-rose-intense-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Carmina Creed",
-              "R$ 59,90"
+              "R$ 79,90"
             ]
           ]
         },
@@ -332812,10 +332866,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Masculinos (Homme)",
         "paragraphs": [
-          "A linha Homme tem seis body splashes de 200 ml, todos com a referência indicada pela marca no mesmo campo. A aba de texto das notas está sem conteúdo no site, e as notas de cabeça, corpo e fundo aparecem em imagens da loja. Elas estão no [guia do body splash masculino da Barbour's](/reviews/barbours-body-splash-masculino), com o kit e o preço por frasco."
+          "A linha Homme tem seis body splashes de 200 ml, todos com a referência indicada pela marca no mesmo campo. A aba de texto das notas está sem conteúdo no site, e as notas de cabeça, corpo e fundo aparecem em imagens da loja. Elas estão no [guia do body splash masculino da Barbour's](/reviews/barbours-body-splash-masculino), com os dois trios, os duos, o kit de seis e o preço por frasco."
         ],
         "comparisonTable": {
-          "caption": "Referência que a loja indica em cada página. Preço de venda em 23 de novembro de 2026.",
+          "caption": "Referência que a loja indica em cada página, com os preços da mesma leitura na campanha de Natal.",
           "headers": [
             "Body splash",
             "Referência que a loja indica",
@@ -332825,32 +332879,32 @@ const reviewsChunk2: unknown[] = [
             [
               "[Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml)",
               "Sauvage - Dior",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Seduction Homme](https://www.thebarboursbeauty.com.br/products/body-splash-seduction-homme-desodorante-colonia-200ml)",
               "Bleu - Chanel",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Ocean Homme](https://www.thebarboursbeauty.com.br/products/body-splash-ocean-homme-desodorante-colonia-200ml)",
               "Acqua di Giò Elixir - Giorgio Armani",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml)",
               "212 Vip Black - Carolina Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Signature Homme](https://www.thebarboursbeauty.com.br/products/body-splash-signature-homme-desodorante-colonia-200ml)",
               "Imagination - Louis Vuitton",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Urban Homme](https://www.thebarboursbeauty.com.br/products/body-splash-urban-homme-desodorante-colonia-200ml)",
               "MYSLF - Yves Saint Laurent",
-              "R$ 39,90"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332868,7 +332922,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os que não trazem perfume de referência",
         "paragraphs": [
-          "Os cinco body splashes da linha Shimmer usam o mesmo campo para uma descrição olfativa, não para um perfume famoso. O [Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml) e o [Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml) não trazem o campo. Também não o trazem o [BB Charm Rose Bloom, de 34 ml](https://www.thebarboursbeauty.com.br/products/bb-charm-rose-bloom-body-splash-desodorante-corporal-34-ml) (R$ 39,90) e o [kit Linha Layering, com três mini body splashes de 55 ml](https://www.thebarboursbeauty.com.br/products/kit-linha-layering-3-mini-body-splashes-petal-crush-vanilla-dreamer-e-fruity-tale-55ml-cada) (R$ 79,90)."
+          "Os cinco body splashes da linha Shimmer usam o mesmo campo para uma descrição olfativa, não para um perfume famoso. O [Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml) e o [Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml) trazem só a família olfativa, sem citar perfume famoso. Também não trazem referência o [BB Charm Rose Bloom, de 34 ml](https://www.thebarboursbeauty.com.br/products/bb-charm-rose-bloom-body-splash-desodorante-corporal-34-ml) (R$ 39,90) e o [kit Linha Layering, com três mini body splashes de 55 ml](https://www.thebarboursbeauty.com.br/products/kit-linha-layering-3-mini-body-splashes-petal-crush-vanilla-dreamer-e-fruity-tale-55ml-cada) (R$ 79,90)."
         ],
         "comparisonTable": {
           "caption": "O que o campo traz em cada página, entre aspas.",
@@ -332881,37 +332935,37 @@ const reviewsChunk2: unknown[] = [
             [
               "[Blue Ocean Glow](https://www.thebarboursbeauty.com.br/products/body-splash-blue-ocean-glow-desodorante-colonia-200ml)",
               "“frescor oceânico”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Golden Tropic Glow](https://www.thebarboursbeauty.com.br/products/body-splash-golden-tropic-glow-desodorante-colonia-200ml)",
               "“aroma de ‘verão eterno’”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Lavender Lagoon Glow](https://www.thebarboursbeauty.com.br/products/body-splash-lavender-lagoon-glow-desodorante-colonia-200ml)",
               "“de banho tomado e elegância suave”",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Moonlight Shimmer](https://www.thebarboursbeauty.com.br/products/body-splash-moonlight-shimmer-desodorante-colonia-200ml)",
               "“frescor e sofisticação”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Pink Sunset Shine](https://www.thebarboursbeauty.com.br/products/body-splash-pink-sunset-shine-desodorante-colonia-200ml)",
               "“suculência das frutas e a doçura do caramelo”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml)",
-              "sem o campo",
-              "R$ 39,90"
+              "sem marca citada (cítrica aromática)",
+              "R$ 59,90"
             ],
             [
               "[Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml)",
-              "sem o campo",
-              "R$ 39,90"
+              "sem marca citada (floral frutal)",
+              "R$ 59,90"
             ]
           ]
         },
@@ -332937,7 +332991,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cupom e frete",
         "paragraphs": [
           "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. O passo a passo do checkout está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
-          "Pela central de ajuda da loja, o frete é grátis acima de R$ 119 em São Paulo e de valores maiores nas outras regiões. O frete e o prazo do seu CEP aparecem no checkout."
+          "Na página de política de frete grátis e na central de ajuda, a loja informa frete grátis acima de R$ 119 em São Paulo e de valores maiores nas outras regiões. Confira o frete grátis e o prazo do seu CEP na etapa de entrega do checkout."
         ]
       },
       {
@@ -333169,8 +333223,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1275,
     "slug": "garrafa-termica-qual-escolher-parceiras",
     "locale": "pt",
-    "title": "Garrafa térmica: qual escolher entre Gocase e Bagaggio",
-    "seoTitle": "Garrafa térmica Gocase ou Bagaggio: tamanhos e preços",
+    "title": "Garrafa térmica: Gocase ou Bagaggio, qual escolher?",
+    "seoTitle": "Garrafa térmica Gocase ou Bagaggio: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -333182,10 +333236,10 @@ const reviewsChunk2: unknown[] = [
       "url": "/sobre"
     },
     "description": "Fresh e Flip Pro da Gocase, Dual da Bagaggio: capacidade, preço de venda, preço por 100 ml e o que cada página promete de frio e calor, sem teste nosso das garrafas.",
-    "metaDescription": "Gocase: CECILIAA dá 5%. Bagaggio: CECILIA10 dá 10%. Compare tamanhos, preços e conservação das garrafas Fresh, Flip Pro e Dual.",
+    "metaDescription": "Gocase: CECILIAA dá 12%. Bagaggio: CECILIA10 dá 10%. Compare tamanhos, preços e conservação das garrafas Fresh, Flip Pro e Dual.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/gocase/garrafa-termica-qual-escolher-parceiras-capa-v2.webp",
@@ -333230,7 +333284,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para levar café ou chá, a Fresh da Gocase e a Dual da Bagaggio aceitam bebidas quentes, enquanto a Flip Pro atende só bebidas frias pela tampa. A Dual com alça azul de 900 ml tem o menor preço por 100 ml da tabela. Só a Gocase declara horas de conservação. Na Gocase, o cupom CECILIAA dá 5% OFF; na Bagaggio, o CECILIA10 dá 10% OFF."
+          "Para levar café ou chá, a Fresh da Gocase e a Dual da Bagaggio aceitam bebidas quentes, enquanto a Flip Pro atende só bebidas frias pela tampa. A Dual com alça azul de 900 ml tem o menor preço por 100 ml da tabela. Só a Gocase declara horas de conservação. Na Gocase, o cupom CECILIAA dá 12% OFF em compras a partir de R$ 99,90; na Bagaggio, o CECILIA10 dá 10% OFF."
         ]
       },
       {
@@ -333351,9 +333405,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Códigos de desconto das duas lojas",
         "paragraphs": [
-          "Na Gocase, o código é CECILIAA, com dois A no fim, e dá 5% OFF no pedido. No checkout, informe e-mail e CPF antes de digitar o código; sem isso o campo Tem um cupom? não aceita o código. As regras e o passo a passo estão na página do [cupom Gocase](/cupons/gocase) e em [como usar o cupom da Gocase](/reviews/cupom-gocase-como-usar).",
+          "Na Gocase, o código é CECILIAA, com dois A no fim, e dá 12% OFF no pedido, em compras a partir de R$ 99,90. No checkout, informe e-mail e CPF antes de digitar o código; sem isso o campo Tem um cupom? não aceita o código. As regras e o passo a passo estão na página do [cupom Gocase](/cupons/gocase) e em [como usar o cupom da Gocase](/reviews/cupom-gocase-como-usar).",
           "Na Bagaggio, o código é CECILIA10 e dá 10% OFF em todo o site. Na sacola, cole o CECILIA10 no campo Cupom de desconto e confira o desconto no resumo antes de pagar. O resumo fica em [cupom Bagaggio](/cupons/bagaggio), e o passo a passo, em [como usar o cupom da Bagaggio](/reviews/cupom-bagaggio-como-usar).",
-          "Em simulação direta sobre os preços da tabela, a Dual com alça azul de 900 ml cairia para R$ 89,91 com CECILIA10, e a Fresh de 950 ml branca ou preta ficaria em R$ 132,90 com CECILIAA, antes do frete. Confira o valor final no carrinho da loja escolhida antes de pagar."
+          "Em simulação direta sobre os preços da tabela, a Dual com alça azul de 900 ml cairia para R$ 89,91 com CECILIA10, e a Fresh de 950 ml branca ou preta ficaria em R$ 123,11 com CECILIAA, antes do frete. Confira o valor final no carrinho da loja escolhida antes de pagar."
         ]
       },
       {
@@ -333375,7 +333429,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Bagaggio? O cupom da Bagaggio é o CECILIA10, que dá 10% OFF em todo o site oficial, inclusive no Outlet, em todas as formas de pagamento. Vale só nas garrafas da Bagaggio; o código da Gocase é outro.",
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Qual garrafa térmica escolher? A Dual azul com alça de 900 ml custa menos por 100 ml na tabela. Para bebida quente com horas declaradas na página, veja a Fresh. A Flip Pro atende apenas bebidas frias.",
           "Quanto tempo a garrafa térmica mantém a bebida? A Gocase declara até 24h gelada e até 12h quente na Fresh, e até 48h gelada com gelo na Flip Pro. A Bagaggio informa apenas “por horas” na página da Dual com alça, sem número exato.",
           "Posso pôr bebida quente na Flip Pro? Não: a Gocase orienta que ela seja usada somente com bebidas frias por causa do mecanismo de sucção e vedação da tampa. Para café ou chá, prefira a Fresh ou a Dual.",
@@ -334819,7 +334873,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "oceane",
     "title": "Cupom Océane primeira compra: o EMCASA vale na primeira e nas seguintes",
-    "seoTitle": "Cupom Océane primeira compra: 10% OFF com EMCASA",
+    "seoTitle": "Use EMCASA: 10% OFF na primeira compra da Océane",
     "type": "Guia & Cupons",
     "description": "O EMCASA na Océane vale na primeira compra e nas seguintes, no app e no site. Veja onde aplicar, como o frete aparece na sacola e o que vale na devolução.",
     "metaDescription": "Na Océane, o EMCASA dá 10% OFF na primeira compra, no site e no app, e vale de novo nas seguintes. Veja como aplicar e o que conferir.",
@@ -334983,7 +335037,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "oceane",
-    "title": "Océane no Reclame Aqui: a nota, o que mais gera queixa e o que conferir antes de comprar",
+    "title": "Océane no Reclame Aqui: a nota e o que mais gera queixa",
     "seoTitle": "Océane no Reclame Aqui: nota e queixas",
     "type": "Análise de Reputação",
     "description": "A Océane tem nota 8,3 e reputação Ótima no Reclame Aqui nos últimos seis meses. Veja os indicadores por período, o que mais gera queixa e o que conferir antes de comprar.",
@@ -335932,8 +335986,8 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1310,
     "slug": "creatina-mais-mu-e-pura",
-    "title": "Creatina Mais Mu é pura? Creapure, rótulo e preço por dose",
-    "seoTitle": "Creatina Mais Mu é pura? Rótulo, Creapure e preço",
+    "title": "Creatina Mais Mu é pura? Tem Creapure e quanto custa a dose?",
+    "seoTitle": "Creatina Mais Mu é pura? Tem Creapure?",
     "type": "Guia de Produto",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -336200,8 +336254,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia Prático",
-    "title": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo",
-    "seoTitle": "Barra BOLD é saudável? Rótulo: açúcar, glúten e lactose",
+    "title": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha",
+    "seoTitle": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose",
     "description": "Açúcar, calorias, glúten, lactose e leite da barra BOLD, linha por linha, como a embalagem declara, e um roteiro de cinco passos para ler o rótulo de qualquer barra.",
     "metaDescription": "Com o CECILIA15, 10% OFF na BOLD Snacks. Veja açúcar, calorias, glúten e lactose da barra BOLD pelo rótulo de cada linha.",
     "image": "/images/reviews/bold/barra-bold-saudavel-rotulo-hero-pt-v2.webp",
@@ -336532,8 +336586,8 @@ const reviewsChunk2: unknown[] = [
       "rituaria"
     ],
     "type": "Comparativo de Suplemento",
-    "title": "Denavita ou Rituária: qual escolher por produto, rótulo e preço por dia",
-    "seoTitle": "Denavita ou Rituária: qual escolher por produto",
+    "title": "Denavita ou Rituária: qual escolher em cada produto?",
+    "seoTitle": "Denavita ou Rituária: qual escolher em cada produto?",
     "description": "Denavita ou Rituária comparadas em magnésio, NAC, coenzima Q10 e ômega 3: rótulo, preço por dia já com o EMCASA, reputação no Reclame Aqui e condições de cada loja.",
     "metaDescription": "O EMCASA dá 10% OFF na Denavita e na Rituária. Veja qual escolher por tipo de produto, pelo rótulo e pelo preço por dia já com o código.",
     "image": "/images/reviews/denavita/denavita-ou-rituaria-hero-pt-v2.webp",
@@ -337181,7 +337235,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "23 de novembro de 2026",
     "publishedAtISO": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -337238,8 +337292,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A linha Homme da Barbour's em números",
         "paragraphs": [
-          "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml, alguns misturando fragrâncias femininas. No catálogo que consultamos, não há mini, roll-on nem perfume para cabelo masculino.",
-          "A loja vende o produto como desodorante colônia, e os seis frascos avulsos aparecem como disponíveis pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
+          "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml (duos, dois trios masculinos e dois sextetos, um deles misturando fragrâncias femininas). No catálogo consultado, não há mini nem perfume para cabelo masculino.",
+          "A loja vende o produto como desodorante colônia, e os seis frascos avulsos saem pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
         ]
       },
       {
@@ -337355,25 +337409,25 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Como escolher pelas notas",
+        "heading": "Como escolher pelas notas e pelo perfil",
         "paragraphs": [
-          "Regra prática, sem teste nosso: a leitura abaixo olha só os nomes das notas que a loja publica. Não é ranking nem diz como cada frasco cheira na pele."
+          "Regra prática, sem teste nosso: a divisão abaixo olha só as notas e famílias que a loja publica na ficha de cada frasco. Não é ranking nem diz como cada um cheira ou dura na pele, mas ajuda a separar os seis por perfil:"
         ],
         "bullets": [
-          "Todos os seis abrem com algum cítrico (bergamota, toranja, pomelo ou mandarina), então o que separa um do outro está no corpo e no fundo.",
-          "O Ocean é o único que lista notas aquáticas, no coração, e é também o único com couro no fundo.",
-          "Bold, Midnight e Urban são os três que a loja classifica como fougère. Midnight e Urban têm lavanda no corpo e baunilha e fava tonka no fundo; o Bold traz bergamota, lavanda e patchouli no subtítulo.",
-          "Bold e Seduction têm pimenta-rosa no coração. O Bold fecha com patchouli e musgo de carvalho, e o Seduction, com cedro e sândalo.",
-          "O Signature é o único com cardamomo no corpo e chá preto e olíbano no fundo, e a loja o chama de cítrica aromática."
+          "**Cítrico aquático:** o **Ocean Homme** (referência Acqua di Giò Elixir) é o único que traz notas aquáticas e folhas de violeta no corpo, fechando com couro, patchouli e vetiver.",
+          "**Cítrico especiado e chá preto:** o **Signature Homme** (referência Imagination) combina três cítricos na saída com gengibre, cardamomo e flor de laranjeira, sobre fundo de chá preto, olíbano e guaiaco.",
+          "**Fougère seco e aromático:** o **Bold Homme** (referência Sauvage) abre com bergamota, toranja e maçã e junta lavanda, pimenta-rosa, cedro, patchouli e musgo de carvalho, sem baunilha no fundo.",
+          "**Amadeirado fresco com menta e sândalo:** o **Seduction Homme** (referência Bleu) mistura toranja, gengibre e menta na abertura e no corpo e fecha em cedro, sândalo e lábdano.",
+          "**Fougère adocicado com baunilha e fava tonka:** o **Midnight Homme** (referência 212 Vip Black) e o **Urban Homme** (referência MYSLF) dividem lavanda no corpo e baunilha com fava tonka no fundo; o Midnight puxa para anis e agulhas de pinho, enquanto o Urban traz flor de laranjeira e gerânio."
         ]
       },
       {
         "heading": "Frasco avulso ou kit: qual sai por menos",
         "paragraphs": [
-          "O Kit Clássicos Masculinos reúne Bold, Seduction e Ocean Homme, três frascos de 200 ml. Em cada frasco avulso, a loja também mostra o bloco “Leve mais e pague menos”, com preço menor por frasco em 2, 3 ou 6 unidades."
+          "Na campanha de Natal da loja, a coleção Homme oferece dois trios masculinos sem sobreposição de fragrâncias: o Kit Clássicos Masculinos (Bold, Seduction e Ocean) e o trio com Signature, Midnight e Urban. Também há seis duos masculinos (mais dois duos mistos com fragrâncias femininas) e o kit com os seis frascos da linha."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda no site da loja em 23 de novembro de 2026, frascos de 200 ml, antes do código e do frete.",
+          "caption": "Preço de venda no site da loja em 2 de dezembro de 2026, na campanha de Natal, frascos de 200 ml, antes do código e do frete.",
           "headers": [
             "Opção",
             "Preço",
@@ -337381,46 +337435,46 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "1 frasco avulso",
-              "R$ 39,90",
-              "R$ 39,90"
+              "1 frasco avulso (200 ml)",
+              "R$ 59,90",
+              "R$ 59,90"
             ],
             [
-              "2 frascos",
-              "R$ 69,90",
-              "R$ 34,95"
-            ],
-            [
-              "3 frascos",
+              "Duos masculinos (2 frascos de 200 ml)",
               "R$ 99,90",
-              "R$ 33,30"
+              "R$ 49,95"
             ],
             [
               "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) (Bold, Seduction e Ocean)",
-              "R$ 99,90",
-              "R$ 33,30"
+              "R$ 139,90",
+              "R$ 46,63"
             ],
             [
-              "6 frascos",
-              "R$ 209,90",
-              "R$ 34,98"
+              "[Kit 3 Signature, Midnight e Urban Homme](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-e-urban-homme)",
+              "R$ 139,90",
+              "R$ 46,63"
+            ],
+            [
+              "[Kit 6 linha Homme completa](https://www.thebarboursbeauty.com.br/products/kit-6-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-urban-homme-ocean-homme-seduction-homme-e-bold-homme)",
+              "R$ 249,90",
+              "R$ 41,65"
             ]
           ]
         },
         "postParagraphs": [
-          "O kit de três custa R$ 19,80 menos que os mesmos três frascos avulsos (R$ 119,70). Entre os pacotes, o de três é o que dá o menor preço por frasco: o de seis fica em R$ 34,98."
+          "Qualquer um dos dois trios custa R$ 39,80 menos do que somar três frascos avulsos (R$ 179,70). O preço unitário cai a cada degrau, de R$ 59,90 no avulso até R$ 41,65 no kit com as seis versões."
         ],
-        "emphasis": "Para quem quer três frascos, o kit de três sai melhor: R$ 33,30 por frasco contra R$ 39,90 no avulso; para um frasco só, o avulso."
+        "emphasis": "Para conhecer metade da linha gastando menos por unidade, escolha entre o Kit Clássicos (Bold, Seduction e Ocean) e o trio Signature, Midnight e Urban; o menor custo por frasco está no kit de seis."
       },
       {
         "heading": "Código e frete",
         "paragraphs": [
-          "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso, o checkout aberto por Finalizar a compra mostrou Descontos de R$ 3,99 e total de R$ 35,91, em vez de R$ 39,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
-          "Nos kits, o código também entrou sobre o preço promocional em outro teste nosso: um kit de três a R$ 109,90 saiu por R$ 98,91. Com o kit a R$ 99,90, a conta de 10% daria R$ 89,91, mas esse valor é conta nossa. Confira a linha Descontos antes de pagar.",
-          "O frete grátis muda por região, e a barra do carrinho conta o valor antes do cupom. Um frasco avulso e o kit de três ficam abaixo do mínimo de qualquer região. O kit de seis, de R$ 209,90, cai para R$ 188,91 com o código. Ele só passa o mínimo de R$ 199 do Nordeste se a loja considerar o subtotal antes do cupom, como a barra do carrinho mostrou na nossa conferência; o frete grátis com o código não está garantido."
+          "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso no checkout seguro da loja, o resumo mostrou Descontos de R$ 5,99 e total de R$ 53,91, em vez de R$ 59,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
+          "Nos kits em promoção, o código também entrou: no teste com o Kit Clássicos Masculinos (R$ 139,90), o cupom tirou R$ 13,99 e o total fechou em R$ 125,91 (R$ 41,97 por frasco), e num carrinho misto com o kit mais um Midnight Homme (R$ 199,80) caiu para R$ 179,82. Pela simulação de 10% (conta nossa, antes do frete), os duos sairiam por R$ 89,91 (R$ 44,96 por frasco) e o kit de seis por R$ 224,91 (R$ 37,49 por frasco, o menor custo entre os kits Homme comparados). Confira sempre a linha Descontos antes de pagar.",
+          "Na página de política de frete grátis e na central de ajuda, a loja informa os mínimos por região abaixo. Como não há simulador de CEP na sacola e o cálculo só abre na etapa de entrega do checkout, confira o frete grátis e o prazo para o seu CEP antes de concluir o pagamento."
         ],
         "comparisonTable": {
-          "caption": "Mínimo para frete grátis na Barbour's, segundo a central de ajuda da loja.",
+          "caption": "Mínimo para frete grátis na Barbour's, segundo a página de política de frete e a central de ajuda da loja.",
           "headers": [
             "Região",
             "Frete grátis acima de"
@@ -337497,7 +337551,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "23 de novembro de 2026",
     "publishedAtISO": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -337507,8 +337561,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
     "type": "Comparativo",
-    "title": "Barbour's ou Wepink: body splash de 200 ml, preço por ml e o que cada ficha informa",
-    "seoTitle": "Barbour's ou Wepink: body splash, preço por ml",
+    "title": "Barbour's ou Wepink: qual body splash escolher?",
+    "seoTitle": "Barbour's ou Wepink: qual body splash escolher?",
     "description": "Body splash de 200 ml da Barbour's Beauty e da Wepink lado a lado: preço por 100 ml com e sem código, o que cada ficha informa, o frete e a nota no Reclame Aqui.",
     "metaDescription": "O CECILIALINHARES dá 10% OFF na Barbour's Beauty. Compare o body splash de 200 ml dela e o da Wepink pelo preço por ml e pelo que cada ficha informa.",
     "image": "/images/reviews/barbours/barbours-ou-wepink-hero-pt-v2.webp",
@@ -337554,16 +337608,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os valores por frasco",
         "paragraphs": [
-          "Na Wepink, o body splash de 200 ml aparece a R$ 31,90 ou R$ 33,90 nos exemplos que conferimos. Na Barbour's, o frasco avulso custa R$ 39,90 e fica em R$ 35,91 com o CECILIALINHARES. São valores de frasco, antes do frete."
+          "Na leitura de 2 de dezembro de 2026 nos dois sites oficiais, o body splash de 200 ml da Wepink aparecia a R$ 31,90 ou R$ 34,90 nos exemplos conferidos. Na Barbour's, em campanha de Natal, o frasco avulso saía a R$ 59,90 e ficou em R$ 53,91 no checkout com o CECILIALINHARES. São valores de frasco, antes do frete."
         ]
       },
       {
         "heading": "Qual sai por menos por ml",
         "paragraphs": [
-          "Os dois vendem body splash de 200 ml, então a comparação é direta: o preço do frasco dividido por 200 ml, com o código da Barbour's aplicado primeiro. A Wepink não tem código nosso. Entram só frascos avulsos, sem kit, frete nem outra promoção, e a conclusão vale antes do frete."
+          "Os dois vendem body splash de 200 ml, então a comparação é direta: o preço do frasco dividido por 200 ml, com o código da Barbour's aplicado primeiro. A Wepink não tem código nosso. Entram na tabela os frascos avulsos, sem kit nem frete, e a conclusão vale antes do frete."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda nos sites oficiais em 23 de novembro de 2026, frasco avulso de 200 ml, sem o valor riscado e antes do frete. O CECILIALINHARES foi testado no frasco avulso da Barbour's.",
+          "caption": "Preço de venda nos sites oficiais em 2 de dezembro de 2026 (na Barbour's, durante a campanha de Natal), frasco avulso de 200 ml, sem o valor riscado e antes do frete. O CECILIALINHARES foi testado no checkout no frasco avulso da Barbour's.",
           "headers": [
             "Frasco de 200 ml",
             "Preço",
@@ -337572,10 +337626,10 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Barbour's, faixa de R$ 39,90 (como o [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml))",
-              "R$ 39,90",
-              "R$ 35,91 com o CECILIALINHARES",
-              "R$ 17,96"
+              "Barbour's, faixa de R$ 59,90 (como o [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml))",
+              "R$ 59,90",
+              "R$ 53,91 com o CECILIALINHARES",
+              "R$ 26,96"
             ],
             [
               "Wepink, faixa de R$ 31,90",
@@ -337584,16 +337638,16 @@ const reviewsChunk2: unknown[] = [
               "R$ 15,95"
             ],
             [
-              "Wepink, faixa de R$ 33,90",
-              "R$ 33,90",
-              "R$ 33,90, sem código nosso",
-              "R$ 16,95"
+              "Wepink, faixa de R$ 34,90",
+              "R$ 34,90",
+              "R$ 34,90, sem código nosso",
+              "R$ 17,45"
             ]
           ]
         },
         "postParagraphs": [
-          "Mesmo com o código, o frasco da Barbour's sai R$ 4,01 acima do de R$ 31,90 da Wepink e R$ 2,01 acima do de R$ 33,90. Na busca pública da Wepink, a maior parte dos body splashes avulsos de 200 ml está a R$ 31,90, e alguns a R$ 33,90. As duas lojas estão em campanha de novembro, então os preços podem mudar: confira antes de comprar.",
-          "No kit de três da Barbour's (R$ 99,90, ou R$ 33,30 o frasco), a conta de 10% daria R$ 29,97 por frasco e R$ 14,99 por 100 ml, abaixo dos R$ 15,95 da Wepink. É conta nossa, não testada nesse preço. Os kits da Wepink não foram comparados."
+          "Mesmo com o código, o frasco avulso da Barbour's sai R$ 22,01 acima do de R$ 31,90 da Wepink e R$ 19,01 acima do de R$ 34,90. Como as duas marcas trabalham com preços promocionais que mudam conforme a ação ativa, confira sempre os valores do dia antes de comprar.",
+          "Nos kits da Barbour's na mesma leitura, o trio de R$ 139,90 caiu para R$ 125,91 no teste com o CECILIALINHARES (R$ 41,97 por frasco, ou R$ 20,99 por 100 ml), e no kit de seis (R$ 249,90) a simulação de 10% daria R$ 224,91 (R$ 37,49 por frasco, ou R$ 18,74 por 100 ml), ainda acima do frasco avulso de R$ 31,90 da Wepink. Os kits da Wepink não foram comparados."
         ]
       },
       {
@@ -337646,13 +337700,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Variedade de fragrâncias e a linha masculina",
         "paragraphs": [
           "Na busca pública da Wepink, a maior parte dos body splashes avulsos de 200 ml é feminina pelo campo de gênero da ficha, e há também masculinos e unissex. A Wepink também vende kits com perfume e colônia de 100 ml, que ficam fora desta comparação.",
-          "Da Barbour's, o [guia das inspirações](/reviews/barbours-body-splash-inspiracoes) lista 38 body splashes de 200 ml, com os esgotados, e o [guia do body splash masculino](/reviews/barbours-body-splash-masculino) detalha os seis da linha Homme. A lista do guia não é o catálogo completo da loja."
+          "Da Barbour's, o [guia das inspirações](/reviews/barbours-body-splash-inspiracoes) reúne as fragrâncias de 200 ml listadas nas coleções da marca, e o [guia do body splash masculino](/reviews/barbours-body-splash-masculino) detalha os seis da linha Homme. A lista do guia não é o catálogo completo da loja."
         ]
       },
       {
         "heading": "Frete e entrega",
         "paragraphs": [
-          "A Barbour's publica o frete grátis por região na central de ajuda, e a barra do carrinho conta o valor antes do cupom. Um frasco avulso, de R$ 39,90 ou de R$ 35,91 com o código, fica abaixo do mínimo de todas as regiões."
+          "A Barbour's publica o frete grátis por região na página de política de frete e na central de ajuda, e o cálculo final sai pelo CEP na etapa de entrega do checkout. Um frasco avulso, de R$ 59,90 ou de R$ 53,91 com o código, fica abaixo dos pisos regionais da tabela."
         ],
         "comparisonTable": {
           "caption": "Mínimo para frete grátis na Barbour's.",
@@ -337690,10 +337744,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A reputação das duas no Reclame Aqui",
         "paragraphs": [
-          "Na aba de seis meses, de maio a outubro, as duas têm reputação RA1000. A nota mede como a empresa atende quem reclama na plataforma, não o cheiro nem a qualidade do produto. Solução e “voltariam a fazer negócio” valem só para as reclamações avaliadas."
+          "Na aba de seis meses, as duas marcas mantêm reputação RA1000. A nota mede como a empresa atende quem reclama na plataforma, não o cheiro nem a qualidade do produto. Solução e “voltariam a fazer negócio” valem só para as reclamações avaliadas."
         ],
         "comparisonTable": {
-          "caption": "Aba de seis meses (maio a outubro) no Reclame Aqui. Perfil da Barbour's consultado em 21 de novembro de 2026 e o da Wepink em 23 de novembro de 2026.",
+          "caption": "Aba de seis meses no Reclame Aqui. Perfil da Barbour's consultado em 2 de dezembro de 2026 (junho a novembro) e o da Wepink em 23 de novembro de 2026 (maio a outubro).",
           "headers": [
             "Indicador",
             "Barbour's",
@@ -337707,72 +337761,72 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota",
-              "9,1 de 10",
+              "9,0 de 10",
               "8,5 de 10"
             ],
             [
               "Reclamações recebidas",
-              "1.176",
+              "1.256",
               "84.570"
             ],
             [
               "Respondidas",
-              "100%",
+              "98,6%",
               "97,3%"
             ],
             [
               "Aguardando resposta",
-              "0",
+              "17",
               "2.275"
             ],
             [
               "Avaliadas",
-              "825",
+              "787",
               "24.869"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "97,9%",
+              "97,6%",
               "90,8%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "80,8%",
+              "79,6%",
               "82,6%"
             ],
             [
               "Nota média do consumidor",
-              "8,55",
+              "8,52",
               "7,12"
             ],
             [
               "Tempo médio de resposta",
-              "3 dias e 19 horas",
+              "3 dias e 22 horas",
               "10 dias e 7 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Na aba de seis meses, a Barbour's aparece com nota maior, índice de solução maior entre as avaliadas e resposta mais rápida. A fatia dos que voltariam a comprar é parecida, um pouco maior na Wepink. Na aba de 12 meses, a nota da Wepink é 8,6.",
+          "Na aba de seis meses, a Barbour's aparece com nota maior, índice de solução maior entre as avaliadas e resposta mais rápida. A fatia dos que voltariam a comprar é próxima, um pouco maior na Wepink. Na aba de 12 meses, as duas marcavam 8,6 nas respectivas consultas.",
           "Os números de reclamações são absolutos: sem o total de pedidos de cada loja, não dá para transformá-los em taxa nem dizer qual tem proporção menor. Os dados do semestre mudam a cada virada de mês. Os detalhes da Barbour's estão no [artigo sobre a reputação da loja](/reviews/barbours-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Onde cada uma ganha",
         "paragraphs": [
-          "A Wepink ganha para quem compra pelo preço por ml e quer escolher entre muitas fragrâncias, a R$ 31,90 ou R$ 33,90, contra R$ 35,91 na Barbour's já com o código.",
+          "A Wepink ganha para quem compra pelo preço por ml e quer escolher entre muitas fragrâncias, a R$ 31,90 ou R$ 34,90 o frasco avulso, contra R$ 53,91 na Barbour's já com o código.",
           "A Barbour's ganha para quem quer a referência olfativa e as notas na ficha, usa o [cupom Barbour's](/cupons/barbours) CECILIALINHARES e dá peso à nota maior no Reclame Aqui. Ela avisa que a referência não promete cheiro idêntico ao do perfume citado.",
-          "No kit de três da Barbour's, a conta de 10% (nossa, não testada nesse preço) daria R$ 14,99 por 100 ml, abaixo dos R$ 15,95 da Wepink no frasco avulso. Os kits da Wepink não foram comparados.",
-          "Quem precisa de frete grátis deve conferir o mínimo da região: só o mínimo regional da Barbour's foi confirmado, e nele um frasco avulso fica abaixo."
+          "Nos kits da Barbour's, o valor por 100 ml cai para R$ 20,99 no trio testado com o código e para R$ 18,74 na simulação com o kit de seis, aproximando a diferença para quem vai levar mais de um frasco.",
+          "Quem precisa de frete grátis deve conferir o valor para o seu CEP no checkout antes de fechar a compra."
         ],
-        "emphasis": "Para quem compra frasco avulso pelo preço por ml, a Wepink sai na frente: R$ 31,90 o frasco de 200 ml contra R$ 35,91 na Barbour's já com o código; para quem quer a referência e as notas na ficha, a Barbour's."
+        "emphasis": "Para quem compra frasco avulso pelo preço por ml, a Wepink sai na frente: R$ 31,90 o frasco de 200 ml contra R$ 53,91 na Barbour's já com o código; para quem quer a referência e as notas na ficha, a Barbour's."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Barbour's Beauty? O CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. A conta está no capítulo de preço. Para a Wepink não temos cupom.",
           "Barbour's ou Wepink: qual é melhor? Depende do critério. Pelo preço por ml, a Wepink; pela referência olfativa e pelas notas na ficha, a Barbour's. O resumo está em Onde cada uma ganha.",
-          "Qual body splash é mais barato por ml? Pelos preços da tabela, a Wepink: R$ 15,95 por 100 ml no frasco de R$ 31,90, contra R$ 17,96 na Barbour's já com o código.",
+          "Qual body splash é mais barato por ml? Pelos preços da tabela, a Wepink: R$ 15,95 por 100 ml no frasco de R$ 31,90, contra R$ 26,96 no avulso da Barbour's já com o código.",
           "A Wepink tem body splash masculino? Tem. Na busca pública da loja, há body splashes masculinos e unissex pelo campo de gênero da ficha.",
           "Qual dos dois informa o perfume de referência? A Barbour's, no campo “Cheiro inspirado por” da página de cada body splash. Nas cinco fichas da Wepink que conferimos, não há perfume de referência."
         ]
@@ -338354,7 +338408,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
     "title": "BAW ou Carnan? Se vestir com estilo não precisa custar uma fortuna",
-    "seoTitle": "BAW ou Carnan? Preço de tabela e o que cada uma vende",
+    "seoTitle": "BAW ou Carnan: qual escolher?",
     "type": "Comparativo",
     "description": "BAW e Carnan lado a lado pelo preço de tabela: camiseta, moletom, calça, bermuda e boné, os tamanhos que cada uma publica, o que cada marca vende e a troca de cada loja.",
     "metaDescription": "Com o BAWEMCASACOMCECILIA, 10% OFF na BAW. BAW ou Carnan: camiseta, moletom, calça e bermuda pelo preço de tabela, tamanhos e o que cada uma vende.",
@@ -338851,8 +338905,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
-    "title": "Pink Cheeks ou Ollie: qual protetor solar em bastão sai melhor pelo FPS, FPUVA e preço por grama",
-    "seoTitle": "Pink Cheeks ou Ollie: protetor em bastão, FPS e preço",
+    "title": "Pink Cheeks ou Ollie: qual protetor solar em bastão escolher?",
+    "seoTitle": "Pink Cheeks ou Ollie: qual protetor em bastão escolher?",
     "type": "Comparativo",
     "description": "Compare o Pink Stick e os bastões da Ollie por FPS, FPUVA, gramatura e preço por grama, com o que cada ficha informa e a conta feita com o código da Pink Cheeks.",
     "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Compare o Pink Stick e a Ollie por FPS, FPUVA, gramatura e preço por grama.",
@@ -339115,8 +339169,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
-    "title": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, o que a loja diz de cada cor",
-    "seoTitle": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold",
+    "title": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, como escolher a cor",
+    "seoTitle": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold?",
     "type": "Guia de Produto",
     "description": "Pure Gold e Rose Gold do Glow Booster da Pink Cheeks lado a lado: o que a loja diz de cada cor, os seis filtros da lista de ingredientes, o preço e o código.",
     "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Veja o Glow Booster Pure Gold e Rose Gold: o que a loja diz de cada cor, os filtros e o FPS 70.",
@@ -339339,8 +339393,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
-    "title": "Antiatrito Pink Cheeks: bastão, spray ou creme, qual usar na corrida e no treino",
-    "seoTitle": "Antiatrito Pink Cheeks: bastão, spray ou creme",
+    "title": "Antiatrito Pink Cheeks: bastão, spray ou creme, qual usar na corrida e no treino?",
+    "seoTitle": "Antiatrito Pink Cheeks: bastão, spray ou creme?",
     "type": "Guia de Escolha",
     "description": "Bastão, spray de 35 e 75 ml, Chamois Cream e bastão Speedo da Pink Cheeks, com tamanho, área indicada, onde está a instrução de uso e preço com o código PNK-EMCASACOMCECILIA.",
     "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF no antiatrito da Pink Cheeks. Compare bastão, spray e creme pela área do atrito, pelo tamanho e pelo preço.",
@@ -339740,8 +339794,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1406,
     "slug": "prohall-ou-cadiveu",
     "locale": "pt",
-    "title": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, o que cada loja declara e o preço do dia",
-    "seoTitle": "Prohall ou Cadiveu: BTX ou selagem, o que cada loja diz",
+    "title": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, qual a diferença e qual levar?",
+    "seoTitle": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -340003,8 +340057,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1407,
     "slug": "prohall-ou-forever-liss",
     "locale": "pt",
-    "title": "Prohall ou Forever Liss: BTX ou máscara de volume, pelo tamanho e pelo preço por grama",
-    "seoTitle": "Prohall ou Forever Liss: o que declaram e preço por grama",
+    "title": "Prohall ou Forever Liss: BTX ou máscara Volume Zero, qual escolher?",
+    "seoTitle": "Prohall ou Forever Liss: BTX ou máscara Volume Zero?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -340283,7 +340337,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "secar-sem-frizz-prohall",
     "locale": "pt",
     "title": "Secar sem Frizz Prohall: os itens da linha, a ordem de uso e qual comprar",
-    "seoTitle": "Secar sem Frizz Prohall: linha, ordem de uso e o que comprar",
+    "seoTitle": "Secar sem Frizz Prohall: ordem de uso e qual comprar",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -340532,7 +340586,7 @@ const reviewsChunk2: unknown[] = [
     "translationKey": "starlink-onde-comprar",
     "locale": "pt",
     "title": "Comprar Starlink no site oficial ou no Mercado Livre, Amazon, Magalu e varejo?",
-    "seoTitle": "Starlink no site oficial ou Mercado Livre, Amazon e varejo",
+    "seoTitle": "Starlink: site oficial ou Mercado Livre, Amazon e varejo?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -343661,7 +343715,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-ou-padrao-qual-escolher",
     "translationKey": "starlink-mini-ou-padrao",
     "locale": "pt",
-    "title": "Starlink Mini (Mini X) ou Padrão (Standard V4)? Diferenças, roteador, consumo e qual escolher",
+    "title": "Starlink Mini ou Padrão: qual escolher?",
     "seoTitle": "Starlink Mini ou Padrão (Standard): qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -343680,11 +343734,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Compare Starlink Mini (Mini X) e Padrão (Standard V4): roteador embutido ou externo, Wi-Fi, consumo em nobreak, onde cada kit aparece no pedido e bônus de R$ 200.",
+    "description": "Compare Starlink Mini (Mini X) e Padrão (Standard 4 X): roteador embutido ou externo, Wi-Fi, consumo em nobreak, onde cada kit aparece no pedido e bônus de R$ 200.",
     "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -343695,7 +343749,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
+          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard 4 X, que a Starlink também chama de V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
         ],
         "links": [
           {
@@ -343756,17 +343810,17 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Diferenças técnicas oficiais: Mini vs Standard V4 + Router 3",
+        "heading": "Diferenças técnicas oficiais: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "A loja informa: a diferença central entre os dois kits está em integrar o roteador na própria antena ou deixá-lo separado dentro de casa, além do consumo elétrico e do tamanho do prato.",
-          "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como a Starlink não publica ficha separada para Mini X, registramos apenas o que a tela e a etiqueta mostram."
+          "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard 4 X), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). A central de ajuda da Starlink define o [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como uma Starlink Mini com um Router Mini, e a [ficha de especificações do Mini X](https://starlink.com/public-files/specification_sheet_mini_x_pt-BR.pdf) descreve a antena como Mini, com os mesmos 1,10 kg e consumo de 25 a 40 W. Na tela de pedido que consultamos no Brasil, o Mini Roteador aparecia como item opcional; confira na sua o que vem na caixa."
         ],
         "comparisonTable": {
-          "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard V4 com Router 3.",
+          "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard 4 X com Router 3.",
           "headers": [
             "Especificação",
             "Starlink Mini (Mini X)",
-            "Starlink Padrão (Standard V4 + Router 3)"
+            "Starlink Padrão (Standard 4 X + Router 3)"
           ],
           "rows": [
             [
@@ -343944,7 +343998,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredito: Starlink Mini ou Padrão?",
         "paragraphs": [
           "Para backup de internet em nobreak, sítio com energia solar, instalação rápida ou para contratar o plano de 100 Mbps sem fidelidade no Brasil, a Starlink Mini (Mini X) é a escolha mais equilibrada. Ela pesa 1,10 kg, gasta de 25 a 40 W e resolve bem casas menores que 112 m² ou quem já pretende ligar um roteador próprio.",
-          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard V4 com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
+          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
         ],
         "emphasis": "Para economizar energia no nobreak ou evitar contrato de 12 meses no Brasil pelo 100 Mbps, a Mini resolve com folga; já para cobrir casa grande com Wi-Fi 6 forte sem comprar roteador extra, a Padrão com Router 3 entrega uma rede mais completa."
       },
@@ -343956,7 +344010,7 @@ const reviewsChunk2: unknown[] = [
           "Qual gasta menos energia no nobreak durante quedas de luz? A Starlink Mini consome em média de 25 a 40 W (e aceita USB-C PD de pelo menos 100 W com cabo oficial), enquanto a Starlink Padrão consome de 75 a 100 W. Na prática, a Mini consome menos e tende a durar mais na mesma bateria.",
           "Posso ligar cabo Ethernet e roteador próprio nas duas? Sim. A Mini tem 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte; usar RJ45 comum remove a proteção IP67), e o Router 3 da Padrão traz duas portas LAN. Ambas aceitam Modo Bypass para usar roteador próprio via cabo (na Mini, sair do Bypass exige redefinição de fábrica) e suportam o mesh oficial Starlink (compatível com Router Mini, Router 3 e Router 2ª geração, até 3 nós; incompatível com mesh de terceiros).",
           "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos.",
-          "Qual a diferença entre Starlink Mini e Starlink Mini X? Na página oficial de especificações da marca o equipamento aparece como Starlink Mini, enquanto a tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Como a empresa não publica uma ficha separando Mini e Mini X, descrevemos apenas o que a tela de pedido e a caixa mostram, sem concluir que todo lote ou país siga a mesma revisão."
+          "Qual a diferença entre Starlink Mini e Starlink Mini X? Pela central de ajuda da Starlink, Mini X é o nome do kit: uma Starlink Mini com um Router Mini. A antena é a mesma Mini, e a ficha de especificações do Mini X repete os dados dela. A tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Na tela de pedido que consultamos no Brasil, o Mini Roteador aparecia como item opcional, então confira na sua o que vem na caixa."
         ]
       }
     ],
@@ -344023,10 +344077,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "Compare Starlink Mini (V5 + Router Mini) and Standard (V4 + Router 3): built-in vs external router, Wi-Fi coverage, power draw, US/UK order kits and referral credit.",
-    "metaDescription": "Starlink Mini vs Standard V4: compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
+    "metaDescription": "Starlink Mini vs Standard 4 X (V4): compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
     "publishedAt": "November 24, 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344099,13 +344153,13 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Official technical specs: Mini vs Standard V4 + Router 3",
+        "heading": "Official technical specs: Mini vs Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); because Starlink publishes no separate spec sheet distinguishing Mini from Mini X, we report strictly what the order screen and hardware label show."
+          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ],
         "comparisonTable": {
-          "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard V4 with Router 3.",
+          "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard 4 X (V4) with Router 3.",
           "headers": [
             "Specification",
             "Starlink Mini",
@@ -344275,7 +344329,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "5 checks before choosing your kit",
           "items": [
-            "I checked on starlink.com which kit comes with each speed tier at my address (V5/Mini + Router Mini vs V4/Standard 4) and whether pro installation is free.",
+            "I checked on starlink.com which kit comes with each speed tier at my address (V5/Mini + Router Mini vs V4/Standard 4 X) and whether pro installation is free.",
             "I checked Wi-Fi layout: over 112 m² or thick walls need the Router Mini included in US/UK 100 Mbps orders, Standard's Router 3 (up to 297 m²), or Starlink mesh.",
             "For UPS or portable battery backup, I compared the Mini's 25 to 40 W average draw against Standard's 75 to 100 W.",
             "For wired Dual-WAN or Ethernet runs, I noted that Mini has 1 locking port (cable not included, standard RJ45 loses IP67) while Router 3 has 2 ports indoors.",
@@ -344299,7 +344353,7 @@ const reviewsChunk2: unknown[] = [
           "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
           "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
           "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
-          "What is the difference between Starlink Mini and Starlink Mini X? Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. Because Starlink does not publish a separate spec sheet contrasting Mini and Mini X, we report strictly what the checkout screen and hardware label show without assuming every market or batch is identical."
+          "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ]
       }
     ],
@@ -344369,7 +344423,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini o Estándar (Standard 4): router, cobertura Wi-Fi, consumo de 25-40 W vs 75-100 W, alquiler en España, compra en México y bono oficial.",
     "publishedAt": "24 de noviembre de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344442,17 +344496,17 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Diferencias técnicas oficiales: Mini vs Standard V4 + Router 3",
+        "heading": "Diferencias técnicas oficiales: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La tienda informa: la diferencia de arquitectura está en integrar el router Wi-Fi dentro de la antena compacta o separarlo en el interior de la vivienda, además del consumo eléctrico.",
-          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Standard (V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como Starlink no publica una ficha separada entre Mini y Mini X, consignamos solo lo que muestran la pantalla y la etiqueta."
+          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Estándar (Standard 4 X, que Starlink también llama V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). El centro de ayuda de Starlink define el [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como una Starlink Mini con un Router Mini, y la [ficha de especificaciones del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_es-ES.pdf) describe la antena como Mini, con los mismos 1,10 kg y consumo de 25 a 40 W. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional; confirma en la tuya qué viene en la caja."
         ],
         "comparisonTable": {
-          "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard V4 con Router 3.",
+          "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard 4 X con Router 3.",
           "headers": [
             "Especificación",
             "Starlink Mini (Mini X)",
-            "Starlink Estándar (Standard V4 + Router 3)"
+            "Starlink Estándar (Standard 4 X + Router 3)"
           ],
           "rows": [
             [
@@ -344630,7 +344684,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredicto: ¿Starlink Mini o Estándar?",
         "paragraphs": [
           "Para respaldo eléctrico con SAI o paneles solares, portabilidad, instalaciones sencillas o para evitar en México el compromiso de 12 meses del Standard 4 X, la Starlink Mini (Mini X) es la opción más práctica. Pesa 1,10 kg, consume entre 25 y 40 W y cubre viviendas de hasta 112 m² con facilidad.",
-          "Para casas grandes con varios tabiques, muchos equipos conectados o quien necesita Wi-Fi 6 tribanda hasta 297 m² y dos puertos Ethernet interiores sin añadir equipamiento extra, Starlink Estándar (Standard V4 con Router 3) ofrece mejor cobertura de serie. Recuerda que puedes cancelar el servicio y devolver el equipo sin daños dentro de 30 días conforme a las condiciones de tu pedido."
+          "Para casas grandes con varios tabiques, muchos equipos conectados o quien necesita Wi-Fi 6 tribanda hasta 297 m² y dos puertos Ethernet interiores sin añadir equipamiento extra, Starlink Estándar (Standard 4 X con Router 3) ofrece mejor cobertura de serie. Recuerda que puedes cancelar el servicio y devolver el equipo sin daños dentro de 30 días conforme a las condiciones de tu pedido."
         ],
         "emphasis": "Si priorizas bajo consumo en SAI o evitar un plazo de 12 meses en México, elige la Mini; si buscas cobertura Wi-Fi 6 en casa amplia y dos puertos Ethernet interiores desde la caja, quédate con la Estándar."
       },
@@ -344642,7 +344696,7 @@ const reviewsChunk2: unknown[] = [
           "¿Cuál consume menos electricidad en un SAI o no-break? La Starlink Mini consume una media de 25 a 40 W (y acepta USB-C PD mínimo de 100 W 20 V/5 A con cable oficial), frente a 75 a 100 W del kit Standard, por lo que consume menos y tiende a durar más con la misma batería.",
           "¿Puedo conectar cable Ethernet y activar Modo Bypass en ambas? Sí. La Mini tiene 1 puerto Ethernet LAN con bloqueo (cable Ethernet vendido aparte; un RJ45 común anula el IP67) y el Router 3 del kit Standard trae 2 puertos. Ambas admiten Modo Bypass para conectar un router o sistema propio por cable (salir en la Mini exige restablecimiento de fábrica) y mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros).",
           "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México).",
-          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. Como la marca no publica una ficha que separe Mini y Mini X, describimos únicamente lo que muestran el pedido y la caja, sin extraer conclusiones más allá de eso."
+          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? Según el centro de ayuda de Starlink, Mini X es el nombre del kit: una Starlink Mini con un Router Mini. La antena es la misma Mini, y la ficha de especificaciones del Mini X repite sus datos. En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional, así que confirma en la tuya qué viene en la caja."
         ]
       }
     ],
@@ -344709,10 +344763,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "Comparez Starlink Mini (Mini X) et Standard (V4 + Router 3) : routeur intégré ou séparé, portée Wi-Fi, consommation électrique, location à 0 € et crédit de 45 €.",
-    "metaDescription": "Starlink Mini ou Standard V4 : comparez Wi-Fi 5 vs Wi-Fi 6, 25-40 W vs 75-100 W sur onduleur, location à 0 € selon le forfait et parrainage de 45 €.",
+    "metaDescription": "Starlink Mini ou Standard 4 X : comparez Wi-Fi 5 vs Wi-Fi 6, 25-40 W vs 75-100 W sur onduleur, location à 0 € selon le forfait et parrainage de 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344724,7 +344778,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (V4 + Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage sur starlink.com. Découvrez ci-dessous quel forfait livre chaque antenne."
+          "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (Standard 4 X, que Starlink appelle aussi V4, avec Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage sur starlink.com. Découvrez ci-dessous quel forfait livre chaque antenne."
         ],
         "links": [
           {
@@ -344779,13 +344833,13 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Différences techniques officielles : Mini vs Standard V4 + Router 3",
+        "heading": "Différences techniques officielles : Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La boutique indique : l'écart principal tient à l'emplacement du routeur Wi-Fi (intégré dans l'antenne sur la Mini, séparé à l'intérieur sur la Standard), au gabarit et à la puissance électrique requise.",
-          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue au Brésil (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf) ; Starlink ne publiant pas de fiche distincte entre Mini et Mini X, nous nous tenons strictement à ce qu'affichent l'écran de commande et l'étiquette."
+          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue au Brésil (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Le centre d'aide Starlink définit le [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) comme une Starlink Mini avec un Router Mini, et la [fiche de spécifications du Mini X](https://starlink.com/public-files/specification_sheet_mini_x_fr-FR.pdf) décrit l'antenne comme une Mini, avec les mêmes 1,10 kg et 25 à 40 W de consommation. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ],
         "comparisonTable": {
-          "caption": "Caractéristiques matérielles officielles publiées par Starlink pour Mini, Router Mini et Standard V4 avec Router 3.",
+          "caption": "Caractéristiques matérielles officielles publiées par Starlink pour Mini, Router Mini et Standard 4 X avec Router 3.",
           "headers": [
             "Critère technique",
             "Starlink Mini (Mini X)",
@@ -344967,7 +345021,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Verdict : Starlink Mini ou Standard ?",
         "paragraphs": [
           "Pour une connexion de secours sur onduleur ou installation solaire, une pose légère sur balcon ou si le forfait 100 Mbit/s suffit à votre foyer, le kit Starlink Mini (Mini X) offre la meilleure efficacité énergétique (25 à 40 W pour 1,10 kg) et une location à 0 € sans engagement.",
-          "Pour une grande maison avec murs épais, de nombreux appareils connectés ou un besoin immédiat de Wi-Fi 6 tri-bande jusqu'à 297 m² avec deux ports Ethernet abrités à l'intérieur, le kit Standard (Standard 4 avec Router 3) associé aux forfaits 200 Mbit/s ou Max répond plus sereinement sans équipement supplémentaire. Dans les deux cas, vous pouvez annuler le service et renvoyer le kit en bon état sous 30 jours selon les modalités de la commande."
+          "Pour une grande maison avec murs épais, de nombreux appareils connectés ou un besoin immédiat de Wi-Fi 6 tri-bande jusqu'à 297 m² avec deux ports Ethernet abrités à l'intérieur, le kit Standard (Standard 4 X avec Router 3) associé aux forfaits 200 Mbit/s ou Max répond plus sereinement sans équipement supplémentaire. Dans les deux cas, vous pouvez annuler le service et renvoyer le kit en bon état sous 30 jours selon les modalités de la commande."
         ],
         "emphasis": "Pour économiser la batterie d'un onduleur ou démarrer simplement sur le forfait 100 Mbit/s, la Mini reste idéale ; pour couvrir toute une grande maison en Wi-Fi 6 et câbler deux appareils dès le déballage, le Standard avec Router 3 prend l'avantage."
       },
@@ -344979,7 +345033,7 @@ const reviewsChunk2: unknown[] = [
           "Quel kit consomme le moins sur un onduleur lors d'une coupure ? Starlink Mini consomme en moyenne 25 à 40 W (et accepte l'USB-C PD 100 W 20 V/5 A avec câble officiel), contre 75 à 100 W pour la Standard, si bien qu'elle consomme moins et tend à durer plus longtemps sur la même batterie.",
           "Peut-on brancher un câble Ethernet et activer le mode Bypass sur les deux ? Oui. La Mini intègre 1 port Ethernet LAN verrouillable (câble Ethernet vendu séparément ; un RJ45 standard fait perdre l'IP67) et le Router 3 offre 2 ports. Les deux acceptent le mode Bypass pour relier votre propre routeur ou système par câble (sortir du Bypass sur la Mini exige une réinitialisation d'usine) ainsi que le mesh officiel Starlink (compatible avec Router Mini, Router 3 et routeur 2ᵉ génération jusqu'à 3 nœuds ; incompatible avec le mesh tiers).",
           "Le lien de parrainage de 45 € fonctionne-t-il sur Mini et Standard ? Oui. Toute nouvelle souscription résidentielle passée directement sur starlink.com via le lien officiel reçoit 45 € en crédit sur facture après deux cycles payés, quel que soit le kit associé au forfait.",
-          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal, le Brésil ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande au Brésil sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Faute de fiche officielle distinguant Mini et Mini X, nous décrivons uniquement ce qu'indiquent la commande et le boîtier, sans conclure au-delà."
+          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? D'après le centre d'aide de Starlink, Mini X est le nom du kit : une Starlink Mini avec un Router Mini. L'antenne est la même Mini, et la fiche de spécifications du Mini X reprend ses données. La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal, le Brésil ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande au Brésil sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ]
       }
     ],
@@ -345046,10 +345100,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "Starlink Mini (Mini X) vs. Standard (V4 + Router 3): integrierter oder separater Router, WLAN-Reichweite, Watt-Verbrauch, 0-€-Miete je Tarif und 45-€-Empfehlung.",
-    "metaDescription": "Starlink Mini oder Standard V4: WLAN-Reichweite, 25-40 W vs. 75-100 W Stromverbrauch, Mietmodell nach Tarif in Deutschland und 45 € Gutschrift.",
+    "metaDescription": "Starlink Mini oder Standard 4 X: WLAN-Reichweite, 25-40 W vs. 75-100 W Stromverbrauch, Mietmodell nach Tarif in Deutschland und 45 € Gutschrift.",
     "publishedAt": "24. November 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345116,13 +345170,13 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Offizielle technische Unterschiede: Mini vs. Standard V4 + Router 3",
+        "heading": "Offizielle technische Unterschiede: Mini vs. Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "Laut Herstellerseite liegt der architektonische Unterschied darin, ob der Router direkt in der Außenantenne sitzt oder über ein 15-m-Kabel getrennt im Haus steht.",
-          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (V4) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung in Brasilien (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); da Starlink kein separates Datenblatt für Mini X führt, dokumentieren wir ausschließlich Bestellbildschirm und Geräteetikett."
+          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (Standard 4 X, von Starlink auch V4 genannt) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung in Brasilien (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Die Starlink-Hilfe definiert das [Mini X Kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) als Starlink Mini mit einem Router Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) beschreibt die Antenne als Mini, mit denselben 1,10 kg und 25 bis 40 W Verbrauch. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ],
         "comparisonTable": {
-          "caption": "Offizielle Hardware-Spezifikationen von Starlink für Mini, Router Mini und Standard V4 mit Router 3.",
+          "caption": "Offizielle Hardware-Spezifikationen von Starlink für Mini, Router Mini und Standard 4 X (V4) mit Router 3.",
           "headers": [
             "Technisches Merkmal",
             "Starlink Mini (Mini X)",
@@ -345316,7 +345370,7 @@ const reviewsChunk2: unknown[] = [
           "Welches Kit braucht weniger Strom an einer USV bei Stromausfall? Starlink Mini benötigt im Schnitt 25 bis 40 W (und läuft per offiziellem Kabel auch an 100 W USB-C PD 20 V/5 A), während Standard 75 bis 100 W zieht. Dadurch verbraucht die Mini weniger Strom und hält am gleichen Akku tendenziell länger durch.",
           "Kann man bei beiden ein LAN-Kabel anschließen und den Bypass-Modus nutzen? Ja. Die Mini hat 1 verriegelbaren Ethernet-LAN-Port (Ethernet-Kabel separat erhältlich; ein normales RJ45-Kabel hebt IP67 auf) und der Router 3 hat 2 Ports. Beide unterstützen den Bypass-Modus zur Kabelweitergabe an einen eigenen Router (bei der Mini ist zum Beenden ein Werksreset nötig) sowie offizielles Starlink-Mesh (kompatibel mit Router Mini, Router 3 und Router der 2. Generation bis zu 3 Knoten; kein Drittanbieter-Mesh).",
           "Gilt der 45-€-Empfehlungslink für Mini und Standard? Ja. Sowohl Bestellungen mit Mini X (100 Mbit/s) als auch mit Standard 4 (200 Mbit/s und Max) direkt auf starlink.com über den Empfehlungslink erhalten nach zwei bezahlten Zyklen 45 € Gutschrift auf der Rechnung.",
-          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal, Brasilien oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer brasilianischen Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Da Starlink kein eigenes Dokument veröffentlicht, das Mini und Mini X abgrenzt, geben wir ausschließlich wieder, was Bestellseite und Etikett zeigen."
+          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Laut Starlink-Hilfe ist Mini X der Name des Kits: eine Starlink Mini mit einem Router Mini. Die Antenne ist dieselbe Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) wiederholt ihre Daten. Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal, Brasilien oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer brasilianischen Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ]
       }
     ],
@@ -345383,10 +345437,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "Confronta Starlink Mini (Mini X) e Standard (V4 + Router 3): router integrato o esterno, portata Wi-Fi, consumi in watt, noleggio a 0 € e credito invito da 45 €.",
-    "metaDescription": "Starlink Mini o Standard V4: confronta Wi-Fi 5 e Wi-Fi 6, consumi 25-40 W vs 75-100 W su gruppo di continuità, noleggio 0 € e credito da 45 €.",
+    "metaDescription": "Starlink Mini o Standard 4 X: confronta Wi-Fi 5 e Wi-Fi 6, consumi 25-40 W vs 75-100 W su gruppo di continuità, noleggio 0 € e credito da 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345398,7 +345452,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (V4 + Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito invito ufficiale su starlink.com; vedi sotto quale piano assegna ciascun kit."
+          "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (Standard 4 X, che Starlink chiama anche V4, con Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito invito ufficiale su starlink.com; vedi sotto quale piano assegna ciascun kit."
         ],
         "links": [
           {
@@ -345453,17 +345507,17 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Differenze tecniche ufficiali: Mini vs Standard V4 + Router 3",
+        "heading": "Differenze tecniche ufficiali: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "Il sito ufficiale segnala che il vero divario sta tra integrare il router Wi-Fi dentro l'antenna esterna o portarlo all'interno dell'abitazione, oltre ai consumi elettrici.",
-          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (V4) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto in Brasile (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); poiché Starlink non pubblica una scheda separata tra Mini e Mini X, riportiamo solo ciò che mostrano schermata d'ordine ed etichetta."
+          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (Standard 4 X) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto in Brasile (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Il centro assistenza di Starlink definisce il [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) come una Starlink Mini con un Router Mini, e la [scheda delle specifiche del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_it-IT.pdf) descrive l'antenna come Mini, con gli stessi 1,10 kg e consumi da 25 a 40 W. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale; controlla cosa c'è nella tua scatola."
         ],
         "comparisonTable": {
-          "caption": "Specifiche pubbliche ufficiali pubblicate da Starlink per Mini, Router Mini e Standard V4 con Router 3.",
+          "caption": "Specifiche pubbliche ufficiali pubblicate da Starlink per Mini, Router Mini e Standard 4 X (V4) con Router 3.",
           "headers": [
             "Caratteristica",
             "Starlink Mini (Mini X)",
-            "Starlink Standard (V4 + Router 3)"
+            "Starlink Standard (Standard 4 X + Router 3)"
           ],
           "rows": [
             [
@@ -345641,7 +345695,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Verdetto: Starlink Mini o Standard?",
         "paragraphs": [
           "Se cerchi autonomia su gruppo di continuità (UPS), montaggio leggero da 1,10 kg o l'accesso al piano d'ingresso 100 Mbps con consumi contenuti tra 25 e 40 W, Starlink Mini (Mini X) è l'opzione più pratica e copre bene case fino a 112 m².",
-          "Se invece abiti in una casa ampia con muri in pietra o cemento, colleghi molti dispositivi o vuoi subito Wi-Fi 6 tri-band fino a 297 m² e due porte Ethernet al coperto senza acquistare altri apparati, Starlink Standard (Standard 4 con Router 3) sui piani 200 Mbps o Max offre un impianto domestico più completo. In ogni caso puoi annullare il servizio e restituire il kit senza danni entro 30 giorni secondo i termini dell'ordine."
+          "Se invece abiti in una casa ampia con muri in pietra o cemento, colleghi molti dispositivi o vuoi subito Wi-Fi 6 tri-band fino a 297 m² e due porte Ethernet al coperto senza acquistare altri apparati, Starlink Standard (Standard 4 X con Router 3) sui piani 200 Mbps o Max offre un impianto domestico più completo. In ogni caso puoi annullare il servizio e restituire il kit senza danni entro 30 giorni secondo i termini dell'ordine."
         ],
         "emphasis": "Per l'autonomia su UPS e il minor consumo possibile vince senza dubbi la Mini; per coprire una casa grande in Wi-Fi 6 con due porte cablate già pronte dentro casa conviene puntare sul kit Standard con Router 3."
       },
@@ -345653,7 +345707,7 @@ const reviewsChunk2: unknown[] = [
           "Quale kit consuma meno su un gruppo di continuità in caso di blackout? Starlink Mini assorbe in media 25–40 W (e supporta USB-C PD da almeno 100 W 20 V/5 A con cavo ufficiale), contro 75–100 W dello Standard, consumando quindi meno e tendendo a durare di più a parità di batteria.",
           "Posso collegare il cavo Ethernet e attivare la modalità Bypass su entrambi? Sì. La Mini ha 1 porta Ethernet LAN con blocco (cavo Ethernet venduto a parte; un normale RJ45 rimuove la tenuta IP67) e il Router 3 dello Standard ne ha 2. Entrambe supportano il Bypass per collegare via cavo un router o sistema proprio (sulla Mini per uscire dal Bypass serve il reset di fabbrica) e il mesh ufficiale Starlink (compatibile con Router Mini, Router 3 e router di 2ª generazione fino a 3 nodi; incompatibile con mesh di terzi).",
           "Il credito invito da 45 € vale sia sulla Mini sia sullo Standard? Sì. Qualsiasi nuovo abbonamento residenziale ordinato direttamente su starlink.com dal link ufficiale riceve i 45 € in fattura dopo due cicli mensili pagati, indipendentemente dal kit del piano.",
-          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo, Brasile e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine in Brasile con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Poiché l'azienda non pubblica una scheda che distingua Mini e Mini X, descriviamo solo ciò che mostrano ordine e confezione, senza trarre conclusioni ulteriori."
+          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Secondo il centro assistenza di Starlink, Mini X è il nome del kit: una Starlink Mini con un Router Mini. L'antenna è la stessa Mini, e la scheda delle specifiche del Mini X ne ripete i dati. Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo, Brasile e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine in Brasile con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale, quindi controlla cosa c'è nella tua scatola."
         ]
       }
     ],
@@ -345723,7 +345777,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink MiniとStandard（V4）の違いを公式仕様で比較。消費電力25〜40Wと75〜100W、Wi-Fi 5とWi-Fi 6、LANポート数、日本のホームプランでの提供形態と7,000円特典の条件を確認。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345735,7 +345789,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "省電力（平均25〜40 W）でポータブル電源やUPSとの併用がしやすく、限られた設置スペースにも収まるのは[Starlink](/ja/coupons/starlink) Miniです。一方、広い住宅での単体Wi-Fiカバー（最大297 m²）やTri-BandのWi-Fi 6、有線LANの扱いやすさを重視するならStandard（V4＋Router 3）が有利になります。東京駅の住所で確認した日本の公式注文画面では「ホーム」プランにMiniレンタル＋小型ルーター（Router Mini）が初期費用JP¥0で付くため、国内の住宅契約ではMini＋Router Miniが基本構成になりますが、量販店での購入や海外利用・広い家での配線検討では両者の公式仕様差を把握しておくことが重要です。"
+          "省電力（平均25〜40 W）でポータブル電源やUPSとの併用がしやすく、限られた設置スペースにも収まるのは[Starlink](/ja/coupons/starlink) Miniです。一方、広い住宅での単体Wi-Fiカバー（最大297 m²）やTri-BandのWi-Fi 6、有線LANの扱いやすさを重視するならStandard（Standard 4 X。Starlinkは「V4」とも呼びます。Router 3付属）が有利になります。東京駅の住所で確認した日本の公式注文画面では「ホーム」プランにMiniレンタル＋小型ルーター（Router Mini）が初期費用JP¥0で付くため、国内の住宅契約ではMini＋Router Miniが基本構成になりますが、量販店での購入や海外利用・広い家での配線検討では両者の公式仕様差を把握しておくことが重要です。"
         ],
         "links": [
           {
@@ -345795,12 +345849,12 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "公式仕様で比べるStarlink MiniとStandard V4の違い",
+        "heading": "公式仕様で比べるStarlink MiniとStandard 4 Xの違い",
         "paragraphs": [
-          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard V4（第3世代・Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした（公式にMiniとMini Xを分ける仕様表はないため、画面表示と実機ラベルの事実のみを記載しています）。"
+          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認したブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ],
         "comparisonTable": {
-          "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard V4（Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
+          "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard 4 X（V4、Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
           "headers": [
             "仕様項目",
             "Starlink Mini",
@@ -345857,8 +345911,8 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
-          "alt": "Starlink Standard V4アンテナと独立型ルーターRouter 3の公式画像",
-          "caption": "Starlink Standard V4アンテナと専用ルーターRouter 3。アンテナとルーターが分離しているため室内への配線がしやすい構成です。",
+          "alt": "Starlink Standard 4 X（V4）アンテナと独立型ルーターRouter 3の公式画像",
+          "caption": "Starlink Standard 4 X（V4）アンテナと専用ルーターRouter 3。アンテナとルーターが分離しているため室内への配線がしやすい構成です。",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -345873,7 +345927,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
           "alt": "Starlink Standardキット一式：アンテナ本体、Router 3、キックスタンド、電源ユニットとケーブル類",
-          "caption": "Starlink Standard V4キットの同梱物一式（アンテナ、Router 3、電源、15 mケーブルなど）。写真：Starlink",
+          "caption": "Starlink Standard 4 X（V4）キットの同梱物一式（アンテナ、Router 3、電源、15 mケーブルなど）。写真：Starlink",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -345979,7 +346033,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "結論：MiniとStandardのどちらを選ぶべきか",
         "paragraphs": [
           "日本の住宅利用でオンラインから申し込む場合、まずは公式画面が提示するMiniレンタル＋Router Mini（JP¥0）が最も合理的です。25〜40 Wの低消費電力で停電時のバックアップやベランダ・簡易設置に向いており、屋内のWi-Fi到達範囲も付属のRouter Mini（Wi-Fi 6・最大204 m²）でしっかり補えます。30日以内に電波や通信品質が自宅環境に合わなければ、サービスを解約して破損なく返却すればキットと初月料金の返金を受けられます。",
-          "逆に、アンテナサイズが大きくても屋内にRouter 3（Wi-Fi 6 Tri-Band・最大297 m²・有線LAN 2口）を置いて家全体の無線と有線を1台でさばきたい場合や、移動利用の予定がなく常設メインでStandardを選びたい地域の条件に当てはまる場合は、Standard V4の強みが活きます。導入前の総合判断には[Starlinkは本当に買う価値があるか](/ja/reviews/starlink-worth-it-ja)もあわせて参考にしてください。"
+          "逆に、アンテナサイズが大きくても屋内にRouter 3（Wi-Fi 6 Tri-Band・最大297 m²・有線LAN 2口）を置いて家全体の無線と有線を1台でさばきたい場合や、移動利用の予定がなく常設メインでStandardを選びたい地域の条件に当てはまる場合は、Standard 4 X（V4）の強みが活きます。導入前の総合判断には[Starlinkは本当に買う価値があるか](/ja/reviews/starlink-worth-it-ja)もあわせて参考にしてください。"
         ],
         "emphasis": "停電バックアップや省スペース重視ならMini（25〜40 W）、単体での広いWi-Fiカバーと有線配線のしやすさ重視ならStandard（V4＋Router 3）。日本国内のオンライン注文ではMiniレンタル＋Router MiniがJP¥0で届くため、まず公式の紹介リンクから自宅住所の条件と30日間の返却条件を確かめてから判断するのが確実です。"
       },
@@ -345991,14 +346045,14 @@ const reviewsChunk2: unknown[] = [
           "7,000円の紹介クレジットはMiniとStandardのどちらでも受け取れますか？ はい。starlink.comの専用紹介リンクから新規で住宅または旅行プランを申し込めば、使用するキットの種類に関わらず対象になります。2請求サイクルの継続・支払い後に請求クレジットとして反映されます。",
           "停電時にポータブル電源やUPSで動かすならどちらが有利ですか？ 消費電力が平均25〜40 WのStarlink Miniが圧倒的に有利です。Standard（75〜100 W）に比べて消費電力が大幅に少ないため、同じバッテリーでも長く稼働させやすいうえ、MiniはDC電源入力や100 W以上のUSB PD出力にも対応するため長時間運用に向いています。",
           "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。",
-          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。公式にMiniとMini Xを区別する説明ページはないため、注文画面と実機ラベルの表示事実のみをお伝えしています。"
+          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。ブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ]
       }
     ],
     "decision": {
       "takeIf": [
         "停電時のUPS・ポータブル電源稼働や省スペース設置を優先し、消費電力の低いMini構成で自宅回線を試したい場合。",
-        "広い屋内でのWi-Fi 6カバレッジやRouter 3の有線LANポートを重視し、Standard V4が注文できる環境や販売ルートで常設したい場合。"
+        "広い屋内でのWi-Fi 6カバレッジやRouter 3の有線LANポートを重視し、Standard 4 X（V4）が注文できる環境や販売ルートで常設したい場合。"
       ],
       "skipIf": [
         "契約中の光回線が高速かつ安定しており、悪天候や障害時の予備回線も必要としていない場合。",
@@ -346061,7 +346115,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 Mini(₩160,000) vs 스탠다드 4 X(₩275,000) 비교. 소비전력 25~40W와 75~100W, Wi-Fi 5·6, LAN 포트, 바이패스 모드 및 30일 반납 조건을 정리했습니다.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346133,16 +346187,16 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "공식 사양 비교: Mini vs 스탠다드 V4(Router 3 포함)",
+        "heading": "공식 사양 비교: Mini vs 스탠다드 4 X(Router 3 포함)",
         "paragraphs": [
-          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다(스타링크가 Mini와 Mini X를 구분하는 별도 사양표를 공개하지 않으므로 주문 화면과 실물 라벨에서 확인된 사실만 기록합니다)."
+          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
         ],
         "comparisonTable": {
-          "caption": "스타링크 공식 사양표 기준 Mini와 Standard V4(Gen 3 + Router 3) 비교.",
+          "caption": "스타링크 공식 사양표 기준 Mini와 Standard 4 X(Gen 3 + Router 3) 비교.",
           "headers": [
             "비교 항목",
             "Starlink Mini",
-            "Starlink Standard V4 + Router 3"
+            "Starlink Standard 4 X + Router 3"
           ],
           "rows": [
             [
@@ -346195,8 +346249,8 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
-          "alt": "스타링크 스탠다드 V4 안테나와 독립형 Router 3 공유기 공식 사진",
-          "caption": "안테나와 별도 라우터(Router 3)로 나뉜 스탠다드 V4 구성. 실내에 라우터를 둘 수 있어 집 안 무선 커버리지 확보에 유리합니다.",
+          "alt": "스타링크 스탠다드 4 X 안테나와 독립형 Router 3 공유기 공식 사진",
+          "caption": "안테나와 별도 라우터(Router 3)로 나뉜 스탠다드 4 X 구성. 실내에 라우터를 둘 수 있어 집 안 무선 커버리지 확보에 유리합니다.",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -346205,13 +346259,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "실내 와이파이, 정전 백업 전력, 유선 LAN·바이패스 차이",
         "paragraphs": [
           "[스타링크 Mini X 및 Router Mini 자택 실사용 첫인상 테스트](/ko/reviews/starlink-mini-x-home-test-ko)에서 확인했듯, Wi-Fi 5 공유기가 실외 안테나에 내장된 Mini 단독으로는 두꺼운 벽 너머 실내 깊은 곳까지 신호가 약해지지만, 베란다와 거실 사이 중간 지점에 Router Mini를 배치하자 거실 메인 공간의 와이파이 신호가 해결되었습니다(단, 첫 테스트에서는 방별 전수 측정을 하지 않았으며 넓은 다실 주택 전체를 덮으려면 메시 노드가 더 필요할 수 있습니다). 반대로 창문 밖 베란다·단층 소형 공간·캠핑처럼 안테나와 기기 사이 거리가 짧거나, 별도의 실내 공유기 또는 스타링크 Router Mini(83.6 × 138 × 27 mm, 112 g, 실내 전용, Wi-Fi 6 최대 204 m²·235대, 1 Gbps RJ-45 2포트)를 메시로 연결할 계획이라면 문제없이 쓸 수 있습니다.",
-          "정전 시 UPS나 휴대용 파워뱅크에 물려 광랜 백업으로 쓰는 용도에서는 Mini가 압도적으로 유리합니다. 평균 소비전력이 25~40 W로 스탠다드 V4(75~100 W)의 절반 수준이라 같은 배터리 용량으로 훨씬 오래 버팁니다. 또한 Mini는 정식 케이블을 쓰면 12~48 V DC 입력이나 최소 100 W(20 V/5 A) USB PD 출력 파워뱅크로 직접 구동할 수 있어 전원 유연성이 뛰어납니다.",
-          "유선 연결과 듀얼 WAN 공유기 연동을 염두에 둔다면 포트 구성을 꼭 확인해야 합니다. Mini는 본체 하단에 잠금식 Ethernet LAN 포트가 1개 있지만 전용 Ethernet 케이블은 별매이므로, 비정품 일반 RJ45 케이블을 꽂으면 IP67 Type 4 방수 밀폐가 깨집니다. 스탠다드 V4는 실내에 두는 Router 3에 2개의 LAN 포트가 바로 있어 NAS나 기존 공유기 연결이 수월합니다. 두 모델 모두 스타링크 앱에서 바이패스 모드를 지원해 유선으로 개인 라우터나 메시에 연결할 수 있으며(Mini에서 바이패스 모드를 해제하려면 공장 초기화가 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시 시스템과는 호환되지 않습니다. 요금제별 속도 차이는 [스타링크 100Mbps·맥스 요금제 비교](/ko/reviews/starlink-plans-100-200-max-ko)를 참고하세요."
+          "정전 시 UPS나 휴대용 파워뱅크에 물려 광랜 백업으로 쓰는 용도에서는 Mini가 압도적으로 유리합니다. 평균 소비전력이 25~40 W로 스탠다드 4 X(75~100 W)의 절반 수준이라 같은 배터리 용량으로 훨씬 오래 버팁니다. 또한 Mini는 정식 케이블을 쓰면 12~48 V DC 입력이나 최소 100 W(20 V/5 A) USB PD 출력 파워뱅크로 직접 구동할 수 있어 전원 유연성이 뛰어납니다.",
+          "유선 연결과 듀얼 WAN 공유기 연동을 염두에 둔다면 포트 구성을 꼭 확인해야 합니다. Mini는 본체 하단에 잠금식 Ethernet LAN 포트가 1개 있지만 전용 Ethernet 케이블은 별매이므로, 비정품 일반 RJ45 케이블을 꽂으면 IP67 Type 4 방수 밀폐가 깨집니다. 스탠다드 4 X는 실내에 두는 Router 3에 2개의 LAN 포트가 바로 있어 NAS나 기존 공유기 연결이 수월합니다. 두 모델 모두 스타링크 앱에서 바이패스 모드를 지원해 유선으로 개인 라우터나 메시에 연결할 수 있으며(Mini에서 바이패스 모드를 해제하려면 공장 초기화가 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시 시스템과는 호환되지 않습니다. 요금제별 속도 차이는 [스타링크 100Mbps·맥스 요금제 비교](/ko/reviews/starlink-plans-100-200-max-ko)를 참고하세요."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
-          "alt": "스타링크 스탠다드 V4 키트 구성품: 안테나, Router 3, 거치대, 전원부, 15 m 케이블",
-          "caption": "스탠다드 V4 키트 기본 구성품. 15 m 스타링크 케이블과 전원 케이블, Router 3가 함께 제공됩니다. 사진: Starlink",
+          "alt": "스타링크 스탠다드 4 X 키트 구성품: 안테나, Router 3, 거치대, 전원부, 15 m 케이블",
+          "caption": "스탠다드 4 X 키트 기본 구성품. 15 m 스타링크 케이블과 전원 케이블, Router 3가 함께 제공됩니다. 사진: Starlink",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -346328,9 +346382,9 @@ const reviewsChunk2: unknown[] = [
           "Mini를 사면 맥스(Max) 요금제를 쓸 수 없나요? 아니요. 서울 주문 화면 기준으로 100Mbps와 맥스 요금제 모두에서 Mini와 스탠다드 4 X 중 원하는 하드웨어를 직접 고를 수 있습니다. 다만 안테나 크기와 내장 Wi-Fi 범위에는 차이가 있습니다.",
           "Mini만 사면 집 안 전체에서 와이파이가 잘 터질까요? Mini는 안테나 내부에 Wi-Fi 5(최대 112 m²)가 들어 있어 안테나를 야외에 두면 두꺼운 벽 너머 방에서는 신호가 약해질 수 있습니다. 집이 넓다면 스탠다드 4 X를 고르거나 실내에 별도 공유기(바이패스 모드) 또는 스타링크 메시 노드를 두는 편이 안전합니다.",
           "추천 크레딧은 두 키트 중 무엇을 사도 받을 수 있나요? 네. starlink.com의 추천 링크로 처음 주문하고 두 번의 청구 주기를 유지·납부하면 Mini와 스탠다드 4 X 모두 대상에 포함됩니다. 한국 보상 금액은 65,000원(주문 화면에서 확인)입니다.",
-          "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 V4(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
+          "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 4 X(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
           "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다.",
-          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 제조사가 Mini와 Mini X를 별도로 구분한 공식 문서를 두지 않으므로 주문 화면과 박스·기기 라벨에 나타난 사실만 안내합니다."
+          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
         ]
       }
     ],
@@ -346400,7 +346454,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 還是 Standard（V4＋Router 3）？比較 25–40 W 與 75–100 W 耗電、Wi-Fi 5 與 Wi-Fi 6、網口數與 Router Mini 差異，並整理台港澳現況與海外訂購實例。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346474,14 +346528,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同；由於官方並未單獨發布區分 Mini 與 Mini X 的規格頁，這裡僅如實記錄訂購頁名稱與實物標籤資訊。"
+          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ],
         "comparisonTable": {
-          "caption": "Starlink Mini 與 Starlink Standard V4（含 Router 3）官方規格比較。",
+          "caption": "Starlink Mini 與 Starlink Standard 4 X（V4，含 Router 3）官方規格比較。",
           "headers": [
             "規格項目",
             "Starlink Mini",
-            "Starlink Standard V4＋Router 3"
+            "Starlink Standard 4 X（V4）＋Router 3"
           ],
           "rows": [
             [
@@ -346534,8 +346588,8 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
-          "alt": "Starlink Standard V4 天線與分離式 Router 3 路由器官方圖片",
-          "caption": "Starlink Standard V4 天線與獨立放置的 Router 3，能把無線基地台拉進室內中心點。",
+          "alt": "Starlink Standard 4 X（V4）天線與分離式 Router 3 路由器官方圖片",
+          "caption": "Starlink Standard 4 X（V4）天線與獨立放置的 Router 3，能把無線基地台拉進室內中心點。",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -346545,12 +346599,12 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "正如我們在[Starlink Mini X 搭配 Router Mini 居家實測初體驗](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)中所驗證的：在厚牆住宅中，僅靠陽台戶外天線內建的 Wi-Fi 5（標稱 112 m²）穿牆後訊號會減弱，但將 Router Mini 移至陽台與客廳之間的中繼位置後，主客廳訊號隨即恢復穩定（首次測試未逐間測速，大坪數邊角可能仍需加裝 Mesh 節點）。如果你的用途是在大房子穩定連線，要嘛把外接天線透過纜線拉進室內獨立路由器，要嘛在美國或支援套件上加裝官方 Router Mini（83.6 × 138 × 27 mm、僅 112 g、室內專用，支援 Wi-Fi 6 最高 204 m² 與 235 台裝置，並帶 2 個 1 Gbps RJ-45 埠）組成 Starlink Mesh。",
           "反過來看，如果你主要想把 Starlink 當作光纖不穩時的備援網路、或在停電時靠行動電源站與 UPS 撐過斷電期，Mini 的低功耗就非常關鍵：平均 25–40 W 只有 Standard（75–100 W）的一半左右，加上 Mini 原生接受 12–48 V DC 輸入與 100 W USB PD 供電（搭配官方線材），同一顆電站能撐的時間明顯拉長。",
-          "另外要注意有線連接與雙 WAN（Dual-WAN）故障轉移：Mini 機身帶 1 個帶鎖 Ethernet LAN 埠，原廠網線須另購，一旦在戶外直接插入市面一般 RJ45 水晶頭就會破壞 IP67 Type 4 防水密封；Standard V4 的 Router 3 本身就放在室內且內建 2 個 LAN 埠，需要拉有線接 NAS、監視器主機或切換至 Bypass 模式接自備路由器時更省事。兩者皆支援透過有線使用 Bypass 模式（注意 Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 最多僅能串接 3 個 Starlink 官方節點（相容 Router Mini、Router 3 與第 2 代路由器，不相容第三方品牌無線 Mesh）。不同速率方案的比較請見[Starlink 住宅方案 100 Mbps、200 Mbps 與 Max 比較](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。"
+          "另外要注意有線連接與雙 WAN（Dual-WAN）故障轉移：Mini 機身帶 1 個帶鎖 Ethernet LAN 埠，原廠網線須另購，一旦在戶外直接插入市面一般 RJ45 水晶頭就會破壞 IP67 Type 4 防水密封；Standard 4 X（V4）的 Router 3 本身就放在室內且內建 2 個 LAN 埠，需要拉有線接 NAS、監視器主機或切換至 Bypass 模式接自備路由器時更省事。兩者皆支援透過有線使用 Bypass 模式（注意 Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 最多僅能串接 3 個 Starlink 官方節點（相容 Router Mini、Router 3 與第 2 代路由器，不相容第三方品牌無線 Mesh）。不同速率方案的比較請見[Starlink 住宅方案 100 Mbps、200 Mbps 與 Max 比較](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
-          "alt": "Starlink Standard V4 完整套件內容：天線本體、Router 3、底座、電源供應器與 15 m 連接線",
-          "caption": "Starlink Standard V4 完整配件內容：天線、獨立路由器 Router 3、電源模組與線材。照片：Starlink",
+          "alt": "Starlink Standard 4 X（V4）完整套件內容：天線本體、Router 3、底座、電源供應器與 15 m 連接線",
+          "caption": "Starlink Standard 4 X（V4）完整配件內容：天線、獨立路由器 Router 3、電源模組與線材。照片：Starlink",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -346657,19 +346711,19 @@ const reviewsChunk2: unknown[] = [
         "heading": "總結：你該選 Mini 還是 Standard？",
         "paragraphs": [
           "如果你的核心需求是陽台好安裝、攜帶移動、停電時接 UPS 或行動電源站長時間備援，或是你的居住空間不大，Starlink Mini（25–40 W、1.10 kg）在電費與施工便利性上贏很多。尤其在只能二選一買斷的地區（如韓國），價格差也能省下一筆初期預算。",
-          "如果你的房子格局大、牆壁厚、同時有十幾二十台以上設備加上有線裝置要接，而且當地（例如美國 200 Mbps／Max 或歐洲多數市場）直接給你 Standard 4 與 Router 3，不需要犧牲 Wi-Fi 6 三頻 297 m² 覆蓋與雙 LAN 埠。若還在評估是否申裝，也歡迎參考[Starlink 值得買嗎](/zh-hant/reviews/starlink-worth-it-zh-hant)。"
+          "如果你的房子格局大、牆壁厚、同時有十幾二十台以上設備加上有線裝置要接，而且當地（例如美國 200 Mbps／Max 或歐洲多數市場）直接給你 Standard 4 X 與 Router 3，不需要犧牲 Wi-Fi 6 三頻 297 m² 覆蓋與雙 LAN 埠。若還在評估是否申裝，也歡迎參考[Starlink 值得買嗎](/zh-hant/reviews/starlink-worth-it-zh-hant)。"
         ],
-        "emphasis": "低耗電備援（25–40 W）與簡便安裝選 Mini；大坪數室內 Wi-Fi 6 覆蓋（297 m²）與有線雙 LAN 埠選 Standard V4。無論選哪款，付款前都要在自己地址的 starlink.com 訂購頁確認實際硬體條款與推薦金額。"
+        "emphasis": "低耗電備援（25–40 W）與簡便安裝選 Mini；大坪數室內 Wi-Fi 6 覆蓋（297 m²）與有線雙 LAN 埠選 Standard 4 X（V4）。無論選哪款，付款前都要在自己地址的 starlink.com 訂購頁確認實際硬體條款與推薦金額。"
       },
       {
         "heading": "常見問題",
         "bullets": [
           "台灣、香港或中國大陸可以直接在官網買 Mini 或 Standard 嗎？目前 Starlink 語言選單沒有繁體中文或簡體中文，這三個地區在官網也尚未開放一般住宅直購服務。使用這篇比較指南的讀者大多是海外居留或旅行使用，須以當地語言與地址的訂購頁為準。",
           "Starlink Mini 的網速會比 Standard 慢很多嗎？兩者在住宅方案中都能連線衛星網路，但 Standard 天線面積較大，在惡劣天氣或高負載下通常較有餘裕；實際下載與上傳表現仍取決於所在地區容量、遮蔽情況與所選方案上限。",
-          "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard V4＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
+          "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard 4 X（V4）＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
           "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
           "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什麼差別？在 Starlink 官方規格頁上該小型天線統一稱為 Starlink Mini，而在巴西、葡萄牙、馬來西亞等市場的訂購頁上則顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。由於官方並未發布區分 Mini 與 Mini X 的專門說明，這裡僅陳述結帳頁與機身標籤所顯示的事實，不做額外推論。"
+          "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在巴西、葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ]
       }
     ],
@@ -346739,7 +346793,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 还是 Standard（V4＋Router 3）？对比 25–40 W 与 75–100 W 功耗、Wi-Fi 5 与 Wi-Fi 6、网口数与 Router Mini 差异，并说明中国大陆及港澳台现状与海外实操。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346751,7 +346805,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini（结账页面常称为 Mini X）把 Wi-Fi 5 路由器直接集成在天线内部，尺寸小且平均功耗仅 25–40 W，适合小户型、阳台便携安装、移动携带或接 UPS 不间断电源做断网备份。[Starlink](/zh-hans/coupons/starlink) Standard（V4／第 3 代）配有独立的 Router 3 路由器，支持 Wi-Fi 6 三频、最高 297 m² 覆盖和 2 个有线网口，更适合大户型和多设备住宅。需要先行说明的是，Starlink 目前没有简体中文界面，在中国大陆、台湾和香港也没有开放住宅官网直购；如果你在海外通过推荐链接下单，两款套件都能参与推荐奖励，付款前请务必在订单页面核对实际显示金额。"
+          "Starlink Mini（结账页面常称为 Mini X）把 Wi-Fi 5 路由器直接集成在天线内部，尺寸小且平均功耗仅 25–40 W，适合小户型、阳台便携安装、移动携带或接 UPS 不间断电源做断网备份。[Starlink](/zh-hans/coupons/starlink) Standard（Standard 4 X，Starlink 也称 V4／第 3 代）配有独立的 Router 3 路由器，支持 Wi-Fi 6 三频、最高 297 m² 覆盖和 2 个有线网口，更适合大户型和多设备住宅。需要先行说明的是，Starlink 目前没有简体中文界面，在中国大陆、台湾和香港也没有开放住宅官网直购；如果你在海外通过推荐链接下单，两款套件都能参与推荐奖励，付款前请务必在订单页面核对实际显示金额。"
         ],
         "links": [
           {
@@ -346813,14 +346867,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方规格对比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们在巴西下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（巴西 Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同；由于官方并未单独发布区分 Mini 与 Mini X 的规格页，这里仅如实记录订单页名称与实物标签信息。"
+          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们在巴西下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（巴西 Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同。Starlink 帮助中心把 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定义为一台 Starlink Mini 加一个 Router Mini，官方发布的“规格：Mini X”文件也把天线描述为 Mini，重量同为 1.10 kg，平均功耗同为 25–40 W。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ],
         "comparisonTable": {
-          "caption": "Starlink Mini 与 Starlink Standard V4（配 Router 3）官方硬件参数对比。",
+          "caption": "Starlink Mini 与 Starlink Standard 4 X（V4，配 Router 3）官方硬件参数对比。",
           "headers": [
             "参数项目",
             "Starlink Mini",
-            "Starlink Standard V4＋Router 3"
+            "Starlink Standard 4 X（V4）＋Router 3"
           ],
           "rows": [
             [
@@ -346873,8 +346927,8 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
-          "alt": "Starlink Standard V4 天线和分体式 Router 3 路由器官方图",
-          "caption": "Starlink Standard V4 天线与独立置于室内的 Router 3，更便于把无线路由放在屋子中心。",
+          "alt": "Starlink Standard 4 X（V4）天线和分体式 Router 3 路由器官方图",
+          "caption": "Starlink Standard 4 X（V4）天线与独立置于室内的 Router 3，更便于把无线路由放在屋子中心。",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -346884,12 +346938,12 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "正如我们在[Starlink Mini X 搭配 Router Mini 居家实测初体验](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)中所验证的：在厚墙住宅中，仅靠阳台户外天线内置的 Wi-Fi 5（标称 112 m²）穿墙进入室内深处会明显衰减，但把 Router Mini 改放在阳台与客厅之间的过渡位置后，主客厅信号即恢复满格（首次实测未逐间测速，大户型边角可能仍需增加 Mesh 节点）。如果你家面积较大，要么通过网线把信号拉回室内自有路由器，要么搭配官方的 Router Mini（83.6 × 138 × 27 mm、重 112 g、限室内使用，支持 Wi-Fi 6 最高 204 m² 与 235 台设备，自带 2 个 1 Gbps RJ-45 接口）做无线或有线节点。",
           "如果买 Starlink 主要是为了给不稳定光纤做备援，或考虑停电时接入 UPS・便携储能电源维持上网，Mini 的低功耗优势非常明显：25–40 W 的平均功耗大约只有 Standard（75–100 W）的一半，而且 Mini 能用官方线缆直接接入 12–48 V 直流或 100 W USB PD 电源，功耗更低，在同样容量的电池或 UPS 上往往能维持更长时间。",
-          "需要有线连接 NAS、交换机或开启 Bypass 模式接入双 WAN 路由器的用户，还得留意接口细节：Mini 机身带 1 个锁紧式 Ethernet LAN 口，盒内不标配网线（专用网线需另购），若直接插普通 RJ45 水晶头会破坏机身的 IP67 防水密封；Standard V4 把两个 LAN 口做在室内的 Router 3 上，接网线省心得多。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（注意 Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 最多支持 3 个 Starlink 节点（兼容 Router Mini、Router 3 与第 2 代路由器，不兼容第三方 Mesh）。各档套餐对比见[Starlink 100 Mbps、200 Mbps 与 Max 套餐对比](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。"
+          "需要有线连接 NAS、交换机或开启 Bypass 模式接入双 WAN 路由器的用户，还得留意接口细节：Mini 机身带 1 个锁紧式 Ethernet LAN 口，盒内不标配网线（专用网线需另购），若直接插普通 RJ45 水晶头会破坏机身的 IP67 防水密封；Standard 4 X（V4）把两个 LAN 口做在室内的 Router 3 上，接网线省心得多。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（注意 Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 最多支持 3 个 Starlink 节点（兼容 Router Mini、Router 3 与第 2 代路由器，不兼容第三方 Mesh）。各档套餐对比见[Starlink 100 Mbps、200 Mbps 与 Max 套餐对比](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
-          "alt": "Starlink Standard V4 完整套件：天线本体、Router 3、支架、电源模块和 15 m 线缆",
-          "caption": "Starlink Standard V4 套件全部件（含天线、Router 3、电源和线缆）。Starlink 官方照片。",
+          "alt": "Starlink Standard 4 X（V4）完整套件：天线本体、Router 3、支架、电源模块和 15 m 线缆",
+          "caption": "Starlink Standard 4 X（V4）套件全部件（含天线、Router 3、电源和线缆）。Starlink 官方照片。",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -346996,19 +347050,19 @@ const reviewsChunk2: unknown[] = [
         "heading": "结论：Mini 还是 Standard 更适合你？",
         "paragraphs": [
           "如果你希望安装最简单、需要连接 UPS 或户外储能电源做断电备份、或者只是小空间使用且不想多占地方，Starlink Mini（25–40 W、1.10 kg）凭借低功耗和紧凑设计胜出；在允许自由二选一买断的市场（如韩国），它也能省下可观的前期硬件预算。",
-          "如果房屋面积较大、隔墙多、家里有多台有线与无线设备需要靠独立的 Wi-Fi 6 三频路由器（297 m²、235 台设备与双 LAN 口）撑起来，而且所在地区方案正好提供 Standard 4 与 Router 3，选标准版省去了后期另买路由器和防水网线的折腾。若还在决定是否办理 Starlink，可先看[Starlink 值得买吗](/zh-hans/reviews/starlink-worth-it-zh-hans)。"
+          "如果房屋面积较大、隔墙多、家里有多台有线与无线设备需要靠独立的 Wi-Fi 6 三频路由器（297 m²、235 台设备与双 LAN 口）撑起来，而且所在地区方案正好提供 Standard 4 X（V4）与 Router 3，选标准版省去了后期另买路由器和防水网线的折腾。若还在决定是否办理 Starlink，可先看[Starlink 值得买吗](/zh-hans/reviews/starlink-worth-it-zh-hans)。"
         ],
-        "emphasis": "低功耗备援（25–40 W）与轻量便携安装选 Mini；大户型 Wi-Fi 6 三频覆盖（297 m²）与双有线网口选 Standard V4。无论选择哪款，付款前都要在自己地址的 starlink.com 订单页确认实际条款与推荐金额。"
+        "emphasis": "低功耗备援（25–40 W）与轻量便携安装选 Mini；大户型 Wi-Fi 6 三频覆盖（297 m²）与双有线网口选 Standard 4 X（V4）。无论选择哪款，付款前都要在自己地址的 starlink.com 订单页确认实际条款与推荐金额。"
       },
       {
         "heading": "常见问题",
         "bullets": [
           "中国大陆、台湾或香港能直接在官网订购 Mini 或 Standard 吗？目前 Starlink 语言菜单没有简体中文和繁体中文，上述地区在官网也未开放普通住宅直购服务。本文内容主要供海外华语用户在支持国家和地区下单时对照使用，最终均以当地语言订单页为准。",
           "Starlink Mini 的网速比 Standard 慢很多吗？两款天线都可用于住宅联网，但 Standard 的接收面积更大，在暴雨等恶劣天气或高负载场景下通常更有余量；实际网速仍受当地网络容量、天空遮挡和所选套餐上限影响。",
-          "只靠 Mini 内置的 Wi-Fi 够覆盖整套房子吗？Mini 内置 Wi-Fi 5（标称最大 112 m²），当机身装在室外且房屋墙体较厚时，室内信号容易衰减。大房子建议选用 Standard V4＋Router 3，或把网线拉进室内接独立路由器。",
+          "只靠 Mini 内置的 Wi-Fi 够覆盖整套房子吗？Mini 内置 Wi-Fi 5（标称最大 112 m²），当机身装在室外且房屋墙体较厚时，室内信号容易衰减。大房子建议选用 Standard 4 X（V4）＋Router 3，或把网线拉进室内接独立路由器。",
           "选 Mini 或 Standard 都能拿到推荐奖励吗？可以，只要是在 starlink.com 通过推荐链接发起的符合条件的家用或旅行新订单都能参与，并于付清两个完整账单周期后入账。在马来西亚是 RM180，各地实际金额均以你付款前订单页实际显示为准。",
           "Mini 能直接插家里普通的网线接路由器吗？Mini 有 1 个锁紧式 Ethernet LAN 口，专用网线需另购，且在户外插普通 RJ45 插头会破坏 IP67 防水等级。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 兼容 Router Mini、Router 3 与第 2 代路由器（最多 3 节点，不兼容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什么区别？在 Starlink 官方规格页上该便携天线统一称为 Starlink Mini，而在巴西、葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们在巴西按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。由于官方没有发布区分 Mini 与 Mini X 的专门说明，这里仅陈述结账页与机身标签所显示的事实，不做额外推断。"
+          "Starlink Mini 和 Starlink Mini X 有什么区别？按 Starlink 帮助中心的说法，Mini X 是套件名称：一台 Starlink Mini 加一个 Router Mini。天线就是同一台 Mini，Mini X 规格表重复了它的数据。在巴西、葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们在巴西按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ]
       }
     ],
@@ -347075,10 +347129,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "قارن بين Starlink Mini (80 ر.ع. في عُمان) وStandard 4 X (160 ر.ع. في عُمان و1,500 ر.ق. في قطر) من حيث الطاقة وتغطية Wi-Fi ومنافذ الشبكة ووضع Bypass.",
-    "metaDescription": "الفرق الرسمي بين Starlink Mini وStandard V4: استهلاك 25–40 واط مقابل 75–100 واط، Wi-Fi 5 وWi-Fi 6، وخيار الشراء المباشر في عُمان وقطر قبل الدفع.",
+    "metaDescription": "الفرق الرسمي بين Starlink Mini وStandard 4 X: استهلاك 25–40 واط مقابل 75–100 واط، Wi-Fi 5 وWi-Fi 6، وخيار الشراء المباشر في عُمان وقطر قبل الدفع.",
     "publishedAt": "24 نوفمبر 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -347090,7 +347144,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر [Starlink](/ar/coupons/starlink) Mini إذا كنت تريد حجمًا أصغر واستهلاك طاقة منخفضًا (25–40 واط) للبطاريات وUPS وسعرًا أقل في عُمان. أما للمنازل الواسعة ذات الجدران الخرسانية، فيتفوّق Standard V4 مع Router 3 بتغطية Wi-Fi 6 حتى 297 م² ومنفذي Ethernet. وكلاهما مؤهل لمكافأة الإحالة عبر الرابط الرسمي على starlink.com مع تأكيد المبلغ قبل الدفع."
+          "اختر [Starlink](/ar/coupons/starlink) Mini إذا كنت تريد حجمًا أصغر واستهلاك طاقة منخفضًا (25–40 واط) للبطاريات وUPS وسعرًا أقل في عُمان. أما للمنازل الواسعة ذات الجدران الخرسانية، فيتفوّق Standard 4 X (الذي تسميه Starlink أيضًا V4) مع Router 3 بتغطية Wi-Fi 6 حتى 297 م² ومنفذي Ethernet. وكلاهما مؤهل لمكافأة الإحالة عبر الرابط الرسمي على starlink.com مع تأكيد المبلغ قبل الدفع."
         ],
         "links": [
           {
@@ -347144,16 +347198,16 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "المقارنة التقنية الرسمية: Starlink Mini مقابل Standard V4",
+        "heading": "المقارنة التقنية الرسمية: Starlink Mini مقابل Standard 4 X",
         "paragraphs": [
-          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا في البرازيل (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)؛ وبما أن Starlink لا تنشر صفحة مواصفات تفصل بين Mini وMini X، نكتفي بتوثيق ما ظهر في شاشة الطلب وملصق الجهاز دون استنتاج إضافي."
+          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا في البرازيل (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). ويعرّف مركز مساعدة Starlink [طقم Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) بأنه Starlink Mini مع Router Mini، وتصف [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) الهوائي بأنه Mini، بالوزن نفسه 1.10 كجم واستهلاك 25–40 واط. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ],
         "comparisonTable": {
-          "caption": "مواصفات المصنع الرسمية لطقم Starlink Mini مقابل Starlink Standard V4 مع Router 3.",
+          "caption": "مواصفات المصنع الرسمية لطقم Starlink Mini مقابل Starlink Standard 4 X (V4) مع Router 3.",
           "headers": [
             "المواصفة الرسمية",
             "Starlink Mini",
-            "Starlink Standard (V4 + Router 3)"
+            "Starlink Standard 4 X (V4 + Router 3)"
           ],
           "rows": [
             [
@@ -347206,8 +347260,8 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
-          "alt": "صورة رسمية لهوائي Starlink Standard V4 مع راوتر Router 3 المنفصل",
-          "caption": "هوائي Standard V4 مع راوتر Router 3 المستقل الذي يوضع داخل المنزل لتوزيع إشارة Wi-Fi 6.",
+          "alt": "صورة رسمية لهوائي Starlink Standard 4 X مع راوتر Router 3 المنفصل",
+          "caption": "هوائي Standard 4 X مع راوتر Router 3 المستقل الذي يوضع داخل المنزل لتوزيع إشارة Wi-Fi 6.",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -347216,13 +347270,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "إشارة الواي فاي في المنازل، استهلاك UPS ومنافذ الشبكة",
         "paragraphs": [
           "كما تحققنا عمليًا في [تجربتنا المنزلية لطبق Starlink Mini X مع Router Mini](/ar/reviews/starlink-mini-x-home-test-ar)، فإن وجود راوتر Wi-Fi 5 مدمجًا داخل الطبق الخارجي (تغطية نظرية حتى 112 م²) يضعف الإشارة خلف الجدران السميكة؛ وقد أدى وضع Router Mini في نقطة وسطية بين الشرفة وغرفة المعيشة إلى حل الإشارة في الصالة الرئيسية، مع أن تغطية جميع زوايا منزل كبير مقسم قد تتطلب عقدة Mesh إضافية (ولم تقس التجربة الأولى كل غرفة على حدة). إذا أردت تقوية الإشارة في البيت مع Mini أو إذا حصلت في أسواق أخرى على Router Mini (أبعاده 83.6 × 138 × 27 مم، وزنه 112 جم، للاستخدام الداخلي فقط، يدعم Wi-Fi 6 حتى 204 م² و235 جهازًا بمنفذي Ethernet بسرعة 1 جيجابت)، فالحل يكون بوضع راوتر داخلي موصول سلكيًا.",
-          "أما في التشغيل كخط احتياطي للألياف أو مع جهاز UPS ومحطة طاقة محمولة أثناء انقطاع الكهرباء أو في التخييم والبر، فيتفوّق Mini بقوة: متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard V4، ويمكن تشغيله مباشرة عبر مدخل تيار مستمر 12–48 فولت أو شاحن USB PD بقدرة لا تقل عن 100 واط (20 فولت / 5 أمبير) مع الكابل الرسمي، فتستهلك طاقة أقل وتمتد فترة تشغيلها على البطارية نفسها.",
-          "وبالنسبة للربط السلكي مع راوتر Dual-WAN أو السيرفر المنزلي، تذكّر أن لدى Mini منفذ Ethernet LAN واحدًا بقفل وأن كابل Mini Ethernet الرسمي يُباع منفصلًا (لا تتضمنه العلبة)، وأن تركيب كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4 ضد الغبار والمطر. في المقابل، يمنحك Standard V4 راوتر Router 3 داخل المنزل بمنفذي LAN جاهزين للربط المباشر. وكلا الطبقين يتيح وضع Bypass عبر التطبيق لتمرير الاتصال سلكيًا إلى راوتر خاص (يتطلب الخروج من Bypass على Mini إعادة ضبط المصنع)، كما يدعمان شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم أجهزة Mesh من شركات أخرى). لمقارنة الباقات والسرعات راجع [مقارنة باقات Starlink السكنية](/ar/reviews/starlink-plans-100-200-max-ar)."
+          "أما في التشغيل كخط احتياطي للألياف أو مع جهاز UPS ومحطة طاقة محمولة أثناء انقطاع الكهرباء أو في التخييم والبر، فيتفوّق Mini بقوة: متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard 4 X، ويمكن تشغيله مباشرة عبر مدخل تيار مستمر 12–48 فولت أو شاحن USB PD بقدرة لا تقل عن 100 واط (20 فولت / 5 أمبير) مع الكابل الرسمي، فتستهلك طاقة أقل وتمتد فترة تشغيلها على البطارية نفسها.",
+          "وبالنسبة للربط السلكي مع راوتر Dual-WAN أو السيرفر المنزلي، تذكّر أن لدى Mini منفذ Ethernet LAN واحدًا بقفل وأن كابل Mini Ethernet الرسمي يُباع منفصلًا (لا تتضمنه العلبة)، وأن تركيب كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4 ضد الغبار والمطر. في المقابل، يمنحك Standard 4 X راوتر Router 3 داخل المنزل بمنفذي LAN جاهزين للربط المباشر. وكلا الطبقين يتيح وضع Bypass عبر التطبيق لتمرير الاتصال سلكيًا إلى راوتر خاص (يتطلب الخروج من Bypass على Mini إعادة ضبط المصنع)، كما يدعمان شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم أجهزة Mesh من شركات أخرى). لمقارنة الباقات والسرعات راجع [مقارنة باقات Starlink السكنية](/ar/reviews/starlink-plans-100-200-max-ar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
-          "alt": "مكونات طقم Starlink Standard V4: الهوائي والراوتر والحامل ومزود الطاقة والكابلات",
-          "caption": "محتويات طقم Starlink Standard V4 الكاملة بما فيها الراوتر والكابل بطول 15 مترًا. صورة: Starlink",
+          "alt": "مكونات طقم Starlink Standard 4 X: الهوائي والراوتر والحامل ومزود الطاقة والكابلات",
+          "caption": "محتويات طقم Starlink Standard 4 X الكاملة بما فيها الراوتر والكابل بطول 15 مترًا. صورة: Starlink",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -347338,10 +347392,10 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "هل يمكنني اختيار Mini أو Standard بحرية في عُمان وقطر؟ نعم، في شاشة الطلب العربية لعُمان ظهر التبديل المباشر بين Mini بسعر OMR 80 وStandard 4 X بسعر OMR 160 على باقة المنازل، وفي قطر يتاح Standard 4 X بسعر 1,500 QAR مع توفر Mini بحسب العنوان في صفحة الطلب.",
           "هل تكفي Starlink Mini لتغطية بيت كبير دون راوتر إضافي؟ راوتر Mini المدمج هو Wi-Fi 5 بتغطية نظرية حتى 112 م²، وعند وضعه على السطح تضعف الإشارة عبر الجدران الخرسانية. للبيوت الكبيرة يُفضّل اختيار Standard 4 X مع Router 3 الداخلي أو تمديد كابل لراوتر إضافي.",
-          "أيهما أفضل للعمل على بطارية أو UPS عند انقطاع الكهرباء؟ يتفوّق Mini بفارق كبير لأن متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard V4، كما يدعم التشغيل عبر كابل USB PD بقدرة 100 واط أو تيار مستمر 12–48 فولت.",
+          "أيهما أفضل للعمل على بطارية أو UPS عند انقطاع الكهرباء؟ يتفوّق Mini بفارق كبير لأن متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard 4 X، كما يدعم التشغيل عبر كابل USB PD بقدرة 100 واط أو تيار مستمر 12–48 فولت.",
           "هل يحصل المشتري على مكافأة الإحالة مع كل من Mini وStandard؟ نعم، كلا الجهازين مؤهل عند فتح الطلب الجديد عبر رابط الإحالة على starlink.com ودفع دورتي فوترة كاملتين. وتختلف قيمة المكافأة من بلد لآخر (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، لذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع.",
           "هل يمكن توصيل كابل شبكة عادي بمنفذ Starlink Mini أو تفعيل وضع Bypass؟ تحتوي Mini على منفذ Ethernet LAN واحد بقفل ويُباع كابل Ethernet الخاص بها منفصلًا، كما أن استخدام كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4. وتدعم وضع Bypass لتمرير الاتصال سلكيًا إلى راوتر أو نظام خاص (يتطلب الخروج من Bypass إعادة ضبط المصنع) وتدعم شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم Mesh من شركات أخرى).",
-          "ما الفرق بين Starlink Mini وStarlink Mini X؟ في صفحة المواصفات الرسمية من Starlink يُدرج الطبق المدمج باسم Starlink Mini، بينما تعرض شاشة الطلب في أسواق مثل البرازيل والبرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا في البرازيل تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. ولأن الشركة لا تنشر وثيقة تفصل بين التسميتين، نذكر فقط ما ظهر على شاشة الطلب وملصق الصندوق دون استنتاج يتجاوز ذلك."
+          "ما الفرق بين Starlink Mini وStarlink Mini X؟ بحسب مركز مساعدة Starlink، Mini X هو اسم الطقم: Starlink Mini مع Router Mini. الهوائي هو Mini نفسه، وتكرر [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) بياناته. وتعرض شاشة الطلب في أسواق مثل البرازيل والبرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا في البرازيل تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ]
       }
     ],
@@ -347388,8 +347442,8 @@ const reviewsChunk2: unknown[] = [
     "slug": "planos-starlink-100-200-mbps-ou-max",
     "translationKey": "starlink-planos-residenciais",
     "locale": "pt",
-    "title": "Planos Starlink 100 Mbps, 200 Mbps ou Max: preços, antena, contrato e qual escolher",
-    "seoTitle": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher",
+    "title": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher?",
+    "seoTitle": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -349278,7 +349332,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥3,550/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -349514,7 +349568,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "結論：どのプランを選ぶべきか",
         "paragraphs": [
-          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、50%オフのキャンペーン条件・レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国で無料設置とStandard V4が欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、50%オフのキャンペーン条件・レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国で無料設置とStarlink V4が欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
         ],
         "emphasis": "プラン変更でキャンペーン割引が外れたりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
       },
@@ -349912,7 +349966,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "比較 Starlink 住宅 100 Mbps、200 Mbps 與 Max：說明官網無中文住宅頁現況、美國與歐洲價格、馬來西亞買斷對比租賃、DOC-1470-99699-90 官方速率、換方案限制與推薦獎勵條件。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -350148,7 +350202,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "總結：哪一檔住宅方案最值得選",
         "paragraphs": [
-          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若在美國想拿 Standard V4 且免付 $99 專業安裝，200 Mbps 往往是甜蜜點；若在歐洲需要免費專業安裝或多人重度傳輸，則直接選 Max。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
+          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若在美國想拿 Starlink V4 且免付 $99 專業安裝，200 Mbps 往往是甜蜜點；若在歐洲需要免費專業安裝或多人重度傳輸，則直接選 Max。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
         ],
         "emphasis": "由於租賃方案會限制自助換方案，且變更檔次可能取消促銷折扣，下單前就依人數、硬體歸屬（買斷或租賃）與免費安裝門檻一次選對方案，並從推薦連結進 starlink.com 保留 30 天退貨期，才是最穩妥的做法。"
       },
@@ -350229,7 +350283,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "对比 Starlink 家用 100 Mbps、200 Mbps 与 Max：说明官网无中文家用页现状、美国与欧洲价格、马来西亚买断对比租用、DOC-1470-99699-90 官方速率、换套餐限制及推荐奖励条件。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -350465,7 +350519,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "总结：家用到底选哪一档",
         "paragraphs": [
-          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；美国想配 Standard V4 且免掉 $99 专业安装可优先看 200 Mbps；欧洲想免掉 172 €／£74 专业安装或多人高并发使用则直接选 Max。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
+          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；美国想配 Starlink V4 且免掉 $99 专业安装可优先看 200 Mbps；欧洲想免掉 172 €／£74 专业安装或多人高并发使用则直接选 Max。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
         ],
         "emphasis": "由于租用套餐无法自助切换档次，且变更套餐可能取消促销折扣，下单前根据人数、硬件模式（买断或租用）及安装费减免一次性选对套餐，并通过推荐链接在 starlink.com 保留 30 天退货保障，是最稳妥的选择方式。"
       },
@@ -350859,7 +350913,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "petz",
-    "title": "Petz é boa? Quando vale a pena comprar no site e no app (e como pagar menos)",
+    "title": "Petz é boa? Quando vale a pena comprar no site e no app, e como pagar menos",
     "seoTitle": "Petz é boa? Comprar no site e app vale a pena?",
     "type": "Guia de Marca",
     "description": "Veja o que a Petz vende, como são as marcas próprias Selections e Nutrifresh, como funciona a troca garantida delas e qual desconto vale em cada compra.",
@@ -351147,7 +351201,7 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "adaptogen",
     "type": "Guia de Produto",
     "title": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor e qual pote compensa",
-    "seoTitle": "Creatina Adaptogen é boa? Platinum, Pro e Flavor comparadas",
+    "seoTitle": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor",
     "description": "As três creatinas da Adaptogen lado a lado: o que a embalagem de cada uma informa, quantas doses rende cada pote e quanto sai a dose com o cupom CECILIA de 10% OFF.",
     "metaDescription": "Com o CECILIA, 10% OFF na creatina Adaptogen. Veja as três creatinas da marca, o que o rótulo de cada uma diz e qual pote rende mais por dose.",
     "image": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v1.webp",
@@ -351375,8 +351429,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "adaptogen",
     "type": "Guia de Produto",
-    "title": "HIT Protein Adaptogen é bom? Tabela nutricional, o colágeno e o custo por dose",
-    "seoTitle": "HIT Protein Adaptogen é bom? Tabela, colágeno e custo por dose",
+    "title": "HIT Protein Adaptogen é bom? Vale para quem aceita colágeno no whey",
+    "seoTitle": "HIT Protein Adaptogen é bom? O whey com colágeno",
     "description": "O HIT Protein da Adaptogen por dentro: whey concentrado com colágeno, a tabela nutricional em texto, os oito sabores e quanto sai a dose com o cupom CECILIA.",
     "metaDescription": "Com o CECILIA, 10% OFF no HIT Protein Adaptogen. Veja a tabela nutricional, o que o colágeno muda e quanto sai cada dose perto do Gold e do Tasty.",
     "image": "/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v1.webp",
@@ -352752,7 +352806,7 @@ const reviewsChunk2: unknown[] = [
           "Primeiro, \"zero açúcar adicionado\" não significa zero açúcar na tabela nutricional. Na página do Wafer Avelã, por exemplo, a porção declara 2,2 g de açúcares totais e 0 g de açúcares adicionados; no Whey Chocolate ao Leite de 450 g, a dose de 30 g também registra 2,2 g de açúcares totais e 0 g adicionados, enquanto as linhas de barra trazem açúcares totais variáveis por sabor e edulcorantes como maltitol, sorbitol ou sucralose dependendo da linha.",
           "Segundo, as linhas BOLD 21 g, BOLD 14 g e Crunch trazem colágeno hidrolisado na lista de ingredientes, junto das proteínas lácteas (e de soja no Crunch), sem dizer quanta proteína vem de cada fonte; Wafer e Tube não levam colágeno.",
           "Por fim, os alérgenos: as barras e o whey declaram \"contém glúten\" e \"contém lactose\", além de leite. A soja aparece nos ingredientes ou no \"pode conter\", dependendo da linha e do sabor, e há avisos próprios de cada sabor, como trigo no Wafer e no Tube e amendoim e pistache no Tube Pistache.",
-          "Quem tem doença celíaca, intolerância à lactose, alergia alimentar ou dúvidas sobre quantidade diária e encaixe alimentar deve conferir a embalagem física recebida e conversar com um médico ou nutricionista. O comparativo detalhado por linha fica em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo)."
+          "Quem tem doença celíaca, intolerância à lactose, alergia alimentar ou dúvidas sobre quantidade diária e encaixe alimentar deve conferir a embalagem física recebida e conversar com um médico ou nutricionista. O comparativo detalhado por linha fica em [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha](/reviews/barra-bold-saudavel-rotulo)."
         ]
       },
       {
@@ -358843,8 +358897,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1490,
     "slug": "cafeteira-para-airbnb-pousada",
     "locale": "pt",
-    "title": "Cafeteira para Airbnb e pousada: cápsula no quarto, custo por hóspede e o que deixar na cozinha",
-    "seoTitle": "Cafeteira para Airbnb e pousada: qual e quanto custa",
+    "title": "Cafeteira para Airbnb e pousada: cápsula ou filtro, e quanto custa o café por estadia?",
+    "seoTitle": "Cafeteira para Airbnb e pousada: cápsula ou filtro?",
     "type": "Guia de escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -359190,7 +359244,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Comparativo de Suplemento",
-    "title": "Laranja Moro Denavita ou Desinchá Moro: cápsula com Morosil® contra chá em sachê e Moro HD",
+    "title": "Laranja Moro Denavita, chá Desinchá Moro ou Moro HD: qual escolher?",
     "seoTitle": "Laranja Moro Denavita ou Desinchá: cápsula ou sachê?",
     "description": "Compare o Laranja Moro da Denavita em cápsula vegana com Morosil® ao chá Desinchá Moro em sachê e à cápsula Moro HD pela dose declarada, cafeína e preço por dia.",
     "metaDescription": "O código EMCASA dá 10% OFF na Denavita. Compare o Laranja Moro com Morosil® ao Desinchá Moro em sachê e ao Moro HD pela dose e pelo preço por dia.",
@@ -359493,7 +359547,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Comparativo de Suplemento",
-    "title": "Trio Magnésio ou Bio Magnésio Denavita: diferença no rótulo, cápsula vegana e a conta dos kits",
+    "title": "Trio Magnésio ou Bio Magnésio Denavita: qual a diferença e qual escolher?",
     "seoTitle": "Trio Magnésio ou Bio Magnésio Denavita: qual escolher?",
     "description": "Compare o Trio Magnésio (210 mg em 2 cápsulas) e o Bio Magnésio (270 mg em 1 cápsula vegana) da Denavita pelos sais, alergênicos e preço dos potes e combos.",
     "metaDescription": "O código EMCASA dá 10% OFF na Denavita. Compare o Trio Magnésio e o Bio Magnésio por sais, miligramas, cápsula vegana, alergênicos e preço por dia.",
@@ -359741,7 +359795,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited vale a pena? O que vem nos 500 GB e a conta contra os planos avulsos",
+    "title": "Proton Unlimited vale a pena? Quando compensa mais que os planos avulsos",
     "seoTitle": "Proton Unlimited vale a pena? O que inclui e preço real",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -363166,8 +363220,8 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-ou-nordvpn",
     "locale": "pt",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN ou NordVPN: plano grátis, preço com renovação e qual escolher",
-    "seoTitle": "Proton VPN ou NordVPN: preço, renovação e diferenças",
+    "title": "Proton VPN ou NordVPN: qual VPN escolher e quanto custa cada uma na renovação?",
+    "seoTitle": "Proton VPN ou NordVPN: qual VPN escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -366076,8 +366130,8 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-ou-mullvad",
     "locale": "pt",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN ou Mullvad: tarifa fixa de 5 € por mês ou desconto por prazo",
-    "seoTitle": "Proton VPN ou Mullvad: preço, privacidade e recursos",
+    "title": "Proton VPN ou Mullvad: tarifa fixa de 5 € por mês ou desconto por prazo, qual escolher?",
+    "seoTitle": "Proton VPN ou Mullvad: qual VPN escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -368569,8 +368623,8 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "biobio",
     "type": "Guia de Produto",
     "bodyDatesReason": "campanha",
-    "title": "BBS BioBio (Blush, Batom e Sombra FPS 63): como escolher a cor, o que diz o rótulo e quando o kit compensa",
-    "seoTitle": "BBS BioBio FPS 63: cores, rótulo e conta dos kits",
+    "title": "BBS BioBio (Blush, Batom e Sombra FPS 63): como escolher a cor e quando o kit compensa",
+    "seoTitle": "BBS BioBio FPS 63: cores e quando o kit compensa",
     "description": "O BBS da BioBio é blush, batom e sombra num bastão com FPS 63 mineral. Veja as cores à venda, o que a ficha declara e quando o avulso sai mais barato que o kit.",
     "metaDescription": "O código EMCASABIOBIO dá 10% OFF na BioBio. Veja as cores do BBS Blush, Batom e Sombra FPS 63, os filtros minerais do rótulo e quando o avulso vence o kit.",
     "image": "/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v1.webp",
@@ -368874,7 +368928,7 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "biobio",
     "type": "Comparativo de Beleza",
     "bodyDatesReason": "campanha",
-    "title": "BioBio ou Ollie: qual protetor solar facial escolher para o dia a dia pelo rótulo, filtros e preço por grama",
+    "title": "BioBio ou Ollie: qual protetor solar facial escolher?",
     "seoTitle": "BioBio ou Ollie: qual protetor solar facial escolher?",
     "description": "O Sunnature Facial da BioBio é 100% mineral e não resiste à água; a Ollie tem um fluido mineral resistente e bastões de filtro misto. Veja filtros, FPS e preço por grama.",
     "metaDescription": "O código EMCASABIOBIO dá 10% OFF na BioBio. Compare o protetor facial dela com os da Ollie por filtro, resistência à água e preço por grama.",
@@ -369300,7 +369354,7 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "zz-mall",
     "type": "Guia & Cupons",
     "title": "Cupom ZZ Mall primeira compra: ZZCUPOM43177 vale também para quem já é cliente",
-    "seoTitle": "Cupom ZZ Mall primeira compra: ZZCUPOM43177",
+    "seoTitle": "Use ZZCUPOM43177: até 15% na 1ª compra da ZZ Mall",
     "description": "Onde digitar o ZZCUPOM43177 na primeira compra da ZZ Mall, em que produto o desconto entra e o que saber de numeração e de frete. Vale também para quem já é cliente.",
     "metaDescription": "ZZCUPOM43177 dá até 15% OFF em produtos sem remarcação na ZZ Mall, na primeira compra e nas seguintes. Veja onde digitar e o que saber de troca e frete.",
     "image": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
@@ -369854,8 +369908,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
-    "title": "Mesa, cadeira e escrivaninha infantil Cola e Decora: medidas por linha e a conta do avulso contra o combo",
-    "seoTitle": "Mesa e escrivaninha infantil Cola e Decora: medidas e conta",
+    "title": "Mesa, cadeira e escrivaninha infantil Cola e Decora: qual cabe no quarto e quando o avulso vence o combo?",
+    "seoTitle": "Mesa e escrivaninha infantil Cola e Decora: qual escolher?",
     "type": "Guia de Compra",
     "description": "Compare medidas externas, altura de assento, material e carga das mesas e escrivaninhas Cola e Decora e veja quando comprar avulso vence o combo.",
     "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare medidas das mesas Theo, com regulagem e escrivaninhas e a conta das avulsas vs. combo.",
@@ -370523,8 +370577,8 @@ const reviewsChunk3: unknown[] = [
     "cons": [],
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
-    "title": "Cozinha infantil e mercadinho de madeira Cola e Decora: medidas da Pocket, 3 módulos e prazo de envio",
-    "seoTitle": "Cozinha infantil de madeira Cola e Decora: medidas e prazos",
+    "title": "Cozinha infantil de madeira Cola e Decora: Pocket ou 3 módulos, qual escolher?",
+    "seoTitle": "Cozinha infantil de madeira Cola e Decora: qual escolher?",
     "type": "Guia de Compra",
     "description": "Compare Mini Cozinha Pocket, 3 módulos, Geladeira e Mercadinho Cola e Decora em espaço de parede, prazo de envio e frete com cupom.",
     "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare Mini Cozinha Pocket, 3 módulos, Geladeira e Mercadinho por medidas, prazo e frete grátis.",
@@ -373420,7 +373474,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-gerenciado-ou-vps",
     "locale": "pt",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n na Hostinger: gerenciado ou VPS? Preço, backup e o que cada um exige",
+    "title": "n8n na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
     "seoTitle": "n8n na Hostinger: gerenciado ou VPS? Preço e escolha",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -373689,8 +373743,8 @@ const reviewsChunk3: unknown[] = [
     "slug": "hostinger-ou-hetzner-vps",
     "locale": "pt",
     "translationKey": "hostinger-ou-hetzner-vps",
-    "title": "VPS da Hostinger ou Hetzner: preço, região e o que vem pronto",
-    "seoTitle": "Hostinger ou Hetzner: qual VPS compensa",
+    "title": "VPS da Hostinger ou Hetzner: qual compensa?",
+    "seoTitle": "Hostinger ou Hetzner: qual VPS compensa?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -378457,8 +378511,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1593,
     "slug": "sutia-sem-costura-toda-up-ou-lupo",
     "locale": "pt",
-    "title": "Sutiã sem costura Toda Up ou Lupo: qual escolher",
-    "seoTitle": "Sutiã sem costura Toda Up ou Lupo: modelos, tamanhos e trocas",
+    "title": "Sutiã sem costura Toda Up ou Lupo: qual escolher?",
+    "seoTitle": "Sutiã sem costura Toda Up ou Lupo: qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -378852,7 +378906,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail vale a pena? O que o plano grátis entrega, quando pagar o Mail Plus e como usar junto com o Gmail",
+    "title": "Proton Mail vale a pena? Quando o grátis basta, quando pagar o Mail Plus e como usar com o Gmail",
     "seoTitle": "Proton Mail vale a pena? Plano grátis, Mail Plus e Gmail",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -382595,8 +382649,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1607,
     "slug": "polo-insider-e-boa",
     "locale": "pt",
-    "title": "Polo Insider é boa? Tudo que você precisa saber antes de comprar a Game Changer",
-    "seoTitle": "Polo Insider é boa? Tecido, tamanho e preço da Game Changer",
+    "title": "Polo Insider é boa? Para quem a Game Changer vale a pena",
+    "seoTitle": "Polo Insider é boa? Tecido e tamanho da Game Changer",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -383414,8 +383468,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1610,
     "slug": "insider-ou-mirante",
     "locale": "pt",
-    "title": "Insider ou Mirante: qual camiseta de modal escolher",
-    "seoTitle": "Insider ou Mirante: qual camiseta de modal escolher",
+    "title": "Insider ou Mirante: qual camiseta de modal escolher?",
+    "seoTitle": "Insider ou Mirante: qual camiseta de modal escolher?",
     "type": "Comparativo de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -383647,8 +383701,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1611,
     "slug": "cueca-insider-ou-lupo",
     "locale": "pt",
-    "title": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
-    "seoTitle": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
+    "title": "Cueca Insider ou Lupo: qual escolher?",
+    "seoTitle": "Cueca Insider ou Lupo: qual escolher?",
     "type": "Comparativo de Compra",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -384198,7 +384252,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "calca-para-viagem-de-aviao",
     "locale": "pt",
     "title": "Calça para viagem de avião: o que olhar no tecido, no cós e nos bolsos",
-    "seoTitle": "Calça para viagem de avião: o que olhar antes de comprar",
+    "seoTitle": "Calça para viagem de avião: o que olhar no tecido e no cós",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -384546,8 +384600,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1616,
     "slug": "cachorro-medo-de-fogos-reveillon-petz",
     "locale": "pt",
-    "title": "Cachorro com medo de fogos no réveillon: o que fazer e os produtos da Petz",
-    "seoTitle": "Cachorro com medo de fogos: o que fazer e produtos Petz",
+    "title": "Cachorro com medo de fogos no réveillon: o que fazer e como a Petz pode ajudar",
+    "seoTitle": "Cachorro com medo de fogos no réveillon: o que fazer?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -384771,8 +384825,8 @@ const reviewsChunk3: unknown[] = [
     "coupon": "ZZCUPOM43177",
     "affiliate": "zz-mall",
     "type": "Guia de Compra",
-    "title": "Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código",
-    "seoTitle": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
+    "title": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa e quando o código entra?",
+    "seoTitle": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa?",
     "description": "Linhas Arezzo e Schutz da ZZ Mall, o material que cada ficha declara, o que ela não traz e o preço de tabela, com a conta do ZZCUPOM43177 nas bolsas sem segundo preço.",
     "metaDescription": "ZZCUPOM43177 dá até 15% OFF em bolsas Arezzo e Schutz na ZZ Mall, no campo Possui voucher da sacola. Veja as linhas, o material declarado e o preço.",
     "image": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
@@ -385372,7 +385426,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "maquiagem-natal-reveillon-oceane-biobio",
     "locale": "pt",
     "title": "Maquiagem para o Natal e o réveillon: pele e iluminado com Océane e BioBio",
-    "seoTitle": "Maquiagem de festas: pele e iluminado com Océane e BioBio",
+    "seoTitle": "Maquiagem para Natal e réveillon: pele e iluminado",
     "type": "Guia de Maquiagem",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -385825,7 +385879,7 @@ const reviewsChunk3: unknown[] = [
     "affiliate": "arm-fitness",
     "type": "Guia & Cupons",
     "title": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
-    "seoTitle": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
+    "seoTitle": "Use EMCASARM: 5% OFF na 1ª compra da Arm Fitness",
     "description": "Veja por que o cupom EMCASARM vale tanto na primeira compra quanto nos pedidos seguintes na Arm Fitness, além de frete grátis e troca antes de fechar o pedido.",
     "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness na primeira compra e nas seguintes, no site oficial. Veja como funciona o desconto, cadastro, frete grátis e troca.",
     "image": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
@@ -385929,8 +385983,8 @@ const reviewsChunk3: unknown[] = [
     "coupon": "EMCASARM",
     "affiliate": "arm-fitness",
     "type": "Guia de Marca",
-    "title": "Arm Fitness é boa? Tecidos das fichas, medidas em cm e preços",
-    "seoTitle": "Arm Fitness é boa? Tecidos, medidas e preços",
+    "title": "Arm Fitness é boa? Leggings, tops e conjuntos de treino: para quem vale a pena",
+    "seoTitle": "Arm Fitness é boa? Leggings, tops e conjuntos de treino",
     "description": "Veja para quem a Arm Fitness vale a pena, o que dizem as fichas de composição, a tabela de medidas em cm, os preços por linha e a política de trocas.",
     "metaDescription": "Arm Fitness é boa? Com o código EMCASARM você ganha 5% OFF no site oficial. Veja tecidos das fichas, tabelas em cm, preços de linha e política de troca.",
     "image": "/images/reviews/arm-fitness/arm-fitness-e-boa-hero-pt-v2.webp",
@@ -386728,8 +386782,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1625,
     "slug": "dr-peanut-ou-power-one",
     "locale": "pt",
-    "title": "Dr. Peanut ou Power One: qual pasta de amendoim escolher (rótulo e preço por 100 g)",
-    "seoTitle": "Dr. Peanut ou Power One: qual pasta de amendoim escolher",
+    "title": "Dr. Peanut ou Power One: qual pasta de amendoim escolher?",
+    "seoTitle": "Dr. Peanut ou Power One: qual pasta de amendoim levar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -386941,8 +386995,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1626,
     "slug": "dr-peanut-ou-growth",
     "locale": "pt",
-    "title": "Dr. Peanut ou Growth: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)",
-    "seoTitle": "Dr. Peanut ou Growth: qual pasta de amendoim escolher",
+    "title": "Dr. Peanut ou Growth: qual pasta de amendoim escolher?",
+    "seoTitle": "Dr. Peanut ou Growth: qual pasta de amendoim escolher?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -387475,8 +387529,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1628,
     "slug": "bcaa-black-skull-qual-escolher",
     "locale": "pt",
-    "title": "BCAA 2400 ou 9EAA Black Skull: aminoácidos, tabela e preço por porção",
-    "seoTitle": "BCAA 2400 ou 9EAA Black Skull: tabela e preço por porção",
+    "title": "BCAA 2400 ou 9EAA Black Skull: qual escolher?",
+    "seoTitle": "BCAA 2400 ou 9EAA Black Skull: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -387924,8 +387978,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1630,
     "slug": "adaptogen-ou-max-titanium",
     "locale": "pt",
-    "title": "Adaptogen ou Max Titanium: whey gourmet, proteína mais barata e creatina por grama",
-    "seoTitle": "Adaptogen ou Max Titanium: whey gourmet e proteína barata",
+    "title": "Adaptogen ou Max Titanium: qual whey e qual creatina escolher?",
+    "seoTitle": "Adaptogen ou Max Titanium: qual whey e creatina levar?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -388274,8 +388328,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1631,
     "slug": "barra-de-proteina-max-titanium-power-protein-bar",
     "locale": "pt",
-    "title": "Barra de proteína Max Titanium: Power Protein Bar 41 g, 90 g e Crisp, com proteína, açúcar e preço por grama",
-    "seoTitle": "Barra de proteína Max Titanium: proteína e preço por grama",
+    "title": "Barra de proteína Max Titanium: Power Protein Bar de 41 g, de 90 g ou Crisp, qual escolher?",
+    "seoTitle": "Barra de proteína Max Titanium: 41 g, 90 g ou Crisp?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -389022,7 +389076,7 @@ const reviewsChunk3: unknown[] = [
         "postParagraphs": [
           "O Elite tem a maior cafeína por porção por dois motivos: a porção dele é a maior e o pó é o mais concentrado dos quatro. Por 100 g, que é a medida que compara pó com pó, a distância para o Hórus de 300 g cai de mais de duas vezes e meia para menos do dobro.",
           "Shook e TDZ Force têm a mesma tabela; só os carboidratos mudam com o sabor, 2,4 g no Shook Uva e 2,6 g no TDZ Force Purple Lemonade. Os versos dos dois sugerem uma porção ao dia, uma hora antes do exercício, em 300 mL de água gelada, e repetem os avisos do Elite, a idade mínima de 19 anos inclusive.",
-          "Égide e Night Train, também da Max, estão em [Pré-treino Max Titanium: Hórus, Égide ou Night Train](/reviews/pre-treino-max-titanium-horus-ou-egide), e o Shook aparece também em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux)."
+          "Égide e Night Train, também da Max, estão em [Pré-treino Max Titanium: Hórus, Égide ou Night Train, qual escolher?](/reviews/pre-treino-max-titanium-horus-ou-egide), e o Shook aparece também em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux)."
         ],
         "images": [
           {
@@ -389164,8 +389218,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1633,
     "slug": "max-titanium-ou-dark-lab",
     "locale": "pt",
-    "title": "Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g",
-    "seoTitle": "Max Titanium ou Dark Lab: whey e creatina, preço por 100 g",
+    "title": "Max Titanium ou Dark Lab: qual whey e qual creatina escolher?",
+    "seoTitle": "Max Titanium ou Dark Lab: qual whey e creatina escolher?",
     "type": "Comparativo de Suplemento",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -389412,7 +389466,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "hipercalorico-probiotica-massa-nitro-ou-mass-monster",
     "locale": "pt",
     "title": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200?",
-    "seoTitle": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200",
+    "seoTitle": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -389818,8 +389872,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1533,
     "slug": "presente-de-natal-para-namorado-ou-marido",
     "locale": "pt",
-    "title": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta e térmica, com a troca de cada loja",
-    "seoTitle": "Presente de Natal para namorado ou marido: ideias por preço",
+    "title": "Presente de Natal para namorado ou marido: ideias por faixa de preço",
+    "seoTitle": "Presente de Natal para namorado ou marido por preço",
     "type": "Guia de Presentes",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -389834,7 +389888,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta, térmica e capinha, com o código de cada loja e a troca.",
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
@@ -389858,7 +389912,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Como ler as faixas",
         "paragraphs": [
-          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
+          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o valor de lista cheio do frasco de 200 ml (R$ 69,90) e seus múltiplos, porque a loja vende sempre em formato promocional. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 10%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 12% em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -390021,7 +390075,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
+          "A Barbour's publica frete grátis por região na página de política de frete, mas o valor final só fecha na etapa de entrega do checkout. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
           "O prazo é o que a loja informa depois do CEP. No carrinho, confira a data de entrega; nenhuma das três lojas promete chegada até o Natal."
         ]
       },
@@ -390128,7 +390182,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "presente-de-natal-para-crianca-de-1-a-3-anos",
     "locale": "pt",
     "title": "Presente de Natal para criança de 1 a 3 anos: brinquedos de madeira por idade e preço",
-    "seoTitle": "Presente de Natal para criança de 1 a 3 anos: brinquedos por preço",
+    "seoTitle": "Presente de Natal para criança de 1 a 3 anos: o que dar",
     "type": "Guia de Presentes",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -391059,8 +391113,8 @@ const reviewsChunk3: unknown[] = [
     "coupon": "EMCASARM",
     "affiliate": "arm-fitness",
     "type": "Comparativo",
-    "title": "Arm Fitness ou Donna Carioca? Compare preços, tecidos e tamanhos",
-    "seoTitle": "Arm Fitness ou Donna Carioca? Preços, tecidos e tamanhos",
+    "title": "Arm Fitness ou Donna Carioca: qual escolher?",
+    "seoTitle": "Arm Fitness ou Donna Carioca: qual escolher?",
     "description": "Comparativo entre Arm Fitness e Donna Carioca nas peças equivalentes: preço com EMCASARM, composição peça por peça, grade até o G ou GG e troca.",
     "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness. Arm Fitness ou Donna Carioca: legging, top, short e conjunto lado a lado, com tecido, grade e troca.",
     "image": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
@@ -391822,8 +391876,8 @@ const reviewsChunk3: unknown[] = [
     "id": 1639,
     "slug": "doce-de-leite-zero-la-ganexa-e-bom",
     "locale": "pt",
-    "title": "Doce de Leite Zero La Ganexa é bom? Tabela nutricional, ingredientes e preço com cupom",
-    "seoTitle": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
+    "title": "Doce de Leite Zero La Ganexa é bom? Zero lactose, sem açúcar adicionado e para quem vale a pena",
+    "seoTitle": "Doce de Leite Zero La Ganexa é bom? Lactose e açúcar",
     "type": "Guia de Produto",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -392124,6 +392178,530 @@ const reviewsChunk3: unknown[] = [
           "O Doce de Leite Zero La Ganexa tem lactose? Não: o produto declara 0 g de lactose no rótulo graças à adição da enzima lactase, embora contenha leite integral nos ingredientes e não sirva para alérgicos à proteína do leite.",
           "Qual versão do Doce de Leite Zero compensa mais? Pelo custo por 100 g, o Kit 2 × 400 g vence (R$ 11,81 por 100 g com o CECILIA), seguido pelo Kit 3 × 250 g (R$ 14,40) — o Kit 3 × 400 g sai mais caro por grama que ambos.",
           "A La Ganexa dá desconto no Pix? Não: a loja não oferece desconto extra no Pix, e o código CECILIA vale com 10% OFF em todas as formas de pagamento."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1640,
+    "slug": "pao-sem-gluten-belive",
+    "locale": "pt",
+    "title": "Pão sem glúten Belive: tabela nutricional, ingredientes e preço de cada pão",
+    "seoTitle": "Pão sem glúten Belive: tabela nutricional e preço por pão",
+    "type": "Guia de Compra",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "2 de dezembro de 2026",
+    "publishedAtISO": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "draft": false,
+    "isNew": true,
+    "description": "Os nove pães sem glúten da Belive pelo rótulo: tabela nutricional, ingredientes e alergênicos, e quanto sai cada um por 100 g com o cupom Belive MAUAD.",
+    "metaDescription": "O cupom Belive MAUAD dá 10% OFF nos pães sem glúten. Forma, pãozinho e bisnaguinha pelo rótulo, com preço por 100 g e frete por região.",
+    "image": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+    "imageAlt": "Pacotes de pão de forma, pãozinho de batata e bisnaguinha sem glúten da Belive, com o logo da marca e o título do guia",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Leve o pão de forma se quer o menor preço por 100 g e um pão fatiado para sanduíche.",
+        "Leve o pãozinho de cebola se quer pão de porção com menos açúcar adicionado.",
+        "Leve o Kit COMPLETÃO se quer provar a linha toda pagando menos que os avulsos."
+      ],
+      "skipIf": [
+        "Passe a linha se evita ovo ou soja, porque os nove pães trazem os dois.",
+        "Passe o multigrãos se alguém em casa tem alergia a castanha, porque ele leva castanha-do-pará."
+      ]
+    },
+    "cta": {
+      "text": "Entre no site oficial da Belive pelo botão, digite MAUAD no campo “Código do cupom” do carrinho e confira o desconto antes de pagar: 10% no site, em todas as formas de pagamento.",
+      "label": "Ir para a Belive com o cupom",
+      "url": "https://belivebefree.com.br/",
+      "sponsored": true
+    },
+    "coupon": "MAUAD",
+    "affiliate": "belive",
+    "editorialNote": "Preços e rótulos lidos na loja oficial da Belive. Podemos receber comissão pelo cupom MAUAD. Ninguém da equipe provou os pães.",
+    "relatedArticles": [
+      {
+        "slug": "belive-e-boa"
+      },
+      {
+        "slug": "bolinho-kids-belive-lancheira"
+      },
+      {
+        "slug": "cookies-sem-acucar-belive"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Belive vende nove pães sem glúten: três de forma de 400 g, quatro pãezinhos e duas bisnaguinhas. Pelo preço de tabela, a forma custa R$ 22,90 e os outros, R$ 20,90, mas por 100 g a forma sai por pouco mais da metade. O cupom Belive MAUAD dá 10% OFF e soma com os 5% do Pix."
+        ]
+      },
+      {
+        "heading": "Quanto sai cada pão, por pacote e por 100 g",
+        "paragraphs": [
+          "Os preços abaixo são os de tabela da loja oficial, lidos em 02/12, e as duas colunas da direita são a nossa conta com o cupom. Os pacotes têm pesos diferentes, então a comparação justa é por 100 g."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Pão",
+            "Pacote",
+            "Preço de tabela",
+            "Com MAUAD",
+            "Com MAUAD e Pix",
+            "Por 100 g (tabela)",
+            "Por 100 g (MAUAD e Pix)"
+          ],
+          "rows": [
+            [
+              "[Forma tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/)",
+              "400 g",
+              "R$ 22,90",
+              "R$ 20,61",
+              "R$ 19,58",
+              "R$ 5,73",
+              "R$ 4,89"
+            ],
+            [
+              "[Forma multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/)",
+              "400 g",
+              "R$ 22,90",
+              "R$ 20,61",
+              "R$ 19,58",
+              "R$ 5,73",
+              "R$ 4,89"
+            ],
+            [
+              "[Forma batata-doce](https://belivebefree.com.br/produto/pao-de-batata-doce-pao-de-forma-sem-gluten-sem-lactose-sem-leite-belive-400g/)",
+              "400 g",
+              "R$ 22,90",
+              "R$ 20,61",
+              "R$ 19,58",
+              "R$ 5,73",
+              "R$ 4,89"
+            ],
+            [
+              "[Pãozinho de batata](https://belivebefree.com.br/produto/pao-de-batata-sem-gluten-sem-leite-sem-lactose-paozinho-belive/)",
+              "198 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,56",
+              "R$ 9,03"
+            ],
+            [
+              "[Pãozinho de cebola](https://belivebefree.com.br/produto/pao-de-cebola-sem-gluten-sem-lactose-sem-leite-belive/)",
+              "200 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,45",
+              "R$ 8,93"
+            ],
+            [
+              "[Pãozinho de cenoura](https://belivebefree.com.br/produto/pao-de-cenoura-sem-gluten-sem-leite-zero-lactose-belive-200g/)",
+              "200 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,45",
+              "R$ 8,93"
+            ],
+            [
+              "[Brioche de coco](https://belivebefree.com.br/produto/pao-brioche-de-coco-pao-doce-sem-gluten-sem-leite-zero-lactose-belive-200g/)",
+              "200 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,45",
+              "R$ 8,93"
+            ],
+            [
+              "[Bisnaguinha tradicional](https://belivebefree.com.br/produto/bisnaguinha-sem-gluten-sem-lactose-sem-leite-com-vitaminas-tradicional-belive/)",
+              "200 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,45",
+              "R$ 8,93"
+            ],
+            [
+              "[Bisnaguinha multigrãos](https://belivebefree.com.br/produto/bisnaguinha-sem-gluten-sem-lactose-sem-leite-com-vitaminas-multigraos-belive/)",
+              "200 g",
+              "R$ 20,90",
+              "R$ 18,81",
+              "R$ 17,87",
+              "R$ 10,45",
+              "R$ 8,93"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O cupom tira 10% do valor dos produtos, e o Pix tira mais 5% sobre o que sobrou: 14,5% no total. Em dia de oferta, o preço do pacote fica abaixo da tabela, e o cupom soma com a oferta. O carrinho mostra o valor do dia.",
+          "Por 100 g, o pão de forma custa R$ 5,73 de tabela e o pãozinho ou a bisnaguinha, de R$ 10,45 a R$ 10,56. Quem compara só o preço do pacote vê R$ 2 de diferença; pelo peso, o mesmo dinheiro compra cerca de 80% mais pão de forma."
+        ],
+        "image": {
+          "src": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+          "alt": "Os nove pacotes de pão sem glúten da Belive: pão de forma tradicional, multigrãos e batata-doce, pãozinho de batata, cebola e cenoura, brioche de coco e bisnaguinhas tradicional e multigrãos",
+          "caption": "Os nove pães da linha, na ordem da tabela. Fotos oficiais da Belive.",
+          "objectFit": "contain",
+          "aspectRatio": 1
+        }
+      },
+      {
+        "heading": "Tabela nutricional dos pães de forma",
+        "paragraphs": [
+          "A porção do rótulo é de 50 g, uma fatia e meia. A tabela abaixo traz os valores por 100 g, como estão impressos nas fichas, para comparar com os pãezinhos na mesma base."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Por 100 g",
+            "Tradicional",
+            "Multigrãos",
+            "Batata-doce"
+          ],
+          "rows": [
+            [
+              "Calorias (kcal)",
+              "228",
+              "228",
+              "218"
+            ],
+            [
+              "Carboidratos (g)",
+              "37",
+              "34",
+              "37"
+            ],
+            [
+              "Açúcares totais (g)",
+              "4,4",
+              "4,8",
+              "4,5"
+            ],
+            [
+              "Açúcares adicionados (g)",
+              "4,4",
+              "4,8",
+              "4,3"
+            ],
+            [
+              "Proteínas (g)",
+              "4,4",
+              "4,7",
+              "3,6"
+            ],
+            [
+              "Gorduras totais (g)",
+              "6,9",
+              "8,4",
+              "6,2"
+            ],
+            [
+              "Gorduras saturadas (g)",
+              "1,5",
+              "1,8",
+              "1,4"
+            ],
+            [
+              "Fibras (g)",
+              "2",
+              "2,8",
+              "2"
+            ],
+            [
+              "Sódio (mg)",
+              "200",
+              "191",
+              "187"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O multigrãos tem um pouco mais de proteína, de gordura e de fibra que o tradicional, com as mesmas 228 kcal. O de batata-doce tem menos calorias e menos proteína. Nos três, a gordura trans é zero."
+        ]
+      },
+      {
+        "heading": "Tabela nutricional dos pãezinhos e das bisnaguinhas",
+        "paragraphs": [
+          "Aqui a porção do rótulo também é de 50 g: duas unidades, ou duas e um quarto no pãozinho de batata. Os valores são por 100 g."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Por 100 g",
+            "Calorias (kcal)",
+            "Açúcares adicionados (g)",
+            "Proteínas (g)",
+            "Gorduras totais (g)",
+            "Gorduras saturadas (g)",
+            "Fibras (g)",
+            "Sódio (mg)"
+          ],
+          "rows": [
+            [
+              "Pãozinho de batata",
+              "300",
+              "6,8",
+              "3,2",
+              "15",
+              "5,8",
+              "2,4",
+              "205"
+            ],
+            [
+              "Pãozinho de cebola",
+              "304",
+              "3,5",
+              "3,2",
+              "14",
+              "5,6",
+              "2,5",
+              "187"
+            ],
+            [
+              "Pãozinho de cenoura",
+              "304",
+              "5,9",
+              "3,5",
+              "14",
+              "5,7",
+              "2",
+              "204"
+            ],
+            [
+              "Brioche de coco",
+              "315",
+              "6,1",
+              "3,4",
+              "16",
+              "7",
+              "2,2",
+              "131"
+            ],
+            [
+              "Bisnaguinha tradicional",
+              "264",
+              "6",
+              "3,6",
+              "10",
+              "4,4",
+              "2,6",
+              "198"
+            ],
+            [
+              "Bisnaguinha multigrãos",
+              "262",
+              "5,8",
+              "4,3",
+              "10",
+              "4",
+              "2,7",
+              "209"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Os pãezinhos têm cerca de 300 kcal e de 14 a 16 g de gordura por 100 g, cerca do dobro do pão de forma, que tem de 6,2 a 8,4 g. As bisnaguinhas ficam no meio, com 10 g.",
+          "O nome engana no brioche: ele não é o mais doce da linha. O pãozinho de batata tem mais açúcar adicionado (6,8 g contra 6,1 g por 100 g), e o de cebola, o menos (3,5 g). O brioche tem a maior gordura saturada da linha (7 g por 100 g), com o selo \"alto em gordura saturada\" na frente do pacote, e o menor sódio.",
+          "Na tabela publicada do pãozinho de cebola, o sódio da porção de 50 g aparece maior que o de 100 g, o que não fecha. Por isso usamos só o valor por 100 g, 187 mg; confira o rótulo do pacote."
+        ]
+      },
+      {
+        "heading": "Ingredientes e alergênicos",
+        "paragraphs": [
+          "Os nove trazem \"NÃO CONTÉM GLÚTEN\" na lista de ingredientes da ficha. A tabela de alergênicos da Belive marca ovo e soja em todos e deixa a coluna de leite em branco, e nenhum tem leite de vaca na lista de ingredientes. Seis deles levam leite de coco."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Pão",
+            "Alérgicos declarados",
+            "Leite de coco na lista"
+          ],
+          "rows": [
+            [
+              "Forma tradicional",
+              "Soja e ovo",
+              "Não"
+            ],
+            [
+              "Forma multigrãos",
+              "Soja, ovo e castanha-do-pará",
+              "Não"
+            ],
+            [
+              "Forma batata-doce",
+              "Soja e ovo",
+              "Não"
+            ],
+            [
+              "Pãozinho de batata",
+              "Ovo e soja",
+              "Sim"
+            ],
+            [
+              "Pãozinho de cebola",
+              "Ovo e soja",
+              "Sim"
+            ],
+            [
+              "Pãozinho de cenoura",
+              "Ovo e soja",
+              "Sim"
+            ],
+            [
+              "Brioche de coco",
+              "Ovo e soja",
+              "Sim, e coco ralado"
+            ],
+            [
+              "Bisnaguinha tradicional",
+              "Ovo e soja",
+              "Sim"
+            ],
+            [
+              "Bisnaguinha multigrãos",
+              "Ovo e soja",
+              "Sim"
+            ]
+          ]
+        },
+        "emphasis": "O pão de forma multigrãos tem castanha-do-pará na lista, com chia, linhaça e quinoa. É o único dos nove com castanha.",
+        "postParagraphs": [
+          "A base dos nove é um mix de farinha de arroz, amido modificado e féculas de mandioca e de batata, com óleo, ovo em pó e açúcar. O pão de forma tradicional e o multigrãos levam também açúcar mascavo. Todos usam os conservantes propionato de cálcio e ácido sórbico.",
+          "A Belive informa que os pães são sem lactose e sem proteína do leite, e os indica para celíacos e para quem tem alergia à proteína do leite de vaca. Quem tem doença celíaca ou alergia confere o rótulo e fala com o médico ou nutricionista."
+        ],
+        "image": {
+          "src": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+          "alt": "Trecho dos pães na tabela de alergênicos da Belive, com ovo e soja marcados nos nove pães e outras castanhas no pão de forma multigrãos",
+          "caption": "Os pães na tabela de alergênicos publicada pela Belive.",
+          "objectFit": "contain"
+        }
+      },
+      {
+        "heading": "Validade e como vem cada pacote",
+        "paragraphs": [
+          "A ficha do pão de forma diz \"pacote de 400 g com 120 dias de validade\", e o pão vem fatiado. As fichas dos pãezinhos e das bisnaguinhas não trazem o prazo: a data fica no pacote.",
+          "Pela ficha, o pãozinho de batata vem em pacote de 198 g, com cerca de 9 unidades pequenas. Os outros pacotes são de 200 g: cerca de 9 unidades no de cebola, 8 no de cenoura e no brioche de coco e 7 nas bisnaguinhas. A loja sugere aquecer no micro-ondas ou na airfryer antes de comer."
+        ]
+      },
+      {
+        "heading": "Combos e Kit COMPLETÃO: quando compensa",
+        "paragraphs": [
+          "No preço de tabela, o combo custa o mesmo que os pacotes avulsos: 4 pães de forma saem a R$ 91,60, ou R$ 22,90 cada. No preço de tabela, portanto, o combo não dá desconto. Em dia de oferta, compare no carrinho o combo com a mesma quantidade de pacotes avulsos, porque um pode sair mais barato que o outro."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Combo",
+            "Pacotes",
+            "Preço de tabela",
+            "Com MAUAD",
+            "Com MAUAD e Pix"
+          ],
+          "rows": [
+            [
+              "[Forma tradicional](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/), [multigrãos](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/) ou [batata-doce](https://belivebefree.com.br/produto/combo-pao-de-batata-doce-pao-de-forma-sem-gluten-sem-lactose-sem-leite-belive-4-pacotes/)",
+              "4 de 400 g",
+              "R$ 91,60",
+              "R$ 82,44",
+              "R$ 78,32"
+            ],
+            [
+              "[Pãozinho de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-4-pacotes/), [cebola](https://belivebefree.com.br/produto/combo-pao-de-cebola-sem-gluten-sem-lactose-sem-leite-belive/), [cenoura](https://belivebefree.com.br/produto/combo-pao-de-cenoura-sem-gluten-sem-leite-zero-lactose-belive-4-pacotes/) ou [brioche](https://belivebefree.com.br/produto/combo-pao-doce-de-coco-brioche-sem-gluten-sem-leite-zero-lactose-belive-4-pacotes/)",
+              "4",
+              "R$ 83,60",
+              "R$ 75,24",
+              "R$ 71,48"
+            ],
+            [
+              "[Bisnaguinha tradicional](https://belivebefree.com.br/produto/combo-bisnaguinha-sem-gluten-sem-leite-com-vitaminas-tradicional-belive/)",
+              "4 de 200 g",
+              "R$ 83,60",
+              "R$ 75,24",
+              "R$ 71,48"
+            ],
+            [
+              "[Pãozinho de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/)",
+              "6 de 198 g",
+              "R$ 125,40",
+              "R$ 112,86",
+              "R$ 107,22"
+            ],
+            [
+              "5 pãezinhos sortidos",
+              "5",
+              "R$ 104,50",
+              "R$ 94,05",
+              "R$ 89,35"
+            ],
+            [
+              "Pães variados",
+              "4",
+              "R$ 87,60",
+              "R$ 78,84",
+              "R$ 74,90"
+            ],
+            [
+              "[Kit Pães COMPLETÃO](https://belivebefree.com.br/produto/kit-paes-sem-gluten-sem-lactose-sem-leite-completao-belive-10-pacotes/)",
+              "11",
+              "R$ 207,50",
+              "R$ 186,75",
+              "R$ 177,41"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O Kit COMPLETÃO é o único que sai abaixo dos avulsos no preço de tabela. A lista da ficha traz 11 pacotes: 2 de forma tradicional, 1 de multigrãos, 1 de batata-doce, 2 de pãozinho de batata, 1 de cebola, 1 de cenoura, 1 de brioche de coco e uma bisnaguinha de cada sabor. Comprados avulsos, esses 11 somam R$ 237,90; o kit custa R$ 30,40 a menos.",
+          "Os dois combos sortidos também custam de tabela a soma dos avulsos. O de 5 pãezinhos traz brioche de coco, bisnaguinha tradicional e pãozinho de batata, de cebola e de cenoura; o de pães variados, forma tradicional, forma multigrãos, bisnaguinha tradicional e pãozinho de batata."
+        ]
+      },
+      {
+        "heading": "Lancheira: bisnaguinha ou pãozinho",
+        "paragraphs": [
+          "Pelo rótulo, a porção de duas bisnaguinhas tem 132 kcal e 3 g de açúcar adicionado na tradicional, e a multigrãos tem um pouco mais de proteína. Duas unidades de pãozinho de cebola têm 152 kcal e 1,7 g de açúcar adicionado, e o de batata, com duas e um quarto, 150 kcal e 3,4 g. Pela porção, a bisnaguinha tem menos calorias e menos gordura (5 g contra 7 g); o pãozinho de cebola tem menos açúcar adicionado.",
+          "O preço é o mesmo, R$ 20,90 de tabela por pacote. Para o lanche doce da escola, o bolinho kids tem um guia próprio: [bolinho kids da Belive na lancheira](/reviews/bolinho-kids-belive-lancheira)."
+        ]
+      },
+      {
+        "heading": "Onde comprar com o cupom",
+        "paragraphs": [
+          "A compra é no site oficial da Belive. Digite o cupom Belive MAUAD no campo \"Código do cupom\" do carrinho e clique em \"Aplicar cupom\": são 10% OFF em todo o site, para cliente novo e antigo, em todas as formas de pagamento. O [passo a passo do cupom](/reviews/cupom-belive-como-usar) mostra onde fica o campo.",
+          "O frete grátis depende da região, pela página de regras da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. A faixa conta o valor antes do cupom. O Kit COMPLETÃO, a R$ 207,50 de tabela, passa sozinho da faixa de R$ 170; um combo de quatro pacotes não chega a ela.",
+          "A Belive também vende no Mercado Livre, mas lá o cupom não vale. As condições do código estão na [página do cupom Belive](/cupons/belive)."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "emphasis": "Para render mais por real, o pão de forma: R$ 4,89 por 100 g com o cupom e o Pix. Para o café da manhã com pão de porção, o pãozinho de cebola é o que tem menos açúcar adicionado.",
+        "bullets": [
+          "Pão para sanduíche: a forma de 400 g, que vem fatiada e tem 120 dias de validade.",
+          "Mais fibra e proteína no pão de forma: o multigrãos, desde que ninguém em casa tenha alergia a castanha.",
+          "Menos açúcar adicionado: o pãozinho de cebola, com 3,5 g por 100 g.",
+          "Menos gordura entre os pães de porção: as bisnaguinhas, com 10 g por 100 g.",
+          "Experimentar a linha toda: o Kit COMPLETÃO, que sai R$ 30,40 abaixo dos 11 pacotes avulsos."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O pão sem glúten da Belive tem leite? Nenhum dos nove tem leite de vaca na lista de ingredientes. Os quatro pãezinhos e as duas bisnaguinhas levam leite de coco.",
+          "O pão sem glúten da Belive tem açúcar? Tem. Os nove trazem açúcar na lista, de 3,5 g a 6,8 g de açúcar adicionado por 100 g. O pãozinho de cebola tem menos, e o de batata, mais.",
+          "O pão da Belive é sem lactose? A Belive informa que os pães são sem lactose e sem proteína do leite. Quem tem doença celíaca ou alergia confere o rótulo e fala com o médico ou nutricionista.",
+          "O pão sem glúten da Belive tem ovo? Tem. Os nove têm ovo e soja pela tabela de alergênicos da loja.",
+          "Qual pão da Belive sai mais barato? Por 100 g, o pão de forma: R$ 5,73 de tabela, contra R$ 10,45 a R$ 10,56 dos pãezinhos e das bisnaguinhas.",
+          "Qual a validade do pão sem glúten da Belive? A ficha do pão de forma informa 120 dias. A dos pãezinhos e das bisnaguinhas não traz o prazo, que vem impresso no pacote.",
+          "O cupom MAUAD vale nos combos e no kit? Vale. O código dá 10% OFF em todo o site oficial, combos e kit incluídos, e soma com o desconto do Pix."
         ]
       }
     ]

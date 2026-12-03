@@ -2,8 +2,8 @@
   "id": 1533,
   "slug": "presente-de-natal-para-namorado-ou-marido",
   "locale": "pt",
-  "title": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta e térmica, com a troca de cada loja",
-  "seoTitle": "Presente de Natal para namorado ou marido: ideias por preço",
+  "title": "Presente de Natal para namorado ou marido: ideias por faixa de preço",
+  "seoTitle": "Presente de Natal para namorado ou marido por preço",
   "type": "Guia de Presentes",
   "category": "guias-praticos-utilidade",
   "reviewKind": "guia",
@@ -18,7 +18,7 @@
   "metaDescription": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta, térmica e capinha, com o código de cada loja e a troca.",
   "publishedAt": "1 de dezembro de 2026",
   "publishedAtISO": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
@@ -42,7 +42,7 @@
     {
       "heading": "Como ler as faixas",
       "paragraphs": [
-        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
+        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o valor de lista cheio do frasco de 200 ml (R$ 69,90) e seus múltiplos, porque a loja vende sempre em formato promocional. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 10%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 12% em compras a partir de R$ 99,90."
       ]
     },
     {
@@ -205,7 +205,7 @@
     {
       "heading": "Frete e prazo",
       "paragraphs": [
-        "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
+        "A Barbour's publica frete grátis por região na página de política de frete, mas o valor final só fecha na etapa de entrega do checkout. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
         "O prazo é o que a loja informa depois do CEP. No carrinho, confira a data de entrega; nenhuma das três lojas promete chegada até o Natal."
       ]
     },

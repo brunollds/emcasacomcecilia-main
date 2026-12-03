@@ -11,10 +11,39 @@ import { compareReviewsNewestFirst, isListedInLocale, isListedInPortuguese } fro
 // Preserva o relatedContent curado manualmente quando existe; sem ele, busca até 6 artigos publicados da loja no idioma da
 // página (artigos exclusivos da loja antes dos comparativos de várias lojas, do mais novo para o mais antigo). Em PT, quando
 // a loja tem subpágina (/reviews/loja/<marca>, a partir de 3 artigos), devolve também o endereço e o total para o "Ver todos".
+// O item curado sem `title` ganha o H1 atual do artigo em português da `url`, como os relacionados dos artigos
+// (resolveRelatedArticleLinks): assim o link acompanha quando o título do artigo muda.
 
 export const MAX_AUTO_STORE_RELATED = 6;
 
-export type StoreRelatedItem = NonNullable<Coupon['relatedContent']>[number];
+type CuratedStoreRelatedItem = NonNullable<Coupon['relatedContent']>[number];
+
+// O que a página recebe: o título sempre resolvido.
+export type StoreRelatedItem = Omit<CuratedStoreRelatedItem, 'title'> & { title: string };
+
+const PORTUGUESE_REVIEW_URL = /^\/reviews\/([a-z0-9-]+)$/;
+
+function resolveCuratedItem(
+  item: CuratedStoreRelatedItem,
+  storeSlug: string,
+  reviews: readonly Review[]
+): StoreRelatedItem {
+  if (item.title) return { ...item, title: item.title };
+  const slug = PORTUGUESE_REVIEW_URL.exec(item.url)?.[1];
+  const review = slug
+    ? reviews.find(
+        (candidate) => candidate.slug === slug && !candidate.draft && (!candidate.locale || candidate.locale === 'pt')
+      )
+    : undefined;
+  // As páginas de loja saem no build (dynamicParams = false): o erro para o build, e o link sem título nunca vai ao ar.
+  if (!review) {
+    throw new Error(
+      `relatedContent de "${storeSlug}": ${item.url} não é /reviews/<slug> de um artigo publicado em português. ` +
+        'Corrija a url ou escreva o title do item em src/lib/couponsData.ts.'
+    );
+  }
+  return { ...item, title: review.title };
+}
 
 export type ResolvedStoreRelatedContent = {
   items: StoreRelatedItem[];
@@ -42,7 +71,7 @@ export function resolveStoreRelatedContent(
   const manual = coupon.relatedContent;
   const items: StoreRelatedItem[] =
     manual && manual.length > 0
-      ? manual
+      ? manual.map((item) => resolveCuratedItem(item, coupon.slug, reviews))
       : storeReviews.slice(0, MAX_AUTO_STORE_RELATED).map((review) => ({
           title: review.title,
           url: getReviewCanonicalPathname(review),

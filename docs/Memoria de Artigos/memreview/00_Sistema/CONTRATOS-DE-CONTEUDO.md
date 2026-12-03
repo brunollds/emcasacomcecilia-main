@@ -55,3 +55,4 @@
   - Formato no JSON: item 5 da seção 2 do Job 4.
 - **`seoTitle` (SERP Title):**
   - Usado para recuar o título nos motores de busca e evitar canibalizar a página transacional `/cupons/<marca>` se estiverem disputando o mesmo termo.
+  - Faz a mesma promessa do H1 em menos palavras, sem final de método ("pelo rótulo", "preço por grama"). A medida é a largura, e não o número de caracteres: o `<title>` final cabe em 590 px em Google Sans 22 px (`REGRAS-GLOBAIS.md`, seção 2; medir com `npm run title:width -- "<título>"`).

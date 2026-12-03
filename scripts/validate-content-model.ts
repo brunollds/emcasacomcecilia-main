@@ -48,6 +48,8 @@ import {
 } from './review-prose-checks';
 import proseBaselineJson from './review-prose-baseline.json';
 import snippetBaselineJson from './review-snippet-baseline.json';
+import { getTitleWidthProblems } from './review-title-width';
+import titleWidthBaselineJson from './review-title-width-baseline.json';
 import { findDuplicateKeys } from './json-duplicate-keys';
 import { affiliateProblems, staleCodeWarnings, storeFieldProblems } from './multi-store-checks';
 import { getRequiredStylingProblems } from './styling-required';
@@ -1041,6 +1043,12 @@ for (const slug of Object.keys(SNIPPET_EXCEPTION_SLUGS)) {
   if (!portugueseSlugs.has(slug)) {
     reportError({ type: 'review', id: -1, slug, message: 'SNIPPET_EXCEPTION_SLUGS cita um artigo em português que não existe' });
   }
+}
+
+// Título de busca até 600 px no Google, nos artigos publicados em alfabeto latino (scripts/review-title-width.ts). Os que
+// já passavam disso em 02/12/2026 ficam em scripts/review-title-width-baseline.json, que só encolhe.
+for (const { id, slug, message } of getTitleWidthProblems(publishedReviews, titleWidthBaselineJson)) {
+  reportError({ type: 'review', id, slug, message });
 }
 
 // Subtítulo curto em todo idioma, rascunho inclusive.

@@ -2,8 +2,8 @@
   "id": 629,
   "slug": "bolinho-kids-belive-lancheira",
   "locale": "pt",
-  "title": "Bolinho kids da Belive para a lancheira: sabores, preço e o que diz o rótulo",
-  "seoTitle": "Bolinho kids da Belive para a lancheira: preço e rótulo",
+  "title": "Bolinho kids da Belive para a lancheira: calorias, açúcar, adoçantes e preço",
+  "seoTitle": "Bolinho kids da Belive na lancheira: calorias, açúcar e preço",
   "type": "Guia de Produto",
   "category": "guias-praticos-utilidade",
   "reviewKind": "guia",
@@ -168,7 +168,7 @@
         "Os preços abaixo são os de cartão no site da Belive."
       ],
       "comparisonTable": {
-        "caption": "Preço de cartão no site da Belive, conferido em 22/11",
+        "caption": "Preço de cartão no site da Belive, conferido em 02/12",
         "headers": [
           "Item",
           "Peso",
@@ -223,8 +223,7 @@
       },
       "postParagraphs": [
         "O morango tem o mesmo preço do brigadeiro, na unidade e no kit de 10. O [bolinho adulto Special de chocolate](https://belivebefree.com.br/produto/bolinho-de-chocolate-com-cobertura-sem-gluten-sem-acucar-sem-leite-belive/), com cobertura e 45 g, também custa R$ 6,97.",
-        "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive).",
-        "A loja anuncia \"Black November, até 30%\" na página inicial. Confira se o desconto vale para estes bolinhos antes de comprar."
+        "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive)."
       ],
       "image": {
         "src": "/images/reviews/belive/bolinho-kids-belive-fotos-2810.webp",
@@ -266,5 +265,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-02"
 }

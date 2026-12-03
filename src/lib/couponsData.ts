@@ -95,8 +95,10 @@ interface CouponBase {
   // Tira a loja só da vitrine da home em português (a bolinha e o painel dela). Ela segue em /cupons, na página
   // dela, nas bolinhas de /reviews, na subpágina /reviews/loja, nas homes dos outros idiomas e nos artigos.
   hideFromPortugueseHome?: true;
+  // "Leia antes de comprar" curado. Sem `title`, o item mostra o H1 atual do artigo em português, achado pelo slug
+  // da `url` (/reviews/<slug>), e acompanha quando o título muda; `title` só para um rótulo próprio, mais curto que o H1.
   relatedContent?: {
-    title: string;
+    title?: string;
     url: string;
     type: 'review' | 'post';
     publishedAt: string;
@@ -253,7 +255,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todos os produtos, com todas as formas de pagamento',
     longDescription:
       'O cupom DAMIE CECILIA12 dá 12% OFF em todos os produtos do site, para quem compra pela primeira vez e para quem já é cliente, e soma com os 10% do Pix e com as promoções do site; não soma com outro cupom. Testado no carrinho.',
-    metaTitle: 'Cupom DAMIE: 12% OFF com CECILIA12, soma com Pix',
+    metaTitle: 'Cupom DAMIE: CECILIA12 12% OFF, soma com Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom DAMIE: CECILIA12 dá 12% OFF em todos os produtos para cliente novo ou antigo, soma com os 10% do Pix e com as promoções; não soma com outro cupom.',
@@ -394,25 +396,25 @@ const STORE_COUPONS: Coupon[] = [
         title: 'Minha experiência: Poltronas Reclináveis DAMIE',
         url: '/reviews/poltronas-reclinaveis-damie-vale-o-investimento',
         type: 'review',
-        publishedAt: '2025-04-17',
+        publishedAt: '2026-04-17',
       },
       {
         title: 'Review: Sofá Modular DAMIE',
         url: '/reviews/sofa-damie-na-caixa-vale-a-pena-o-modular',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
       {
         title: 'Review: Poltrona Moon DAMIE',
         url: '/reviews/poltrona-moon-design-que-parece-obra-de-arte',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
       {
         title: 'Review: Poltrona Levita DAMIE',
         url: '/reviews/poltrona-levita-o-topo-da-tecnologia-e-conforto',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
     ],
     monthlyHighlight: {
@@ -445,7 +447,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'cápsulas, máquinas e acessórios da loja oficial',
     longDescription:
       'O cupom Dolce Gusto CECI dá 10% OFF na loja oficial Nescafé Dolce Gusto em compras a partir de R$ 100, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções, inclusive nas máquinas. Testado numa Mini Me 2.0 em promoção, de R$ 359,90, com R$ 35,99 de desconto.',
-    metaTitle: 'Cupom Dolce Gusto: 10% OFF com CECI',
+    metaTitle: 'Cupom Dolce Gusto: CECI 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Dolce Gusto: CECI dá 10% OFF na loja oficial em compras a partir de R$ 100, para cliente novo ou antigo, e soma com as promoções.',
@@ -576,7 +578,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-07-03',
       },
       {
-        title: 'Dolce Gusto é confiável? O que observar antes de comprar',
         url: '/reviews/dolce-gusto-e-confiavel',
         type: 'review',
         publishedAt: '2026-07-14',
@@ -660,12 +661,10 @@ const STORE_COUPONS: Coupon[] = [
     get lastVerified() {
       return getLatestYesStyleVerifiedAtISO();
     },
+    // O mesmo título da página /cupons/yesstyle (titleTemplate do PT em yesstyleCopy.ts).
     get metaTitle() {
       const r = getPrimaryRewardCode();
-      const d = new Date(`${this.lastVerified}T00:00:00Z`);
-      const months = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
-      const monthYear = `${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
-      return `Cupom YesStyle ${monthYear}: ${r.code} — Até ${r.newCustomerDiscount}% Extra Cumulativo`;
+      return `Cupom YesStyle + Reward Code ${r.code}: até ${r.newCustomerDiscount}%`;
     },
     get metaDescription() {
       const r = getPrimaryRewardCode();
@@ -771,7 +770,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'produtos Nestlé Nutre, como a linha Nutren, exceto Alfamino, Alfaré e fórmulas infantis de 0 a 12 meses',
     longDescription:
       'O cupom Nestlé Nutre CECI dá 10% OFF na loja oficial, em linhas como a Nutren, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções; não vale em Alfamino, Alfaré nem fórmulas infantis de 0 a 12 meses. Testado na Semana Black Friday: entrou sobre o preço da campanha, com 10% a menos no total.',
-    metaTitle: 'Cupom Nestlé Nutre: 10% OFF com CECI',
+    metaTitle: 'Cupom Nestlé Nutre: CECI 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Nestlé Nutre: CECI dá 10% OFF para cliente novo ou antigo e soma com as promoções. Fora Alfamino, Alfaré e fórmulas infantis de 0 a 12 meses.',
@@ -891,25 +890,21 @@ const STORE_COUPONS: Coupon[] = [
     featured: false,
     relatedContent: [
       {
-        title: 'Como usar o cupom CECI na Nestlé Nutre: 10% de desconto',
         url: '/reviews/cupom-ceci-nestle-nutre-como-usar',
         type: 'review',
         publishedAt: '2026-07-10',
       },
       {
-        title: 'Nestlé Nutre é confiável? O que observar antes de comprar',
         url: '/reviews/nestle-nutre-e-confiavel',
         type: 'review',
         publishedAt: '2026-08-05',
       },
       {
-        title: 'Cupom Nestlé Nutre primeira compra: CECI dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-nestle-nutre-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Nutren Senior: qual tamanho e qual forma de compra compensam (370 g, 740 g, kit, combo ou assinatura)',
         url: '/reviews/nutren-senior-kit-combo-ou-assinatura',
         type: 'review',
         publishedAt: '2026-10-28',
@@ -944,7 +939,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site I Wanna Sleep',
     longDescription:
       'O cupom I Wanna Sleep CECIEMCASA dá 10% OFF em todo o site (travesseiros, cobertores, pillow top e acessórios), para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções da loja. Testado numa Caracol Sleep Mask.',
-    metaTitle: 'Cupom I Wanna Sleep: CECIEMCASA dá 10% OFF + Pix',
+    metaTitle: 'Cupom I Wanna Sleep: CECIEMCASA 10% OFF + Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom I Wanna Sleep (IWS): CECIEMCASA dá 10% OFF em todo o site oficial para cliente novo ou antigo, somando com promoções e os 5% do Pix.',
@@ -966,97 +961,81 @@ const STORE_COUPONS: Coupon[] = [
       'A I Wanna Sleep é uma marca focada em produtos para sono, conforto e bem-estar do quarto, como colchões, travesseiros, lençóis e acessórios pensados para rotinas de descanso. O cupom CECIEMCASA entra como benefício para quem acompanha o Em Casa com Cecília e quer economizar no site oficial. Como regras de desconto, frete e aplicação podem variar por campanha e produto, a recomendação é sempre conferir o desconto no checkout antes de finalizar a compra.',
     relatedContent: [
       {
-        title: 'Como usar o cupom CECIEMCASA na I Wanna Sleep: 10% de desconto',
         url: '/reviews/cupom-ceciemcasa-i-wanna-sleep-como-usar',
         type: 'review',
         publishedAt: '2026-07-07',
       },
       {
-        title: 'Cupom I Wanna Sleep primeira compra: CECIEMCASA dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-i-wanna-sleep-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Black Friday I Wanna Sleep 2026: o que comprar e o cupom CECIEMCASA',
         url: '/reviews/black-friday-i-wanna-sleep',
         type: 'review',
         publishedAt: '2026-10-10',
       },
       {
-        title: 'I Wanna Sleep é boa? Travesseiros, melatonina e o que vale comprar da marca',
         url: '/reviews/i-wanna-sleep-e-boa',
         type: 'review',
         publishedAt: '2026-11-04',
       },
       {
-        title: 'I Wanna Sleep é confiável? O que observar antes de comprar',
         url: '/reviews/i-wanna-sleep-e-confiavel',
         type: 'review',
         publishedAt: '2026-08-14',
       },
       {
-        title: 'I Wanna Sleep no Reclame Aqui: nota, reclamações e o que os dados mostram',
         url: '/reviews/i-wanna-sleep-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-24',
       },
       {
-        title: 'Qual travesseiro escolher? Guia das linhas I Wanna Sleep por posição, material e altura',
         url: '/reviews/qual-travesseiro-escolher-guia-linhas-i-wanna-sleep',
         type: 'review',
         publishedAt: '2026-09-04',
       },
       {
-        title: 'Qual Cobertor Escolher? As opções da I Wanna Sleep',
         url: '/reviews/qual-cobertor-escolher-guia-linhas-i-wanna-sleep',
         type: 'review',
         publishedAt: '2026-09-07',
       },
       {
-        title: 'Travesseiro I Wanna Sleep ou Ortobom: qual escolher por material, altura e jeito de dormir',
         url: '/reviews/i-wanna-sleep-ou-ortobom',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Travesseiro I Wanna Sleep ou Emma (e Ortobom): qual escolher pelo seu jeito de dormir',
         url: '/reviews/travesseiro-i-wanna-sleep-ou-emma',
         type: 'review',
         publishedAt: '2026-10-12',
       },
       {
-        title: 'Pillow Top Magnum IWS vale a pena? Guia para colchão duro',
         url: '/reviews/pillow-top-magnum-iws-colchao-dor-nas-costas',
         type: 'review',
         publishedAt: '2026-10-03',
       },
       {
-        title: 'Cobertor Igloo da I Wanna Sleep: lado gelado, lado quente e primeira noite',
         url: '/reviews/i-wanna-sleep-cobertor-igloo-ficha-tecnica',
         type: 'review',
         publishedAt: '2026-07-16',
       },
       {
-        title: 'Melatonina Líquida IWS 30 ml: ficha do rótulo e preço',
         url: '/reviews/melatonina-liquida-iws-ficha-tecnica',
         type: 'review',
         publishedAt: '2026-08-20',
       },
       {
-        title: 'Melatonina Gummy IWS: para que serve, como tomar e cuidados',
         url: '/reviews/melatonina-gummy-iws-para-que-serve-como-tomar',
         type: 'review',
         publishedAt: '2026-08-26',
       },
       {
-        title: 'SleepSpray Kidz IWS: Como Funciona o Spray para Travesseiro e o Ritual do Sono Infantil',
         url: '/reviews/sleepspray-kidz-iws-como-funciona-ritual-do-sono',
         type: 'review',
         publishedAt: '2026-09-29',
       },
       {
-        title: 'Aliv Head Gel IWS: máscara térmica fria ou quente, como usar e para quem serve',
         url: '/reviews/aliv-head-gel-iws-mascara-termica-enxaqueca',
         type: 'review',
         publishedAt: '2026-08-04',
@@ -1280,14 +1259,13 @@ const STORE_COUPONS: Coupon[] = [
     featured: false,
     relatedContent: [
       {
-        title: 'Como usar o cupom Magalu da Cecília',
         url: '/reviews/cupom-magalu-em-casa-com-cecilia',
         type: 'review',
         publishedAt: '2026-07-17',
       },
-      { title: 'Black Friday Magalu 2026: é 27 de novembro, as ofertas antecipadas já estão no ar e qual código da Cecília usar', url: '/reviews/black-friday-magalu', type: 'review', publishedAt: '2026-10-11' },
-      { title: 'Cupom Magalu primeira compra: os códigos valem para cliente novo e antigo', url: '/reviews/cupom-magalu-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
-      { title: 'Magazine Você é confiável? É golpe? Como funciona a loja de influenciador do Magalu', url: '/reviews/magazine-voce-e-confiavel', type: 'review', publishedAt: '2026-10-12' },
+      { url: '/reviews/black-friday-magalu', type: 'review', publishedAt: '2026-10-11' },
+      { url: '/reviews/cupom-magalu-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
+      { url: '/reviews/magazine-voce-e-confiavel', type: 'review', publishedAt: '2026-10-12' },
     ],
     monthlyHighlight: {
       scope: 'na loja Magazine Você da Cecília',
@@ -1328,7 +1306,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: "todo o site Let's Eat It",
     longDescription:
       'O cupom Let\'s Eat It MAUAD dá 5% OFF no site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, a pré-venda e os 5% do Pix, e vale em todas as formas de pagamento. Testado no carrinho.',
-    metaTitle: "Cupom Let's Eat It: 5% OFF com MAUAD + Pix",
+    metaTitle: "Cupom Let's Eat It: MAUAD 5% OFF + Pix",
     metaTitleMonth: true,
     metaDescription:
       'Cupom Let\'s Eat It: MAUAD dá 5% OFF no site oficial para cliente novo ou antigo, somando com promoções, pré-venda e os 5% do Pix.',
@@ -1525,7 +1503,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compras online na Insider, exceto lançamentos',
     longDescription:
       'O cupom Insider EMCASACOMCECILIA dá 15% OFF na primeira compra e nas seguintes, sem valor mínimo, nos produtos elegíveis da loja online: o desconto não diminui para quem já é cliente. Vale também no Outlet e nos kits elegíveis em promoção. Não vale em lançamentos nem na loja física, e a loja aceita um cupom por pedido.',
-    metaTitle: 'Cupom Insider: 15% OFF com EMCASACOMCECILIA',
+    metaTitle: 'Cupom Insider: EMCASACOMCECILIA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Insider: 15% OFF com EMCASACOMCECILIA na primeira compra e nas seguintes, sem mínimo. Vale no Outlet. Não vale em lançamentos.',
@@ -1712,7 +1690,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link principal, código de indicação e campanhas vigentes',
     longDescription:
       'O 4CW5Y é o código de indicação da Cecília: abre uma seleção da SHEIN com promoções e descontos. O botão abaixo já leva até ela; se preferir, copie o código e pesquise no app ou no site. Outras campanhas estão disponíveis abaixo.',
-    metaTitle: 'SHEIN: 4CW5Y na busca (ofertas) e K49L457 (50% para novos)',
+    metaTitle: 'SHEIN: 4CW5Y na busca e campanha K49L457',
     metaDescription:
       'Indicação SHEIN 4CW5Y: use o link da Cecília ou pesquise 4CW5Y na busca para ver a seleção de ofertas. Campanha K49L457: cupom de 50% para novos.',
     eligibleCategories:
@@ -1807,7 +1785,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link da Cecília para as promoções da loja',
     longDescription:
       'O Em Casa com Cecília não tem cupom na Temu: o botão abaixo abre a loja pelo link da Cecília, com as promoções que estiverem no ar. O preço e o desconto de cada produto são os que a Temu mostra na página e no carrinho.',
-    metaTitle: 'Cupom Temu? Promoções pelo link da Cecília, frete e devolução',
+    metaTitle: 'Cupom Temu? Ofertas ativas, frete e devolução',
     metaDescription:
       'Link da Cecília para a Temu: promoções da loja, frete grátis a partir de R$ 69 e devolução em até 90 dias da compra. Não há cupom nosso na Temu.',
     eligibleCategories: 'Todas as categorias da Temu; cada promoção vale para os produtos que a loja indicar',
@@ -1891,7 +1869,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link da Cecília para as promoções da loja',
     longDescription:
       'O Em Casa com Cecília não tem cupom no AliExpress: o botão abaixo abre a loja pelo link da Cecília, com as promoções que estiverem no ar. O preço, o frete e o prazo de cada produto são os que o AliExpress mostra na página dele.',
-    metaTitle: 'Cupom AliExpress? Promoções pelo link da Cecília e devolução',
+    metaTitle: 'Cupom AliExpress? Ofertas ativas, frete e devolução',
     metaDescription:
       'Link da Cecília para o AliExpress: promoções da loja, frete e prazo na página de cada produto e as regras de devolução. Não há cupom nosso no AliExpress.',
     eligibleCategories: 'Todas as categorias do AliExpress; cada promoção vale para os produtos que a loja indicar',
@@ -1975,7 +1953,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'até 80% OFF no plano mensal do Proton Mail, Pass e Drive e até 70% no VPN pelos links da Cecília',
     longDescription:
       'A Proton tem até 80% OFF pelos links da Cecília, e o desconto muda com o produto e o prazo: Mail, Pass e Drive chegam a 80% no plano mensal, o Proton VPN a 70% no de 2 anos e o Lumo a 23% no de 1 ano. É só tocar no botão do produto, escolher o plano e assinar, sem código para copiar. E, se não gostar, a Proton devolve o valor da assinatura se o reembolso for pedido em até 30 dias.',
-    metaTitle: 'Cupom Proton? Até 80% OFF pelo link da Cecília',
+    metaTitle: 'Cupom Proton? Até 80% em Mail e Drive, até 70% em VPN',
     metaDescription:
       'Proton com até 80% OFF no mensal de Mail, Pass e Drive e até 70% no VPN pelos links da Cecília, sem código e com reembolso em até 30 dias.',
     eligibleCategories: 'Planos pagos do Proton VPN, Proton Mail, Proton Pass, Proton Drive e Lumo',
@@ -2085,7 +2063,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'chocolates, presentes e produtos da loja',
     longDescription:
       'Código da Cecília para economizar em compras de chocolates, presentes e produtos da Kopenhagen.',
-    metaTitle: 'Cupom Kopenhagen 10% OFF • CECILIA10 ativo • Em Casa com Cecília',
+    metaTitle: 'Cupom Kopenhagen: CECILIA10 10% OFF',
     metaDescription:
       'Cupom Kopenhagen com 10% OFF. Use CECILIA10 no checkout para economizar em chocolates, presentes e produtos da loja.',
     eligibleCategories:
@@ -2154,7 +2132,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'suplementos no site oficial da Probiótica',
     longDescription:
       'O cupom Probiótica PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste, o Hiper 100% Whey de 900 g em promoção caiu de R$ 124,90 para R$ 116,16.',
-    metaTitle: 'Cupom Probiótica: até 10% OFF com PRO10EMCASACOMCECILIA',
+    metaTitle: 'Cupom Probiótica: PRO10EMCASACOMCECILIA até 10%',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Probiótica: PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial e soma com até 5% no Pix, para cliente novo ou antigo.',
@@ -2173,55 +2151,46 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Cupom Probiótica primeira compra: PRO10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-probiotica-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Como usar o cupom PRO10EMCASACOMCECILIA na Probiótica: até 10% de desconto',
         url: '/reviews/cupom-probiotica-como-usar',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Black Friday Probiótica 2026: qual whey e creatina comprar no Novembro PRO e quanto o cupom PRO10EMCASACOMCECILIA tira',
         url: '/reviews/black-friday-probiotica',
         type: 'review',
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Whey Probiótica: qual escolher entre 100% Pure, Zero Lactose, Hiper e Iso Pro',
         url: '/reviews/whey-probiotica-qual-escolher',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'Creatina Probiótica: qual versão compensa pelo preço por 100 g e pelo rótulo',
         url: '/reviews/creatina-probiotica-qual-compensa',
         type: 'review',
         publishedAt: '2026-10-28',
       },
       {
-        title: 'Probiótica é boa? O whey, a creatina e o que vale comprar da marca',
         url: '/reviews/probiotica-e-boa',
         type: 'review',
         publishedAt: '2026-11-02',
       },
       {
-        title: 'Probiótica no Reclame Aqui: nota, reclamações e o que os dados mostram',
         url: '/reviews/probiotica-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação',
         url: '/reviews/probiotica-e-confiavel',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Probiótica ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina',
         url: '/reviews/probiotica-ou-integralmedica',
         type: 'review',
         publishedAt: '2026-10-28',
@@ -2355,8 +2324,9 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'suplementos no site oficial da Max Titanium',
     longDescription:
       'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. O brinde continua se o valor final atingir o mínimo da faixa do brinde.',
-    metaTitle: 'Cupom Max Titanium: até 10% OFF com MAX10EMCASACOMCECILIA',
-    metaTitleMonth: true,
+    metaTitle: 'Cupom Max Titanium: MAX10EMCASACOMCECILIA até 10%',
+    // Sem mês: com ele o título vai a 60 caracteres e ~708 px, e o corte do Google (~610 px) comeria o percentual.
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Max Titanium: MAX10EMCASACOMCECILIA dá até 10% OFF para cliente novo ou antigo e soma com o desconto do Pix.',
     eligibleCategories: 'Produtos do site oficial da Max Titanium',
@@ -2465,67 +2435,56 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Como usar o cupom MAX10EMCASACOMCECILIA na Max Titanium: até 10% OFF',
         url: '/reviews/cupom-max-titanium-como-usar',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Black Friday Max Titanium 2026: Max November, qual whey, creatina e pré-treino comprar e o cupom MAX10EMCASACOMCECILIA',
         url: '/reviews/black-friday-max-titanium',
         type: 'review',
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença',
         url: '/reviews/whey-max-titanium-qual-escolher',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'Creatina Max Titanium: qual pote compensa (100 g, 300 g, 500 g) e se é Creapure',
         url: '/reviews/creatina-max-titanium-qual-pote',
         type: 'review',
         publishedAt: '2026-10-28',
       },
       {
-        title: 'Pré-treino Max Titanium: Hórus ou Égide, pela cafeína no rótulo e pelo preço por dose',
         url: '/reviews/pre-treino-max-titanium-horus-ou-egide',
         type: 'review',
         publishedAt: '2026-10-28',
       },
       {
-        title: 'Kit Max Titanium: quando compensa mais que comprar avulso',
         url: '/reviews/kit-max-titanium-quando-compensa',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Cupom Max Titanium primeira compra: MAX10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-max-titanium-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Hipercalórico Max Titanium: Mass 17500 de 3 kg, 1,4 kg ou “zero lactose”, pelo rótulo e pelo preço',
         url: '/reviews/hipercalorico-max-titanium-mass-17500',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção',
         url: '/reviews/termogenico-max-titanium-qual-escolher',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Max Titanium é boa? O whey, a creatina e o que vale comprar da marca',
         url: '/reviews/max-titanium-e-boa',
         type: 'review',
         publishedAt: '2026-11-02',
       },
       {
-        title: 'Max Titanium no Reclame Aqui: nota, reclamações e o que os dados mostram',
         url: '/reviews/max-titanium-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-14',
@@ -2560,7 +2519,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Dr. Peanut, com todas as formas de pagamento',
     longDescription:
       'O cupom Dr. Peanut DREMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, testado com uma pasta de amendoim em promoção: soma com as promoções e vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Dr. Peanut: 10% OFF com DREMCASACOMCECILIA',
+    metaTitle: 'Cupom Dr. Peanut: DREMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Dr. Peanut: DREMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, inclusive em promoção, e vale em todas as formas de pagamento.',
@@ -2578,67 +2537,56 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Como usar o cupom DREMCASACOMCECILIA na Dr. Peanut: 10% em todo o site',
         url: '/reviews/cupom-dr-peanut-como-usar',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Black Friday Dr. Peanut 2026: qual pasta, combo ou snack comprar e a conta com o cupom DREMCASACOMCECILIA',
         url: '/reviews/black-friday-dr-peanut',
         type: 'review',
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey',
         url: '/reviews/dr-peanut-melhor-sabor',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa',
         url: '/reviews/dr-peanut-qual-tamanho-compensa',
         type: 'review',
         publishedAt: '2026-10-25',
       },
       {
-        title: 'Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher (proteína, açúcar e preço por unidade)',
         url: '/reviews/snacks-dr-peanut-qual-escolher',
         type: 'review',
         publishedAt: '2026-10-25',
       },
       {
-        title: 'Dr. Peanut é boa? A pasta de amendoim, o whey, os snacks e o que vale comprar da marca',
         url: '/reviews/dr-peanut-e-boa',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Dr. Peanut no Reclame Aqui: nota, reclamações e o que os dados mostram',
         url: '/reviews/dr-peanut-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Cupom Dr. Peanut primeira compra: DREMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-dr-peanut-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Dr. Peanut é saudável? O que a pasta, o alfajor, a Doctor Bar, a Doctor Wafer e o whey trazem no rótulo',
         url: '/reviews/dr-peanut-e-saudavel',
         type: 'review',
         publishedAt: '2026-10-20',
       },
       {
-        title: 'Whey Dr. Peanut: Max Titanium ou Dr. Peanut, onde sai mais barato',
         url: '/reviews/whey-dr-peanut-max-titanium',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete',
         url: '/reviews/dr-peanut-e-confiavel',
         type: 'review',
         publishedAt: '2026-10-14',
@@ -2765,7 +2713,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Black Skull, com todas as formas de pagamento',
     longDescription:
       'O cupom Black Skull CECILIA10 dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, testado com um kit de whey em promoção: soma com as promoções e vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Black Skull: 10% OFF em tudo com CECILIA10',
+    metaTitle: 'Cupom Black Skull: CECILIA10 10% OFF em tudo',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Black Skull: CECILIA10 dá 10% OFF em todo o site para cliente novo ou antigo, inclusive em promoção, em todas as formas de pagamento.',
@@ -2784,17 +2732,17 @@ const STORE_COUPONS: Coupon[] = [
       'Pix parcelado em 4x sem juros, com a primeira parcela na hora e as outras a cada 15 dias',
     ],
     relatedContent: [
-      { title: 'Como usar o cupom CECILIA10 na Black Skull: 10% em todo o site', url: '/reviews/cupom-black-skull-como-usar', type: 'review', publishedAt: '2026-10-14' },
+      { url: '/reviews/cupom-black-skull-como-usar', type: 'review', publishedAt: '2026-10-14' },
       { title: 'Black Friday Black Skull 2026: qual whey, creatina e pré-treino comprar com o CECILIA10', url: '/reviews/black-friday-black-skull', type: 'review', publishedAt: '2026-10-15' },
-      { title: 'Whey Black Skull: qual escolher entre 80% HD, 100% HD, 3W Core, Gourmet e Turbo', url: '/reviews/whey-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
+      { url: '/reviews/whey-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
       { title: 'Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher', url: '/reviews/creatina-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
       { title: 'Pré-treino Black Skull: BOPE ou Bone Crusher', url: '/reviews/pre-treino-black-skull-bope-ou-bone-crusher', type: 'review', publishedAt: '2026-10-23' },
-      { title: 'Black Skull é boa? O whey, a creatina e o que vale comprar da marca', url: '/reviews/black-skull-e-boa', type: 'review', publishedAt: '2026-11-02' },
-      { title: 'Black Skull no Reclame Aqui: nota, reclamações e o que os dados mostram', url: '/reviews/black-skull-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-14' },
-      { title: 'Cupom Black Skull primeira compra: CECILIA10 dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-black-skull-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
-      { title: 'Hipercalórico Black Skull: Masstodon 3 kg ou Monstrous 2,7 kg, pelo rótulo e pelo preço por 100 g de proteína', url: '/reviews/hipercalorico-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-27' },
-      { title: 'Black Skull no Mercado Livre ou no site: onde sai mais barato', url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
-      { title: 'Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço', url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/black-skull-e-boa', type: 'review', publishedAt: '2026-11-02' },
+      { url: '/reviews/black-skull-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-14' },
+      { url: '/reviews/cupom-black-skull-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
+      { url: '/reviews/hipercalorico-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-27' },
+      { url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
+      { url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
     ],
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
@@ -2930,37 +2878,31 @@ const STORE_COUPONS: Coupon[] = [
       'A Lejour é uma plataforma brasileira de casamento: o casal monta o site do evento e a lista de presentes, e os convidados presenteiam pelo próprio site. O plano Basic é gratuito; o Premium e o Pro são pagos uma única vez e baixam a taxa da lista de presentes, liberam saques ilimitados e incluem domínio personalizado. O cadastro pelo link é uma indicação do Em Casa com Cecília: não dá desconto, e as condições são as mesmas do site da Lejour.',
     relatedContent: [
       {
-        title: 'O que é a Lejour e como funciona: site de casamento, lista de presentes, taxas e planos',
         url: '/reviews/lejour-como-funciona',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Como criar a lista de casamento na Lejour: passo a passo do site e da lista de presentes',
         url: '/reviews/lista-de-casamento-lejour-como-criar',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Lejour, iCasei ou Casar.com: taxas, planos e quanto o casal recebe numa lista de R$ 20 mil',
         url: '/reviews/lejour-ou-icasei',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Black Friday Lejour 2026: Black November com planos e adicionais com 50% OFF, e vale assinar o Premium?',
         url: '/reviews/black-friday-lejour',
         type: 'review',
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques',
         url: '/reviews/lejour-e-confiavel',
         type: 'review',
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Lejour no Reclame Aqui: nota 9,8, reputação Ótima e reclamações',
         url: '/reviews/lejour-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-14',
@@ -3017,7 +2959,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Cléa Store, com todas as formas de pagamento',
     longDescription:
       'O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF em todo o site (alfaiataria, blusas, vestidos e t-shirts), para quem compra pela primeira vez e para quem já é cliente, testado num kit em promoção: o desconto soma com a promoção.',
-    metaTitle: 'Cupom Cléa Store: 10% OFF com CSEMCASACOMCECILIA',
+    metaTitle: 'Cupom Cléa Store: CSEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Cléa Store: CSEMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, soma com promoções e cashback e vale no Pix e no cartão.',
@@ -3162,7 +3104,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Belive, com todas as formas de pagamento',
     longDescription:
       'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste, um kit de panetone e chocotones de R$ 165,50 caiu para R$ 148,95, e para R$ 141,50 no Pix.',
-    metaTitle: 'Cupom Belive: 10% OFF com MAUAD (+ 5% no Pix)',
+    metaTitle: 'Cupom Belive: MAUAD 10% OFF + 5% no Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Belive: use MAUAD e ganhe 10% OFF em todo o site, cliente novo ou antigo, somando com as ofertas e com os 5% de desconto do Pix.',
@@ -3170,7 +3112,7 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Frete grátis por região, segundo as regras de frete da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, de R$ 250 no Sul e de R$ 300 nos demais estados. O mínimo conta pelo valor dos produtos antes do cupom: no nosso teste, um pedido de R$ 175,90 seguiu com frete grátis em SP depois do MAUAD. Abaixo disso, o frete é calculado no checkout',
+      'Frete grátis por região, segundo as regras de frete da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, de R$ 250 no Sul e de R$ 300 nos demais estados. O mínimo conta pelo valor dos produtos antes do cupom: no nosso teste, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e seguiram com frete grátis em SP. Abaixo disso, o frete é calculado no checkout',
     combinable:
       'Soma com as promoções vigentes do site e com os 5% de desconto do Pix, e vale com todas as formas de pagamento',
     stacking: [
@@ -3181,8 +3123,8 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 2x sem juros no cartão',
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
       'Aplicamos o MAUAD num kit com 1 Panetone de Frutas e 2 Chocotones Sem Glúten Zero Açúcar em oferta, de R$ 165,50: o cupom tirou R$ 16,55, o total caiu para R$ 148,95 e o total no Pix ficou em R$ 141,50.',
     codeInstructions: [
@@ -3195,49 +3137,41 @@ const STORE_COUPONS: Coupon[] = [
       'A Belive é uma marca brasileira de alimentos sem glúten, sem leite e sem lactose, com doces sem açúcar, snacks, brownies proteicos e pães vendidos no site oficial. O cupom MAUAD é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as ofertas e com o desconto de 5% do Pix. A recomendação é conferir o resumo do pedido antes de finalizar.',
     relatedContent: [
       {
-        title: 'Como usar o cupom da Belive e o que ele soma',
         url: '/reviews/cupom-belive-como-usar',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Cupom Belive primeira compra: MAUAD dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-belive-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Black Friday Belive 2026: o que comprar na Black November, avulso ou kit, e quanto fica com o cupom MAUAD',
         url: '/reviews/black-friday-belive',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Belive é boa? Os doces sem açúcar, os salgadinhos, os pães e o que vale comprar da marca',
         url: '/reviews/belive-e-boa',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Panetone Belive é bom? Chocotone, zero açúcar e sem glúten pelo rótulo',
         url: '/reviews/panetone-belive-e-bom',
         type: 'review',
         publishedAt: '2026-11-04',
       },
       {
-        title: 'Doces sem açúcar para diabéticos: o que olhar no rótulo',
         url: '/reviews/doces-sem-acucar-para-diabeticos',
         type: 'review',
         publishedAt: '2026-10-17',
       },
       {
-        title: 'Belive é confiável? Quem vende, CNPJ, trocas, frete e onde comprar',
         url: '/reviews/belive-e-confiavel',
         type: 'review',
         publishedAt: '2026-10-16',
       },
       {
-        title: 'Belive no Reclame Aqui: nota, reputação e reclamações',
         url: '/reviews/belive-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-16',
@@ -3320,7 +3254,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Belive vale na Black Friday?',
         answer:
-          'Vale. O cupom Belive MAUAD dá 10% OFF e soma com os preços da Black November, a campanha da loja: no nosso teste, entrou sobre um produto da campanha, e o Pix ainda deu os 5% dele.',
+          'Valeu. Na Black November da loja, o cupom Belive MAUAD tirou 10% sobre o preço em oferta no nosso teste, e o Pix ainda deu os 5% dele sobre o valor restante. Fora da campanha, o mesmo código segue ativo em todo o site.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -3357,7 +3291,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Mais Mu, com todas as formas de pagamento',
     longDescription:
       'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado no checkout com o Whey Concentrado Paçoquita em promoção.',
-    metaTitle: 'Cupom Mais Mu: 10% OFF com MMEMCASACOMCECILIA',
+    metaTitle: 'Cupom Mais Mu: MMEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Mais Mu: MMEMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, soma com as ofertas e com os 3% do Pix.',
@@ -3491,16 +3425,16 @@ const STORE_COUPONS: Coupon[] = [
       note: 'Soma com o preço promocional e com os 3% do Pix',
     },
     relatedContent: [
-      { title: 'Como usar o cupom MMEMCASACOMCECILIA na Mais Mu e o que ele não cobre', url: '/reviews/cupom-mais-mu-como-usar', type: 'review', publishedAt: '2026-10-20' },
-      { title: 'Cupom Mais Mu primeira compra: MMEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-mais-mu-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
-      { title: 'Black Friday Mais Mu 2026: Blue Friday com até 60% OFF, brindes e o cupom MMEMCASACOMCECILIA', url: '/reviews/black-friday-mais-mu', type: 'review', publishedAt: '2026-10-20' },
-      { title: 'Mais Mu é boa? O whey, o Exquenta, as barras e o que vale comprar da marca', url: '/reviews/mais-mu-e-boa', type: 'review', publishedAt: '2026-11-03' },
-      { title: 'Whey Mais Mu: qual sabor e qual versão escolher (pote, refil, sachê e isolado)', url: '/reviews/whey-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
-      { title: 'Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar e Chocowheyfer, qual escolher (proteína, açúcar e preço por unidade)', url: '/reviews/barra-de-proteina-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
-      { title: 'Pré-treino Exquenta Mais Mu é bom? Sabores, sachê, versão sem cafeína e dose', url: '/reviews/pre-treino-exquenta-mais-mu-e-bom', type: 'review', publishedAt: '2026-10-25' },
-      { title: 'Creatina Mais Mu é pura? Creapure, rótulo e preço por dose', url: '/reviews/creatina-mais-mu-e-pura', type: 'review', publishedAt: '2026-11-23' },
-      { title: 'Mais Mu é confiável? Empresa, CNPJ, site oficial e trocas', url: '/reviews/mais-mu-e-confiavel', type: 'review', publishedAt: '2026-10-20' },
-      { title: 'Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram', url: '/reviews/mais-mu-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-20' },
+      { url: '/reviews/cupom-mais-mu-como-usar', type: 'review', publishedAt: '2026-10-20' },
+      { url: '/reviews/cupom-mais-mu-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
+      { url: '/reviews/black-friday-mais-mu', type: 'review', publishedAt: '2026-10-20' },
+      { url: '/reviews/mais-mu-e-boa', type: 'review', publishedAt: '2026-11-03' },
+      { url: '/reviews/whey-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/barra-de-proteina-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/pre-treino-exquenta-mais-mu-e-bom', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/creatina-mais-mu-e-pura', type: 'review', publishedAt: '2026-11-23' },
+      { url: '/reviews/mais-mu-e-confiavel', type: 'review', publishedAt: '2026-10-20' },
+      { url: '/reviews/mais-mu-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-20' },
     ],
     status: 'ativo',
     featured: false,
@@ -3526,7 +3460,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Skelt, com todas as formas de pagamento',
     longDescription:
       'O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. No teste da sacola, o cupom deu desconto extra num Body Splash já remarcado.',
-    metaTitle: 'Cupom Skelt: até 10% OFF com SKEMCASACOMCECILIA',
+    metaTitle: 'Cupom Skelt: SKEMCASACOMCECILIA até 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Skelt: SKEMCASACOMCECILIA dá até 10% OFF no site oficial para cliente novo ou antigo, soma com as promoções e com o desconto do Pix.',
@@ -3657,43 +3591,36 @@ const STORE_COUPONS: Coupon[] = [
     },
     relatedContent: [
       {
-        title: 'Como usar o cupom SKEMCASACOMCECILIA na Skelt e o que ele soma',
         url: '/reviews/cupom-skelt-como-usar',
         type: 'review',
         publishedAt: '2026-10-21',
       },
       {
-        title: 'Black Friday Skelt 2026: o que comprar, kits e o cupom SKEMCASACOMCECILIA',
         url: '/reviews/black-friday-skelt',
         type: 'review',
         publishedAt: '2026-10-21',
       },
       {
-        title: 'Autobronzeador Skelt: qual escolher entre mousse, água, gel, bifásico e Dark',
         url: '/reviews/autobronzeador-skelt-qual-escolher',
         type: 'review',
         publishedAt: '2026-10-23',
       },
       {
-        title: 'Body splash Skelt: qual escolher por fragrância, com hidratantes e kits',
         url: '/reviews/body-splash-skelt-qual-escolher',
         type: 'review',
         publishedAt: '2026-10-23',
       },
       {
-        title: 'Hidratante corporal Skelt: qual fragrância escolher e quanto sai por 100 g',
         url: '/reviews/hidratante-corporal-skelt-qual-fragrancia',
         type: 'review',
         publishedAt: '2026-10-29',
       },
       {
-        title: 'Skelt é boa? Autobronzeadores, body splash e o que vale comprar da marca',
         url: '/reviews/skelt-e-boa',
         type: 'review',
         publishedAt: '2026-11-04',
       },
       {
-        title: 'Skelt no Reclame Aqui: nota, reclamações e o que os dados mostram',
         url: '/reviews/skelt-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-21',
@@ -3724,7 +3651,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Bagaggio, com todas as formas de pagamento',
     longDescription:
       'O cupom Bagaggio CECILIA10 dá 10% OFF em malas, mochilas e acessórios no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, o Outlet e os 5% do Pix, e vale em todas as formas de pagamento. Testado numa mala de bordo Detroit.',
-    metaTitle: 'Cupom Bagaggio: 10% OFF em tudo com CECILIA10',
+    metaTitle: 'Cupom Bagaggio: CECILIA10 10% OFF em tudo',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Bagaggio: CECILIA10 dá 10% OFF em malas e mochilas para cliente novo ou antigo, somando com as promoções, o Outlet e os 5% do Pix.',
@@ -3854,37 +3781,31 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Como usar o cupom CECILIA10 na Bagaggio e o que ele soma',
         url: '/reviews/cupom-bagaggio-como-usar',
         type: 'review',
         publishedAt: '2026-10-22',
       },
       {
-        title: 'Black Friday Bagaggio 2026: o que comprar, conjuntos e o cupom CECILIA10',
         url: '/reviews/black-friday-bagaggio',
         type: 'review',
         publishedAt: '2026-10-22',
       },
       {
-        title: 'Mala de bordo Bagaggio: qual compensa em preço, medida e selo',
         url: '/reviews/mala-de-bordo-bagaggio-qual-compensa',
         type: 'review',
         publishedAt: '2026-10-30',
       },
       {
-        title: 'Garantia vitalícia Bagaggio: o que cobre, o que não cobre e como acionar',
         url: '/reviews/bagaggio-garantia-vitalicia',
         type: 'review',
         publishedAt: '2026-10-22',
       },
       {
-        title: 'Bagaggio é confiável? Empresa, CNPJ, site oficial e garantia',
         url: '/reviews/bagaggio-e-confiavel',
         type: 'review',
         publishedAt: '2026-10-22',
       },
       {
-        title: 'Bagaggio no Reclame Aqui: nota, reputação e principais reclamações',
         url: '/reviews/bagaggio-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-22',
@@ -3920,7 +3841,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Toda Up, inclusive nos produtos em promoção',
     longDescription:
       'O cupom Toda Up MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções do site, inclusive com a escada de desconto da Black Week. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
-    metaTitle: 'Cupom Toda Up: MAUAD dá 10% OFF',
+    metaTitle: 'Cupom Toda Up: MAUAD 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Toda Up: MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos para cliente novo ou antigo e soma com as promoções do site.',
@@ -4025,15 +3946,15 @@ const STORE_COUPONS: Coupon[] = [
       },
     ],
     relatedContent: [
-      { title: 'Como usar o cupom da Toda Up e o que ele soma com a Black Week', url: '/reviews/cupom-toda-up-como-usar', type: 'review', publishedAt: '2026-10-26' },
-      { title: 'Cupom Toda Up primeira compra: MAUAD dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-toda-up-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
-      { title: 'Black Friday Toda Up 2026: qual sutiã escolher, quando o kit compensa e o cupom MAUAD', url: '/reviews/black-friday-toda-up', type: 'review', publishedAt: '2026-10-26' },
-      { title: 'Toda Up é boa? Sutiãs, segunda pele, Fita Up e kits: o que vale comprar da marca', url: '/reviews/toda-up-e-boa', type: 'review', publishedAt: '2026-11-04' },
-      { title: 'Sutiã Toda Up: Comfort Up, Comfort Line ou Comfort Slim, qual escolher', url: '/reviews/sutia-toda-up-qual-escolher', type: 'review', publishedAt: '2026-10-30' },
-      { title: 'SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up', url: '/reviews/skinup-ou-cotton-up-toda-up', type: 'review', publishedAt: '2026-10-31' },
-      { title: 'Fita Up: como usar no tomara que caia e no decote (e se dá para reutilizar)', url: '/reviews/fita-up-como-usar', type: 'review', publishedAt: '2026-10-27' },
-      { title: 'Sutiã de silicone invisível: como usar e para qual roupa', url: '/reviews/sutia-de-silicone-invisivel-como-usar', type: 'review', publishedAt: '2026-10-27' },
-      { title: 'Toda Up (antiga Fita Up) no Reclame Aqui: nota, reputação e o que os números mostram', url: '/reviews/toda-up-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-26' },
+      { url: '/reviews/cupom-toda-up-como-usar', type: 'review', publishedAt: '2026-10-26' },
+      { url: '/reviews/cupom-toda-up-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
+      { url: '/reviews/black-friday-toda-up', type: 'review', publishedAt: '2026-10-26' },
+      { url: '/reviews/toda-up-e-boa', type: 'review', publishedAt: '2026-11-04' },
+      { url: '/reviews/sutia-toda-up-qual-escolher', type: 'review', publishedAt: '2026-10-30' },
+      { url: '/reviews/skinup-ou-cotton-up-toda-up', type: 'review', publishedAt: '2026-10-31' },
+      { url: '/reviews/fita-up-como-usar', type: 'review', publishedAt: '2026-10-27' },
+      { url: '/reviews/sutia-de-silicone-invisivel-como-usar', type: 'review', publishedAt: '2026-10-27' },
+      { url: '/reviews/toda-up-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-26' },
     ],
     monthlyHighlight: {
       scope: 'em todo o site',
@@ -4065,7 +3986,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Simple Organic, inclusive nos produtos em promoção e nos kits',
     longDescription:
       'O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes, limpeza facial, maquiagem e body splash no site oficial, para quem compra pela primeira vez e para quem já é cliente, e entra também nos produtos que já estão em promoção e nos kits. Testado num carrinho com kit, produto em promoção e produto a preço cheio.',
-    metaTitle: 'Cupom Simple Organic: 5% OFF com S-EMCASACOMCECILIA',
+    metaTitle: 'Cupom Simple Organic: S-EMCASACOMCECILIA 5% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Simple Organic: S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes e maquiagem para cliente novo ou antigo, inclusive em promoção e nos kits.',
@@ -4086,37 +4007,31 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Como usar o cupom S-EMCASACOMCECILIA na Simple Organic e onde ele vale',
         url: '/reviews/cupom-simple-organic-como-usar',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Simple Organic é boa? Os séruns, as soluções e o que vale comprar da marca',
         url: '/reviews/simple-organic-e-boa',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Black Friday Simple Organic 2026: a Clean Friday com até 50% OFF e o cupom',
         url: '/reviews/black-friday-simple-organic',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Kit de skincare para presente: como escolher na Simple Organic',
         url: '/reviews/kit-skincare-presente-simple-organic',
         type: 'review',
         publishedAt: '2026-11-10',
       },
       {
-        title: 'Simple Organic é confiável? CNPJ, Hypera, site oficial, lojas e trocas',
         url: '/reviews/simple-organic-e-confiavel',
         type: 'review',
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Simple Organic no Reclame Aqui: nota, reputação e do que as pessoas reclamam',
         url: '/reviews/simple-organic-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-03',
@@ -4229,7 +4144,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site HolyFoods, inclusive nos produtos em promoção',
     longDescription:
       'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No pedido de 23 itens testado no checkout oficial, o subtotal de R$ 702,17 passou para R$ 596,84.',
-    metaTitle: 'Cupom HolyFoods: 15% OFF com o código EMCASA',
+    metaTitle: 'Cupom HolyFoods: EMCASA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom HolyFoods: use EMCASA e ganhe 15% OFF em sopas, macarrões, risotos e kits, cliente novo ou antigo, somando com os produtos em promoção.',
@@ -4237,12 +4152,12 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Frete grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, o frete sai pelo CEP no checkout. O carrinho mostra quanto falta para a sua região, e o prazo aparece no checkout',
-    combinable: 'Soma com as promoções do site, inclusive com os 30% da Black da Holy, e vale no Pix e no cartão',
+      'O frete e o prazo de entrega são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. Após a aprovação do pagamento, a preparação para postagem leva até 3 dias úteis',
+    combinable: 'Soma com as promoções ativas do site e vale no Pix e no cartão',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 15% entram sobre os produtos que já estão com desconto da loja' },
       { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no Pix. Confira no resumo as condições do pagamento e da campanha' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, pelo CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'O valor e qualquer condição de frete grátis saem pelo CEP no checkout. O EMCASA desconta 15% só sobre os produtos' },
     ],
     paymentPerks: [
       'Até 3x sem juros no cartão',
@@ -4255,62 +4170,53 @@ const STORE_COUPONS: Coupon[] = [
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da HolyFoods pelo botão indicado, coloque os produtos no carrinho e clique em "Finalizar compra".',
-      'No resumo da compra, clique em "Inserir cupom de desconto", cole o código no campo "Código do cupom" e clique em "Adicionar". Se outro código já estiver aplicado, remova-o antes.',
-      'Confira a linha "Cupom de desconto" no resumo da compra antes de pagar.',
+      'No resumo da compra, clique em "Inserir cupom de desconto", cole o código no campo "Cupom (opcional)" e clique em "Adicionar". Se outro código já estiver aplicado, remova-o antes.',
+      'Confira a linha "Descontos" no resumo da compra antes de pagar.',
     ],
     aboutBrand:
       'A HolyFoods é uma marca brasileira de refeições prontas para preparar em casa: sopas, macarrões, risotos e kits, vendidos no site oficial, da Holy Group Ltda (CNPJ 50.874.415/0001-62). O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 15% OFF em todo o site e soma com os preços que já estão em promoção. A recomendação é conferir o resumo da compra antes de pagar.',
     relatedContent: [
       {
-        title: 'Como usar o cupom EMCASA na HolyFoods e onde ele vale',
         url: '/reviews/cupom-holyfoods-como-usar',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'Cupom HolyFoods primeira compra: EMCASA dá 15% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-holyfoods-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Black Friday HolyFoods 2026: 30% no site todo, os kits da Black e o cupom EMCASA por cima',
         url: '/reviews/black-friday-holyfoods',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'HolyFoods é boa? Sopas, risotos e macs pelo rótulo, um a um',
         url: '/reviews/holyfoods-e-boa',
         type: 'review',
         publishedAt: '2026-11-10',
       },
       {
-        title: 'Como preparar HolyFoods: sopa, risoto e mac, com a água e o tempo de cada ficha',
         url: '/reviews/holyfoods-como-preparar',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Projeto 21 Dias HolyFoods: o que vem no kit, quanto custa por sachê e como preparar',
         url: '/reviews/holyfoods-projeto-21-dias',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'HolyFoods ou Mexidona: sopas, risotos e macs pela tabela e pelo preço por 100 g',
         url: '/reviews/holyfoods-ou-mexidona',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'HolyFoods é confiável? CNPJ, site oficial, entrega e a garantia de 30 dias',
         url: '/reviews/holyfoods-e-confiavel',
         type: 'review',
         publishedAt: '2026-11-05',
       },
       {
-        title: 'HolyFoods no Reclame Aqui: nota, reputação e do que as pessoas reclamam',
         url: '/reviews/holyfoods-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-05',
@@ -4334,7 +4240,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Onde coloco o cupom na HolyFoods?',
         answer:
-          'Na tela "Finalizar compra", que abre depois do carrinho: clique em "Inserir cupom de desconto", cole o EMCASA no campo "Código do cupom" e clique em "Adicionar". O desconto aparece no resumo da compra.',
+          'Na tela "Finalizar compra", que abre depois do carrinho: clique em "Inserir cupom de desconto", cole o EMCASA no campo "Cupom (opcional)" e clique em "Adicionar". O desconto aparece na linha "Descontos" do resumo da compra.',
       },
       {
         question: 'O site oficial da HolyFoods é holyfoods.com.br?',
@@ -4359,7 +4265,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A HolyFoods tem frete grátis?',
         answer:
-          'Sim, com valor mínimo por região: a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS. Nos outros estados, o frete é calculado pelo CEP no checkout, onde também aparece o prazo.',
+          'O frete da HolyFoods é calculado pelo CEP no checkout, na etapa Entrega: é lá que aparecem o valor, o prazo e, quando houver, a condição de frete grátis para a sua região. Após a aprovação do pagamento, a preparação para postagem leva até 3 dias úteis. O EMCASA dá 15% sobre os produtos, não sobre o frete.',
       },
       {
         question: 'E se eu não gostar dos produtos?',
@@ -4379,7 +4285,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O que fazer se o cupom EMCASA não funcionar?',
         answer:
-          'Confira se o código foi colado no campo "Código do cupom" da tela "Finalizar compra", sem espaços, e se você clicou em "Adicionar". O campo "Cartão-presente" não aceita cupons. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+          'Confira se o código foi colado no campo "Cupom (opcional)" da tela "Finalizar compra", sem espaços, e se você clicou em "Adicionar". Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
       },
       {
         question: 'Tem cupom HolyFoods na Black Friday?',
@@ -4428,7 +4334,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compras no site e no app da Petz',
     longDescription:
       'O cupom Petz EMCASA dá 10% OFF nas compras no site e no app, para quem compra pela primeira vez e para quem já é cliente, e soma com os 5% do Retire na Loja: 14,5% no total, em compras acima de R$ 199 no Centro-Oeste, no Sul e no Sudeste. Num produto que já está em oferta, o cupom não soma: a sacola fica com o desconto maior. Testado no carrinho.',
-    metaTitle: 'Cupom Petz: 10% OFF com EMCASA + 5% na retirada',
+    metaTitle: 'Cupom Petz: EMCASA 10% OFF + 5% na retirada',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Petz: use EMCASA e ganhe 10% OFF no site e no app. Com os 5% do Retire na Loja, o total foi 14,5% no nosso teste. Em promoção, vale o desconto maior.',
@@ -4548,13 +4454,13 @@ const STORE_COUPONS: Coupon[] = [
       note: 'Na retirada em loja, em compras acima de R$ 199 no Centro-Oeste, no Sul e no Sudeste, a Petz tira mais 5% do valor já com o cupom: 14,5% no total. Em produto já em promoção, o cupom não soma: vale o desconto maior',
     },
     relatedContent: [
-      { title: 'Como usar o cupom EMCASA na Petz: promoção, retirada e frete', url: '/reviews/cupom-petz-como-usar', type: 'review', publishedAt: '2026-11-11' },
-      { title: 'Black Friday Petz 2026: regras, Clubz e quando o cupom ainda ajuda', url: '/reviews/black-friday-petz', type: 'review', publishedAt: '2026-11-11' },
-      { title: 'Assinatura Petz ou cupom EMCASA: qual sai mais barato', url: '/reviews/assinatura-petz-ou-cupom', type: 'review', publishedAt: '2026-11-11' },
-      { title: 'Areia para gato na Petz: quanto custa o quilo de cada tipo', url: '/reviews/areia-para-gato-petz-custo-por-quilo', type: 'review', publishedAt: '2026-11-15' },
-      { title: 'Enxoval do filhote de cachorro: a lista com preço na Petz', url: '/reviews/enxoval-filhote-cachorro-lista-com-preco', type: 'review', publishedAt: '2026-11-21' },
-      { title: 'Peitoral para cachorro: os modelos da Petz, com preço e medidas', url: '/reviews/peitoral-cachorro', type: 'review', publishedAt: '2026-11-21' },
-      { title: 'Petz no Reclame Aqui: nota, reputação e o que mais gera reclamação', url: '/reviews/petz-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-11' },
+      { url: '/reviews/cupom-petz-como-usar', type: 'review', publishedAt: '2026-11-11' },
+      { url: '/reviews/black-friday-petz', type: 'review', publishedAt: '2026-11-11' },
+      { url: '/reviews/assinatura-petz-ou-cupom', type: 'review', publishedAt: '2026-11-11' },
+      { url: '/reviews/areia-para-gato-petz-custo-por-quilo', type: 'review', publishedAt: '2026-11-15' },
+      { url: '/reviews/enxoval-filhote-cachorro-lista-com-preco', type: 'review', publishedAt: '2026-11-21' },
+      { url: '/reviews/peitoral-cachorro', type: 'review', publishedAt: '2026-11-21' },
+      { url: '/reviews/petz-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-11' },
     ],
     status: 'ativo',
     featured: false,
@@ -4581,7 +4487,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'produtos para cabelo no site oficial da Prohall',
     longDescription:
       'O cupom Prohall CECILIAMC dá até 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste na Black Prohall, um carrinho com itens em promoção caiu de R$ 279,70 para R$ 260,13.',
-    metaTitle: 'Cupom Prohall: até 10% OFF com CECILIAMC',
+    metaTitle: 'Cupom Prohall: CECILIAMC até 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Prohall: CECILIAMC dá até 10% OFF no site e no app, para cliente novo ou antigo, e soma com as promoções em todas as formas de pagamento.',
@@ -4692,49 +4598,41 @@ const STORE_COUPONS: Coupon[] = [
     },
     relatedContent: [
       {
-        title: 'Como usar o cupom CECILIAMC na Prohall: até 10% OFF no site e no app',
         url: '/reviews/cupom-prohall-como-usar',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Black Friday Prohall 2026: o que está em oferta e como o cupom entra',
         url: '/reviews/black-friday-prohall',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Select One ou Burix One: qual escolher, pelo que a Prohall declara e pelo preço por ml',
         url: '/reviews/select-one-ou-burix-one',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Biomask Prohall: para que serve, como usar e quanto custa cada tamanho',
         url: '/reviews/biomask-prohall-para-que-serve',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Force Hair Prohall: o que vem na linha, como usar e quanto custa',
         url: '/reviews/force-hair-prohall-para-que-serve',
         type: 'review',
         publishedAt: '2026-11-20',
       },
       {
-        title: 'Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher',
         url: '/reviews/cabelo-fino-e-fraco-qual-linha-prohall',
         type: 'review',
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Prohall é boa? As linhas da marca, o que os clientes dizem e para quem vale a pena',
         url: '/reviews/prohall-e-boa',
         type: 'review',
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Prohall no Reclame Aqui: nota, reputação e o que mais gera reclamação',
         url: '/reviews/prohall-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-12',
@@ -4765,7 +4663,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'pastas de amendoim e doces zero açúcar no site oficial da La Ganexa',
     longDescription:
       'O cupom La Ganexa CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, tirou 10% de um carrinho só com produtos em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom La Ganexa: 10% OFF com CECILIA',
+    metaTitle: 'Cupom La Ganexa: CECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom La Ganexa: CECILIA dá 10% OFF para cliente novo ou antigo, soma com as promoções e vale em todas as formas de pagamento. Testado no checkout.',
@@ -4871,14 +4769,14 @@ const STORE_COUPONS: Coupon[] = [
       note: 'Soma com os preços em promoção do site',
     },
     relatedContent: [
-      { title: 'Como usar o cupom CECILIA na La Ganexa: 10% OFF, inclusive em promoção', url: '/reviews/cupom-la-ganexa-como-usar', type: 'review', publishedAt: '2026-11-13' },
-      { title: 'Cupom La Ganexa primeira compra: CECILIA dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-la-ganexa-primeira-compra', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/cupom-la-ganexa-como-usar', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/cupom-la-ganexa-primeira-compra', type: 'review', publishedAt: '2026-11-13' },
       { title: 'Black Friday La Ganexa 2026: o que está em oferta e como o cupom entra', url: '/reviews/black-friday-la-ganexa', type: 'review', publishedAt: '2026-11-13' },
-      { title: 'La Ganexa é boa? As pastas e o doce de leite pelo rótulo e pelo preço com cupom', url: '/reviews/la-ganexa-e-boa', type: 'review', publishedAt: '2026-11-13' },
-      { title: 'Kit La Ganexa ou pote avulso: qual sai mais barato com o cupom CECILIA', url: '/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato', type: 'review', publishedAt: '2026-11-15' },
-      { title: 'Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)', url: '/reviews/dr-peanut-ou-la-ganexa', type: 'review', publishedAt: '2026-10-25' },
-      { title: 'La Ganexa é confiável? De onde é, site oficial, entrega e trocas', url: '/reviews/la-ganexa-e-confiavel', type: 'review', publishedAt: '2026-11-13' },
-      { title: 'La Ganexa no Reclame Aqui: nota, reputação e o que mais gera reclamação', url: '/reviews/la-ganexa-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/la-ganexa-e-boa', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato', type: 'review', publishedAt: '2026-11-15' },
+      { url: '/reviews/dr-peanut-ou-la-ganexa', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/la-ganexa-e-confiavel', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/la-ganexa-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-13' },
     ],
     status: 'ativo',
     featured: false,
@@ -4904,7 +4802,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site e o app da BAW Clothing, com todas as formas de pagamento',
     longDescription:
       'O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no aplicativo, para quem compra pela primeira vez e para quem já é cliente. Na primeira compra, compare a oferta da parceria com o FIRSTBAW no carrinho. Soma com as promoções e com os 5% do Pix, em qualquer forma de pagamento.',
-    metaTitle: 'Cupom BAW: 10% OFF com BAWEMCASACOMCECILIA',
+    metaTitle: 'Cupom BAW: BAWEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BAW Clothing: BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no app, para cliente novo ou antigo, e soma com as promoções e os 5% do Pix.',
@@ -5055,7 +4953,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: "todo o site da L'Amazonie, com todas as formas de pagamento",
     longDescription:
       "O cupom L'Amazonie CECILIA dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com os 3% do Pix: no nosso teste, os 5% entraram também num kit de protetores em promoção. Vale em todas as formas de pagamento.",
-    metaTitle: "Cupom L'Amazonie: 5% OFF com CECILIA",
+    metaTitle: "Cupom L'Amazonie: CECILIA 5% OFF",
     metaTitleMonth: true,
     metaDescription:
       "Cupom L'Amazonie: CECILIA dá 5% OFF para cliente novo ou antigo e soma com as promoções e os 3% do Pix. Testado no checkout.",
@@ -5077,37 +4975,31 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
-        title: 'Cupom L\'Amazonie: como aplicar o CECILIA pelo botão Finalizar compra',
         url: '/reviews/cupom-lamazonie-como-usar',
         type: 'review',
         publishedAt: '2026-11-16',
       },
       {
-        title: 'L’Amazonie é boa? O que conferir antes de comprar o sérum de sobrancelhas',
         url: '/reviews/lamazonie-e-boa',
         type: 'review',
         publishedAt: '2026-11-16',
       },
       {
-        title: 'Black Friday L’Amazonie 2026: o que é campanha, o que é kit da tabela regular e como o cupom entra',
         url: '/reviews/black-friday-lamazonie',
         type: 'review',
         publishedAt: '2026-11-16',
       },
       {
-        title: 'L’Amazonie é confiável? CNPJ, Anvisa, garantia de 60 dias e devolução',
         url: '/reviews/lamazonie-e-confiavel',
         type: 'review',
         publishedAt: '2026-11-16',
       },
       {
-        title: 'L’Amazonie no Reclame Aqui: nota, reputação e o que mais gera reclamação',
         url: '/reviews/lamazonie-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-16',
       },
       {
-        title: 'Cupom L’Amazonie primeira compra: CECILIA dá 5% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-lamazonie-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-16',
@@ -5218,18 +5110,18 @@ const STORE_COUPONS: Coupon[] = [
     brandColor: '#8E7396',
     code: 'EMCASA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Suplementos, superfoods e skincare: magnésio, complexo B, colágeno, prebióticos e maca peruana',
     hubCategory: 'saude',
     hubCard: 'reduzido',
     shortDescription: 'todo o site da Rituária, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Rituária EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram também em fórmulas que já estavam com desconto. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Rituária: 15% OFF com EMCASA',
+      'O cupom Rituária EMCASA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram também em fórmulas que já estavam com desconto. Vale em todas as formas de pagamento.',
+    metaTitle: 'Cupom Rituária: EMCASA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Rituária: EMCASA dá 15% OFF em suplementos e skincare, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
+      'Cupom Rituária: EMCASA dá 10% OFF em suplementos e skincare, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Rituária, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -5246,43 +5138,36 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: ['Até 3x sem juros no cartão de crédito'],
     relatedContent: [
       {
-        title: 'Como usar o cupom EMCASA na Rituária: onde aplicar e com o que acumula',
         url: '/reviews/cupom-rituaria-como-usar',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Rituária é boa? Composição, preço por porção e o que conferir',
         url: '/reviews/rituaria-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Black Friday Rituária 2026: como funciona o Leve 3, Pague 2 e como o cupom entra',
         url: '/reviews/black-friday-rituaria',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Rituária Brain+: para que serve, o que vem no frasco e quanto custa',
         url: '/reviews/rituaria-brain-para-que-serve',
         type: 'review',
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Cupom Rituária primeira compra: EMCASA dá 15% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-rituaria-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Rituária é confiável? CNPJ, Anvisa, pagamento e trocas',
         url: '/reviews/rituaria-e-confiavel',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Rituária no Reclame Aqui: nota, reputação e o que mais gera reclamação',
         url: '/reviews/rituaria-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5299,22 +5184,22 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o aviso Desconto em verde e a linha Descontos no resumo antes de pagar.',
     ],
     aboutBrand:
-      'A Rituária é uma marca brasileira de suplementos, superfoods e dermocosméticos, criada em 2021, com a proposta de cuidado de dentro para fora: fórmulas de magnésio, complexo B, colágeno e prebióticos, maca peruana e produtos de skincare, vendidos no site oficial. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
+      'A Rituária é uma marca brasileira de suplementos, superfoods e dermocosméticos, criada em 2021, com a proposta de cuidado de dentro para fora: fórmulas de magnésio, complexo B, colágeno e prebióticos, maca peruana e produtos de skincare, vendidos no site oficial. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Rituária?',
         answer:
-          'O cupom da Rituária da nossa parceria é o EMCASA, com 15% OFF em todo o site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. A loja anuncia 5% de desconto no Pix; confira o total no checkout antes de pagar.',
+          'O cupom da Rituária da nossa parceria é o EMCASA, com 10% OFF em todo o site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. A loja anuncia 5% de desconto no Pix; confira o total no checkout antes de pagar.',
       },
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Rituária?',
         answer:
-          '15% OFF nos produtos do site oficial. Na Black Friday, numa Fórmula Greens e Superfood de R$ 59,90, o EMCASA tirou R$ 8,99 e o total ficou em R$ 50,92, mostrado na linha Descontos.',
+          '10% OFF nos produtos do site oficial. Na Black Friday, numa Fórmula Greens e Superfood de R$ 59,90, o EMCASA tirou R$ 8,99, mais do que os 10% do código, e o total ficou em R$ 50,92, mostrado na linha Descontos.',
       },
       {
         question: 'Existe cupom Rituária de 20%?',
         answer:
-          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o EMCASA: 15% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os produtos em promoção.',
+          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o EMCASA: 10% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os produtos em promoção.',
       },
       {
         question: 'O cupom EMCASA soma com o desconto do Pix na Rituária?',
@@ -5327,12 +5212,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Rituária vale para quem já é cliente?',
-        answer: 'O EMCASA. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O EMCASA. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O EMCASA é cupom de influenciadora da Rituária?',
         answer:
-          'Sim. EMCASA é o cupom do Em Casa com Cecília na Rituária e dá 15% OFF no site oficial para clientes novos e antigos.',
+          'Sim. EMCASA é o cupom do Em Casa com Cecília na Rituária e dá 10% OFF no site oficial para clientes novos e antigos.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
@@ -5357,7 +5242,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Rituária na Black Friday?',
         answer:
-          'Tem. O cupom Rituária EMCASA dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
+          'Tem. O cupom Rituária EMCASA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
       },
       {
         question: 'O cupom Rituária vale na Black Friday?',
@@ -5421,7 +5306,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Adaptogen, inclusive os produtos em promoção',
     longDescription:
       'O cupom Adaptogen CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram sobre o preço promocional da Creatina Flavor. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Adaptogen: 10% OFF com CECILIA',
+    metaTitle: 'Cupom Adaptogen: CECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Adaptogen: CECILIA dá 10% OFF em whey, creatina e pré-treino, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
@@ -5439,43 +5324,36 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: ['Até 6x sem juros no cartão de crédito, com parcela mínima de R$ 50', 'Pix parcelado em até 4x sem juros'],
     relatedContent: [
       {
-        title: 'Cupom Adaptogen: como aplicar o CECILIA no checkout e com o que ele soma',
         url: '/reviews/cupom-adaptogen-como-usar',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Adaptogen é boa? O que dá para conferir nos wheys e na creatina antes de comprar',
         url: '/reviews/adaptogen-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Black Friday Adaptogen 2026: o que está na campanha e como o cupom CECILIA entra',
         url: '/reviews/black-friday-adaptogen',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Tasty Iso da Adaptogen vale a pena? Rótulo e custo por 100 g de proteína',
         url: '/reviews/tasty-iso-adaptogen-vale-a-pena',
         type: 'review',
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Adaptogen ou Growth: preço dos wheys, lactose e outras proteínas',
         url: '/reviews/adaptogen-ou-growth',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Adaptogen ou Dux: whey comparado por dose, proteína e preço',
         url: '/reviews/adaptogen-ou-dux',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Cupom Adaptogen primeira compra: CECILIA dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-adaptogen-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5601,33 +5479,33 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'CECILIALINHARES',
     codeFieldLabel: 'Cupom (opcional)',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Fragrâncias para o corpo: body splash, perfume para cabelo, hidratantes, óleo de banho e a linha masculina Homme',
     hubCategory: 'beleza',
     shortDescription: "todo o site da Barbour's Beauty, inclusive os kits em promoção",
     longDescription:
-      "O cupom Barbour's Beauty CECILIALINHARES dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram num kit em promoção e num produto pelo preço cheio. Vale em todas as formas de pagamento.",
-    metaTitle: "Cupom Barbour's: 15% OFF com CECILIALINHARES",
+      "O cupom Barbour's Beauty CECILIALINHARES dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram num kit em promoção e num produto pelo preço cheio. Vale em todas as formas de pagamento.",
+    metaTitle: "Cupom Barbour's: CECILIALINHARES 10% OFF",
     metaTitleMonth: true,
     metaDescription:
-      "Cupom Barbour's: CECILIALINHARES dá 15% OFF em body splash e perfume capilar, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.",
+      "Cupom Barbour's: CECILIALINHARES dá 10% OFF em body splash e perfume capilar, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.",
     eligibleCategories: "Produtos do site oficial da Barbour's Beauty, inclusive os kits em promoção",
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
-      'Frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte, segundo a central de ajuda da loja; abaixo disso, frete e prazo saem no checkout pelo CEP',
+      'O valor do frete, o prazo e o frete grátis aparecem pelo CEP na etapa de entrega do checkout. A política da loja informa frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 10% entraram num kit de R$ 209,70 por R$ 109,90' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 10% entraram num kit de R$ 179,70 por R$ 139,90, que saiu por R$ 125,91' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix; não vimos desconto extra para o Pix nas páginas de produto nem no começo do checkout' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; o carrinho conta o valor antes do cupom' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Política da loja: grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; confira pelo CEP no checkout' },
     ],
     paymentPerks: ['Até 4x sem juros no cartão de crédito, conforme o valor da compra', 'Pix e cartões Visa, Mastercard, Elo, American Express, Hipercard, Diners, Discover e Aura'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
-      'Aplicamos o CECILIALINHARES no Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 99,90: o cupom tirou R$ 14,99 e o total caiu para R$ 84,92, 15% naquele carrinho, mais do que os 10% do código.',
+      'Aplicamos o CECILIALINHARES em três carrinhos e ele tirou 10% em todos. No Body Splash Bold Homme de 200 ml, de R$ 59,90, saíram R$ 5,99 e o total foi a R$ 53,91. No Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 179,70 por R$ 139,90, saíram R$ 13,99 e o total foi a R$ 125,91. Com o kit e um Body Splash Midnight Homme juntos, R$ 199,80, saíram R$ 19,98 e o total foi a R$ 179,82.',
     codeInstructions: [
       'Copie o código CECILIALINHARES no card acima.',
       "Acesse o site oficial da Barbour's Beauty pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar a compra.",
@@ -5635,17 +5513,17 @@ const STORE_COUPONS: Coupon[] = [
       'Confira a linha Descontos e o total no resumo antes de pagar.',
     ],
     aboutBrand:
-      "A Barbour's Beauty é uma marca brasileira de fragrâncias para o corpo: body splash, perfume para cabelo, geleias e cremes hidratantes, óleo de banho, iluminador corporal e a linha masculina Homme, vendidos em unidades e em kits no site oficial, thebarboursbeauty.com.br. O cupom CECILIALINHARES é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os kits em promoção.",
+      "A Barbour's Beauty é uma marca brasileira de fragrâncias para o corpo: body splash, perfume para cabelo, geleias e cremes hidratantes, óleo de banho, iluminador corporal e a linha masculina Homme, vendidos em unidades e em kits no site oficial, thebarboursbeauty.com.br. O cupom CECILIALINHARES é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os kits em promoção.",
     faqs: [
       {
         question: "Quanto de desconto o cupom CECILIALINHARES dá na Barbour's?",
         answer:
-          '15% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 17,97 de dois body splashes que somavam R$ 119,80, e o resumo da compra mostrou o valor na linha Descontos.',
+          '10% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 5,99 de um body splash de R$ 59,90 e R$ 13,99 de um kit em promoção de R$ 139,90, e o resumo da compra mostrou o valor na linha Descontos.',
       },
       {
         question: "Existe cupom Barbour's de 20%?",
         answer:
-          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o CECILIALINHARES: 15% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os kits em promoção.',
+          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o CECILIALINHARES: 10% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os kits em promoção.',
       },
       {
         question: "O cupom CECILIALINHARES vale no Pix na Barbour's?",
@@ -5658,22 +5536,22 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: "Qual cupom Barbour's vale para quem já é cliente?",
-        answer: 'O CECILIALINHARES. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O CECILIALINHARES. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: "O CECILIALINHARES é cupom de influenciadora da Barbour's?",
         answer:
-          "Sim. CECILIALINHARES é o cupom do Em Casa com Cecília na Barbour's Beauty e dá 15% OFF no site oficial para clientes novos e antigos.",
+          "Sim. CECILIALINHARES é o cupom do Em Casa com Cecília na Barbour's Beauty e dá 10% OFF no site oficial para clientes novos e antigos.",
       },
       {
         question: "Cupom Barbours e cupom Barbour's Beauty são o mesmo?",
         answer:
-          "São. Barbours, Barbour's e The Barbours Beauty são a mesma loja, no site thebarboursbeauty.com.br, e o cupom é um só: CECILIALINHARES, com 15% OFF.",
+          "São. Barbours, Barbour's e The Barbours Beauty são a mesma loja, no site thebarboursbeauty.com.br, e o cupom é um só: CECILIALINHARES, com 10% OFF.",
       },
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o Kit Clássicos Masculinos estava em promoção, de R$ 209,70 por R$ 109,90, e o cupom tirou os 10% dele também: o kit saiu por R$ 98,91.',
+          'Sim. No nosso teste, o Kit Clássicos Masculinos estava em promoção, de R$ 179,70 por R$ 139,90, e o cupom tirou os 10% dele também: o kit saiu por R$ 125,91.',
       },
       {
         question: 'O cupom CECILIALINHARES está funcionando hoje?',
@@ -5688,7 +5566,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Tem cupom Barbour's na Black Friday?",
         answer:
-          "Tem. O cupom Barbour's CECILIALINHARES dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.",
+          "Tem. O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.",
       },
       {
         question: "O cupom Barbour's vale na Black Friday?",
@@ -5698,7 +5576,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete, mas a loja dá frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte. A barra do carrinho conta o valor dos produtos antes do cupom; abaixo do mínimo, o valor e o prazo aparecem no checkout depois do CEP.',
+          'O cupom não mexe no frete. A política da loja informa frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte. O valor do frete, o prazo e o frete grátis do seu pedido aparecem pelo CEP na etapa de entrega do checkout.',
       },
       {
         question: "Como funciona a troca na Barbour's?",
@@ -5724,25 +5602,21 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-21',
       },
       {
-        title: "Cupom Barbour's Beauty: como aplicar o CECILIALINHARES no checkout e o que soma com ele",
         url: '/reviews/cupom-barbours-como-usar',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: "Cupom Barbour's primeira compra: CECILIALINHARES dá 15% OFF e vale nas compras seguintes",
         url: '/reviews/cupom-barbours-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: "Barbour's Beauty é boa? O que a página, as avaliações e o Reclame Aqui mostram",
         url: '/reviews/barbours-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
       },
       {
-        title: "Barbour's Beauty no Reclame Aqui: a nota, o selo RA1000 e o que mais gera reclamação",
         url: '/reviews/barbours-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5784,7 +5658,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da BOLD Snacks, inclusive os produtos em promoção',
     longDescription:
       'O cupom BOLD Snacks CECILIA15 dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: aplicamos o código num BOLD Whey Chocolate ao Leite 450 g já em promoção, de R$ 189,00 por R$ 170,10.',
-    metaTitle: 'Cupom BOLD Snacks: 10% OFF com CECILIA15',
+    metaTitle: 'Cupom BOLD Snacks: CECILIA15 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BOLD Snacks: CECILIA15 dá 10% OFF em barra de proteína e whey, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.',
@@ -5934,7 +5808,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Pink Cheeks, inclusive os produtos em promoção',
     longDescription:
       'O cupom Pink Cheeks PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste na Black Friday, um carrinho com o Kit Natação e o Pink Stick 21 KM caiu de R$ 234,75 para R$ 211,28. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Pink Cheeks: 10% OFF com PNK-EMCASACOMCECILIA',
+    metaTitle: 'Cupom Pink Cheeks: PNK-EMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Pink Cheeks: PNK-EMCASACOMCECILIA dá 10% OFF em protetor solar e maquiagem com FPS, para cliente novo ou antigo. Testado no checkout.',
@@ -5951,37 +5825,31 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: ['Até 5x sem juros no cartão de crédito'],
     relatedContent: [
       {
-        title: 'Cupom Pink Cheeks: como aplicar o PNK-EMCASACOMCECILIA no checkout e com o que ele soma',
         url: '/reviews/cupom-pinkcheeks-como-usar',
         type: 'review',
         publishedAt: '2026-11-19',
       },
       {
-        title: 'Pink Stick: como escolher entre oito tons e a versão incolor',
         url: '/reviews/pink-stick-qual-cor-escolher',
         type: 'review',
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Pink Cheeks é boa? Como escolher entre Pink Stick, Pro Stick e Clear Stick',
         url: '/reviews/pinkcheeks-e-boa',
         type: 'review',
         publishedAt: '2026-11-19',
       },
       {
-        title: 'Black Friday Pink Cheeks 2026: o que vem nos kits e onde o cupom deu 10%',
         url: '/reviews/black-friday-pinkcheeks',
         type: 'review',
         publishedAt: '2026-11-19',
       },
       {
-        title: 'Pink Cheeks é confiável? Quem vende, nota no Reclame Aqui e trocas',
         url: '/reviews/pinkcheeks-e-confiavel',
         type: 'review',
         publishedAt: '2026-11-19',
       },
       {
-        title: 'Pink Cheeks no Reclame Aqui: nota, queixas e como falar com a loja',
         url: '/reviews/pinkcheeks-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-19',
@@ -6086,8 +5954,8 @@ const STORE_COUPONS: Coupon[] = [
     slug: 'gocase',
     brand: 'Gocase',
     officialUrl: 'https://www.gocase.com.br/',
-    // Link de afiliado da GoGroup (Bruno, 19/11/2026). Nunca abrir para conferir. A página de entrada anuncia faixas de
-    // R$ 15, R$ 30 e R$ 45 ("15%"), mas nos três testes de 19/11 o CECILIAA deu 5%, pelo link e direto no site.
+    // Link de afiliado da GoGroup (Bruno, 19/11/2026). Nunca abrir para conferir. Desde 02/12/2026 o painel da parceria
+    // informa 12% em compras a partir de R$ 99,90, o que bate com o teste de 01/12 (R$ 20,36 de R$ 169,70).
     offerUrl: 'https://gocase.gogroup.com.br/emcasacomcecilia',
     brandIcon: 'G',
     brandLogo: '/images/about/partners/gocase.png',
@@ -6095,40 +5963,34 @@ const STORE_COUPONS: Coupon[] = [
     bubble: { src: '/images/logos/bolinhas/gocase.png', background: '#005BAA' },
     brandWatermark: '/images/logos/watermarks/gocase.webp',
     brandColor: '#005BAA',
-    cartPrint: {
-      article: 'cupom-gocase-como-usar',
-      src: '/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp',
-      alt: 'Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71',
-      aspectRatio: 0.65,
-    },
     code: 'CECILIAA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '5% OFF',
-    discountNumber: 5,
+    discount: '12% OFF',
+    discountNumber: 12,
     category: 'Capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas e acessórios',
     hubCategory: 'diversos',
-    shortDescription: 'todo o site da Gocase, inclusive os preços da GoBlack',
+    shortDescription: 'todo o site da Gocase em compras a partir de R$ 99,90, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Gocase CECILIAA dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços de Black Friday da GoBlack: nos nossos testes, os 5% entraram sobre bolsas, garrafas e copos térmicos que já estavam em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Gocase: 5% OFF com CECILIAA',
+      'O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, um carrinho de R$ 169,70 com um copo térmico e um organizador já em promoção caiu para R$ 149,34. Vale em todas as formas de pagamento.',
+    metaTitle: 'Cupom Gocase: CECILIAA 12% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Gocase: CECILIAA dá 5% OFF em capinhas, garrafas térmicas e bolsas e soma com os preços da GoBlack. Testado no checkout.',
+      'Cupom Gocase: CECILIAA dá 12% OFF em capinhas, garrafas térmicas e bolsas, em compras a partir de R$ 99,90, e soma com as promoções. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Gocase, inclusive os que estão em promoção',
-    validity: 'Cupom ativo enquanto a parceria estiver vigente',
+    validity: 'Cupom ativo enquanto a parceria estiver vigente, em compras a partir de R$ 99,90',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
       'Frete grátis na entrega Normal pelo valor final com os descontos: o regulamento e a faixa do site informam R$ 229,90 no DF, ES, GO, MG, MS, PR, RJ, RS, SC e SP, enquanto a Central de Ajuda cita R$ 199,90 para esses estados; nos demais, R$ 399,00. Pedidos com mala de bordo ou mochila de rodinhas ficam fora, e o valor que vale para o seu estado aparece no carrinho',
-    combinable: 'Soma com as promoções vigentes do site, inclusive os preços da GoBlack, e vale com todas as formas de pagamento. A exceção é o Compre 1 e Leve 2 das capinhas, que pelo regulamento não soma com cupom',
+    combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento. A exceção é o Compre 1 e Leve 2 das capinhas, que pelo regulamento não soma com cupom',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço da GoBlack: no teste, a Tote Mini de R$ 219,90 por R$ 149,90 também ganhou os 5%. O Compre 1 e Leve 2 das capinhas não soma com cupom' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, um copo de R$ 239,90 por R$ 99,90 entrou nos 12%. O Compre 1 e Leve 2 das capinhas não soma com cupom' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 229,90 pelo regulamento (a Central de Ajuda cita R$ 199,90) no Sul, no Sudeste e em parte do Centro-Oeste; R$ 399,00 nos demais' },
     ],
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, 12% naquele carrinho, mais do que os 5% do código.',
+      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, os 12%.',
     codeInstructions: [
       'Copie o código CECILIAA no card acima.',
       'Acesse o site oficial da Gocase pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6137,22 +5999,22 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o aviso Cupom CECILIAA aplicado e a linha Desconto (CECILIAA) antes de pagar.',
     ],
     aboutBrand:
-      'A Gocase é uma marca brasileira com mais de 10 anos de capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas, acessórios e linha pet, muitos deles personalizáveis, vendidos no site oficial e em lojas em Fortaleza, Brasília e São Paulo. O cupom CECILIAA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 5% OFF, com qualquer forma de pagamento e também sobre os preços em promoção.',
+      'A Gocase é uma marca brasileira com mais de 10 anos de capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas, acessórios e linha pet, muitos deles personalizáveis, vendidos no site oficial e em lojas em Fortaleza, Brasília e São Paulo. O cupom CECILIAA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 12% OFF em compras a partir de R$ 99,90, com qualquer forma de pagamento e também sobre os preços em promoção.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Gocase?',
         answer:
-          'O cupom da Gocase (também buscada como Go Case) é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com os preços da GoBlack. No checkout, informe o e-mail e o CPF antes de digitar o código no campo Tem um cupom?.',
+          'O cupom da Gocase (também buscada como Go Case) é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. No checkout, informe o e-mail e o CPF antes de digitar o código no campo Tem um cupom?.',
       },
       {
         question: 'Quanto de desconto o cupom CECILIAA dá na Gocase?',
         answer:
-          '5% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
+          '12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
       },
       {
-        question: 'O cupom Gocase soma com os preços da GoBlack?',
+        question: 'O cupom Gocase somou com os preços da GoBlack?',
         answer:
-          'Sim. No nosso teste, o código entrou sobre produtos já em promoção: o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
+          'Somou. Na GoBlack, a campanha de Black Friday da loja, que já terminou, o código entrou sobre os preços da campanha nos nossos testes. Fora dela, ele soma com as promoções do site: no teste mais recente, entrou sobre produtos já em promoção, o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
       },
       {
         question: 'O cupom Gocase vale na primeira compra?',
@@ -6160,12 +6022,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Gocase vale para quem já é cliente?',
-        answer: 'O CECILIAA. Ele dá 5% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O CECILIAA. Ele dá 12% no site oficial, em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O CECILIAA é cupom de influenciadora da Gocase?',
         answer:
-          'Sim. CECILIAA, com dois A no fim, é o cupom do Em Casa com Cecília na Gocase e dá 5% OFF no site oficial para clientes novos e antigos.',
+          'Sim. CECILIAA, com dois A no fim, é o cupom do Em Casa com Cecília na Gocase e dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos.',
       },
       {
         question: 'O cupom CECILIAA está funcionando hoje?',
@@ -6180,17 +6042,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com o Compre 1 e Leve 2 das capinhas?',
         answer:
-          'Não. Pelo regulamento da Gocase, a promoção Compre 1 e Leve 2 das capinhas não soma com cupom. Nas outras promoções do site, como os preços da GoBlack, o CECILIAA entra normalmente.',
+          'Não. Pelo regulamento da Gocase, a promoção Compre 1 e Leve 2 das capinhas não soma com cupom. Nas outras promoções do site, o CECILIAA entra normalmente.',
       },
       {
         question: 'Tem cupom Gocase na Black Friday?',
         answer:
-          'Tem. O cupom Gocase CECILIAA dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack.',
+          'Teve. Na Black Friday de novembro, que já terminou, o cupom Gocase CECILIAA somou com os preços da GoBlack, a campanha da loja. O código segue ativo no site oficial, em todas as formas de pagamento, e soma com as promoções.',
       },
       {
         question: 'O cupom Gocase vale na Black Friday?',
         answer:
-          'Vale. Nos nossos testes, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
+          'Valeu. Nos nossos testes, o desconto entrou também em produtos com o preço da GoBlack, que já terminou. Fora da campanha, o código segue ativo: confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6215,15 +6077,15 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'no site oficial',
-      note: 'Soma com os preços da GoBlack',
+      note: 'Em compras a partir de R$ 99,90; soma com as promoções',
     },
     relatedContent: [
-      { title: 'Cupom Gocase: como aplicar o CECILIAA no checkout e com o que ele soma', url: '/reviews/cupom-gocase-como-usar', type: 'review', publishedAt: '2026-11-19' },
-      { title: 'Black Friday Gocase 2026: preços de garrafas, copos e bolsas com o CECILIAA', url: '/reviews/black-friday-gocase', type: 'review', publishedAt: '2026-11-19' },
-      { title: 'Gocase é boa? Como escolher garrafa térmica, bolsa e capinha', url: '/reviews/gocase-e-boa', type: 'review', publishedAt: '2026-11-19' },
-      { title: 'Garrafa térmica: qual escolher entre Gocase e Bagaggio', url: '/reviews/garrafa-termica-qual-escolher-parceiras', type: 'review', publishedAt: '2026-11-21' },
-      { title: 'Cupom Gocase na primeira compra: 5% OFF com CECILIAA', url: '/reviews/cupom-gocase-primeira-compra', type: 'review', publishedAt: '2026-11-19' },
-      { title: 'Gocase no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde', url: '/reviews/gocase-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-19' },
+      { url: '/reviews/cupom-gocase-como-usar', type: 'review', publishedAt: '2026-11-19' },
+      { url: '/reviews/black-friday-gocase', type: 'review', publishedAt: '2026-11-19' },
+      { url: '/reviews/gocase-e-boa', type: 'review', publishedAt: '2026-11-19' },
+      { url: '/reviews/garrafa-termica-qual-escolher-parceiras', type: 'review', publishedAt: '2026-11-21' },
+      { url: '/reviews/cupom-gocase-primeira-compra', type: 'review', publishedAt: '2026-11-19' },
+      { url: '/reviews/gocase-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-19' },
     ],
     status: 'ativo',
     featured: false,
@@ -6256,7 +6118,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Cola e Decora, inclusive os produtos em promoção',
     longDescription:
       'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Cola e Decora: 10% OFF com EMCASACOMCECILIA',
+    metaTitle: 'Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Cola e Decora: EMCASACOMCECILIA dá 10% OFF em decoração infantil, quadros e móveis e soma com as promoções. Testado no carrinho.',
@@ -6386,18 +6248,18 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'EMCASA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Vitaminas e suplementos: laranja moro, magnésio, ômega 3, colágeno, creatina e kits',
     hubCategory: 'saude',
     hubCard: 'reduzido',
     shortDescription: 'todo o site da Denavita, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Denavita EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: nos nossos testes, os 10% entraram sobre vitaminas, suplementos e kits que já estavam com desconto. Vale em todas as formas de pagamento, inclusive no Pix.',
-    metaTitle: 'Cupom Denavita: 15% OFF com EMCASA',
+      'O cupom Denavita EMCASA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: nos nossos testes, os 10% entraram sobre vitaminas, suplementos e kits que já estavam com desconto. Vale em todas as formas de pagamento, inclusive no Pix.',
+    metaTitle: 'Cupom Denavita: EMCASA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Denavita: EMCASA dá 15% OFF em vitaminas e suplementos, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
+      'Cupom Denavita: EMCASA dá 10% OFF em vitaminas e suplementos, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Denavita, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -6414,7 +6276,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, e o resumo exibiu R$ 76,42 antes da entrega.',
+      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, mais do que os 10% do código, e o resumo exibiu R$ 76,42 antes da entrega.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Denavita pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6422,12 +6284,12 @@ const STORE_COUPONS: Coupon[] = [
       'Confira a linha Cupom de desconto, em Descontos, antes de seguir para a entrega e o pagamento.',
     ],
     aboutBrand:
-      'A Denavita é uma marca de vitaminas e suplementos vendida pelo site oficial, com cápsulas de laranja moro, magnésio, ômega 3, coenzima Q10, colágeno tipo II, NAC com polivitamínico, vinagre de maçã em gomas, creatina, colágeno em pó e kits. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
+      'A Denavita é uma marca de vitaminas e suplementos vendida pelo site oficial, com cápsulas de laranja moro, magnésio, ômega 3, coenzima Q10, colágeno tipo II, NAC com polivitamínico, vinagre de maçã em gomas, creatina, colágeno em pó e kits. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
     faqs: [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Denavita?',
         answer:
-          '15% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90.',
+          '10% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90, mais do que os 10% do código.',
       },
       {
         question: 'Os cupons de 15% e 20% que aparecem por aí funcionam na Denavita?',
@@ -6450,12 +6312,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Denavita vale para quem já é cliente?',
-        answer: 'O EMCASA. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O EMCASA. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O EMCASA é cupom de influenciadora da Denavita?',
         answer:
-          'Sim. EMCASA é o cupom do Em Casa com Cecília na Denavita e dá 15% OFF no site oficial para clientes novos e antigos.',
+          'Sim. EMCASA é o cupom do Em Casa com Cecília na Denavita e dá 10% OFF no site oficial para clientes novos e antigos.',
       },
       {
         question: 'O cupom EMCASA está funcionando hoje?',
@@ -6470,7 +6332,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Denavita na Black Friday?',
         answer:
-          'Tem. O cupom Denavita EMCASA dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
+          'Tem. O cupom Denavita EMCASA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
       },
       {
         question: 'O cupom Denavita vale na Black Friday?',
@@ -6529,7 +6391,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compra nova de planos da Hostinger, para clientes novos e antigos',
     longDescription:
       'O cupom Hostinger SONAR20 dá 20% OFF no primeiro período de uma compra nova, para quem está chegando e para quem já é cliente. Nos planos de 12, 24 e 48 meses ele entra; no de 1 mês, depende do plano. Cole o código no campo de cupom do carrinho e confira a linha "Cupom aplicado". O Em Casa com Cecília roda na Hostinger desde 2024.',
-    metaTitle: 'Cupom e indicação Hostinger: SONAR20 com 20% OFF',
+    metaTitle: 'Cupom e indicação Hostinger: SONAR20 20% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom e indicação Hostinger SONAR20: 20% OFF na compra nova para quem chega e para quem já é cliente, inclusive na Black Friday (12 a 48 meses).',
@@ -6651,7 +6513,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'cliente novo: receba R$ 200 do programa oficial de indicação da Starlink pelo link da Cecília',
     longDescription:
       'Cliente novo: receba R$ 200 do programa oficial de indicação da Starlink assinando pelo link da Cecília. A indicação só conta no pedido feito pelo link, em starlink.com, nos planos Residencial e Viagem, e o valor entra depois de dois meses de assinatura, por padrão como crédito na fatura. A Starlink dá 30 dias de teste com reembolso integral.',
-    metaTitle: 'Starlink: bônus de R$ 200 por indicação após dois meses',
+    metaTitle: 'Cupom Starlink? Bônus de R$ 200 por indicação',
     metaDescription:
       'Bônus por indicação Starlink: R$ 200 após dois meses de assinatura para novos clientes pelo link da Cecília, em crédito na fatura. Residencial e Viagem.',
     eligibleCategories:
@@ -6751,7 +6613,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'protetor solar, maquiagem com FPS e skincare da BioBio, inclusive os produtos em promoção',
     longDescription:
       'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num carrinho com protetor solar em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
-    metaTitle: 'Cupom BioBio: 10% OFF com EMCASABIOBIO',
+    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF + cashback',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BioBio: EMCASABIOBIO dá 10% OFF em protetor solar e maquiagem com FPS, soma com promoção e com o cashback da loja. Testado no checkout.',
@@ -6878,7 +6740,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'maquiagem, skincare e cabelos da Océane, no site e no app, inclusive os produtos com preço especial',
     longDescription:
       'O cupom Océane EMCASA dá 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços especiais: no nosso teste no app, os 10% entraram em duas peças da Océane Edition que já estavam com preço especial.',
-    metaTitle: 'Cupom Océane: 10% OFF com EMCASA no site e app',
+    metaTitle: 'Cupom Océane: EMCASA 10% OFF no site e app',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Océane: EMCASA dá 10% OFF em maquiagem e skincare, no site e no app, e soma com os preços especiais. Vale para clientes novos e antigos.',
@@ -7008,7 +6870,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Vans e Vicenza no site da ZZ Mall',
     longDescription:
       'O cupom ZZ Mall ZZCUPOM43177 dá até 15% OFF nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente. Nem toda marca do site dá desconto pelo voucher. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
-    metaTitle: 'Cupom ZZ Mall: até 15% OFF com ZZCUPOM43177',
+    metaTitle: 'Cupom ZZ Mall: ZZCUPOM43177 até 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom ZZ Mall: ZZCUPOM43177 dá até 15% OFF em Arezzo, Schutz, Vans e Vicenza, para cliente novo ou antigo. O código vai no campo de voucher da sacola.',
@@ -7109,13 +6971,13 @@ const STORE_COUPONS: Coupon[] = [
       note: 'Até 15% OFF em cada peça elegível da sacola',
     },
     relatedContent: [
-      { title: 'Cupom ZZ Mall: como aplicar o ZZCUPOM43177 na sacola e em que produto ele vale', url: '/reviews/cupom-zz-mall-como-usar', type: 'review', publishedAt: '2026-11-28' },
-      { title: 'Cupom ZZ Mall primeira compra: ZZCUPOM43177 vale também para quem já é cliente', url: '/reviews/cupom-zz-mall-primeira-compra', type: 'review', publishedAt: '2026-11-28' },
-      { title: 'Cupom Arezzo, Schutz e Vans na ZZ Mall: o ZZCUPOM43177 vale nas três?', url: '/reviews/cupom-arezzo-schutz-vans-zz-mall', type: 'review', publishedAt: '2026-11-28' },
-      { title: 'Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código', url: '/reviews/bolsas-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
-      { title: 'Sandália para o réveillon na ZZ Mall: branca, dourada, prata e rasteira, com preço e código', url: '/reviews/sandalia-reveillon-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
-      { title: 'ZZ Mall é confiável? De quem é a loja e como funciona a devolução', url: '/reviews/zz-mall-e-boa', type: 'review', publishedAt: '2026-11-28' },
-      { title: 'ZZ Mall no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde', url: '/reviews/zz-mall-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-28' },
+      { url: '/reviews/cupom-zz-mall-como-usar', type: 'review', publishedAt: '2026-11-28' },
+      { url: '/reviews/cupom-zz-mall-primeira-compra', type: 'review', publishedAt: '2026-11-28' },
+      { url: '/reviews/cupom-arezzo-schutz-vans-zz-mall', type: 'review', publishedAt: '2026-11-28' },
+      { url: '/reviews/bolsas-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
+      { url: '/reviews/sandalia-reveillon-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
+      { url: '/reviews/zz-mall-e-boa', type: 'review', publishedAt: '2026-11-28' },
+      { url: '/reviews/zz-mall-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-28' },
     ],
     status: 'ativo',
     featured: false,
@@ -7148,7 +7010,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'leggings, tops, shorts e conjuntos da Arm Fitness, inclusive as peças em promoção',
     longDescription:
       'O cupom Arm Fitness EMCASARM dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as peças em promoção. No carrinho que testamos, com duas leggings e um top da Black Friday, o pedido de R$ 248,80 passou para R$ 236,36, com frete grátis.',
-    metaTitle: 'Cupom Arm Fitness: 5% OFF com o código EMCASARM',
+    metaTitle: 'Cupom Arm Fitness: EMCASARM 5% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Arm Fitness: use EMCASARM e ganhe 5% OFF em leggings, tops, shorts e conjuntos, cliente novo ou antigo, somando com as peças em promoção.',

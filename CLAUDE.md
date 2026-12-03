@@ -16,7 +16,9 @@ estava desatualizada:
 
 ```bash
 npm run typecheck            # tsc --noEmit — gate mais rápido que o build
-npm run validate:content     # modelo de conteúdo e o texto dos artigos em PT (roda no build); chave repetida no mesmo objeto de content/reviews e content/receitas, com o caminho; relacionados (relatedArticles) de todo artigo no ar: só { slug }, sem title, com o slug de um artigo publicado no mesmo idioma (rascunho não tem página)
+npm run validate:content     # modelo de conteúdo e o texto dos artigos em PT (roda no build); chave repetida no mesmo objeto de content/reviews e content/receitas, com o caminho; relacionados (relatedArticles) de todo artigo no ar: só { slug }, sem title, com o slug de um artigo publicado no mesmo idioma (rascunho não tem página); título de busca até 600 px no Google nos artigos publicados de pt, en, es, fr, de e it (catraca em scripts/review-title-width.ts)
+npm run test:title-width     # a largura do título em Google Sans 22 px (src/lib/googleTitleWidth.ts), o nome do site no <title> e a catraca de 600 px
+npm run title:width -- "<título>"  # mede um título para quem escreve; com --pendentes, imprime a lista de pendentes do dia
 npm run validate:video       # metadados e páginas de exibição de vídeo
 npm run test:internal-links  # domínio, normalização e derivação de marca
 npm run test:coupon-offer-modes
@@ -258,6 +260,12 @@ O árabe (`ar`, rota `/ar`) é o 11º idioma e escreve da direita para a esquerd
   e sem abrir com "Cupom <loja>"; na YesStyle, nunca "cupom CECILIA010"; na SHEIN, sem % e sem "SHEIN Brasil". As
   exceções (a Magalu e alguns slugs) ficam em `SNIPPET_EXCEPTION_*`, com o motivo. Os artigos de antes da regra (04/11/2026)
   estão em `scripts/review-snippet-baseline.json` (slug → problemas), que só encolhe: quem corrige um artigo tira a entrada.
+- Título de busca (`seoTitle`, ou o `title` sem ele) até 600 px no Google em pt, en, es, fr, de e it (`scripts/review-title-width.ts`;
+  o `validate:content` barra): a largura vem da tabela de `src/lib/googleTitleWidth.ts`, e quem escreve mira 590 px com o
+  `npm run title:width -- "<título>"`. O nome do site (` - Em Casa com Cecília`, 227 px) entra no `<title>` só quando o título com ele
+  cabe em 590 px (`getReviewDocumentTitle`), e nunca em ar, ja, ko e zh. Os artigos acima de 600 px em 02/12/2026 estão em
+  `scripts/review-title-width-baseline.json` (slug → título registrado), que só encolhe: título que passa a caber pede para tirar
+  a entrada, e título editado tem de caber. A lista guarda o texto, não a largura, para uma mudança na tabela não derrubar o build.
 - Subtítulo (`description`) com no máximo 180 caracteres em todo idioma (`MAX_DESCRIPTION_LENGTH`, em
   `scripts/review-prose-checks.ts`; o `validate:content` barra): uma ou duas frases, de 150 a 180, nunca o sumário do
   artigo. Ele sai embaixo do título, no JSON-LD e no começo do "Ouvir"; o snippet do Google e o `llms.txt`
@@ -613,7 +621,9 @@ O árabe (`ar`, rota `/ar`) é o 11º idioma e escreve da direita para a esquerd
   de recompensa, sem data nem valor. Loja de link não tem código no carrinho: o `cartPrint` dela leva `caption` própria (a SHEIN,
   com o 4CW5Y na busca), e o `test:coupon-offer-modes` cobra. A seção "Leia antes de comprar" (`#leia-antes`) de
   `CouponStorePage.tsx` usa `resolveStoreRelatedContent` (`src/lib/couponRelatedContent.ts`): preserva o
-  `relatedContent` curado da loja quando existe e, sem ele (inclusive nas páginas traduzidas `/<locale>/coupons/<marca>`),
+  `relatedContent` curado da loja quando existe (o item sem `title` mostra o H1 atual do artigo em português da `url`,
+  como os relacionados dos artigos; `title` só para rótulo próprio, e a `url` que não é de artigo publicado em PT para
+  o build) e, sem ele (inclusive nas páginas traduzidas `/<locale>/coupons/<marca>`),
   lista até 6 artigos publicados da loja no idioma da página (exclusivos da loja antes de comparativos de várias lojas),
   mais o link "Todos os N artigos" para `/reviews/loja/<marca>` em PT quando a loja tem 3+ artigos; a `YesStyleCouponPage`
   mantém a seção própria dela.

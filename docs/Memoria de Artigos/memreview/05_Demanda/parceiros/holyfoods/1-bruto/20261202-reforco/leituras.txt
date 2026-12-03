@@ -1,0 +1,53 @@
+=== LEITURAS BRUTAS — HOLYFOODS (02/12/2026) ===
+Parceiro: HolyFoods (Holy Group Ltda · CNPJ 50.874.415/0001-62)
+Cupom testado: EMCASA (15% OFF)
+Domínios lidos no navegador (sem clicar em offerUrl com UTM nem em meli.la/2mjWEVp):
+- https://holyfoods.com.br/
+- https://holyfoods.com.br/pages/duvidas-frequentes
+- https://holyfoods.com.br/policies/shipping-policy (Versão 2.1, revisada em 01/10/2026, HTTP 200)
+- https://holyfoods.com.br/policies/refund-policy (Versão 2.1, revisada em 01/10/2026, HTTP 200)
+- https://holyfoods.com.br/collections/kits e páginas /products/<handle>
+- https://seguro.holyfoods.com.br/ (checkout oficial Yampi — zero dados pessoais enviados; sacola esvaziada para 0 itens ao final)
+- https://www.reclameaqui.com.br/empresa/holysoup/
+- https://www.mexidona.com.br/ (7 produtos comparados em holyfoods-ou-mexidona)
+- Google Search Console (sc-domain:emcasacomcecilia.com), Bing Webmaster Tools, Google Trends (BR, 90d/12m), Google SERP e Meta Ad Library
+
+1. CAMPANHA, SACOLA LATERAL, FRETE E POLÍTICAS (02/12/2026)
+- Topo da home: "RESSACA DA BLACK · ÚLTIMA CHANCE · 30% OFF" com contador regressivo configurado até 03/12/2026 às 23h59 BRT (01d 11h 36m às 12h23 BRT).
+- Hero da home + Meta Ad Library (ID 1137781602370671, veiculação iniciada em 02/12/2026): "BLACK DA HOLY · SÓ MAIS 72H DE 30% OFF NO SITE TODO".
+- FAQ da home: mantém que os 30% substituem o desconto progressivo por quantidade durante a campanha.
+- Frete: a seção "Seu frete na Black" (R$ 199 SP / R$ 249 RJ, MG, DF, PR / R$ 289 GO, SC, ES, RS) foi removida da home; nem /pages/duvidas-frequentes nem /policies/shipping-policy trazem pisos fixos por estado ("Como consulto o frete e o prazo de entrega? Frete e prazo calculados pelo CEP no checkout").
+- Sacola lateral ("Seu carrinho"): conferida com 1 item (R$ 102,90) e com 9 itens (R$ 214,34) — NÃO exibe barra de progresso de frete grátis ("quanto falta para a sua região") nem campo de CEP/cupom.
+- Checkout (seguro.holyfoods.com.br): etapa "2 de 3 · Entrega" bloqueada até preencher "1 de 3 · Identificação" (Nome completo, E-mail, Data de nascimento, CPF, WhatsApp/Celular).
+- Políticas v2.1 (01/10/2026): preparo/postagem até 3 dias úteis; arrependimento CDC 7 dias; garantia de satisfação de 30 dias corridos aceitando 1 unidade aberta/consumida e demais lacradas, devolução sem custo e reembolso integral incluindo a unidade provada via contato@holyfoods.com.br (Pix até 7 dias úteis após validação; cartão até 2 faturas). Pagamento: Pix (sem desconto extra) ou cartão até 3x sem juros.
+
+2. TESTES DE CHECKOUT (02/12/2026 — seguro.holyfoods.com.br)
+- Botão no Resumo da compra: "INSERIR CUPOM DE DESCONTO" -> abre campo "Cupom (opcional)" (sem código pré-preenchido; sem campo "Cartão-presente").
+- Teste A (1x Projeto 21 Dias: Seu novo hábito):
+  Subtotal lista R$ 147,00 -> Preço campanha R$ 102,90 -> EMCASA em "Cupom (opcional)" -> Descontos: - R$ 15,44 (15,00%) -> Total: R$ 87,47.
+- Teste B (9 itens: 1x Projeto 21 Dias R$ 102,90 + 2x Sopa da Vovó R$ 27,86 + 1x Sopa Detox R$ 13,93 + 1x Sopa Low Carb R$ 13,93 + 1x Risoto Funghi R$ 13,93 + 1x Risoto Al Mare R$ 13,93 + 1x Risoto de Queijo R$ 13,93 + 1x Mac Queijo R$ 13,93):
+  Subtotal lista R$ 306,20 -> Preço campanha R$ 214,34 -> EMCASA em "Cupom (opcional)" -> Descontos: - R$ 32,15 (15,00%) -> Total: R$ 182,19.
+- Carrinho esvaziado para 0 itens ao final.
+
+3. CATÁLOGO HOLYFOODS E MEXIDONA (02/12/2026)
+- Sopas avulsas (Vovó, Low Carb, Detox, Canja), Risotos (Funghi, Al Mare, Queijo) e Macs (Queijo, Alfredo, Bolonha, Caipira): De R$ 19,90 Por R$ 13,93 (em estoque).
+- Packs de sopa 10 sachês (Vovó, Low Carb, Canja): De R$ 59,90 Por R$ 41,93 (em estoque; Detox sem pack).
+- Kits disponíveis: Projeto 21 Dias (R$ 147,00 -> R$ 102,90), Projeto 30 Dias (R$ 179,70 -> R$ 125,79), Projeto 42 Dias Exclusivo (R$ 294,00 -> R$ 205,80), Kit Mais Vendidos 8UN (R$ 111,44), Kit Jantar Premium 9UN (R$ 179,10 -> R$ 125,37), Kit Almoço Proteico 10UN (R$ 199,00 -> R$ 139,30), Kit Almoço Completo 12UN (R$ 238,80 -> R$ 167,16), Kit Seca Barriga 30 dias 8UN (R$ 111,44), Kit Vegano 10UN (R$ 179,00 -> R$ 125,30), Kit Vegetariano 10UN (R$ 189,00 -> R$ 132,30), além dos 3 da home (Descoberta R$ 111,44, Rotina Resolvida R$ 208,95, Despensa Cheia R$ 334,60).
+- Indisponíveis avulsos: Super Aveia e Feijão sem Pressão. Mel inexistente no site.
+- Mexidona (02/12/2026): Sopa da Nona R$ 19,90; Sopa Amarela R$ 19,90; Sopa Frango Defumado R$ 19,90; Risoto Queijo 180 g R$ 19,90; Risoto Cogumelos R$ 19,90; Mac Frango 100 g R$ 19,90 (de R$ 21,90); Mac Cogumelo 100 g R$ 19,90 (de R$ 21,90). Condições da faixa: 5% OFF no PIX, até 4x sem juros, frete grátis acima de R$ 250.
+
+4. RECLAME AQUI (02/12/2026 — https://www.reclameaqui.com.br/empresa/holysoup/)
+- 6 meses (01/06/2026 a 30/11/2026): Reputação BOA, nota 7,2/10 | 215 recebidas | 98,6% respondidas (212) | 3 aguardando resposta | 113 avaliadas | 86,7% resolvidas | 47,8% voltariam a fazer negócio | nota consumidor 5,73 | tempo médio 1 dia e 16 horas.
+- 12 meses (01/12/2025 a 30/11/2026): BOA, 7,5/10 | 532 recebidas | 99,4% respondidas | 3 aguardando | 312 avaliadas | 86,8% resolvidas | 55,9% voltariam | consumidor 6,01 | 2 dias e 17 horas.
+- 2025 (01/01/2025 a 31/12/2025): ÓTIMA, 8,1/10 | 291 recebidas | 100% respondidas | 0 aguardando | 217 avaliadas | 88,0% resolvidas | 67,7% voltariam | consumidor 7,12 | 1 dia e 9 horas.
+- 2024 (01/01/2024 a 31/12/2024): ÓTIMA, 8,2/10 | 226 recebidas | 100% respondidas | 0 aguardando | 163 avaliadas | 88,3% resolvidas | 70,6% voltariam | consumidor 6,99 | 1 dia e 21 horas.
+- Geral (02/12/2023 a 01/12/2026): BOA, 7,8/10 | 1.032 recebidas | 99,4% respondidas | 6 aguardando | 680 avaliadas | 87,5% resolvidas | 62,9% voltariam | consumidor 6,59 | 2 dias e 4 horas.
+- Principais problemas (Geral): Produto não recebido 29,07% (300), Atraso na entrega (244); produto Outro Tipo de produto/Serviço 9,69% (100); categoria Não categorizado 9,21% (95). Ranking: 9º lugar em Alimentos Diet e Light; 5 anos no RA; sem selo RA1000 / Empresa Verificada.
+
+5. GSC, BING, TRENDS, SERP E META ADS (02/12/2026)
+- GSC 28d (= 3m, Página contém holyfoods): 8 cliques | 2.025 impressões | CTR 0,4% | pos 7,6 (11 URLs).
+- GSC 7d vs 7d anterior: 1 -> 5 cliques (+400%), 496 -> 733 imp. (+47,8%). Destaques: /reviews/holyfoods-ou-mexidona (0 -> 3 cliques, 22 -> 83 imp., #1 orgânico + AI Overview) e /reviews/holyfoods-projeto-21-dias (0 -> 1 clique, 42 -> 226 imp., #5 orgânico).
+- Grafia 28d: holyfoods junto 863 imp. (84,2%) vs holy foods/food separado 162 imp. (15,8%), mais cupom hollyfood (1 clique, 42 imp.) e holysoup (5 imp.).
+- Cupom regex (cupom.*holy..., 28d): 1 clique, 587 imp., pos 7,3 (/cupons/holyfoods 354 imp., cupom-holyfoods-primeira-compra 201 imp., cupom-holyfoods-como-usar 58 imp.). Consulta contém emcasa: 0 imp.
+- Indexação: Google 11/11 indexadas; Bing 10/11 indexadas (apenas /reviews/cupom-holyfoods-primeira-compra em Discovered - currently not indexed desde 12/11/2026). Bing AI Performance (30d/3m): 10 citações no Copilot em /reviews/holyfoods-e-confiavel.
+- Meta Ad Library: ~170 anúncios ativos para "HolyFoods" no Brasil.

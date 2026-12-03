@@ -18,11 +18,40 @@ import { getShareCopy } from '@/components/shared/shareCopy';
 import { getStylingCopy } from '@/components/review/stylingCopy';
 import { getCouponBySlug } from '@/lib/couponsData';
 import { getCouponStorePath, getLocalizedCoupon, isTranslatedLocale } from '@/lib/couponTranslations';
-import { LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
+import { LOCALES, LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
+import { getReviewDocumentTitle } from '@/lib/reviewDocumentTitle';
 import { getCouponBrandFromHref, getInternalHref, isCouponPageLink } from '@/lib/internalLinks';
 import { getFaqItems, isFaqHeading, parseFaqBullet } from '@/lib/faq';
 import { resolveRelatedArticleLinks } from '@/lib/review-template-props';
 import { getSingleStoreSlug, type ReviewAffiliate } from '@/lib/reviewStores';
+
+// O nome do site no <title> do artigo: só quando o título com ele cabe em 590 px no resultado do Google, e só
+// nos idiomas de alfabeto latino, pela `script` de LOCALES. O número de caracteres não decide: 45 letras "i"
+// levam o nome e 20 letras "M" não. O português e o coreano ficam escritos aqui para a regra não depender só
+// do dado.
+const WITH_BRAND = [
+  'Salgadinho proteico: qual escolher', // 342 px; 569 com o nome
+  'i'.repeat(45), // 224 px; 451 com o nome
+];
+const WITHOUT_BRAND = [
+  'Calcinha Insider: qual modelo escolher?', // 39 caracteres; 392 px; 619 com o nome
+  'M'.repeat(20), // 381 px; 608 com o nome
+];
+for (const locale of LOCALE_KEYS) {
+  const latin = LOCALES[locale].script === 'latin';
+  for (const title of WITH_BRAND) {
+    assert.equal(
+      getReviewDocumentTitle(title, locale),
+      latin ? `${title} - Em Casa com Cecília` : title,
+      `${locale}: nome do site em "${title}"`
+    );
+  }
+  for (const title of WITHOUT_BRAND) {
+    assert.equal(getReviewDocumentTitle(title, locale), title, `${locale}: "${title}" sem o nome do site`);
+  }
+}
+assert.equal(LOCALES.pt.script, 'latin');
+assert.notEqual(LOCALES.ko.script, 'latin');
 
 interface ReviewSource {
   slug: string;

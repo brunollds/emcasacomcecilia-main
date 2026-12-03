@@ -13,7 +13,7 @@
   },
   "publishedAt": "23 de novembro de 2026",
   "publishedAtISO": "2026-11-23",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -70,8 +70,8 @@
     {
       "heading": "A linha Homme da Barbour's em números",
       "paragraphs": [
-        "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml, alguns misturando fragrâncias femininas. No catálogo que consultamos, não há mini, roll-on nem perfume para cabelo masculino.",
-        "A loja vende o produto como desodorante colônia, e os seis frascos avulsos aparecem como disponíveis pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
+        "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml (duos, dois trios masculinos e dois sextetos, um deles misturando fragrâncias femininas). No catálogo consultado, não há mini nem perfume para cabelo masculino.",
+        "A loja vende o produto como desodorante colônia, e os seis frascos avulsos saem pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
       ]
     },
     {
@@ -187,25 +187,25 @@
       }
     },
     {
-      "heading": "Como escolher pelas notas",
+      "heading": "Como escolher pelas notas e pelo perfil",
       "paragraphs": [
-        "Regra prática, sem teste nosso: a leitura abaixo olha só os nomes das notas que a loja publica. Não é ranking nem diz como cada frasco cheira na pele."
+        "Regra prática, sem teste nosso: a divisão abaixo olha só as notas e famílias que a loja publica na ficha de cada frasco. Não é ranking nem diz como cada um cheira ou dura na pele, mas ajuda a separar os seis por perfil:"
       ],
       "bullets": [
-        "Todos os seis abrem com algum cítrico (bergamota, toranja, pomelo ou mandarina), então o que separa um do outro está no corpo e no fundo.",
-        "O Ocean é o único que lista notas aquáticas, no coração, e é também o único com couro no fundo.",
-        "Bold, Midnight e Urban são os três que a loja classifica como fougère. Midnight e Urban têm lavanda no corpo e baunilha e fava tonka no fundo; o Bold traz bergamota, lavanda e patchouli no subtítulo.",
-        "Bold e Seduction têm pimenta-rosa no coração. O Bold fecha com patchouli e musgo de carvalho, e o Seduction, com cedro e sândalo.",
-        "O Signature é o único com cardamomo no corpo e chá preto e olíbano no fundo, e a loja o chama de cítrica aromática."
+        "**Cítrico aquático:** o **Ocean Homme** (referência Acqua di Giò Elixir) é o único que traz notas aquáticas e folhas de violeta no corpo, fechando com couro, patchouli e vetiver.",
+        "**Cítrico especiado e chá preto:** o **Signature Homme** (referência Imagination) combina três cítricos na saída com gengibre, cardamomo e flor de laranjeira, sobre fundo de chá preto, olíbano e guaiaco.",
+        "**Fougère seco e aromático:** o **Bold Homme** (referência Sauvage) abre com bergamota, toranja e maçã e junta lavanda, pimenta-rosa, cedro, patchouli e musgo de carvalho, sem baunilha no fundo.",
+        "**Amadeirado fresco com menta e sândalo:** o **Seduction Homme** (referência Bleu) mistura toranja, gengibre e menta na abertura e no corpo e fecha em cedro, sândalo e lábdano.",
+        "**Fougère adocicado com baunilha e fava tonka:** o **Midnight Homme** (referência 212 Vip Black) e o **Urban Homme** (referência MYSLF) dividem lavanda no corpo e baunilha com fava tonka no fundo; o Midnight puxa para anis e agulhas de pinho, enquanto o Urban traz flor de laranjeira e gerânio."
       ]
     },
     {
       "heading": "Frasco avulso ou kit: qual sai por menos",
       "paragraphs": [
-        "O Kit Clássicos Masculinos reúne Bold, Seduction e Ocean Homme, três frascos de 200 ml. Em cada frasco avulso, a loja também mostra o bloco “Leve mais e pague menos”, com preço menor por frasco em 2, 3 ou 6 unidades."
+        "Na campanha de Natal da loja, a coleção Homme oferece dois trios masculinos sem sobreposição de fragrâncias: o Kit Clássicos Masculinos (Bold, Seduction e Ocean) e o trio com Signature, Midnight e Urban. Também há seis duos masculinos (mais dois duos mistos com fragrâncias femininas) e o kit com os seis frascos da linha."
       ],
       "comparisonTable": {
-        "caption": "Preço de venda no site da loja em 23 de novembro de 2026, frascos de 200 ml, antes do código e do frete.",
+        "caption": "Preço de venda no site da loja em 2 de dezembro de 2026, na campanha de Natal, frascos de 200 ml, antes do código e do frete.",
         "headers": [
           "Opção",
           "Preço",
@@ -213,46 +213,46 @@
         ],
         "rows": [
           [
-            "1 frasco avulso",
-            "R$ 39,90",
-            "R$ 39,90"
+            "1 frasco avulso (200 ml)",
+            "R$ 59,90",
+            "R$ 59,90"
           ],
           [
-            "2 frascos",
-            "R$ 69,90",
-            "R$ 34,95"
-          ],
-          [
-            "3 frascos",
+            "Duos masculinos (2 frascos de 200 ml)",
             "R$ 99,90",
-            "R$ 33,30"
+            "R$ 49,95"
           ],
           [
             "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) (Bold, Seduction e Ocean)",
-            "R$ 99,90",
-            "R$ 33,30"
+            "R$ 139,90",
+            "R$ 46,63"
           ],
           [
-            "6 frascos",
-            "R$ 209,90",
-            "R$ 34,98"
+            "[Kit 3 Signature, Midnight e Urban Homme](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-e-urban-homme)",
+            "R$ 139,90",
+            "R$ 46,63"
+          ],
+          [
+            "[Kit 6 linha Homme completa](https://www.thebarboursbeauty.com.br/products/kit-6-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-urban-homme-ocean-homme-seduction-homme-e-bold-homme)",
+            "R$ 249,90",
+            "R$ 41,65"
           ]
         ]
       },
       "postParagraphs": [
-        "O kit de três custa R$ 19,80 menos que os mesmos três frascos avulsos (R$ 119,70). Entre os pacotes, o de três é o que dá o menor preço por frasco: o de seis fica em R$ 34,98."
+        "Qualquer um dos dois trios custa R$ 39,80 menos do que somar três frascos avulsos (R$ 179,70). O preço unitário cai a cada degrau, de R$ 59,90 no avulso até R$ 41,65 no kit com as seis versões."
       ],
-      "emphasis": "Para quem quer três frascos, o kit de três sai melhor: R$ 33,30 por frasco contra R$ 39,90 no avulso; para um frasco só, o avulso."
+      "emphasis": "Para conhecer metade da linha gastando menos por unidade, escolha entre o Kit Clássicos (Bold, Seduction e Ocean) e o trio Signature, Midnight e Urban; o menor custo por frasco está no kit de seis."
     },
     {
       "heading": "Código e frete",
       "paragraphs": [
-        "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso, o checkout aberto por Finalizar a compra mostrou Descontos de R$ 3,99 e total de R$ 35,91, em vez de R$ 39,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
-        "Nos kits, o código também entrou sobre o preço promocional em outro teste nosso: um kit de três a R$ 109,90 saiu por R$ 98,91. Com o kit a R$ 99,90, a conta de 10% daria R$ 89,91, mas esse valor é conta nossa. Confira a linha Descontos antes de pagar.",
-        "O frete grátis muda por região, e a barra do carrinho conta o valor antes do cupom. Um frasco avulso e o kit de três ficam abaixo do mínimo de qualquer região. O kit de seis, de R$ 209,90, cai para R$ 188,91 com o código. Ele só passa o mínimo de R$ 199 do Nordeste se a loja considerar o subtotal antes do cupom, como a barra do carrinho mostrou na nossa conferência; o frete grátis com o código não está garantido."
+        "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso no checkout seguro da loja, o resumo mostrou Descontos de R$ 5,99 e total de R$ 53,91, em vez de R$ 59,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
+        "Nos kits em promoção, o código também entrou: no teste com o Kit Clássicos Masculinos (R$ 139,90), o cupom tirou R$ 13,99 e o total fechou em R$ 125,91 (R$ 41,97 por frasco), e num carrinho misto com o kit mais um Midnight Homme (R$ 199,80) caiu para R$ 179,82. Pela simulação de 10% (conta nossa, antes do frete), os duos sairiam por R$ 89,91 (R$ 44,96 por frasco) e o kit de seis por R$ 224,91 (R$ 37,49 por frasco, o menor custo entre os kits Homme comparados). Confira sempre a linha Descontos antes de pagar.",
+        "Na página de política de frete grátis e na central de ajuda, a loja informa os mínimos por região abaixo. Como não há simulador de CEP na sacola e o cálculo só abre na etapa de entrega do checkout, confira o frete grátis e o prazo para o seu CEP antes de concluir o pagamento."
       ],
       "comparisonTable": {
-        "caption": "Mínimo para frete grátis na Barbour's, segundo a central de ajuda da loja.",
+        "caption": "Mínimo para frete grátis na Barbour's, segundo a página de política de frete e a central de ajuda da loja.",
         "headers": [
           "Região",
           "Frete grátis acima de"

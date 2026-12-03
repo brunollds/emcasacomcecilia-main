@@ -1,7 +1,7 @@
 ---
 slug: ""
-title: "" # H1 específico e descritivo (sem clickbaits como "Tudo o que você precisa saber")
-seo_title: "" # Title da SERP (máx ~60 caracteres, opcional se for igual ao title)
+title: "" # H1: a dúvida do leitor ou a resposta do artigo; o método vai na description
+seo_title: "" # título do resultado: até 590 px (medir com npm run title:width; em geral, até 55 caracteres); opcional se for igual ao title e couber
 description: ""
 category: "" # guias-praticos-utilidade | produtos-experiencias | cupons-como-usar | confianca-reputacao
 reviewKind: "" # guia | produto | editorial

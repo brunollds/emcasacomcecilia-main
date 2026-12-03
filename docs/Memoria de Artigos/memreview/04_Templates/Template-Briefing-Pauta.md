@@ -1,6 +1,6 @@
 ---
-titulo_provisorio: "" # H1 humano e específico (PROIBIDO fórmulas vagas como "Tudo o que você precisa saber")
-seo_title: "" # SERP title (máx ~60 caracteres, recuar se disputar cupom)
+titulo_provisorio: "" # H1: a dúvida do leitor ou a resposta do artigo. Marca e produto abrem; em guia de dor ou tarefa, a dor abre. Sem final de método ("pelo rótulo") e sem fórmula vaga
+seo_title: "" # título do resultado: mesma promessa do H1, até 590 px em Google Sans 22 px (medir com npm run title:width; em geral, até 55 caracteres); recuar se disputar cupom
 meta_description: "" # código e % na 1ª frase, até 155 caracteres, sem data; R$ só de campanha ou de regra da loja (Job 1, "Snippet com o código")
 slug_sugerido: ""
 parceiro: "" # Ex: "[[Dolce-Gusto]]", "[[I-Wanna-Sleep]]", "[[Nestle-Nutre]]", "[[DAMIE]]"

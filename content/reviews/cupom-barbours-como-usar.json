@@ -56,7 +56,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os dois carrinhos e o passo a passo."
+        "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os três carrinhos e o passo a passo."
       ]
     },
     {
@@ -78,7 +78,7 @@
         {
           "src": "/images/reviews/barbours/cupom-barbours-checkout-com-cupom.webp",
           "alt": "Resumo da compra no checkout da Barbour's Beauty com o código CECILIALINHARES no campo Cupom (opcional), a linha Descontos com R$ 21,98 a menos e o total de R$ 197,82",
-          "caption": "O CECILIALINHARES aplicado no resumo do checkout. A linha Descontos mostra quanto o cupom tirou do pedido.",
+          "caption": "O CECILIALINHARES aplicado no resumo do checkout, num pedido de teste anterior. A linha Descontos mostra quanto o cupom tirou do pedido.",
           "objectFit": "contain",
           "aspectRatio": 0.79
         }
@@ -87,10 +87,10 @@
     {
       "heading": "Quanto o cupom tira nos testes",
       "paragraphs": [
-        "Conta nossa: nos dois carrinhos testados em 18 de novembro, o cupom tirou 10% do total dos produtos, como mostra a tabela. No reteste de 21 de novembro, o kit sozinho deu o mesmo desconto."
+        "Nos três carrinhos que testamos em 2 de dezembro de 2026, durante a campanha de Natal da loja, o cupom tirou exatos 10% do subtotal dos produtos, tanto no frasco avulso quanto no kit promocional e no carrinho misto:"
       ],
       "comparisonTable": {
-        "caption": "Carrinhos testados, com 10% sobre o total dos produtos",
+        "caption": "Carrinhos testados no checkout oficial, com 10% sobre o total dos produtos, antes do frete",
         "headers": [
           "Carrinho",
           "Produtos",
@@ -99,16 +99,22 @@
         ],
         "rows": [
           [
-            "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 209,70 por R$ 109,90",
-            "R$ 109,90",
-            "− R$ 10,99",
-            "R$ 98,91"
+            "[Body Splash Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) avulso (200 ml)",
+            "R$ 59,90",
+            "− R$ 5,99",
+            "R$ 53,91"
           ],
           [
-            "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight)",
-            "R$ 219,80",
-            "− R$ 21,98",
-            "R$ 197,82"
+            "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 179,70 por R$ 139,90",
+            "R$ 139,90",
+            "− R$ 13,99",
+            "R$ 125,91"
+          ],
+          [
+            "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml)",
+            "R$ 199,80",
+            "− R$ 19,98",
+            "R$ 179,82"
           ]
         ]
       },
@@ -119,7 +125,7 @@
         {
           "src": "/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp",
           "alt": "Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja",
-          "caption": "O Kit Clássicos Masculinos, que entrou nos dois carrinhos do teste. Foto oficial da loja.",
+          "caption": "O Kit Clássicos Masculinos, incluído nos testes do checkout. Foto oficial da loja.",
           "objectFit": "square",
           "href": "https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme"
         }
@@ -128,10 +134,10 @@
     {
       "heading": "O cupom soma com promoção e com kit?",
       "paragraphs": [
-        "Nos nossos testes, o cupom somou com a promoção. O primeiro carrinho era o [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), que estava de R$ 209,70 por R$ 109,90, e os 10% saíram sobre o preço promocional.",
-        "No segundo carrinho, o kit em promoção entrou junto com a [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight), sem promoção, a R$ 109,90. Os 10% saíram sobre os R$ 219,80 do carrinho, nos dois produtos.",
-        "A conta vale também para produto avulso: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), por R$ 39,90 na vitrine, sairia por R$ 35,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
-        "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para a Black Friday, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
+        "Nos nossos testes, o cupom somou com os descontos já aplicados nos produtos. No [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), anunciado de R$ 179,70 por R$ 139,90, os 10% saíram inteiros sobre os R$ 139,90.",
+        "No carrinho misto, o kit em promoção entrou junto com um frasco avulso de R$ 59,90, e os 10% incidiram sobre os R$ 199,80 totais, fechando em R$ 179,82.",
+        "Em outras categorias da vitrine a lógica é a mesma: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), a R$ 49,90 na mesma leitura, sairia por R$ 44,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
+        "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para o histórico da campanha de novembro, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
       ]
     },
     {
@@ -176,14 +182,14 @@
         ]
       },
       "postParagraphs": [
-        "A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom: com o kit de R$ 109,90, ela avisava que faltavam R$ 10 para o frete grátis. A política não diz se o checkout refaz a conta depois do desconto, então confira o frete com o seu CEP no resumo. A loja informa prazo médio de 7 a 10 dias úteis."
+        "Os valores acima vêm da página de política de frete grátis e da central de ajuda da loja. Como a sacola não tem simulador de CEP e o cálculo só abre na etapa de entrega do checkout (depois da identificação), confira o frete grátis e o prazo para o seu CEP no resumo antes de pagar. A loja informa prazo médio de 7 a 10 dias úteis."
       ]
     },
     {
       "heading": "Pix e cartão",
       "paragraphs": [
         "A loja aceita Pix e cartão, e o cupom vale com as duas formas de pagamento. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix.",
-        "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 109,90 aparecia em até 3x de R$ 36,63."
+        "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 139,90 aparecia em até 4x sem juros."
       ]
     },
     {
@@ -211,5 +217,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-21"
+  "updatedAt": "2026-12-02"
 }
