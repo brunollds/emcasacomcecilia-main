@@ -204016,7 +204016,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Ultra Sérum Niacinamida: concentração, volume e fragrância",
         "paragraphs": [
           "O [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) é o produto mais vendido da loja: declara niacinamida a 10%, frasco de 30 mL e lista completa de ingredientes na página.",
-          "O ponto de atenção é o perfume (Parfum) na composição. Se você evita fragrância em produto facial, confira a comparação com opções sem cheiro em [Simple Organic ou Principia](/reviews/simple-organic-ou-principia). Gestantes e lactantes devem consultar o médico antes do uso."
+          "O ponto de atenção é o perfume (Parfum) na composição. Se você evita fragrância em produto facial, confira a comparação com opções sem cheiro em [Simple Organic ou Principia](/reviews/simple-organic-ou-principia) e em [Simple Organic ou Sallve](/reviews/simple-organic-ou-sallve). Gestantes e lactantes devem consultar o médico antes do uso."
         ]
       },
       {
@@ -204030,7 +204030,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Retinol, Retinol-Like e PDRN: o que cada página declara",
         "paragraphs": [
           "A [Solução Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like) não leva retinol: usa bakuchiol a 1% e tem uso diurno liberado pelo FAQ da marca com protetor solar. Quem procura retinol de fato vai ao [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol), que traz 0,3% de retinol e 0,5% de squalane para uso exclusivamente noturno. Compare os dois em [Retinol ou Retinol-Like na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol).",
-          "Já a [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn), segunda colocada entre os mais vendidos da loja, informa 30 mL no acordeão Sobre o produto e custa R$ 179,00. A ficha declara PDRN vegano derivado do DNA do arroz, exossomos de centella asiática e peptídeos vegetais (sem percentuais individuais), com uso diurno e noturno após a limpeza e presença de Parfum e Limonene no INCI."
+          "Já a [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn), segunda colocada entre os mais vendidos da loja, informa 30 mL no acordeão Sobre o produto e custa R$ 179,00. A ficha declara PDRN vegano derivado do DNA do arroz, exossomos de centella asiática e peptídeos vegetais (sem percentuais individuais), com uso diurno e noturno após a limpeza e presença de Parfum e Limonene no INCI. Para que serve, como usar e quando vale o kit com a Gaba estão em [PDRN da Simple Organic é bom?](/reviews/solucao-pdrn-simple-organic)."
         ],
         "images": [
           {
@@ -237558,7 +237558,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Qual escolher",
         "paragraphs": [
-          "A escolha depende da tolerância a fragrância e do tamanho do carrinho. Se quiser comparar a Simple Organic com outras marcas, veja [Alternativas à Creamy](/reviews/alternativas-a-creamy), [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso) e [Simple Organic para acne](/reviews/simple-organic-para-acne)."
+          "A escolha depende da tolerância a fragrância e do tamanho do carrinho. Se quiser comparar a Simple Organic com outras marcas, veja [Simple Organic ou Sallve](/reviews/simple-organic-ou-sallve), [Alternativas à Creamy](/reviews/alternativas-a-creamy), [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso) e [Simple Organic para acne](/reviews/simple-organic-para-acne)."
         ],
         "bullets": [
           "Evita perfume no sérum: Principia na niacinamida, no retinol e na vitamina C.",
@@ -314110,7 +314110,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os percentuais não se comparam de uma vitamina C para a outra, porque os derivados são diferentes. O guia [Simple Organic é boa?](/reviews/simple-organic-e-boa) explica as duas fórmulas, e o [comparativo com a Principia](/reviews/simple-organic-ou-principia) põe a vitamina C e a niacinamida ao lado de outra marca."
+          "Os percentuais não se comparam de uma vitamina C para a outra, porque os derivados são diferentes. O guia [Simple Organic é boa?](/reviews/simple-organic-e-boa) explica as duas fórmulas, e os comparativos com a [Principia](/reviews/simple-organic-ou-principia) e com a [Sallve](/reviews/simple-organic-ou-sallve) põem a vitamina C e a niacinamida ao lado de outras marcas."
         ],
         "images": [
           {
@@ -314606,7 +314606,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "bullets": [
           "**Balm Antiolheiras.** A ficha do avulso coloca o balm depois de hidratantes e óleos. No kit de pele sensível, ele vem antes do hidratante.",
-          "**PDRN.** A ficha da [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn) indica uso diurno e noturno na etapa 2 (Soluções), antes dos séruns e cremes mais densos.",
+          "**PDRN.** A ficha da [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn) indica uso diurno e noturno na etapa 2 (Soluções), antes dos séruns e cremes mais densos. Para que serve a solução e com o que combiná-la está em [PDRN da Simple Organic é bom?](/reviews/solucao-pdrn-simple-organic).",
           "**Super Balm Antiacne.** A ficha usa “pontual” para indicar a região onde se aplica. No campo de frequência, orienta uso diário de manhã e à noite."
         ],
         "postParagraphs": [
