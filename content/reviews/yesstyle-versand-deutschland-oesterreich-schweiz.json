@@ -3,7 +3,7 @@
   "slug": "yesstyle-versand-deutschland-oesterreich-schweiz",
   "locale": "de",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz? Lieferzeit, Versandkosten und Zoll",
+  "title": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz?",
   "seoTitle": "YesStyle Versand: Deutschland, Österreich, Schweiz, Zoll",
   "type": "Versand-Ratgeber",
   "category": "guias-praticos-utilidade",
@@ -188,7 +188,7 @@
       ],
       "links": [
         {
-          "label": "Ist YesStyle seriös und sicher? Wer dahintersteckt und ob die Produkte original sind",
+          "label": "Ist YesStyle seriös? Und sind die Produkte original?",
           "href": "/de/reviews/ist-yesstyle-serioes-und-sicher"
         }
       ]

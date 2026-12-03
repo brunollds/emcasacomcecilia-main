@@ -3,7 +3,7 @@
   "slug": "yesstyle-spedizione-italia-tempi-costi-dogana",
   "locale": "it",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyle spedisce in Italia? Tempi di consegna, spese di spedizione e dogana",
+  "title": "YesStyle spedisce in Italia? In quanto tempo arriva",
   "seoTitle": "YesStyle spedisce in Italia? Tempi, costi e dogana",
   "type": "Guida alle spedizioni",
   "category": "guias-praticos-utilidade",
@@ -168,7 +168,7 @@
       ],
       "links": [
         {
-          "label": "YesStyle è affidabile e sicuro? Azienda, prodotti originali e resi",
+          "label": "YesStyle è affidabile?",
           "href": "/it/reviews/yesstyle-e-affidabile-e-sicuro"
         }
       ]

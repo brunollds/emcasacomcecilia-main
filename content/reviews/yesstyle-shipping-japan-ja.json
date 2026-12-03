@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-japan-ja",
   "locale": "ja",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyleの日本への配送：日数・送料・関税",
+  "title": "YesStyleは日本に届く？何日かかる？",
   "seoTitle": "YesStyleの日本配送：日数・送料・関税ガイド",
   "type": "配送ガイド",
   "category": "guias-praticos-utilidade",
@@ -168,7 +168,7 @@
       ],
       "links": [
         {
-          "label": "YesStyleは安全？どこの会社で、商品は本物か、返品はどうなるか",
+          "label": "YesStyleは信頼できる？商品は本物？",
           "href": "/ja/reviews/yesstyle-trust-guide-ja"
         }
       ]

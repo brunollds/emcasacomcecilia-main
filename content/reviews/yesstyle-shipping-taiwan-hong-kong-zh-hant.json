@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-taiwan-hong-kong-zh-hant",
   "locale": "zh-hant",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+  "title": "YesStyle 寄到台灣、香港與澳門要等多久？",
   "seoTitle": "YesStyle 台灣、香港、澳門運送時間、運費與稅費",
   "type": "運送指南",
   "category": "guias-praticos-utilidade",
@@ -180,7 +180,7 @@
       ],
       "links": [
         {
-          "label": "YesStyle 值得信賴嗎？公司背景、商品是否正品與退貨",
+          "label": "YesStyle 值得信賴嗎？商品是正品嗎？",
           "href": "/zh-hant/reviews/yesstyle-trust-guide-zh-hant"
         }
       ]

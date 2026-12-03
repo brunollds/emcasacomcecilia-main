@@ -3,7 +3,7 @@
   "slug": "yesstyle-worth-it-ko",
   "locale": "ko",
   "translationKey": "yesstyle-worth-it",
-  "title": "YesStyle 살 만할까? K-뷰티 추천 품목과 직구가 유리한 경우",
+  "title": "YesStyle 살 만할까? 직구가 이득인 경우",
   "seoTitle": "YesStyle 살 만할까? K-뷰티, 배송, 리워드 코드",
   "type": "구매 가이드",
   "category": "guias-praticos-utilidade",
@@ -172,11 +172,11 @@
       ],
       "links": [
         {
-          "label": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+          "label": "YesStyle 한국 배송은 며칠 걸릴까?",
           "href": "/ko/reviews/yesstyle-shipping-korea-ko"
         },
         {
-          "label": "YesStyle, Stylevana, Olive Young, StyleKorean, Jolse: 반품은 어디서 며칠까지 될까?",
+          "label": "YesStyle, Stylevana 등 K-뷰티 쇼핑몰 5곳: 어디서 반품이 될까?",
           "href": "/ko/reviews/yesstyle-vs-stylevana-ko"
         }
       ]

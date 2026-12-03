@@ -3,7 +3,7 @@
   "slug": "yesstyle-worth-it-zh-hant",
   "locale": "zh-hant",
   "translationKey": "yesstyle-worth-it",
-  "title": "YesStyle 值得買嗎？哪些亞洲美妝值得買，何時該拆單？",
+  "title": "YesStyle 值得買嗎？什麼時候下單才划算",
   "seoTitle": "YesStyle 值得買嗎？韓妝、運送與獎勵碼指南",
   "type": "購買指南",
   "category": "guias-praticos-utilidade",
@@ -172,11 +172,11 @@
       ],
       "links": [
         {
-          "label": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+          "label": "YesStyle 寄到台灣、香港與澳門要等多久？",
           "href": "/zh-hant/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant"
         },
         {
-          "label": "YesStyle、Stylevana 等五家韓妝店：誰接受退貨、期限多久？",
+          "label": "YesStyle、Stylevana 等五家韓妝店：哪家接受退貨？",
           "href": "/zh-hant/reviews/yesstyle-vs-stylevana-zh-hant"
         }
       ]
@@ -224,7 +224,7 @@
       "emphasis": "Cecília 的總結建議：挑選有庫存的商品避免單一品項卡住整箱出貨，並善用商店優惠券搭配獎勵碼 CECILIA010，不要為了湊免運而硬塞不需要的品項，這樣在 YesStyle 下單最划算。",
       "links": [
         {
-          "label": "YesStyle 還是 Olive Young：哪家寄到你的國家，該選哪個？",
+          "label": "YesStyle 還是 Olive Young：哪家能寄到你的國家？",
           "href": "/zh-hant/reviews/yesstyle-vs-olive-young-zh-hant"
         }
       ]

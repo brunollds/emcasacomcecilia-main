@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-korea-ko",
   "locale": "ko",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+  "title": "YesStyle 한국 배송은 며칠 걸릴까?",
   "seoTitle": "YesStyle 한국 배송: 기간, 무료배송 기준, 관세",
   "type": "배송 가이드",
   "category": "guias-praticos-utilidade",
@@ -168,7 +168,7 @@
       ],
       "links": [
         {
-          "label": "YesStyle은 믿을 수 있을까? 홍콩 기업, 정품 여부, 반품",
+          "label": "YesStyle은 믿을 수 있을까? 상품은 정품일까?",
           "href": "/ko/reviews/yesstyle-trust-guide-ko"
         }
       ]
