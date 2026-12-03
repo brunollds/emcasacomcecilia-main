@@ -3,7 +3,7 @@
   "slug": "choisir-hebergeur-hostinger",
   "locale": "fr",
   "translationKey": "hostinger-ou-hostgator",
-  "title": "Choisir un hébergeur web : Hostinger vaut-il le coup pour votre site ?",
+  "title": "Comment choisir un hébergeur web et quel forfait Hostinger prendre ?",
   "seoTitle": "Choisir un hébergeur : prix et renouvellement Hostinger",
   "type": "Guide de choix",
   "category": "guias-praticos-utilidade",
@@ -137,7 +137,7 @@
     {
       "heading": "Et si c'est un VPS ?",
       "paragraphs": [
-        "Si vous ne savez pas encore si vous avez besoin d'un VPS ou d'un hébergement mutualisé, commencez par [VPS ou hébergement mutualisé : lequel choisir pour votre site chez Hostinger](/fr/reviews/vps-ou-hebergement-mutualise). Pour ceux qui ont déjà choisi le VPS, voici les forfaits d'entrée du site international, en dollars :"
+        "Si vous ne savez pas encore si vous avez besoin d'un VPS ou d'un hébergement mutualisé, commencez par [VPS ou hébergement mutualisé : lequel choisir pour votre site chez Hostinger ?](/fr/reviews/vps-ou-hebergement-mutualise). Pour ceux qui ont déjà choisi le VPS, voici les forfaits d'entrée du site international, en dollars :"
       ],
       "comparisonTable": {
         "headers": [
