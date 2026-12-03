@@ -21,15 +21,16 @@
   - Artigo de produto, comparativo e reputação: marca e produto abrem.
     - ✅ *"BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?"*
   - Guia de dor ou de tarefa: a dor ou a tarefa abre, nas palavras de quem busca. O nome da loja nunca abre.
-    - ✅ *"Cachorro com medo de fogos no réveillon: o que fazer e como a Petz pode ajudar"*
+    - ✅ *"Cachorro com medo de fogos no réveillon: o que fazer?"*
 - **Pergunta direta, com ponto de interrogação:** "qual escolher?" e "qual vale a pena?" quando o artigo decide; "qual a diferença?" quando ele compara sem escolher; "o que fazer?" no guia de dor. "Qual compensa?" pesa o custo total, o benefício do código, a reputação e a disponibilidade, e não só o preço. "Qual custa menos?" só entra quando o artigo faz a conta e responde, e não entra em comparativo da parceira com outra loja.
-- **Lista no título só quando a lista é a resposta:** nota e reclamações num artigo de Reclame Aqui, calorias e ingredientes numa ficha de cápsula, os produtos da marca num guia "é boa". Lista de critérios de comparação não é resposta.
+- **H1 sem lista de assuntos.** A pergunta fica sozinha quando já basta, ou leva um complemento só, concreto e provado no artigo. O complemento não repete o gancho de outro artigo da mesma marca ou do mesmo tema. Os nomes das opções comparadas não contam como lista: "A, B ou C: qual escolher?" continua valendo.
+- **Lista no título de busca só quando a lista é a resposta e cabe na largura:** nota e reclamações num artigo de Reclame Aqui, calorias e ingredientes numa ficha de cápsula, os produtos da marca num guia "é boa". Lista de critérios de comparação não é resposta.
 - **Proibido fechar o título com o método ou com defesa,** no H1 e no título de busca: "pelo rótulo", "pela ficha", "pela tabela", "pelo preço por grama", "pelo que a loja informa", "o que a página mostra", "o que dá para conferir antes de comprar", "um a um".
   - ❌ *"BOLD, Bendu ou Mais Mu: qual barra de proteína escolher pelo rótulo e pelo preço por grama"*
   - ❌ *"Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g"*
   - **Exceção, fórmula e composto de 1 a 3 anos:** o título fica preso ao rótulo ("o que diz o rótulo", "diferenças") e não pergunta "qual escolher?". A indicação é do pediatra.
 - **Proibido usar fórmula que serve em qualquer artigo:** "tudo o que você precisa saber", "o guia definitivo", "descubra o segredo", "para sua necessidade", "a melhor para você", "veja como ajudar".
-  - **Exceção autorizada (`Anexo-E-Boa-Vale-a-Pena.md`):** nos guias panorâmicos da Trilha A (`<marca>-e-boa` / `<marca>-vale-a-pena`) que realmente cobrem origem, linhas, produtos-chave, preços e cupom, o H1 pode usar `"<Marca> é boa? Tudo que você precisa saber antes de comprar"` ou `"<Marca> é boa? História, principais linhas, o que comprar e cupom"`. O formato mais usado na série hoje é `"<Marca> é boa? <linhas> e o que vale comprar da marca"`. No título de busca a fórmula não entra: ele lista os produtos-chave.
+  - **Exceção (`Anexo-E-Boa-Vale-a-Pena.md`):** "Tudo que você precisa saber antes de comprar" fica nos H1 que já a usam (Océane e Simple Organic). Guia novo usa a pergunta pura ou um gancho próprio da marca. No título de busca a fórmula não entra: ele lista os produtos-chave.
 - **Forma:** a marca escrita como a marca escreve (BOLD, DAMIE, SHEIN), minúscula depois dos dois-pontos, sem maiúscula em cada palavra e sem travessão.
 - **`title` e `seoTitle`:**
   - `title`: o H1 da página. Leva a pergunta e, quando ajuda, as opções pelo nome. Não tem limite de tamanho.
@@ -42,8 +43,9 @@
   - ✅ *"Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?"*
   - ✅ *"Max Titanium ou Dark Lab: qual whey e qual creatina escolher?"*
   - ✅ *"Tabela de medidas Dolce Gusto: quantos ml saem em cada nível?"* (a tabela é o que a pessoa procura)
-  - ✅ *"Como descalcificar a Dolce Gusto: passo a passo por modelo e o que fazer com a luz laranja"* (guia de tarefa)
-  - ✅ *"Océane é boa? Tudo que você precisa saber antes de comprar"* (exceção da Trilha A)
+  - ✅ *"Le Creuset vale a pena?"* (a pergunta basta)
+  - ✅ *"Insider vale a pena? É muito mais que uma camiseta"* (um complemento só)
+  - ✅ *"Océane é boa? Tudo que você precisa saber antes de comprar"* (exceção: fica onde já está)
 
 ---
 

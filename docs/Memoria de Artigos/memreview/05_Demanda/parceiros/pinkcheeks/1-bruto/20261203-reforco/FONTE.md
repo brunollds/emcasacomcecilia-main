@@ -19,10 +19,11 @@
 | `bing-pinkcheeks-ai-performance-0312.webp` | 30450 B | `8bd0f0829c9b6e9785b892a8fbad6c8cd639b690f4c203e6cce98a2c7d668811` | `captura` |
 | `gsc-pinkcheeks-consultas-28d-0312.webp` | 35824 B | `5adbdd25ab07a73fc7d787082727eb8977cd19279291f8c6932ef84aaae5352d` | `captura` |
 | `gsc-pinkcheeks-paginas-28d-0312.webp` | 40488 B | `b2079009f2ddbc7095fd158c1cfd78182887a01cdacfac70467e7952e895ae4d` | `captura` |
-| `leituras.txt` | 5339 B | `307bddb53261a36bd569bc4631d68a04744742a51de2eef866852adccccf1e40` | `texto-extraido` |
+| `leituras.txt` | 6022 B | `ce87b37b9c26843e52c8e1fd24f94d579014d966c2b27d68a0cae136dbbb219c` | `texto-extraido` |
 | `meta-ads-pinkcheeks-0312.webp` | 47590 B | `0881476e451f0b8d62fe873ec9da4816c5c02a79278efff205ed76bd3969b15f` | `captura` |
+| `ollie-pdp-bastao-com-cor-fps95-0312.webp` | 40836 B | `cde9a7f0a0c22eaeea2807cb570c6401d6ae36425545cf34004e77959ff05e6d` | `captura` |
 | `pinkcheeks-checkout-4-itens-17964-frete-0312.webp` | 9716 B | `a1555799bd4972fab770e5d9707084b92811235a5fbb8978a218bbfaa42f7224` | `captura` |
-| `pinkcheeks-checkout-cupom-18882-frete-pago-0312.webp` | 11214 B | `459120fe0777bbac00c73d5a5cc0e9233dedd4ccaf1d1223782d2920326c694b` | `captura` |
+| `pinkcheeks-checkout-cupom-18882-frete-pago-0312.webp` | 11018 B | `d2d4eedc4116c448d7a8efa1fd8e6c8ac9abae2c0fd9af0fa1800198a76eaa2e` | `captura` |
 | `pinkcheeks-checkout-presente-10791-pix-0312.webp` | 32828 B | `e578dfb8b75c31fcaed3488bb057b27144e25305519bf630a909ab4e4696581e` | `captura` |
 | `pinkcheeks-checkout-sem-cupom-20980-frete-gratis-0312.webp` | 7904 B | `053f7553153f145336c2e410d6cd4ac5036149e5e95024b467e912d2e090c772` | `captura` |
 | `pinkcheeks-home-dezembro-0312.webp` | 35212 B | `297e6e233d8eb9f898802ea0097e0d184eb9e5478e109d3a0d9c5616fc9c628c` | `captura` |

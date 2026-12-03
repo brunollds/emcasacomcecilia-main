@@ -28,3 +28,10 @@
    - 6 cliques | 1.017 impressões | CTR 0,59% | pos média ~8,0 (+254% na 2ª semana).
    - Top páginas: `pinkcheeks-ou-ollie-protetor-bastao` (3 cliques, 278 impr, pos 5,4), `pinkcheeks-antiatrito-bastao-spray-creme` (2 cliques, 61 impr, pos 9,7), `pink-stick-qual-cor-escolher` (1 clique, 72 impr, pos 9,8), `cupom-pinkcheeks-primeira-compra` (0 cliques, 311 impr, pos 8,3, #7 orgânico para `cupom pink cheeks`).
    - Top Mais Vendidos (`?sort_by=best-selling`): #1 Pro Stick PRO20, #2 Máscara Sport Eyelash, #3 Pro Stick PRO15, #4 Pink Stick 21 KM, #5 Cera by Manu Cit.
+
+5. Ficha oficial Ollie Bastão Com Cor (`https://meuollie.com.br/collections/bastoes/products/protetor-solar-bastao-com-cor-fps95?variant=40294280790058`):
+   - Abre a PDP completa sem redirecionar para quiz vazio.
+   - Resistência à água e ao suor declarada (sem tempo em horas informado).
+   - Filtros: Titanium Dioxide + 4 filtros químicos (Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Triazone, Ethylhexyl Salicylate).
+   - Fragrância no INCI: `Parfum` e `Linalool`.
+   - Guia escrito de 6 tons (`#10` a `#60`) por subtom e fototipo (frio em `#10` e `#20`, neutro em `#30` e `#40`, rosado-neutro em `#50` e `#60`).
