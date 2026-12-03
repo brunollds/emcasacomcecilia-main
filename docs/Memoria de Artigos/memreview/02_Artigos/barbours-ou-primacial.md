@@ -12,10 +12,10 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo"
 anexo_tipo: "Anexo-Beleza"
-status: "pauta-aprovada"
-proxima_acao: "redacao"
+status: "publicado-aguardando-deploy"
+proxima_acao: "deploy"
 bloqueado_por: "-"
-responsavel: "Job-1"
+responsavel: "Job-4"
 data_criacao: "2026-12-02"
 lido_em: "2026-12-02"
 modo_i18n: "somente-pt"
@@ -148,3 +148,25 @@ A página da garantia e o FAQ falam só em perfumes e não citam body splash. A 
 - Primacial: fichas de Barbarius, Midtown, Enigma e Blunn (200 ml); duo Barbarius + Enigma; trios Barbarius + Midtown + Enigma e Vibration + Blunn + Infalível Fero; kit de seis; garantia incondicional; troca e devolução; política de entrega; perguntas frequentes.
 - Barbour's: os 18 itens da coleção Homme, com preço.
 - Testes do código, pisos de frete e política de devolução da Barbour's: [[barbours-reforco-fatos-0212]] e [[Barbours]].
+
+## Job 2: conferência de 02/12/2026 (navegador, sem login nem dado pessoal)
+
+- **Barbour's, preços:** avulso R$ 59,90; duos R$ 99,90; trios R$ 139,90; kit de seis Homme R$ 249,90. Iguais aos do briefing.
+- **CECILIALINHARES no checkout:** duo Bold + Seduction, R$ 99,90 menos R$ 9,99 = **R$ 89,91**; kit de seis Homme, **R$ 224,91**. Os testes do avulso (R$ 53,91) e do Kit Clássicos (R$ 125,91) são do [[barbours-reforco-fatos-0212]].
+- **Primacial, preços:** Body Man avulso R$ 45,90; duo Barbarius + Enigma R$ 89,90; trio Barbarius + Midtown + Enigma R$ 109,90; kit de seis (a página lista Barbarius, Midtown, Infalível, Enigma, Banker e Adventus) R$ 229,90.
+- **Frete do trio da Primacial:** simulador da ficha, CEP 01310-100: Mandaê Econômico, **R$ 12,66**, 7 dias úteis. Total R$ 122,56, R$ 3,35 abaixo do trio da Barbour's com o código.
+- **Frete da Barbour's:** não conferido no checkout (pede identificação antes). A ficha dos kits mostra "frete grátis acima de R$ 99" e a barra do topo, "acima de R$ 149"; o artigo usa os pisos da página de política e registra a divergência uma vez.
+
+## Job 3: revisão de 02/12/2026
+
+Três revisores (fatos e contas, travas, redação), mais um parecer externo. Contas todas conferidas. Ajustes aplicados: falta de uso só na nota editorial; tabela das notas em linhas curtas; "Qual escolher" sem os valores repetidos; frete tratado como política publicada, e não como frete grátis confirmado; garantia de 15 dias com a ressalva primeiro.
+
+## Capa e imagens (aprovadas pelo Bruno em 03/12/2026)
+
+| Imagem | Caminho | Alt | Legenda | Origem |
+|---|---|---|---|---|
+| Capa | `/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp` | Frascos dos body splashes Bold Homme e Urban Homme, da Barbour’s Beauty, sobre fundo branco. A capa pergunta «Barbour’s ou Primacial?». | (capa) | Fotos oficiais do Bold Homme e do Urban Homme, de thebarboursbeauty.com.br, em 02/12/2026, com a margem branca recortada; montagem nossa pelo gerador |
+| Corpo, "Quais fragrâncias têm par nas duas marcas" | `/images/reviews/barbours/barbours-body-splash-inspiracoes-bold-homme.webp` | Frasco do body splash Bold Homme, de 200 ml, da Barbour’s Beauty, em foto oficial sobre fundo branco. | Body Splash Bold Homme, 200 ml, o par do Sauvage na Barbour's. Foto: Barbour's Beauty. | Foto oficial, já no CDN |
+| Corpo, "Quanto custa levar 1, 2, 3 ou 6 frascos" | `/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp` | Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja. | Kit Clássicos Masculinos, o trio da Barbour's usado na comparação. Foto: Barbour's Beauty. | Foto oficial, já no CDN |
+
+Nada da Primacial em imagem.

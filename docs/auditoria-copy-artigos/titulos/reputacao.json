@@ -1,0 +1,829 @@
+{
+ "base": "2bf563a9a",
+ "data": "2026-12-02",
+ "nota": "Série de reputação da força-tarefa de títulos: o H1 (title) e, nas linhas que trazem, o título de busca (seoTitle), só no artigo em português. \"liberaEm\" é o dia em que o artigo completa 30 dias no ar e a trava do PROGRAMA.md (2.3, item 4) deixa trocar o título de busca; null quando o artigo já tem 30 dias ou a linha não troca a busca. \"rotulos\" são os textos de link, em outros artigos, que copiavam o H1 antigo: o aplicador troca o texto do link que aponta para /reviews/<slug> (texto e destino juntos), \"vezes\" vezes. Decisão do Bruno em 02/12/2026 (\"Entram agora\"): os 2 títulos de busca de artigos com menos de 30 dias entram no mesmo PR, e o aplicador roda com --tudo.",
+ "linhas": [
+  {
+   "slug": "arm-fitness-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "arm-fitness",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "title": {
+    "atual": "Arm Fitness no Reclame Aqui: nota 9,2, RA1000 e queixas",
+    "proposto": "Arm Fitness no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema"
+   },
+   "seoTitle": {
+    "atual": "Arm Fitness no Reclame Aqui: nota e reclamações",
+    "proposto": "Arm Fitness no Reclame Aqui: nota 9,2 e reclamações"
+   },
+   "larguraPx": {
+    "atual": 494,
+    "proposto": 528
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "A varredura dos mantidos achou: o H1 juntava a nota de 6 meses (9,2) com o selo de 12 meses (RA1000), e o histórico do próprio artigo diz que a faixa do mês passou a Ótima em novembro. O H1 vai para a forma da série e a nota vai para o título de busca. Artigo de 01/12."
+  },
+  {
+   "slug": "black-skull-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "black-skull",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Black Skull no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Black Skull no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Black Skull no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 480,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 32,
+    "cliques": 0,
+    "posicao": 7.16
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "clea-store-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "clea-store",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Cléa Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Cléa Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Cléa Store no Reclame Aqui: nota 7,1 e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 511,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 238,
+    "cliques": 0,
+    "posicao": 8.55
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "damie-reclame-aqui-o-que-os-dados-mostram",
+   "grupo": "3.1",
+   "loja": "damie",
+   "publicado": "2026-06-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Damie no Reclame Aqui: o que os dados mostram antes de você comprar",
+    "proposto": "DAMIE no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "DAMIE no Reclame Aqui: nota 7,9 e o que conferir",
+    "proposto": "DAMIE no Reclame Aqui: nota 7,9 e reclamações"
+   },
+   "larguraPx": {
+    "atual": 491,
+    "proposto": 478
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 311,
+    "cliques": 2,
+    "posicao": 7.07
+   },
+   "nota": "H1: sai \"o que os dados mostram antes de você comprar\" e \"Damie\" vira DAMIE; entra o que o artigo traz além da nota. Busca: sai \"o que conferir\", final de defesa, e entra \"reclamações\", a forma da série. As consultas da loja no Search Console são de \"é confiável\", nenhuma com \"o que conferir\"."
+  },
+  {
+   "slug": "dolce-gusto-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "dolce-gusto",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Dolce Gusto no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Dolce Gusto no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema"
+   },
+   "seoTitle": {
+    "atual": "Dolce Gusto no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 501,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 43,
+    "cliques": 0,
+    "posicao": 8.35
+   },
+   "nota": "Sai \"o que os dados mostram\". O terceiro item é o que este artigo tem de próprio: os capítulos de entrega, de promoção que não aplicou e de assistência da máquina dizem o que fazer em cada caso. A busca fica."
+  },
+  {
+   "slug": "dr-peanut-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Dr. Peanut no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Dr. Peanut no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut no Reclame Aqui: nota 7,9 e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 514,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 21,
+    "cliques": 0,
+    "posicao": 6.62
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "hostinger-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-10-19",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Hostinger no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Hostinger no Reclame Aqui: a nota, o que mais gera reclamação e como desligar a renovação automática"
+   },
+   "seoTitle": {
+    "atual": "Hostinger no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 475,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 12,
+    "cliques": 0,
+    "posicao": 8.75
+   },
+   "nota": "Sai \"o que os dados mostram\". O terceiro item é o capítulo que só este artigo tem, o passo a passo para desligar a renovação automática. A busca fica. Família: só o português entra agora."
+  },
+  {
+   "slug": "i-wanna-sleep-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-10-24",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "I Wanna Sleep no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "I Wanna Sleep no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "I Wanna Sleep no Reclame Aqui: RA1000, nota e queixas",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 553,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 31,
+    "cliques": 0,
+    "posicao": 7.74
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. O selo RA1000 segue no título de busca, trocado no lote 1. A busca fica."
+  },
+  {
+   "slug": "insider-store-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "insider",
+   "publicado": "2026-10-05",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Insider Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Insider Store no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 503,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 102,
+    "cliques": 0,
+    "posicao": 8.98
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "lets-eat-it-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "letseatit",
+   "publicado": "2026-10-03",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Let's Eat It no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Let's Eat It no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Let's Eat It no Reclame Aqui: nota 7,7 e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 512,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 388,
+    "cliques": 2,
+    "posicao": 8.35
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "mais-mu-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "mais-mu",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Mais Mu no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Mais Mu no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 459,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 22,
+    "cliques": 1,
+    "posicao": 6.59
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "max-titanium-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "max-titanium",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Max Titanium no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Max Titanium no Reclame Aqui: nota 7,8 e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 543,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 38,
+    "cliques": 1,
+    "posicao": 7.74
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. A busca fica."
+  },
+  {
+   "slug": "probiotica-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "probiotica",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Probiótica no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Probiótica no Reclame Aqui: a nota, o que mais gera reclamação e como falar com a loja"
+   },
+   "seoTitle": {
+    "atual": "Probiótica no Reclame Aqui: nota, reputação e queixas",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 539,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 28,
+    "cliques": 1,
+    "posicao": 8.82
+   },
+   "nota": "Sai \"o que os dados mostram\". O terceiro item é o do capítulo \"Probiótica ou Supley, e como falar com a loja\". A busca fica."
+  },
+  {
+   "slug": "shein-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "shein",
+   "publicado": "2026-10-29",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "SHEIN no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "SHEIN no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "SHEIN no Reclame Aqui: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 438,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 87,
+    "cliques": 0,
+    "posicao": 8.33
+   },
+   "nota": "Sai \"o que os dados mostram\". O H1 passa a dizer o que o artigo traz além da nota: o capítulo das queixas e o de como a loja responde. Família: só o português entra agora. A busca fica."
+  },
+  {
+   "slug": "skelt-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "skelt",
+   "publicado": "2026-10-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Skelt no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "proposto": "Skelt no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema"
+   },
+   "seoTitle": {
+    "atual": "Skelt no Reclame Aqui: nota 8,4, RA1000 e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 550,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 34,
+    "cliques": 0,
+    "posicao": 7.35
+   },
+   "nota": "Sai \"o que os dados mostram\". O terceiro item é o do capítulo \"O que fazer se o pedido der problema\". A nota 8,4 e o RA1000 seguem no título de busca."
+  },
+  {
+   "slug": "toda-up-reclame-aqui-nota-reputacao",
+   "grupo": "3.1",
+   "loja": "toda-up",
+   "publicado": "2026-10-26",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Toda Up (antiga Fita Up) no Reclame Aqui: nota, reputação e o que os números mostram",
+    "proposto": "Toda Up (antiga Fita Up) no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "Fita Up (Toda Up) no Reclame Aqui: nota e reputação",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 521,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 447,
+    "cliques": 0,
+    "posicao": 9.38
+   },
+   "nota": "Sai \"o que os números mostram\", o mesmo final com outra palavra. O H1 passa a dizer o que o artigo traz além da nota. A busca fica."
+  },
+  {
+   "slug": "yesstyle-trustpilot-nota-reclamacoes",
+   "grupo": "3.1",
+   "loja": "yesstyle",
+   "publicado": "2026-10-29",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "YesStyle na Trustpilot: nota, reclamações e o que os dados mostram",
+    "proposto": "YesStyle na Trustpilot: a nota, o que mais gera reclamação e como a loja responde"
+   },
+   "seoTitle": {
+    "atual": "YesStyle na Trustpilot: nota e reclamações",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 419,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 71,
+    "cliques": 0,
+    "posicao": 8.27
+   },
+   "nota": "Sai \"o que os dados mostram\". O artigo lê as avaliações de uma estrela e tem o capítulo \"O que a loja responde\". A busca fica. Família: só o português entra agora."
+  },
+  {
+   "slug": "colaedecora-e-confiavel",
+   "grupo": "3.2",
+   "loja": "colaedecora",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Cola e Decora é confiável? Quem vende e o que conferir na entrega",
+    "proposto": "Cola e Decora é confiável? Quem vende, Reclame Aqui, prazo de entrega e trocas"
+   },
+   "seoTitle": {
+    "atual": "Cola e Decora é confiável? Entrega, Reclame Aqui e trocas",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 579,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "A varredura dos mantidos achou: o H1 fechava com \"o que conferir na entrega\", variante do final de defesa, e não prometia o mesmo que o título de busca. A lista nova é a dos capítulos e conversa com a busca, que fica."
+  },
+  {
+   "slug": "i-wanna-sleep-e-confiavel",
+   "grupo": "3.2",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-08-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "I Wanna Sleep é confiável? O que observar antes de comprar",
+    "proposto": "I Wanna Sleep é confiável? CNPJ, lojas físicas, Sleeptest e regras de troca"
+   },
+   "seoTitle": {
+    "atual": "I Wanna Sleep é confiável? CNPJ, lojas físicas e Sleeptest",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 563,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 162,
+    "cliques": 2,
+    "posicao": 8.49
+   },
+   "nota": "O H1 fechava com \"O que observar antes de comprar\", final de defesa. Entra a lista do que o artigo traz, a mesma do título de busca do lote 1, mais as regras de troca."
+  },
+  {
+   "slug": "lejour-e-confiavel",
+   "grupo": "3.2",
+   "loja": "lejour",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques",
+    "proposto": "Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques"
+   },
+   "seoTitle": {
+    "atual": "Lejour é confiável? Fast Shop, taxas e saques",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 445,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 101,
+    "cliques": 0,
+    "posicao": 8.99
+   },
+   "nota": "\"Quem está por trás, Fast Shop\" podia ser lido como se a Fast Shop fosse a dona; o artigo tem um capítulo que diz que não é, é parceria. Entra \"taxas\", que o título de busca já promete e o artigo traz em \"Quanto custa usar a Lejour\". A busca fica."
+  },
+  {
+   "slug": "max-titanium-e-confiavel",
+   "grupo": "3.2",
+   "loja": "max-titanium",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Max Titanium é confiável? Quem fabrica, site oficial, trocas e reputação",
+    "proposto": "Max Titanium é confiável? De quem é a marca, site oficial, trocas e reputação"
+   },
+   "seoTitle": {
+    "atual": "Max Titanium é confiável? Quem fabrica e site oficial",
+    "proposto": "Max Titanium é confiável? De quem é a marca e site oficial"
+   },
+   "larguraPx": {
+    "atual": 520,
+    "proposto": 576
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 276,
+    "cliques": 1,
+    "posicao": 8.57
+   },
+   "nota": "\"Quem fabrica\" sai dos dois títulos: o artigo diz que a marca pertence ao grupo Supley e que a Supley opera a loja, e \"fabricação\" só aparece como atividade do CNPJ. Entra \"De quem é a marca\", como na Black Skull e na Dr. Peanut. As consultas no Search Console são \"site da max titanium é confiável\"; nenhuma com \"quem fabrica\"."
+  },
+  {
+   "slug": "probiotica-e-confiavel",
+   "grupo": "3.2",
+   "loja": "probiotica",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": null,
+   "title": {
+    "atual": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+    "proposto": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação"
+   },
+   "seoTitle": {
+    "atual": "Probiótica é confiável? Quem fabrica e site oficial",
+    "proposto": "Probiótica é confiável? De quem é a marca e site oficial"
+   },
+   "larguraPx": {
+    "atual": 490,
+    "proposto": 546
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 197,
+    "cliques": 0,
+    "posicao": 8.04
+   },
+   "nota": "\"Quem fabrica\" sai dos dois títulos: o artigo tem o capítulo \"De quem é a Probiótica?\" (grupo Supley) e não afirma quem fabrica. Entra \"De quem é a marca\". As consultas no Search Console são \"site probiotica é confiavel\"; nenhuma com \"quem fabrica\"."
+  },
+  {
+   "slug": "black-skull-e-confiavel",
+   "grupo": "3.3",
+   "loja": "black-skull",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": null,
+   "title": {
+    "atual": "Black Skull é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Black Skull é confiável? Site oficial e de quem é",
+    "proposto": "Black Skull é confiável? De quem é a marca e site oficial"
+   },
+   "larguraPx": {
+    "atual": 462,
+    "proposto": 547
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 77,
+    "cliques": 1,
+    "posicao": 8.53
+   },
+   "nota": "Só forma: \"Site oficial e de quem é\" ficava sem o que é de quem. Fica igual ao H1 e aos títulos novos da Max Titanium e da Probiótica."
+  },
+  {
+   "slug": "dr-peanut-e-confiavel",
+   "grupo": "3.3",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": null,
+   "title": {
+    "atual": "Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut é confiável? De quem é e site oficial",
+    "proposto": "Dr. Peanut é confiável? De quem é a marca e site oficial"
+   },
+   "larguraPx": {
+    "atual": 463,
+    "proposto": 547
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 55,
+    "cliques": 1,
+    "posicao": 8.85
+   },
+   "nota": "Só forma: \"De quem é e site oficial\" ficava sem o que é de quem. Fica igual ao H1 e aos títulos novos da Max Titanium e da Probiótica."
+  },
+  {
+   "slug": "lejour-reclame-aqui-nota-reputacao",
+   "grupo": "3.3",
+   "loja": "lejour",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": null,
+   "title": {
+    "atual": "Lejour no Reclame Aqui: nota 9,8, reputação Ótima e reclamações",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Lejour no Reclame Aqui: nota 9,8, Ótima e reclamações",
+    "proposto": "Lejour no Reclame Aqui: nota 9,8 e reclamações"
+   },
+   "larguraPx": {
+    "atual": 546,
+    "proposto": 474
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 27,
+    "cliques": 0,
+    "posicao": 8.04
+   },
+   "nota": "Só forma: \"Ótima\" aparecia solto, sem a palavra \"reputação\". Fica a forma da série, \"nota e reclamações\". O H1, com \"reputação Ótima\", não muda."
+  },
+  {
+   "slug": "colaedecora-reclame-aqui-nota-reputacao",
+   "grupo": "3.4",
+   "loja": "colaedecora",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-19",
+   "title": {
+    "atual": "Cola e Decora no Reclame Aqui: nota 7,1, tempo de resposta e entregas",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Cola e Decora no Reclame Aqui: nota 7,1, Boa e entregas",
+    "proposto": "Cola e Decora no Reclame Aqui: nota 7,1 e reclamações"
+   },
+   "larguraPx": {
+    "atual": 557,
+    "proposto": 548
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma: \"Boa\" aparecia solto, sem a palavra \"reputação\", e não se lia como a faixa do Reclame Aqui. Fica a forma da série, \"nota e reclamações\". O H1, com a nota, o tempo de resposta e as entregas, não muda."
+  }
+ ],
+ "rotulos": [
+  {
+   "arquivo": "content/reviews/creatina-probiotica-qual-compensa.json",
+   "slug": "probiotica-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/dr-peanut-e-confiavel.json",
+   "slug": "dr-peanut-reclame-aqui-nota-reputacao",
+   "caso": "copia o H1 que muda",
+   "de": "Dr. Peanut no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Dr. Peanut no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/dr-peanut-e-confiavel.json",
+   "slug": "probiotica-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/insider-store-e-confiavel.json",
+   "slug": "insider-store-reclame-aqui-nota-reputacao",
+   "caso": "copia o H1 que muda",
+   "de": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Insider Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/lejour-e-confiavel.json",
+   "slug": "lejour-reclame-aqui-nota-reputacao",
+   "caso": "rótulo velho",
+   "de": "Lejour no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Lejour no Reclame Aqui",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/lista-de-casamento-lejour-como-criar.json",
+   "slug": "lejour-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques",
+   "para": "Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques",
+   "vezes": 2
+  },
+  {
+   "arquivo": "content/reviews/mais-mu-e-confiavel.json",
+   "slug": "mais-mu-reclame-aqui-nota-reputacao",
+   "caso": "copia o H1 que muda",
+   "de": "Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Mais Mu no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/max-titanium-e-confiavel.json",
+   "slug": "max-titanium-reclame-aqui-nota-reputacao",
+   "caso": "copia o H1 que muda",
+   "de": "Max Titanium no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/max-titanium-e-confiavel.json",
+   "slug": "probiotica-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/max-titanium-ou-probiotica.json",
+   "slug": "probiotica-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/max-titanium-reclame-aqui-nota-reputacao.json",
+   "slug": "max-titanium-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Max Titanium é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Max Titanium é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/probiotica-e-confiavel.json",
+   "slug": "probiotica-reclame-aqui-nota-reputacao",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica no Reclame Aqui: nota, reclamações e o que os dados mostram",
+   "para": "Probiótica no Reclame Aqui: a nota, o que mais gera reclamação e como falar com a loja",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/probiotica-reclame-aqui-nota-reputacao.json",
+   "slug": "probiotica-e-confiavel",
+   "caso": "copia o H1 que muda",
+   "de": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+   "para": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+   "vezes": 1
+  }
+ ]
+}
