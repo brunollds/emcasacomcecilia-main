@@ -90,7 +90,9 @@ rodada usa as mesmas etapas, arquivos e ids do programa, acrescentando seis chec
    com menos de 30 dias, o lote 1 para a busca prometer o mesmo que o H1 novo, o lote 3 para tirar do título de busca
    o final de método, a lista de critérios e os defeitos de forma, e a série de reputação para tirar a faixa solta do
    título de busca da Cola e Decora no Reclame Aqui e levar a nota da Arm Fitness do H1 para a busca; nesses artigos a
-   trava conta da data da troca.
+   trava conta da data da troca. Em 03/12/2026, o Bruno estendeu a exceção à onda das famílias (`familias.md`, na
+   mesma pasta), que trocou o `seoTitle` de versões em outros idiomas com menos de 30 dias; nelas a trava também conta
+   da data da troca.
 5. **Escolha de formato sem canibalização (Etapa 5):** seguir nesta ordem: (a) se as consultas trazem resultados
    parecidos e a mesma decisão de uma URL no ar, ampliar capítulo ou link interno no artigo existente; (b) se há busca
    literal do par (`<marca/produto> ou <outra>`) e evidência factual para diferenciar, fazer duelo `X ou Y` (um
