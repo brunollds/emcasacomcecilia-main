@@ -3,7 +3,7 @@
   "slug": "kit-skincare-presente-simple-organic",
   "locale": "pt",
   "title": "Kit de skincare para presente: como escolher na Simple Organic",
-  "seoTitle": "Kit skincare para presente Simple Organic: qual escolher?",
+  "seoTitle": "Kit skincare para presente Simple Organic: qual escolher",
   "type": "Guia de Presente",
   "category": "guias-praticos-utilidade",
   "reviewKind": "guia",
@@ -14,40 +14,40 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Nove de onze kits custam o mesmo que os avulsos. Escolha pelo que a pessoa já usa ou pediu, veja os preços com o código e confira o total com o frete.",
+  "description": "Os kits vigentes da Simple Organic custam menos que os avulsos fora de campanha, mas vale comparar com o leve 2, pague 1 da linha POP. Veja o que vem em cada um e o frete.",
   "metaDescription": "S-EMCASACOMCECILIA dá 5% OFF na Simple Organic. Kit de skincare para presente: como escolher, quando compensa frente aos avulsos e como funciona a troca.",
   "publishedAt": "10 de novembro de 2026",
   "publishedAtISO": "2026-11-10",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/kit-skincare-presente-simple-organic-capa-v2.webp",
-  "imageAlt": "Gel de Limpeza Suave e sérum de ácido hialurônico do Duo Glass Skin da Simple Organic, em foto oficial dos produtos.",
+  "imageAlt": "Gel de Limpeza Suave e sérum de ácido hialurônico da Simple Organic, em foto oficial dos produtos.",
   "imageFit": "contain",
   "imageAspect": "landscape",
   "pros": [],
   "cons": [],
   "decision": {
     "takeIf": [
-      "Você conhece os produtos que a pessoa usa ou pediu e quer reuni-los em uma compra.",
-      "A pessoa gosta dos três perfumes do Trio Body Splashes.",
-      "O kit com retinol foi pedido ou reúne produtos que a pessoa já usa."
+      "Você conhece os produtos que a pessoa usa ou pediu e quer levá-los prontos com desconto sobre o preço de lista dos avulsos.",
+      "Você procura a combinação de Solução PDRN com Solução Gaba, que não participa do leve 2, pague 1 da linha POP e já supera o mínimo do frete grátis no kit.",
+      "O kit com retinol ou ácido salicílico foi pedido expressamente por quem vai receber."
     ],
     "skipIf": [
-      "Algum item do conjunto não faz parte do presente que a pessoa quer receber.",
-      "Você quer as três cores de lápis: confira os avulsos antes de escolher o kit.",
-      "Você não conhece a rotina e está escolhendo um tratamento só pelo nome do kit."
+      "Algum item do conjunto não faz parte da rotina que a pessoa quer usar.",
+      "Os três itens desejados pertencem à linha POP e saem mais em conta montados avulsos durante o leve 2, pague 1.",
+      "Você não conhece a rotina da pessoa e está escolhendo um tratamento só pelo nome comercial do kit."
     ]
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "O botão abre a loja com o S-EMCASACOMCECILIA, que deu 5% nos kits e avulsos testados. Confira o desconto e compare o total com frete. Mantenha o código se o total ficar menor.",
+    "text": "O botão abre a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout e compare o total com o frete.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
   "coupon": "S-EMCASACOMCECILIA",
   "affiliate": "simple-organic",
-  "editorialNote": "Feito com as páginas da loja e um teste de carrinho, sem compra; não avaliamos o uso dos kits. Podemos receber comissão pelo cupom.",
+  "editorialNote": "Feito com as páginas da loja e testes de checkout, sem compra; não avaliamos o uso dos kits. Podemos receber comissão pelo cupom.",
   "relatedArticles": [
     {
       "slug": "simple-organic-e-boa"
@@ -69,248 +69,176 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Escolha o kit pelo que a pessoa já usa, pediu ou gosta: há duos de limpeza e sérum, trios com balm e opções com retinol. Kit não é desconto automático, porque nove dos onze conferidos custam a soma dos avulsos. O S-EMCASACOMCECILIA deu 5% nos onze; no Trio Body Splashes, compare o total com frete."
+        "Escolha o kit apenas pelos produtos que a pessoa já usa ou pediu; se não conhece a rotina dela, vá de nécessaire. Na seleção atual pós-Clean Friday, todos os nove kits de skincare custam menos que a soma dos avulsos no preço regular, mas vale comparar com os mesmos itens na promoção leve 2, pague 1 da linha POP. No site oficial, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF."
       ]
     },
     {
-      "heading": "Kits para quem já usa ou pediu um sérum",
+      "heading": "Kits para quem já usa ou pediu um sérum de rotina",
       "paragraphs": [
-        "Se a pessoa pediu niacinamida, ácido hialurônico ou vitamina C, procure esse produto na tabela. Depois, confira se ela também quer o gel de limpeza e o balm que acompanham alguns kits.",
-        "Os duos reúnem dois produtos. Os trios desta tabela acrescentam o [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) ao gel e ao sérum. Escolha pelos itens que serão usados; uma caixa com mais produtos pode incluir algo que a pessoa não quer.",
-        "A Dupla Limpeza Diária reúne dois géis. O [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) contém ácidos, por isso ela fica para quem já conhece esse tipo de produto e quer incluí-lo na rotina."
+        "Na vitrine consultada em 2 de dezembro de 2026, os kits de entrada combinam limpeza, um Ultra Sérum e o [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) ou um hidratante facial de 40 g. Comece pelo ativo que a pessoa pediu (niacinamida, vitamina C, ácido hialurônico ou ácido salicílico) e confira se os acompanhamentos fazem sentido para ela."
       ],
       "comparisonTable": {
-        "caption": "Preços de 10/11, na Clean Friday, com os 5% do S-EMCASACOMCECILIA; frete à parte. Composição pelas páginas dos kits.",
+        "caption": "Kits ativos na coleção de rotinas da Simple Organic em 02/12/2026, com os 5% do S-EMCASACOMCECILIA antes do frete.",
         "headers": [
           "Kit",
           "O que vem",
-          "Com o código",
-          "O que olhar"
+          "Preço no site",
+          "Com o código (5%)"
         ],
         "rows": [
           [
-            "[Duo Glass Skin](https://simpleorganic.com.br/products/kit-glow-hidratante)",
-            "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) e [Ultra Sérum Ácido Hialurônico](https://simpleorganic.com.br/products/ultra-serum-acido-hialuronico)",
-            "R$ 67,36",
-            "Para quem já usa ou pediu ácido hialurônico"
+            "[Duo Best-sellers](https://simpleorganic.com.br/products/kit-best-sellers)",
+            "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) (30 mL) e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) (12 g)",
+            "R$ 69,00 (de R$ 138,00)",
+            "R$ 65,55"
           ],
           [
-            "[Duo Rotina Sem Erro](https://simpleorganic.com.br/products/duo-rotina-sem-erro)",
-            "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) e Niacinamida",
-            "R$ 67,36",
-            "A fórmula da niacinamida leva perfume"
+            "[Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne)",
+            "[Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) (350 g) e [Ultra Sérum Ácido Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico) (30 mL)",
+            "R$ 69,00 (de R$ 128,00)",
+            "R$ 65,55"
+          ],
+          [
+            "[Rotina pele sensível](https://simpleorganic.com.br/products/rotina-pele-sensivel)",
+            "[Gel Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) e [Hidratante Calmante](https://simpleorganic.com.br/products/hidratante-facial-calmante-multirreparador)",
+            "R$ 128,00 (de R$ 182,00)",
+            "R$ 121,60 (testado)"
+          ],
+          [
+            "[Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos)",
+            "[Gel Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda), [Ultra Sérum Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico) e [Hidratante Antioleosidade](https://simpleorganic.com.br/products/hidratante-facial-antioleosidade)",
+            "R$ 128,00 (de R$ 182,00)",
+            "R$ 121,60"
           ],
           [
             "[Rotina Básica](https://simpleorganic.com.br/products/kit-rotina-basica)",
-            "[Gel Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), Niacinamida e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
-            "R$ 106,69",
-            "O Duo acima com o balm a mais"
+            "[Gel Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
+            "R$ 138,00 (de R$ 197,00)",
+            "R$ 131,10"
           ],
           [
             "[Rotina Pele Iluminada](https://simpleorganic.com.br/products/kit-pele-iluminada)",
             "[Gel Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
-            "R$ 106,69",
-            "Para quem já usa ou pediu vitamina C"
+            "R$ 138,00 (de R$ 197,00)",
+            "R$ 131,10"
           ],
           [
             "[Rotina Hidratação Intensa](https://simpleorganic.com.br/products/kit-hidratacao)",
             "[Gel Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), [Ultra Sérum Ácido Hialurônico](https://simpleorganic.com.br/products/ultra-serum-acido-hialuronico) e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
-            "R$ 106,69",
-            "O Duo Glass Skin com o balm a mais"
-          ],
-          [
-            "[Dupla Limpeza Diária](https://simpleorganic.com.br/products/dupla-limpeza-diaria)",
-            "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) e [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda)",
-            "R$ 56,05",
-            "Dois géis; o Profunda contém ácidos salicílico, glicólico e lático"
+            "R$ 138,00 (de R$ 197,00)",
+            "R$ 131,10"
           ]
         ]
       },
       "postParagraphs": [
-        "Se os nomes confundirem: a niacinamida aparece como \"Solução\" em alguns kits e como \"Ultra Sérum\" no avulso, e a loja diz que é a mesma fórmula, em embalagem nova. O \"Balm de Olhos\" que ainda aparece em textos de kit é o Balm Antiolheiras, de 12 g. O guia [Simple Organic é boa?](/reviews/simple-organic-e-boa) traz o resto da linha, e a [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso) mostra a ordem de uso de cada item."
+        "Note o detalhe da fórmula antes de presentear: os Ultra Séruns Niacinamida e Vitamina C trazem perfume (Parfum) na composição, enquanto o Gel de Limpeza Suave não leva fragrância. Para ver o resto do catálogo, consulte [Simple Organic é boa?](/reviews/simple-organic-e-boa) e a [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso)."
       ],
       "images": [
         {
           "src": "/images/reviews/simple-organic/kit-skincare-presente-duo-rotina-sem-erro.webp",
-          "alt": "Gel de Limpeza Suave e sérum de niacinamida do Duo Rotina Sem Erro da Simple Organic, em foto oficial da loja",
-          "caption": "Duo Rotina Sem Erro: Gel de Limpeza Suave e niacinamida. Foto: Simple Organic.",
-          "objectFit": "square",
-          "href": "https://simpleorganic.com.br/products/duo-rotina-sem-erro"
+          "alt": "Gel de Limpeza Suave e sérum de niacinamida da Simple Organic, em foto oficial da loja",
+          "caption": "Combinação clássica de Gel de Limpeza Suave com niacinamida na marca. Foto: Simple Organic.",
+          "objectFit": "square"
         }
       ]
     },
     {
-      "heading": "Você conhece o perfume ou os tons preferidos",
+      "heading": "Kits com retinol ou com a linha Soluções (PDRN e Gaba)",
       "paragraphs": [
-        "Se você conhece a fragrância ou as cores que a pessoa usa, escolha a partir delas. O Trio Body Splashes reúne três perfumes; se ela só gosta de um, o frasco avulso permite comprar essa fragrância sem levar as outras duas.",
-        "Nos lápis de boca, o [Kit Lápis de Boca](https://simpleorganic.com.br/products/kit-lapis-de-boca-cafe-coado-suco-de-melancia-cafe-espresso) reúne três cores; confira as mesmas três cores em versão avulsa antes de escolher o kit. A comparação de preços está no capítulo de kits e avulsos."
+        "Estes dois conjuntos sobem de faixa ou exigem cuidado de uso. O kit com retinol só entra se a pessoa já usa ou pediu expressamente o ativo; já o kit com PDRN e Gaba reúne duas fórmulas da linha Soluções, fora da linha POP."
       ],
       "comparisonTable": {
-        "caption": "Preço com a Clean Friday e os 5% do código.",
-        "headers": [
-          "Produto",
-          "O que vem",
-          "Com o código",
-          "O que olhar"
-        ],
-        "rows": [
-          [
-            "[Trio Body Splashes](https://simpleorganic.com.br/products/kit-body-splash)",
-            "[Blossom Kiss](https://simpleorganic.com.br/products/body-splash-blossom-kiss), [Dream Cloud](https://simpleorganic.com.br/products/body-splash-dream-cloud) e [Perfect Matcha](https://simpleorganic.com.br/products/body-splash-perfect-matcha), 100 mL cada",
-            "R$ 94,53, mais o frete",
-            "Sem o código pode sair mais barato: veja o capítulo do frete"
-          ],
-          [
-            "[Body Splash avulso](https://simpleorganic.com.br/products/body-splash-blossom-kiss)",
-            "Um perfume, 100 mL",
-            "R$ 32,78",
-            "Para presentear com uma fragrância que a pessoa já conhece e gosta"
-          ],
-          [
-            "[Lápis de Boca avulsos](https://simpleorganic.com.br/products/lapis-de-boca)",
-            "Café Coado, Suco de Melancia e Café Espresso, 1,10 g cada",
-            "R$ 41,90 nas três cores",
-            "As mesmas três cores do kit; compare os preços no capítulo de kits e avulsos"
-          ]
-        ]
-      },
-      "images": [
-        {
-          "src": "/images/reviews/simple-organic/kit-skincare-presente-trio-body-splashes.webp",
-          "alt": "Frascos de body splash Blossom Kiss, Dream Cloud e Perfect Matcha da Simple Organic, em foto oficial da loja",
-          "caption": "Trio Body Splashes: três perfumes de 100 mL. Foto: Simple Organic.",
-          "objectFit": "square",
-          "href": "https://simpleorganic.com.br/products/kit-body-splash"
-        }
-      ]
-    },
-    {
-      "heading": "A pessoa já usa ou pediu retinol",
-      "paragraphs": [
-        "Estes três kits levam o [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol), com 0,3% de retinol. Só entram se a pessoa já usa ou pediu. \"Pele Madura\" e \"Anti-idade\" são nomes comerciais, e idade ou parentesco não servem de critério para escolher."
-      ],
-      "comparisonTable": {
-        "caption": "Composição pela página de cada kit; preço com a Clean Friday e os 5% do código.",
+        "caption": "Kits específicos de tratamento na vitrine atual, com simulação de 5% do código.",
         "headers": [
           "Kit",
           "O que vem",
-          "Com o código",
-          "O que olhar"
+          "Preço no site",
+          "Com o código (5%)"
         ],
         "rows": [
           [
-            "[Rotina Pele Madura](https://simpleorganic.com.br/products/rotina-pele-madura)",
-            "Gel Suave, Ultra Sérum Retinol e [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
-            "R$ 106,69",
-            "O caminho mais barato com retinol entre os três"
+            "[Flacidez e rugas](https://simpleorganic.com.br/products/flacidez-rugas)",
+            "[Gel Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) (350 g), [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol) (30 mL) e [Hidratante Calmante](https://simpleorganic.com.br/products/hidratante-facial-calmante-multirreparador) (40 g)",
+            "R$ 128,00 (de R$ 182,00)",
+            "R$ 121,60"
           ],
           [
-            "[Rotina Noturna de Regeneração](https://simpleorganic.com.br/products/ritual-noturno-de-regeneracao)",
-            "Gel Suave, Ultra Sérum Retinol e [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn)",
-            "R$ 140,89",
-            "Soma a solução de PDRN e mantém o gel"
-          ],
-          [
-            "[Rotina Anti-idade](https://simpleorganic.com.br/products/rotina-anti-idade)",
-            "Ultra Sérum Retinol, [Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) e [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn)",
-            "R$ 152,19",
-            "Não traz gel de limpeza"
+            "[Kit GLP-1 Firmeza e Regeneração](https://simpleorganic.com.br/products/kit-glp-1-firmeza-regeneracao)",
+            "[Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn) (30 mL) e [Solução Gaba](https://simpleorganic.com.br/products/solucao-gaba) (30 mL)",
+            "R$ 236,30 (de R$ 278,00)",
+            "R$ 224,49"
           ]
         ]
       },
       "postParagraphs": [
-        "A loja manda usar o retinol só à noite, com protetor solar todo dia durante o uso, e pede cautela e adaptação em pele sensível. Se a pessoa está grávida, esses três kits não são sugestão nossa. Para a diferença entre o retinol e o Retinol-Like, de bakuchiol, veja [Retinol ou Retinol-Like na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol)."
+        "A marca indica o Ultra Sérum Retinol exclusivamente à noite, com protetor solar pela manhã, e pede orientação médica para gestantes e lactantes. Veja a diferença entre ele e o bakuchiol em [Retinol ou Retinol-Like na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol)."
       ]
     },
     {
-      "heading": "Você não conhece a rotina da pessoa",
+      "heading": "Fragrâncias, maquiagem e nécessaire quando você não sabe a rotina",
       "paragraphs": [
-        "Pergunte qual produto a pessoa gostaria de ganhar. Uma mensagem com essa pergunta ajuda mais do que escolher pelos nomes das rotinas.",
-        "Se você quer manter a surpresa, a [nécessaire I Love Simple](https://simpleorganic.com.br/products/necessaire-i-love-simple), de algodão, custa R$ 99 e guarda os produtos que ela já usa.",
-        "A página da nécessaire diz que ela não acumula com cupons, mas o S-EMCASACOMCECILIA entrou no nosso carrinho. Como o preço está no limite anunciado para frete grátis, compare o total com e sem o código antes de pagar.",
-        "O catálogo consultado não tinha vale-presente, e a Caixa de Presente Simple With Love estava esgotada quando conferimos, em 22/11; por isso ela não entra nas sugestões."
+        "Quando você não conhece os ácidos que a pessoa usa, presentear com fragrância, maquiagem ou acessório evita errar no tratamento:",
+        "Os quatro body splashes de 100 mL ([Blossom Kiss](https://simpleorganic.com.br/products/body-splash-blossom-kiss), [Dream Cloud](https://simpleorganic.com.br/products/body-splash-dream-cloud), [Perfect Matcha](https://simpleorganic.com.br/products/body-splash-perfect-matcha) e [Rebel Scent ALUF](https://simpleorganic.com.br/products/body-splash-rebel-scent-aluf)) saem a R$ 69,00 cada na vitrine (R$ 65,55 com o código), e o [Lápis de Boca](https://simpleorganic.com.br/products/lapis-de-boca) avulso custa R$ 49,00 (R$ 46,55 com o código) em cinco tons. Já a [Nécessaire I Love Simple](https://simpleorganic.com.br/products/necessaire-i-love-simple), de algodão, sai por R$ 99,00 e serve para guardar qualquer rotina."
       ],
       "images": [
         {
           "src": "/images/reviews/simple-organic/kit-skincare-presente-necessaire-i-love-simple.webp",
           "alt": "Nécessaire preta de algodão I Love Simple, da Simple Organic, em foto oficial da loja",
-          "caption": "Nécessaire I Love Simple: não exige saber a rotina. Foto: Simple Organic.",
+          "caption": "Nécessaire I Love Simple: presente sem risco de errar o ativo de pele. Foto: Simple Organic.",
           "objectFit": "square",
           "href": "https://simpleorganic.com.br/products/necessaire-i-love-simple"
         }
       ]
     },
     {
-      "heading": "Kit ou avulsos: quando o conjunto sai mais barato",
+      "heading": "Kit pronto ou avulsos (inclusive na promoção Linha POP)",
       "paragraphs": [
-        "Nos nove kits de skincare desta seleção, o conjunto custa o mesmo que os produtos separados, nos mesmos tamanhos. As diferenças de preço estão no Trio Body Splashes e no Kit Lápis de Boca."
+        "Diferente da Clean Friday de novembro, quando os avulsos estavam pela metade e quase empatavam com os kits, hoje todos os nove kits ativos trazem de 15% a 50% de desconto sobre a soma avulsa de tabela. Porém, até 3 de janeiro de 2027, a ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) dá grátis o item de menor valor a cada dupla elegível, e isso exige fazer a conta antes de fechar:"
       ],
       "comparisonTable": {
-        "caption": "Comparação na Clean Friday, antes do código e do frete. Os mesmos 5% entraram nos kits e nos avulsos testados.",
+        "caption": "Comparação entre comprar o kit pronto ou montar os mesmos itens avulsos durante a ação Linha POP, antes dos 5% do cupom.",
         "headers": [
-          "Seleção",
+          "Grupo de kits",
+          "Soma avulsa de tabela",
           "Preço do kit",
-          "Soma dos avulsos",
-          "Diferença"
+          "Mesmos itens avulsos na POP"
         ],
         "rows": [
           [
-            "Nove kits de skincare das tabelas acima",
-            "De R$ 59,00 a R$ 160,20",
-            "Igual ao preço de cada kit",
-            "Nenhuma"
+            "Duo Best-sellers e Duo Tchau Acne",
+            "R$ 138,00 e R$ 128,00",
+            "R$ 69,00",
+            "R$ 69,00 (empata com o kit)"
           ],
           [
-            "[Trio Body Splashes Simple](https://simpleorganic.com.br/products/kit-body-splash)",
-            "R$ 99,50",
-            "R$ 103,50",
-            "Kit R$ 4,00 mais barato"
+            "Trios de R$ 128 (Pele sensível, Acne e Flacidez)",
+            "R$ 182,00 (69 + 59 + 54)",
+            "R$ 128,00",
+            "R$ 128,00 (item de R$ 54 sai grátis)"
           ],
           [
-            "[Kit Lápis de Boca](https://simpleorganic.com.br/products/kit-lapis-de-boca-cafe-coado-suco-de-melancia-cafe-espresso), 3 cores",
-            "R$ 88,20",
-            "R$ 44,10",
-            "Kit custa o dobro"
+            "Trios de R$ 138 (Básica, Iluminada e Hidratação)",
+            "R$ 197,00 (69 + 69 + 59)",
+            "R$ 138,00",
+            "R$ 128,00 se parear os dois de R$ 69 + R$ 59 avulso"
+          ],
+          [
+            "Kit GLP-1 (Solução PDRN + Solução Gaba)",
+            "R$ 278,00 (179 + 99)",
+            "R$ 236,30",
+            "Não participa da POP (kit economiza R$ 41,70)"
           ]
         ]
       },
       "postParagraphs": [
-        "Para os kits de skincare, escolha pelo conjunto de produtos que a pessoa quer receber. O nome da rotina não garante que todos os itens façam sentido para ela.",
-        "Para os lápis, comprar as três cores avulsas custa menos. No Trio Body Splashes, o frete ainda pode mudar a vantagem: veja o teste abaixo."
+        "Nos trios de R$ 138, colocar os três itens avulsos na sacola durante a ação POP pode derrubar o valor base para R$ 128 quando o sistema zera um dos itens de R$ 69; já no Kit GLP-1, o conjunto pronto é o único caminho com desconto além do cupom."
       ]
     },
     {
-      "heading": "O código vale em kit? E o frete?",
+      "heading": "O código vale em kit? E o piso de R$ 149 do frete?",
       "paragraphs": [
-        "A política de cupons da loja diz que cupom não vale em kits e duos nem soma com promoção. No checkout, o S-EMCASACOMCECILIA entrou: 5% exatos num carrinho com os onze kits e em outro com os avulsos. Como a regra escrita diz outra coisa, confira a linha de desconto antes de pagar.",
-        "O frete é o que pode mudar a conta. O frete grátis começa em R$ 99, e o teste mostrou que o valor conta depois do desconto."
-      ],
-      "comparisonTable": {
-        "caption": "Teste no checkout, sem compra: Trio Body Splashes, CEP 01310-100, em São Paulo, com o envio mais barato disponível.",
-        "headers": [
-          "Carrinho",
-          "Desconto",
-          "Frete",
-          "Total"
-        ],
-        "rows": [
-          [
-            "Com o código",
-            "−R$ 4,97",
-            "R$ 10,88",
-            "R$ 105,41"
-          ],
-          [
-            "Sem o código",
-            "Nenhum",
-            "Grátis",
-            "R$ 99,50"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Nesse carrinho, o desconto nos produtos foi menor que o frete que passou a ser cobrado. Em compras próximas do mínimo, compare o total com e sem o código no seu CEP.",
-        "Os links de produto deste guia não aplicam o código. Copie o S-EMCASACOMCECILIA e cole no checkout, ou entre pelo botão da parceria, que abre a loja já com ele. O passo a passo está em [como usar o cupom](/reviews/cupom-simple-organic-como-usar)."
+        "A política escrita da loja exclui kits, duos e promoções, mas no nosso teste de 2 de dezembro de 2026 o S-EMCASACOMCECILIA tirou 5% tanto do kit Rotina pele sensível (R$ 128,00 para R$ 121,60) quanto da dupla da linha POP (R$ 138,00 para R$ 65,55). Como o kit abriu o checkout sem o cupom carregado da sacola, confira sempre se o desconto aparece no resumo de checkout.simpleorganic.com.br e, se faltar, aplique o código lá.",
+        "O piso de frete grátis subiu para R$ 149,00 e é calculado depois do desconto do cupom. No nosso teste, um carrinho de R$ 153,00 (Solução Vitamina C + Hidratante Antioleosidade) caiu para R$ 145,35 com os 5% e passou a acusar R$ 3,65 faltantes para o frete grátis. Só o Kit GLP-1 (R$ 224,49 com o código) supera os R$ 149 sozinho; nos demais kits, confira o frete pelo CEP antes de pagar. O passo a passo completo está em [como usar o cupom](/reviews/cupom-simple-organic-como-usar)."
       ],
       "links": [
         {
@@ -320,33 +248,27 @@
       ]
     },
     {
-      "heading": "Entrega, embalagem e troca no presente de Natal",
+      "heading": "Embalagem, prazo e troca no presente de Natal",
       "paragraphs": [
-        "A loja não publica data-limite de entrega para o Natal. A política de frete fala em 3 a 5 dias úteis para despachar depois do pagamento, e o FAQ dela, em 3 a 7. O prazo do transporte depende do CEP, então confira o que o checkout mostra para o endereço de entrega antes de pagar.",
-        "Para embrulhar, o [Saquinho de Algodão P](https://simpleorganic.com.br/products/saquinho) custa R$ 12. Nenhum kit cita caixa ou embalagem de presente incluída.",
-        "Para o presente, separe o prazo de desistência da compra das condições de troca:"
-      ],
-      "bullets": [
-        "Arrependimento: em compras online, [a Senacon informa](https://www.gov.br/mj/pt-br/assuntos/noticias/dia-dos-pais-conheca-os-direitos-do-consumidor-na-compra-de-presentes) o prazo de 7 dias contados do recebimento para desistir da compra, com devolução dos valores pagos. Se o pedido chegar semanas antes do Natal, esse prazo pode acabar antes da entrega do presente.",
-        "A loja informa: troca ou desistência em até 7 dias corridos do recebimento, com a embalagem original, sem uso e com o lacre inviolado. Deixar lacrado não estica o prazo. Confirme antes de comprar como funciona a troca por quem recebeu o presente e guarde a resposta.",
-        "Defeito: os direitos do consumidor também valem para produtos em promoção. Esse caso é diferente de trocar porque a pessoa não gostou."
+        "Nenhum kit traz embalagem de presente incluída, e o catálogo consultado não vende cartão vale-presente. Para montar o embrulho no mesmo carrinho, a marca vende o [Saquinho de Algodão P](https://simpleorganic.com.br/products/saquinho) por R$ 12,00 e três caixas presenteáveis pelo mesmo valor de R$ 12,00 cada: [Caixa Ame Sua Pele](https://simpleorganic.com.br/products/caixa-ame-sua-pele), [Caixa Te Amo - Rosa](https://simpleorganic.com.br/products/caixa-te-amo-rosa) e [Caixa Me Amo - Lilás](https://simpleorganic.com.br/products/caixa-me-amo-lilas).",
+        "A loja informa despacho de 3 a 5 dias úteis após a confirmação do pagamento, somado ao prazo dos Correios ou JadLog para o seu CEP, sem data-limite oficial para o Natal. Na troca ou desistência, vale a regra padrão de [7 dias corridos do recebimento](https://www.gov.br/mj/pt-br/assuntos/noticias/dia-dos-pais-conheca-os-direitos-do-consumidor-na-compra-de-presentes), com embalagem original, sem uso e lacre inviolado: a marca não publicou prazo estendido de troca de Natal, então comprar com antecedência demais encerra os 7 dias antes da entrega do presente."
       ]
     },
     {
       "heading": "Qual kit dar de presente",
       "paragraphs": [
-        "Se a pessoa pediu um sérum, os duos são a opção menor; os trios acrescentam o balm. Para quem já quer retinol, compare os três kits pelo gel, pelo balm e pela solução de PDRN que entram em cada um. Se a escolha for perfume ou lápis, siga as fragrâncias e cores que ela já gosta de usar."
+        "Para um presente enxuto de entrada, o Duo Best-sellers entrega os dois campeões de venda da marca por R$ 65,55 com o código. Para uma rotina completa de três passos, escolha entre Pele Sensível, Básica, Iluminada ou Hidratação pelo ativo que a pessoa já usa, adicionando uma das caixas de R$ 12,00 se quiser entregar pronto."
       ],
-      "emphasis": "O melhor presente desta seleção é o que reúne os produtos que a pessoa quer receber. Se você ainda não sabe quais são, pergunte ou escolha a nécessaire."
+      "emphasis": "O melhor kit de presente é o que reúne fórmulas que a pessoa já pediu; na dúvida sobre o tipo de pele, a nécessaire evita escolher um ácido por ela."
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual kit dar sem conhecer a rotina? Nenhum kit de tratamento. Pergunte antes o que a pessoa usa; se não der, uma nécessaire evita escolher um ativo por ela.",
-        "O kit compensa em relação aos avulsos? Na maioria, custa o mesmo. A tabela de kits e avulsos mostra as duas exceções, e o capítulo do frete mostra o que pode mudar no total.",
-        "Qual é o cupom da Simple Organic para kits? O S-EMCASACOMCECILIA deu 5% OFF nos onze kits do nosso teste. A política escrita exclui kits, então confira a linha de desconto no checkout.",
-        "Dá para trocar um presente? Compras online têm prazo legal de arrependimento de 7 dias do recebimento. Para troca por preferência ou para quem recebeu o presente, confirme as condições com a loja antes de comprar.",
-        "Como conferir se chega antes da data? O checkout mostra o prazo para o CEP antes do pagamento. A loja não publica data-limite, então deixe folga."
+        "Qual kit dar sem conhecer a rotina? Nenhum kit de tratamento com ácidos ou retinol. Pergunte antes o que a pessoa usa ou prefira a Nécessaire I Love Simple.",
+        "O kit compensa em relação aos avulsos? Fora de campanha, todos os nove kits atuais economizam de 15% a 50% sobre a tabela. Durante o leve 2, pague 1 da linha POP, os duos empatam com os avulsos e os trios de R$ 138 podem sair R$ 10 mais baratos comprando os avulsos combinados.",
+        "Qual é o cupom da Simple Organic para kits? O S-EMCASACOMCECILIA deu 5% OFF no kit testado no checkout. Como a política publicada exclui kits, confira o desconto no resumo do pedido antes de pagar.",
+        "A Simple Organic vende embalagem de presente? Sim: o Saquinho de Algodão P e as caixas Ame Sua Pele, Te Amo e Me Amo custam R$ 12,00 cada.",
+        "Qual o prazo de troca para presente de Natal? A loja aplica os 7 dias corridos do recebimento com produto sem uso e lacre inviolado, sem regra especial estendida publicada para o Natal."
       ]
     }
   ],

@@ -1,0 +1,33 @@
+# Leituras brutas — Reforço Simple Organic (#23, 02–03/12/2026)
+
+Data das leituras:
+- Vitrine, `/products.json` (124 produtos), `/collections/linha-pop` (13 produtos), `/collections/kits-e-rotinas` (10 produtos), checkout Buda Digital (`checkout.simpleorganic.com.br`), Principia (`principiaskin.com`), Reclame Aqui, Google Search Console, Bing Webmasters, Google Trends, Autocomplete, SERP e Meta Ads: `02/12/2026` (noite, horário de Brasília).
+- Conferência de fichas técnicas (`solucao-pdrn` 30 mL, `/pages/sobre-nos`, ITR 2T26 Hypera S.A. em 30/06/2026 e fichas Sallve `sallve.com.br` para `SO12`): `03/12/2026` (manhã, horário de Brasília).
+
+## 1. Vitrine, campanha, frete e checkout (`simpleorganic.com.br`)
+- Barra superior: `"FRETE GRÁTIS A PARTIR DE R$ 149"` (subiu de R$ 99,00 para R$ 149,00, calculado após o cupom na barra da sacola).
+- Clean Friday encerrada (sem banners de até 50% / até 70% OFF).
+- Campanha vigente no Slide 1 da home: `"LEVE 2 PAGUE 1 — Em toda a linha POP! Escolha seus favoritos e ganhe o produto de menor valor! *Ação válida de 01/12/2026 a 03/01/2027. Válido para toda a linha POP. Adicione os dois produtos ao carrinho e ganhe o de menor valor."`
+- 13 itens da `/collections/linha-pop`: Ultra Séruns Niacinamida, Vitamina C, Ácido Hialurônico, Retinol, Ácido Salicílico e Ácido Mandélico (R$ 69,00 cada); Balm Antiolheiras (R$ 69,00); Géis de Limpeza Suave e Profunda (R$ 59,00 cada); Hidratantes Faciais Antioleosidade e Calmante Multirreparador (R$ 54,00 cada); Creme Hidratante Corporal (R$ 69,00); Loção Hidratante Corporal (R$ 49,00).
+- Ordem de `/collections/best-sellers` (top 15): 1. Ultra Sérum Niacinamida (R$ 69), 2. Solução Exossomos + PDRN + Peptídeos (R$ 179, 30 mL), 3. Gel de Limpeza Suave (R$ 59), 4. Solução Vitamina C (R$ 99), 5. Gel de Limpeza Profunda (R$ 59), 6. Balm Antiolheiras (R$ 69), 7. Solução Gaba (R$ 99), 8. Solução Retinol-Like (R$ 99), 9. Primer Blur Effect (R$ 79), 10. Solução Oxyresveratrol (R$ 99), 11. Balm CB.2 (R$ 79), 12. Skin Stick (R$ 79), 13. Solução Poliglutâmico (R$ 99), 14. Solução Hero (R$ 99), 15. Perfume Cabelo e Corpo #01 (R$ 79).
+- 4 testes com `S-EMCASACOMCECILIA` (sem dados pessoais e sem compra):
+  - Teste A (avulso na sacola): 1x Ultra Sérum Niacinamida — R$ 69,00 -> -R$ 3,45 (5% OFF) -> R$ 65,55.
+  - Teste B (kit na sacola e no checkout Buda Digital `checkout.simpleorganic.com.br`): 1x Rotina pele sensível (de R$ 182 por R$ 128) — abriu o checkout sem o cupom aplicado; digitando `S-EMCASACOMCECILIA` em `"Digite seu código de cupom ou gift card"` -> `APLICAR`, abateu -R$ 6,40 (5% OFF) -> R$ 121,60.
+  - Teste C (`PROMO POP Leve 2 Pague 1` + cupom no checkout Buda Digital): 1x Ultra Sérum Niacinamida (R$ 69) + 1x Ultra Sérum Retinol (R$ 69) — o checkout já abriu com o código; `Niacinamida` ficou Grátis (-R$ 69,00, tag `PROMO POP`) e `Retinol` recebeu -R$ 3,45 (5% OFF, tag `S-EMCASACOMCECILIA`), fechando R$ 138,00 por R$ 65,55 (R$ 32,78/frasco). Na gaveta lateral da vitrine, o subtotal exibia R$ 134,55 antes de corrigir no checkout.
+  - Teste D (fronteira do frete grátis R$ 149): 1x Solução Vitamina C (R$ 99) + 1x Hidratante Antioleosidade (R$ 54) = R$ 153,00 -> com `S-EMCASACOMCECILIA` (-R$ 7,65) caiu para R$ 145,35 e a barra da sacola exibiu `"Faltam R$3,65 para seu frete grátis!"` (piso contado após o cupom).
+- 12 URLs com HTTP 404 confirmadas: `hidratante-facial-super-glow`, `kit-body-splash`, `duo-rotina-sem-erro`, `duo-limpeza-regeneracao`, `dupla-limpeza-diaria`, `dupla-anti-manchas`, `dupla-antimanchas`, `kit-lapis-de-boca-cafe-coado-suco-de-melancia-cafe-espresso`, `kit-glow-hidratante`, `ritual-noturno-de-regeneracao`, `rotina-anti-idade`, `rotina-pele-madura`.
+
+## 2. Reclame Aqui (`empresa/simple-organic`, 02/12/2026)
+- 6 meses (01/06/2026 a 30/11/2026): Boa, 7,9/10, 165 recebidas, 100% respondidas (0 aguardando), 81 avaliadas, 82,7% resolvidas, 69,1% voltariam, consumidor 6,89, tempo médio 2d 7h.
+- 12 meses (01/12/2025 a 30/11/2026): Ótima, 8,4/10, 369 recebidas, 100% respondidas, 198 avaliadas, 87,4% resolvidas, 76,8% voltariam, consumidor 7,55, 2d 10h.
+- 2025: Ótima, 8,0/10, 516 recebidas, 100% respondidas, 301 avaliadas, 84,4% resolvidas, 70,1% voltariam, consumidor 6,98, 2d 5h.
+- 2024: Ótima, 8,3/10, 766 recebidas, 100% respondidas, 487 avaliadas, 87,7% resolvidas, 74,3% voltariam, consumidor 7,43, 1d 8h.
+- Geral (3 anos): Ótima, 8,2/10, 1.720 recebidas, 99,9% respondidas (1 aguardando), 1.011 avaliadas, 86,6% resolvidas, 72,5% voltariam, consumidor 7,26, 2d 13h.
+- Problemas na Geral: Atraso na entrega 21,5% (370), Produto não recebido (278), Produto com defeito (263), Alergia (219). Ranking: 17º em E-commerce - Cosméticos, Beleza e Estética.
+
+## 3. GSC, Bing, Trends, Principia, Hypera ITR 2T26 e Sallve
+- GSC 28d (`03/11 a 30/11/2026`, `page=*simple-organic`): 41 cliques, 5.866 imp, pos. 9,2 (Brasil: 6 cliques, 1.864 imp, 94,3% com `simple`). Líder: `simple-organic-ou-principia` (21 cliques, 1.396 imp, pos. 4,5). `!cupom simple organic`: 573 imp, 0 cliques (`/cupons/simple-organic` com 502 imp na pos. 10,2).
+- Bing AI Performance (30d): `simple-organic-e-boa` com 8 citações.
+- Principia (`02/12/2026`): NC-10 R$ 59, RN-0,3 R$ 69, VC-10 R$ 69, GL-01 350g R$ 54, GL-02 350g R$ 49.
+- Hypera S.A. ITR 30/06/2026 (Nota 15, pp. 55–56): `Simple Organic Beauty S.A.` com 100% de participação direta (zero participação de não controladores em 30/06/2026).
+- Meta Ads Library: página oficial `Simple Organic Beauty` (`109416065266906`); parada imediata em `1675004: Rate limit exceeded`.

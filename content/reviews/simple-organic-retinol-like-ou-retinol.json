@@ -18,6 +18,8 @@
   "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Retinol ou Retinol-Like: o ativo, o horário de uso e o preço de cada sérum lado a lado.",
   "publishedAt": "21 de novembro de 2026",
   "publishedAtISO": "2026-11-21",
+  "updatedAt": "2026-12-03",
+  "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-retinol-like-ou-retinol-capa-v2.webp",
@@ -39,7 +41,7 @@
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "Entre pelo link da parceria: a loja abre com o S-EMCASACOMCECILIA, de 5% OFF na loja online, já aplicado. Confira a linha do desconto no carrinho antes de pagar.",
+    "text": "Entre pelo botão da parceria para abrir a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
@@ -182,34 +184,33 @@
     {
       "heading": "Quanto custa cada um com o código",
       "paragraphs": [
-        "Os dois têm 30 mL, então o preço por mililitro compara direto. O [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol) sai mais barato por mL, hoje e com o código."
+        "Os dois vêm em 30 mL, então o custo por mililitro compara direto: o [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol) custa menos na tabela e ainda participa da ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) (de 1º de dezembro de 2026 a 3 de janeiro de 2027), enquanto a Solução Retinol-Like não faz parte da linha POP."
       ],
       "comparisonTable": {
-        "caption": "Preços de 22/11, de campanha da Clean Friday, que mudam quando ela acaba. Com o código, é a conta de 5% sobre o preço do dia.",
+        "caption": "Preços regulares lidos em simpleorganic.com.br e simulação com os 5% do S-EMCASACOMCECILIA, antes do frete.",
         "headers": [
           "Produto",
-          "Preço do dia",
-          "Simulação com 5%",
+          "Preço regular",
+          "Com 5%",
           "Por mL com 5%"
         ],
         "rows": [
           [
-            "[Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol), 30 mL",
-            "R$ 41,40",
-            "R$ 39,33",
-            "R$ 1,31"
+            "[Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol), 30 mL (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55",
+            "R$ 2,19"
           ],
           [
             "[Solução Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like), 30 mL",
-            "R$ 59,40",
-            "R$ 56,43",
-            "R$ 1,88"
+            "R$ 99,00",
+            "R$ 94,05",
+            "R$ 3,14"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa: o [cupom Simple Organic](/cupons/simple-organic) é o S-EMCASACOMCECILIA, de 5% OFF na loja online, e os valores acima são o preço do dia menos 5%. Confira a linha do desconto no carrinho antes de pagar. A política da loja diz que o cupom não soma com promoção, mas nos nossos testes anteriores ele entrou em item promocional; o [passo a passo do cupom](/reviews/cupom-simple-organic-como-usar) mostra os carrinhos.",
-        "Os preços da campanha estão no [guia da Black Friday da Simple Organic](/reviews/black-friday-simple-organic)."
+        "No teste da linha POP com dois Ultra Séruns, um frasco saiu grátis e o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA abateu 5% do segundo, fechando os dois por R$ 65,55 (R$ 32,78 cada). Confira sempre o resumo do checkout antes de pagar e veja os detalhes em [como usar o cupom](/reviews/cupom-simple-organic-como-usar). O frete grátis da loja online começa em R$ 149,00 contados após o desconto."
       ]
     },
     {
