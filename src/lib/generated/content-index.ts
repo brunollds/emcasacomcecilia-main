@@ -285195,7 +285195,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Protetores e blush avulsos: na Black Friday e agora",
         "paragraphs": [
-          "Na Black Friday, o Pink Stick, o Pro Stick e o Shield custavam R$ 99,90 cada. Agora voltaram ao preço normal, e o código tira 10%. Se quer só um protetor facial, compare a cobertura do [Pink Stick e do Pro Stick](/reviews/pinkcheeks-e-boa). O Shield da tabela é corporal."
+          "Na Black Friday, o Pink Stick, o Pro Stick e o Shield custavam R$ 99,90 cada. Agora voltaram ao preço normal, e o código tira 10%. Se quer só um protetor facial, compare a cobertura do [Pink Stick e do Pro Stick](/reviews/pink-stick-ou-pro-stick). O Shield da tabela é corporal."
         ],
         "comparisonTable": {
           "caption": "Preços no site, antes do frete. A última coluna já tem os 10% do código.",
@@ -285318,11 +285318,11 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
-    "title": "Pink Cheeks é boa?",
-    "seoTitle": "Pink Cheeks é boa? Pink Stick, Pro Stick e Clear Stick",
+    "title": "Pink Cheeks é boa? O que saber antes de comprar",
+    "seoTitle": "Pink Cheeks é boa? O que saber antes de comprar",
     "type": "Guia de Marca",
-    "description": "Veja para quem a Pink Cheeks vale a pena, compare acabamento, FPS e preço de Pink Stick, Pro Stick e Clear Stick e aplique o cupom de 10% OFF no site oficial.",
-    "metaDescription": "Com PNK-EMCASACOMCECILIA você ganha 10% OFF na Pink Cheeks. Veja se a marca é boa e compare Pink Stick, Pro Stick e Clear Stick por acabamento e FPS.",
+    "description": "Veja para quem a Pink Cheeks vale a pena, o que olhar no rótulo do protetor em bastão, quais são as outras linhas da marca e como aplicar o cupom de 10% OFF.",
+    "metaDescription": "Com PNK-EMCASACOMCECILIA você ganha 10% OFF na Pink Cheeks. Veja se a marca é boa, o que ela vende e o que conferir antes de comprar.",
     "image": "/images/reviews/pinkcheeks/pinkcheeks-e-boa-capa-v2.webp",
     "imageAlt": "Pink Stick aberto, com embalagem laranja e branca, em foto oficial montada sobre bancada azul ilustrativa. A capa traz o logo Pink Cheeks e a chamada “Qual stick escolher?”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -285376,7 +285376,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Antes de escolher o bastão",
         "paragraphs": [
           "Escolha o bastão facial pela combinação entre nível de cobertura e disponibilidade de cor. O Pink Stick tem oito tons com cor e o 5 KM incolor, o Pro Stick tem seis tons e o Clear Stick não tem cor. Se você evita fragrância, confira a lista de ingredientes da versão escolhida antes de fechar o pedido.",
-          "Para comparar todos os tons do Pink Stick, com preço e foto de cada um, veja o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher). Aqui o foco é a diferença entre os três bastões."
+          "Para comparar todos os tons do Pink Stick, com preço e foto de cada um, veja o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher).",
+          "Entre o Pink Stick e o Pro Stick, que custam o mesmo, o que muda é a cobertura: leve a média no primeiro, alta e mate no segundo. A proteção, os tons de cada linha e quanto sai levar um ou os dois estão em [Pink Stick ou Pro Stick](/reviews/pink-stick-ou-pro-stick), que também fala do Clear Stick, o bastão transparente."
         ]
       },
       {
@@ -285401,46 +285402,6 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Pink Stick, Pro Stick ou Clear Stick",
-        "paragraphs": [
-          "Escolha pelo acabamento: é o que mais muda entre os três."
-        ],
-        "comparisonTable": {
-          "caption": "Preços no site em 03/12, antes do frete.",
-          "headers": [
-            "Bastão",
-            "Acabamento",
-            "Preço no site",
-            "Com PNK-EMCASACOMCECILIA"
-          ],
-          "rows": [
-            [
-              "[Pink Stick](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km), FPS 90 e FPUVA 70, 15,5 g",
-              "Cobertura leve a média; 5 KM incolor",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[Pro Stick](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15), FPS 96 e FPUVA 43, 16 g",
-              "Alta cobertura e acabamento mate",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g), FPS 70 e FPUVA 50, 12 g",
-              "Transparente",
-              "R$ 139,90",
-              "R$ 125,91"
-            ]
-          ]
-        },
-        "postParagraphs": [
-          "O Pink Stick e o Pro Stick custam o mesmo, então a decisão é entre cobertura leve a média e alta cobertura mate. Se for o Pink Stick, olhe também o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código.",
-          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA soma com promoções e vale no Pix e no cartão, em até 5x sem juros. Cole o código no campo “Código de desconto ou cartão-presente” do checkout.",
-          "O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom, e a desistência em até 7 dias pede o produto lacrado."
-        ]
-      },
-      {
         "heading": "Protetor corporal, pele oleosa e outras linhas da marca",
         "paragraphs": [
           "Além dos três bastões faciais principais, a Pink Cheeks divide a proteção solar entre formatos corporais, uma versão específica para pele oleosa e uma linha voltada à prática esportiva.",
@@ -285462,7 +285423,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Qual bastão da Pink Cheeks escolher para a sua rotina",
         "paragraphs": [
           "A Pink Cheeks vale a pena para quem busca protetor solar em bastão ou maquiagem com FPS e prefere escolher diretamente pelo acabamento, pela cobertura e pelas informações declaradas no rótulo. A divisão entre Pink Stick, 5 KM incolor, Pro Stick mate e Clear Stick transparente, somada aos formatos corporais e à linha antiatrito, atende tanto quem quer praticidade no nécessaire quanto quem monta rotina para treinos ao ar livre.",
-          "Antes de concluir o pedido, confira o nome do tom desejado pelas amostras visuais da loja, verifique a presença de fragrância se tiver sensibilidade e aplique o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA no checkout para garantir 10% OFF."
+          "Antes de concluir o pedido, confira o nome do tom desejado pelas amostras visuais da loja, verifique a presença de fragrância se tiver sensibilidade e aplique o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA no checkout para garantir 10% OFF. O código soma com promoções e vale no Pix e no cartão, em até 5x sem juros. Cole-o no campo “Código de desconto ou cartão-presente” do checkout.",
+          "O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom, e a desistência em até 7 dias pede o produto lacrado."
         ],
         "emphasis": "Vale a pena comprar na Pink Cheeks quando você escolhe o bastão pelo nível de cobertura que usa no rosto, e aplicar o código PNK-EMCASACOMCECILIA no checkout garante 10% OFF em todo o pedido.",
         "links": [
@@ -285478,7 +285440,7 @@ const reviewsChunk2: unknown[] = [
           "A Pink Cheeks é boa? Claro que vale: tem protetor em bastão do incolor à alta cobertura, com resistência de até duas horas à água e ao suor, segundo a marca. E o código PNK-EMCASACOMCECILIA dá 10% OFF no site oficial.",
           "Qual é o cupom da Pink Cheeks? O cupom Pink Cheeks da nossa parceria é PNK-EMCASACOMCECILIA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento. Veja o passo a passo e as condições na página do [cupom Pink Cheeks](/cupons/pinkcheeks).",
           "O protetor da Pink Cheeks é físico ou químico? A página do Pink Stick informa que o filtro é de amplo espectro e une filtros orgânicos e inorgânicos, ou seja, os dois tipos.",
-          "Qual é a diferença entre Pink Stick e Pro Stick? O Pink Stick (15,5 g) tem FPS 90, FPUVA 70 e cobertura leve a média, além da versão incolor 5 KM. O Pro Stick (16 g) tem FPS 96, FPUVA 43, alta cobertura e acabamento mate.",
+          "Qual é a diferença entre Pink Stick e Pro Stick? A cobertura: o Pink Stick cobre de leve a médio e tem a versão sem cor 5 KM; o Pro Stick tem alta cobertura e acabamento mate. A comparação completa está em [Pink Stick ou Pro Stick](/reviews/pink-stick-ou-pro-stick).",
           "O protetor Pink Cheeks é bom para pele oleosa? A indicação da loja para pele oleosa é o protetor antioleosidade e antiacne. Para saber se ele atende às necessidades da sua pele, consulte um dermatologista."
         ]
       }
@@ -285895,7 +285857,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que comparar antes de escolher um produto",
         "paragraphs": [
-          "Para escolher um protetor facial em bastão, comece pelo acabamento. O [Pink Stick](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) (15,5 g) tem cobertura leve a média, o [Pro Stick](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15) (16 g) tem alta cobertura mate e o [Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g) (12 g) é transparente. Nosso [guia de produtos da Pink Cheeks](/reviews/pinkcheeks-e-boa) reúne os FPS, as cores e os preços.",
+          "Para escolher um protetor facial em bastão, comece pelo acabamento. O [Pink Stick](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) (15,5 g) tem cobertura leve a média, o [Pro Stick](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15) (16 g) tem alta cobertura mate e o [Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g) (12 g) é transparente. A comparação, com os tons e os preços, está em [Pink Stick ou Pro Stick](/reviews/pink-stick-ou-pro-stick), que também fala do Clear Stick.",
           "Se a dúvida é a cor do Pink Stick, o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher) lista os oito tons e o 5 KM incolor. E antes de levar o bastão avulso, de R$ 129,90, olhe o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código. Se procura maquiagem com cor, veja também o [Blush All In One](https://pinkcheeks.com.br/products/blush-all-in-one-fps30-fpuva10-4-5g-terracota)."
         ],
         "images": [
@@ -331938,7 +331900,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Pink Stick tem oito tons com cor, nomeados por distâncias de corrida, e o 5 KM incolor. Como a marca não detalha subtons em texto, a decisão depende das paletas oficiais e da prova virtual do site. Abaixo estão os nove links, a comparação com Pro Stick e Clear Stick e os dados sobre suor. No site da Pink Cheeks, o cupom PNK-EMCASACOMCECILIA dá 10% OFF."
+          "O Pink Stick tem oito tons com cor, nomeados por distâncias de corrida, e o 5 KM incolor. Como a marca não detalha subtons em texto, a decisão depende das paletas oficiais e da prova virtual do site. Abaixo estão os nove links e os dados sobre suor. No site da Pink Cheeks, o cupom PNK-EMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -332020,56 +331982,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pink Stick, Pro Stick ou Clear Stick",
         "paragraphs": [
-          "Se nenhuma das cores do Pink Stick parecer certa ou se você procura outro acabamento, a Pink Cheeks vende outros dois bastões faciais com propostas e gramaturas diferentes visíveis nos frascos.",
-          "O [Pro Stick (tom PRO15)](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15) tem seis tons ([PRO10](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro10), PRO15, [PRO20](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro20), [PRO30](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro30), [PRO40](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro40) e [PRO50](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro50)) e cobertura comparada pela loja à de uma base, com acabamento mate. Já o [Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g) é um bastão transparente com foco em toque seco, sem opção de cor. Veja também o comparativo completo das linhas em [Pink Cheeks é boa?](/reviews/pinkcheeks-e-boa)."
-        ],
-        "images": [
-          {
-            "src": "/images/reviews/pinkcheeks/pink-stick-qual-cor-escolher-pro-stick.webp",
-            "alt": "Pro Stick aberto, com embalagem branca e amarela com FPS 96 e FPUVA 43 e uma amostra de cor marrom-clara ao lado",
-            "caption": "Pro Stick, opção de alta cobertura com seis tons. Foto: Pink Cheeks.",
-            "href": "https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15",
-            "objectFit": "contain",
-            "aspectRatio": 1
-          },
-          {
-            "src": "/images/reviews/pinkcheeks/pink-stick-qual-cor-escolher-clear-stick.webp",
-            "alt": "Clear Stick em embalagem transparente com rótulo branco, FPS 70 e FPUVA 50",
-            "caption": "Clear Stick, bastão transparente de toque seco. Foto: Pink Cheeks.",
-            "href": "https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g",
-            "objectFit": "contain",
-            "aspectRatio": 1
-          }
-        ],
-        "comparisonTable": {
-          "caption": "Especificações visíveis nos frascos e páginas da Pink Cheeks.",
-          "headers": [
-            "Bastão",
-            "FPS e FPUVA",
-            "Peso no frasco",
-            "Cores e preço no site"
-          ],
-          "rows": [
-            [
-              "Pink Stick",
-              "FPS 90 e FPUVA 70",
-              "15,5 g",
-              "8 com cor + 5 KM incolor · R$ 129,90"
-            ],
-            [
-              "Pro Stick",
-              "FPS 96 e FPUVA 43",
-              "16 g",
-              "6 tons (PRO10 a PRO50) · R$ 129,90"
-            ],
-            [
-              "Clear Stick",
-              "FPS 70 e FPUVA 50",
-              "12 g",
-              "Transparente · R$ 139,90"
-            ]
-          ]
-        }
+          "Se nenhuma cor do Pink Stick parecer certa, ou se você quer outro acabamento, a Pink Cheeks tem mais dois bastões faciais: o Pro Stick, de alta cobertura e acabamento mate, em seis tons, e o Clear Stick, transparente. A cobertura, a proteção e os tons do Pink Stick e do Pro Stick, com as paletas lado a lado, e um resumo do Clear Stick estão em [Pink Stick ou Pro Stick](/reviews/pink-stick-ou-pro-stick)."
+        ]
       },
       {
         "heading": "Suor, calor no carro e como remover o Pink Stick",
@@ -339090,7 +339004,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O bastão Speedo também vem no kit Speedo, que está no guia da [Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks)."
+          "O bastão Speedo também vem no kit Speedo, que está no guia da [Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks).",
+          "Se a dúvida é entre o Redless em bastão e o bastão antiatrito da Sallve, os dois estão lado a lado em [Antiatrito Pink Cheeks ou Sallve](/reviews/antiatrito-pinkcheeks-ou-sallve)."
         ]
       },
       {
@@ -395080,6 +394995,547 @@ const reviewsChunk3: unknown[] = [
           "Pode passar o autobronzeador no rosto? A Australian Gold diz para não aplicar o Kakadu Bronzer no rosto. Na Skelt, o rosto tem produto próprio, o Autobronzeador Facial.",
           "Precisa de luva para passar o mousse? As duas marcas indicam a luva. A Skelt vende o mousse com a luva no Kit Iniciante; na Australian Gold, ela vem à parte.",
           "Qual é mais escuro, Skelt ou Australian Gold? Não há escala comum entre as marcas. A Skelt tem o Dark, mais intenso que o médio dela, e a Australian Gold escurece com novas camadas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1645,
+    "slug": "pink-stick-ou-pro-stick",
+    "locale": "pt",
+    "title": "Pink Stick ou Pro Stick: qual bastão escolher?",
+    "seoTitle": "Pink Stick ou Pro Stick: qual bastão escolher?",
+    "type": "Comparativo",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Os dois bastões da Pink Cheeks lado a lado: quanto cada um cobre, a proteção UVB e UVA, os tons nas fotos oficiais da marca e quanto sai levar um ou os dois.",
+    "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Compare Pink Stick e Pro Stick pela cobertura, pela proteção e pelos tons antes de escolher o bastão.",
+    "publishedAt": "3 de dezembro de 2026",
+    "publishedAtISO": "2026-12-03",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-capa.webp",
+    "imageAlt": "Pink Stick 21 KM e Pro Stick PRO20 da Pink Cheeks lado a lado, cada um com a amostra do tom ao lado do bastão, em fotos oficiais da marca, com o cupom PNK-EMCASACOMCECILIA no painel verde.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você quer cobertura alta, perto da de uma base, e terminar com a pele mate: o Pro Stick.",
+        "Você encontra o seu tom entre os seis do Pro Stick nas fotos da marca, do PRO10 ao PRO50."
+      ],
+      "skipIf": [
+        "Você prefere um efeito mais natural na pele: o Pink Stick cobre de leve a médio.",
+        "Você quer um bastão sem cor: só o Pink Stick tem, o 5 KM.",
+        "Seu tom é mais escuro que o PRO50: nas fotos da marca, o 80 KM e o 100 KM do Pink Stick vão além dele."
+      ]
+    },
+    "cta": {
+      "text": "Veja a cobertura e o tom na Pink Cheeks. No checkout, aplique PNK-EMCASACOMCECILIA e confira os 10% OFF.",
+      "label": "Ir para a Pink Cheeks",
+      "url": "https://pinkcheeks.com.br/",
+      "sponsored": true
+    },
+    "coupon": "PNK-EMCASACOMCECILIA",
+    "affiliate": "pinkcheeks",
+    "editorialNote": "Não usamos os bastões: os dados vêm das páginas, das fotos e do carrinho da loja. Somos parceiros da Pink Cheeks e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "pink-stick-qual-cor-escolher"
+      },
+      {
+        "slug": "pinkcheeks-ou-ollie-protetor-bastao"
+      },
+      {
+        "slug": "pinkcheeks-e-boa"
+      },
+      {
+        "slug": "cupom-pinkcheeks-como-usar"
+      },
+      {
+        "slug": "pinkcheeks-e-confiavel"
+      },
+      {
+        "slug": "black-friday-pinkcheeks"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Escolha o Pink Stick se você quer uma cobertura mais natural, um tom bem escuro ou a versão sem cor. O Pro Stick serve melhor para quem quer cobrir como uma base e terminar com a pele mate. Os dois custam o mesmo, e o PNK-EMCASACOMCECILIA dá 10% OFF em qualquer um deles na Pink Cheeks."
+        ]
+      },
+      {
+        "heading": "O que muda entre os dois",
+        "paragraphs": [
+          "Quem compara os dois bastões costuma olhar primeiro o FPS e esquece de ver quanto cada um cobre. O Pink Stick tem cobertura leve a média e acabamento natural; o Pro Stick cobre mais, com acabamento mate, e a loja compara a cobertura dele à de uma base. Os nomes também confundem: muita gente procura “Pink Stick Pro”, mas são dois produtos diferentes, com tons e fórmulas próprios."
+        ],
+        "comparisonTable": {
+          "caption": "Pelas páginas da Pink Cheeks. Preço de tabela em 3 de dezembro de 2026, antes do frete; com o código, visto no carrinho.",
+          "headers": [
+            "",
+            "Pink Stick",
+            "Pro Stick"
+          ],
+          "rows": [
+            [
+              "Cobertura",
+              "Leve a média, acabamento natural",
+              "Alta, acabamento mate"
+            ],
+            [
+              "Proteção",
+              "FPS 90 e FPUVA 70",
+              "FPS 96 e FPUVA 43"
+            ],
+            [
+              "Tons",
+              "8 com cor e o 5 KM, sem cor",
+              "6, do PRO10 ao PRO50; nenhum sem cor"
+            ],
+            [
+              "Água e suor, segundo a loja",
+              "Resistência de 2 horas à água e ao suor",
+              "Resistência de 2 horas à água; o selo da página também cita o suor"
+            ],
+            [
+              "Perfume na fórmula",
+              "Sim",
+              "Sim"
+            ],
+            [
+              "Peso no tubo",
+              "15,5 g",
+              "16 g"
+            ],
+            [
+              "Preço",
+              "R$ 116,91 com o código (de R$ 129,90)",
+              "R$ 116,91 com o código (de R$ 129,90)"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "FPS e FPUVA medem coisas diferentes: o FPS fala da proteção contra os raios UVB, e o FPUVA, contra os UVA. O Pro Stick tem o FPS maior, e o Pink Stick, o FPUVA maior: nenhum dos dois ganha nas duas medidas.",
+          "Meio grama a mais no Pro Stick não muda a escolha. A orientação da marca é reaplicar a cada duas horas e depois de nadar, suar muito ou se secar com a toalha. Se você tem pele sensível, leve a dúvida sobre a fórmula ao dermatologista."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/pinkcheeks/pinkcheeks-ou-ollie-protetor-bastao-pink-stick-21km.webp",
+            "alt": "Pink Stick FPS 90 e FPUVA 70 da Pink Cheeks com a textura do tom 21 KM ao lado do bastão, em foto oficial da loja.",
+            "caption": "Pink Stick com a textura do tom 21 KM. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km"
+          },
+          {
+            "src": "/images/reviews/pinkcheeks/pink-stick-qual-cor-escolher-pro-stick.webp",
+            "alt": "Pro Stick aberto, com embalagem branca e amarela com FPS 96 e FPUVA 43 e uma amostra de cor marrom-clara ao lado",
+            "caption": "Pro Stick, o bastão de alta cobertura. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro20"
+          }
+        ]
+      },
+      {
+        "heading": "Que tom escolher, inclusive para quem troca um pelo outro",
+        "paragraphs": [
+          "Muita gente procura qual tom do Pro Stick corresponde ao seu Pink Stick, e a loja não responde a isso: não há tabela de equivalência nem descrição de subtom em texto. As numerações também não se correspondem, e o 21 KM não é o PRO20. O que a Pink Cheeks publica são as paletas de cada linha, nos rostos e nos braços.",
+          "Nas amostras do braço, o 80 KM e o 100 KM do Pink Stick aparecem mais escuros que o PRO50, o último tom do Pro Stick. Para pele mais escura, o Pink Stick tem mais opções, e quem quer o bastão sem cor só encontra o 5 KM, também do Pink Stick."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/pinkcheeks/pinkcheeks-e-boa-pink-stick-cores-rosto.webp",
+            "alt": "Oito rostos com o Pink Stick, cada um com o nome da cor, de 10 KM a 100 KM, e um rosto com a indicação INCOLOR, em foto da Pink Cheeks",
+            "caption": "Pink Stick nos rostos: oito tons com cor e o 5 KM. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km"
+          },
+          {
+            "src": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+            "alt": "Seis rostos com o Pro Stick, cada um com o nome do tom, do PRO10 ao PRO50, em foto da Pink Cheeks",
+            "caption": "Pro Stick nos rostos: os seis tons. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro20"
+          },
+          {
+            "src": "/images/reviews/pinkcheeks/pinkcheeks-e-boa-pink-stick-cores-braco.webp",
+            "alt": "Amostras de tons do Pink Stick em dois braços, em foto da Pink Cheeks",
+            "caption": "Pink Stick: as amostras em dois braços. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km"
+          },
+          {
+            "src": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+            "alt": "Amostras dos seis tons do Pro Stick, do PRO10 ao PRO50, em dois braços contra o céu azul, em foto da Pink Cheeks",
+            "caption": "Pro Stick: as amostras em dois braços. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro20"
+          }
+        ],
+        "postParagraphs": [
+          "Se você já usa o Pink Stick e quer passar para o Pro Stick, procure a amostra do seu tom atual e compare com as do Pro Stick no braço de tom parecido com o seu. Depois, confirme no “Prove virtualmente”, na página de cada tom. Regra prática, sem teste nosso: como o Pro Stick cobre mais, um tom errado tende a aparecer mais, então confira o tom com mais calma nessa troca.",
+          "Para os nove tons do Pink Stick, com o link de cada um, veja o [guia de cores do Pink Stick](/reviews/pink-stick-qual-cor-escolher)."
+        ]
+      },
+      {
+        "heading": "Quanto sai um bastão e quanto saem os dois",
+        "paragraphs": [
+          "Com um bastão só, quem escolhe o Pink Stick paga menos levando a versão para presente. O [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) é o mesmo bastão, no tom que você escolher, com cartucho e sacola, e custa menos que o avulso. Não existe kit igual com o Pro Stick.",
+          "Com os dois bastões, o pedido passa dos R$ 199 do frete grátis, que a loja conta depois do código. Um bastão sozinho paga frete."
+        ],
+        "simulator": {
+          "title": "Simulador: o carrinho da Pink Cheeks com o código e o frete",
+          "scenarios": [
+            {
+              "label": "Pink Stick",
+              "lines": [
+                {
+                  "label": "Pink Stick",
+                  "value": "R$ 129,90"
+                },
+                {
+                  "label": "PNK-EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 12,99",
+                  "highlight": true
+                },
+                {
+                  "label": "Frete",
+                  "value": "R$ 9,37"
+                }
+              ],
+              "totalLabel": "Total na Pink Cheeks",
+              "totalValue": "R$ 126,28",
+              "note": "Visto no carrinho, com o frete para um CEP de São Paulo; em outro CEP, o frete muda."
+            },
+            {
+              "label": "Pink Stick Para Presente",
+              "lines": [
+                {
+                  "label": "Pink Stick Para Presente",
+                  "value": "R$ 119,90"
+                },
+                {
+                  "label": "PNK-EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 11,99",
+                  "highlight": true
+                },
+                {
+                  "label": "Frete",
+                  "value": "R$ 9,89"
+                }
+              ],
+              "totalLabel": "Total na Pink Cheeks",
+              "totalValue": "R$ 117,80",
+              "note": "Visto no carrinho, com o frete para um CEP de São Paulo; em outro CEP, o frete muda."
+            },
+            {
+              "label": "Pink Stick e Pro Stick",
+              "lines": [
+                {
+                  "label": "Pink Stick + Pro Stick",
+                  "value": "R$ 259,80"
+                },
+                {
+                  "label": "PNK-EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 25,98",
+                  "highlight": true
+                },
+                {
+                  "label": "Frete",
+                  "value": "Grátis"
+                }
+              ],
+              "totalLabel": "Total na Pink Cheeks",
+              "totalValue": "R$ 233,82",
+              "note": "Visto no carrinho: com os dois bastões, o pedido passa de R$ 199 depois do código e o frete sai grátis."
+            }
+          ]
+        },
+        "postParagraphs": [
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) vale no Pix e no cartão, em até 5x sem juros. Cole o código no campo “Código de desconto ou cartão-presente”, no checkout, com o hífen depois de PNK."
+        ]
+      },
+      {
+        "heading": "E o Clear Stick?",
+        "paragraphs": [
+          "O Clear Stick é o terceiro bastão facial da Pink Cheeks, e é transparente. Tem FPS 70 e FPUVA 50, vem com 12 g e custa R$ 139,90 na tabela. Conta nossa: R$ 125,91 com os 10% do código. É a outra opção sem cor da marca, ao lado do 5 KM do Pink Stick, que mantém o FPS 90 e o FPUVA 70."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/pinkcheeks/pink-stick-qual-cor-escolher-clear-stick.webp",
+            "alt": "Clear Stick em embalagem transparente com rótulo branco, FPS 70 e FPUVA 50",
+            "caption": "Clear Stick, o bastão transparente. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g"
+          }
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "paragraphs": [
+          "Como os dois custam o mesmo, a cobertura e o tom decidem."
+        ],
+        "bullets": [
+          "Quer um efeito natural na pele: Pink Stick.",
+          "Quer cobrir como uma base e terminar com a pele mate: Pro Stick.",
+          "Quer um bastão sem cor: Pink Stick 5 KM, ou o Clear Stick, transparente.",
+          "Seu tom é mais escuro que o PRO50: Pink Stick, que vai até o 100 KM.",
+          "Vai levar um bastão só: o Pink Stick Para Presente custa menos que o avulso."
+        ],
+        "postParagraphs": [
+          "Se a dúvida é entre marcas, veja [Pink Cheeks ou Ollie](/reviews/pinkcheeks-ou-ollie-protetor-bastao)."
+        ],
+        "emphasis": "Depende de quanto você quer cobrir. Para a corrida da manhã, o Pink Stick deixa a pele mais natural; se você sai do treino direto para um compromisso e quer dispensar a base, vá de Pro Stick."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é a diferença entre Pink Stick e Pro Stick? A cobertura: o Pink Stick cobre de leve a médio, com acabamento natural, e o Pro Stick cobre mais, com acabamento mate. O Pink Stick tem FPS 90 e FPUVA 70; o Pro Stick, FPS 96 e FPUVA 43.",
+          "Pink Stick e “Pink Stick Pro” são o mesmo produto? Não. O nome certo do segundo é Pro Stick, um bastão de alta cobertura com seis tons próprios, do PRO10 ao PRO50.",
+          "O Pro Stick tem versão sem cor? Não. Sem cor, a Pink Cheeks tem o Pink Stick 5 KM e o Clear Stick, que é transparente.",
+          "Qual tom do Pro Stick corresponde ao meu Pink Stick? A loja não informa. Compare a amostra do seu tom com as do Pro Stick nas fotos do braço e confirme no “Prove virtualmente” da página do produto.",
+          "Qual é o cupom da Pink Cheeks? É o PNK-EMCASACOMCECILIA, com 10% OFF no site oficial. O passo a passo está na página do [cupom Pink Cheeks](/cupons/pinkcheeks).",
+          "O cupom vale nos dois bastões? Vale. O PNK-EMCASACOMCECILIA dá 10% OFF no Pink Stick, no Pro Stick e no Pink Stick Para Presente, no site oficial da Pink Cheeks."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1646,
+    "slug": "antiatrito-pinkcheeks-ou-sallve",
+    "locale": "pt",
+    "title": "Antiatrito Pink Cheeks ou Sallve: qual escolher?",
+    "seoTitle": "Antiatrito Pink Cheeks ou Sallve: qual escolher?",
+    "type": "Comparativo",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Os dois bastões lado a lado: em que parte do corpo cada marca indica o seu, qual leva perfume, o que fazer depois do banho de mar e quanto custa a unidade e o grama.",
+    "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Compare o antiatrito em bastão dela com o da Sallve: onde usar, perfume e preço por grama.",
+    "publishedAt": "3 de dezembro de 2026",
+    "publishedAtISO": "2026-12-03",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+    "imageAlt": "Mão segurando o bastão antiatrito Redless da Pink Cheeks diante de uma camiseta laranja com o nome da marca, em foto oficial, com o cupom PNK-EMCASACOMCECILIA no painel verde.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "O atrito é com a roupa ou com um acessório, como o top, o elástico ou a fita do frequencímetro.",
+        "Você quer mais produto no bastão: são 18 g, contra 15 g da Sallve."
+      ],
+      "skipIf": [
+        "Você evita perfume: o Redless leva fragrância na fórmula.",
+        "A pele já está irritada: a página do Redless pede para não aplicar nesse caso.",
+        "O atrito é coxa com coxa: para isso, a Pink Cheeks indica o spray Redless Coat."
+      ]
+    },
+    "cta": {
+      "text": "Veja a ficha do antiatrito na Pink Cheeks. No checkout, aplique PNK-EMCASACOMCECILIA e confira os 10% OFF.",
+      "label": "Ir para a Pink Cheeks",
+      "url": "https://pinkcheeks.com.br/",
+      "sponsored": true
+    },
+    "coupon": "PNK-EMCASACOMCECILIA",
+    "affiliate": "pinkcheeks",
+    "editorialNote": "Não usamos os bastões: os dados vêm das páginas das duas marcas e do carrinho da Pink Cheeks. Somos parceiros da Pink Cheeks e podemos receber comissão pelo cupom. A Sallve não é parceira.",
+    "relatedArticles": [
+      {
+        "slug": "pinkcheeks-antiatrito-bastao-spray-creme"
+      },
+      {
+        "slug": "pink-stick-ou-pro-stick"
+      },
+      {
+        "slug": "pinkcheeks-e-boa"
+      },
+      {
+        "slug": "cupom-pinkcheeks-como-usar"
+      },
+      {
+        "slug": "pinkcheeks-e-confiavel"
+      },
+      {
+        "slug": "simple-organic-ou-sallve"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para o atrito com o top, o elástico ou a fita do frequencímetro, escolha o Redless em bastão da Pink Cheeks: ele tem mais produto e, com os 10% OFF do PNK-EMCASACOMCECILIA, custa menos por grama que o da Sallve fora de promoção. Se o atrito é nas coxas e você evita perfume, o bastão da Sallve atende melhor."
+        ]
+      },
+      {
+        "heading": "Onde o atrito acontece",
+        "paragraphs": [
+          "É comum passar o mesmo bastão em tudo, mas a Pink Cheeks separa o atrito com a roupa do atrito de pele com pele. O Redless em bastão é indicado para o contato com tecido e acessório: o top, o elástico, a fita do frequencímetro. A ficha aceita também coxas, axilas e virilha, mas, para coxa roçando em coxa, o FAQ da loja indica o spray Redless Coat, e não o bastão.",
+          "A Sallve indica o bastão dela para coxas, dobras e axilas, no atrito entre a pele e a roupa. Se a sua dúvida é entre o bastão, o spray e o creme da Pink Cheeks, as três formas estão no [guia do antiatrito Pink Cheeks](/reviews/pinkcheeks-antiatrito-bastao-spray-creme)."
+        ],
+        "comparisonTable": {
+          "caption": "Pelas páginas das duas marcas.",
+          "headers": [
+            "",
+            "Redless em bastão (Pink Cheeks)",
+            "Bastão Antiatrito (Sallve)"
+          ],
+          "rows": [
+            [
+              "Peso",
+              "18 g",
+              "15 g"
+            ],
+            [
+              "Onde a marca indica",
+              "Atrito com tecido e acessório: top, elástico, fita do frequencímetro; a ficha aceita também coxas, axilas e virilha",
+              "Coxas, dobras e axilas, entre a pele e a roupa"
+            ],
+            [
+              "Perfume",
+              "Sim, com limoneno e linalol",
+              "Não; a página traz o selo “sem fragrância”"
+            ],
+            [
+              "Fórmula",
+              "Óleo de amêndoas, pantenol e vitamina E; leva cera de abelha",
+              "Ceramida, niacinamida e manteigas de abacate e karité; vegana"
+            ],
+            [
+              "Pele já irritada",
+              "A página pede para não aplicar",
+              "A marca diz que pode usar na pele com assadura"
+            ],
+            [
+              "Suor",
+              "A ficha não informa",
+              "Resistente, segundo a marca"
+            ],
+            [
+              "Depois de mar, piscina ou banho",
+              "A ficha não informa",
+              "Reaplicar, segundo a marca"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/pinkcheeks/pinkcheeks-e-boa-redless-antiatrito-bastao.webp",
+            "alt": "Bastão antiatrito Redless da Pink Cheeks, verde-água, ao lado da caixa branca, em foto oficial do produto",
+            "caption": "Redless em bastão, de 18 g. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/antiatrito-em-bastao-redless-18g"
+          }
+        ]
+      },
+      {
+        "heading": "Perfume e pele irritada",
+        "paragraphs": [
+          "Se você evita perfume, a diferença é clara: o Redless leva fragrância, com limoneno e linalol na lista de ingredientes, e a página da Sallve traz o selo “sem fragrância”. Para quem evita ingrediente de origem animal: o Redless leva cera de abelha, e a Sallve se declara vegana.",
+          "Com a pele já irritada, as duas marcas dizem coisas opostas. A ficha do Redless fala em assadura na descrição, mas, nas recomendações, pede para não aplicar o bastão em pele irritada ou lesada; vale a recomendação. A Sallve diz que o bastão dela pode ser usado na pele com assadura. Se a pele estiver ferida ou a irritação não passar, procure um dermatologista."
+        ],
+        "postParagraphs": [
+          "Quem quer ficar na Pink Cheeks e evita perfume tem o bastão Speedo, de 13 g: a lista de ingredientes dele não traz perfume. Por grama, ele custa mais que o Redless."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+            "alt": "Bastão antiatrito Speedo da Pink Cheeks, branco com tampa vermelha, em foto oficial do produto",
+            "caption": "Bastão Speedo, de 13 g. Foto: Pink Cheeks.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://pinkcheeks.com.br/products/antiatrito-em-bastao-speedo-b-13g"
+          }
+        ]
+      },
+      {
+        "heading": "Quanto custa a unidade e o grama",
+        "paragraphs": [
+          "No preço normal, a Sallve custa menos por unidade. Por grama, o Redless só passa à frente com o código; sem ele, a Sallve ganha nas duas contas."
+        ],
+        "comparisonTable": {
+          "caption": "Preço de tabela em 3 de dezembro de 2026, antes do frete; na Pink Cheeks, com o código, visto no carrinho. Conta nossa: o preço por grama é o preço dividido pelo peso da embalagem. No mesmo dia, a Sallve vendia o bastão por R$ 51,92 na promoção, ou R$ 3,46 por grama.",
+          "headers": [
+            "Bastão",
+            "Tabela",
+            "Com o código",
+            "Por grama"
+          ],
+          "rows": [
+            [
+              "[Redless em bastão, 18 g](https://pinkcheeks.com.br/products/antiatrito-em-bastao-redless-18g), Pink Cheeks",
+              "R$ 79,90",
+              "R$ 71,91",
+              "R$ 4,00 com o código"
+            ],
+            [
+              "[Bastão Speedo, 13 g](https://pinkcheeks.com.br/products/antiatrito-em-bastao-speedo-b-13g), Pink Cheeks",
+              "R$ 74,90",
+              "R$ 67,41",
+              "R$ 5,19 com o código"
+            ],
+            [
+              "Bastão Antiatrito, 15 g, Sallve",
+              "R$ 64,90",
+              "Não se aplica",
+              "R$ 4,33"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Enquanto a promoção da Sallve durar, ela ganha também por grama: o Redless com o código só sai na frente quando a Sallve volta ao preço normal. E para quem evita perfume, a Sallve custa menos que o Speedo, na unidade e no grama.",
+          "Nas duas lojas, um bastão sozinho paga frete. A Pink Cheeks dá frete grátis a partir de R$ 199, contados depois do código, e a Sallve, acima de R$ 99.",
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) vale só no site da Pink Cheeks: cole o código no campo “Código de desconto ou cartão-presente”, no checkout, com o hífen depois de PNK."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "paragraphs": [
+          "Dois pontos decidem: onde o atrito acontece e se você evita perfume."
+        ],
+        "bullets": [
+          "O atrito é com o top, o elástico ou a fita do frequencímetro: Redless em bastão.",
+          "O atrito é nas coxas e você evita perfume: o bastão da Sallve.",
+          "Quer a Pink Cheeks para coxa com coxa: o spray Redless Coat, que a loja indica para isso.",
+          "Quer a Pink Cheeks sem perfume: o bastão Speedo.",
+          "A pele já está irritada: o Redless não é para esse caso; se a irritação não passar, procure um dermatologista."
+        ],
+        "emphasis": "Vai depender de onde a pele raspa. Se você corre de top e fita de frequencímetro, vá de Redless, que a Pink Cheeks indica para o contato com tecido e acessório. Se anda de vestido no calor e evita perfume, o bastão da Sallve é o que a marca indica para as coxas. E se quer a Pink Cheeks nas coxas, vá de spray."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual antiatrito é melhor para as coxas? A Sallve indica o bastão dela para coxas, dobras e axilas, no atrito entre a pele e a roupa. Na Pink Cheeks, o FAQ da loja indica o spray Redless Coat para coxa com coxa, e não o bastão.",
+          "Qual dos dois não tem perfume? O da Sallve, que traz o selo “sem fragrância”. O Redless leva perfume; na Pink Cheeks, o bastão Speedo não traz perfume na lista de ingredientes.",
+          "Posso passar o antiatrito na pele já assada? A página do Redless pede para não aplicar em pele irritada ou lesada. A Sallve diz que o bastão dela pode ser usado com assadura. Se a pele estiver ferida, procure um dermatologista.",
+          "Preciso reaplicar depois do mar ou da piscina? A Sallve orienta reaplicar depois de mar, piscina ou banho. A ficha do Redless não fala disso.",
+          "Qual é o cupom da Pink Cheeks? É o PNK-EMCASACOMCECILIA, com 10% OFF no site oficial. O passo a passo está na página do [cupom Pink Cheeks](/cupons/pinkcheeks). Ele não vale na Sallve.",
+          "O cupom vale no antiatrito? Vale na Pink Cheeks: o PNK-EMCASACOMCECILIA dá 10% OFF no Redless e no Speedo, no site oficial. Ele não vale na Sallve."
         ]
       }
     ]
