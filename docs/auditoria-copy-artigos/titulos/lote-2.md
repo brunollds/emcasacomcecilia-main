@@ -283,3 +283,19 @@ Nada disto entra no PR do lote 2.
 - `starlink-mini-ou-padrao-qual-escolher`: o aparelho aparece como "Standard V4" e como "Standard 4 X".
 
 **Ondas que seguem:** lote 3 (títulos de busca com método), série de reputação (os 15 H1 com "o que os dados mostram", o H1 do `i-wanna-sleep-e-confiavel` e o "quem fabrica" acima) e famílias (as outras dez versões de cada artigo), por último.
+
+## 6. Depois do merge: parecer de 02/12 sobre os H1 aplicados
+
+Um parecer do ChatGPT sobre o #1698 foi conferido artigo a artigo, por dois leitores cada (um contra o artigo e as fontes, outro tentando derrubar a conclusão). Cinco H1 mudaram de novo; o `lote-2.json` segue como registro do que o #1698 gravou.
+
+| Artigo | H1 do #1698 | H1 depois do parecer | Motivo |
+|---|---|---|---|
+| `hostinger-e-confiavel` | Hostinger é confiável? Empresa, reembolso de 30 dias e renovação automática | Hostinger é confiável? Empresa, 30 dias para pedir reembolso e renovação automática | "Reembolso de 30 dias" lia-se como prazo para receber. A política dá 30 dias para pedir. |
+| `proton-unlimited-vale-a-pena` | Proton Unlimited vale a pena? O que vem nos 500 GB e quando compensa mais que os planos avulsos | Proton Unlimited vale a pena? Quando compensa mais que os planos avulsos | Os 500 GB são uma linha da tabela; o que "vem" no plano são os serviços. |
+| `starlink-mini-ou-padrao-qual-escolher` | Starlink Mini (Mini X) ou Padrão (Standard V4): qual escolher? | Starlink Mini ou Padrão: qual escolher? | A central da Starlink chama de V4 o Standard 4 X; "Standard V4" mistura os dois nomes. |
+| `camiseta-clea-store-e-boa` | Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa | Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit? | Duas perguntas diretas no lugar do fragmento. O kit fica: está no FAQ e no quadro de decisão. |
+| `hostinger-renovacao-cupom-sonar20` | Renovação Hostinger: o cupom SONAR20 vale, quanto custa e até quando pedir reembolso? | O cupom SONAR20 vale na renovação da Hostinger? Preço e reembolso | "Quanto custa" ficava sem referente. "Cupom" fica no H1. |
+
+Ficaram como estão: Porto Brasil ("cerâmica ou porcelana" é a dúvida de quem procura, e o artigo responde), o snack da Belive (a sugestão devolvia "por grama de proteína" ao título), o travesseiro (a redação sugerida parte "qual travesseiro escolher" e tira a altura, decisão já tomada na quarta rodada) e os rótulos de link, que seguem o H1 como nos outros artigos.
+
+Fora do H1, o parecer apontou dois fatos no corpo do artigo da Starlink, confirmados nas fontes em 02/12 e ainda sem correção: a Starlink publica a ficha "Especificações - Mini X" (o artigo diz que não há ficha separada), e V4 é o nome comercial do Standard 4 X (o artigo escreve "Standard V4"). A correção alcança os 11 idiomas da família e fica para um PR próprio.
