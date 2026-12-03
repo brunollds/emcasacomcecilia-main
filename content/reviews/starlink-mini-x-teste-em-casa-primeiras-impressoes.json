@@ -257,7 +257,75 @@
           "label": "Comparar Starlink Mini e Padrão na prática",
           "href": "/reviews/starlink-mini-ou-padrao-qual-escolher"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulador de pagamento no pedido e crédito na fatura (Brasil, GO)",
+        "scenarios": [
+          {
+            "label": "100 Mbps pelo nosso link",
+            "lines": [
+              {
+                "label": "Kit Mini X + frete",
+                "value": "R$ 299 + R$ 0"
+              },
+              {
+                "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                "value": "R$ 189/mês"
+              },
+              {
+                "label": "Crédito na fatura após 2 meses sem pausar",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido",
+            "totalValue": "R$ 299",
+            "note": "No dia do pedido você paga só o kit. Os R$ 200 entram depois, na fatura."
+          },
+          {
+            "label": "Max pelo nosso link",
+            "lines": [
+              {
+                "label": "Kit Mini X + frete + instalação",
+                "value": "R$ 49 + R$ 0 + R$ 0"
+              },
+              {
+                "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                "value": "R$ 249/mês"
+              },
+              {
+                "label": "Crédito na fatura após 2 meses sem pausar",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido",
+            "totalValue": "R$ 49",
+            "note": "É o plano que usamos em casa. O kit a R$ 49 pede 12 meses de contrato, com multa de até R$ 1.099 para sair antes."
+          },
+          {
+            "label": "Sem o link",
+            "lines": [
+              {
+                "label": "Kit e mensalidade",
+                "value": "O mesmo preço"
+              },
+              {
+                "label": "Crédito na fatura",
+                "value": "R$ 0"
+              },
+              {
+                "label": "O que você deixa de receber",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido (100 Mbps / Max)",
+            "totalValue": "R$ 299 / R$ 49",
+            "note": "O link precisa estar no pedido desde o início; não dá para incluir depois."
+          }
+        ]
+      }
     },
     {
       "heading": "Perguntas frequentes",

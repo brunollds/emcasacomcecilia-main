@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "试算：下单时要付的钱和账单抵扣（马来西亚）",
+        "scenarios": [
+          {
+            "label": "Roam 100 GB，用我们的链接",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 运费",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月费（激活或送达后 7 天起扣）",
+                "value": "RM 235／月"
+              },
+              {
+                "label": "满 2 个月未暂停后的账单抵扣",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计",
+            "totalValue": "RM 989",
+            "note": "下单当天只付套件和运费。RM 180 之后会以抵扣形式出现在账单上。"
+          },
+          {
+            "label": "Roam Unlimited，用我们的链接",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 运费",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月费（激活或送达后 7 天起扣）",
+                "value": "RM 455／月"
+              },
+              {
+                "label": "满 2 个月未暂停后的账单抵扣",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计",
+            "totalValue": "RM 989",
+            "note": "套件和 100 GB 方案相同，只有月费不同。"
+          },
+          {
+            "label": "没有链接",
+            "lines": [
+              {
+                "label": "套件和月费",
+                "value": "价格相同"
+              },
+              {
+                "label": "账单抵扣",
+                "value": "RM 0"
+              },
+              {
+                "label": "你拿不到的金额",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计",
+            "totalValue": "RM 989",
+            "note": "链接必须从一开始就在订单里；事后无法补加。"
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "航拍画面：一个人坐在木制独木舟上，漂在清澈的青绿色河水中，岸边有棕榈树",

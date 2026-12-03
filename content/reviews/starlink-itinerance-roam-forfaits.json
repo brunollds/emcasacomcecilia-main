@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "Simulateur : ce que vous payez à la commande et le crédit sur votre facture (France)",
+        "scenarios": [
+          {
+            "label": "100 Go par notre lien",
+            "lines": [
+              {
+                "label": "Kit Mini X + livraison",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "45 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le jour de la commande, vous ne payez que le kit et la livraison. Les 45 € arrivent ensuite, sur la facture."
+          },
+          {
+            "label": "Illimité par notre lien",
+            "lines": [
+              {
+                "label": "Kit Mini X + livraison",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "95 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le kit est le même qu’avec le 100 Go ; seule la mensualité change."
+          },
+          {
+            "label": "Sans le lien",
+            "lines": [
+              {
+                "label": "Kit et mensualité",
+                "value": "Le même prix"
+              },
+              {
+                "label": "Crédit sur facture",
+                "value": "0 €"
+              },
+              {
+                "label": "Ce que vous ne recevez pas",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le lien doit figurer dans la commande dès le départ ; on ne peut pas l’ajouter après."
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "Un canoë sur une rivière à l’eau claire, sur une photo officielle de Starlink",

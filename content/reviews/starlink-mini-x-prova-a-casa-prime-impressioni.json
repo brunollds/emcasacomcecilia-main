@@ -257,7 +257,75 @@
           "label": "Confronta Starlink Mini e Standard nella pratica",
           "href": "/it/reviews/starlink-mini-o-standard-quale-scegliere"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulatore: cosa paghi all'ordine e il credito in fattura (Italia)",
+        "scenarios": [
+          {
+            "label": "100 Mbps dal nostro link",
+            "lines": [
+              {
+                "label": "Noleggio Mini X + spedizione",
+                "value": "0 € + 19 €"
+              },
+              {
+                "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                "value": "35 €/mese"
+              },
+              {
+                "label": "Credito in fattura dopo 2 mesi senza pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "19 €",
+            "note": "Il giorno dell'ordine paghi solo la spedizione. I 45 € arrivano dopo, in fattura."
+          },
+          {
+            "label": "Max dal nostro link",
+            "lines": [
+              {
+                "label": "Noleggio Standard 4 + installazione + spedizione",
+                "value": "0 € + 0 € + 19 €"
+              },
+              {
+                "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                "value": "65 €/mese"
+              },
+              {
+                "label": "Credito in fattura dopo 2 mesi senza pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "19 €",
+            "note": "È il piano che usiamo a casa."
+          },
+          {
+            "label": "Senza il link",
+            "lines": [
+              {
+                "label": "Kit e canone mensile",
+                "value": "Lo stesso prezzo"
+              },
+              {
+                "label": "Credito in fattura",
+                "value": "0 €"
+              },
+              {
+                "label": "Quello che non ricevi",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "19 €",
+            "note": "Il link deve essere nell'ordine fin dall'inizio; non si può aggiungere dopo."
+          }
+        ]
+      }
     },
     {
       "heading": "Domande frequenti",

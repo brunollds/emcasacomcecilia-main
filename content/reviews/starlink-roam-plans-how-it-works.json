@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "Simulator: what you pay at checkout and the credit on your bill (US)",
+        "scenarios": [
+          {
+            "label": "Roam 100GB with our link",
+            "lines": [
+              {
+                "label": "Mini Kit + shipping",
+                "value": "$99 + $20"
+              },
+              {
+                "label": "Monthly plan (on activation or 7 days after delivery)",
+                "value": "$55/mo"
+              },
+              {
+                "label": "Bill credit after 2 months without pausing",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$119 + taxes",
+            "note": "On order day you pay only the kit and shipping. The $100 comes later, as a bill credit."
+          },
+          {
+            "label": "Roam Unlimited with our link",
+            "lines": [
+              {
+                "label": "Mini Kit + shipping",
+                "value": "$99 + $20"
+              },
+              {
+                "label": "Monthly plan (on activation or 7 days after delivery)",
+                "value": "$175/mo"
+              },
+              {
+                "label": "Bill credit after 2 months without pausing",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$119 + taxes",
+            "note": "Same kit as the 100GB; only the monthly price changes."
+          },
+          {
+            "label": "Without the link",
+            "lines": [
+              {
+                "label": "Kit and monthly plan",
+                "value": "Same price"
+              },
+              {
+                "label": "Bill credit",
+                "value": "$0"
+              },
+              {
+                "label": "What you miss out on",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$119 + taxes",
+            "note": "The link has to be on the order from the start; it can't be added afterward."
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "A canoe on a river with clear water, in an official Starlink photo",

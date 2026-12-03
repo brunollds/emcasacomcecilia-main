@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "Simulador: lo que pagas en el pedido y el crédito en la factura (España)",
+        "scenarios": [
+          {
+            "label": "100 GB con nuestro enlace",
+            "lines": [
+              {
+                "label": "Kit Mini X + envío",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "45 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "186,30 €",
+            "note": "El día del pedido pagas solo el kit y el envío. Los 45 € entran después, en la factura."
+          },
+          {
+            "label": "Ilimitado con nuestro enlace",
+            "lines": [
+              {
+                "label": "Kit Mini X + envío",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "95 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "186,30 €",
+            "note": "El kit es el mismo que con el 100 GB; solo cambia la mensualidad."
+          },
+          {
+            "label": "Sin el enlace",
+            "lines": [
+              {
+                "label": "Kit y mensualidad",
+                "value": "El mismo precio"
+              },
+              {
+                "label": "Crédito en factura",
+                "value": "0 €"
+              },
+              {
+                "label": "Lo que dejas de recibir",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "186,30 €",
+            "note": "El enlace tiene que estar en el pedido desde el principio; no se puede añadir después."
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "Una canoa en un río de agua clara, en una foto oficial de Starlink",

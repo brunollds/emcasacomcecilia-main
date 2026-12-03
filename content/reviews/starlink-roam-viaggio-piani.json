@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "Simulatore: cosa paghi all'ordine e il credito in fattura (Italia)",
+        "scenarios": [
+          {
+            "label": "Roaming 100 GB dal nostro link",
+            "lines": [
+              {
+                "label": "Kit Mini X + spedizione",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                "value": "45 €/mese"
+              },
+              {
+                "label": "Credito in fattura dopo 2 mesi senza pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "186,30 €",
+            "note": "Il giorno dell'ordine paghi solo il kit e la spedizione. I 45 € arrivano dopo, in fattura."
+          },
+          {
+            "label": "Roaming Illimitato dal nostro link",
+            "lines": [
+              {
+                "label": "Kit Mini X + spedizione",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                "value": "95 €/mese"
+              },
+              {
+                "label": "Credito in fattura dopo 2 mesi senza pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "186,30 €",
+            "note": "Il kit è lo stesso del 100 GB; cambia solo il canone mensile."
+          },
+          {
+            "label": "Senza il link",
+            "lines": [
+              {
+                "label": "Kit e canone mensile",
+                "value": "Lo stesso prezzo"
+              },
+              {
+                "label": "Credito in fattura",
+                "value": "0 €"
+              },
+              {
+                "label": "Quello che non ricevi",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Totale oggi all'ordine",
+            "totalValue": "186,30 €",
+            "note": "Il link deve essere nell'ordine fin dall'inizio; non si può aggiungere dopo."
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "Canoa su un fiume dall'acqua limpida, in una foto ufficiale Starlink",

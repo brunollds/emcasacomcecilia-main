@@ -62,3 +62,17 @@ Fonte dos preços da passada de dezembro nos 7 guias da Starlink e na família d
 4. O equipamento é "o valor do kit exibido no pedido", não "preço cheio".
 5. A indicação (R$ 200 no Brasil, 45 € em Portugal) aparece logo na abertura: crédito na fatura depois de dois ciclos mensais completos pagos, a confirmar no pedido.
 6. Print antigo fica, com a legenda dizendo que é de uma promoção anterior, sem data.
+
+## Pedido do Viagem (Roam), lido em 03/12/2026
+
+Tela de pedido aberta pela página `/<país>/roam`, sem endereço, sem login, sem link de indicação e sem compra. Fonte do simulador do `SL11`.
+
+| País | 100 GB / Ilimitado | Kit | Total hoje no pedido |
+|---|---|---|---|
+| Brasil | R$ 339 / 619 | Mini X R$ 299 | R$ 299 |
+| EUA | US$ 55 / 175 (300 GB US$ 80) | Mini US$ 99 à vista (tela: "typically $249") | US$ 119 + impostos |
+| Espanha, França, Alemanha, Itália | 45 / 95 € | Mini X 167,30 € (30% de desconto no kit) | 186,30 € |
+| Catar | 190 / 370 QAR | Mini 730 QAR | 810 QAR |
+| Malásia | RM 235 / 455 | Mini X RM 900 | RM 989 |
+| Japão | ¥3.460 / 7.800 (oferta local até 31/12) | Mini ¥17.400 | ¥20.400 |
+| Coreia | ₩38.500 / 76.500 (oferta local até 31/12) | Mini ₩160.000 | ₩192.000 |

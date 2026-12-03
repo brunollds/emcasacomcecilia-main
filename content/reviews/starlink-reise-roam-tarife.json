@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "Simulator: Was Sie bei der Bestellung zahlen und das Guthaben auf Ihrer Rechnung (Deutschland)",
+        "scenarios": [
+          {
+            "label": "Reise 100 GB über unseren Link",
+            "lines": [
+              {
+                "label": "Mini-X-Kit + Versand",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                "value": "45 €/Monat"
+              },
+              {
+                "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "186,30 €",
+            "note": "Am Bestelltag zahlen Sie nur das Kit und den Versand. Die 45 € folgen später als Guthaben auf der Rechnung."
+          },
+          {
+            "label": "Reise Unbegrenzt über unseren Link",
+            "lines": [
+              {
+                "label": "Mini-X-Kit + Versand",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                "value": "95 €/Monat"
+              },
+              {
+                "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "186,30 €",
+            "note": "Das Kit ist dasselbe wie beim 100-GB-Tarif; nur die Monatsgebühr ändert sich."
+          },
+          {
+            "label": "Ohne den Link",
+            "lines": [
+              {
+                "label": "Kit und Monatsgebühr",
+                "value": "Gleicher Preis"
+              },
+              {
+                "label": "Rechnungsguthaben",
+                "value": "0 €"
+              },
+              {
+                "label": "Was Ihnen entgeht",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "186,30 €",
+            "note": "Der Link muss von Anfang an in der Bestellung sein; nachträglich lässt er sich nicht hinzufügen."
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "Ein Kanu auf einem Fluss mit klarem Wasser, auf einem offiziellen Starlink-Foto",

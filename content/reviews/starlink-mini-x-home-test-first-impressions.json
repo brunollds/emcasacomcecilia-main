@@ -257,7 +257,75 @@
           "label": "Compare Starlink Mini vs Standard in practice",
           "href": "/en/reviews/starlink-mini-vs-standard-which-to-choose"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulator: what you pay at checkout and the credit on your bill (US)",
+        "scenarios": [
+          {
+            "label": "100 Mbps with our link",
+            "lines": [
+              {
+                "label": "Starlink V5 rental + shipping and taxes",
+                "value": "$0 + $21.52"
+              },
+              {
+                "label": "Monthly plan (on activation or 7 days after delivery)",
+                "value": "$55/mo"
+              },
+              {
+                "label": "Bill credit after 2 months without pausing",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$21.52",
+            "note": "On order day you pay only shipping and taxes. The $100 comes later, as a bill credit."
+          },
+          {
+            "label": "Max with our link",
+            "lines": [
+              {
+                "label": "Standard 4 X rental + installation + shipping and taxes",
+                "value": "$0 + $0 + $21.52"
+              },
+              {
+                "label": "Monthly plan (on activation or 7 days after delivery)",
+                "value": "$130/mo"
+              },
+              {
+                "label": "Bill credit after 2 months without pausing",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$21.52",
+            "note": "It is the plan we use at home."
+          },
+          {
+            "label": "Without the link",
+            "lines": [
+              {
+                "label": "Kit and monthly plan",
+                "value": "Same price"
+              },
+              {
+                "label": "Bill credit",
+                "value": "$0"
+              },
+              {
+                "label": "What you miss out on",
+                "value": "$100",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total due today",
+            "totalValue": "$21.52",
+            "note": "The link has to be on the order from the start; it can't be added afterward."
+          }
+        ]
+      }
     },
     {
       "heading": "Frequently asked questions",

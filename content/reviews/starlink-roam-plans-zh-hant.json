@@ -105,6 +105,74 @@
           ]
         ]
       },
+      "simulator": {
+        "title": "試算：下單時要付的錢和帳單抵免（馬來西亞）",
+        "scenarios": [
+          {
+            "label": "Roam 100 GB，用我們的連結",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 運費",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月費（啟用或送達後 7 天起計）",
+                "value": "RM 235／月"
+              },
+              {
+                "label": "滿 2 個月未暫停後的帳單抵免",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計",
+            "totalValue": "RM 989",
+            "note": "下單當天只付套件和運費。RM 180 之後會以抵免形式出現在帳單上。"
+          },
+          {
+            "label": "Roam Unlimited，用我們的連結",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 運費",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月費（啟用或送達後 7 天起計）",
+                "value": "RM 455／月"
+              },
+              {
+                "label": "滿 2 個月未暫停後的帳單抵免",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計",
+            "totalValue": "RM 989",
+            "note": "套件和 100 GB 方案相同，只有月費不同。"
+          },
+          {
+            "label": "沒有連結",
+            "lines": [
+              {
+                "label": "套件和月費",
+                "value": "價格相同"
+              },
+              {
+                "label": "帳單抵免",
+                "value": "RM 0"
+              },
+              {
+                "label": "你拿不到的金額",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計",
+            "totalValue": "RM 989",
+            "note": "連結必須從一開始就在訂單裡；事後無法補加。"
+          }
+        ]
+      },
       "image": {
         "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
         "alt": "空拍畫面：一個人坐在木製獨木舟上，漂在清澈的青綠色河水中，岸邊有棕櫚樹",

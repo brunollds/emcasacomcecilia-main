@@ -257,7 +257,75 @@
           "label": "Comparar Starlink Mini y Estándar en la práctica",
           "href": "/es/reviews/starlink-mini-o-estandar-cual-elegir"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulador: lo que pagas en el pedido y el crédito en la factura (España)",
+        "scenarios": [
+          {
+            "label": "100 Mbps con nuestro enlace",
+            "lines": [
+              {
+                "label": "Alquiler Mini X + envío",
+                "value": "0 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "35 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "El día del pedido pagas solo el envío. Los 45 € entran después, en la factura."
+          },
+          {
+            "label": "Max con nuestro enlace",
+            "lines": [
+              {
+                "label": "Alquiler Standard 4 + instalación + envío",
+                "value": "0 € + 0 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "65 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "Es el plan que usamos en casa."
+          },
+          {
+            "label": "Sin el enlace",
+            "lines": [
+              {
+                "label": "Kit y mensualidad",
+                "value": "El mismo precio"
+              },
+              {
+                "label": "Crédito en factura",
+                "value": "0 €"
+              },
+              {
+                "label": "Lo que dejas de recibir",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "El enlace tiene que estar en el pedido desde el principio; no se puede añadir después."
+          }
+        ]
+      }
     },
     {
       "heading": "Preguntas frecuentes",

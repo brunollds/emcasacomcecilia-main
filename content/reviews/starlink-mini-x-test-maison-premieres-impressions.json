@@ -257,7 +257,75 @@
           "label": "Comparer Starlink Mini et Standard en pratique",
           "href": "/fr/reviews/starlink-mini-ou-standard-quel-kit-choisir"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulateur : ce que vous payez à la commande et le crédit sur votre facture (France)",
+        "scenarios": [
+          {
+            "label": "100 Mbit/s par notre lien",
+            "lines": [
+              {
+                "label": "Location Mini X + livraison",
+                "value": "0 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "35 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "19 €",
+            "note": "Le jour de la commande, vous ne payez que la livraison. Les 45 € arrivent ensuite, sur la facture."
+          },
+          {
+            "label": "Max par notre lien",
+            "lines": [
+              {
+                "label": "Location Standard 4 + installation + livraison",
+                "value": "0 € + 0 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "65 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "19 €",
+            "note": "C’est le forfait que nous utilisons à la maison."
+          },
+          {
+            "label": "Sans le lien",
+            "lines": [
+              {
+                "label": "Kit et mensualité",
+                "value": "Le même prix"
+              },
+              {
+                "label": "Crédit sur facture",
+                "value": "0 €"
+              },
+              {
+                "label": "Ce que vous ne recevez pas",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "19 €",
+            "note": "Le lien doit figurer dans la commande dès le départ ; on ne peut pas l’ajouter après."
+          }
+        ]
+      }
     },
     {
       "heading": "Questions fréquentes",

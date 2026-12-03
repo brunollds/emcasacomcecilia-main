@@ -355795,7 +355795,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Comparar Starlink Mini e Padrão na prática",
             "href": "/reviews/starlink-mini-ou-padrao-qual-escolher"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulador de pagamento no pedido e crédito na fatura (Brasil, GO)",
+          "scenarios": [
+            {
+              "label": "100 Mbps pelo nosso link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + frete",
+                  "value": "R$ 299 + R$ 0"
+                },
+                {
+                  "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                  "value": "R$ 189/mês"
+                },
+                {
+                  "label": "Crédito na fatura após 2 meses sem pausar",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido",
+              "totalValue": "R$ 299",
+              "note": "No dia do pedido você paga só o kit. Os R$ 200 entram depois, na fatura."
+            },
+            {
+              "label": "Max pelo nosso link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + frete + instalação",
+                  "value": "R$ 49 + R$ 0 + R$ 0"
+                },
+                {
+                  "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                  "value": "R$ 249/mês"
+                },
+                {
+                  "label": "Crédito na fatura após 2 meses sem pausar",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido",
+              "totalValue": "R$ 49",
+              "note": "É o plano que usamos em casa. O kit a R$ 49 pede 12 meses de contrato, com multa de até R$ 1.099 para sair antes."
+            },
+            {
+              "label": "Sem o link",
+              "lines": [
+                {
+                  "label": "Kit e mensalidade",
+                  "value": "O mesmo preço"
+                },
+                {
+                  "label": "Crédito na fatura",
+                  "value": "R$ 0"
+                },
+                {
+                  "label": "O que você deixa de receber",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido (100 Mbps / Max)",
+              "totalValue": "R$ 299 / R$ 49",
+              "note": "O link precisa estar no pedido desde o início; não dá para incluir depois."
+            }
+          ]
+        }
       },
       {
         "heading": "Perguntas frequentes",
@@ -356100,7 +356168,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Compare Starlink Mini vs Standard in practice",
             "href": "/en/reviews/starlink-mini-vs-standard-which-to-choose"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulator: what you pay at checkout and the credit on your bill (US)",
+          "scenarios": [
+            {
+              "label": "100 Mbps with our link",
+              "lines": [
+                {
+                  "label": "Starlink V5 rental + shipping and taxes",
+                  "value": "$0 + $21.52"
+                },
+                {
+                  "label": "Monthly plan (on activation or 7 days after delivery)",
+                  "value": "$55/mo"
+                },
+                {
+                  "label": "Bill credit after 2 months without pausing",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$21.52",
+              "note": "On order day you pay only shipping and taxes. The $100 comes later, as a bill credit."
+            },
+            {
+              "label": "Max with our link",
+              "lines": [
+                {
+                  "label": "Standard 4 X rental + installation + shipping and taxes",
+                  "value": "$0 + $0 + $21.52"
+                },
+                {
+                  "label": "Monthly plan (on activation or 7 days after delivery)",
+                  "value": "$130/mo"
+                },
+                {
+                  "label": "Bill credit after 2 months without pausing",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$21.52",
+              "note": "It is the plan we use at home."
+            },
+            {
+              "label": "Without the link",
+              "lines": [
+                {
+                  "label": "Kit and monthly plan",
+                  "value": "Same price"
+                },
+                {
+                  "label": "Bill credit",
+                  "value": "$0"
+                },
+                {
+                  "label": "What you miss out on",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$21.52",
+              "note": "The link has to be on the order from the start; it can't be added afterward."
+            }
+          ]
+        }
       },
       {
         "heading": "Frequently asked questions",
@@ -356405,7 +356541,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Comparar Starlink Mini y Estándar en la práctica",
             "href": "/es/reviews/starlink-mini-o-estandar-cual-elegir"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulador: lo que pagas en el pedido y el crédito en la factura (España)",
+          "scenarios": [
+            {
+              "label": "100 Mbps con nuestro enlace",
+              "lines": [
+                {
+                  "label": "Alquiler Mini X + envío",
+                  "value": "0 € + 19 €"
+                },
+                {
+                  "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                  "value": "35 €/mes"
+                },
+                {
+                  "label": "Crédito en factura tras 2 meses sin pausar",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "19 €",
+              "note": "El día del pedido pagas solo el envío. Los 45 € entran después, en la factura."
+            },
+            {
+              "label": "Max con nuestro enlace",
+              "lines": [
+                {
+                  "label": "Alquiler Standard 4 + instalación + envío",
+                  "value": "0 € + 0 € + 19 €"
+                },
+                {
+                  "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                  "value": "65 €/mes"
+                },
+                {
+                  "label": "Crédito en factura tras 2 meses sin pausar",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "19 €",
+              "note": "Es el plan que usamos en casa."
+            },
+            {
+              "label": "Sin el enlace",
+              "lines": [
+                {
+                  "label": "Kit y mensualidad",
+                  "value": "El mismo precio"
+                },
+                {
+                  "label": "Crédito en factura",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Lo que dejas de recibir",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "19 €",
+              "note": "El enlace tiene que estar en el pedido desde el principio; no se puede añadir después."
+            }
+          ]
+        }
       },
       {
         "heading": "Preguntas frecuentes",
@@ -356710,7 +356914,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Comparer Starlink Mini et Standard en pratique",
             "href": "/fr/reviews/starlink-mini-ou-standard-quel-kit-choisir"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulateur : ce que vous payez à la commande et le crédit sur votre facture (France)",
+          "scenarios": [
+            {
+              "label": "100 Mbit/s par notre lien",
+              "lines": [
+                {
+                  "label": "Location Mini X + livraison",
+                  "value": "0 € + 19 €"
+                },
+                {
+                  "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                  "value": "35 €/mois"
+                },
+                {
+                  "label": "Crédit sur facture après 2 mois sans pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "19 €",
+              "note": "Le jour de la commande, vous ne payez que la livraison. Les 45 € arrivent ensuite, sur la facture."
+            },
+            {
+              "label": "Max par notre lien",
+              "lines": [
+                {
+                  "label": "Location Standard 4 + installation + livraison",
+                  "value": "0 € + 0 € + 19 €"
+                },
+                {
+                  "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                  "value": "65 €/mois"
+                },
+                {
+                  "label": "Crédit sur facture après 2 mois sans pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "19 €",
+              "note": "C’est le forfait que nous utilisons à la maison."
+            },
+            {
+              "label": "Sans le lien",
+              "lines": [
+                {
+                  "label": "Kit et mensualité",
+                  "value": "Le même prix"
+                },
+                {
+                  "label": "Crédit sur facture",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Ce que vous ne recevez pas",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "19 €",
+              "note": "Le lien doit figurer dans la commande dès le départ ; on ne peut pas l’ajouter après."
+            }
+          ]
+        }
       },
       {
         "heading": "Questions fréquentes",
@@ -357015,7 +357287,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Starlink Mini und Standard im Praxisvergleich",
             "href": "/de/reviews/starlink-mini-oder-standard-vergleich"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulator: Was Sie bei der Bestellung zahlen und das Guthaben auf Ihrer Rechnung (Deutschland)",
+          "scenarios": [
+            {
+              "label": "100 Mbit/s über unseren Link",
+              "lines": [
+                {
+                  "label": "Miete Mini X + Versand",
+                  "value": "0 € + 19 €"
+                },
+                {
+                  "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                  "value": "35 €/Monat"
+                },
+                {
+                  "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "19 €",
+              "note": "Am Bestelltag zahlen Sie nur den Versand. Die 45 € folgen später als Guthaben auf der Rechnung."
+            },
+            {
+              "label": "Max über unseren Link",
+              "lines": [
+                {
+                  "label": "Miete Standard 4 + Installation + Versand",
+                  "value": "0 € + 0 € + 19 €"
+                },
+                {
+                  "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                  "value": "75 €/Monat"
+                },
+                {
+                  "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "19 €",
+              "note": "Das ist der Tarif, den wir zu Hause nutzen."
+            },
+            {
+              "label": "Ohne den Link",
+              "lines": [
+                {
+                  "label": "Kit und Monatsgebühr",
+                  "value": "Gleicher Preis"
+                },
+                {
+                  "label": "Rechnungsguthaben",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Was Ihnen entgeht",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "19 €",
+              "note": "Der Link muss von Anfang an in der Bestellung sein; nachträglich lässt er sich nicht hinzufügen."
+            }
+          ]
+        }
       },
       {
         "heading": "Häufige Fragen",
@@ -357320,7 +357660,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Confronta Starlink Mini e Standard nella pratica",
             "href": "/it/reviews/starlink-mini-o-standard-quale-scegliere"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "Simulatore: cosa paghi all'ordine e il credito in fattura (Italia)",
+          "scenarios": [
+            {
+              "label": "100 Mbps dal nostro link",
+              "lines": [
+                {
+                  "label": "Noleggio Mini X + spedizione",
+                  "value": "0 € + 19 €"
+                },
+                {
+                  "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                  "value": "35 €/mese"
+                },
+                {
+                  "label": "Credito in fattura dopo 2 mesi senza pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "19 €",
+              "note": "Il giorno dell'ordine paghi solo la spedizione. I 45 € arrivano dopo, in fattura."
+            },
+            {
+              "label": "Max dal nostro link",
+              "lines": [
+                {
+                  "label": "Noleggio Standard 4 + installazione + spedizione",
+                  "value": "0 € + 0 € + 19 €"
+                },
+                {
+                  "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                  "value": "65 €/mese"
+                },
+                {
+                  "label": "Credito in fattura dopo 2 mesi senza pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "19 €",
+              "note": "È il piano che usiamo a casa."
+            },
+            {
+              "label": "Senza il link",
+              "lines": [
+                {
+                  "label": "Kit e canone mensile",
+                  "value": "Lo stesso prezzo"
+                },
+                {
+                  "label": "Credito in fattura",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Quello che non ricevi",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "19 €",
+              "note": "Il link deve essere nell'ordine fin dall'inizio; non si può aggiungere dopo."
+            }
+          ]
+        }
       },
       {
         "heading": "Domande frequenti",
@@ -357625,7 +358033,75 @@ const reviewsChunk2: unknown[] = [
             "label": "스타링크 Mini vs 스탠다드 실전 비교 보기",
             "href": "/ko/reviews/starlink-mini-or-standard-ko"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "시뮬레이터: 주문 시 결제 금액과 청구서 크레딧 (서울)",
+          "scenarios": [
+            {
+              "label": "100Mbps, 저희 링크",
+              "lines": [
+                {
+                  "label": "Mini 키트 + 배송·세금",
+                  "value": "₩160,000 + ₩32,000"
+                },
+                {
+                  "label": "월 요금 (개통 시 또는 배송 7일 후)",
+                  "value": "₩68,000/월"
+                },
+                {
+                  "label": "2개월간 일시정지 없이 이용 후 청구서 크레딧",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액",
+              "totalValue": "₩192,000",
+              "note": "주문일에는 키트와 배송·세금만 결제하고, ₩65,000은 나중에 청구서에 들어옵니다."
+            },
+            {
+              "label": "Max, 저희 링크",
+              "lines": [
+                {
+                  "label": "Standard 4 X 키트 + 배송·세금",
+                  "value": "₩275,000 + ₩32,000"
+                },
+                {
+                  "label": "월 요금 (개통 시 또는 배송 7일 후)",
+                  "value": "₩93,000/월"
+                },
+                {
+                  "label": "2개월간 일시정지 없이 이용 후 청구서 크레딧",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액",
+              "totalValue": "₩307,000",
+              "note": "저희가 집에서 쓰는 플랜입니다."
+            },
+            {
+              "label": "링크 없이",
+              "lines": [
+                {
+                  "label": "키트와 월 요금",
+                  "value": "같은 가격"
+                },
+                {
+                  "label": "청구서 크레딧",
+                  "value": "₩0"
+                },
+                {
+                  "label": "받지 못하는 금액",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액 (100 Mbps / Max)",
+              "totalValue": "₩192,000 / ₩307,000",
+              "note": "링크는 처음부터 주문에 들어 있어야 하며, 나중에 추가할 수 없습니다."
+            }
+          ]
+        }
       },
       {
         "heading": "자주 묻는 질문",
@@ -357930,7 +358406,75 @@ const reviewsChunk2: unknown[] = [
             "label": "Starlink MiniとStandardを実務目線で比較する",
             "href": "/ja/reviews/starlink-mini-or-standard-ja"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "シミュレーター：注文時のお支払いと請求クレジット（日本）",
+          "scenarios": [
+            {
+              "label": "ホームプラン（私たちのリンク）",
+              "lines": [
+                {
+                  "label": "Miniレンタル＋送料",
+                  "value": "￥0 + ￥3,000"
+                },
+                {
+                  "label": "月額料金（開通時または配送7日後から）",
+                  "value": "￥7,100／月"
+                },
+                {
+                  "label": "2か月間一時停止しない場合の請求クレジット",
+                  "value": "7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "本日の注文時のお支払い",
+              "totalValue": "￥3,000",
+              "note": "注文日に払うのは送料だけで、7,000円はあとで請求に入ります。"
+            },
+            {
+              "label": "2回払い後（私たちのリンク）",
+              "lines": [
+                {
+                  "label": "送料＋2か月分",
+                  "value": "￥17,200"
+                },
+                {
+                  "label": "機器レンタル",
+                  "value": "￥0"
+                },
+                {
+                  "label": "請求クレジット",
+                  "value": "-7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "クレジット後の合計",
+              "totalValue": "￥10,200",
+              "note": "7,000円はキットの値引きではなく、請求に入ります。"
+            },
+            {
+              "label": "リンクなし",
+              "lines": [
+                {
+                  "label": "キットと月額料金",
+                  "value": "同じ価格"
+                },
+                {
+                  "label": "請求クレジット",
+                  "value": "0円"
+                },
+                {
+                  "label": "受け取れなくなる金額",
+                  "value": "7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "本日の注文時のお支払い",
+              "totalValue": "￥3,000",
+              "note": "リンクは最初から注文に入れておく必要があり、あとから追加することはできません。"
+            }
+          ]
+        }
       },
       {
         "heading": "よくある質問",
@@ -358235,7 +358779,75 @@ const reviewsChunk2: unknown[] = [
             "label": "實務比較 Starlink Mini 與 Standard",
             "href": "/zh-hant/reviews/starlink-mini-or-standard-zh-hant"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "試算：下單時要付的錢和帳單抵免（馬來西亞）",
+          "scenarios": [
+            {
+              "label": "100 Mbps，用我們的連結",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 運費",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月費（啟用或送達後 7 天起計）",
+                  "value": "RM 135／月"
+                },
+                {
+                  "label": "滿 2 個月未暫停後的帳單抵免",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計",
+              "totalValue": "RM 989",
+              "note": "下單當天只付套件和運費。RM 180 之後會以抵免形式出現在帳單上。"
+            },
+            {
+              "label": "Max，用我們的連結",
+              "lines": [
+                {
+                  "label": "套件租用 + 運費",
+                  "value": "RM 0 + RM 89"
+                },
+                {
+                  "label": "月費（啟用或送達後 7 天起計）",
+                  "value": "RM 235／月"
+                },
+                {
+                  "label": "滿 2 個月未暫停後的帳單抵免",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計",
+              "totalValue": "RM 89",
+              "note": "這是我們在家裡用的方案。"
+            },
+            {
+              "label": "沒有連結",
+              "lines": [
+                {
+                  "label": "套件和月費",
+                  "value": "價格相同"
+                },
+                {
+                  "label": "帳單抵免",
+                  "value": "RM 0"
+                },
+                {
+                  "label": "你拿不到的金額",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計（100 Mbps / Max）",
+              "totalValue": "RM 989 / RM 89",
+              "note": "連結必須從一開始就在訂單裡；事後無法補加。"
+            }
+          ]
+        }
       },
       {
         "heading": "常見問題",
@@ -358540,7 +359152,75 @@ const reviewsChunk2: unknown[] = [
             "label": "对比 Starlink Mini 与 Standard 的实际差异",
             "href": "/zh-hans/reviews/starlink-mini-or-standard-zh-hans"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "试算：下单时要付的钱和账单抵扣（马来西亚）",
+          "scenarios": [
+            {
+              "label": "100 Mbps，用我们的链接",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 运费",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月费（激活或送达后 7 天起扣）",
+                  "value": "RM 135／月"
+                },
+                {
+                  "label": "满 2 个月未暂停后的账单抵扣",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计",
+              "totalValue": "RM 989",
+              "note": "下单当天只付套件和运费。RM 180 之后会以抵扣形式出现在账单上。"
+            },
+            {
+              "label": "Max，用我们的链接",
+              "lines": [
+                {
+                  "label": "套件租用 + 运费",
+                  "value": "RM 0 + RM 89"
+                },
+                {
+                  "label": "月费（激活或送达后 7 天起扣）",
+                  "value": "RM 235／月"
+                },
+                {
+                  "label": "满 2 个月未暂停后的账单抵扣",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计",
+              "totalValue": "RM 89",
+              "note": "这是我们在家里用的方案。"
+            },
+            {
+              "label": "没有链接",
+              "lines": [
+                {
+                  "label": "套件和月费",
+                  "value": "价格相同"
+                },
+                {
+                  "label": "账单抵扣",
+                  "value": "RM 0"
+                },
+                {
+                  "label": "你拿不到的金额",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计（100 Mbps / Max）",
+              "totalValue": "RM 989 / RM 89",
+              "note": "链接必须从一开始就在订单里；事后无法补加。"
+            }
+          ]
+        }
       },
       {
         "heading": "常见问题",
@@ -358845,7 +359525,75 @@ const reviewsChunk2: unknown[] = [
             "label": "قارن بين Starlink Mini وStandard عمليًا",
             "href": "/ar/reviews/starlink-mini-or-standard-ar"
           }
-        ]
+        ],
+        "simulator": {
+          "title": "المحاكي: ما تدفعه عند الطلب ورصيد الفاتورة (قطر)",
+          "scenarios": [
+            {
+              "label": "المنازل Lite عبر رابطنا",
+              "lines": [
+                {
+                  "label": "Standard 4 X + الشحن",
+                  "value": "1,500 QAR + 80 QAR"
+                },
+                {
+                  "label": "الاشتراك الشهري (عند التفعيل أو بعد 7 أيام من التسليم)",
+                  "value": "220 QAR/شهر"
+                },
+                {
+                  "label": "رصيد الفاتورة بعد شهرين دون إيقاف مؤقت",
+                  "value": "160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي اليوم عند الطلب",
+              "totalValue": "1,580 QAR",
+              "note": "يوم الطلب تدفع الطقم والشحن فقط. أما 160 QAR فتأتي لاحقًا كرصيد في الفاتورة."
+            },
+            {
+              "label": "بعد دفعتين شهريتين عبر رابطنا",
+              "lines": [
+                {
+                  "label": "الطقم والشحن",
+                  "value": "1,580 QAR"
+                },
+                {
+                  "label": "شهران من الاشتراك",
+                  "value": "440 QAR"
+                },
+                {
+                  "label": "رصيد الفاتورة",
+                  "value": "-160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي بعد الرصيد",
+              "totalValue": "1,860 QAR",
+              "note": "الرصيد يأتي في الفاتورة ولا يُخصم من سعر الطقم."
+            },
+            {
+              "label": "بدون الرابط",
+              "lines": [
+                {
+                  "label": "الطقم والاشتراك الشهري",
+                  "value": "السعر نفسه"
+                },
+                {
+                  "label": "رصيد الفاتورة",
+                  "value": "0 QAR"
+                },
+                {
+                  "label": "ما تخسره",
+                  "value": "160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي اليوم عند الطلب",
+              "totalValue": "1,580 QAR",
+              "note": "لا يمكن إضافة الرابط بعد الطلب؛ يجب أن يكون في الطلب منذ البداية."
+            }
+          ]
+        }
       },
       {
         "heading": "الأسئلة الشائعة",
@@ -370974,6 +371722,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "Simulador de pagamento no pedido e crédito na fatura (Brasil)",
+          "scenarios": [
+            {
+              "label": "Viagem 100 GB pelo nosso link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + frete",
+                  "value": "R$ 299 + R$ 0"
+                },
+                {
+                  "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                  "value": "R$ 339/mês"
+                },
+                {
+                  "label": "Crédito na fatura após 2 meses sem pausar",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido",
+              "totalValue": "R$ 299",
+              "note": "No dia do pedido você paga só o kit. Os R$ 200 entram depois, na fatura."
+            },
+            {
+              "label": "Viagem Ilimitado pelo nosso link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + frete",
+                  "value": "R$ 299 + R$ 0"
+                },
+                {
+                  "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                  "value": "R$ 619/mês"
+                },
+                {
+                  "label": "Crédito na fatura após 2 meses sem pausar",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido",
+              "totalValue": "R$ 299",
+              "note": "O kit é o mesmo do 100 GB; só a mensalidade muda."
+            },
+            {
+              "label": "Sem o link",
+              "lines": [
+                {
+                  "label": "Kit e mensalidade",
+                  "value": "O mesmo preço"
+                },
+                {
+                  "label": "Crédito na fatura",
+                  "value": "R$ 0"
+                },
+                {
+                  "label": "O que você deixa de receber",
+                  "value": "R$ 200",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoje no pedido",
+              "totalValue": "R$ 299",
+              "note": "O link precisa estar no pedido desde o início; não dá para incluir depois."
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
           "alt": "Cartões dos planos Viagem 100 GB, a partir de R$ 339 por mês, e Viagem Ilimitado, a partir de R$ 619 por mês, na página da Starlink no Brasil",
@@ -371210,6 +372026,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "Simulator: what you pay at checkout and the credit on your bill (US)",
+          "scenarios": [
+            {
+              "label": "Roam 100GB with our link",
+              "lines": [
+                {
+                  "label": "Mini Kit + shipping",
+                  "value": "$99 + $20"
+                },
+                {
+                  "label": "Monthly plan (on activation or 7 days after delivery)",
+                  "value": "$55/mo"
+                },
+                {
+                  "label": "Bill credit after 2 months without pausing",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$119 + taxes",
+              "note": "On order day you pay only the kit and shipping. The $100 comes later, as a bill credit."
+            },
+            {
+              "label": "Roam Unlimited with our link",
+              "lines": [
+                {
+                  "label": "Mini Kit + shipping",
+                  "value": "$99 + $20"
+                },
+                {
+                  "label": "Monthly plan (on activation or 7 days after delivery)",
+                  "value": "$175/mo"
+                },
+                {
+                  "label": "Bill credit after 2 months without pausing",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$119 + taxes",
+              "note": "Same kit as the 100GB; only the monthly price changes."
+            },
+            {
+              "label": "Without the link",
+              "lines": [
+                {
+                  "label": "Kit and monthly plan",
+                  "value": "Same price"
+                },
+                {
+                  "label": "Bill credit",
+                  "value": "$0"
+                },
+                {
+                  "label": "What you miss out on",
+                  "value": "$100",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total due today",
+              "totalValue": "$119 + taxes",
+              "note": "The link has to be on the order from the start; it can't be added afterward."
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
           "alt": "A canoe on a river with clear water, in an official Starlink photo",
@@ -371444,6 +372328,74 @@ const reviewsChunk3: unknown[] = [
               "Sí, solo para clientes nuevos",
               "Sí, solo para clientes nuevos"
             ]
+          ]
+        },
+        "simulator": {
+          "title": "Simulador: lo que pagas en el pedido y el crédito en la factura (España)",
+          "scenarios": [
+            {
+              "label": "100 GB con nuestro enlace",
+              "lines": [
+                {
+                  "label": "Kit Mini X + envío",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                  "value": "45 €/mes"
+                },
+                {
+                  "label": "Crédito en factura tras 2 meses sin pausar",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "186,30 €",
+              "note": "El día del pedido pagas solo el kit y el envío. Los 45 € entran después, en la factura."
+            },
+            {
+              "label": "Ilimitado con nuestro enlace",
+              "lines": [
+                {
+                  "label": "Kit Mini X + envío",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                  "value": "95 €/mes"
+                },
+                {
+                  "label": "Crédito en factura tras 2 meses sin pausar",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "186,30 €",
+              "note": "El kit es el mismo que con el 100 GB; solo cambia la mensualidad."
+            },
+            {
+              "label": "Sin el enlace",
+              "lines": [
+                {
+                  "label": "Kit y mensualidad",
+                  "value": "El mismo precio"
+                },
+                {
+                  "label": "Crédito en factura",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Lo que dejas de recibir",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total hoy en el pedido",
+              "totalValue": "186,30 €",
+              "note": "El enlace tiene que estar en el pedido desde el principio; no se puede añadir después."
+            }
           ]
         },
         "image": {
@@ -371683,6 +372635,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "Simulateur : ce que vous payez à la commande et le crédit sur votre facture (France)",
+          "scenarios": [
+            {
+              "label": "100 Go par notre lien",
+              "lines": [
+                {
+                  "label": "Kit Mini X + livraison",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                  "value": "45 €/mois"
+                },
+                {
+                  "label": "Crédit sur facture après 2 mois sans pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "186,30 €",
+              "note": "Le jour de la commande, vous ne payez que le kit et la livraison. Les 45 € arrivent ensuite, sur la facture."
+            },
+            {
+              "label": "Illimité par notre lien",
+              "lines": [
+                {
+                  "label": "Kit Mini X + livraison",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                  "value": "95 €/mois"
+                },
+                {
+                  "label": "Crédit sur facture après 2 mois sans pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "186,30 €",
+              "note": "Le kit est le même qu’avec le 100 Go ; seule la mensualité change."
+            },
+            {
+              "label": "Sans le lien",
+              "lines": [
+                {
+                  "label": "Kit et mensualité",
+                  "value": "Le même prix"
+                },
+                {
+                  "label": "Crédit sur facture",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Ce que vous ne recevez pas",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total à payer aujourd’hui",
+              "totalValue": "186,30 €",
+              "note": "Le lien doit figurer dans la commande dès le départ ; on ne peut pas l’ajouter après."
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
           "alt": "Un canoë sur une rivière à l’eau claire, sur une photo officielle de Starlink",
@@ -371917,6 +372937,74 @@ const reviewsChunk3: unknown[] = [
               "Ja, nur für Neukunden",
               "Ja, nur für Neukunden"
             ]
+          ]
+        },
+        "simulator": {
+          "title": "Simulator: Was Sie bei der Bestellung zahlen und das Guthaben auf Ihrer Rechnung (Deutschland)",
+          "scenarios": [
+            {
+              "label": "Reise 100 GB über unseren Link",
+              "lines": [
+                {
+                  "label": "Mini-X-Kit + Versand",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                  "value": "45 €/Monat"
+                },
+                {
+                  "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "186,30 €",
+              "note": "Am Bestelltag zahlen Sie nur das Kit und den Versand. Die 45 € folgen später als Guthaben auf der Rechnung."
+            },
+            {
+              "label": "Reise Unbegrenzt über unseren Link",
+              "lines": [
+                {
+                  "label": "Mini-X-Kit + Versand",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                  "value": "95 €/Monat"
+                },
+                {
+                  "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "186,30 €",
+              "note": "Das Kit ist dasselbe wie beim 100-GB-Tarif; nur die Monatsgebühr ändert sich."
+            },
+            {
+              "label": "Ohne den Link",
+              "lines": [
+                {
+                  "label": "Kit und Monatsgebühr",
+                  "value": "Gleicher Preis"
+                },
+                {
+                  "label": "Rechnungsguthaben",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Was Ihnen entgeht",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Heute fällig bei der Bestellung",
+              "totalValue": "186,30 €",
+              "note": "Der Link muss von Anfang an in der Bestellung sein; nachträglich lässt er sich nicht hinzufügen."
+            }
           ]
         },
         "image": {
@@ -372155,6 +373243,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "Simulatore: cosa paghi all'ordine e il credito in fattura (Italia)",
+          "scenarios": [
+            {
+              "label": "Roaming 100 GB dal nostro link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + spedizione",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                  "value": "45 €/mese"
+                },
+                {
+                  "label": "Credito in fattura dopo 2 mesi senza pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "186,30 €",
+              "note": "Il giorno dell'ordine paghi solo il kit e la spedizione. I 45 € arrivano dopo, in fattura."
+            },
+            {
+              "label": "Roaming Illimitato dal nostro link",
+              "lines": [
+                {
+                  "label": "Kit Mini X + spedizione",
+                  "value": "167,30 € + 19 €"
+                },
+                {
+                  "label": "Canone mensile (all'attivazione o 7 giorni dopo la consegna)",
+                  "value": "95 €/mese"
+                },
+                {
+                  "label": "Credito in fattura dopo 2 mesi senza pause",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "186,30 €",
+              "note": "Il kit è lo stesso del 100 GB; cambia solo il canone mensile."
+            },
+            {
+              "label": "Senza il link",
+              "lines": [
+                {
+                  "label": "Kit e canone mensile",
+                  "value": "Lo stesso prezzo"
+                },
+                {
+                  "label": "Credito in fattura",
+                  "value": "0 €"
+                },
+                {
+                  "label": "Quello che non ricevi",
+                  "value": "45 €",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Totale oggi all'ordine",
+              "totalValue": "186,30 €",
+              "note": "Il link deve essere nell'ordine fin dall'inizio; non si può aggiungere dopo."
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
           "alt": "Canoa su un fiume dall'acqua limpida, in una foto ufficiale Starlink",
@@ -372389,6 +373545,74 @@ const reviewsChunk3: unknown[] = [
               "신규 고객 대상",
               "신규 고객 대상"
             ]
+          ]
+        },
+        "simulator": {
+          "title": "시뮬레이터: 주문 시 결제 금액과 청구서 크레딧 (한국)",
+          "scenarios": [
+            {
+              "label": "로밍 100GB, 저희 링크",
+              "lines": [
+                {
+                  "label": "Mini 키트 + 배송·세금",
+                  "value": "₩160,000 + ₩32,000"
+                },
+                {
+                  "label": "월 요금 (개통 시 또는 배송 7일 후)",
+                  "value": "₩38,500/월"
+                },
+                {
+                  "label": "2개월간 일시정지 없이 이용 후 청구서 크레딧",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액",
+              "totalValue": "₩192,000",
+              "note": "12월 31일까지의 한국 프로모션 가격입니다. 주문일에는 키트와 배송·세금만 결제하고, ₩65,000은 나중에 청구서에 들어옵니다."
+            },
+            {
+              "label": "로밍 무제한, 저희 링크",
+              "lines": [
+                {
+                  "label": "Mini 키트 + 배송·세금",
+                  "value": "₩160,000 + ₩32,000"
+                },
+                {
+                  "label": "월 요금 (개통 시 또는 배송 7일 후)",
+                  "value": "₩76,500/월"
+                },
+                {
+                  "label": "2개월간 일시정지 없이 이용 후 청구서 크레딧",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액",
+              "totalValue": "₩192,000",
+              "note": "12월 31일까지의 한국 프로모션 가격입니다. 키트는 100GB와 같고 월 요금만 다릅니다."
+            },
+            {
+              "label": "링크 없이",
+              "lines": [
+                {
+                  "label": "키트와 월 요금",
+                  "value": "같은 가격"
+                },
+                {
+                  "label": "청구서 크레딧",
+                  "value": "₩0"
+                },
+                {
+                  "label": "받지 못하는 금액",
+                  "value": "₩65,000",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "오늘 주문 시 결제 금액",
+              "totalValue": "₩192,000",
+              "note": "링크는 처음부터 주문에 들어 있어야 하며, 나중에 추가할 수 없습니다."
+            }
           ]
         },
         "image": {
@@ -372627,6 +373851,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "シミュレーター：注文時のお支払いと請求クレジット（日本）",
+          "scenarios": [
+            {
+              "label": "Roam 100GB（私たちのリンク）",
+              "lines": [
+                {
+                  "label": "Miniキット＋送料",
+                  "value": "￥17,400 + ￥3,000"
+                },
+                {
+                  "label": "月額料金（開通時または配送7日後から）",
+                  "value": "￥3,460／月"
+                },
+                {
+                  "label": "2か月間一時停止しない場合の請求クレジット",
+                  "value": "7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "本日の注文時のお支払い",
+              "totalValue": "￥20,400",
+              "note": "12月31日までの国内キャンペーン価格。注文日に払うのはキットと送料だけで、7,000円はあとで請求に入ります。"
+            },
+            {
+              "label": "Roam 無制限（私たちのリンク）",
+              "lines": [
+                {
+                  "label": "Miniキット＋送料",
+                  "value": "￥17,400 + ￥3,000"
+                },
+                {
+                  "label": "月額料金（開通時または配送7日後から）",
+                  "value": "￥7,800／月"
+                },
+                {
+                  "label": "2か月間一時停止しない場合の請求クレジット",
+                  "value": "7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "本日の注文時のお支払い",
+              "totalValue": "￥20,400",
+              "note": "12月31日までの国内キャンペーン価格。キットは100GBと同じで、月額料金だけが変わります。"
+            },
+            {
+              "label": "リンクなし",
+              "lines": [
+                {
+                  "label": "キットと月額料金",
+                  "value": "同じ価格"
+                },
+                {
+                  "label": "請求クレジット",
+                  "value": "0円"
+                },
+                {
+                  "label": "受け取れなくなる金額",
+                  "value": "7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "本日の注文時のお支払い",
+              "totalValue": "￥20,400",
+              "note": "リンクは最初から注文に入れておく必要があり、あとから追加することはできません。"
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
           "alt": "澄んだ川を進むカヌー。Starlink公式の写真",
@@ -372861,6 +374153,74 @@ const reviewsChunk3: unknown[] = [
               "有，僅限新客戶",
               "有，僅限新客戶"
             ]
+          ]
+        },
+        "simulator": {
+          "title": "試算：下單時要付的錢和帳單抵免（馬來西亞）",
+          "scenarios": [
+            {
+              "label": "Roam 100 GB，用我們的連結",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 運費",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月費（啟用或送達後 7 天起計）",
+                  "value": "RM 235／月"
+                },
+                {
+                  "label": "滿 2 個月未暫停後的帳單抵免",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計",
+              "totalValue": "RM 989",
+              "note": "下單當天只付套件和運費。RM 180 之後會以抵免形式出現在帳單上。"
+            },
+            {
+              "label": "Roam Unlimited，用我們的連結",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 運費",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月費（啟用或送達後 7 天起計）",
+                  "value": "RM 455／月"
+                },
+                {
+                  "label": "滿 2 個月未暫停後的帳單抵免",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計",
+              "totalValue": "RM 989",
+              "note": "套件和 100 GB 方案相同，只有月費不同。"
+            },
+            {
+              "label": "沒有連結",
+              "lines": [
+                {
+                  "label": "套件和月費",
+                  "value": "價格相同"
+                },
+                {
+                  "label": "帳單抵免",
+                  "value": "RM 0"
+                },
+                {
+                  "label": "你拿不到的金額",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下單合計",
+              "totalValue": "RM 989",
+              "note": "連結必須從一開始就在訂單裡；事後無法補加。"
+            }
           ]
         },
         "image": {
@@ -373100,6 +374460,74 @@ const reviewsChunk3: unknown[] = [
             ]
           ]
         },
+        "simulator": {
+          "title": "试算：下单时要付的钱和账单抵扣（马来西亚）",
+          "scenarios": [
+            {
+              "label": "Roam 100 GB，用我们的链接",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 运费",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月费（激活或送达后 7 天起扣）",
+                  "value": "RM 235／月"
+                },
+                {
+                  "label": "满 2 个月未暂停后的账单抵扣",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计",
+              "totalValue": "RM 989",
+              "note": "下单当天只付套件和运费。RM 180 之后会以抵扣形式出现在账单上。"
+            },
+            {
+              "label": "Roam Unlimited，用我们的链接",
+              "lines": [
+                {
+                  "label": "Mini X 套件 + 运费",
+                  "value": "RM 900 + RM 89"
+                },
+                {
+                  "label": "月费（激活或送达后 7 天起扣）",
+                  "value": "RM 455／月"
+                },
+                {
+                  "label": "满 2 个月未暂停后的账单抵扣",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计",
+              "totalValue": "RM 989",
+              "note": "套件和 100 GB 方案相同，只有月费不同。"
+            },
+            {
+              "label": "没有链接",
+              "lines": [
+                {
+                  "label": "套件和月费",
+                  "value": "价格相同"
+                },
+                {
+                  "label": "账单抵扣",
+                  "value": "RM 0"
+                },
+                {
+                  "label": "你拿不到的金额",
+                  "value": "RM 180",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "今天下单合计",
+              "totalValue": "RM 989",
+              "note": "链接必须从一开始就在订单里；事后无法补加。"
+            }
+          ]
+        },
         "image": {
           "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
           "alt": "航拍画面：一个人坐在木制独木舟上，漂在清澈的青绿色河水中，岸边有棕榈树",
@@ -373335,6 +374763,74 @@ const reviewsChunk3: unknown[] = [
               "نعم، للعميل الجديد",
               "نعم، للعميل الجديد"
             ]
+          ]
+        },
+        "simulator": {
+          "title": "المحاكي: ما تدفعه عند الطلب ورصيد الفاتورة (قطر)",
+          "scenarios": [
+            {
+              "label": "100 غيغابايت عبر رابطنا",
+              "lines": [
+                {
+                  "label": "طقم Mini + الشحن",
+                  "value": "730 QAR + 80 QAR"
+                },
+                {
+                  "label": "الاشتراك الشهري (عند التفعيل أو بعد 7 أيام من التسليم)",
+                  "value": "190 QAR/شهر"
+                },
+                {
+                  "label": "رصيد الفاتورة بعد شهرين دون إيقاف مؤقت",
+                  "value": "160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي اليوم عند الطلب",
+              "totalValue": "810 QAR",
+              "note": "يوم الطلب تدفع الطقم والشحن فقط. أما 160 QAR فتأتي لاحقًا كرصيد في الفاتورة."
+            },
+            {
+              "label": "غير محدود عبر رابطنا",
+              "lines": [
+                {
+                  "label": "طقم Mini + الشحن",
+                  "value": "730 QAR + 80 QAR"
+                },
+                {
+                  "label": "الاشتراك الشهري (عند التفعيل أو بعد 7 أيام من التسليم)",
+                  "value": "370 QAR/شهر"
+                },
+                {
+                  "label": "رصيد الفاتورة بعد شهرين دون إيقاف مؤقت",
+                  "value": "160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي اليوم عند الطلب",
+              "totalValue": "810 QAR",
+              "note": "الطقم نفسه في باقة 100 غيغابايت؛ يتغير الاشتراك الشهري فقط."
+            },
+            {
+              "label": "بدون الرابط",
+              "lines": [
+                {
+                  "label": "الطقم والاشتراك الشهري",
+                  "value": "السعر نفسه"
+                },
+                {
+                  "label": "رصيد الفاتورة",
+                  "value": "0 QAR"
+                },
+                {
+                  "label": "ما تخسره",
+                  "value": "160 QAR",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "الإجمالي اليوم عند الطلب",
+              "totalValue": "810 QAR",
+              "note": "لا يمكن إضافة الرابط بعد الطلب؛ يجب أن يكون في الطلب منذ البداية."
+            }
           ]
         },
         "image": {

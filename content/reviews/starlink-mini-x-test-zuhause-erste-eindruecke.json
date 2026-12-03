@@ -257,7 +257,75 @@
           "label": "Starlink Mini und Standard im Praxisvergleich",
           "href": "/de/reviews/starlink-mini-oder-standard-vergleich"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulator: Was Sie bei der Bestellung zahlen und das Guthaben auf Ihrer Rechnung (Deutschland)",
+        "scenarios": [
+          {
+            "label": "100 Mbit/s über unseren Link",
+            "lines": [
+              {
+                "label": "Miete Mini X + Versand",
+                "value": "0 € + 19 €"
+              },
+              {
+                "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                "value": "35 €/Monat"
+              },
+              {
+                "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "19 €",
+            "note": "Am Bestelltag zahlen Sie nur den Versand. Die 45 € folgen später als Guthaben auf der Rechnung."
+          },
+          {
+            "label": "Max über unseren Link",
+            "lines": [
+              {
+                "label": "Miete Standard 4 + Installation + Versand",
+                "value": "0 € + 0 € + 19 €"
+              },
+              {
+                "label": "Monatsgebühr (ab Aktivierung oder 7 Tage nach Lieferung)",
+                "value": "75 €/Monat"
+              },
+              {
+                "label": "Rechnungsguthaben nach 2 Monaten ohne Pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "19 €",
+            "note": "Das ist der Tarif, den wir zu Hause nutzen."
+          },
+          {
+            "label": "Ohne den Link",
+            "lines": [
+              {
+                "label": "Kit und Monatsgebühr",
+                "value": "Gleicher Preis"
+              },
+              {
+                "label": "Rechnungsguthaben",
+                "value": "0 €"
+              },
+              {
+                "label": "Was Ihnen entgeht",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Heute fällig bei der Bestellung",
+            "totalValue": "19 €",
+            "note": "Der Link muss von Anfang an in der Bestellung sein; nachträglich lässt er sich nicht hinzufügen."
+          }
+        ]
+      }
     },
     {
       "heading": "Häufige Fragen",
