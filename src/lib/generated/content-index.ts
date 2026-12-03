@@ -284945,8 +284945,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Como usar o cupom PNK-EMCASACOMCECILIA na Pink Cheeks",
     "seoTitle": "Como usar PNK-EMCASACOMCECILIA na Pink Cheeks",
     "type": "Guia & Cupons",
-    "description": "Veja onde digitar o cupom PNK-EMCASACOMCECILIA na Pink Cheeks, quanto ele descontou nos carrinhos com bastão, antiatrito e kit para presente e como fica o frete grátis de R$ 199.",
-    "metaDescription": "O cupom PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks, para cliente novo e antigo. Veja onde colar no checkout, a conta testada e a regra do frete.",
+    "description": "Veja onde colar o cupom PNK-EMCASACOMCECILIA na Pink Cheeks, quanto ele desconta e como fica o frete grátis de R$ 199.",
+    "metaDescription": "O cupom PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks, para cliente novo e antigo. Veja onde colar no checkout e como fica o frete.",
     "image": "/images/reviews/pinkcheeks/cupom-pinkcheeks-como-usar-capa-v2.webp",
     "imageAlt": "Cera azul Pink Cheeks para cabelo ao lado de um halter rosa, em foto oficial sobre fundo alaranjado. A capa traz o logo Pink Cheeks e a chamada “Como aplicar o cupom”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -284971,13 +284971,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Use o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA para ter 10% OFF no site oficial, tanto na primeira compra quanto se você já for cliente. No carrinho, clique em “Finalizar pedido” e cole o código, com o hífen, em “Código de desconto ou cartão-presente”. Ele vale em itens avulsos, kits para presente e promoções; o piso de R$ 199 para frete grátis conta depois do desconto."
+          "Monte o carrinho na Pink Cheeks, clique em “Finalizar pedido” e cole o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA, com o hífen, em “Código de desconto ou cartão-presente”. São 10% OFF no site oficial, na primeira compra ou nas próximas, e o desconto soma com promoções e kits para presente."
         ]
       },
       {
         "heading": "Onde digitar o cupom na Pink Cheeks",
         "paragraphs": [
-          "No nosso teste no site oficial, o resumo do checkout mostrou o desconto antes de pedir identificação."
+          "O desconto aparece no resumo do pedido, antes de a loja pedir os seus dados."
         ],
         "bullets": [
           "Na página do produto, clique em “Adicionar ao carrinho”.",
@@ -284986,7 +284986,7 @@ const reviewsChunk2: unknown[] = [
           "Confira a linha “Desconto no pedido”, com o valor abatido, antes de pagar."
         ],
         "postParagraphs": [
-          "O carrinho lateral também mostra um campo “Cupom”. O passo a passo acima segue a tela do resumo do checkout."
+          "O carrinho lateral também tem um campo “Cupom”. O passo a passo acima usa o do resumo do pedido."
         ],
         "images": [
           {
@@ -284998,12 +284998,12 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Quanto o cupom descontou no nosso teste",
+        "heading": "Quanto o cupom desconta",
         "paragraphs": [
-          "Em 03/12, testamos no carrinho um [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) e um [Antiatrito em Bastão Redless de 18 g](https://pinkcheeks.com.br/products/antiatrito-em-bastao-redless-18g) a preço de tabela. O código abateu exatos 10% sobre o subtotal, e também tirou 10% no [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) (de R$ 119,90 por R$ 107,91)."
+          "Um [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) e um [Antiatrito em Bastão Redless de 18 g](https://pinkcheeks.com.br/products/antiatrito-em-bastao-redless-18g), a preço normal, saem por R$ 188,82 com o código. O [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) cai de R$ 119,90 para R$ 107,91."
         ],
         "comparisonTable": {
-          "caption": "Carrinho testado no site oficial, com CEP de São Paulo.",
+          "caption": "Carrinho no site oficial, antes do frete.",
           "headers": [
             "Linha do carrinho",
             "Valor"
@@ -285042,25 +285042,25 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Promoção, kits de presente e Pix: o que somou no teste",
+        "heading": "Promoção, kit para presente e Pix: o que soma",
         "paragraphs": [
-          "Quando selecionamos Pix no checkout, o PNK-EMCASACOMCECILIA continuou aplicado e o valor permaneceu igual. A loja não dá desconto extra no Pix, então o abatimento de 10% é o mesmo no cartão (em até 5x sem juros) e no Pix.",
-          "Nos kits de presente, o código entrou por cima da economia já embutida no pacote: o Pink Stick Para Presente (que junta o bastão de R$ 129,90 com cartucho e sacola por R$ 119,90) caiu para R$ 107,91 (− R$ 11,99). Em 22/11, durante a Black Friday, o cupom também somou sobre preços remarcados num carrinho com o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) (R$ 134,85) e o Pink Stick 21 KM (R$ 99,90), baixando de R$ 234,75 para R$ 211,28.",
-          "Para ver o histórico da campanha e os kits atuais, leia o [balanço da Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks). Para escolher a cor do bastão, veja o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher)."
+          "O código vale em todas as formas de pagamento. A loja não dá desconto extra no Pix, então os 10% são os mesmos no Pix e no cartão, que parcela em até 5x sem juros.",
+          "Ele também entra em cima de promoção: na Black Friday, um carrinho com o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) pela metade do preço e um Pink Stick em oferta caiu de R$ 234,75 para R$ 211,28. Com o Pink Stick Para Presente é igual: ele já custa menos que o bastão avulso e ganha os 10% por cima.",
+          "Os preços da campanha e os de agora estão no guia da [Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks). Para escolher a cor do bastão, veja o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher)."
         ]
       },
       {
-        "heading": "Como conferir o frete antes de pagar",
+        "heading": "Como fica o frete com o cupom",
         "paragraphs": [
-          "A [regra de frete da Pink Cheeks](https://pinkcheeks.com.br/pages/regras-de-frete) e o topo do site informam entrega Normal grátis em compras a partir de R$ 199, contados depois do desconto do cupom. No teste da tabela acima, o carrinho de R$ 209,80 tinha frete grátis antes do código; ao cair para R$ 188,82 com os 10%, o checkout passou a cobrar R$ 9,77 no Expresso (total de R$ 198,59, ainda menor que os R$ 209,80 sem cupom). Para manter os 10% e o frete grátis pela faixa de valor, some ao menos R$ 221,12 em produtos.",
-          "A Entrega Expressa e o prazo estimado aparecem no checkout após digitar o CEP. Na [página de pagamentos](https://pinkcheeks.com.br/pages/formas-de-pagamento), a loja aceita cartão de crédito em até 5 vezes sem juros, débito e Pix."
+          "O frete grátis da Entrega Normal começa em R$ 199 ([regra da loja](https://pinkcheeks.com.br/pages/regras-de-frete)), contados depois do cupom. Aquele carrinho de R$ 209,80 tinha frete grátis; com o código, foi a R$ 188,82 e passou a pagar R$ 9,77 em São Paulo. Mesmo assim saiu por R$ 198,59, menos do que sem o cupom. Para levar os 10% e o frete grátis, monte um carrinho de R$ 221,12 ou mais.",
+          "O valor e o prazo da entrega aparecem no checkout, depois do CEP. Pela [página de pagamentos](https://pinkcheeks.com.br/pages/formas-de-pagamento), a loja aceita cartão em até 5x sem juros, débito e Pix."
         ]
       },
       {
         "heading": "O código não entrou: o que conferir",
         "bullets": [
           "**O hífen.** O código é PNK-EMCASACOMCECILIA, com hífen depois de PNK, tudo junto e sem espaço antes ou depois.",
-          "**O lugar.** O campo do teste é o “Código de desconto ou cartão-presente”, no resumo do checkout, depois do “Finalizar pedido”.",
+          "**O lugar.** O campo certo é o “Código de desconto ou cartão-presente”, no resumo do checkout, depois do “Finalizar pedido”.",
           "**A loja.** O código é do site oficial, pinkcheeks.com.br. Se a busca for por Mercado Livre ou Shopee, o código continua sendo do site da marca."
         ],
         "postParagraphs": [
@@ -285072,10 +285072,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Onde coloco o cupom na Pink Cheeks? Clique em “Finalizar pedido”, cole PNK-EMCASACOMCECILIA em “Código de desconto ou cartão-presente” e confira a linha “Desconto no pedido”.",
-          "O cupom soma com kits para presente e promoções? Sim, nos nossos testes: abateu 10% no Pink Stick Para Presente (de R$ 119,90 por R$ 107,91) e também somou sobre um Kit Natação e um Pink Stick remarcados na Black Friday. Confira a linha Desconto no pedido no seu carrinho.",
+          "O cupom soma com promoção e kit para presente? Soma. Os 10% entram sobre o preço promocional e também nos kits para presente.",
           "O cupom vale para quem já é cliente? Vale. O código serve para cliente novo e antigo.",
           "O cupom vale no Mercado Livre ou na Shopee? O código é exclusivo do site oficial da Pink Cheeks, pinkcheeks.com.br.",
-          "O cupom afeta o frete grátis da Pink Cheeks? Pode afetar se o subtotal cair abaixo de R$ 199 após o desconto: para manter o frete grátis da Entrega Normal junto com os 10% OFF, monte um carrinho a partir de R$ 221,12 em produtos e confirme pelo seu CEP."
+          "O cupom tira o frete grátis da Pink Cheeks? Pode tirar, se o total cair abaixo de R$ 199 depois do desconto. Com R$ 221,12 ou mais em produtos, você fica com os 10% e com a Entrega Normal grátis."
         ]
       }
     ],
@@ -285104,11 +285104,11 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
-    "title": "Black Friday Pink Cheeks 2026: o que entrou nos kits e onde o cupom deu 10%",
+    "title": "Black Friday Pink Cheeks 2026 acabou: quais kits ainda custam menos?",
     "seoTitle": "Black Friday Pink Cheeks 2026: PNK-EMCASACOMCECILIA",
     "type": "Guia de Black Friday",
-    "description": "Veja como foram os descontos dos kits e avulsos na Black Friday da Pink Cheeks, onde o PNK-EMCASACOMCECILIA somou 10% OFF e o que vale hoje nos presentes.",
-    "metaDescription": "A Black Friday da Pink Cheeks terminou, mas PNK-EMCASACOMCECILIA segue dando 10% OFF no site oficial, inclusive nos kits para presente. Veja o balanço.",
+    "description": "A Black Friday da Pink Cheeks acabou. Veja quanto custavam os kits e os protetores, quanto custam agora e quais kits para presente saem mais baratos com o cupom de 10%.",
+    "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks, também nos kits para presente. Veja os preços da Black Friday e os de agora.",
     "image": "/images/reviews/pinkcheeks/black-friday-pinkcheeks-capa-v2.webp",
     "imageAlt": "Protetor Bifásico, bastão Redless e Pink Stick do Kit Performance II, em foto oficial montada sobre cenário ilustrativo de pista de corrida. A capa traz o logo Pink Cheeks e a chamada “Black Friday — Kit ou avulsos?”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -285133,22 +285133,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Pink Cheeks já terminou, com todos os itens de volta à tabela, mas o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA continua dando 10% OFF — inclusive nos kits para presente, como o Pink Stick Para Presente (de R$ 119,90 por R$ 107,91 no teste). Durante a campanha, os kits Natação, Speedo e Performance II saíram pela metade do preço e receberam mais 10% com o código."
+          "A Black Friday da Pink Cheeks acabou e os preços voltaram ao normal, mas ainda dá para economizar: quase todos os kits para presente custam menos que os itens separados, e o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA tira mais 10%. O Pink Stick Para Presente, por exemplo, sai por R$ 107,91 com o código; o bastão avulso, por R$ 116,91."
         ]
       },
       {
-        "heading": "Kits Natação, Speedo e Performance II: como ficaram na campanha e hoje",
+        "heading": "Kits Natação, Speedo e Performance II: na Black Friday e agora",
         "paragraphs": [
-          "Natação e Speedo reúnem o mesmo protetor facial e o leave-in Speedo. O terceiro item muda: shampoo em pó no Natação e bastão antiatrito no Speedo. Quem queria protetor facial e corporal no mesmo pacote encontrava os dois no Performance II.",
-          "Durante a ação promocional, os três kits saíram por metade do preço de tabela; encerrada a campanha, voltaram aos valores cheios (R$ 269,70, R$ 274,70 e R$ 349,70). Para escolher a cor do Pink Stick que compõe o Performance II, o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher) compara os tons."
+          "Natação e Speedo reúnem o mesmo protetor facial e o leave-in Speedo. O terceiro item muda: shampoo em pó no Natação e bastão antiatrito no Speedo. Quem quer protetor facial e corporal no mesmo kit encontra os dois no Performance II.",
+          "Os três saíram pela metade do preço na Black Friday e agora custam o mesmo que os itens separados. Para escolher a cor do Pink Stick que vem no Performance II, veja o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher)."
         ],
         "comparisonTable": {
-          "caption": "Preços praticados pela Pink Cheeks na Black Friday (22/11) e tabela vigente em 03/12, antes do frete.",
+          "caption": "Preços no site, antes do frete: na Black Friday, em 22/11, e agora, em 03/12.",
           "headers": [
             "Kit",
             "O que vem",
             "Na Black Friday",
-            "Tabela atual"
+            "Agora"
           ],
           "rows": [
             [
@@ -285172,8 +285172,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o fim da campanha, os três kits acima custam a soma exata dos avulsos. Agora, a economia da vitrine migrou para a linha de kits para presente: o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) sai a R$ 119,90 (contra R$ 129,90 do bastão avulso) e a [Dupla Blush + Pink Stick Para Presente](https://pinkcheeks.com.br/products/dupla-blush-pink-stick-para-presente) custa R$ 179,90 (contra R$ 219,80 separados).",
-          "Nos nossos testes, o cupom entrou num carrinho com o Kit Natação em oferta durante a campanha e voltou a abater 10% tanto no Kit Natação a preço cheio quanto no Pink Stick Para Presente."
+          "Hoje, quem quer economizar leva os kits para presente: o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) custa R$ 119,90, contra R$ 129,90 do bastão avulso, e a [Dupla Blush + Pink Stick Para Presente](https://pinkcheeks.com.br/products/dupla-blush-pink-stick-para-presente) sai por R$ 179,90, contra R$ 219,80 dos dois separados."
         ],
         "links": [
           {
@@ -285194,17 +285193,17 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Protetores e blush avulsos: da campanha para a tabela",
+        "heading": "Protetores e blush avulsos: na Black Friday e agora",
         "paragraphs": [
-          "Na Black Friday, Pink Stick (15,5 g), Pro Stick (16 g) e Shield (45 g) ficaram todos em R$ 99,90 na vitrine; após o encerramento, retornaram aos preços regulares. Se quer só um protetor facial, compare a cobertura do [Pink Stick e do Pro Stick](/reviews/pinkcheeks-e-boa). O Shield da tabela é corporal."
+          "Na Black Friday, o Pink Stick, o Pro Stick e o Shield custavam R$ 99,90 cada. Agora voltaram ao preço normal, e o código tira 10%. Se quer só um protetor facial, compare a cobertura do [Pink Stick e do Pro Stick](/reviews/pinkcheeks-e-boa). O Shield da tabela é corporal."
         ],
         "comparisonTable": {
-          "caption": "Comparação entre os preços da campanha e os valores de tabela atuais, com estimativa de 10% do código.",
+          "caption": "Preços no site, antes do frete. A última coluna já tem os 10% do código.",
           "headers": [
             "Produto",
             "Na Black Friday",
-            "Tabela atual",
-            "Atual com o código"
+            "Agora",
+            "Agora, com o código"
           ],
           "rows": [
             [
@@ -285249,35 +285248,27 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "Para quem vai comprar o Pink Stick agora, vale olhar o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): ele traz o mesmo bastão de 15,5 g com escolha de tom, cartucho e sacola por R$ 119,90, caindo para R$ 107,91 com o código no nosso teste de checkout."
+          "Vai levar o Pink Stick? Olhe antes o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão de 15,5 g, no tom que você escolher, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código."
         ]
       },
       {
-        "heading": "Como funcionaram os banners da campanha",
+        "heading": "O cupom soma com promoção?",
         "paragraphs": [
-          "Na abertura da ação, a vitrine destacou um contador no [Protetor Corporal Shield](https://pinkcheeks.com.br/products/shield-protetor-corporal-fps60-fpuva50-45g) e depois virou para o banner “Black Friday — até 50% OFF em todo o site”, com kits remarcados e aviso temporário de frete grátis acima de três itens.",
-          "Com o fim da campanha, esses avisos saíram do ar e deram lugar à vitrine de presentes de fim de ano, sem desconto percentual fixo no banner."
+          "Soma. Na Black Friday, um carrinho com o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) a R$ 134,85 e um [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) a R$ 99,90 caiu de R$ 234,75 para R$ 211,28 com o código.",
+          "Fora da campanha, ele continua tirando 10%: um Pink Stick e um antiatrito em bastão caem de R$ 209,80 para R$ 188,82."
         ]
       },
       {
-        "heading": "Onde o cupom deu 10% sobre promoção e presenteáveis",
+        "heading": "Frete e pagamento",
         "paragraphs": [
-          "No primeiro carrinho testado na campanha, um pó translúcido Sport Powder a preço cheio (cuja versão avulsa hoje mantém no catálogo o [refil do Sport Powder FPS30](https://pinkcheeks.com.br/products/protetor-solar-po-translucido-sport-powder-fps30-fpuva13-5g-refil)) e um [blush Terracota](https://pinkcheeks.com.br/products/blush-all-in-one-fps30-fpuva10-4-5g-terracota) em promoção somavam R$ 169,80. O PNK-EMCASACOMCECILIA tirou R$ 16,98 sobre os dois itens, deixando os produtos em R$ 152,82 antes do frete.",
-          "Em 22/11, o carrinho com o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) a R$ 134,85 e o [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) a R$ 99,90 somou R$ 234,75 e caiu para R$ 211,28 (− R$ 23,47) com o código. Já em 03/12, com a campanha encerrada, o mesmo código tirou 10% tanto nos itens de tabela (R$ 209,80 para R$ 188,82) quanto no Pink Stick Para Presente (R$ 119,90 para R$ 107,91)."
+          "O frete grátis da Entrega Normal começa em R$ 199 ([regra da loja](https://pinkcheeks.com.br/pages/regras-de-frete)), contados depois do cupom. Com R$ 221,12 ou mais em produtos, você leva os 10% e o frete grátis.",
+          "Pela [página de pagamentos](https://pinkcheeks.com.br/pages/formas-de-pagamento), a loja aceita cartão em até 5x sem juros, débito e Pix. O Pix não tem desconto extra, e o código vale nas três formas."
         ]
       },
       {
-        "heading": "Frete e pagamento após a campanha",
+        "heading": "Quando terminou a Black Friday da Pink Cheeks?",
         "paragraphs": [
-          "A [regra de frete da Pink Cheeks](https://pinkcheeks.com.br/pages/regras-de-frete) e a faixa do topo informam entrega Normal grátis em compras a partir de R$ 199 — e a condição temporária acima de três itens deixou de ser anunciada. Atenção à conta: no nosso teste pós-campanha, o piso de R$ 199 valeu depois do cupom (um pedido de R$ 209,80 caiu para R$ 188,82 com o código e passou a cobrar R$ 9,77 no frete Expresso em São Paulo, fechando ainda menor em R$ 198,59).",
-          "A [página de pagamentos](https://pinkcheeks.com.br/pages/formas-de-pagamento) lista cartão de crédito em até 5 vezes sem juros, débito e Pix, e no nosso teste selecionar Pix manteve o cupom sem acrescentar desconto extra."
-        ]
-      },
-      {
-        "heading": "Quando terminou a Black Friday da Pink Cheeks",
-        "paragraphs": [
-          "A loja não divulgava uma data de encerramento nos banners promocionais; na checagem de 03/12, todos os produtos já tinham retornado aos valores de tabela na [página inicial da Pink Cheeks](https://pinkcheeks.com.br/), que passou a destacar os presentes de Natal.",
-          "Mesmo fora da temporada promocional, confira sempre a linha Desconto no pedido depois de aplicar o código no resumo do checkout."
+          "A loja não anunciou a data do fim. Em 03/12, os produtos já estavam no preço normal, e a [página inicial](https://pinkcheeks.com.br/) destacava os presentes de Natal."
         ]
       },
       {
@@ -285294,10 +285285,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Black Friday da Pink Cheeks já acabou? Sim. Os descontos da campanha saíram do ar e o catálogo voltou aos preços de tabela, com destaque para os kits de presente.",
-          "O cupom Pink Cheeks continua funcionando depois da Black Friday? Sim. O PNK-EMCASACOMCECILIA segue dando 10% OFF no site oficial, inclusive em kits regulares e nos kits para presente testados no checkout.",
-          "Qual é o frete grátis da Pink Cheeks hoje? A página de regras e o topo do site informam entrega Normal grátis a partir de R$ 199 contados após o desconto do cupom (o que pede pelo menos R$ 221,12 em produtos antes dos 10%). Confira com seu CEP no checkout.",
-          "Qual kit compensa mais fora da Black Friday? Os kits para presente saem abaixo da soma dos itens avulsos — por exemplo, o Pink Stick Para Presente custa R$ 119,90 na vitrine (R$ 107,91 com o código), contra R$ 129,90 do bastão avulso."
+          "A Black Friday da Pink Cheeks já acabou? Sim. Os preços voltaram ao normal, e a loja agora destaca os kits para presente.",
+          "O cupom da Pink Cheeks continua valendo depois da Black Friday? Sim. O PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, também nos kits para presente.",
+          "Qual é o frete grátis da Pink Cheeks? A Entrega Normal é grátis a partir de R$ 199, contados depois do cupom. Com R$ 221,12 ou mais em produtos, você leva os 10% e o frete grátis.",
+          "Qual kit da Pink Cheeks compensa agora? Os kits para presente: quase todos custam menos que os itens separados. Com o código, o Pink Stick Para Presente sai por R$ 107,91, e o bastão avulso, por R$ 116,91."
         ]
       }
     ],
@@ -285391,7 +285382,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pink Stick: o que o rótulo informa",
         "paragraphs": [
-          "O [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) é um protetor facial em bastão com cor, com 15,5 g impressos na embalagem. A página do produto informa FPS 90, FPUVA 70 e filtros orgânicos e inorgânicos."
+          "O [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) é um protetor facial em bastão com cor, de 15,5 g. A página do produto informa FPS 90, FPUVA 70 e filtros orgânicos e inorgânicos."
         ],
         "bullets": [
           "A loja informa: a resistência à água e ao suor é de até duas horas. Siga a orientação de reaplicação da embalagem, inclusive após nadar, suar muito ou secar o rosto com toalha.",
@@ -285412,10 +285403,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pink Stick, Pro Stick ou Clear Stick",
         "paragraphs": [
-          "A escolha entre os três bastões sai pelo acabamento que a loja declara para cada modelo e pela relação entre peso no tubo e proteção solar."
+          "Escolha pelo acabamento: é o que mais muda entre os três."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela no site em 03/12, por bastão antes do frete.",
+          "caption": "Preços no site em 03/12, antes do frete.",
           "headers": [
             "Bastão",
             "Acabamento",
@@ -285444,9 +285435,9 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pink Stick e Pro Stick custam o mesmo na tabela, então a decisão entre os dois fica entre cobertura leve a média (ou a versão sem cor 5 KM) e alta cobertura mate. Se escolher o Pink Stick, confira também o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente), que traz o bastão com escolha de tom e embalagem de presente por R$ 119,90 — e saiu por R$ 107,91 com o nosso código no teste de checkout.",
-          "A coluna da direita aplica os 10% do [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA sobre o preço de tabela, mesma regra confirmada nos nossos carrinhos (inclusive sobre kit e bastão em promoção em 22/11). Digite o código no campo “Código de desconto ou cartão-presente” do checkout, válido em cartão em até 5x sem juros e no Pix.",
-          "Observe também o frete e a devolução: a Entrega Normal tem frete grátis a partir de R$ 199 contados após o cupom, e a desistência em até 7 dias corridos exige o produto lacrado."
+          "O Pink Stick e o Pro Stick custam o mesmo, então a decisão é entre cobertura leve a média e alta cobertura mate. Se for o Pink Stick, olhe também o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código.",
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA soma com promoções e vale no Pix e no cartão, em até 5x sem juros. Cole o código no campo “Código de desconto ou cartão-presente” do checkout.",
+          "O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom, e a desistência em até 7 dias pede o produto lacrado."
         ]
       },
       {
@@ -285484,7 +285475,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Pink Cheeks é boa? Claro que vale para quem procura protetor solar em bastão com escolha objetiva de acabamento (cobertura leve a média no Pink Stick, incolor no 5 KM, alta cobertura mate no Pro Stick ou transparente no Clear Stick) e resistência declarada de até duas horas à água e ao suor. No site oficial, o código PNK-EMCASACOMCECILIA ainda dá 10% OFF, inclusive em kits e promoções.",
+          "A Pink Cheeks é boa? Claro que vale: tem protetor em bastão do incolor à alta cobertura, com resistência de até duas horas à água e ao suor, segundo a marca. E o código PNK-EMCASACOMCECILIA dá 10% OFF no site oficial.",
           "Qual é o cupom da Pink Cheeks? O cupom Pink Cheeks da nossa parceria é PNK-EMCASACOMCECILIA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento. Veja o passo a passo e as condições na página do [cupom Pink Cheeks](/cupons/pinkcheeks).",
           "O protetor da Pink Cheeks é físico ou químico? A página do Pink Stick informa que o filtro é de amplo espectro e une filtros orgânicos e inorgânicos, ou seja, os dois tipos.",
           "Qual é a diferença entre Pink Stick e Pro Stick? O Pink Stick (15,5 g) tem FPS 90, FPUVA 70 e cobertura leve a média, além da versão incolor 5 KM. O Pro Stick (16 g) tem FPS 96, FPUVA 43, alta cobertura e acabamento mate.",
@@ -285521,8 +285512,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Pink Cheeks é confiável? Quem vende, nota no Reclame Aqui e trocas",
     "seoTitle": "Pink Cheeks é confiável? CNPJ, Reclame Aqui e trocas",
     "type": "Editorial",
-    "description": "Confira quem vende no site da Pink Cheeks, o recorte atual do Reclame Aqui, como consultar o processo do Pink Stick na Anvisa e onde pedir devolução ou falar com o SAC.",
-    "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Veja CNPJ, reputação atual no Reclame Aqui, consulta na Anvisa e onde pedir devolução ou acionar o SAC.",
+    "description": "Confira quem vende no site da Pink Cheeks, a reputação no Reclame Aqui, como consultar o Pink Stick na Anvisa e onde pedir devolução ou falar com o SAC.",
+    "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Veja o CNPJ, a reputação no Reclame Aqui, a consulta na Anvisa e onde pedir devolução.",
     "image": "/images/reviews/pinkcheeks/pinkcheeks-e-confiavel-capa-v2.webp",
     "imageAlt": "Modelo segurando quatro tons de Ultra Balm da Pink Cheeks junto ao rosto, em foto oficial. A capa traz o logo Pink Cheeks e a chamada “É confiável?”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -285547,14 +285538,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O site da Pink Cheeks identifica a empresa responsável pela venda, com CNPJ ativo e sede em Leme (SP), hoje integrada ao grupo LIVE!. No Reclame Aqui, responde a 100% das queixas do ano e mantém reputação Boa em 12 meses (7,5), embora tenha recuado a Regular (6,9) nos últimos seis meses. No site oficial, o cupom PNK-EMCASACOMCECILIA dá 10% OFF."
+          "Sim, a Pink Cheeks é confiável: tem CNPJ ativo, sede em Leme (SP) e faz parte do grupo LIVE!. No Reclame Aqui, respondeu a todas as reclamações dos últimos 12 meses, com reputação Boa no ano e Regular nos últimos seis meses. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial."
         ]
       },
       {
         "heading": "Quem vende e de onde é",
         "paragraphs": [
           "A empresa que vende no site é a Pink Cheeks Comércio de Cosméticos Ltda. No rodapé constam o CNPJ 23.713.072/0001-81 e o endereço Rua Jambeiro Costa, 2885, Distrito Industrial, Leme (SP).",
-          "A Pink Cheeks vende proteção solar, maquiagem com FPS (blush, pó, batom, corretivo e sombra), produtos antiatrito, itens para os cabelos, kits e acessórios. A página inicial da loja diz que a marca nasceu no esporte, há mais de uma década, e foi criada por atletas. O site roda numa loja virtual com checkout padrão, e o pagamento pode ser em cartão, débito ou Pix, com parcelamento em até 5x sem juros."
+          "A Pink Cheeks vende proteção solar, maquiagem com FPS (blush, pó, batom, corretivo e sombra), produtos antiatrito, itens para os cabelos, kits e acessórios. A página inicial da loja diz que a marca nasceu no esporte, há mais de uma década, e foi criada por atletas. O pagamento pode ser em cartão, em até 5x sem juros, débito ou Pix."
         ]
       },
       {
@@ -285574,8 +285565,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A reputação em resumo",
         "paragraphs": [
-          "No [perfil da Pink Cheeks no Reclame Aqui](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/), lido em 03/12/2026, a aba de seis meses mostra reputação Regular, nota 6,9, com 95 reclamações recebidas, 100% respondidas em média em 2 dias e 2 horas e solução de 65% entre as 40 avaliadas. É uma base pequena, e as 95 queixas não viram taxa sem o total de pedidos da loja.",
-          "Em janelas mais longas, o perfil mantém reputação Boa em 12 meses (nota 7,5, 71,6% de solução) e na aba Geral (nota 7,8, 310 queixas em até três anos), com 10 anos de cadastro, sem os selos Empresa Verificada ou RA1000. Na leitura de 03/12, 4 das 5 queixas mais recentes abertas pós-Black Friday falavam de atraso na entrega ou rastreio, então vale conferir o prazo pelo CEP antes de pagar. Veja todos os indicadores no [guia da Pink Cheeks no Reclame Aqui](/reviews/pinkcheeks-reclame-aqui-nota-reputacao)."
+          "No [Reclame Aqui](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/), a nota da Pink Cheeks é 7,5 em 12 meses, reputação Boa, e 6,9 nos últimos seis, Regular. Ela respondeu a todas as reclamações do período, em cerca de dois dias, e resolveu 65% das avaliadas no semestre.",
+          "O perfil tem 10 anos, sem os selos Empresa Verificada e RA1000. Os números de cada período, lidos em 03/12/2026, e as queixas mais comuns estão em [Pink Cheeks no Reclame Aqui](/reviews/pinkcheeks-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -285595,7 +285586,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Onde comprar no site ou em pontos de venda",
         "paragraphs": [
           "O site oficial é pinkcheeks.com.br, e é nele que o cupom vale. Para comprar presencialmente, use o mapa “Onde encontrar”, no menu da loja, e confira o ponto mais próximo da sua cidade.",
-          "Quem compra no site vê o parcelamento, o frete (grátis na Entrega Normal a partir de R$ 199 contados após o cupom) e o prazo no checkout, antes de pagar. Vale conferir também o nome e o FPS na ficha de cada produto, como o [protetor facial antioleosidade e antiacne](https://pinkcheeks.com.br/products/protetor-solar-facial-antioleosidade-e-antiacne-18g) da foto abaixo, que a loja declara com FPS99."
+          "Quem compra no site vê o parcelamento, o frete, grátis na Entrega Normal a partir de R$ 199 depois do cupom, e o prazo no checkout, antes de pagar. Vale conferir também o nome e o FPS na ficha de cada produto, como o [protetor facial antioleosidade e antiacne](https://pinkcheeks.com.br/products/protetor-solar-facial-antioleosidade-e-antiacne-18g) da foto abaixo, que a loja declara com FPS99."
         ],
         "images": [
           {
@@ -285611,7 +285602,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se decidir comprar pelo site",
         "paragraphs": [
-          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, e o código vai no campo “Código de desconto ou cartão-presente” do checkout. Nos nossos testes, ele valeu tanto em itens de tabela e kits para presente quanto em produtos remarcados em campanha.",
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, e o código vai no campo “Código de desconto ou cartão-presente” do checkout. Ele soma com promoções e kits para presente.",
           "O [passo a passo com a tela do checkout](/reviews/cupom-pinkcheeks-como-usar) mostra onde aplicar."
         ]
       },
@@ -285654,8 +285645,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Pink Cheeks no Reclame Aqui: nota, queixas e como falar com a loja",
     "seoTitle": "Pink Cheeks no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
-    "description": "A nota da Pink Cheeks no Reclame Aqui nas cinco janelas do perfil, o que explica a queda semestral, as queixas de defeito e entrega e como falar com a loja.",
-    "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Veja a nota atual no Reclame Aqui por período, as reclamações mais citadas e quanto a loja resolve.",
+    "description": "A nota da Pink Cheeks no Reclame Aqui por período, por que ela caiu nos últimos seis meses, as reclamações mais comuns e como falar com a loja.",
+    "metaDescription": "PNK-EMCASACOMCECILIA dá 10% OFF na Pink Cheeks. Veja a nota no Reclame Aqui por período, as reclamações mais comuns e quanto a loja resolve.",
     "image": "/images/reviews/pinkcheeks/pinkcheeks-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Spray antiatrito Redless da Pink Cheeks junto de um capacete preto, em cena oficial de catálogo. A capa traz o logo Pink Cheeks e a chamada “Reclame Aqui — Nota e queixas”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -285680,16 +285671,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Em 03/12/2026, a Pink Cheeks aparece com reputação Regular (nota 6,9) nos últimos seis meses do Reclame Aqui, mas mantém faixa Boa em 12 meses (7,5) e no Geral (7,8), com 100% das queixas do ano respondidas. Os pontos de atenção são defeito na aba Geral e atrasos recentes de entrega. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF."
+          "A Pink Cheeks tem reputação Boa no Reclame Aqui em 12 meses, com nota 7,5, e caiu para Regular, 6,9, nos últimos seis. Ela responde a todo mundo, em cerca de dois dias, mas resolveu menos casos no semestre. Defeito no produto é a queixa mais comum. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores de cada período",
         "paragraphs": [
-          "Consultamos o [perfil da Pink Cheeks](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/) em 03/12/2026 e anotamos as cinco janelas que ele exibe: seis meses (01/06 a 30/11/2026), 12 meses (01/12/2025 a 30/11/2026), os anos fechados de 2025 e 2024 e a aba Geral, que reúne até três anos."
+          "O [perfil da Pink Cheeks](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/) mostra a nota em cinco períodos. Olhe primeiro os seis e os 12 meses, que contam como a loja atende hoje."
         ],
         "comparisonTable": {
-          "caption": "Indicadores da Pink Cheeks no Reclame Aqui por aba de período em 03/12/2026. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
+          "caption": "Reclame Aqui, lido em 03/12/2026. Seis e 12 meses vão até novembro; o Geral reúne até três anos.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -285766,42 +285757,42 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na aba Geral, 4 reclamações recém-abertas aguardavam resposta, e é por isso que o índice de respondidas aparece como 98,7%. Nas janelas fechadas de seis meses, 12 meses, 2025 e 2024, todas as reclamações contabilizadas foram respondidas."
+          "Os 98,7% do Geral são por causa de 4 reclamações que tinham acabado de chegar e ainda esperavam resposta."
         ]
       },
       {
         "heading": "O que a nota mede, e o que não mede",
         "paragraphs": [
-          "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade do protetor solar, da maquiagem ou do antiatrito, e oscila conforme novas queixas entram e são avaliadas. A [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica o cálculo.",
-          "Há duas notas diferentes no perfil. Nos seis meses, 6,9 é a reputação calculada pela plataforma e 5,65 é a média dada pelos consumidores nas 40 reclamações avaliadas. A faixa muda conforme o recorte: a Pink Cheeks ficou Ótima em 2025 (8,3), permanece Boa em 12 meses (7,5), em 2024 (7,7) e na aba Geral (7,8), e recuou para Regular nos seis meses mais recentes (6,9) porque o índice de solução nas avaliadas caiu para 65%.",
-          "O perfil não tem o selo RA1000, que exige 90% ou mais de solução entre outros critérios, nem o de Empresa Verificada. Isso descreve o que a plataforma reconhece hoje, e a tabela acima resume o desempenho real do atendimento."
+          "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade do protetor solar, da maquiagem ou do antiatrito. A [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica o cálculo.",
+          "O perfil traz duas notas. A da reputação é calculada pela plataforma, e a do consumidor é a média de quem avaliou o atendimento. A reputação caiu nos últimos seis meses porque a loja resolveu 65% dos casos avaliados, contra 82,9% em 2025.",
+          "A Pink Cheeks não tem o selo RA1000, que exige 90% ou mais de solução, entre outros critérios, nem o de Empresa Verificada."
         ]
       },
       {
         "heading": "Pontos positivos",
         "paragraphs": [
-          "Estes são os sinais favoráveis que o perfil mostrava na consulta:"
+          "O que conta a favor da loja:"
         ],
         "bullets": [
-          "**Respostas.** Nos seis meses (95 reclamações) e nos 12 meses (136 reclamações), 100% dos relatos fechados na janela tiveram resposta.",
-          "**Tempo de resposta.** A loja respondeu, em média, em 2 dias e 2 horas nos seis meses e em 1 dia e 23 horas nos 12 meses.",
-          "**Histórico anual.** Fora da oscilação semestral recente, a reputação é Boa em 12 meses (7,5) e na aba Geral (7,8), e fechou 2025 como Ótima (8,3, com 82,9% de solução).",
+          "**Respostas.** Todas as reclamações dos últimos 12 meses tiveram resposta.",
+          "**Tempo de resposta.** A loja responde em cerca de dois dias.",
+          "**Histórico.** A reputação foi Ótima em 2025 e segue Boa em 12 meses.",
           "**Tempo de casa.** O perfil está no Reclame Aqui há 10 anos."
         ]
       },
       {
-        "heading": "Pontos de atenção e o que mais gera reclamação",
+        "heading": "O que mais gera reclamação",
         "paragraphs": [
-          "Na aba Geral, que reúne até três anos e 310 reclamações, “Produto com defeito” lidera os problemas classificados (10,58%, 33 relatos), seguido de “Não encontrei meu problema” (9,29%, 29) e “Qualidade do produto” (27). Por categoria de item, Protetor solar responde por 14,42% (45 menções), refletindo o peso dos bastões nas vendas da marca.",
-          "No recorte mais recente da [lista de reclamações](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/lista-reclamacoes/), lido em 03/12/2026 logo após a Black Friday, 4 das 5 queixas abertas nas últimas 24 horas tratavam de atraso na entrega, extravio ou falta de atualização no rastreio (todas ainda dentro do prazo médio de resposta de cerca de dois dias), e 1 relatava embalagem de pó quebrada em compra via marketplace.",
-          "Sem o total de pedidos da Pink Cheeks no mesmo intervalo, as 95 queixas do semestre são um número absoluto e não viram taxa de falha. Do mesmo modo, os 65% de solução nos seis meses saem de uma base de 40 avaliações, em que poucos casos alteram a nota."
+          "Em três anos, a queixa mais comum é produto com defeito, com cerca de 1 em cada 10 reclamações, seguida da qualidade do produto. O protetor solar é o item mais citado.",
+          "Depois da Black Friday, entrega passou a aparecer mais: das cinco reclamações mais novas da [lista](https://www.reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/lista-reclamacoes/), quatro eram de atraso, extravio ou rastreio parado.",
+          "Sem saber quantos pedidos a loja entrega, não dá para dizer que fatia deles vira reclamação. E, com 40 avaliações no semestre, poucos casos já mudam a nota."
         ]
       },
       {
         "heading": "Como falar com a loja e o que guardar do pedido",
         "paragraphs": [
           "Para desistir de uma compra feita no site em até sete dias do recebimento, use o [portal de trocas e devoluções](https://pinkcheeks.troque.app.br/), com o número do pedido e o e-mail ou CPF da compra. Para defeito de fabricação, a [política da loja](https://pinkcheeks.com.br/policies/refund-policy) dá 30 dias do recebimento para falar com o SAC e preencher o Formulário de Qualidade.",
-          "O que guardar resolve a maior parte dos casos:"
+          "Guarde estas provas até ter certeza de que está tudo certo:"
         ],
         "bullets": [
           "**Pedido e rastreio.** Número do pedido, nota fiscal, prazo informado para o seu CEP no checkout e o código de rastreamento.",
@@ -285812,14 +285803,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale a pena comprar na Pink Cheeks?",
         "paragraphs": [
-          "Pelo Reclame Aqui, a empresa responde de forma consistente em cerca de dois dias e sustenta reputação Boa no acumulado de 12 meses (7,5) e de três anos (7,8), mas atravessa um semestre mais pressionado (Regular, 6,9, com 65% de solução nas 40 avaliadas) e acumula queixas recentes de entrega pós-Black Friday. Confira o prazo estimado para o seu CEP antes de fechar presentes com data marcada e guarde fotos do item ao receber.",
+          "Vale. A loja responde a todas as reclamações e tem reputação Boa no ano. O cuidado é com o prazo: se for presente com data marcada, confira a entrega para o seu CEP antes de pagar e fotografe o produto ao receber.",
           "Se decidir comprar, o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial. Para saber quem vende e como funcionam as trocas, veja [se a Pink Cheeks é confiável](/reviews/pinkcheeks-e-confiavel), e o passo a passo do checkout está em [como usar o cupom](/reviews/cupom-pinkcheeks-como-usar)."
         ],
         "images": [
           {
             "src": "/images/reviews/pinkcheeks/pinkcheeks-reclame-aqui-kit-natacao.webp",
             "alt": "Kit Natação da Pink Cheeks com shampoo em pó, leave-in Anti Shock Speedo em spray e protetor solar facial Speedo em bastão, em foto oficial",
-            "caption": "Kit Natação, um dos kits em que o cupom entrou nos nossos testes. Imagem: Pink Cheeks.",
+            "caption": "Kit Natação. Imagem: Pink Cheeks.",
             "objectFit": "contain",
             "aspectRatio": 1,
             "href": "https://pinkcheeks.com.br/products/kit-natacao"
@@ -285829,11 +285820,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Pink Cheeks no Reclame Aqui? Na aba de seis meses, a reputação está Regular, com nota 6,9 (e média de 5,65 dada pelos consumidores). Nos 12 meses é Boa, com 7,5, e na aba Geral também é Boa, com 7,8.",
-          "A Pink Cheeks tem o selo RA1000 ou Empresa Verificada? Não. O perfil não exibe nenhum dos dois selos, mas tem 10 anos de cadastro e responde às reclamações em cerca de dois dias.",
-          "A Pink Cheeks responde e resolve as reclamações? Nos seis meses e nos 12 meses, respondeu 100% das queixas consolidadas na janela. Entre as avaliadas, resolveu 65% no semestre (40 avaliações) e 71,6% no ano (67 avaliações).",
-          "Quais as reclamações mais comuns da Pink Cheeks? Na aba Geral de até três anos, produto com defeito aparece em primeiro lugar (10,58%), seguido por qualidade do produto; nas queixas abertas logo após a Black Friday, predominaram atrasos de entrega e rastreio.",
-          "Tem cupom de desconto na Pink Cheeks? Sim: o código PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, válido para clientes novos e antigos em avulsos e kits."
+          "Qual a nota da Pink Cheeks no Reclame Aqui? É 7,5 em 12 meses, reputação Boa, e 6,9 nos últimos seis, reputação Regular.",
+          "A Pink Cheeks tem o selo RA1000 ou Empresa Verificada? Não tem nenhum dos dois. O perfil dela está no Reclame Aqui há 10 anos.",
+          "A Pink Cheeks responde e resolve as reclamações? Responde a todas. Entre as avaliadas, resolveu 71,6% em 12 meses e 65% nos últimos seis.",
+          "Quais são as reclamações mais comuns da Pink Cheeks? Produto com defeito lidera em três anos, seguido da qualidade do produto. Depois da Black Friday, apareceram mais queixas de entrega.",
+          "Tem cupom de desconto na Pink Cheeks? Sim: o código PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo."
         ]
       }
     ],
@@ -285865,8 +285856,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Cupom Pink Cheeks na primeira compra: 10% OFF com PNK-EMCASACOMCECILIA",
     "seoTitle": "PNK-EMCASACOMCECILIA: 10% na 1ª compra Pink Cheeks",
     "type": "Guia & Cupons",
-    "description": "Use PNK-EMCASACOMCECILIA na primeira compra da Pink Cheeks para ter 10% OFF (inclusive em kits para presente e nas compras seguintes) e veja o que conferir no frete de R$ 199.",
-    "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na primeira compra da Pink Cheeks e nas seguintes. Veja onde aplicar no checkout, o teste em kit e a regra do frete.",
+    "description": "Use PNK-EMCASACOMCECILIA na primeira compra da Pink Cheeks e ganhe 10% OFF, também nos kits para presente. Veja onde colar o código e como fica o frete.",
+    "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na primeira compra da Pink Cheeks e nas seguintes. Veja onde colar no checkout e como fica o frete.",
     "image": "/images/reviews/pinkcheeks/cupom-pinkcheeks-primeira-compra-capa-v2.webp",
     "imageAlt": "Modelo com o Protetor Bifásico da Pink Cheeks voltado para o ombro, ao ar livre, em foto oficial. A capa traz o logo Pink Cheeks e a chamada “Cupom na primeira compra”, com o cupom PNK-EMCASACOMCECILIA.",
     "cta": {
@@ -285891,21 +285882,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na primeira compra no site da Pink Cheeks, use o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA para garantir 10% OFF — benefício que continua valendo nos pedidos seguintes, em itens avulsos e nos kits para presente. Clique em “Finalizar pedido”, cole o código com o hífen em “Código de desconto ou cartão-presente” e confira o frete após o desconto."
+          "Na primeira compra na Pink Cheeks, use o [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA e ganhe 10% OFF. Clique em “Finalizar pedido” e cole o código, com o hífen, em “Código de desconto ou cartão-presente”. E guarde o código: ele vale nas próximas compras também."
         ]
       },
       {
         "heading": "Onde encontrar o desconto na primeira compra",
         "paragraphs": [
           "A Pink Cheeks é uma marca brasileira de proteção solar, maquiagem com FPS e produtos antiatrito, feita para quem pratica esporte.",
-          "Use PNK-EMCASACOMCECILIA, com hífen depois de PNK. No nosso teste, o checkout abriu sem login e mostrou o desconto antes da identificação. O código atende quem compra pela primeira vez e quem já é cliente."
+          "Use PNK-EMCASACOMCECILIA, com hífen depois de PNK. O desconto aparece no checkout antes de a loja pedir os seus dados, e o código vale para quem compra pela primeira vez e para quem já é cliente."
         ]
       },
       {
         "heading": "O que comparar antes de escolher um produto",
         "paragraphs": [
-          "Para escolher um protetor facial em bastão, comece pelo acabamento. O [Pink Stick](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) (15,5 g) tem cobertura leve a média, o [Pro Stick](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15) (16 g) tem alta cobertura mate e o [Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g) (12 g) é transparente. Nosso [guia de produtos da Pink Cheeks](/reviews/pinkcheeks-e-boa) reúne os FPS, as cores e os preços lidos na loja.",
-          "Se a dúvida é a cor do Pink Stick, o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher) lista os oito tons e o 5 KM incolor — e vale olhar o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente), que sai a R$ 119,90 na vitrine (R$ 107,91 com o código no nosso teste, abaixo dos R$ 129,90 do avulso). Se procura maquiagem com cor, veja também o [Blush All In One](https://pinkcheeks.com.br/products/blush-all-in-one-fps30-fpuva10-4-5g-terracota)."
+          "Para escolher um protetor facial em bastão, comece pelo acabamento. O [Pink Stick](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) (15,5 g) tem cobertura leve a média, o [Pro Stick](https://pinkcheeks.com.br/products/pro-stick-protetor-solar-multifuncional-fps96-pro15) (16 g) tem alta cobertura mate e o [Clear Stick](https://pinkcheeks.com.br/products/clear-stick-protetor-transparente-fps70-fpuva50-12g) (12 g) é transparente. Nosso [guia de produtos da Pink Cheeks](/reviews/pinkcheeks-e-boa) reúne os FPS, as cores e os preços.",
+          "Se a dúvida é a cor do Pink Stick, o [guia do Pink Stick](/reviews/pink-stick-qual-cor-escolher) lista os oito tons e o 5 KM incolor. E antes de levar o bastão avulso, de R$ 129,90, olhe o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código. Se procura maquiagem com cor, veja também o [Blush All In One](https://pinkcheeks.com.br/products/blush-all-in-one-fps30-fpuva10-4-5g-terracota)."
         ],
         "images": [
           {
@@ -285925,14 +285916,14 @@ const reviewsChunk2: unknown[] = [
           "Confira a linha “Desconto no pedido” antes de pagar."
         ],
         "postParagraphs": [
-          "O [guia de como usar o cupom da Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar) mostra o resumo do pedido no nosso teste."
+          "O [guia de como usar o cupom da Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar) mostra a tela do checkout com o desconto."
         ]
       },
       {
         "heading": "O que conferir sobre Pix, promoção, frete e troca",
         "paragraphs": [
-          "Em 03/12, o código abateu 10% num carrinho de tabela (de R$ 209,80 por R$ 188,82) e no Pink Stick Para Presente (de R$ 119,90 por R$ 107,91), mantendo o desconto ao selecionar Pix (sem abatimento extra nessa forma de pagamento). Em 22/11, durante a Black Friday, também entrou sobre o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) e um [Pink Stick 21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km) remarcados, de R$ 234,75 para R$ 211,28; veja o histórico no [balanço da Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks).",
-          "A [regra de frete da Pink Cheeks](https://pinkcheeks.com.br/pages/regras-de-frete) informa entrega Normal grátis em compras a partir de R$ 199 contados após o cupom (pelo menos R$ 221,12 em produtos antes dos 10%). Confira com seu CEP o valor e o prazo da entrega depois de aplicar o código.",
+          "O código vale no Pix e no cartão, sem desconto extra no Pix, e soma com promoções e kits para presente. Os preços de agora e os da campanha estão no guia da [Black Friday da Pink Cheeks](/reviews/black-friday-pinkcheeks).",
+          "O frete grátis da Entrega Normal começa em R$ 199 ([regra da loja](https://pinkcheeks.com.br/pages/regras-de-frete)), contados depois do cupom. Com R$ 221,12 ou mais em produtos, você leva os 10% e o frete grátis.",
           "Sobre troca, a [política da loja](https://pinkcheeks.com.br/policies/refund-policy) dá sete dias do recebimento para desistir, com o produto lacrado, e 30 dias para falar de defeito, pelo [portal de trocas](https://pinkcheeks.troque.app.br/) ou pelo SAC. Se estiver em dúvida sobre a cor, veja as amostras antes de abrir o produto."
         ]
       },
@@ -285941,8 +285932,8 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o desconto na primeira compra da Pink Cheeks? O cupom PNK-EMCASACOMCECILIA dá 10% OFF no site oficial. Cole o código com o hífen no campo “Código de desconto ou cartão-presente” do checkout.",
           "O cupom Pink Cheeks vale para quem já comprou? Sim: o PNK-EMCASACOMCECILIA continua dando 10% OFF no site oficial também nas compras seguintes.",
-          "Preciso criar conta para usar o cupom? No nosso teste, o checkout mostrou o desconto antes de pedir identificação.",
-          "O cupom vale em kits para presente e promoções? Sim: no nosso teste entrou com 10% OFF tanto no Pink Stick Para Presente quanto em itens remarcados em campanha."
+          "Preciso criar conta para usar o cupom? Não. O desconto aparece no checkout antes de a loja pedir os seus dados.",
+          "O cupom vale em promoção e em kit para presente? Vale. Os 10% entram sobre o preço promocional e também nos kits para presente."
         ]
       }
     ],
@@ -331983,72 +331974,30 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela nas páginas da Pink Cheeks em 03/12, antes do frete (estimativa de 10% com o código).",
+          "caption": "Preços no site da Pink Cheeks em 03/12, antes do frete. Todos os bastões têm 15,5 g.",
           "headers": [
-            "Tom",
-            "Tipo",
+            "Versão",
+            "Tons",
             "Preço no site",
             "Com PNK-EMCASACOMCECILIA"
           ],
           "rows": [
             [
+              "Com cor",
+              "[10 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-10km), [15 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-15km), [21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km), [42 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-42km), [42 KM RIO](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-42km-rio), [60 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-60km-ultra), [80 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-80km-ultra), [100 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-100km-ultra)",
+              "R$ 129,90",
+              "R$ 116,91"
+            ],
+            [
+              "Incolor",
               "[5 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-5km)",
-              "Incolor na linha (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[10 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-10km)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[15 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-15km)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[21 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-21km)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[42 KM](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-42km)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[42 KM RIO](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-42km-rio)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[60 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-60km-ultra)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[80 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-80km-ultra)",
-              "Com cor (15,5 g)",
-              "R$ 129,90",
-              "R$ 116,91"
-            ],
-            [
-              "[100 KM ULTRA](https://pinkcheeks.com.br/products/pink-stick-fps90-fpuva70-100km-ultra)",
-              "Com cor (15,5 g)",
               "R$ 129,90",
               "R$ 116,91"
             ]
           ]
         },
         "postParagraphs": [
-          "Todos os nove tons custam o mesmo valor na loja, então o preço não muda a escolha da cor. Antes de fechar o pedido avulso, confira também o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): ele permite escolher qualquer um dos nove tons com cartucho e sacola por R$ 119,90, caindo para R$ 107,91 com o código no nosso teste de checkout."
+          "Os nove tons custam o mesmo, então o preço não muda a escolha da cor. E antes de levar o avulso, olhe o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente): é o mesmo bastão, no tom que você escolher, com cartucho e sacola, por R$ 119,90, ou R$ 107,91 com o código."
         ]
       },
       {
@@ -332105,7 +332054,7 @@ const reviewsChunk2: unknown[] = [
               "Pink Stick",
               "FPS 90 e FPUVA 70",
               "15,5 g",
-              "8 com cor + 5 KM incolor (preço na tabela inicial)"
+              "8 com cor + 5 KM incolor · R$ 129,90"
             ],
             [
               "Pro Stick",
@@ -332138,7 +332087,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Qual escolher e quanto sai com o cupom",
         "paragraphs": [
           "Fique no Pink Stick se você quer cobertura leve a média nos treinos ao ar livre (escolhendo entre 10 KM e 100 KM ULTRA) ou prefere abrir mão do pigmento no 5 KM incolor. Troque para o Pro Stick se quiser efeito mais próximo ao de base com acabamento mate, ou vá de Clear Stick se buscar um bastão totalmente transparente, de toque seco e embalagem menor.",
-          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial para clientes novos e antigos. Nos carrinhos atuais, abateu 10% tanto sobre o Pink Stick 21 KM de tabela com antiatrito (de R$ 209,80 por R$ 188,82) quanto sobre o Pink Stick Para Presente (de R$ 119,90 por R$ 107,91); em 22/11, também tirou 10% sobre o bastão e o [Kit Natação](https://pinkcheeks.com.br/products/kit-natacao) remarcados em promoção (de R$ 234,75 por R$ 211,28). Antes de pagar, confira a linha “Desconto no pedido” e o frete: a Entrega Normal é grátis a partir de R$ 199 contados após o cupom, com parcelamento em até 5x sem juros no cartão e pagamento via Pix. Veja o passo a passo em [como usar o cupom Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar)."
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo, e soma com promoções e kits para presente. O frete grátis da Entrega Normal começa em R$ 199, contados depois do desconto. O passo a passo está em [como usar o cupom da Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar)."
         ]
       },
       {
@@ -332148,7 +332097,7 @@ const reviewsChunk2: unknown[] = [
           "Qual versão do Pink Stick não tem cor? O 5 KM é a única opção sem pigmento da linha Pink Stick, marcada como incolor na loja, com o mesmo fator de proteção e tamanho (15,5 g) das versões com cor.",
           "Pink Stick derrete ou arde nos olhos durante o treino? A Pink Cheeks informa resistência comprovada à água e ao suor por duas horas, sem escorrer nem incomodar os olhos, e orienta não deixar o bastão dentro do carro.",
           "Quantas aplicações rende um Pink Stick e como tirar do rosto? O FAQ oficial estima cerca de 60 aplicações por bastão, e a marca orienta remoção em duas etapas no fim do dia, detalhada no capítulo de suor e remoção acima.",
-          "O cupom PNK-EMCASACOMCECILIA funciona no Pink Stick Para Presente e em promoções? Funcionou nos dois casos nos nossos testes: abateu 10% no Pink Stick Para Presente (de R$ 119,90 por R$ 107,91) e também sobre um carrinho em promoção. Confira a linha Desconto no pedido no checkout antes de pagar."
+          "O cupom vale no Pink Stick Para Presente e em promoção? Vale nos dois. O Pink Stick Para Presente, por exemplo, cai de R$ 119,90 para R$ 107,91."
         ]
       }
     ],
@@ -338670,8 +338619,8 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "O [cupom Pink Cheeks](/cupons/pinkcheeks) vale só no site da Pink Cheeks: cole o código em “Código de desconto ou cartão-presente”, no checkout, com o hífen depois de PNK.",
-          "Em 03/12, o Pink Stick avulso voltou aos R$ 129,90 de tabela (R$ 7,54/g com o código, ainda abaixo dos R$ 7,88/g do Bastão Com Cor da Ollie em promoção a R$ 118,15), e a loja abriu o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) — mesmo tubo de 15,5 g com escolha de tom e embalagem — por R$ 119,90, que caiu para R$ 107,91 (R$ 6,96/g) no nosso teste de checkout. Compare também o frete no seu CEP: a Ollie dava frete grátis acima de R$ 118, enquanto a Pink Cheeks pede R$ 199 após o cupom na Entrega Normal (em São Paulo, um Pink Stick Para Presente sozinho pagou R$ 9,89 de frete e fechou em R$ 117,80).",
-          "O Pink Stick 5 KM também é incolor e traz 15,5 g impressos no tubo (embora a página omita o peso em texto), seguindo o mesmo custo por grama do 21 KM."
+          "Dá para baixar mais: o [Pink Stick Para Presente](https://pinkcheeks.com.br/products/pink-stick-para-presente) é o mesmo bastão de 15,5 g, com cartucho e sacola, por R$ 119,90. Com o código, ele sai por R$ 107,91, ou R$ 6,96 por grama, menos que o Bastão Com Cor da Ollie na promoção de 03/12 (R$ 118,15, ou R$ 7,88 por grama). Compare também o frete: a Ollie dava frete grátis acima de R$ 118, e a Pink Cheeks, a partir de R$ 199, contados depois do cupom.",
+          "O Pink Stick 5 KM também é incolor, tem os mesmos 15,5 g e custa o mesmo por grama."
         ]
       },
       {
@@ -338966,12 +338915,12 @@ const reviewsChunk2: unknown[] = [
           "As duas cores custam o mesmo, então o preço não ajuda a escolher entre Pure Gold e Rose Gold. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. O código vai no campo “Código de desconto ou cartão-presente”, no resumo do checkout; o passo a passo está em [como usar o cupom Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Preço de tabela no site em 03/12, antes do frete. Com o código: conta nossa, 10% sobre o preço de tabela.",
+          "caption": "Preços no site em 03/12, antes do frete.",
           "headers": [
             "Cor",
             "Volume",
             "Com PNK-EMCASACOMCECILIA",
-            "Preço de tabela",
+            "Preço no site",
             "Por ml com o código"
           ],
           "rows": [
@@ -338992,7 +338941,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o fim da Black Friday, as duas cores voltaram ao valor de tabela de R$ 144,90. Nos nossos testes de checkout na loja, os 10% entraram tanto sobre itens de tabela quanto sobre produtos em promoção; lembre-se também de que o frete grátis na Entrega Normal pede R$ 199 contados após o cupom."
+          "O código soma com as promoções da loja. O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom."
         ],
         "checklist": {
           "title": "Antes de fechar o pedido",
@@ -339194,15 +339143,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço com o código",
         "paragraphs": [
-          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. No nosso teste com o Bastão Redless de 18 g (R$ 79,90) e um Pink Stick (R$ 129,90), o código tirou exatos 10% do subtotal (de R$ 209,80 para R$ 188,82), e também somou quando houve promoção na vitrine.",
-          "Com o fim da Black Friday, os cinco antiatritos voltaram aos preços regulares listados abaixo. Lembre-se de que o frete grátis da Entrega Normal pede pelo menos R$ 199 contados depois do cupom."
+          "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. Ele soma com as promoções da loja.",
+          "O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom."
         ],
         "comparisonTable": {
-          "caption": "Preço de tabela no site em 03/12, antes do frete.",
+          "caption": "Preços no site em 03/12, antes do frete.",
           "headers": [
             "Item",
             "Com PNK-EMCASACOMCECILIA",
-            "Preço de tabela"
+            "Preço no site"
           ],
           "rows": [
             [
@@ -392082,7 +392031,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Até R$ 150",
         "paragraphs": [
-          "Iluminador e Pink Stick entram aqui, para quem já usa maquiagem (os dois levam FPS 90 no nome). Vale priorizar os kits montados para presente: o Pink Stick Para Presente permite escolher o tom e já traz cartucho e sacola por R$ 119,90 (R$ 10 menos que o bastão avulso, caindo para R$ 107,91 com PNK-EMCASACOMCECILIA no teste), e a Dupla Blush + Máscara Para Presente sai a R$ 139,90 (contra R$ 169,80 separados)."
+          "O iluminador e o Pink Stick entram aqui, para quem já usa maquiagem. Prefira os kits para presente: o Pink Stick Para Presente vem com cartucho e sacola e custa R$ 119,90, menos que o bastão avulso. Com o PNK-EMCASACOMCECILIA, sai por R$ 107,91. A dupla de blush e máscara de cílios custa R$ 139,90, contra R$ 169,80 dos dois separados."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela da mesma leitura.",
@@ -392093,7 +392042,7 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Pink Stick para presente (escolha do tom + sacola)",
+              "Pink Stick para presente",
               "Pink Cheeks",
               "R$ 119,90"
             ],
@@ -392125,7 +392074,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Acima de R$ 150",
         "paragraphs": [
-          "Acima de R$ 150, a Gocase tem a garrafa térmica Mini, e a Pink Cheeks tem kits de presente com desconto embutido frente aos avulsos: a Dupla Blush + Pink Stick Para Presente (R$ 179,90 contra R$ 219,80), a Dupla Cera Capilar + Duo Stick Para Presente (R$ 199,90 contra R$ 239,80) e o Kit 2 Sticks + Nécessaire Para Presente (R$ 209,90 contra R$ 264,70), além do Kit Pronta em 2 Passos."
+          "Aqui entram a garrafa térmica Mini da Gocase e os kits para presente da Pink Cheeks, que custam menos que os itens separados. A dupla de blush e Pink Stick, por exemplo, sai por R$ 179,90, contra R$ 219,80."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela da mesma leitura.",
@@ -392173,7 +392122,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199 contados depois do cupom; como houve relatos recentes de atraso pós-Black Friday, confira o prazo de entrega pelo seu CEP antes de fechar o pedido. A faixa de frete grátis da Gocase muda por estado, e o valor que vale para o seu aparece no carrinho, depois do CEP. A BAW calcula frete e prazo pelo CEP, no carrinho."
+          "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199, contados depois do cupom, e a página inicial da loja tem uma calculadora que mostra, pelo CEP, se o presente chega antes do Natal. A faixa de frete grátis da Gocase muda por estado, e o valor que vale para o seu aparece no carrinho, depois do CEP. A BAW calcula frete e prazo pelo CEP, no carrinho."
         ]
       },
       {

@@ -163,12 +163,12 @@
         "As duas cores custam o mesmo, então o preço não ajuda a escolher entre Pure Gold e Rose Gold. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. O código vai no campo “Código de desconto ou cartão-presente”, no resumo do checkout; o passo a passo está em [como usar o cupom Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar)."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela no site em 03/12, antes do frete. Com o código: conta nossa, 10% sobre o preço de tabela.",
+        "caption": "Preços no site em 03/12, antes do frete.",
         "headers": [
           "Cor",
           "Volume",
           "Com PNK-EMCASACOMCECILIA",
-          "Preço de tabela",
+          "Preço no site",
           "Por ml com o código"
         ],
         "rows": [
@@ -189,7 +189,7 @@
         ]
       },
       "postParagraphs": [
-        "Com o fim da Black Friday, as duas cores voltaram ao valor de tabela de R$ 144,90. Nos nossos testes de checkout na loja, os 10% entraram tanto sobre itens de tabela quanto sobre produtos em promoção; lembre-se também de que o frete grátis na Entrega Normal pede R$ 199 contados após o cupom."
+        "O código soma com as promoções da loja. O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom."
       ],
       "checklist": {
         "title": "Antes de fechar o pedido",
