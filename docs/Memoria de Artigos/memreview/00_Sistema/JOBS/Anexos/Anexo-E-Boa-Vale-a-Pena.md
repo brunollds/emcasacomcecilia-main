@@ -75,7 +75,7 @@ Para não duplicar conteúdo nem deixar o guia de marca pesado:
 Exemplo: `oceane-e-boa`, `simple-organic-e-boa`, `probiotica-e-boa`, `baw-clothing-e-boa`, `hostinger-e-boa`, `shein-vale-a-pena`.
 
 - **Título (H1):** direto, convidativo e orientado a quem vai comprar.
-  - **H1:** a pergunta pura (`"<Marca> é boa?"`) ou a pergunta com um gancho próprio da marca, provado no artigo. `"Tudo que você precisa saber antes de comprar"` fica só onde já está (Océane e Simple Organic).
+  - **H1:** a pergunta pura (`"<Marca> é boa?"`) ou a pergunta com um gancho próprio da marca, provado no artigo.
   - **Proibido no H1 e no título de busca:** final de método ou de defesa, como *"pelo que a loja informa"*, *"o que dá para conferir antes de comprar"*, *"pelo rótulo, um a um"*, *"o que a página mostra"* (`REGRAS-GLOBAIS.md`, seção 2). O título de busca lista os produtos-chave.
 - **Esqueleto padrão (7 a 10 capítulos):**
   1. **`Resposta rápida`** (`1` parágrafo, `40` a `65` palavras, preço com `"R$"` permitido e zero datas):
@@ -122,7 +122,7 @@ Exemplo: `poltrona-damie-e-boa`, `dolce-gusto-neo-vale-a-pena`, `barra-bold-e-bo
 
 ### Parte B — Sessão de Artigos (`Job 2–5` / Regras Globais)
 2. **`00_Sistema/REGRAS-GLOBAIS.md` §2 (L17–L24):**
-   - Manter proibição de títulos genéricos vazios (*"o guia definitivo"*, *"descubra o segredo"*), mas **autorizar explicitamente `"<Marca> é boa? Tudo o que você precisa saber antes de comprar"`** nos guias panorâmicos da Trilha A que cobrem origem, linhas, produtos-chave, preços e cupom.
+   - Manter proibição de títulos genéricos vazios (*"o guia definitivo"*, *"descubra o segredo"*). O H1 do guia de marca segue a seção 3: a pergunta pura ou com um gancho próprio.
    - Proibir sufixos defensivos em H1 (*"pelo que a loja informa"*, *"o que dá para conferir"*, *"pelo rótulo, um a um"*).
 3. **`00_Sistema/REGRAS-GLOBAIS.md` §6 (L66):**
    - Acrescentar: **"em `<Marca/Produto> é boa/bom / vale a pena` de parceiro ativo, a `Resposta rápida` abre com `Sim` seguido de para quem vale e de um motivo concreto verificado (catálogo, conta/cupom, perfil ou uso real, sem `R$` no PT); perguntas de fato (`é pura?`, `tem formol?`, `funciona?`, `é saudável?`) respondem conforme a evidência verificada; comparações puras (`X, Y ou Z`) respondem qual vence por perfil."**

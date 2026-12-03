@@ -30,7 +30,7 @@
   - ❌ *"Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g"*
   - **Exceção, fórmula e composto de 1 a 3 anos:** o título fica preso ao rótulo ("o que diz o rótulo", "diferenças") e não pergunta "qual escolher?". A indicação é do pediatra.
 - **Proibido usar fórmula que serve em qualquer artigo:** "tudo o que você precisa saber", "o guia definitivo", "descubra o segredo", "para sua necessidade", "a melhor para você", "veja como ajudar".
-  - **Exceção (`Anexo-E-Boa-Vale-a-Pena.md`):** "Tudo que você precisa saber antes de comprar" fica nos H1 que já a usam (Océane e Simple Organic). Guia novo usa a pergunta pura ou um gancho próprio da marca. No título de busca a fórmula não entra: ele lista os produtos-chave.
+  - No guia "é boa" (`Anexo-E-Boa-Vale-a-Pena.md`), o H1 é a pergunta pura ou a pergunta com um gancho próprio da marca. O título de busca lista os produtos-chave.
 - **Forma:** a marca escrita como a marca escreve (BOLD, DAMIE, SHEIN), minúscula depois dos dois-pontos, sem maiúscula em cada palavra e sem travessão.
 - **`title` e `seoTitle`:**
   - `title`: o H1 da página. Leva a pergunta e, quando ajuda, as opções pelo nome. Não tem limite de tamanho.
@@ -45,7 +45,6 @@
   - ✅ *"Tabela de medidas Dolce Gusto: quantos ml saem em cada nível?"* (a tabela é o que a pessoa procura)
   - ✅ *"Le Creuset vale a pena?"* (a pergunta basta)
   - ✅ *"Insider vale a pena? É muito mais que uma camiseta"* (um complemento só)
-  - ✅ *"Océane é boa? Tudo que você precisa saber antes de comprar"* (exceção: fica onde já está)
 
 ---
 
