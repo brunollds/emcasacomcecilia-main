@@ -501,6 +501,11 @@ const STORE_COUPONS: Coupon[] = [
           'O código da parceria é o CECI: 10% em compras a partir de R$ 100. Os descontos maiores da Dolce Gusto vêm das promoções da própria loja, e o CECI soma com elas: os 10% entram sobre o preço promocional.',
       },
       {
+        question: 'O cupom DOLCEGUSTO15 funciona?',
+        answer:
+          'No nosso teste de 03/12/2026, não. O DOLCEGUSTO15 aparece em sites de cupom como 15% OFF em cápsulas, mas, num carrinho de R$ 242,18 com dois combos em promoção, o campo de cupom ficou vermelho e o desconto não entrou. O código da parceria é o CECI: 10% em compras a partir de R$ 100, somando com as promoções da loja. Confira a linha do desconto no resumo do carrinho antes de pagar.',
+      },
+      {
         question: 'Posso usar o cupom CECI mais de uma vez?',
         answer:
           'Pode. O CECI vale em mais de um pedido, sempre em compras a partir de R$ 100. Se o checkout recusar o código, confira o valor do carrinho e se há resgate de pontos do Club no pedido.',
