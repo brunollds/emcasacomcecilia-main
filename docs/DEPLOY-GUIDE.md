@@ -298,7 +298,9 @@ recebe:
 Com `--since <ref>` (por exemplo o commit do deploy anterior), o script monta a lista pelo `git diff`:
 artigos e receitas alterados, a página de cupom das lojas citadas e, quando o `src/lib/couponsData.ts`
 muda, o `/cupons` e o `/cupons/<slug>` de cada loja ativa cujo objeto mudou ou entrou. Mudança fora dos
-objetos (tipos, funções) leva só o `/cupons`.
+objetos (tipos, funções) leva só o `/cupons`. As páginas de loja dos outros idiomas (`/<locale>/coupons/<slug>`)
+e o hub do idioma entram quando muda o texto em `src/lib/couponTranslations.ts`, o cupom em PT da loja ou, na
+YesStyle, o `data/coupons/yesstyle.json` ou o `yesstyleCopy.ts`.
 
 ---
 

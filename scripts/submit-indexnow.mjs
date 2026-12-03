@@ -3,11 +3,13 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { LOCALE_KEYS } from '../src/lib/i18n/locale-keys.mjs';
 
 const HOST = 'emcasacomcecilia.com';
 const BASE_URL = `https://${HOST}`;
 const INDEXNOW_KEY = '126de38625a040d1a5e45c6a08aabe46';
 const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
+const TRANSLATED_LOCALES = LOCALE_KEYS.filter((locale) => locale !== 'pt');
 
 // Esquema e host valem em maiúsculas ou minúsculas. Depois do host só pode vir /, ? ou #, o que
 // barra emcasacomcecilia.com.exemplo.com e porta explícita.
@@ -182,6 +184,35 @@ export function changedActiveCouponSlugs(previousSource, currentSource) {
   return [...after].filter(([slug, text]) => active.has(slug) && before.get(slug) !== text).map(([slug]) => slug);
 }
 
+// Lojas de couponTranslations.ts: o texto da entrada no registro e o de cada idioma, por slug. Lê a formatação do
+// arquivo (chaves no recuo de dois espaços); o test:indexnow confere no arquivo real que toda loja tem os 10 idiomas.
+export function parseTranslatedStoresFromSource(source) {
+  const text = source.replace(/\r\n/g, '\n');
+  const readObject = (name) => {
+    const body = new RegExp(String.raw`^const ${name}\b[^\n]*\{\n([\s\S]*?)^\};`, 'm').exec(text)?.[1] ?? '';
+    return new Map(
+      [...body.matchAll(/^ {2}'?([a-z\d-]+)'?: (\{.*\}|\{\n[\s\S]*?\n {2}\}),$/gm)].map(([, key, value]) => [key, value])
+    );
+  };
+  return new Map(
+    [...readObject('COUPON_TRANSLATIONS')].map(([slug, entry]) => [
+      slug,
+      { entry, locales: readObject(/\blocales: (\w+)/.exec(entry)?.[1]) },
+    ])
+  );
+}
+
+// [slug, idioma] de cada página de loja traduzida cujo texto mudou; a entrada da loja no registro vale para todos os idiomas.
+export function changedTranslatedStorePages(previousSource, currentSource) {
+  const before = parseTranslatedStoresFromSource(previousSource);
+  return [...parseTranslatedStoresFromSource(currentSource)].flatMap(([slug, store]) => {
+    const previous = before.get(slug);
+    return [...store.locales]
+      .filter(([locale, text]) => previous?.entry !== store.entry || previous.locales.get(locale) !== text)
+      .map(([locale]) => [slug, locale]);
+  });
+}
+
 function readFileAtRef(ref, file) {
   try {
     return execFileSync('git', ['show', `${ref}:${file}`], {
@@ -226,6 +257,9 @@ function resolveUrlsSinceGitRef(ref) {
   const activeCouponSlugs = readActiveCouponSlugs();
   const resolved = [];
   let touchedCoupons = false;
+  const readIfExists = (file) => (existsSync(file) ? readFileSync(file, 'utf8') : '');
+  const translatedStores = parseTranslatedStoresFromSource(readIfExists('src/lib/couponTranslations.ts'));
+  const pushTranslatedPage = (slug, locale) => resolved.push(`/${locale}/coupons/${slug}`, `/${locale}/coupons`);
 
   for (const file of changedFiles) {
     if (file.startsWith('content/reviews/') && file.endsWith('.json') && !file.endsWith('/_manifest.json')) {
@@ -255,17 +289,22 @@ function resolveUrlsSinceGitRef(ref) {
     }
     if (file === 'src/lib/couponsData.ts') {
       touchedCoupons = true;
-      const current = existsSync(file) ? readFileSync(file, 'utf8') : '';
-      for (const slug of changedActiveCouponSlugs(readFileAtRef(ref, file), current)) {
+      for (const slug of changedActiveCouponSlugs(readFileAtRef(ref, file), readIfExists(file))) {
         resolved.push(`/cupons/${slug}`);
+        // Código, datas e campanhas das páginas traduzidas vêm do cupom em PT.
+        for (const locale of translatedStores.get(slug)?.locales.keys() ?? []) pushTranslatedPage(slug, locale);
       }
     }
     if (file === 'src/lib/couponTranslations.ts') {
       touchedCoupons = true;
+      for (const [slug, locale] of changedTranslatedStorePages(readFileAtRef(ref, file), readIfExists(file))) {
+        if (activeCouponSlugs.has(slug)) pushTranslatedPage(slug, locale);
+      }
     }
-    if (file === 'data/coupons/yesstyle.json') {
+    if (file === 'data/coupons/yesstyle.json' || file === 'src/components/coupons/yesstyleCopy.ts') {
       touchedCoupons = true;
       resolved.push('/cupons/yesstyle');
+      for (const locale of TRANSLATED_LOCALES) pushTranslatedPage('yesstyle', locale);
     }
   }
 

@@ -5,7 +5,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { parseActiveCouponSlugsFromSource } from './submit-indexnow.mjs';
+import { LOCALE_KEYS } from '../src/lib/i18n/locale-keys.mjs';
+import { parseActiveCouponSlugsFromSource, parseTranslatedStoresFromSource } from './submit-indexnow.mjs';
 
 const SCRIPT = fileURLToPath(new URL('./submit-indexnow.mjs', import.meta.url));
 const BASE_URL = 'https://emcasacomcecilia.com';
@@ -291,6 +292,105 @@ test('--since com couponsData.ts alterado manda a página de cada loja ativa que
     ]);
   } finally {
     rmSync(tempDir, { recursive: true, force: true });
+  }
+});
+
+test('--since manda as páginas de loja dos outros idiomas que mudaram', () => {
+  const tempDir = mkdtempSync(join(tmpdir(), 'ecc-indexnow-idiomas-'));
+  try {
+    const git = (...gitArgs) =>
+      execFileSync('git', gitArgs, { cwd: tempDir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const write = (file, lines) => writeFileSync(join(tempDir, file), lines.join('\n'), 'utf8');
+    const writeCoupons = (sheinCode) =>
+      write('src/lib/couponsData.ts', [
+        'const STORE_COUPONS = [',
+        `  { offerMode: 'affiliate-link', slug: 'shein', status: 'ativo', code: '${sheinCode}' },`,
+        "  { offerMode: 'affiliate-link', slug: 'temu', status: 'ativo' },",
+        "  { offerMode: 'affiliate-link', slug: 'pausada', status: 'pausado' },",
+        '];',
+      ]);
+    const writeTranslations = ({ sheinEn = 'a', pausadaEn = 'a', temuUrl = 'u' } = {}) =>
+      write('src/lib/couponTranslations.ts', [
+        ...[['SHEIN', sheinEn], ['TEMU', 'a'], ['PAUSADA', pausadaEn]].flatMap(([name, en]) => [
+          `const ${name}_TRANSLATIONS: Record<TranslatedLocale, X> = {`,
+          '  en: {',
+          `    title: '${en}',`,
+          '  },',
+          "  'zh-hant': {",
+          "    title: 'a',",
+          '  },',
+          '};',
+        ]),
+        'const COUPON_TRANSLATIONS: Record<string, CouponTranslation> = {',
+        '  shein: {',
+        "    offerMode: 'affiliate-link',",
+        '    locales: SHEIN_TRANSLATIONS,',
+        '  },',
+        `  temu: { offerMode: 'affiliate-link', offerUrl: '${temuUrl}', locales: TEMU_TRANSLATIONS },`,
+        "  pausada: { offerMode: 'affiliate-link', locales: PAUSADA_TRANSLATIONS },",
+        '};',
+      ]);
+    const urlsSinceLastCommit = () => {
+      git('add', '.');
+      git('commit', '-m', 'mudança');
+      const result = run(['--dry-run', '--since', 'HEAD~1'], {}, tempDir);
+      assert.equal(result.status, 0, result.stderr);
+      return dryRunPayload(result.stdout).urlList.map((url) => url.slice(BASE_URL.length));
+    };
+    const tail = ['/cupons', '/sitemap.xml', '/llms.txt'];
+
+    git('init');
+    git('config', 'user.name', 'Test');
+    git('config', 'user.email', 'test@example.com');
+    mkdirSync(join(tempDir, 'src/lib'), { recursive: true });
+    mkdirSync(join(tempDir, 'data/coupons'), { recursive: true });
+    writeCoupons('A');
+    writeTranslations();
+    git('add', '.');
+    git('commit', '-m', 'base');
+
+    // Só o inglês da SHEIN muda; a loja pausada não tem página.
+    writeTranslations({ sheinEn: 'b', pausadaEn: 'b' });
+    assert.deepEqual(urlsSinceLastCommit(), ['/en/coupons/shein', '/en/coupons', ...tail]);
+
+    // O link da loja no registro vale para todos os idiomas dela.
+    writeTranslations({ sheinEn: 'b', pausadaEn: 'b', temuUrl: 'v' });
+    assert.deepEqual(urlsSinceLastCommit(), [
+      '/en/coupons/temu',
+      '/en/coupons',
+      '/zh-hant/coupons/temu',
+      '/zh-hant/coupons',
+      ...tail,
+    ]);
+
+    // O cupom em PT leva junto as páginas traduzidas.
+    writeCoupons('B');
+    assert.deepEqual(urlsSinceLastCommit(), [
+      '/cupons/shein',
+      '/en/coupons/shein',
+      '/en/coupons',
+      '/zh-hant/coupons/shein',
+      '/zh-hant/coupons',
+      ...tail,
+    ]);
+
+    write('data/coupons/yesstyle.json', ['[]']);
+    const yesstyle = urlsSinceLastCommit();
+    for (const locale of LOCALE_KEYS) {
+      const path = locale === 'pt' ? '/cupons/yesstyle' : `/${locale}/coupons/yesstyle`;
+      assert.ok(yesstyle.includes(path), path);
+    }
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
+  }
+});
+
+test('parseTranslatedStoresFromSource lê toda loja de couponTranslations.ts nos 10 idiomas', () => {
+  const source = readFileSync(fileURLToPath(new URL('../src/lib/couponTranslations.ts', import.meta.url)), 'utf8');
+  const stores = parseTranslatedStoresFromSource(source);
+  assert.equal(stores.size, source.match(/^const [A-Z]+_TRANSLATIONS: Record<TranslatedLocale/gm).length);
+  for (const [slug, { locales }] of stores) {
+    assert.deepEqual([...locales.keys()].sort(), LOCALE_KEYS.filter((locale) => locale !== 'pt').sort(), slug);
   }
 });
 
