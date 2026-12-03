@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
   "publishedAt": "24 de novembro de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -37,7 +37,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard 4 X, que a Starlink também chama de V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
+        "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak e portabilidade. A Padrão (Standard 4 X) ganha em alcance Wi-Fi e portas de rede. Pelo link oficial, os dois kits recebem R$ 200 (45 € em Portugal) na fatura depois de dois ciclos mensais completos."
       ],
       "links": [
         {
@@ -51,48 +51,48 @@
       "heading": "Onde cada kit aparece hoje no pedido oficial",
       "paragraphs": [
         "Na maioria dos endereços, você não escolhe o modelo da antena solto: ele vem ligado ao plano ou à disponibilidade da região.",
-        "No Brasil, na consulta para Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 132,30/mês com 30% de ajuste sobre R$ 189 até o fim de novembro) entrega o kit Mini X por R$ 299 (R$ 499 menos R$ 200), sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 174,30/mês sobre R$ 249), o mesmo Mini X cai para R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290.",
-        "Já na Avenida Paulista, em São Paulo, o endereço estava em pré-venda: sem os 30% de desconto na mensalidade e com o kit Standard 4 X (Padrão) a R$ 2.400, pago com depósito de reserva de R$ 275 hoje e sem fidelidade de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (24,50 €/mês sobre 35 €) traz o Mini X, enquanto o 200 Mbps (31,50 €/mês sobre 45 €) e o Max (45,50 €/mês sobre 65 €) entregam o Standard 4, com instalação grátis apenas no Max (172 € opcional nos demais)."
+        "No Brasil, em Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 189 por mês) entrega o kit Mini X por R$ 299, sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 249 por mês), o mesmo Mini X sai por R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink).",
+        "Na Avenida Paulista, em São Paulo, o 100 Mbps sai por R$ 207,90 por mês e traz o Mini X por R$ 299. O Max sai por R$ 273,90 por mês, com o Mini X por R$ 49 e contrato de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (35 €/mês) traz o Mini X, enquanto o 200 Mbps (45 €/mês) traz o Standard 4 e o Max (65 €/mês), o Standard 4 X, com instalação grátis apenas no Max (172 € opcional nos demais)."
       ],
       "comparisonTable": {
-        "caption": "Telas públicas de pedido consultadas em 23/11/2026. Preços e kits mudam por endereço e disponibilidade.",
+        "caption": "Telas públicas de pedido dos endereços consultados, com a mensalidade sem promoção. Preços e kits mudam por endereço e disponibilidade.",
         "headers": [
           "Mercado e plano",
           "Kit exibido no pedido",
           "Valor do kit e fidelidade",
-          "Mensalidade exibida"
+          "Mensalidade sem promoção"
         ],
         "rows": [
           [
             "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás)",
             "Mini X (Mini Roteador opcional a R$ 290)",
             "R$ 299 à vista, sem contrato de 12 meses",
-            "R$ 132,30 (cheio R$ 189)"
+            "R$ 189 por mês"
           ],
           [
             "Brasil, Residencial Max (Alto Paraíso de Goiás)",
             "Mini X (com instalação inclusa)",
             "R$ 49, contrato de 12 meses (multa até R$ 1.099)",
-            "R$ 174,30 (cheio R$ 249)"
+            "R$ 249 por mês"
           ],
           [
-            "Brasil, pré-venda (Av. Paulista, São Paulo)",
-            "Standard 4 X (Padrão)",
-            "R$ 2.400 (depósito R$ 275 hoje), sem 12 meses",
-            "R$ 189 (100 Mbps) ou R$ 249 (Max)"
+            "Brasil, 100 Mbps e Max (Av. Paulista, São Paulo)",
+            "Mini X nos dois planos",
+            "R$ 299 no 100 Mbps; R$ 49 no Max, com 12 meses",
+            "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)"
           ],
           [
             "Portugal, 100 / 200 Mbps / Max (Lisboa)",
-            "Mini X no 100 Mbps; Standard 4 no 200 e Max",
+            "Mini X no 100; Standard 4 no 200; Standard 4 X no Max",
             "Aluguer 0 € (devolver ao cancelar), sem contratos",
-            "24,50 € / 31,50 € / 45,50 €"
+            "35 € / 45 € / 65 €"
           ]
         ]
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
         "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás mostrando o Residencial 100 Mbps por R$ 132,30 ao mês e o kit Mini X por R$ 299",
-        "caption": "Consulta em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
+        "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
         "objectFit": "contain",
         "aspectRatio": 0.9653
       }
@@ -172,7 +172,7 @@
       "paragraphs": [
         "Se a antena ficar longe dos quartos ou atrás de laje e paredes de alvenaria, o roteador separado da Padrão resolve melhor direto da caixa do que o Wi-Fi embutido na Mini.",
         "Como vimos na prática no [nosso teste em casa da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes), quando o roteador Wi-Fi 5 fica dentro da antena externa (cobertura declarada de até 112 m²), o sinal perde força ao atravessar laje e paredes grossas: posicionar o Mini Roteador em um ponto intermediário entre a varanda e a sala resolveu o sinal na sala principal, embora cobrir todos os cantos de uma casa grande e dividida ainda possa pedir outro nó Mesh (aquele primeiro teste não mediu cômodo a cômodo). Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
-        "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Conta nossa, pelos números oficiais de consumo: a Mini consome menos e tende a durar mais na mesma bateria de nobreak e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
+        "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Por isso, tende a durar mais na mesma bateria, e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
         "Na rede cabeada e no uso com roteador próprio ou Dual-WAN, repare em três detalhes práticos antes de passar o cabo. A Mini traz 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte); se você plugar um RJ45 comum sem o cabo vedado oficial, a antena perde a vedação IP67 Tipo 4 contra chuva e poeira. O Router 3 da Padrão já traz duas portas Ethernet LAN protegidas dentro de casa. Ambas aceitam Modo Bypass para passar a conexão a um roteador ou sistema próprio via cabo, mas na Mini sair do Bypass exige redefinição de fábrica. Para expandir sem mesh de terceiros (incompatível), a Mini aceita mesh oficial Starlink com Router Mini, Router 3 e Router 2ª geração em até 3 nós."
       ],
       "image": {
@@ -187,7 +187,7 @@
       "heading": "Custo com indicação após 2 ciclos e regra dos 30 dias",
       "paragraphs": [
         "Os dois kits mantêm o bônus oficial da indicação quando o pedido nasce em starlink.com pelo link: R$ 200 no Brasil e 45 € em Portugal, creditados na fatura depois de dois ciclos mensais em dia.",
-        "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois de dois meses ativos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
+        "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois dos dois ciclos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
         "A mesma segurança vale para testar o alcance do Wi-Fi e o sinal na sua casa: nos termos do pedido, cancelar o serviço e devolver o kit sem danos em até 30 dias dá reembolso pelas condições exibidas na compra. Consulte o passo a passo completo na [página da indicação Starlink](/cupons/starlink) e, no Brasil, confira no [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) quando existe multa de 12 meses."
       ],
       "simulator": {
@@ -201,8 +201,8 @@
                 "value": "R$ 299 (100 Mbps, sem 12m) ou R$ 49 (Max, 12m)"
               },
               {
-                "label": "Mensalidade na ativação",
-                "value": "R$ 132,30/mês (100 Mbps) ou R$ 174,30/mês (Max)"
+                "label": "Mensalidade sem promoção",
+                "value": "R$ 189/mês (100 Mbps) ou R$ 249/mês (Max)"
               },
               {
                 "label": "Crédito de indicação pelo link",
@@ -212,28 +212,28 @@
             ],
             "totalLabel": "Pago hoje no pedido",
             "totalValue": "R$ 299 (100 Mbps) ou R$ 49 (Max)",
-            "note": "Na consulta de Alto Paraíso (GO), os dois planos entregam o Mini X; a fidelidade de 12 meses vale apenas no Max subsidiado."
+            "note": "Em Alto Paraíso de Goiás, os dois planos entregam o Mini X; a fidelidade de 12 meses vale só no Max com kit a R$ 49."
           },
           {
-            "label": "Standard 4 X (pré-venda SP) ou Standard 4 (PT) pelo link",
+            "label": "Standard 4 no 200 Mbps (Lisboa) pelo link",
             "lines": [
               {
-                "label": "Kit Standard hoje no pedido",
-                "value": "Depósito R$ 275 de R$ 2.400 (SP) ou 0 € (PT)"
+                "label": "Kit Standard 4 hoje no pedido",
+                "value": "Aluguel de 0 €"
               },
               {
-                "label": "Mensalidade na ativação",
-                "value": "R$ 189–249/mês (SP) ou 31,50–45,50 €/mês (PT)"
+                "label": "Mensalidade",
+                "value": "45 €/mês"
               },
               {
                 "label": "Crédito de indicação pelo link",
-                "value": "R$ 200 (BR) ou 45 € (PT) após 2 ciclos pagos",
+                "value": "45 € (PT) após 2 ciclos pagos",
                 "highlight": true
               }
             ],
             "totalLabel": "Pago hoje no pedido",
-            "totalValue": "R$ 275 reserva (SP) ou 20 € envio (PT)",
-            "note": "Na Av. Paulista (SP) o Standard 4 X abriu em pré-venda sem 12 meses; em Lisboa o Standard 4 sai em aluguer a 0 € no 200 Mbps e no Max."
+            "totalValue": "20 € (envio)",
+            "note": "Em Lisboa, o Standard 4 do 200 Mbps sai em aluguer de 0 €, sem contrato e com 30 dias para devolver."
           },
           {
             "label": "Kit comprado fora de starlink.com",
@@ -286,7 +286,7 @@
       "heading": "Veredito: Starlink Mini ou Padrão?",
       "paragraphs": [
         "Para backup de internet em nobreak, sítio com energia solar, instalação rápida ou para contratar o plano de 100 Mbps sem fidelidade no Brasil, a Starlink Mini (Mini X) é a escolha mais equilibrada. Ela pesa 1,10 kg, gasta de 25 a 40 W e resolve bem casas menores que 112 m² ou quem já pretende ligar um roteador próprio.",
-        "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
+        "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps, Standard 4; Max, Standard 4 X). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
       ],
       "emphasis": "Para economizar energia no nobreak ou evitar contrato de 12 meses no Brasil pelo 100 Mbps, a Mini resolve com folga; já para cobrir casa grande com Wi-Fi 6 forte sem comprar roteador extra, a Padrão com Router 3 entrega uma rede mais completa."
     },
@@ -304,7 +304,7 @@
   ],
   "decision": {
     "takeIf": [
-      "você quer baixo consumo em nobreak ou bateria, instalação compacta ou busca o plano de entrada sem contrato de 12 meses onde o pedido vincula o kit ao plano.",
+      "você quer baixo consumo em nobreak ou bateria, instalação compacta ou um plano de 100 Mbps sem contrato de 12 meses.",
       "a área da casa cabe na cobertura integrada da Mini ou você pretende ligá-la ao Router Mini ou a um roteador cabeado."
     ],
     "skipIf": [

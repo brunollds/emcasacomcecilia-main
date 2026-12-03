@@ -27,7 +27,7 @@
   "metaDescription": "Starlink vale a pena mesmo com fibra na rua? Veja os custos do kit e dos planos e o que descobrimos ao contratar como internet de backup.",
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-vale-a-pena-hero-pt-v2.webp",
@@ -52,7 +52,7 @@
     {
       "heading": "Quanto custa em 12 meses e no mês",
       "paragraphs": [
-        "Em 23 de novembro de 2026, consultamos dois endereços públicos do Brasil em starlink.com/br e vimos três cenários bem diferentes. Em Alto Paraíso de Goiás, os planos tinham 30% de desconto na mensalidade e o pedido seguia normalmente. Na Avenida Paulista, a região estava em pré-venda: sem o desconto de 30% e sem kit subsidiado."
+        "Consultamos dois endereços públicos do Brasil em starlink.com/br: Alto Paraíso de Goiás e a Avenida Paulista, em São Paulo. Os valores abaixo são a mensalidade sem promoção. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink)."
       ],
       "comparisonTable": {
         "headers": [
@@ -65,27 +65,27 @@
         "rows": [
           [
             "Alto Paraíso de Goiás, Residencial 100 Mbps",
-            "R$ 132,30 (base R$ 189)",
+            "R$ 189 por mês",
             "Mini X R$ 299",
             "Sem cláusula de 12 meses na tela",
-            "R$ 1.886,60 (se a oferta for mantida)"
+            "R$ 2.567,00"
           ],
           [
             "Alto Paraíso de Goiás, Residencial Max",
-            "R$ 174,30 (base R$ 249)",
+            "R$ 249 por mês",
             "Mini X R$ 49",
             "12 meses (multa até R$ 1.099)",
-            "R$ 2.140,60"
+            "R$ 3.037,00"
           ],
           [
-            "Av. Paulista, São Paulo, pré-venda (100 Mbps ou Max)",
-            "R$ 189 ou R$ 249 (valor cheio)",
-            "Standard 4 X R$ 2.400 (depósito de R$ 275 hoje)",
-            "Sem cláusula de 12 meses na tela",
-            "R$ 4.668 a R$ 5.388"
+            "Av. Paulista, São Paulo, 100 Mbps e Max",
+            "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)",
+            "Mini X R$ 299 (100 Mbps) ou R$ 49 (Max)",
+            "12 meses no Max",
+            "R$ 2.793,80 (100 Mbps) ou R$ 3.335,80 (Max)"
           ]
         ],
-        "caption": "Soma do kit com 12 mensalidades nos valores exibidos na tela oficial. O 100 Mbps não informava por quanto tempo o desconto vale, e os totais não descontam a recompensa de indicação."
+        "caption": "Soma do kit com 12 mensalidades sem promoção, nos valores exibidos na tela oficial. Os totais não descontam a recompensa de indicação."
       },
       "simulator": {
         "title": "Simulador: o que cada cenário pede",
@@ -99,17 +99,17 @@
                 "highlight": true
               },
               {
-                "label": "Mensalidade com 30% de desconto",
-                "value": "R$ 132,30"
+                "label": "Mensalidade",
+                "value": "R$ 189"
               },
               {
-                "label": "Mensalidade cheia (referência)",
-                "value": "R$ 189"
+                "label": "Total de 12 mensalidades",
+                "value": "R$ 2.268"
               }
             ],
-            "totalLabel": "Kit + 12 mensalidades com a oferta",
-            "totalValue": "R$ 1.886,60",
-            "note": "Se o desconto não durar 12 meses, refaça a conta com o valor cheio do seu pedido. Há 30 dias para devolver."
+            "totalLabel": "Kit + 12 mensalidades",
+            "totalValue": "R$ 2.567,00",
+            "note": "Confira a mensalidade do seu endereço antes de pagar. Há 30 dias para devolver."
           },
           {
             "label": "Max em Alto Paraíso (contrato de 12 meses)",
@@ -119,8 +119,8 @@
                 "value": "R$ 49, contrato de 12 meses"
               },
               {
-                "label": "Mensalidade com 30% de desconto",
-                "value": "R$ 174,30"
+                "label": "Mensalidade",
+                "value": "R$ 249"
               },
               {
                 "label": "Multa de saída antecipada",
@@ -128,40 +128,41 @@
                 "highlight": true
               }
             ],
-            "totalLabel": "Kit + 12 mensalidades com a oferta",
-            "totalValue": "R$ 2.140,60",
+            "totalLabel": "Kit + 12 mensalidades",
+            "totalValue": "R$ 3.037,00",
             "note": "Sair antes dos 12 meses, depois da janela de 30 dias, pode custar a multa."
           },
           {
-            "label": "Pré-venda na Av. Paulista",
+            "label": "Max em São Paulo (contrato de 12 meses)",
             "lines": [
               {
-                "label": "Kit Standard 4 X",
-                "value": "R$ 2.400 (depósito de R$ 275 hoje)"
+                "label": "Kit Mini X no pedido",
+                "value": "R$ 49, contrato de 12 meses",
+                "highlight": true
               },
               {
-                "label": "Mensalidade cheia, 100 Mbps",
-                "value": "R$ 189"
+                "label": "Mensalidade",
+                "value": "R$ 273,90"
               },
               {
-                "label": "Mensalidade cheia, Max",
-                "value": "R$ 249"
+                "label": "Total de 12 mensalidades",
+                "value": "R$ 3.286,80"
               }
             ],
-            "totalLabel": "Kit + 12 mensalidades, de",
-            "totalValue": "R$ 4.668 a R$ 5.388",
-            "note": "Sem cláusula de 12 meses na tela de 12 meses; a devolução em 30 dias segue valendo."
+            "totalLabel": "Kit + 12 mensalidades",
+            "totalValue": "R$ 3.335,80",
+            "note": "Confira a multa de saída no pedido antes de pagar. Há 30 dias para devolver."
           }
         ]
       },
       "postParagraphs": [
         "No Residencial 100 Mbps consultado em Alto Paraíso, o Mini X custava R$ 299. A seção de perguntas do checkout exibia um aviso genérico de 12 meses, mas a cláusula não aparecia junto ao equipamento nem no resumo desse plano. Já no Max a R$ 49, a tela diz “Contrato de 12 meses obrigatório”.",
-        "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura. Veja a [indicação Starlink](/cupons/starlink)."
+        "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos. Veja a [indicação Starlink](/cupons/starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
         "alt": "Tela oficial da Starlink mostrando o plano Residencial 100 Mbps por R$ 132,30 ao mês e o Mini X por R$ 299",
-        "caption": "Plano Residencial 100 Mbps com Mini X, na consulta em Alto Paraíso de Goiás.",
+        "caption": "Captura de uma promoção anterior: Residencial 100 Mbps com Mini X em Alto Paraíso de Goiás.",
         "objectFit": "square",
         "aspectRatio": 0.9653
       }
@@ -235,8 +236,8 @@
     {
       "heading": "Contrato e saída",
       "paragraphs": [
-        "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses, e a pré-venda da Av. Paulista também não. Todos têm 30 dias para devolver.",
-        "Abrir o pedido não compromete nada: preço, desconto e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
+        "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses. No Max da Avenida Paulista, o kit de R$ 49 também vem com 12 meses. Todos têm 30 dias para devolver.",
+        "Abrir o pedido não compromete nada: preço e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
       ],
       "links": [
         {
@@ -249,19 +250,19 @@
     {
       "heading": "Limitações práticas, contrato e atendimento",
       "paragraphs": [
-        "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, os preços promocionais não têm trava permanente nem garantia de preço fixo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
+        "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, a mensalidade do seu endereço pode mudar com o tempo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
         "No atendimento e no uso diário, também há restrições práticas importantes. O suporte para contestar cobranças, pedir reembolso ou abrir a devolução do kit funciona pela conta no site ou no aplicativo da Starlink, então guarde o número do pedido e do chamado. No sinal, a antena exige visão livre do céu e sofre interrupções se galhos ou telhados entrarem no campo de visão, perde desempenho temporariamente em chuvas muito fortes ou tempestades e depende de energia elétrica para antena e roteador funcionarem. Veja também nossa análise da [reputação da Starlink no Reclame Aqui](/reviews/starlink-reclame-aqui-nota-reputacao)."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+        "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
         "Starlink vale a pena na cidade? Vale, sim, onde a fibra local cai com frequência ou entrega muito abaixo do combinado, desde que haja céu aberto (foi o nosso caso); já se a sua fibra é barata e estável, ela tende a vencer no bolso.",
         "Starlink é melhor que fibra? Em velocidade máxima e latência, uma fibra saudável costuma levar vantagem. Em continuidade contra quedas locais e cabos rompidos na rua, a Starlink ajuda por ser uma rota independente do provedor local.",
         "Starlink é boa para jogos? Teste a latência e as interrupções no seu endereço. A faixa típica que a Starlink publica é uma referência geral.",
         "A Starlink é ilimitada? A Starlink anuncia dados ilimitados nos planos residenciais. Confira os limites de velocidade do plano que aparece no pedido.",
-        "Quanto custa a Starlink por mês? Na consulta em Alto Paraíso de Goiás, o Residencial 100 Mbps saía por R$ 132,30 e o Max por R$ 174,30, com desconto regional de 30%. Na pré-venda da Av. Paulista, os valores cheios eram R$ 189 e R$ 249. O preço muda conforme o endereço.",
+        "Quanto custa a Starlink por mês? Em Alto Paraíso de Goiás, o Residencial 100 Mbps sai por R$ 189 e o Max por R$ 249, sem promoção. Na Avenida Paulista, em São Paulo, o 100 Mbps custa R$ 207,90 e o Max R$ 273,90. O preço muda conforme o endereço.",
         "Dá para usar a Starlink como backup da fibra? Sim. Com um roteador Dual-WAN com failover, a Starlink assume quando a fibra cai; sem ele, dá para trocar de rede manualmente. Confira no suporte da Starlink o que o seu modelo exige para o modo bypass."
       ]
     }

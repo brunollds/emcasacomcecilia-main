@@ -290560,7 +290560,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Receba 200 reais de crédito na fatura na primeira assinatura elegível da Starlink no Brasil. Veja como usar nosso link e conferir o bônus no pedido.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-indicacao-como-usar-hero-pt-v2.webp",
@@ -290571,7 +290571,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia."
+          "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia, com a assinatura ativa."
         ],
         "links": [
           {
@@ -290584,18 +290584,18 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por que vale pedir pelo link (e quanto os R$ 200 abatem de verdade)",
         "paragraphs": [
-          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem uma mensalidade do 100 Mbps a R$ 189. Em Portugal, os 45 € cobrem quase duas mensalidades do 100 Mbps a 24,50 €, o preço da oferta que consultamos em Lisboa.",
+          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem mais de uma mensalidade do 100 Mbps, que sai por R$ 189 nos endereços consultados. Em Portugal, os 45 € equivalem a uma mensalidade do 100 Mbps (35 €) e mais 10 €.",
           "O crédito não baixa o preço do kit no dia: ele entra na fatura depois dos dois primeiros ciclos mensais. Os números abaixo vêm de endereços de referência. No seu endereço, preço, kit e contrato podem ser outros, e só o pedido mostra."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Página de pedido da Starlink para Alto Paraíso de Goiás com a aba Residencial 100 Mbps: R$ 132,30 por mês e Mini X por R$ 299",
-          "caption": "Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com a mensalidade e o Mini X do endereço.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com o Mini X do endereço.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         },
         "comparisonTable": {
-          "caption": "Consulta ao site oficial em 23 de novembro de 2026, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
+          "caption": "Endereços de referência, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
           "headers": [
             "Cenário lido em starlink.com",
             "Sem link de indicação",
@@ -290605,27 +290605,27 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás, GO)",
-              "Mini X a R$ 299 + R$ 132,30/mês",
+              "Mini X a R$ 299 + R$ 189/mês",
               "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
-              "Uma mensalidade e meia do plano promocional"
+              "Mais de uma mensalidade do plano de 100 Mbps"
             ],
             [
               "Brasil, Residencial Max, contrato de 12 meses (Alto Paraíso de Goiás, GO)",
-              "Kit de R$ 49 + 1ª mensalidade de R$ 174,30 (R$ 223,30)",
+              "Kit de R$ 49 + 1ª mensalidade de R$ 249 (R$ 298)",
               "Mesmo pedido + R$ 200 de crédito na fatura",
-              "Depois de dois meses, R$ 200 voltam como crédito na fatura; o pedido não muda"
+              "Depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura; o pedido não muda"
             ],
             [
-              "Brasil, área em pré-venda (Av. Paulista, SP)",
-              "Depósito de R$ 275 + mensalidade cheia de R$ 189",
-              "Confira se o aviso de indicação aparece no pedido de pré-venda",
-              "R$ 200 passam de uma mensalidade cheia"
+              "Brasil, Residencial 100 Mbps (Av. Paulista, SP)",
+              "Mini X a R$ 299 + R$ 207,90/mês",
+              "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
+              "Quase uma mensalidade do plano de 100 Mbps"
             ],
             [
               "Portugal, Residencial 100 Mbps (Lisboa)",
-              "Aluguer de 0 € + 24,50 €/mês (envio de 20 € hoje)",
+              "Aluguer de 0 € + 35 €/mês (envio de 20 € hoje)",
               "Mesmo pedido + 45 € de crédito após 2 ciclos pagos",
-              "Quase 2 mensalidades do plano 100 Mbps"
+              "Uma mensalidade do 100 Mbps e mais 10 €"
             ]
           ]
         },
@@ -290640,8 +290640,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299, sem contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade promocional (30% de desconto)",
-                  "value": "R$ 132,30/mês"
+                  "label": "Mensalidade do 100 Mbps",
+                  "value": "R$ 189/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -290650,7 +290650,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "O que você paga no pedido",
-              "totalValue": "R$ 299; depois de dois meses, R$ 200 voltam como crédito na fatura",
+              "totalValue": "R$ 299; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
               "note": "Você paga o mesmo valor do site oficial e mantém 30 dias para devolver."
             },
             {
@@ -290661,8 +290661,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49, contrato de 12 meses"
                 },
                 {
-                  "label": "1ª mensalidade promocional",
-                  "value": "R$ 174,30"
+                  "label": "1ª mensalidade",
+                  "value": "R$ 249"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -290671,7 +290671,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "O que você paga no pedido",
-              "totalValue": "R$ 49 + 1ª mensalidade de R$ 174,30; depois de dois meses, R$ 200 voltam como crédito na fatura",
+              "totalValue": "R$ 49 + 1ª mensalidade de R$ 249; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
               "note": "O Max exige 12 meses: a saída antecipada tem multa de até R$ 1.099."
             },
             {
@@ -290715,7 +290715,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido no site oficial da Starlink com a indicação aplicada, os 30% de desconto e o total a pagar no dia",
-          "caption": "Pedido no site oficial com o link de indicação aplicado (endereço escondido).",
+          "caption": "Captura de uma promoção anterior: pedido no site oficial com o link de indicação aplicado (endereço escondido).",
           "objectFit": "contain"
         }
       },
@@ -290749,7 +290749,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pedir pelo link compromete algo? O teste de 30 dias",
         "paragraphs": [
-          "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade (entrega ou pré-venda) e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
+          "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade no seu endereço e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
           "Depois do pagamento, a Starlink dá 30 dias para devolver, e nas telas do Max que consultamos isso vem escrito no bloco do equipamento. Se a antena não funcionar no seu telhado, cancele e devolva o kit dentro do prazo, conforme os termos da página. No Max com kit de R$ 49, confira a multa por saída antecipada depois desses 30 dias.",
           "É por isso que o link vem antes do teste: a indicação só conta no pedido original. Quem testa sem ele paga o mesmo no primeiro dia e perde os R$ 200 se decidir ficar com a antena."
         ],
@@ -290796,16 +290796,16 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "E a oferta da Black Friday?",
+        "heading": "Promoções e o crédito da indicação",
         "paragraphs": [
-          "Na tela do Residencial Max que consultamos, a indicação apareceu junto dos 30% na mensalidade. Veja a [conta da Black Friday Starlink](/reviews/black-friday-starlink) e consulte a oferta do seu endereço.",
-          "Em Portugal, o pedido com a nossa indicação também trazia os 30% de desconto nos planos de serviço, com prazo para o registo. No Residencial 100 Mbps, o kit saía com custo inicial de 0 €, em aluguel: quem cancela devolve o equipamento.",
-          "Na tela do 100 Mbps em Alto Paraíso de Goiás, o resumo do pedido mostrou R$ 189 menos o ajuste de 30%, o Mini X de R$ 499 com R$ 200 de desconto (R$ 299 no total) e nenhuma linha de contrato de 12 meses no equipamento. No Max, o kit saiu a R$ 49 com contrato de 12 meses. Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena). A promoção de 30% vai até 30 de novembro nos endereços elegíveis."
+          "Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades. Veja o [guia da oferta atual](/reviews/black-friday-starlink) para saber o que vale no seu endereço.",
+          "O crédito da indicação e o desconto são coisas separadas. A indicação entra na fatura depois de dois ciclos pagos; o desconto aparece no pedido. Confira os dois antes de pagar.",
+          "Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max no site da Starlink: R$ 249 menos R$ 74,70, Mini X de R$ 99 menos R$ 50 e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
+          "caption": "Captura de uma promoção anterior: resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
           "objectFit": "portrait",
           "aspectRatio": 0.4953
         }
@@ -290820,14 +290820,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Como funciona a indicação da Starlink? Faça o pedido em starlink.com pelo link. Confira a indicação aplicada, ative o kit e mantenha o serviço elegível em dia por dois ciclos mensais completos.",
           "Quanto vale a indicação da Starlink? Na tela brasileira com a nossa indicação, apareceu R$ 200 para quem assina. Confira o valor no seu pedido.",
           "Quando cai a recompensa da Starlink? A central de ajuda informa que a emissão pode começar a partir de 60 dias da ativação, se a indicação cumprir as condições do programa.",
           "A indicação vale no Mercado Livre? O programa exige a compra diretamente em starlink.com pelo link.",
           "Já fui cliente, posso usar o link? A recompensa é para quem assina a Starlink pela primeira vez.",
           "O link de indicação funciona fora do Brasil? Funciona. Pela central de ajuda da Starlink, a indicação vale na maioria dos países onde ela vende, e o valor depende do país em que a pessoa se cadastra. Nos Estados Unidos, o pedido com o nosso link mostrou US$ 100 para quem assina.",
-          "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço, junto dos 30% de desconto nos planos. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
+          "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
           "Dá para incluir a indicação depois de pagar? Não. A Starlink exige que a indicação conste no pedido original, feito em starlink.com por um link de indicação, antes do pagamento."
         ]
       }
@@ -290892,11 +290892,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Veja como funcionam os planos residenciais, o kit, a fidelidade e a conta do primeiro ano na campanha da Starlink, além do crédito pelo link de indicação.",
+    "description": "Veja como funciona a oferta de fim de ano da Starlink, os planos residenciais, o kit, a fidelidade e a conta do primeiro ano, além do crédito pelo link de indicação.",
     "metaDescription": "Black Friday e Cyber Monday Starlink 2026: planos residenciais, kit, fidelidade e como somar o crédito na fatura pelo link oficial de indicação.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/black-friday-starlink-hero-pt-v2.webp",
@@ -290908,8 +290908,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na campanha da Black Friday até a Cyber Monday da [Starlink](/cupons/starlink), lida em 28/11, novos clientes de planos residenciais elegíveis no Brasil recebem 50% de desconto na mensalidade pelos primeiros seis meses (encerramento oficial em 1º de dezembro de 2026 às 08h00 UTC, ou 05h00 de Brasília; os banners anunciam 30 de novembro). Em Alto Paraíso de Goiás (GO), o Residencial Max saiu a R$ 124,50/mês com kit a R$ 49 e contrato de 12 meses, e o 100 Mbps a R$ 94,50/mês com Mini X a R$ 299.",
-          "Pelo nosso link de indicação, novos clientes elegíveis somam R$ 200 de crédito na fatura no Brasil (ou 45 € em Portugal, sempre condicionado ao valor exibido no pedido) depois de pagar dois ciclos mensais completos em dia, sem abater o kit na hora. Consulte seu CEP pelo link abaixo, confira o aviso verde antes de pagar e veja também nosso [teste em casa da Starlink Mini X](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+          "A Black Friday da [Starlink](/cupons/starlink) acabou, mas há uma oferta de fim de ano: em áreas selecionadas, novos clientes pagam metade da mensalidade por seis meses se assinarem até 26 de dezembro. Pelo nosso link, você ainda pode receber R$ 200 de crédito na fatura (45 € em Portugal) depois de dois ciclos pagos."
         ],
         "links": [
           {
@@ -290922,8 +290921,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os dois caminhos e a conta de 12 meses",
         "paragraphs": [
-          "Em 28/11, a tela de pedido no Brasil passou a exibir o cabeçalho literal “50% de desconto em planos Residenciais. Oferta disponível apenas da Black Friday até a Cyber Monday. Desconto disponível nos primeiros seis meses”. Em Alto Paraíso de Goiás (GO), o Residencial Max apareceu por R$ 124,50/mês nos primeiros seis meses (metade da base regional de R$ 249/mês), com kit a R$ 49, instalação profissional incluída e contrato obrigatório de 12 meses (multa de até R$ 1.099). Já o Residencial 100 Mbps saiu por R$ 94,50/mês nos seis primeiros meses (base de R$ 189/mês) com o Mini X comprado por R$ 299, sem cláusula de 12 meses no equipamento.",
-          "Como a recompensa da indicação só cai depois de dois ciclos mensais pagos e, no Max, o contrato dura 12 meses (6 meses com 50% + 6 meses na tarifa padrão), vale olhar as duas somas juntas: em Alto Paraíso (GO), kit e primeiro mês somam R$ 173,50 no Max, e kit mais os dois primeiros ciclos somam R$ 298,00 (antes de eventuais taxas) até a entrada dos R$ 200 de crédito; nos 12 meses completos, o Max fecha em R$ 2.290,00 sem indicação ou R$ 2.090,00 com o crédito de R$ 200, enquanto o 100 Mbps fecha em R$ 488,00 até o 2º ciclo e R$ 2.000,00 em 12 meses sem indicação (R$ 1.800,00 com os R$ 200)."
+          "Em Alto Paraíso de Goiás (GO), o Residencial Max sai a R$ 124,50 por mês nos primeiros seis meses e depois passa a R$ 249. O kit custa R$ 49, a instalação profissional vem incluída e o contrato é de 12 meses, com multa de até R$ 1.099. Já o Residencial 100 Mbps sai a R$ 94,50 por mês nos seis primeiros meses e depois passa a R$ 189, com o Mini X a R$ 299, sem cláusula de 12 meses no equipamento.",
+          "A recompensa da indicação só cai depois de dois ciclos pagos, então vale olhar as somas juntas. No Max, o kit e o primeiro mês somam R$ 173,50. O kit mais os dois primeiros ciclos somam R$ 298,00, antes de eventuais taxas e antes dos R$ 200 de crédito. No 100 Mbps, o mesmo conjunto soma R$ 488,00. No ano completo, o Max fecha em R$ 2.290,00 sem indicação, ou R$ 2.090,00 com o crédito. O 100 Mbps fecha em R$ 2.000,00, ou R$ 1.800,00 com o crédito."
         ],
         "comparisonTable": {
           "headers": [
@@ -291034,9 +291033,9 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Repare por que a conta de 12 meses muda a leitura: na entrada o Max pede menos caixa (R$ 49 hoje contra R$ 299 do 100 Mbps), mas a partir do sétimo mês volta à tarifa cheia e mantém fidelidade até fechar um ano. Se quiser ver o que veio na caixa do nosso próprio pedido do Max no Brasil, confira o [unboxing e teste real da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+          "Repare por que a conta de 12 meses muda a leitura. Na entrada, o Max pede menos caixa: R$ 49 hoje, contra R$ 299 do 100 Mbps. Mas a partir do sétimo mês ele volta à tarifa cheia e mantém a fidelidade até fechar um ano. Quer ver o que veio na caixa de um pedido real do Max? Confira o [unboxing e teste real da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
         ],
-        "emphasis": "Nos valores lidos em Alto Paraíso (GO), kit mais os dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps antes da entrada dos R$ 200 de crédito, e o primeiro ano inteiro fica em R$ 2.090,00 no Max (com contrato de 12 meses) ou R$ 1.800,00 no 100 Mbps já considerando a indicação.",
+        "emphasis": "Em Alto Paraíso (GO), kit e dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps, antes da entrada dos R$ 200 de crédito. No primeiro ano inteiro, o total fica em R$ 2.090,00 no Max (com contrato de 12 meses) e R$ 1.800,00 no 100 Mbps, já considerando a indicação.",
         "links": [
           {
             "label": "Simular o preço e o bônus no meu CEP",
@@ -291048,13 +291047,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como aparece no pedido",
         "paragraphs": [
-          "A captura abaixo, registrada no início da campanha quando o desconto regional ainda era de 30%, mostra onde aparece o aviso verde de indicação aplicada junto do desconto de serviço e do total do dia. Confirme sempre esse quadro no resumo do seu pedido.",
+          "A captura abaixo é de uma promoção anterior, com 30% de desconto. Ela mostra onde aparece o aviso verde de indicação aplicada, junto do desconto e do total do dia. Confirme sempre esse quadro no resumo do seu pedido.",
           "Abrir o link e digitar o endereço não gera cobrança nem pede cartão: você confere antes de pagar a mensalidade exata da sua cidade, a regra do kit e o valor da recompensa exibido."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido no site oficial da Starlink com a indicação aplicada, os 30% de desconto e o total a pagar no dia",
-          "caption": "Pedido no site oficial com o link de indicação aplicado (endereço escondido).",
+          "caption": "Captura de uma promoção anterior: pedido com o link de indicação aplicado (endereço escondido).",
           "aspectRatio": 0.9901,
           "objectFit": "contain"
         }
@@ -291062,14 +291061,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O preço muda com o endereço: Goiás, São Paulo e Portugal",
         "paragraphs": [
-          "A Starlink precifica por região, então nenhuma cotação vale como preço único do país. Em 28/11, a Avenida Paulista, 1578, em São Paulo (SP) — que na leitura anterior de 23/11 caía em pré-venda sem desconto, com depósito de R$ 275 no Standard 4 X — passou a mostrar os 50% pelos primeiros seis meses sobre outra base regional: Residencial Max por R$ 136,95/mês (base cheia de R$ 273,90/mês, kit a R$ 49 com contrato de 12 meses, somando R$ 322,90 até o 2º ciclo e R$ 2.514,10 em 12 meses sem indicação, ou R$ 2.314,10 com os R$ 200) e 100 Mbps por R$ 103,95/mês (base de R$ 207,90/mês e Mini X a R$ 299).",
-          "Já a imagem abaixo registra a tela anterior de Alto Paraíso de Goiás (GO) na semana anterior, quando o ajuste ainda era de 30% (R$ 132,30/mês), antes de cair para R$ 94,50/mês nos seis primeiros meses.",
-          "Em Portugal, a página inicial anunciava desconto residencial em áreas selecionadas no mesmo período, mas o país não aparece na lista nominal dos 12 mercados de 50% do artigo oficial da promoção (na consulta anterior de Lisboa, o 100 Mbps saía a 24,50 € com 30% sobre 35 €, kit alugado a 0 €, envio de 20 € e bônus de indicação de 45 €). Digite sempre a sua morada para ver a condição vigente."
+          "A Starlink precifica por região, então nenhuma cotação vale como preço único do país. Em Alto Paraíso, a oferta aparece no pedido. Na Avenida Paulista, 1578, em São Paulo (SP), não há desconto: o 100 Mbps sai a R$ 207,90 por mês, com o Mini X a R$ 299. O Max sai a R$ 273,90 por mês, com o kit a R$ 49 e contrato de 12 meses.",
+          "Em Lisboa também não há desconto, porque Portugal não está na lista da oferta. A mensalidade é de 35 € no 100 Mbps, 45 € no 200 Mbps e 65 € no Max. A indicação dá 45 € em Portugal, nas mesmas regras. Digite sempre o seu endereço para ver a condição vigente."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás com a aba Residencial 100 Mbps, a mensalidade com desconto e o Mini X",
-          "caption": "Tela de Alto Paraíso de Goiás na fase anterior de 30%, antes da redução para 50% nos seis primeiros meses.",
+          "caption": "Captura de uma promoção anterior, com 30% de desconto, em Alto Paraíso de Goiás.",
           "aspectRatio": 0.9653,
           "objectFit": "square"
         }
@@ -291077,13 +291075,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Contrato, multa e 30 dias para devolver",
         "paragraphs": [
-          "No Brasil, o Max com kit subsidiado a R$ 49 exige 12 meses de contrato e prevê multa rescisória proporcional de até R$ 1.099 por saída antecipada. Na aba do 100 Mbps com Mini X comprado a R$ 299, a exigência não aparecia junto ao equipamento (embora a FAQ lateral mantivesse o texto geral de 12 meses). Leia sempre o bloco Equipamento do seu pedido.",
+          "No Brasil, o Max com kit a R$ 49 exige 12 meses de contrato e prevê multa rescisória proporcional de até R$ 1.099 se você sair antes. No 100 Mbps com o Mini X a R$ 299, essa exigência não aparece junto ao equipamento. A FAQ lateral, porém, mantém o texto geral de 12 meses. Leia sempre o bloco Equipamento do seu pedido.",
           "Em qualquer plano, cancelar o serviço e devolver o kit sem danos em até 30 dias da data de pagamento garante reembolso integral do equipamento e do primeiro mês. Veja todos os detalhes no [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max na Starlink com o Mini X de R$ 99 menos R$ 50, o total de R$ 49 e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Max: Mini X de R$ 99 menos R$ 50, total de R$ 49 e a regra do prazo de 12 meses.",
+          "caption": "Captura de uma promoção anterior, do resumo do Max: Mini X de R$ 99 menos R$ 50, total de R$ 49 e a regra do prazo de 12 meses.",
           "aspectRatio": 0.4953,
           "objectFit": "portrait"
         },
@@ -291098,7 +291096,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "E depois dos 6 meses promocionais?",
         "paragraphs": [
-          "Pelo regulamento oficial da campanha (artigo de suporte da Starlink), os 50% na mensalidade duram os primeiros seis meses para novos clientes que assinarem até 01/12 às 08h00 UTC (05h00 de Brasília). A partir do sétimo mês, a cobrança passa para o preço padrão da sua região — que também não tem prazo congelado e pode mudar com aviso de 30 dias. Além disso, trocar para plano não residencial, pausar ou cancelar faz perder o preço promocional.",
+          "Pelo regulamento da oferta de fim de ano, quem assina até 26 de dezembro, às 23h59 do horário do Pacífico (4h59 do dia 27 em Brasília), ganha os 50% nas seis primeiras mensalidades. Quem compra o kit em revendedor autorizado também entra, se ativar no prazo. A partir do sétimo mês, a cobrança passa para o preço padrão da sua região. Esse preço também pode mudar, com aviso de 30 dias. Trocar para plano não residencial, pausar ou cancelar faz perder o preço promocional.",
           "Antes de concluir o pagamento, salve um print do resumo do pedido mostrando a mensalidade promocional dos seis meses, a linha do kit e o aviso verde da indicação para conferir nas primeiras faturas."
         ]
       },
@@ -291127,7 +291125,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como usar o link",
         "paragraphs": [
-          "Abrir o link não compromete nada nem pede cartão: preço do kit, disponibilidade, desconto na mensalidade e fidelidade aparecem na hora depois que você digita o endereço. Informe o CEP em que vai instalar a antena, escolha o plano, confirme o aviso verde de indicação aplicada e salve a tela antes de pagar.",
+          "Abrir o link não cobra nada e não pede cartão. Depois que você digita o endereço, aparecem o preço do kit, a disponibilidade, o desconto na mensalidade e a fidelidade. Informe o CEP em que vai instalar a antena, escolha o plano, confirme o aviso verde de indicação aplicada e salve a tela antes de pagar.",
           "Na página da [indicação Starlink](/cupons/starlink) estão o link e as regras do programa."
         ],
         "links": [
@@ -291142,12 +291140,12 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link antes de pagar) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
-          "Qual é a oferta da Black Friday até a Cyber Monday na Starlink? Para novos clientes residenciais em mercados e endereços elegíveis, o regulamento oficial concede 50% de desconto na mensalidade pelos primeiros seis meses. Nos exemplos que lemos no Brasil, o Max manteve kit a R$ 49 com contrato de 12 meses e o 100 Mbps trouxe Mini X a R$ 299.",
-          "A indicação soma com os 50% da campanha? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos. Como as simulações recentes de preço foram feitas sem abrir o link de indicação, confirme na tela do seu pedido aberto pelo link se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
-          "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo lido em Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somaram R$ 298,00 no Max e R$ 488,00 no 100 Mbps (antes de eventuais taxas), e no primeiro ano completo com seis meses cheios o total ficou em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps já descontando os R$ 200.",
+          "Qual é a oferta atual da Starlink? A Black Friday e a Cyber Monday acabaram. Agora a Starlink tem uma oferta de fim de ano: em áreas selecionadas, novos clientes residenciais pagam 50% da mensalidade nos seis primeiros meses. Em Alto Paraíso de Goiás, o Max sai a R$ 124,50, com kit a R$ 49 e contrato de 12 meses, e o 100 Mbps a R$ 94,50, com Mini X a R$ 299.",
+          "A indicação soma com a oferta? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, e a recompensa da indicação entra após dois ciclos mensais completos pagos. Confirme na tela do seu pedido, aberto pelo link, se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
+          "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo de Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps, antes de eventuais taxas. No primeiro ano completo, o total fica em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps, já descontados os R$ 200.",
           "O plano de 100 Mbps tem fidelidade? No resumo do pedido consultado com o Mini X a R$ 299, não havia cláusula de 12 meses no equipamento, ao contrário do Max com kit a R$ 49, que exige 12 meses e prevê multa de até R$ 1.099.",
           "Posso testar a Starlink antes de decidir ficar? Sim. Cancelar o serviço e devolver o kit sem danos dentro dos 30 dias iniciais dá reembolso integral do equipamento e da primeira mensalidade.",
-          "Até quando vai a promoção e até quando vale o link? A promoção de 50% por seis meses vale apenas durante a janela da Black Friday até a Cyber Monday nos países participantes (no Japão e na Coreia há oferta própria de 50% em plano e kit), enquanto o crédito pelo nosso link continua ativo enquanto existir o programa oficial de indicação da Starlink."
+          "Até quando vai a oferta e até quando vale o link? A oferta de 50% vale até o fim do prazo do regulamento, que está no começo deste guia. O crédito pelo nosso link continua enquanto existir o programa oficial de indicação da Starlink."
         ]
       }
     ],
@@ -291215,7 +291213,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink vale a pena mesmo com fibra na rua? Veja os custos do kit e dos planos e o que descobrimos ao contratar como internet de backup.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-vale-a-pena-hero-pt-v2.webp",
@@ -291240,7 +291238,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa em 12 meses e no mês",
         "paragraphs": [
-          "Em 23 de novembro de 2026, consultamos dois endereços públicos do Brasil em starlink.com/br e vimos três cenários bem diferentes. Em Alto Paraíso de Goiás, os planos tinham 30% de desconto na mensalidade e o pedido seguia normalmente. Na Avenida Paulista, a região estava em pré-venda: sem o desconto de 30% e sem kit subsidiado."
+          "Consultamos dois endereços públicos do Brasil em starlink.com/br: Alto Paraíso de Goiás e a Avenida Paulista, em São Paulo. Os valores abaixo são a mensalidade sem promoção. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
           "headers": [
@@ -291253,27 +291251,27 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Alto Paraíso de Goiás, Residencial 100 Mbps",
-              "R$ 132,30 (base R$ 189)",
+              "R$ 189 por mês",
               "Mini X R$ 299",
               "Sem cláusula de 12 meses na tela",
-              "R$ 1.886,60 (se a oferta for mantida)"
+              "R$ 2.567,00"
             ],
             [
               "Alto Paraíso de Goiás, Residencial Max",
-              "R$ 174,30 (base R$ 249)",
+              "R$ 249 por mês",
               "Mini X R$ 49",
               "12 meses (multa até R$ 1.099)",
-              "R$ 2.140,60"
+              "R$ 3.037,00"
             ],
             [
-              "Av. Paulista, São Paulo, pré-venda (100 Mbps ou Max)",
-              "R$ 189 ou R$ 249 (valor cheio)",
-              "Standard 4 X R$ 2.400 (depósito de R$ 275 hoje)",
-              "Sem cláusula de 12 meses na tela",
-              "R$ 4.668 a R$ 5.388"
+              "Av. Paulista, São Paulo, 100 Mbps e Max",
+              "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)",
+              "Mini X R$ 299 (100 Mbps) ou R$ 49 (Max)",
+              "12 meses no Max",
+              "R$ 2.793,80 (100 Mbps) ou R$ 3.335,80 (Max)"
             ]
           ],
-          "caption": "Soma do kit com 12 mensalidades nos valores exibidos na tela oficial. O 100 Mbps não informava por quanto tempo o desconto vale, e os totais não descontam a recompensa de indicação."
+          "caption": "Soma do kit com 12 mensalidades sem promoção, nos valores exibidos na tela oficial. Os totais não descontam a recompensa de indicação."
         },
         "simulator": {
           "title": "Simulador: o que cada cenário pede",
@@ -291287,17 +291285,17 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensalidade com 30% de desconto",
-                  "value": "R$ 132,30"
+                  "label": "Mensalidade",
+                  "value": "R$ 189"
                 },
                 {
-                  "label": "Mensalidade cheia (referência)",
-                  "value": "R$ 189"
+                  "label": "Total de 12 mensalidades",
+                  "value": "R$ 2.268"
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades com a oferta",
-              "totalValue": "R$ 1.886,60",
-              "note": "Se o desconto não durar 12 meses, refaça a conta com o valor cheio do seu pedido. Há 30 dias para devolver."
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 2.567,00",
+              "note": "Confira a mensalidade do seu endereço antes de pagar. Há 30 dias para devolver."
             },
             {
               "label": "Max em Alto Paraíso (contrato de 12 meses)",
@@ -291307,8 +291305,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49, contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade com 30% de desconto",
-                  "value": "R$ 174,30"
+                  "label": "Mensalidade",
+                  "value": "R$ 249"
                 },
                 {
                   "label": "Multa de saída antecipada",
@@ -291316,40 +291314,41 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades com a oferta",
-              "totalValue": "R$ 2.140,60",
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 3.037,00",
               "note": "Sair antes dos 12 meses, depois da janela de 30 dias, pode custar a multa."
             },
             {
-              "label": "Pré-venda na Av. Paulista",
+              "label": "Max em São Paulo (contrato de 12 meses)",
               "lines": [
                 {
-                  "label": "Kit Standard 4 X",
-                  "value": "R$ 2.400 (depósito de R$ 275 hoje)"
+                  "label": "Kit Mini X no pedido",
+                  "value": "R$ 49, contrato de 12 meses",
+                  "highlight": true
                 },
                 {
-                  "label": "Mensalidade cheia, 100 Mbps",
-                  "value": "R$ 189"
+                  "label": "Mensalidade",
+                  "value": "R$ 273,90"
                 },
                 {
-                  "label": "Mensalidade cheia, Max",
-                  "value": "R$ 249"
+                  "label": "Total de 12 mensalidades",
+                  "value": "R$ 3.286,80"
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades, de",
-              "totalValue": "R$ 4.668 a R$ 5.388",
-              "note": "Sem cláusula de 12 meses na tela de 12 meses; a devolução em 30 dias segue valendo."
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 3.335,80",
+              "note": "Confira a multa de saída no pedido antes de pagar. Há 30 dias para devolver."
             }
           ]
         },
         "postParagraphs": [
           "No Residencial 100 Mbps consultado em Alto Paraíso, o Mini X custava R$ 299. A seção de perguntas do checkout exibia um aviso genérico de 12 meses, mas a cláusula não aparecia junto ao equipamento nem no resumo desse plano. Já no Max a R$ 49, a tela diz “Contrato de 12 meses obrigatório”.",
-          "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura. Veja a [indicação Starlink](/cupons/starlink)."
+          "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos. Veja a [indicação Starlink](/cupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela oficial da Starlink mostrando o plano Residencial 100 Mbps por R$ 132,30 ao mês e o Mini X por R$ 299",
-          "caption": "Plano Residencial 100 Mbps com Mini X, na consulta em Alto Paraíso de Goiás.",
+          "caption": "Captura de uma promoção anterior: Residencial 100 Mbps com Mini X em Alto Paraíso de Goiás.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         }
@@ -291423,8 +291422,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Contrato e saída",
         "paragraphs": [
-          "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses, e a pré-venda da Av. Paulista também não. Todos têm 30 dias para devolver.",
-          "Abrir o pedido não compromete nada: preço, desconto e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
+          "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses. No Max da Avenida Paulista, o kit de R$ 49 também vem com 12 meses. Todos têm 30 dias para devolver.",
+          "Abrir o pedido não compromete nada: preço e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
         ],
         "links": [
           {
@@ -291437,19 +291436,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Limitações práticas, contrato e atendimento",
         "paragraphs": [
-          "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, os preços promocionais não têm trava permanente nem garantia de preço fixo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
+          "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, a mensalidade do seu endereço pode mudar com o tempo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
           "No atendimento e no uso diário, também há restrições práticas importantes. O suporte para contestar cobranças, pedir reembolso ou abrir a devolução do kit funciona pela conta no site ou no aplicativo da Starlink, então guarde o número do pedido e do chamado. No sinal, a antena exige visão livre do céu e sofre interrupções se galhos ou telhados entrarem no campo de visão, perde desempenho temporariamente em chuvas muito fortes ou tempestades e depende de energia elétrica para antena e roteador funcionarem. Veja também nossa análise da [reputação da Starlink no Reclame Aqui](/reviews/starlink-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Starlink vale a pena na cidade? Vale, sim, onde a fibra local cai com frequência ou entrega muito abaixo do combinado, desde que haja céu aberto (foi o nosso caso); já se a sua fibra é barata e estável, ela tende a vencer no bolso.",
           "Starlink é melhor que fibra? Em velocidade máxima e latência, uma fibra saudável costuma levar vantagem. Em continuidade contra quedas locais e cabos rompidos na rua, a Starlink ajuda por ser uma rota independente do provedor local.",
           "Starlink é boa para jogos? Teste a latência e as interrupções no seu endereço. A faixa típica que a Starlink publica é uma referência geral.",
           "A Starlink é ilimitada? A Starlink anuncia dados ilimitados nos planos residenciais. Confira os limites de velocidade do plano que aparece no pedido.",
-          "Quanto custa a Starlink por mês? Na consulta em Alto Paraíso de Goiás, o Residencial 100 Mbps saía por R$ 132,30 e o Max por R$ 174,30, com desconto regional de 30%. Na pré-venda da Av. Paulista, os valores cheios eram R$ 189 e R$ 249. O preço muda conforme o endereço.",
+          "Quanto custa a Starlink por mês? Em Alto Paraíso de Goiás, o Residencial 100 Mbps sai por R$ 189 e o Max por R$ 249, sem promoção. Na Avenida Paulista, em São Paulo, o 100 Mbps custa R$ 207,90 e o Max R$ 273,90. O preço muda conforme o endereço.",
           "Dá para usar a Starlink como backup da fibra? Sim. Com um roteador Dual-WAN com failover, a Starlink assume quando a fibra cai; sem ele, dá para trocar de rede manualmente. Confira no suporte da Starlink o que o seu modelo exige para o modo bypass."
         ]
       }
@@ -291519,7 +291518,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "A Starlink tem fidelidade? Compare os termos do Max com kit subsidiado e do 100 Mbps nos pedidos consultados. Veja como cancelar e devolver.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-fidelidade-como-cancelar-hero-pt-v2.webp",
@@ -291530,7 +291529,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O plano e o kit do seu pedido determinam a fidelidade. Na oferta que consultamos em Alto Paraíso, o Max com kit subsidiado exigia 12 meses e previa multa de até 1.099 reais. Na tela do 100 Mbps com kit comprado, a cláusula não apareceu.",
+          "O plano e o kit do seu pedido definem a fidelidade. Em Alto Paraíso de Goiás, o Max com kit de R$ 49 exige 12 meses e prevê multa de até R$ 1.099. No 100 Mbps, com kit de R$ 299, essa cláusula não aparece.",
           "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia."
         ],
         "links": [
@@ -291544,14 +291543,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Brasil: o que os pedidos de 100 Mbps e Max mostram",
         "paragraphs": [
-          "Não existe uma regra única da Starlink: o contrato vem junto com o kit que o seu pedido escolhe. Na consulta de 23 de novembro de 2026 para Alto Paraíso de Goiás, o Residencial 100 Mbps saía a R$ 132,30 por mês (R$ 189 menos 30% de ajuste promocional, válido até o fim de novembro) e o equipamento era o Mini X a R$ 299 (R$ 499 menos R$ 200 de desconto no preço). É um kit comprado, não um kit subsidiado em troca de contrato.",
+          "Não existe uma regra única da Starlink: o contrato vem junto com o kit que o seu pedido escolhe. Em Alto Paraíso de Goiás, o Residencial 100 Mbps custa R$ 189 por mês sem promoção, com o Mini X a R$ 299. Esse kit é comprado, sem cláusula de 12 meses.",
           "Nem o bloco Equipamento nem o Resumo do pedido do 100 Mbps trazem a frase de contrato de 12 meses. Há uma pegadinha de leitura: a pergunta frequente \"Prazo de 12 meses\", na coluna ao lado, é genérica e continua aparecendo quando você troca da aba Max para a de 100 Mbps. O que vale é o bloco Equipamento e o resumo do seu pedido, e é neles que você procura a cláusula antes de pagar.",
-          "Na Avenida Paulista, em São Paulo, a mesma consulta caiu em pré-venda: o pedido pede só o depósito de reserva de R$ 275, abatido do kit Standard 4 X de R$ 2.400, e a mensalidade futura é a cheia (R$ 189 no 100 Mbps, R$ 249 no Max), sem os 30%. A tela não mostrou contrato de 12 meses nem multa. A situação muda de endereço para endereço, então só o pedido do seu CEP diz o que vale."
+          "Na Avenida Paulista, em São Paulo, o Residencial 100 Mbps custa R$ 207,90 por mês, com o Mini X a R$ 299 e sem prazo de 12 meses no equipamento. No Residencial Max, o mesmo endereço pede 12 meses para o Mini X a R$ 49. A situação muda de endereço para endereço, então só o pedido do seu CEP diz o que vale."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás, aba Residencial 100 Mbps, com R$ 132,30 por mês e o Mini X a R$ 299",
-          "caption": "Alto Paraíso de Goiás, aba Residencial 100 Mbps: R$ 132,30 por mês e Mini X a R$ 299, sem a frase de 12 meses no equipamento.",
+          "caption": "Print de uma promoção anterior, em Alto Paraíso de Goiás, aba Residencial 100 Mbps: Mini X a R$ 299, sem a frase de 12 meses no equipamento.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         }
@@ -291559,13 +291558,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Brasil: o Max a 49 reais prende 12 meses",
         "paragraphs": [
-          "No Residencial Max, o pedido do mesmo endereço mostrou R$ 174,30 por mês (R$ 249 menos R$ 74,70), o Mini X a R$ 49 (R$ 99 menos R$ 50 de desconto no equipamento) e a instalação profissional incluída. É aqui, no bloco Equipamento, que aparece a frase \"Contrato de 12 meses obrigatório. 30 dias para devolver.\"",
+          "No Residencial Max, a mensalidade em Alto Paraíso é de R$ 249 sem promoção, com o Mini X a R$ 49 e a instalação profissional incluída. É aqui, no bloco Equipamento, que aparece a frase \"Contrato de 12 meses obrigatório. 30 dias para devolver.\"",
           "O resumo do pedido repete a regra na pergunta frequente: prazo de 12 meses obrigatório e taxa de rescisão antecipada de até R$ 1.099. Pense nisso como o preço do subsídio: você paga pouco hoje e se compromete a ficar um ano. Se for se mudar ou trocar de provedor antes disso, o kit barato pode sair caro."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max na Starlink com o Mini X de R$ 99 menos R$ 50, total de R$ 49, e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Residencial Max: Mini X a R$ 49 e a pergunta sobre o prazo de 12 meses, com rescisão de até R$ 1.099.",
+          "caption": "Print de uma promoção anterior, do resumo do Residencial Max: Mini X a R$ 49 e a pergunta sobre o prazo de 12 meses, com rescisão de até R$ 1.099.",
           "objectFit": "portrait",
           "aspectRatio": 0.4953
         }
@@ -291573,13 +291572,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Portugal: aluguer sem contrato, com devolução do kit",
         "paragraphs": [
-          "Na consulta para a Praça do Comércio, em Lisboa, a página dizia \"Sem contratos, teste de 30 dias\" nos três planos: 100 Mbps a 24,50 € por mês, 200 Mbps a 31,50 € e Max a 45,50 € (30% sobre 35 €, 45 € e 65 €, até o fim de novembro). O hardware é alugado por 0 €: Mini X no 100 Mbps e Standard 4 nos outros dois. O envio custou 20 € no pedido, e a instalação profissional é opcional (172 € nos dois primeiros planos, 0 € no Max).",
+          "Na Praça do Comércio, em Lisboa, a página diz \"Sem contratos, teste de 30 dias\" nos três planos: 100 Mbps a 35 € por mês, 200 Mbps a 45 € e Max a 65 €. O hardware é alugado por 0 €: Mini X no 100 Mbps, Standard 4 no 200 Mbps e Standard 4 X no Max. O envio custa 20 € no pedido, e a instalação profissional é opcional (172 € nos dois primeiros planos, 0 € no Max).",
           "Sem cláusula de 12 meses na tela não quer dizer sem devolução. O kit continua sendo da Starlink, e quem cancela precisa devolver o equipamento alugado."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-pt-planos-lisboa-aluguer.webp",
           "alt": "Tela de planos da Starlink em Lisboa com a frase Sem contratos, teste de 30 dias, o 100 Mbps a 24,50 € por mês e o hardware a 0 €",
-          "caption": "Lisboa: \"Sem contratos, teste de 30 dias\", 100 Mbps a 24,50 € por mês e kit alugado a 0 €.",
+          "caption": "Print de uma promoção anterior, de Lisboa: \"Sem contratos, teste de 30 dias\" e kit alugado a 0 €.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         }
@@ -291587,10 +291586,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os quatro cenários lado a lado",
         "paragraphs": [
-          "A tabela junta o que cada tela mostrou. É um retrato de cada endereço lido, não uma regra para o país inteiro."
+          "A tabela junta o que cada tela mostrou, com a mensalidade sem promoção. É um retrato de cada endereço lido, não uma regra para o país inteiro. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: veja o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
-          "caption": "Valores lidos na tela de pedido de cada endereço; os 30% de desconto valem até o fim de novembro.",
+          "caption": "Mensalidade sem promoção e equipamento como aparece na tela de pedido de cada endereço.",
           "headers": [
             "Cenário",
             "Mensalidade",
@@ -291600,25 +291599,25 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás)",
-              "R$ 132,30 (R$ 189 cheios)",
+              "R$ 189 por mês",
               "Mini X a R$ 299, comprado",
               "Sem a frase de 12 meses no equipamento nem no resumo"
             ],
             [
               "Brasil, Residencial Max (Alto Paraíso de Goiás)",
-              "R$ 174,30 (R$ 249 cheios)",
+              "R$ 249 por mês",
               "Mini X a R$ 49, subsidiado, com instalação incluída",
               "12 meses obrigatórios; rescisão de até R$ 1.099"
             ],
             [
-              "Brasil, pré-venda (Avenida Paulista, São Paulo)",
-              "R$ 189 ou R$ 249, sem os 30%",
-              "Standard 4 X a R$ 2.400, com depósito de R$ 275",
-              "Sem contrato de 12 meses nem multa na tela"
+              "Brasil, Residencial 100 Mbps (Avenida Paulista, São Paulo)",
+              "R$ 207,90 por mês",
+              "Mini X a R$ 299, comprado",
+              "Sem a frase de 12 meses no equipamento"
             ],
             [
               "Portugal (Lisboa)",
-              "24,50 €, 31,50 € ou 45,50 €",
+              "35 €, 45 € ou 65 €",
               "Aluguer a 0 €, devolver ao cancelar",
               "Sem contratos, teste de 30 dias"
             ]
@@ -291677,14 +291676,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço promocional e mudança de plano",
         "paragraphs": [
-          "Pelos termos de preço promocional que lemos, cancelar, mudar de plano ou ser suspenso pode fazer você perder o preço promocional. O preço padrão não tem duração fixa e pode subir com aviso de 30 dias.",
+          "Pelos termos de preço promocional que lemos, cancelar, pausar ou mudar para plano não residencial pode fazer você perder o preço promocional. O preço padrão não tem duração fixa e pode subir com aviso de 30 dias.",
           "Se a primeira fatura vier pelo valor cheio, abra um chamado na conta, em Mensagens, com o print do resumo do seu endereço mostrando o desconto."
         ]
       },
       {
         "heading": "Antes de pagar: confira o seu pedido",
         "paragraphs": [
-          "A indicação só conta se o pedido nasce de um link de indicação, aberto antes do pagamento e em starlink.com: depois de pago, ou em marketplace, não dá para acrescentá-la. Abrir o link não compromete nada, porque o endereço mostra qual dos modelos vale para você e os 30 dias cobrem o teste. O crédito é de R$ 200 no Brasil (45 € em Portugal), cai na fatura depois de dois meses de assinatura e não reduz o preço do kit.",
+          "A indicação só conta se o pedido nasce de um link de indicação, aberto antes do pagamento e em starlink.com: depois de pago, ou em marketplace, não dá para acrescentá-la. Abrir o link não compromete nada, porque o endereço mostra qual dos modelos vale para você e os 30 dias cobrem o teste. O crédito é de R$ 200 no Brasil (45 € em Portugal), cai na fatura depois de dois ciclos mensais completos pagos, a confirmar no pedido, e não reduz o preço do kit.",
           "Se o seu objetivo é fugir do contrato, o 100 Mbps com o kit comprado foi o caminho sem os 12 meses que lemos, e entrar pelo link não muda o preço do pedido."
         ],
         "checklist": {
@@ -291708,14 +291707,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "A Starlink tem fidelidade? Depende do plano. No Brasil, o Residencial Max com o kit a R$ 49 exige 12 meses; o Residencial 100 Mbps com o Mini X a R$ 299 não mostrou contrato no equipamento nem no resumo; em Portugal não há contrato.",
           "Qual a multa para cancelar a Starlink? Para o kit subsidiado do Max, a tela informa rescisão antecipada de até R$ 1.099. No 100 Mbps com kit comprado e em Portugal, a tela não mostrou multa. Confira o valor do seu pedido antes de cancelar.",
           "Posso cancelar a Starlink a qualquer momento? A solicitação pode ser feita pela conta. Se o seu pedido tem contrato de 12 meses e você sair antes, confira a multa aplicável.",
           "A Starlink Mini tem fidelidade? Depende do pedido: o Mini X a R$ 299 do 100 Mbps não mostrou contrato, e o Mini X a R$ 49 do Max exige 12 meses. Confira o bloco Equipamento do seu pedido.",
           "Em Portugal a Starlink tem fidelidade? Não: a página diz \"Sem contratos, teste de 30 dias\" e o kit é alugado a 0 €, mas precisa ser devolvido se você cancelar.",
-          "O que muda na pré-venda de São Paulo? O pedido pede só o depósito de R$ 275, abatido do kit Standard 4 X de R$ 2.400, com a mensalidade cheia e sem contrato de 12 meses na tela.",
-          "Dá para devolver a Starlink em 30 dias? A oferta consultada do Max prevê 30 dias de teste. Confira o começo da contagem, os valores reembolsáveis e as condições para cancelar e devolver o kit em bom estado."
+          "Em São Paulo, a fidelidade muda? No Residencial 100 Mbps, o Mini X a R$ 299 não mostrou prazo de 12 meses. No Max, o Mini X a R$ 49 vem com 12 meses.",
+          "Dá para devolver a Starlink em 30 dias? Sim. Quem cancela o serviço e devolve o kit sem danos em até 30 dias da data de pagamento recebe de volta o valor do kit e da primeira mensalidade."
         ]
       }
     ],
@@ -291982,7 +291981,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink no Reclame Aqui: nota 7,8 e reputação Boa no perfil verificado Starlink Brazil. Veja as janelas de 6 e 12 meses e as queixas mais frequentes.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "reclame-aqui",
@@ -292129,7 +292128,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
             "alt": "Tela de planos da Starlink para Alto Paraíso de Goiás, com o Residencial 100 Mbps a R$ 132,30 por mês e o Mini X a R$ 299",
-            "caption": "Alto Paraíso de Goiás, aba 100 Mbps: o preço do plano e do kit que aparecem no pedido, o tipo de tela que vale a pena guardar.",
+            "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás, aba 100 Mbps: o tipo de tela que vale guardar, com o preço do plano e do kit.",
             "objectFit": "square",
             "aspectRatio": 0.9653
           },
@@ -292172,7 +292171,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Antes de assinar, confira o site e o contrato. Como reconhecer o site oficial e os perfis que usam o nome está em [a Starlink é confiável?](/reviews/starlink-e-confiavel).",
           "Abrir o pedido não compromete nada: plano, preço, disponibilidade e regras do contrato só aparecem depois que você digita o seu endereço. A política de 30 dias da Starlink prevê reembolso se você cancelar e devolver o kit sem danos nesse prazo, conforme o pedido; em kit subsidiado com contrato, confira se há multa depois dos 30 dias.",
-          "A página da [indicação Starlink](/cupons/starlink) tem o link e as regras do programa. A indicação não é cupom: a recompensa cai como crédito na fatura depois de dois meses de assinatura, e os planos Prioritário, Enterprise e Comercial não ganham."
+          "A página da [indicação Starlink](/cupons/starlink) tem o link e as regras do programa. A indicação não é cupom: a recompensa cai como crédito na fatura depois de dois ciclos mensais pagos, e os planos Prioritário, Enterprise e Comercial não ganham."
         ],
         "emphasis": "Pelos números da tabela, para quem depende da Starlink no endereço, a escolha é assinar depois de conferir plano, kit e contrato no pedido, porque a nota 7,8 mede o atendimento às reclamações no Reclame Aqui, e não a qualidade do sinal.",
         "links": [
@@ -292186,7 +292185,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Qual é a nota da Starlink no Reclame Aqui? O perfil verificado Starlink Brazil tem nota 7,8 e reputação Boa nos últimos seis meses; em 12 meses são 8,0 e Ótima. A média dada pelos consumidores nos seis meses é 6,73.",
           "Qual perfil da Starlink devo consultar? Procure o perfil verificado “Starlink Brazil”, que aponta para starlink.com.",
           "Como reclamar da Starlink? Abra um atendimento pelo site ou pelo aplicativo e guarde o protocolo. Se o problema continuar, registre a queixa no perfil verificado no Reclame Aqui."
@@ -340608,7 +340607,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Site oficial Starlink ou Mercado Livre, Amazon e Magalu? Veja onde libera R$ 200 de bônus (45 € em Portugal), aluguel gratuito e 30 dias sem bloqueio.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-site-oficial-ou-mercado-livre-varejo-hero-pt-v2.webp",
@@ -340619,7 +340618,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a maioria dos novos assinantes, pedir direto em starlink.com pelo link de indicação compensa mais do que comprar no Mercado Livre, Amazon, Magalu ou loja física. Só o site oficial libera o crédito de indicação na fatura após dois ciclos pagos, traz aluguel gratuito em mercados elegíveis ou oferta por endereço e unifica a devolução em 30 dias."
+          "Para a maioria dos novos assinantes, pedir direto em starlink.com pelo link de indicação compensa mais do que comprar no Mercado Livre, Amazon, Magalu ou loja física. Só o site oficial dá R$ 200 de crédito na fatura depois de dois ciclos pagos (45 € em Portugal) e junta kit e serviço na mesma devolução de 30 dias."
         ],
         "links": [
           {
@@ -340632,19 +340631,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Site oficial ou loja e marketplace: o que muda de verdade",
         "paragraphs": [
-          "A diferença entre pedir em starlink.com pelo link de indicação e comprar uma antena no Mercado Livre, na Amazon, no Magazine Luiza (Magalu) ou numa loja de Portugal vai além da vitrine. No site oficial, o endereço digitado define se há oferta local para o kit e para o plano: em Alto Paraíso de Goiás, por exemplo, o Residencial 100 Mbps apareceu a R$ 132,30 por mês com o Mini X a R$ 299 (sem contrato de 12 meses), enquanto o Max trouxe o kit a R$ 49 com contrato de 12 meses, multa de rescisão de até R$ 1.099 e instalação profissional incluída.",
-          "Já em Lisboa, Portugal, o mesmo site mostrou aluguer do hardware por 0 € nos planos 100 Mbps (24,50 €/mês), 200 Mbps (31,50 €/mês) e Max (45,50 €/mês), com envio de 20 € hoje e devolução obrigatória do equipamento se cancelar. Na Avenida Paulista, em São Paulo, o endereço estava em pré-venda com depósito de R$ 275 para o kit Standard 4 X de R$ 2.400. No varejo comum, você compra o equipamento avulso fora dessas ofertas por CEP e ainda fica sem o bônus da indicação.",
+          "A diferença entre pedir em starlink.com pelo link de indicação e comprar uma antena no Mercado Livre, na Amazon, no Magazine Luiza (Magalu) ou numa loja de Portugal vai além da vitrine. No site oficial, o endereço digitado define o preço do kit e do plano. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: veja o [guia da oferta atual](/reviews/black-friday-starlink). Nos endereços consultados, em Alto Paraíso de Goiás, o Residencial 100 Mbps sai por R$ 189 por mês com o Mini X a R$ 299 (sem contrato de 12 meses), e o Max sai por R$ 249 com o kit a R$ 49, contrato de 12 meses, multa de rescisão de até R$ 1.099 e instalação profissional incluída.",
+          "Já em Lisboa, o mesmo site mostrou aluguer do hardware por 0 € nos planos 100 Mbps (35 €/mês), 200 Mbps (45 €/mês) e Max (65 €/mês), com envio de 20 € hoje e devolução obrigatória do equipamento se cancelar. Na Avenida Paulista, em São Paulo, o 100 Mbps saiu por R$ 207,90 por mês com o Mini X a R$ 299, e o Max por R$ 273,90 com o kit a R$ 49 e contrato de 12 meses. No varejo comum, você compra o equipamento avulso fora dessas ofertas por CEP e ainda fica sem o bônus da indicação.",
           "Vale um cuidado na conta: o crédito de R$ 200 no Brasil (ou 45 € em Portugal) nunca reduz o preço do kit na tela do pedido. Você paga o mesmo valor do site oficial hoje e, depois de manter os dois primeiros ciclos mensais ativos e pagos em dia, o crédito entra na fatura seguinte (ou em dinheiro pela Stripe onde a conta oferecer)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela oficial da Starlink para Alto Paraíso de Goiás com o plano Residencial 100 Mbps a R$ 132,30 por mês e o Mini X a R$ 299",
-          "caption": "Alto Paraíso de Goiás em starlink.com: o kit Mini X a R$ 299 no 100 Mbps e as ofertas por endereço só aparecem no pedido oficial.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás: o kit Mini X a R$ 299 no 100 Mbps. As ofertas por endereço só aparecem no pedido oficial.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         },
         "comparisonTable": {
-          "caption": "Comparação estrutural com base nas regras e telas públicas de starlink.com consultadas em 24 de novembro de 2026, sem preços de terceiros.",
+          "caption": "Comparação estrutural com base nas regras e telas públicas de starlink.com, sem preços de terceiros.",
           "headers": [
             "Critério",
             "starlink.com pelo link de indicação",
@@ -340659,7 +340658,7 @@ const reviewsChunk2: unknown[] = [
               "Não entra"
             ],
             [
-              "Aluguel 0 € (Portugal) ou oferta por CEP (Brasil)",
+              "Aluguel 0 € (Portugal) ou kit com desconto no pedido (Brasil)",
               "Sim, definido pelo endereço no pedido",
               "Não: compra apenas o kit avulso",
               "Não"
@@ -340695,8 +340694,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299, sem contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade promocional (cheia R$ 189/mês)",
-                  "value": "R$ 132,30/mês com os 30% de novembro"
+                  "label": "Mensalidade do 100 Mbps (Alto Paraíso, GO)",
+                  "value": "R$ 189/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -340716,8 +340715,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € hoje (devolve se cancelar)"
                 },
                 {
-                  "label": "Envio e mensalidade (cheia 35 €/mês)",
-                  "value": "20 € de envio + 24,50 €/mês"
+                  "label": "Envio e mensalidade (100 Mbps)",
+                  "value": "20 € de envio + 35 €/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -340803,7 +340802,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido oficial em starlink.com mostrando o aviso verde de código de indicação aplicado com R$ 200 de recompensa",
-          "caption": "Aviso verde de indicação aplicada na coluna do pedido em starlink.com; essa confirmação só existe no site oficial.",
+          "caption": "Captura de uma promoção anterior: aviso verde de indicação aplicada na coluna do pedido em starlink.com; essa confirmação só existe no site oficial.",
           "objectFit": "contain",
           "aspectRatio": 0.9901
         }
@@ -343738,7 +343737,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -343749,7 +343748,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard 4 X, que a Starlink também chama de V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
+          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak e portabilidade. A Padrão (Standard 4 X) ganha em alcance Wi-Fi e portas de rede. Pelo link oficial, os dois kits recebem R$ 200 (45 € em Portugal) na fatura depois de dois ciclos mensais completos."
         ],
         "links": [
           {
@@ -343763,48 +343762,48 @@ const reviewsChunk2: unknown[] = [
         "heading": "Onde cada kit aparece hoje no pedido oficial",
         "paragraphs": [
           "Na maioria dos endereços, você não escolhe o modelo da antena solto: ele vem ligado ao plano ou à disponibilidade da região.",
-          "No Brasil, na consulta para Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 132,30/mês com 30% de ajuste sobre R$ 189 até o fim de novembro) entrega o kit Mini X por R$ 299 (R$ 499 menos R$ 200), sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 174,30/mês sobre R$ 249), o mesmo Mini X cai para R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290.",
-          "Já na Avenida Paulista, em São Paulo, o endereço estava em pré-venda: sem os 30% de desconto na mensalidade e com o kit Standard 4 X (Padrão) a R$ 2.400, pago com depósito de reserva de R$ 275 hoje e sem fidelidade de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (24,50 €/mês sobre 35 €) traz o Mini X, enquanto o 200 Mbps (31,50 €/mês sobre 45 €) e o Max (45,50 €/mês sobre 65 €) entregam o Standard 4, com instalação grátis apenas no Max (172 € opcional nos demais)."
+          "No Brasil, em Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 189 por mês) entrega o kit Mini X por R$ 299, sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 249 por mês), o mesmo Mini X sai por R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink).",
+          "Na Avenida Paulista, em São Paulo, o 100 Mbps sai por R$ 207,90 por mês e traz o Mini X por R$ 299. O Max sai por R$ 273,90 por mês, com o Mini X por R$ 49 e contrato de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (35 €/mês) traz o Mini X, enquanto o 200 Mbps (45 €/mês) traz o Standard 4 e o Max (65 €/mês), o Standard 4 X, com instalação grátis apenas no Max (172 € opcional nos demais)."
         ],
         "comparisonTable": {
-          "caption": "Telas públicas de pedido consultadas em 23/11/2026. Preços e kits mudam por endereço e disponibilidade.",
+          "caption": "Telas públicas de pedido dos endereços consultados, com a mensalidade sem promoção. Preços e kits mudam por endereço e disponibilidade.",
           "headers": [
             "Mercado e plano",
             "Kit exibido no pedido",
             "Valor do kit e fidelidade",
-            "Mensalidade exibida"
+            "Mensalidade sem promoção"
           ],
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás)",
               "Mini X (Mini Roteador opcional a R$ 290)",
               "R$ 299 à vista, sem contrato de 12 meses",
-              "R$ 132,30 (cheio R$ 189)"
+              "R$ 189 por mês"
             ],
             [
               "Brasil, Residencial Max (Alto Paraíso de Goiás)",
               "Mini X (com instalação inclusa)",
               "R$ 49, contrato de 12 meses (multa até R$ 1.099)",
-              "R$ 174,30 (cheio R$ 249)"
+              "R$ 249 por mês"
             ],
             [
-              "Brasil, pré-venda (Av. Paulista, São Paulo)",
-              "Standard 4 X (Padrão)",
-              "R$ 2.400 (depósito R$ 275 hoje), sem 12 meses",
-              "R$ 189 (100 Mbps) ou R$ 249 (Max)"
+              "Brasil, 100 Mbps e Max (Av. Paulista, São Paulo)",
+              "Mini X nos dois planos",
+              "R$ 299 no 100 Mbps; R$ 49 no Max, com 12 meses",
+              "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)"
             ],
             [
               "Portugal, 100 / 200 Mbps / Max (Lisboa)",
-              "Mini X no 100 Mbps; Standard 4 no 200 e Max",
+              "Mini X no 100; Standard 4 no 200; Standard 4 X no Max",
               "Aluguer 0 € (devolver ao cancelar), sem contratos",
-              "24,50 € / 31,50 € / 45,50 €"
+              "35 € / 45 € / 65 €"
             ]
           ]
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás mostrando o Residencial 100 Mbps por R$ 132,30 ao mês e o kit Mini X por R$ 299",
-          "caption": "Consulta em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         }
@@ -343884,7 +343883,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Se a antena ficar longe dos quartos ou atrás de laje e paredes de alvenaria, o roteador separado da Padrão resolve melhor direto da caixa do que o Wi-Fi embutido na Mini.",
           "Como vimos na prática no [nosso teste em casa da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes), quando o roteador Wi-Fi 5 fica dentro da antena externa (cobertura declarada de até 112 m²), o sinal perde força ao atravessar laje e paredes grossas: posicionar o Mini Roteador em um ponto intermediário entre a varanda e a sala resolveu o sinal na sala principal, embora cobrir todos os cantos de uma casa grande e dividida ainda possa pedir outro nó Mesh (aquele primeiro teste não mediu cômodo a cômodo). Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
-          "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Conta nossa, pelos números oficiais de consumo: a Mini consome menos e tende a durar mais na mesma bateria de nobreak e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
+          "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Por isso, tende a durar mais na mesma bateria, e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
           "Na rede cabeada e no uso com roteador próprio ou Dual-WAN, repare em três detalhes práticos antes de passar o cabo. A Mini traz 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte); se você plugar um RJ45 comum sem o cabo vedado oficial, a antena perde a vedação IP67 Tipo 4 contra chuva e poeira. O Router 3 da Padrão já traz duas portas Ethernet LAN protegidas dentro de casa. Ambas aceitam Modo Bypass para passar a conexão a um roteador ou sistema próprio via cabo, mas na Mini sair do Bypass exige redefinição de fábrica. Para expandir sem mesh de terceiros (incompatível), a Mini aceita mesh oficial Starlink com Router Mini, Router 3 e Router 2ª geração em até 3 nós."
         ],
         "image": {
@@ -343899,7 +343898,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Custo com indicação após 2 ciclos e regra dos 30 dias",
         "paragraphs": [
           "Os dois kits mantêm o bônus oficial da indicação quando o pedido nasce em starlink.com pelo link: R$ 200 no Brasil e 45 € em Portugal, creditados na fatura depois de dois ciclos mensais em dia.",
-          "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois de dois meses ativos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
+          "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois dos dois ciclos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
           "A mesma segurança vale para testar o alcance do Wi-Fi e o sinal na sua casa: nos termos do pedido, cancelar o serviço e devolver o kit sem danos em até 30 dias dá reembolso pelas condições exibidas na compra. Consulte o passo a passo completo na [página da indicação Starlink](/cupons/starlink) e, no Brasil, confira no [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) quando existe multa de 12 meses."
         ],
         "simulator": {
@@ -343913,8 +343912,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299 (100 Mbps, sem 12m) ou R$ 49 (Max, 12m)"
                 },
                 {
-                  "label": "Mensalidade na ativação",
-                  "value": "R$ 132,30/mês (100 Mbps) ou R$ 174,30/mês (Max)"
+                  "label": "Mensalidade sem promoção",
+                  "value": "R$ 189/mês (100 Mbps) ou R$ 249/mês (Max)"
                 },
                 {
                   "label": "Crédito de indicação pelo link",
@@ -343924,28 +343923,28 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Pago hoje no pedido",
               "totalValue": "R$ 299 (100 Mbps) ou R$ 49 (Max)",
-              "note": "Na consulta de Alto Paraíso (GO), os dois planos entregam o Mini X; a fidelidade de 12 meses vale apenas no Max subsidiado."
+              "note": "Em Alto Paraíso de Goiás, os dois planos entregam o Mini X; a fidelidade de 12 meses vale só no Max com kit a R$ 49."
             },
             {
-              "label": "Standard 4 X (pré-venda SP) ou Standard 4 (PT) pelo link",
+              "label": "Standard 4 no 200 Mbps (Lisboa) pelo link",
               "lines": [
                 {
-                  "label": "Kit Standard hoje no pedido",
-                  "value": "Depósito R$ 275 de R$ 2.400 (SP) ou 0 € (PT)"
+                  "label": "Kit Standard 4 hoje no pedido",
+                  "value": "Aluguel de 0 €"
                 },
                 {
-                  "label": "Mensalidade na ativação",
-                  "value": "R$ 189–249/mês (SP) ou 31,50–45,50 €/mês (PT)"
+                  "label": "Mensalidade",
+                  "value": "45 €/mês"
                 },
                 {
                   "label": "Crédito de indicação pelo link",
-                  "value": "R$ 200 (BR) ou 45 € (PT) após 2 ciclos pagos",
+                  "value": "45 € (PT) após 2 ciclos pagos",
                   "highlight": true
                 }
               ],
               "totalLabel": "Pago hoje no pedido",
-              "totalValue": "R$ 275 reserva (SP) ou 20 € envio (PT)",
-              "note": "Na Av. Paulista (SP) o Standard 4 X abriu em pré-venda sem 12 meses; em Lisboa o Standard 4 sai em aluguer a 0 € no 200 Mbps e no Max."
+              "totalValue": "20 € (envio)",
+              "note": "Em Lisboa, o Standard 4 do 200 Mbps sai em aluguer de 0 €, sem contrato e com 30 dias para devolver."
             },
             {
               "label": "Kit comprado fora de starlink.com",
@@ -343998,7 +343997,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredito: Starlink Mini ou Padrão?",
         "paragraphs": [
           "Para backup de internet em nobreak, sítio com energia solar, instalação rápida ou para contratar o plano de 100 Mbps sem fidelidade no Brasil, a Starlink Mini (Mini X) é a escolha mais equilibrada. Ela pesa 1,10 kg, gasta de 25 a 40 W e resolve bem casas menores que 112 m² ou quem já pretende ligar um roteador próprio.",
-          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
+          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps, Standard 4; Max, Standard 4 X). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
         ],
         "emphasis": "Para economizar energia no nobreak ou evitar contrato de 12 meses no Brasil pelo 100 Mbps, a Mini resolve com folga; já para cobrir casa grande com Wi-Fi 6 forte sem comprar roteador extra, a Padrão com Router 3 entrega uma rede mais completa."
       },
@@ -344016,7 +344015,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "você quer baixo consumo em nobreak ou bateria, instalação compacta ou busca o plano de entrada sem contrato de 12 meses onde o pedido vincula o kit ao plano.",
+        "você quer baixo consumo em nobreak ou bateria, instalação compacta ou um plano de 100 Mbps sem contrato de 12 meses.",
         "a área da casa cabe na cobertura integrada da Mini ou você pretende ligá-la ao Router Mini ou a um roteador cabeado."
       ],
       "skipIf": [
@@ -347465,7 +347464,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Planos Starlink 100 Mbps, 200 Mbps e Max: preços no Brasil e em Portugal, antena Mini X ou Standard 4, contrato de 12 meses e velocidades oficiais.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-pt-v2.webp",
@@ -347476,7 +347475,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) divide o uso residencial entre 100 Mbps, 200 Mbps e Max, mas nem todos aparecem em todo endereço. Além dos megabits, a escolha muda a antena enviada, a fidelidade e o valor da instalação. Confira o que abre no seu CEP pelo link oficial e receba o crédito na fatura após dois ciclos pagos."
+          "A [Starlink](/cupons/starlink) tem 100 Mbps, 200 Mbps e Max, mas nem todos aparecem em todo endereço. Antena, fidelidade e instalação mudam com o plano. Pelo link oficial, veja o que abre no seu CEP: a indicação rende R$ 200 no Brasil ou 45 € em Portugal na fatura, após dois ciclos mensais pagos, a confirmar no pedido."
         ],
         "links": [
           {
@@ -347489,53 +347488,53 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preços no Brasil e em Portugal e como entra o crédito de indicação",
         "paragraphs": [
-          "A vitrine residencial de starlink.com muda bastante entre mercados e até dentro do mesmo país. No Brasil, em Alto Paraíso de Goiás (GO), aparecem apenas o Residencial 100 Mbps por R$ 132,30/mês com o ajuste promocional de 30% válido até o fim de novembro (valor cheio de R$ 189/mês) com kit Mini X a R$ 299 e o Residencial Max por R$ 174,30/mês (valor cheio de R$ 249/mês) com kit Mini X a R$ 49. O plano de 200 Mbps não apareceu nos endereços brasileiros testados, e regiões com alta demanda como a Avenida Paulista, em São Paulo (SP), entram em pré-venda com mensalidade cheia, antena Standard 4 X a R$ 2.400 e depósito inicial de R$ 275.",
-          "Em Portugal, os três degraus aparecem juntos em Lisboa: 100 Mbps por 24,50 €/mês (preço cheio 35 €/mês) com Mini X em aluguel a 0 €; 200 Mbps por 31,50 €/mês (cheio 45 €/mês) com Standard 4 a 0 €; e Max por 45,50 €/mês (cheio 65 €/mês) com Standard 4 a 0 € e instalação profissional de 172 € incluída. Em todos esses pedidos novos feitos pelo link oficial de indicação, o bônus é de R$ 200 no Brasil ou 45 € em Portugal, creditado diretamente na fatura após dois ciclos mensais completos pagos em dia, sem alterar o valor cobrado no kit no ato da compra."
+          "A vitrine residencial de starlink.com muda bastante entre mercados e até dentro do mesmo país. No Brasil, em Alto Paraíso de Goiás (GO), aparecem apenas o Residencial 100 Mbps, por R$ 189/mês sem promoção, com kit Mini X a R$ 299, e o Residencial Max, por R$ 249/mês, com kit Mini X a R$ 49 e contrato de 12 meses. O plano de 200 Mbps não apareceu nos endereços brasileiros testados. Em São Paulo, na Avenida Paulista, os dois planos aparecem por R$ 207,90 (100 Mbps) e R$ 273,90 (Max), com Mini X a R$ 299 e a R$ 49.",
+          "Em Portugal, os três degraus aparecem juntos em Lisboa: 100 Mbps por 35 €/mês com Mini X em aluguel a 0 €; 200 Mbps por 45 €/mês com Standard 4 a 0 €; e Max por 65 €/mês com Standard 4 X a 0 € e instalação profissional grátis, que nos outros dois custa 172 €. Em todos esses pedidos novos feitos pelo link oficial de indicação, o bônus é de R$ 200 no Brasil ou 45 € em Portugal, creditado diretamente na fatura após dois ciclos mensais completos pagos em dia, sem alterar o valor cobrado no kit no ato da compra. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: confira o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
-          "caption": "Valores lidos nos endereços de referência no checkout oficial em 23/11/2026. O bônus de indicação entra como crédito na fatura após dois ciclos mensais completos e nunca abate o kit no ato da compra.",
+          "caption": "Valores sem promoção, lidos nas telas de pedido do site oficial nos endereços de referência. O bônus de indicação entra como crédito na fatura após dois ciclos mensais completos e nunca abate o kit no ato da compra.",
           "headers": [
             "Mercado e plano",
-            "Mensalidade promo (cheia)",
+            "Mensalidade sem promoção",
             "Kit e condição no pedido",
             "Instalação e crédito de indicação"
           ],
           "rows": [
             [
               "Brasil (GO): Residencial 100 Mbps",
-              "R$ 132,30 (de R$ 189)",
+              "R$ 189",
               "Mini X por R$ 299, sem 12 meses",
               "Instalação opcional; R$ 200 na fatura"
             ],
             [
               "Brasil (GO): Residencial Max",
-              "R$ 174,30 (de R$ 249)",
+              "R$ 249",
               "Mini X por R$ 49, contrato 12 meses",
               "Instalação grátis; R$ 200 na fatura"
             ],
             [
-              "Brasil (SP pré-venda): 100 Mbps / Max",
-              "R$ 189 / R$ 249 (sem desconto)",
-              "Standard 4 X por R$ 2.400",
-              "Depósito R$ 275; R$ 200 na fatura após 2 ciclos pagos"
+              "Brasil (SP): 100 Mbps e Max",
+              "R$ 207,90 e R$ 273,90",
+              "Mini X por R$ 299 (100) e R$ 49 (Max, 12 meses)",
+              "Max com instalação grátis; R$ 200 na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial 100 Mbps",
-              "24,50 € (de 35 €)",
+              "35 €",
               "Mini X em aluguel por 0 €",
               "Instalação 172 € opcional; 45 € na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial 200 Mbps",
-              "31,50 € (de 45 €)",
+              "45 €",
               "Standard 4 em aluguel por 0 €",
               "Instalação 172 € opcional; 45 € na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial Max",
-              "45,50 € (de 65 €)",
-              "Standard 4 em aluguel por 0 €",
-              "Instalação de 172 € grátis; 45 € na fatura"
+              "65 €",
+              "Standard 4 X em aluguel por 0 €",
+              "Instalação grátis; 45 € na fatura"
             ]
           ]
         },
@@ -347550,8 +347549,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299,00 + frete R$ 0,00"
                 },
                 {
-                  "label": "1ª mensalidade promocional (cheia R$ 189)",
-                  "value": "R$ 132,30/mês (na ativação ou 7 dias após entrega)"
+                  "label": "1ª mensalidade (Residencial 100 Mbps, GO)",
+                  "value": "R$ 189,00/mês (na ativação ou 7 dias após entrega)"
                 },
                 {
                   "label": "Crédito na fatura após 2 ciclos pagos",
@@ -347561,7 +347560,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Total hoje no pedido",
               "totalValue": "R$ 299",
-              "note": "Sem fidelidade no kit. A 1ª mensalidade entra na ativação ou 7 dias após a entrega, e os R$ 200 caem na fatura após dois meses pagos."
+              "note": "Sem fidelidade no kit. A 1ª mensalidade entra na ativação ou 7 dias após a entrega, e os R$ 200 caem na fatura após dois ciclos pagos."
             },
             {
               "label": "Max com link de indicação",
@@ -347571,8 +347570,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49,00 + R$ 0,00 + R$ 0,00"
                 },
                 {
-                  "label": "1ª mensalidade promocional (cheia R$ 249)",
-                  "value": "R$ 174,30/mês (na ativação ou 7 dias após entrega)"
+                  "label": "1ª mensalidade (Residencial Max, GO)",
+                  "value": "R$ 249,00/mês (na ativação ou 7 dias após entrega)"
                 },
                 {
                   "label": "Crédito na fatura após 2 ciclos pagos",
@@ -347582,7 +347581,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Total hoje no pedido",
               "totalValue": "R$ 49",
-              "note": "Exige contrato de 12 meses no endereço cadastrado, com multa proporcional de até R$ 1.099 por rescisão antecipada (trocar de plano no período promocional pode encerrar o desconto ou acionar termos contratuais)."
+              "note": "Exige contrato de 12 meses no endereço cadastrado, com multa proporcional de até R$ 1.099 por rescisão antecipada (trocar de plano antes do fim do prazo pode acionar termos contratuais)."
             },
             {
               "label": "Sem link de indicação / varejo",
@@ -347608,12 +347607,12 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Note que o crédito nunca diminui o valor do kit na hora da compra: ele funciona como saldo para abater faturas depois que a conta completa dois meses seguidos em dia, enquanto a primeira mensalidade recorrente é cobrada apenas na ativação ou 7 dias após a entrega, o que ocorrer primeiro. Em Portugal, o frete padrão observado no pedido foi de 20 € sobre os planos com antena em aluguel."
+          "Note que o crédito nunca diminui o valor do kit na hora da compra: ele funciona como saldo para abater faturas depois que a conta completa dois ciclos seguidos em dia, enquanto a primeira mensalidade recorrente é cobrada apenas na ativação ou 7 dias após a entrega, o que ocorrer primeiro. Em Portugal, o frete padrão observado no pedido foi de 20 € sobre os planos com antena em aluguel."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink para Alto Paraíso de Goiás exibindo o plano Residencial 100 Mbps com mensalidade promocional e kit Mini X",
-          "caption": "Tela do Residencial 100 Mbps no Brasil: mensalidade reduzida e Mini X sem exigência de 12 meses no equipamento.",
+          "caption": "Tela de uma promoção anterior do Residencial 100 Mbps no Brasil: mensalidade reduzida e Mini X sem exigência de 12 meses no equipamento.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         }
@@ -347621,8 +347620,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que muda além dos megabits: antena, contrato de 12 meses e instalação",
         "paragraphs": [
-          "Muita gente escolhe o plano olhando apenas o teto de download, mas no checkout da Starlink o degrau escolhido altera o hardware e as amarras contratuais. Em Portugal, o plano de 100 Mbps entrega o kit Mini X em aluguel por 0 €, enquanto os planos de 200 Mbps e Max sobem para o kit Standard 4 em aluguel por 0 €. Além disso, quem assina 100 Mbps ou 200 Mbps em Portugal paga 172 € se quiser instalação profissional, ao passo que no Max esse serviço entra incluído sem custo extra.",
-          "No Brasil, a diferença oculta mais importante está entre o 100 Mbps e o Max. Em Alto Paraíso de Goiás, ambos listam o kit Mini X no bloco de equipamento, porém com regras opostas: no 100 Mbps, o Mini X custa R$ 299 sem linha de contrato de 12 meses no resumo; no Max, o mesmo Mini X cai para R$ 49, mas trava o pedido em um contrato obrigatório de 12 meses, com multa proporcional de até R$ 1.099 em caso de rescisão antecipada (enquanto a troca de plano no período promocional pode encerrar o desconto ou acionar termos contratuais e cobrança do equipamento), além de incluir a instalação profissional sem cobrança avulsa.",
+          "Muita gente escolhe o plano olhando apenas o teto de download, mas no checkout da Starlink o degrau escolhido altera o hardware e as amarras contratuais. Em Portugal, o plano de 100 Mbps entrega o kit Mini X em aluguel por 0 €, o de 200 Mbps sobe para o Standard 4 e o Max para o Standard 4 X, os dois em aluguel por 0 €. Além disso, quem assina 100 Mbps ou 200 Mbps em Portugal paga 172 € se quiser instalação profissional, ao passo que no Max esse serviço entra incluído sem custo extra.",
+          "No Brasil, a diferença oculta mais importante está entre o 100 Mbps e o Max. Em Alto Paraíso de Goiás, ambos listam o kit Mini X no bloco de equipamento, porém com regras opostas: no 100 Mbps, o Mini X custa R$ 299 sem linha de contrato de 12 meses no resumo; no Max, o mesmo Mini X custa R$ 49, mas trava o pedido em um contrato obrigatório de 12 meses, com multa proporcional de até R$ 1.099 em caso de rescisão antecipada (trocar de plano antes do fim do prazo pode acionar termos contratuais e cobrança do equipamento), além de incluir a instalação profissional sem cobrança avulsa.",
           "Um detalhe que confunde quem lê rápido a página brasileira: na coluna lateral de perguntas frequentes, o item estático \"Prazo de 12 meses\" (com menção à taxa de rescisão antecipada de até R$ 1.099) continua aparecendo mesmo quando você muda para o plano de 100 Mbps, enquanto o bloco Equipamento e o Resumo do pedido mostram o Mini X a R$ 299 sem essa cláusula contratual. Antes de pagar, confira sempre o bloco Equipamento e o Resumo do pedido, e para os detalhes completos de rescisão veja o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar)."
         ],
         "image": {
@@ -347681,7 +347680,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Regras para trocar de plano depois e prazo de 30 dias",
         "paragraphs": [
           "Quem assina no plano de entrada muitas vezes conta com subir ou descer de degrau depois, mas a troca segue regras rígidas da conta Starlink. Todos os cortes de ciclo ocorrem às 00:00 UTC (21h no horário de Brasília). Ao pedir alteração pela conta, a opção AGORA aplica upgrades imediatamente com cobrança proporcional da diferença, enquanto downgrades imediatos cortam a velocidade na hora sem reembolso pelos dias já pagos do ciclo; já a opção DATA agenda a mudança para a virada do próximo faturamento.",
-          "Há ainda duas travas críticas. Primeira: planos com kit em aluguel de 0 €, caso dos planos residenciais em Portugal, não permitem trocar de plano pelo autoatendimento. Segunda: contratos promocionais ou com fidelidade de 12 meses podem perder o desconto mensal ou gerar cobrança de taxa contratual se você mudar de plano antes do prazo. Se tiver dúvida se o serviço atenderá seu endereço, lembre que a Starlink garante cancelamento e devolução do kit sem danos em até 30 dias a partir do vencimento do pagamento para reembolso do equipamento e da primeira mensalidade, e você também pode conferir mais detalhes na nossa [página de cupons e indicação da Starlink](/cupons/starlink)."
+          "Há ainda duas travas críticas. Primeira: planos com kit em aluguel de 0 €, caso dos planos residenciais em Portugal, não permitem trocar de plano pelo autoatendimento. Segunda: contratos com fidelidade de 12 meses podem gerar cobrança de taxa contratual se você mudar de plano antes do prazo. Se tiver dúvida se o serviço atenderá seu endereço, lembre que a Starlink garante cancelamento e devolução do kit sem danos em até 30 dias a partir do vencimento do pagamento para reembolso do equipamento e da primeira mensalidade, e você também pode conferir mais detalhes na nossa [página de cupons e indicação da Starlink](/cupons/starlink)."
         ],
         "checklist": {
           "title": "Checklist antes de fechar o plano no pedido",
@@ -347714,7 +347713,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "O plano de 200 Mbps existe no Brasil? Nos endereços brasileiros testados, a Starlink exibiu apenas Residencial 100 Mbps e Residencial Max; em Portugal, os três degraus (100, 200 e Max) aparecem juntos no checkout.",
           "O bônus de indicação deixa o kit mais barato na hora da compra? Não. Os R$ 200 no Brasil ou 45 € em Portugal entram como crédito na fatura após dois ciclos mensais completos pagos em dia, mantendo o preço inicial do equipamento igual.",
-          "Posso escolher a antena Standard no plano de 100 Mbps? Não livremente: a antena é vinculada ao plano e ao endereço. No Brasil, o 100 Mbps e o Max exibiram Mini X nos endereços imediatos e Standard 4 X na pré-venda; em Portugal, 100 Mbps vem com Mini X e 200 Mbps ou Max vêm com Standard 4.",
+          "Posso escolher a antena Standard no plano de 100 Mbps? Não livremente: a antena é vinculada ao plano e ao endereço. No Brasil, o 100 Mbps e o Max exibiram Mini X nos dois endereços testados, em Goiás e em São Paulo; em Portugal, 100 Mbps vem com Mini X, 200 Mbps com Standard 4 e Max com Standard 4 X.",
           "Se eu assinar um plano com aluguel de kit posso trocar depois pelo aplicativo? Em ofertas com kit em aluguel residencial, a Starlink bloqueia a troca de plano pelo autoatendimento da conta.",
           "Como funciona o prazo de teste de 30 dias? Você tem até 30 dias a partir do vencimento do pagamento para cancelar o serviço e devolver o kit sem danos visando o reembolso do equipamento e da primeira mensalidade."
         ]

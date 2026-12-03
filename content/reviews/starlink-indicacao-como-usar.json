@@ -27,7 +27,7 @@
   "metaDescription": "Receba 200 reais de crédito na fatura na primeira assinatura elegível da Starlink no Brasil. Veja como usar nosso link e conferir o bônus no pedido.",
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-indicacao-como-usar-hero-pt-v2.webp",
@@ -38,7 +38,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia."
+        "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia, com a assinatura ativa."
       ],
       "links": [
         {
@@ -51,18 +51,18 @@
     {
       "heading": "Por que vale pedir pelo link (e quanto os R$ 200 abatem de verdade)",
       "paragraphs": [
-        "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem uma mensalidade do 100 Mbps a R$ 189. Em Portugal, os 45 € cobrem quase duas mensalidades do 100 Mbps a 24,50 €, o preço da oferta que consultamos em Lisboa.",
+        "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem mais de uma mensalidade do 100 Mbps, que sai por R$ 189 nos endereços consultados. Em Portugal, os 45 € equivalem a uma mensalidade do 100 Mbps (35 €) e mais 10 €.",
         "O crédito não baixa o preço do kit no dia: ele entra na fatura depois dos dois primeiros ciclos mensais. Os números abaixo vêm de endereços de referência. No seu endereço, preço, kit e contrato podem ser outros, e só o pedido mostra."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
         "alt": "Página de pedido da Starlink para Alto Paraíso de Goiás com a aba Residencial 100 Mbps: R$ 132,30 por mês e Mini X por R$ 299",
-        "caption": "Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com a mensalidade e o Mini X do endereço.",
+        "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com o Mini X do endereço.",
         "objectFit": "square",
         "aspectRatio": 0.9653
       },
       "comparisonTable": {
-        "caption": "Consulta ao site oficial em 23 de novembro de 2026, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
+        "caption": "Endereços de referência, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
         "headers": [
           "Cenário lido em starlink.com",
           "Sem link de indicação",
@@ -72,27 +72,27 @@
         "rows": [
           [
             "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás, GO)",
-            "Mini X a R$ 299 + R$ 132,30/mês",
+            "Mini X a R$ 299 + R$ 189/mês",
             "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
-            "Uma mensalidade e meia do plano promocional"
+            "Mais de uma mensalidade do plano de 100 Mbps"
           ],
           [
             "Brasil, Residencial Max, contrato de 12 meses (Alto Paraíso de Goiás, GO)",
-            "Kit de R$ 49 + 1ª mensalidade de R$ 174,30 (R$ 223,30)",
+            "Kit de R$ 49 + 1ª mensalidade de R$ 249 (R$ 298)",
             "Mesmo pedido + R$ 200 de crédito na fatura",
-            "Depois de dois meses, R$ 200 voltam como crédito na fatura; o pedido não muda"
+            "Depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura; o pedido não muda"
           ],
           [
-            "Brasil, área em pré-venda (Av. Paulista, SP)",
-            "Depósito de R$ 275 + mensalidade cheia de R$ 189",
-            "Confira se o aviso de indicação aparece no pedido de pré-venda",
-            "R$ 200 passam de uma mensalidade cheia"
+            "Brasil, Residencial 100 Mbps (Av. Paulista, SP)",
+            "Mini X a R$ 299 + R$ 207,90/mês",
+            "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
+            "Quase uma mensalidade do plano de 100 Mbps"
           ],
           [
             "Portugal, Residencial 100 Mbps (Lisboa)",
-            "Aluguer de 0 € + 24,50 €/mês (envio de 20 € hoje)",
+            "Aluguer de 0 € + 35 €/mês (envio de 20 € hoje)",
             "Mesmo pedido + 45 € de crédito após 2 ciclos pagos",
-            "Quase 2 mensalidades do plano 100 Mbps"
+            "Uma mensalidade do 100 Mbps e mais 10 €"
           ]
         ]
       },
@@ -107,8 +107,8 @@
                 "value": "R$ 299, sem contrato de 12 meses"
               },
               {
-                "label": "Mensalidade promocional (30% de desconto)",
-                "value": "R$ 132,30/mês"
+                "label": "Mensalidade do 100 Mbps",
+                "value": "R$ 189/mês"
               },
               {
                 "label": "Crédito pelo link após 2 ciclos pagos",
@@ -117,7 +117,7 @@
               }
             ],
             "totalLabel": "O que você paga no pedido",
-            "totalValue": "R$ 299; depois de dois meses, R$ 200 voltam como crédito na fatura",
+            "totalValue": "R$ 299; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
             "note": "Você paga o mesmo valor do site oficial e mantém 30 dias para devolver."
           },
           {
@@ -128,8 +128,8 @@
                 "value": "R$ 49, contrato de 12 meses"
               },
               {
-                "label": "1ª mensalidade promocional",
-                "value": "R$ 174,30"
+                "label": "1ª mensalidade",
+                "value": "R$ 249"
               },
               {
                 "label": "Crédito pelo link após 2 ciclos pagos",
@@ -138,7 +138,7 @@
               }
             ],
             "totalLabel": "O que você paga no pedido",
-            "totalValue": "R$ 49 + 1ª mensalidade de R$ 174,30; depois de dois meses, R$ 200 voltam como crédito na fatura",
+            "totalValue": "R$ 49 + 1ª mensalidade de R$ 249; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
             "note": "O Max exige 12 meses: a saída antecipada tem multa de até R$ 1.099."
           },
           {
@@ -182,7 +182,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
         "alt": "Tela do pedido no site oficial da Starlink com a indicação aplicada, os 30% de desconto e o total a pagar no dia",
-        "caption": "Pedido no site oficial com o link de indicação aplicado (endereço escondido).",
+        "caption": "Captura de uma promoção anterior: pedido no site oficial com o link de indicação aplicado (endereço escondido).",
         "objectFit": "contain"
       }
     },
@@ -216,7 +216,7 @@
     {
       "heading": "Pedir pelo link compromete algo? O teste de 30 dias",
       "paragraphs": [
-        "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade (entrega ou pré-venda) e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
+        "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade no seu endereço e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
         "Depois do pagamento, a Starlink dá 30 dias para devolver, e nas telas do Max que consultamos isso vem escrito no bloco do equipamento. Se a antena não funcionar no seu telhado, cancele e devolva o kit dentro do prazo, conforme os termos da página. No Max com kit de R$ 49, confira a multa por saída antecipada depois desses 30 dias.",
         "É por isso que o link vem antes do teste: a indicação só conta no pedido original. Quem testa sem ele paga o mesmo no primeiro dia e perde os R$ 200 se decidir ficar com a antena."
       ],
@@ -263,16 +263,16 @@
       ]
     },
     {
-      "heading": "E a oferta da Black Friday?",
+      "heading": "Promoções e o crédito da indicação",
       "paragraphs": [
-        "Na tela do Residencial Max que consultamos, a indicação apareceu junto dos 30% na mensalidade. Veja a [conta da Black Friday Starlink](/reviews/black-friday-starlink) e consulte a oferta do seu endereço.",
-        "Em Portugal, o pedido com a nossa indicação também trazia os 30% de desconto nos planos de serviço, com prazo para o registo. No Residencial 100 Mbps, o kit saía com custo inicial de 0 €, em aluguel: quem cancela devolve o equipamento.",
-        "Na tela do 100 Mbps em Alto Paraíso de Goiás, o resumo do pedido mostrou R$ 189 menos o ajuste de 30%, o Mini X de R$ 499 com R$ 200 de desconto (R$ 299 no total) e nenhuma linha de contrato de 12 meses no equipamento. No Max, o kit saiu a R$ 49 com contrato de 12 meses. Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena). A promoção de 30% vai até 30 de novembro nos endereços elegíveis."
+        "Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades. Veja o [guia da oferta atual](/reviews/black-friday-starlink) para saber o que vale no seu endereço.",
+        "O crédito da indicação e o desconto são coisas separadas. A indicação entra na fatura depois de dois ciclos pagos; o desconto aparece no pedido. Confira os dois antes de pagar.",
+        "Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
         "alt": "Resumo do pedido do Residencial Max no site da Starlink: R$ 249 menos R$ 74,70, Mini X de R$ 99 menos R$ 50 e a pergunta sobre o prazo de 12 meses",
-        "caption": "Resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
+        "caption": "Captura de uma promoção anterior: resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
         "objectFit": "portrait",
         "aspectRatio": 0.4953
       }
@@ -287,14 +287,14 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+        "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
         "Como funciona a indicação da Starlink? Faça o pedido em starlink.com pelo link. Confira a indicação aplicada, ative o kit e mantenha o serviço elegível em dia por dois ciclos mensais completos.",
         "Quanto vale a indicação da Starlink? Na tela brasileira com a nossa indicação, apareceu R$ 200 para quem assina. Confira o valor no seu pedido.",
         "Quando cai a recompensa da Starlink? A central de ajuda informa que a emissão pode começar a partir de 60 dias da ativação, se a indicação cumprir as condições do programa.",
         "A indicação vale no Mercado Livre? O programa exige a compra diretamente em starlink.com pelo link.",
         "Já fui cliente, posso usar o link? A recompensa é para quem assina a Starlink pela primeira vez.",
         "O link de indicação funciona fora do Brasil? Funciona. Pela central de ajuda da Starlink, a indicação vale na maioria dos países onde ela vende, e o valor depende do país em que a pessoa se cadastra. Nos Estados Unidos, o pedido com o nosso link mostrou US$ 100 para quem assina.",
-        "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço, junto dos 30% de desconto nos planos. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
+        "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
         "Dá para incluir a indicação depois de pagar? Não. A Starlink exige que a indicação conste no pedido original, feito em starlink.com por um link de indicação, antes do pagamento."
       ]
     }
