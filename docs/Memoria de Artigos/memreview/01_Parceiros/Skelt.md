@@ -3,13 +3,12 @@ parceiro: "Skelt"
 slug_cupom: "skelt"
 fonte_dados_comerciais: "src/lib/couponsData.ts"
 status_parceria: "ativo"
-revisao_geral_ate: "2027-01-21"
+revisao_geral_ate: "2027-03-03"
 ---
 
 # Dossiê Factual: Skelt
 
-Parceria iniciada em 21/10/2026 com a página `/cupons/skelt`, ainda sem artigo. Fica na
-prateleira de beleza de `/cupons`, junto da YesStyle.
+Parceria iniciada em 21/10/2026 com `/cupons/skelt` e pacote editorial ativo em `/reviews/loja/skelt`. Fica na prateleira de beleza de `/cupons`.
 
 ---
 
@@ -17,44 +16,33 @@ prateleira de beleza de `/cupons`, junto da YesStyle.
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `SKEMCASACOMCECILIA`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `skelt`) | 2026-10-21 | 2026-11-21 | Vale também em produto já em promoção e em kits e combos (teste de 21/10). No checkout, a promoção se chama "10% de desconto INBAZZ" | Alta |
-| Soma com os 5% de desconto do Pix e vale em todas as formas de pagamento | condicao_comercial_volatil | Teste de carrinho de 21/10/2026 (promoção "5% OFF no Pix" da loja) | 2026-10-21 | 2026-11-21 | O Pix entrou depois do cupom, sobre o total já com desconto | Alta |
-| Um cupom por pedido | condicao_comercial_volatil | Teste de carrinho de 21/10/2026 | 2026-10-21 | 2026-11-21 | Aplicar o `PRIMEIRA10` da loja trocou o nosso cupom | Alta |
-| O mínimo dos brindes conta o pedido depois dos descontos | condicao_comercial_volatil | skelt.com.br/politica-de-brindes | 2026-10-21 | 2026-11-21 | O cupom e o Pix podem tirar o brinde do carrinho. Em 21/10, o brinde era um Body Splash Mystic Bloom | Alta |
-| Frete grátis: sem mínimo no Sul, Sudeste e Centro-Oeste e em 12 cidades; R$ 199 no Norte e Nordeste | condicao_comercial_volatil | skelt.com.br/politica-de-frete | 2026-11-22 | 2026-12-22 | Sobre o valor final do pedido. Cidades sem mínimo: São Paulo, Belo Horizonte, Santo André, Goiânia, Niterói, Barueri, São Caetano do Sul, Taboão da Serra, São José dos Pinhais, Curitiba, Vitória e Balneário Camboriú | Alta |
-| Link de afiliado: `https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz` | condicao_comercial_volatil | Bruno, 21/10/2026; `offerUrl` em `src/lib/couponsData.ts` | 2026-10-21 | 2026-11-21 | Vai exatamente como veio | Alta |
-| Link de afiliado da marca no Mercado Livre: `https://meli.la/2unTb7k` | condicao_comercial_volatil | Bruno, 21/10/2026; `mercadoLivreUrl` no FAQ | 2026-10-21 | 2026-11-21 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio | Alta |
-
-Teste de carrinho em 2026-10-21, pela API pública do checkout da VTEX (sem dados pessoais e sem
-finalizar): Body Splash Solar Muse (R$ 99,90) e Mousse Autobronzeador (R$ 119,90), R$ 219,80 de
-tabela. Com a promoção da loja "OUT/26 FLASH SALE 10% OFF em todo site", R$ 197,82; com o cupom,
-R$ 178,04 (−R$ 19,78); no Pix, R$ 169,13. Num segundo carrinho, Kit Iniciante e Linha Completa
-Amalfi Sunset foram de R$ 443,50 para R$ 359,24.
+| Cupom `SKEMCASACOMCECILIA`: **10% OFF** em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `skelt`) | 2026-12-03 | 2027-01-03 | Em `03/12/2026`, aplicou `10% de desconto INBAZZ` em preço cheio (`R$ 119,90 -> R$ 107,91`), kit com 20% OFF (`R$ 104,72 -> R$ 94,25`), perfumaria com 15% OFF (`R$ 84,92 -> R$ 76,43`) e Dark com 60% OFF (`R$ 51,96 -> R$ 46,76`). Em picos como a Black Friday (`18/11–01/12`), reduziu temporariamente para 5% | Alta |
+| Desconto adicional no Pix sobre o total já com cupom | condicao_comercial_volatil | Vitrine e checkout de `skelt.com.br` | 2026-12-03 | 2027-01-03 | A promoção ativa chama-se `"NOV/26 | 10% OFF no Pix"` (era `5%` em outubro). Não cravar percentual fixo de Pix em prosa atemporal; manter `%` apenas em tabelas datadas | Alta |
+| Um cupom por pedido | condicao_comercial_volatil | Sacola VTEX (`skelt.com.br/checkout/#/cart`) | 2026-12-03 | 2027-03-03 | Aplicar outro código da loja substitui o anterior | Alta |
+| **Frete grátis a partir de R$ 180,00 para todo o Brasil**, sobre o valor final após todos os descontos | condicao_comercial_volatil | `skelt.com.br/politica-de-frete` e sacola VTEX | 2026-12-03 | 2027-01-03 | Substituiu a antiga regra regional. Tanto o cupom quanto o Pix reduzem o valor considerado para o piso de R$ 180 (`R$ 189,70 -> R$ 170,73` pós-cupom perdeu o frete grátis em SP, Curitiba e Salvador) | Alta |
+| Mínimo dos brindes conta o valor final após todos os descontos (cupom e Pix inclusive) | condicao_comercial_volatil | `skelt.com.br/politica-de-brindes` | 2026-12-03 | 2027-01-03 | Em `03/12`, brinde `Body Cream Velvet Milano` acima de R$ 249 líquidos | Alta |
+| Troca sem defeito em **20 dias corridos** (embalagem original, sem uso) e com defeito em **45 dias**; 1ª devolução grátis via `skelt.troque.app.br` | fato_oficial | `skelt.com.br/institucional/politica-de-troca` | 2026-12-03 | 2027-03-03 | Reembolso em até 7 dias úteis após recebimento e conferência; atendimento em `contato@skelt.com.br` e WhatsApp `(41) 3042-4721` | Alta |
+| Link de afiliado: `https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz` | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-10-21 | 2027-03-03 | Produtos citados levam a mesma query string UTM com `rel="sponsored"` | Alta |
+| Link oficial no Mercado Livre: `https://meli.la/2unTb7k` | condicao_comercial_volatil | Bruno, 21/10/2026 | 2026-10-21 | 2027-03-03 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio | Alta |
 
 ---
 
-## 2. Fatos Oficiais & Catálogo (Estáveis)
+## 2. Fatos Oficiais, Societários, Reputação & Catálogo
 
 | Fato / Especificação | Tipo | Fonte | Consultado Em | Rever Até | Notas |
 |---|---|---|---|---|---|
-| Autobronzeador (mousse, água, gel, bifásico e versões Dark), body splash, body cream, creme para mãos, perfume para cabelos, maquiagem corporal e kits | fato_oficial | Site oficial skelt.com.br | 2026-10-21 | 2027-01-21 | — |
-| Marca de Curitiba, criada em 2017 por Gabriel Beleze; linha vegana e cruelty-free | fato_oficial | skelt.com.br/sobre-a-skelt | 2026-10-21 | 2027-01-21 | O site diz "marca de autobronzeadores líder no Brasil": não repetir sem fonte independente |
-| SKELT BEAUTY BRANDS S/A, CNPJ 38.290.785/0001-57, sede em Curitiba (PR) | fato_oficial | Rodapé do site oficial | 2026-10-21 | 2027-01-21 | Conferir na Receita antes de citar num artigo |
-| Loja na VTEX; até 3x sem juros no cartão; Pix, Apple Pay e Pagaleve | fato_oficial | Checkout do site oficial | 2026-10-21 | 2027-01-21 | — |
+| `SKELT BEAUTY BRANDS S/A`, CNPJ `38.290.785/0001-57`, Rua Heitor Stockler de França, 396, 23º andar, Centro Cívico, Curitiba/PR | fato_oficial | Rodapé de `skelt.com.br` e Receita | 2026-12-03 | 2027-06-03 | Criada em 2017 em Curitiba por Gabriel Beleze; linha declarada vegana e cruelty-free |
+| Perfil no Reclame Aqui (`reclameaqui.com.br/empresa/skelt-cosmeticos/`, CNPJ `17.616.018/0001-15` da `Beleze & Oliveira`, da qual a S/A é sócia): **RA1000**, nota **8,5/10** nos 6 meses (`jun–nov/2026`, `657` recebidas, `98,6%` respondidas, `347` avaliadas, `91,4%` resolvidas, `77,2%` voltariam, consumidor `7,31`, `7d 8h`); `12m` **RA1000 8,4**, `Geral` **RA1000 8,4** (`26,24%` produto não recebido) | reputacao_volatil | `reclameaqui.com.br/empresa/skelt-cosmeticos/` | 2026-12-03 | 2027-01-03 | Atenção: `/empresa/skelt/` retorna HTTP 404 |
+| Catálogo em `03/12/2026`: `98` produtos ativos (`93` disponíveis; `Protetor Solar Instant Bronzer 477`, `Removedor 18`, `Autobronzeador Facial 11`, `Spray Gradual 2` e `Kit Body & Face 33` sem disponibilidade na consulta). `Iluminador Glow Stick FPS 65` (`17 g`, `FPUVA 22`, `/iluminador-glow-stick-fps-65-17g/p`) disponível | fato_oficial | API pública VTEX | 2026-12-03 | 2027-01-03 | Dossiê detalhado de Fase 1, Fase 2 e fichas `perfume-para-cabelo-skelt` + `SF3` em `02_Artigos/skelt-reforco-fatos-0312.md` |
 
 ---
 
 ## 3. Alertas Editoriais
 
-- Nos artigos deste parceiro, usar `affiliate: "skelt"` e link relativo para `/cupons/skelt`,
-  conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`. Os artigos de onboarding passam primeiro pela pauta
-  (Job 1) e depois pela sessão de artigos.
-- **Links de produto (Bruno, 23/10/2026):** produto citado num artigo leva o link oficial da página com a mesma UTM do `offerUrl` (`?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz`) e `rel="sponsored"`. Ex.: `https://www.skelt.com.br/autobronzeador-em-mousse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz`.
-- **Fotos oficiais (Bruno, 23/10/2026):** as fotos de produto do catálogo (`skelt.vteximg.com.br`) podem ser baixadas para os artigos. Ficam fora as de "antes e depois" e as que trazem "aprovado por dermatologistas" ou "líder".
-- **Catálogo por leitura direta:** a busca pública da VTEX (`/api/catalog_system/pub/products/search/<termo>`) traz preço, estoque, especificações (Intensidade, Duração, Nível, Área, Benefícios) e imagens; `O=OrderByTopSaleDESC` dá a ordem de mais vendidos. Em 23/10/2026, 9 dos 10 mais vendidos do site eram da linha de fragrâncias (4 body splashes, hidratantes, perfume para cabelos e duo); o número "8 de 10 body splashes", registrado antes, estava errado.
-- **Comparativos (Bruno, 23/10/2026):** a concorrente (Best Bronze, primeira em "skelt ou") entra sem link, cupom, foto ou print, como a Growth e a Dux nos suplementos; Reclame Aqui da concorrente fora. Briefing [[skelt-ou-best-bronze]].
-- Nunca citar o `PRIMEIRA10` ou outro cupom da loja como alternativa ao nosso, salvo na pergunta
-  que explica que eles não somam.
+- Usar `affiliate: "skelt"` e link relativo para `/cupons/skelt`, conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`.
+- Nunca cravar `%` de Pix em prosa atemporal (a loja alterna entre `5%` e `10%` por campanha); deixar a porcentagem apenas em tabelas datadas e avisar que tanto o cupom quanto o Pix abatem do valor considerado para os pisos de frete grátis (`R$ 180`) e brinde (`R$ 249`).
+- Nunca citar palavras de estoque (`em estoque`, `esgotado`, `indisponível`) nem cupons da própria loja/influenciadoras.
+- Respostas rápidas enxutas: opções, para quem é cada uma e vantagem objetiva + `SKEMCASACOMCECILIA` (`10% OFF`), deixando tabelas e minúcias para os capítulos.
 
 ---
 
@@ -65,7 +53,4 @@ Amalfi Sunset foram de R$ 443,50 para R$ 359,24.
 | `/images/about/partners/skelt.png` | Logo oficial do cabeçalho do site (SVG), 300 × 114 | Parceiros comerciais no `/sobre` | Identificação da marca parceira |
 | `/images/about/partners/skelt-icon.png` | O "s" do logo oficial (SVG), centralizado em 256 × 256 sobre branco | Bolinha da home, chip e imagem de compartilhamento | Identificação da marca parceira |
 | `/images/logos/watermarks/skelt.webp` | Logo oficial (SVG), 480 × 183 | Marca-d'água da página e dos cards | Identificação da marca parceira |
-| `/images/logos/bolinhas/skelt.png` | Logo SVG do cabeçalho do site (`https://skelt.vtexassets.com/assets/vtex/assets-builder/skelt.theme-skelt/2.0.39/logo/logo-black___3b0a463e584692cba903c13aa9e9cabb.svg`), baixado em 2026-11-11. Recortado o "s" do logo "skelt", em 512 × 512 transparente (96% da altura) | Bolinha da home e de /reviews | Identificação da marca parceira |
-
-Os logos estão no CDN e no mapa de entrega. Para trocar um logo, criar arquivo com nome novo,
-conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+| `/images/logos/bolinhas/skelt.png` | Logo SVG do cabeçalho do site, recortado o "s" em 512 × 512 transparente | Bolinha da home e de `/reviews` | Identificação da marca parceira |

@@ -3,7 +3,7 @@
   "slug": "skelt-reclame-aqui-nota-reputacao",
   "bodyDatesReason": "reclame-aqui",
   "title": "Skelt no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
-  "seoTitle": "Skelt no Reclame Aqui: nota 8,4, RA1000 e reclamações",
+  "seoTitle": "Skelt no Reclame Aqui: nota, selo RA1000 e reclamações",
   "type": "Análise de Reputação",
   "category": "confianca-reputacao",
   "reviewKind": "editorial",
@@ -14,10 +14,10 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "A Skelt tem RA1000, nota 8,4 e 91,6% das reclamações resolvidas no Reclame Aqui. Veja o que a nota mede, as queixas mais citadas e o que fazer se o pedido der problema.",
-  "metaDescription": "O SKEMCASACOMCECILIA dá 10% OFF na Skelt. No Reclame Aqui: RA1000, nota 8,4 e 91,6% resolvidas em 6 meses. Veja as queixas e o que conferir.",
+  "description": "A Skelt mantém o selo RA1000 no Reclame Aqui. Veja a nota atual por período, o que mais gera reclamação e como acionar troca ou reembolso se precisar.",
+  "metaDescription": "Use SKEMCASACOMCECILIA para 10% OFF na Skelt. Veja a nota atual e o selo RA1000 no Reclame Aqui, as principais queixas e como acionar a loja.",
   "publishedAt": "21 de outubro de 2026",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "publishedAtISO": "2026-10-21",
   "draft": false,
   "isNew": false,
@@ -29,7 +29,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Skelt tem RA1000, a faixa máxima do Reclame Aqui, nota 8,4 e 100% das reclamações respondidas nos últimos 6 meses. O ponto de atenção são as queixas de produto com defeito e de atendimento. Para comprar, o cupom SKEMCASACOMCECILIA dá 10% OFF em todo o site oficial."
+        "A Skelt mantém o selo máximo RA1000 e nota 8,5/10 nos últimos 6 meses do Reclame Aqui. O principal cuidado está em acompanhar a entrega e conferir o produto ao receber; para comprar no site oficial, o cupom SKEMCASACOMCECILIA dá 10% OFF."
       ]
     },
     {
@@ -45,7 +45,7 @@
         "A tabela traz as cinco janelas do perfil. A de 6 meses é a mais recente; a Geral soma todo o período do perfil."
       ],
       "comparisonTable": {
-        "caption": "Perfil Skelt Cosméticos no Reclame Aqui, leitura de 22/11/2026. A janela de 12 meses vai de 01/11/2025 a 31/10/2026.",
+        "caption": "Perfil Skelt Cosméticos no Reclame Aqui, leitura de 03/12/2026. Os 6 meses cobrem 01/06 a 30/11/2026; os 12 meses cobrem 01/12/2025 a 30/11/2026.",
         "headers": [
           "Indicador",
           "6 meses",
@@ -65,7 +65,7 @@
           ],
           [
             "Nota",
-            "8,4",
+            "8,5",
             "8,4",
             "8,4",
             "8,6",
@@ -73,64 +73,64 @@
           ],
           [
             "Reclamações recebidas",
-            "608",
-            "1.133",
-            "1.204",
-            "608",
-            "2.864"
+            "657",
+            "1.181",
+            "1.202",
+            "607",
+            "2.952"
           ],
           [
             "Respondidas",
-            "100%",
-            "100%",
+            "98,6%",
+            "99,2%",
             "99,4%",
             "99,2%",
-            "98,8%"
+            "98,3%"
           ],
           [
             "Resolvidas",
-            "91,6%",
+            "91,4%",
             "91,5%",
             "90,9%",
-            "91%",
-            "91,3%"
+            "90,9%",
+            "91,4%"
           ],
           [
             "Voltariam a fazer negócio",
-            "75,9%",
-            "75%",
+            "77,2%",
+            "75,2%",
             "76,6%",
-            "77,3%",
+            "77,2%",
             "76,4%"
           ],
           [
             "Reclamações avaliadas",
-            "346",
-            "612",
-            "584",
-            "345",
-            "1.500"
+            "347",
+            "615",
+            "583",
+            "344",
+            "1.526"
           ],
           [
             "Nota do consumidor",
-            "7,18",
-            "7,12",
-            "7,05",
-            "7,66",
+            "7,31",
+            "7,14",
+            "7,04",
+            "7,65",
             "7,24"
           ],
           [
             "Tempo médio de resposta",
-            "8 dias e 1 hora",
-            "7 dias e 11 horas",
+            "7 dias e 8 horas",
+            "7 dias e 12 horas",
             "18 dias e 21 horas",
-            "10 dias e 13 horas",
-            "13 dias e 5 horas"
+            "10 dias e 11 horas",
+            "12 dias e 22 horas"
           ]
         ]
       },
       "postParagraphs": [
-        "A nota de reputação (8,4 nos 6 meses) é a avaliação do Reclame Aqui sobre o atendimento da empresa às reclamações. A nota do consumidor (7,18 nos 6 meses) é a média que cada pessoa deu ao caso depois de resolvido. São medidas diferentes, e nenhuma delas avalia a qualidade do produto."
+        "A nota de reputação (8,5 nos 6 meses) é a avaliação do Reclame Aqui sobre o atendimento da empresa às reclamações. A nota do consumidor (7,31 nos 6 meses) é a média atribuída por quem avaliou o desfecho do próprio caso. São medidas diferentes, e nenhuma delas avalia a eficácia cosmética do produto."
       ]
     },
     {
@@ -139,17 +139,17 @@
         "Pelo que o perfil mostra, estes são os pontos a favor da Skelt:"
       ],
       "bullets": [
-        "**Selo:** RA1000, a faixa máxima, nas cinco janelas do perfil, e o perfil aparece como empresa verificada.",
-        "**Resposta:** 100% das reclamações respondidas em 6 e em 12 meses, e 98,8% no histórico geral.",
-        "**Solução:** 91,6% das reclamações avaliadas nos 6 meses foram marcadas como resolvidas, e 75,9% de quem avaliou voltaria a fazer negócio.",
-        "**Avaliação de compra:** 4,6 de 5, a partir de 1.281 avaliações verificadas no RA Reviews, que é outra conta, feita com quem comprou."
+        "**Selo:** RA1000, a faixa máxima da plataforma, nas cinco janelas do perfil, além do selo de empresa verificada.",
+        "**Resposta:** 98,6% das reclamações respondidas nos últimos 6 meses, 99,2% em 12 meses e 98,3% no histórico geral.",
+        "**Solução:** 91,4% das reclamações avaliadas nos 6 meses foram marcadas como resolvidas, e 77,2% de quem avaliou voltaria a fazer negócio.",
+        "**Avaliação de compra:** 4,6 de 5 no RA Reviews, índice separado medido entre compradores verificados."
       ]
     },
     {
       "heading": "O que mais aparece nas reclamações",
       "paragraphs": [
-        "Na aba Geral, que reúne até 3 anos de reclamações, o Reclame Aqui lista o que mais se repete. Produto com defeito lidera entre os problemas, com 26,53%. Entre as categorias, problemas com o atendimento aparecem em 19,76%, e, entre os produtos e serviços citados, os canais de atendimento ficam em 12,53%.",
-        "Duas ressalvas. Os 608 casos recebidos nos 6 meses são um número absoluto: sem o total de pedidos do período, não dá para transformá-los em taxa de reclamação. E os índices de solução e de quem voltaria a comprar valem só para as 346 reclamações avaliadas, não para todos os clientes."
+        "Na aba Geral, que reúne até 3 anos de histórico (2.952 reclamações em 03/12/2026), Produto não recebido lidera entre os problemas específicos com 26,24% (775 registros), seguido de perto por Produto com defeito (768) e Atraso na entrega (465). Entre as categorias gerais, Problemas com o Atendimento soma 19,36% (572) e, em produtos ou serviços, Canais de Atendimento responde por 12,32% (364).",
+        "Duas ressalvas importantes: as 657 reclamações recebidas nos 6 meses são um número absoluto que, sem o total de pedidos expedidos pela marca, não permite calcular taxa de falha; além disso, os percentuais de solução e de recompra refletem apenas as 347 reclamações avaliadas pelos consumidores."
       ],
       "images": [
         {
@@ -180,8 +180,8 @@
     {
       "heading": "Vale a pena comprar na Skelt?",
       "paragraphs": [
-        "Pelos dados, sim: a Skelt tem o selo máximo, respondeu a 100% das reclamações nos últimos 12 meses e resolve a maioria das que são avaliadas. O ponto de atenção é o produto com defeito e o atendimento, que concentram as queixas. Confira o produto ao receber e abra o chamado cedo se algo estiver errado.",
-        "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com os 5% de desconto do Pix da loja. Vale um cupom por pedido.",
+        "Pelos dados públicos, sim: a Skelt sustenta o selo RA1000 em todas as janelas, responde a quase todas as queixas e mantém resolução acima de 90% entre as avaliadas. O cuidado prático está em acompanhar o rastreio da entrega e conferir o frasco logo que chegar.",
+        "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com o desconto adicional do Pix anunciado pela loja. Vale um cupom por pedido.",
         "Cole SKEMCASACOMCECILIA no campo de cupom de desconto do carrinho ou do checkout do site oficial e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, onde vale o preço do anúncio, e a Skelt não tem aplicativo. O passo a passo está em [Cupom Skelt: como usar o SKEMCASACOMCECILIA](/reviews/cupom-skelt-como-usar), e as regras, no [cupom Skelt](/cupons/skelt)."
       ],
       "emphasis": "Se o RA1000 era o que faltava para você decidir, eu compraria: o histórico de respostas é bom, e eu só pediria o cuidado de conferir o produto assim que chegar.",
@@ -211,10 +211,10 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
-        "A Skelt é confiável segundo o Reclame Aqui? O perfil mostra RA1000 nos últimos 6 meses e nos 12 meses, com nota 8,4 nas duas janelas. Esses números vêm só das reclamações registradas na plataforma e não avaliam a qualidade dos produtos.",
-        "Qual a nota da Skelt no Reclame Aqui? A nota de reputação é 8,4 nos 6 meses, nos 12 meses e na aba Geral. A nota do consumidor, que é outra medida, é 7,18 nos 6 meses.",
-        "A Skelt responde às reclamações? Sim. Nos últimos 6 meses, 100% foram respondidas, e 91,6% das avaliadas foram marcadas como resolvidas.",
-        "O que fazer se o pedido da Skelt tiver defeito ou não chegar? Escreva para contato@skelt.com.br ou chame no WhatsApp (41) 3042-4721, com o número do pedido e o CPF. Se for defeito, envie fotos e vídeos do produto e do lote."
+        "A Skelt é confiável segundo o Reclame Aqui? O perfil Skelt Cosméticos mantém o selo RA1000 nos últimos 6 meses, nos 12 meses e no histórico geral. Esses números medem o atendimento pós-venda na plataforma, não o desempenho cosmético.",
+        "Qual a nota da Skelt no Reclame Aqui? Na leitura mais recente, a nota de reputação é 8,5 nos últimos 6 meses e 8,4 nos 12 meses e na aba Geral, enquanto a nota média do consumidor nos 6 meses é 7,31.",
+        "A Skelt responde às reclamações? Sim. Nos últimos 6 meses, 98,6% das queixas registradas foram respondidas, e 91,4% das avaliadas tiveram o problema resolvido.",
+        "O que fazer se o pedido da Skelt tiver defeito ou atrasar? Escreva para contato@skelt.com.br ou chame no WhatsApp (41) 3042-4721, informando o número do pedido e o CPF. Em caso de avaria, envie fotos e vídeos do produto e do lote."
       ]
     }
   ],

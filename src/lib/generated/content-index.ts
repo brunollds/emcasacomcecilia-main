@@ -141274,7 +141274,7 @@ const reviewsChunk0: unknown[] = [
     "description": "Quem opera a Skelt, o que os dois CNPJs ligados à marca mostram, como conferir o site oficial e o que a loja publica sobre trocas, reembolso, frete e pagamento.",
     "metaDescription": "O SKEMCASACOMCECILIA dá 10% OFF na Skelt. A loja é confiável? Veja a empresa por trás do site, os dois CNPJs, trocas, reembolso e frete grátis.",
     "publishedAt": "21 de outubro de 2026",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "publishedAtISO": "2026-10-21",
     "draft": false,
     "isNew": false,
@@ -141369,7 +141369,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "Para defeito, é obrigatório enviar fotos ou vídeos do produto e do lote. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso; o arrependimento de 7 dias vale de qualquer jeito.",
-          "Em compra pelo site, a loja pede o número do pedido e o CPF do titular da compra. A troca só é feita por produto de mesmo valor e que esteja disponível em estoque. A primeira devolução é grátis, com o frete incluído. A devolução é feita pelo site skelt.troque.app.br, que gera um código dos Correios válido por 10 dias corridos.",
+          "Em compra pelo site, a loja pede o número do pedido e o CPF do titular da compra. A troca só é feita por produto de mesmo valor e que esteja disponível no site. A primeira devolução é grátis, com o frete incluído. A devolução é feita pelo site skelt.troque.app.br, que gera um código dos Correios válido por 10 dias corridos.",
           "O reembolso sai em até 7 dias úteis, contados do recebimento do produto e depois de conferido na central. A política não separa esse prazo por forma de pagamento.",
           "Na compra pela internet, a lei dá 7 dias de arrependimento (Código de Defesa do Consumidor, art. 49). A política da loja não publica prazo próprio para isso, então a lei é a referência."
         ]
@@ -141377,7 +141377,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Como funciona o frete grátis?",
         "paragraphs": [
-          "A política de frete do site divide o frete grátis por região e avisa que pode mudar sem aviso:"
+          "A política de frete publicada no site estabelece uma faixa única nacional e avisa que pode ser alterada sem aviso prévio:"
         ],
         "comparisonTable": {
           "headers": [
@@ -141386,24 +141386,20 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Sul, Sudeste e Centro-Oeste",
-              "Sem valor mínimo"
-            ],
-            [
-              "Norte e Nordeste",
-              "A partir de R$ 199"
+              "Todo o Brasil",
+              "Pedidos com valor final a partir de R$ 180,00"
             ]
           ]
         },
         "postParagraphs": [
-          "No Sul, no Sudeste e no Centro-Oeste, o frete grátis vale sem valor mínimo, inclusive em São Paulo, Belo Horizonte, Curitiba e Goiânia. No Norte e no Nordeste, o mínimo vale sobre o valor final do pedido.",
-          "Os brindes têm regra própria. O valor mínimo da campanha conta o pedido depois dos descontos. Por isso, um cupom ou o Pix que baixe o total abaixo do mínimo tira o brinde do carrinho. Num exemplo do próprio site, a campanha começava em R$ 249."
+          "O piso de R$ 180,00 vale sobre o valor final do pedido, já descontados o cupom e eventual abatimento do Pix. Abaixo desse patamar, o valor e o prazo da entrega são calculados pelo CEP na sacola.",
+          "Os brindes seguem a mesma lógica: o valor mínimo da campanha considera o total líquido depois de cupons, promoções e Pix. Num exemplo da própria Política de Brindes, um pedido que caia abaixo de R$ 249 após os descontos deixa de levar o brinde."
         ]
       },
       {
         "heading": "Quais formas de pagamento e canais de atendimento a loja tem?",
         "paragraphs": [
-          "A loja aceita Pix, cartões Visa, Mastercard, Elo, Hipercard, Diners e American Express, Apple Pay, Vale e Pagaleve Pix Mensal. O Pix tem 5% de desconto da própria loja. O número de parcelas sem juros muda de produto para produto, então confira no checkout."
+          "A loja aceita Pix, cartões Visa, Mastercard, Elo, Hipercard, Diners e American Express, Apple Pay, Vale e Pagaleve Pix Mensal. A Skelt anuncia desconto adicional para pagamentos no Pix sobre o total do pedido, e o número de parcelas sem juros varia conforme o valor da compra no checkout."
         ],
         "postParagraphs": [
           "Para falar com a loja, use o e-mail contato@skelt.com.br ou o WhatsApp (41) 3042-4721. O site diz que responde em até 48 horas úteis. A página de contato e a política de troca dão horários diferentes de atendimento, e o Reclame Aqui traz um terceiro. Confira o horário no canal que você usar."
@@ -141419,7 +141415,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vale a pena comprar na Skelt?",
         "paragraphs": [
           "Do lado da empresa, a Skelt mostra o que um comprador procura: uma S/A ativa com CNPJ no rodapé, sede em Curitiba, regras de troca e de frete publicadas e canais de atendimento. O perfil do Reclame Aqui está em nome de outra empresa, que tem a S/A como sócia. O site declara que os produtos são 100% veganos e não são testados em animais; é uma afirmação da marca, não uma certificação de terceiros.",
-          "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras feitas com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com as promoções do site e com os 5% do Pix da loja. A loja aceita um cupom por pedido.",
+          "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras feitas com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com as promoções do site e com o desconto do Pix anunciado pela loja. A loja aceita um cupom por pedido.",
           "Para aplicar, cole SKEMCASACOMCECILIA no campo de cupom de desconto do carrinho ou do checkout do site oficial e aplique; o resumo do pedido mostra o desconto. O cupom não vale no Mercado Livre, onde vale o preço do anúncio, e a Skelt não tem aplicativo. O passo a passo está em [como usar o cupom da Skelt](/reviews/cupom-skelt-como-usar), e as condições vigentes, na página do [cupom Skelt](/cupons/skelt)."
         ],
         "emphasis": "Pelo que a empresa publica, eu compraria no site oficial, conferindo o CNPJ do rodapé antes de pagar e guardando o número do pedido.",
@@ -141453,9 +141449,9 @@ const reviewsChunk0: unknown[] = [
           "Qual é o CNPJ da Skelt? O CNPJ da loja é o da SKELT BEAUTY BRANDS S/A, que está no rodapé do site. O que aparece no perfil do Reclame Aqui é o da BELEZE & OLIVEIRA, ligada à S/A por sociedade. Os dois constam na tabela deste artigo.",
           "O site skelt.com.br é o oficial? O endereço oficial é skelt.com.br. Confira o endereço na barra do navegador e compare o CNPJ do rodapé com a consulta pública da Receita.",
           "A Skelt tem telefone de atendimento? Tem WhatsApp, no número (41) 3042-4721, e o e-mail contato@skelt.com.br. O site diz que responde em até 48 horas úteis.",
-          "Quanto tempo tenho para trocar ou devolver um produto da Skelt? Sem defeito, 20 dias a partir da entrega; com defeito, 45 dias. A troca é só por produto de mesmo valor e em estoque. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso. Pela lei, a compra online tem 7 dias de arrependimento, independentemente dessa exigência.",
+          "Quanto tempo tenho para trocar ou devolver um produto da Skelt? Sem defeito, 20 dias a partir da entrega; com defeito, 45 dias. A troca é só por produto de mesmo valor e disponível no site. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso. Pela lei, a compra online tem 7 dias de arrependimento, independentemente dessa exigência.",
           "Quando o reembolso cai? Em até 7 dias úteis, contados do recebimento do produto e depois de conferido na central. A política não separa esse prazo por forma de pagamento.",
-          "A Skelt tem frete grátis? Tem. No Sul, no Sudeste e no Centro-Oeste, inclusive em São Paulo, Belo Horizonte e Curitiba, o frete é grátis sem valor mínimo. No Norte e no Nordeste, é grátis a partir de um mínimo que vale sobre o valor final do pedido, informado na política de frete da loja.",
+          "A Skelt tem frete grátis? Sim. Pela política vigente da loja, pedidos com valor final a partir de R$ 180 recebem frete grátis em todo o Brasil, contados depois dos descontos.",
           "O cupom vale no Mercado Livre? Não. Lá vale o preço do anúncio. O [link de compra da marca no Mercado Livre](https://meli.la/2unTb7k) abre antes a página da Cecília no Mercado Livre, como todo link meli.la."
         ]
       }
@@ -141489,7 +141485,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "skelt-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
     "title": "Skelt no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
-    "seoTitle": "Skelt no Reclame Aqui: nota 8,4, RA1000 e reclamações",
+    "seoTitle": "Skelt no Reclame Aqui: nota, selo RA1000 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -141500,10 +141496,10 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Skelt tem RA1000, nota 8,4 e 91,6% das reclamações resolvidas no Reclame Aqui. Veja o que a nota mede, as queixas mais citadas e o que fazer se o pedido der problema.",
-    "metaDescription": "O SKEMCASACOMCECILIA dá 10% OFF na Skelt. No Reclame Aqui: RA1000, nota 8,4 e 91,6% resolvidas em 6 meses. Veja as queixas e o que conferir.",
+    "description": "A Skelt mantém o selo RA1000 no Reclame Aqui. Veja a nota atual por período, o que mais gera reclamação e como acionar troca ou reembolso se precisar.",
+    "metaDescription": "Use SKEMCASACOMCECILIA para 10% OFF na Skelt. Veja a nota atual e o selo RA1000 no Reclame Aqui, as principais queixas e como acionar a loja.",
     "publishedAt": "21 de outubro de 2026",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "publishedAtISO": "2026-10-21",
     "draft": false,
     "isNew": false,
@@ -141515,7 +141511,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Skelt tem RA1000, a faixa máxima do Reclame Aqui, nota 8,4 e 100% das reclamações respondidas nos últimos 6 meses. O ponto de atenção são as queixas de produto com defeito e de atendimento. Para comprar, o cupom SKEMCASACOMCECILIA dá 10% OFF em todo o site oficial."
+          "A Skelt mantém o selo máximo RA1000 e nota 8,5/10 nos últimos 6 meses do Reclame Aqui. O principal cuidado está em acompanhar a entrega e conferir o produto ao receber; para comprar no site oficial, o cupom SKEMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -141531,7 +141527,7 @@ const reviewsChunk0: unknown[] = [
           "A tabela traz as cinco janelas do perfil. A de 6 meses é a mais recente; a Geral soma todo o período do perfil."
         ],
         "comparisonTable": {
-          "caption": "Perfil Skelt Cosméticos no Reclame Aqui, leitura de 22/11/2026. A janela de 12 meses vai de 01/11/2025 a 31/10/2026.",
+          "caption": "Perfil Skelt Cosméticos no Reclame Aqui, leitura de 03/12/2026. Os 6 meses cobrem 01/06 a 30/11/2026; os 12 meses cobrem 01/12/2025 a 30/11/2026.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -141551,7 +141547,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Nota",
-              "8,4",
+              "8,5",
               "8,4",
               "8,4",
               "8,6",
@@ -141559,64 +141555,64 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Reclamações recebidas",
-              "608",
-              "1.133",
-              "1.204",
-              "608",
-              "2.864"
+              "657",
+              "1.181",
+              "1.202",
+              "607",
+              "2.952"
             ],
             [
               "Respondidas",
-              "100%",
-              "100%",
+              "98,6%",
+              "99,2%",
               "99,4%",
               "99,2%",
-              "98,8%"
+              "98,3%"
             ],
             [
               "Resolvidas",
-              "91,6%",
+              "91,4%",
               "91,5%",
               "90,9%",
-              "91%",
-              "91,3%"
+              "90,9%",
+              "91,4%"
             ],
             [
               "Voltariam a fazer negócio",
-              "75,9%",
-              "75%",
+              "77,2%",
+              "75,2%",
               "76,6%",
-              "77,3%",
+              "77,2%",
               "76,4%"
             ],
             [
               "Reclamações avaliadas",
-              "346",
-              "612",
-              "584",
-              "345",
-              "1.500"
+              "347",
+              "615",
+              "583",
+              "344",
+              "1.526"
             ],
             [
               "Nota do consumidor",
-              "7,18",
-              "7,12",
-              "7,05",
-              "7,66",
+              "7,31",
+              "7,14",
+              "7,04",
+              "7,65",
               "7,24"
             ],
             [
               "Tempo médio de resposta",
-              "8 dias e 1 hora",
-              "7 dias e 11 horas",
+              "7 dias e 8 horas",
+              "7 dias e 12 horas",
               "18 dias e 21 horas",
-              "10 dias e 13 horas",
-              "13 dias e 5 horas"
+              "10 dias e 11 horas",
+              "12 dias e 22 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A nota de reputação (8,4 nos 6 meses) é a avaliação do Reclame Aqui sobre o atendimento da empresa às reclamações. A nota do consumidor (7,18 nos 6 meses) é a média que cada pessoa deu ao caso depois de resolvido. São medidas diferentes, e nenhuma delas avalia a qualidade do produto."
+          "A nota de reputação (8,5 nos 6 meses) é a avaliação do Reclame Aqui sobre o atendimento da empresa às reclamações. A nota do consumidor (7,31 nos 6 meses) é a média atribuída por quem avaliou o desfecho do próprio caso. São medidas diferentes, e nenhuma delas avalia a eficácia cosmética do produto."
         ]
       },
       {
@@ -141625,17 +141621,17 @@ const reviewsChunk0: unknown[] = [
           "Pelo que o perfil mostra, estes são os pontos a favor da Skelt:"
         ],
         "bullets": [
-          "**Selo:** RA1000, a faixa máxima, nas cinco janelas do perfil, e o perfil aparece como empresa verificada.",
-          "**Resposta:** 100% das reclamações respondidas em 6 e em 12 meses, e 98,8% no histórico geral.",
-          "**Solução:** 91,6% das reclamações avaliadas nos 6 meses foram marcadas como resolvidas, e 75,9% de quem avaliou voltaria a fazer negócio.",
-          "**Avaliação de compra:** 4,6 de 5, a partir de 1.281 avaliações verificadas no RA Reviews, que é outra conta, feita com quem comprou."
+          "**Selo:** RA1000, a faixa máxima da plataforma, nas cinco janelas do perfil, além do selo de empresa verificada.",
+          "**Resposta:** 98,6% das reclamações respondidas nos últimos 6 meses, 99,2% em 12 meses e 98,3% no histórico geral.",
+          "**Solução:** 91,4% das reclamações avaliadas nos 6 meses foram marcadas como resolvidas, e 77,2% de quem avaliou voltaria a fazer negócio.",
+          "**Avaliação de compra:** 4,6 de 5 no RA Reviews, índice separado medido entre compradores verificados."
         ]
       },
       {
         "heading": "O que mais aparece nas reclamações",
         "paragraphs": [
-          "Na aba Geral, que reúne até 3 anos de reclamações, o Reclame Aqui lista o que mais se repete. Produto com defeito lidera entre os problemas, com 26,53%. Entre as categorias, problemas com o atendimento aparecem em 19,76%, e, entre os produtos e serviços citados, os canais de atendimento ficam em 12,53%.",
-          "Duas ressalvas. Os 608 casos recebidos nos 6 meses são um número absoluto: sem o total de pedidos do período, não dá para transformá-los em taxa de reclamação. E os índices de solução e de quem voltaria a comprar valem só para as 346 reclamações avaliadas, não para todos os clientes."
+          "Na aba Geral, que reúne até 3 anos de histórico (2.952 reclamações em 03/12/2026), Produto não recebido lidera entre os problemas específicos com 26,24% (775 registros), seguido de perto por Produto com defeito (768) e Atraso na entrega (465). Entre as categorias gerais, Problemas com o Atendimento soma 19,36% (572) e, em produtos ou serviços, Canais de Atendimento responde por 12,32% (364).",
+          "Duas ressalvas importantes: as 657 reclamações recebidas nos 6 meses são um número absoluto que, sem o total de pedidos expedidos pela marca, não permite calcular taxa de falha; além disso, os percentuais de solução e de recompra refletem apenas as 347 reclamações avaliadas pelos consumidores."
         ],
         "images": [
           {
@@ -141666,8 +141662,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Skelt?",
         "paragraphs": [
-          "Pelos dados, sim: a Skelt tem o selo máximo, respondeu a 100% das reclamações nos últimos 12 meses e resolve a maioria das que são avaliadas. O ponto de atenção é o produto com defeito e o atendimento, que concentram as queixas. Confira o produto ao receber e abra o chamado cedo se algo estiver errado.",
-          "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com os 5% de desconto do Pix da loja. Vale um cupom por pedido.",
+          "Pelos dados públicos, sim: a Skelt sustenta o selo RA1000 em todas as janelas, responde a quase todas as queixas e mantém resolução acima de 90% entre as avaliadas. O cuidado prático está em acompanhar o rastreio da entrega e conferir o frasco logo que chegar.",
+          "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com o desconto adicional do Pix anunciado pela loja. Vale um cupom por pedido.",
           "Cole SKEMCASACOMCECILIA no campo de cupom de desconto do carrinho ou do checkout do site oficial e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, onde vale o preço do anúncio, e a Skelt não tem aplicativo. O passo a passo está em [Cupom Skelt: como usar o SKEMCASACOMCECILIA](/reviews/cupom-skelt-como-usar), e as regras, no [cupom Skelt](/cupons/skelt)."
         ],
         "emphasis": "Se o RA1000 era o que faltava para você decidir, eu compraria: o histórico de respostas é bom, e eu só pediria o cuidado de conferir o produto assim que chegar.",
@@ -141697,10 +141693,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
-          "A Skelt é confiável segundo o Reclame Aqui? O perfil mostra RA1000 nos últimos 6 meses e nos 12 meses, com nota 8,4 nas duas janelas. Esses números vêm só das reclamações registradas na plataforma e não avaliam a qualidade dos produtos.",
-          "Qual a nota da Skelt no Reclame Aqui? A nota de reputação é 8,4 nos 6 meses, nos 12 meses e na aba Geral. A nota do consumidor, que é outra medida, é 7,18 nos 6 meses.",
-          "A Skelt responde às reclamações? Sim. Nos últimos 6 meses, 100% foram respondidas, e 91,6% das avaliadas foram marcadas como resolvidas.",
-          "O que fazer se o pedido da Skelt tiver defeito ou não chegar? Escreva para contato@skelt.com.br ou chame no WhatsApp (41) 3042-4721, com o número do pedido e o CPF. Se for defeito, envie fotos e vídeos do produto e do lote."
+          "A Skelt é confiável segundo o Reclame Aqui? O perfil Skelt Cosméticos mantém o selo RA1000 nos últimos 6 meses, nos 12 meses e no histórico geral. Esses números medem o atendimento pós-venda na plataforma, não o desempenho cosmético.",
+          "Qual a nota da Skelt no Reclame Aqui? Na leitura mais recente, a nota de reputação é 8,5 nos últimos 6 meses e 8,4 nos 12 meses e na aba Geral, enquanto a nota média do consumidor nos 6 meses é 7,31.",
+          "A Skelt responde às reclamações? Sim. Nos últimos 6 meses, 98,6% das queixas registradas foram respondidas, e 91,4% das avaliadas tiveram o problema resolvido.",
+          "O que fazer se o pedido da Skelt tiver defeito ou atrasar? Escreva para contato@skelt.com.br ou chame no WhatsApp (41) 3042-4721, informando o número do pedido e o CPF. Em caso de avaria, envie fotos e vídeos do produto e do lote."
         ]
       }
     ],
@@ -141731,7 +141727,7 @@ const reviewsChunk0: unknown[] = [
     "id": 586,
     "slug": "cupom-skelt-como-usar",
     "title": "Como usar o cupom SKEMCASACOMCECILIA na Skelt e o que ele soma",
-    "seoTitle": "Como usar o cupom SKEMCASACOMCECILIA na Skelt (até 10%)",
+    "seoTitle": "Como usar SKEMCASACOMCECILIA na Skelt (10% OFF)",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -141742,11 +141738,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "O cupom SKEMCASACOMCECILIA dá até 10% OFF no site oficial da Skelt e soma com o Pix. Veja o passo a passo na sacola e por que ele não vale no Mercado Livre.",
-    "metaDescription": "Onde colar SKEMCASACOMCECILIA na sacola da Skelt: até 10% OFF no site oficial. Veja o campo, o botão OK e a soma com promoção e Pix.",
+    "description": "O cupom SKEMCASACOMCECILIA dá 10% OFF no site oficial da Skelt e soma com promoções e Pix. Veja onde colar na sacola, o piso de frete grátis e as regras.",
+    "metaDescription": "Onde colar SKEMCASACOMCECILIA na sacola da Skelt: 10% OFF no site oficial, inclusive em kits e promoções, somando com o desconto do Pix.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/skelt/cupom-skelt-como-usar-capa-v2.webp",
@@ -141757,14 +141753,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Cole SKEMCASACOMCECILIA no campo “Cupom de desconto” da sacola e clique em OK: o [cupom Skelt](/cupons/skelt) dá até 10% OFF no site oficial, somando com as promoções vigentes. A loja anuncia desconto no Pix na etapa de pagamento; confira o total antes de pagar. Não vale no Mercado Livre."
+          "Cole SKEMCASACOMCECILIA no campo “Cupom de desconto” da sacola e clique em OK: o [cupom Skelt](/cupons/skelt) dá 10% OFF no site oficial, inclusive sobre kits e promoções, somando com o desconto do Pix na etapa de pagamento. Não vale no Mercado Livre."
         ]
       },
       {
         "heading": "O que é o cupom SKEMCASACOMCECILIA",
         "paragraphs": [
           "SKEMCASACOMCECILIA é o cupom da parceria do Em Casa com Cecília com a Skelt, marca brasileira de autobronzeador, body splash e hidratação corporal. O cupom vale só no site oficial, skelt.com.br.",
-          "O desconto chega a até 10% OFF em todo o site, incluindo kits e combos, em todas as formas de pagamento (em 26/11/2026, na Black Friday / November Glow, tirou 5% sobre os preços já remarcados). Se for comprar um kit, confira o valor no resumo da sacola.",
+          "O desconto é de 10% OFF em todo o site, incluindo kits e combos, em todas as formas de pagamento. Nos testes de sacola de 03/12/2026, o código tirou 10% cheios no Mousse Autobronzeador (de R$ 119,90 por R$ 107,91) e no Kit Iniciante já em promoção (de R$ 104,72 por R$ 94,25). Em picos como a Black Friday, a loja chegou a ajustar temporariamente o percentual na sacola, então confira sempre o valor abatido no resumo.",
           "A loja aceita um cupom por pedido, e o SKEMCASACOMCECILIA vale na primeira compra e para quem já comprou. Ele só funciona no site oficial: a Skelt não tem aplicativo, e o código não vale no Mercado Livre."
         ]
       },
@@ -141875,26 +141871,26 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete grátis e o cupom",
         "paragraphs": [
-          "A Skelt dá frete grátis conforme a região e o valor final do pedido. A política de frete da loja divide assim:"
+          "Pela política de frete vigente da Skelt, o frete grátis vale para entregas em todo o Brasil em pedidos com valor final a partir de R$ 180,00, calculado depois dos descontos:"
         ],
         "comparisonTable": {
           "headers": [
-            "Caso",
-            "Frete grátis"
+            "Pedido após descontos",
+            "Frete na sacola"
           ],
           "rows": [
             [
-              "Sul, Sudeste e Centro-Oeste (inclui São Paulo, Belo Horizonte, Curitiba e Goiânia)",
-              "Sem valor mínimo"
+              "A partir de R$ 180,00 (após cupom e Pix)",
+              "Frete grátis para todo o Brasil"
             ],
             [
-              "Norte e Nordeste",
-              "A partir de R$ 199"
+              "Abaixo de R$ 180,00 no valor final",
+              "Calculado pelo CEP na sacola"
             ]
           ]
         },
         "postParagraphs": [
-          "No Sul, no Sudeste e no Centro-Oeste não há valor mínimo, então o cupom não tira o frete grátis. No Norte e no Nordeste, o mínimo vale sobre o valor final, e um desconto pode deixar o pedido abaixo de R$ 199. Se o pedido está perto do mínimo, confira o frete no resumo depois de aplicar o cupom."
+          "Tanto o cupom SKEMCASACOMCECILIA quanto o desconto do Pix reduzem o valor final considerado para o piso de R$ 180. Na simulação da sacola, um pedido de R$ 189,70 caiu para R$ 170,73 com o cupom e passou a cobrar entrega em São Paulo, Curitiba e Salvador; acima de R$ 180 líquidos, o frete ficou grátis."
         ]
       },
       {
@@ -141907,7 +141903,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena usar o cupom?",
         "paragraphs": [
-          "Se você já ia comprar no site oficial da Skelt, aplique SKEMCASACOMCECILIA e compare o total com e sem o código, incluindo frete e brinde. O cupom dá até 10% OFF e soma com a promoção e com o Pix. Se a compra for pelo Mercado Livre, compare com o preço do anúncio: o código não vale lá.",
+          "Se você já ia comprar no site oficial da Skelt, aplique SKEMCASACOMCECILIA e compare o total com e sem o código, incluindo frete e brinde. O cupom dá 10% OFF e soma com a promoção do site e com o desconto do Pix. Se a compra for pelo Mercado Livre, compare com o preço do anúncio: o código não vale lá.",
           "Para escolher o produto, veja o guia de [autobronzeador da Skelt](/reviews/autobronzeador-skelt-qual-escolher) e o de [body splash](/reviews/body-splash-skelt-qual-escolher)."
         ],
         "emphasis": "Se eu já fosse comprar no site da Skelt, eu aplicaria o código antes de pagar e compararia o total no resumo, porque ele soma com a promoção do site e com o Pix.",
@@ -141926,13 +141922,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
-          "O cupom Skelt soma com produto em promoção? Sim. Em outubro, os 10% entraram sobre o mousse em oferta; na Black Friday e na November Glow, entraram mais 5% sobre os preços remarcados (Mousse de R$ 101,92 para R$ 96,82).",
-          "O cupom SKEMCASACOMCECILIA soma com o Pix? O cupom vale também no Pix. No teste de outubro, quando o Pix era de 5%, os dois descontos somaram; na Black Friday, a loja anuncia 10% no Pix na etapa de pagamento (fora da sacola testada), então confira o total antes de concluir.",
+          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
+          "O cupom Skelt soma com produto em promoção? Sim. Nos testes de sacola, o SKEMCASACOMCECILIA entrou sobre produtos avulsos e kits já remarcados pela loja; confira o valor abatido no resumo antes de pagar.",
+          "O cupom SKEMCASACOMCECILIA soma com o Pix? Sim. O código vale pagando no Pix, e o desconto adicional do Pix anunciado pela loja incide sobre o total que já tem o cupom. Confira o valor final na etapa de pagamento, pois ele também conta para os pisos de frete grátis e de brinde.",
           "O cupom Skelt soma com outro cupom? Não. A Skelt aceita um cupom por pedido: no nosso teste, aplicar outro código trocou o SKEMCASACOMCECILIA.",
           "O cupom tira o brinde? Pode tirar. O valor mínimo dos brindes conta o pedido depois dos descontos, então o cupom e o Pix podem deixar o total abaixo da faixa.",
           "O cupom vale no Mercado Livre? Não. O cupom é usado só no site oficial da Skelt. No Mercado Livre, vale o preço do anúncio. Para ver a marca no Mercado Livre, use o [link de compra da marca](https://meli.la/2unTb7k), que abre antes a página da Cecília no Mercado Livre, como todo link meli.la.",
-          "O cupom dá frete grátis? Depende da região: no Sul, no Sudeste e no Centro-Oeste o frete é grátis sem valor mínimo, e no Norte e no Nordeste ele vale a partir de um mínimo sobre o valor final com o cupom. Veja a tabela de frete acima antes de pagar.",
+          "O cupom dá frete grátis? Não diretamente. O frete grátis da Skelt vale para todo o Brasil em pedidos com valor final a partir de R$ 180 depois de aplicar o cupom e o eventual desconto do Pix.",
           "Onde coloco o cupom na Skelt? Na sacola, no campo \"Cupom de desconto\", abaixo do CEP, e depois clique em OK, antes de escolher a forma de pagamento.",
           "O cupom vale para quem já tem conta? Sim. O SKEMCASACOMCECILIA vale na primeira compra e para quem já é cliente da Skelt."
         ]
@@ -141976,7 +141972,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "black-friday-skelt",
     "bodyDatesReason": "campanha",
     "title": "Black Friday Skelt 2026: o que comprar, kits e o cupom SKEMCASACOMCECILIA",
-    "seoTitle": "Black Friday Skelt 2026: kits e cupom SKEMCASACOMCECILIA",
+    "seoTitle": "Black Friday Skelt 2026: cupom SKEMCASACOMCECILIA",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -141987,11 +141983,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black Friday da Skelt está no ar junto com a November Glow e +10% no Pix. Veja o que comprar, quando o kit ganha do avulso e o total com SKEMCASACOMCECILIA.",
-    "metaDescription": "Black Friday Skelt 2026 no ar: SKEMCASACOMCECILIA dá até 10% OFF e somou na sacola com a campanha. Veja avulsos, kits e o Pix anunciado.",
+    "description": "Como foi a Black Friday 2026 da Skelt com a November Glow, quando os kits ganharam dos avulsos e como usar o cupom SKEMCASACOMCECILIA de 10% OFF hoje.",
+    "metaDescription": "Balanço da Black Friday Skelt 2026 e cupom SKEMCASACOMCECILIA com 10% OFF hoje: veja o que baixou na campanha, os kits e o frete grátis de R$ 180.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/skelt/black-friday-skelt-capa-v2.webp",
@@ -142002,14 +141998,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Skelt já começou, mantendo a November Glow ativa, até 60% nos itens remarcados e 10% anunciados no Pix. O [cupom Skelt](/cupons/skelt) SKEMCASACOMCECILIA dá até 10% OFF e somou na sacola com os avulsos e os kits testados; o Kit Iniciante seguiu abaixo dos itens soltos."
+          "A Black Friday 2026 da Skelt passou, deixando descontos prorrogados da November Glow na virada para dezembro. No pós-campanha, o [cupom Skelt](/cupons/skelt) SKEMCASACOMCECILIA voltou aos 10% OFF cheios sobre avulsos, kits e itens remarcados, com frete grátis nacional a partir de R$ 180 após os descontos."
         ]
       },
       {
-        "heading": "O que a Skelt tem no ar e quando é a Black Friday?",
+        "heading": "Como foi a Black Friday 2026 da Skelt e o que seguiu depois",
         "paragraphs": [
-          "Em 26 de novembro, o site oficial já abria com o aviso “Começou a Black Friday Skelt!”, mantendo a campanha November Glow ativa: desconto progressivo nos avulsos (15% em um item, 20% em dois e 25% em três ou mais), 20% nos duos, 25% em kits selecionados, itens Dark e Gel com 60% OFF e anúncio de +10% OFF no Pix cumulativo com a campanha.",
-          "A Black Friday do calendário cai em 27 de novembro, e a Cyber Monday, em 30 de novembro. Em 26 de novembro, os produtos à venda estavam remarcados, com brinde Body Cream Velvet Milano em compras acima de R$ 249 (contados sobre o valor final) e vitrine anunciando frete grátis a partir de R$ 180 — informe o CEP na sacola para conferir a regra aplicada ao seu endereço. Em outubro, a sacola mostrava uma flash sale de 10% no site todo, usada como régua na tabela de outubro mais abaixo."
+          "Na semana de 26 a 30 de novembro de 2026, a Skelt rodou sua Black Friday sobre a campanha November Glow: descontos progressivos nos avulsos (15% a 25%), duos com 20%, kits selecionados com até 25%, itens Dark e Gel com 60% OFF e +10% OFF anunciados no Pix.",
+          "Em 03 de dezembro, a vitrine ainda mantinha remarcações prorrogadas sob o selo November Glow (até 60% OFF nos Dark, 15% a 40% em perfumaria e 20% em kits, com cronômetro na home), brinde Body Cream Velvet Milano acima de R$ 249 líquidos e política nacional de frete grátis a partir de R$ 180. As tabelas abaixo preservam o registro da campanha de novembro ao lado da régua de outubro."
         ]
       },
       {
@@ -142267,14 +142263,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom, Pix e o que soma",
         "paragraphs": [
-          "O cupom é o **SKEMCASACOMCECILIA**, com até 10% OFF no site oficial, segundo a parceria, em todas as formas de pagamento. Cole o código no campo de cupom de desconto da sacola ou do checkout e aplique; o resumo mostra o desconto. A Skelt não tem aplicativo. O passo a passo está em [Cupom Skelt SKEMCASACOMCECILIA: como usar](/reviews/cupom-skelt-como-usar).",
-          "Em outubro, um mousse de R$ 119,90 entrou com a promoção de 10% da loja por R$ 107,91. Com o cupom, saiu por R$ 97,12 (10% cheios). No Pix, a loja tirou mais 5%, e o total ficou em R$ 92,26.",
-          "Em 26 de novembro, com a Black Friday e a November Glow no ar e todos os itens em estoque já remarcados, o SKEMCASACOMCECILIA tirou mais 5% na sacola: o Mousse caiu de R$ 101,92 para R$ 96,82, o Body Splash Solar Muse de R$ 84,92 para R$ 80,67, o Kit Iniciante de R$ 98,18 para R$ 93,27 e o Trio Exotic Trip de R$ 253,04 para R$ 240,39 (abaixo dos R$ 249 do brinde Velvet Milano, que saiu da sacola)."
+          "O cupom da parceria é o **SKEMCASACOMCECILIA**, hoje com **10% OFF** em todo o site oficial em todas as formas de pagamento. Cole o código no campo de cupom de desconto da sacola e clique em OK; o passo a passo está em [como usar o cupom SKEMCASACOMCECILIA na Skelt](/reviews/cupom-skelt-como-usar).",
+          "Durante o pico da Black Friday em 26 de novembro, com o catálogo inteiro remarcado, a loja reduziu temporariamente os cupons de parceiros para 5% na sacola (o Mousse caiu de R$ 101,92 para R$ 96,82 e o Kit Iniciante de R$ 98,18 para R$ 93,27).",
+          "Já nos testes de 03 de dezembro, o SKEMCASACOMCECILIA voltou a aplicar 10% cheios em todas as faixas: Mousse de tabela de R$ 119,90 por R$ 107,91, Kit Iniciante de R$ 104,72 por R$ 94,25 e Mousse Dark de R$ 51,96 por R$ 46,76."
         ],
         "bullets": [
-          "Pix: no teste de outubro, quando o Pix era de 5%, os dois descontos somaram. Na Black Friday de 26 de novembro, a loja anuncia 10% no Pix na etapa de pagamento (fora da sacola testada); confira o total antes de concluir.",
-          "Um cupom por pedido: a loja aceita só um. Se você aplicar outro código da loja, como o de primeira compra, ele troca o nosso.",
-          "Mercado Livre: o cupom não vale lá. Vale o preço do anúncio."
+          "Pix: o desconto adicional do Pix anunciado pela loja incide na etapa de pagamento sobre o total já com cupom (era 5% em outubro e 10% na campanha de fim de novembro). Confira o valor antes de concluir.",
+          "Um cupom por pedido: a loja aceita apenas um código por compra; digitar outro cupom da loja substitui o anterior.",
+          "Mercado Livre: o cupom não vale lá; vale o preço do anúncio."
         ]
       },
       {
@@ -142283,14 +142279,14 @@ const reviewsChunk0: unknown[] = [
           "O brinde da campanha de novembro era um [Body Cream Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz). A presença dele na sacola mudava quando o cupom reduzia o total do pedido. No [Kit Best Sellers 2025](https://www.skelt.com.br/kit-best-sellers-2025/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), vimos três situações:",
           "Sem código, o kit saiu por R$ 263,84, com o brinde. Com o SKEMCASACOMCECILIA, caiu para R$ 237,46 e o brinde saiu da sacola. Com um creme para mãos junto e o cupom, o pedido foi a R$ 261,15 e o brinde voltou: R$ 2,69 abaixo do kit sozinho sem o código. Confira se o presente continua na sacola antes de pagar.",
           "A ação de 48 horas, com dois brindes para quem usava o cupom, já terminou.",
-          "O frete também conta o valor final. Pela política da loja, é grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste e a partir de R$ 199 no Norte e no Nordeste. Na simulação da sacola:"
+          "Na virada para dezembro, a Skelt também unificou a Política de Frete: o frete grátis agora exige pedido com valor final a partir de R$ 180,00 para todo o Brasil (substituindo a regra antiga que isentava Sul, Sudeste e Centro-Oeste sem mínimo e pedia R$ 199 no Norte e Nordeste). Nos testes de 03/12:"
         ],
         "bullets": [
-          "São Paulo, Curitiba e Goiânia: um mousse de R$ 97,12 teve frete grátis.",
-          "Salvador e Manaus: o mousse teve frete de R$ 14,40 e de R$ 21,74. Os pedidos de R$ 202,29 tiveram entrega grátis, e os de R$ 188,50 pagaram frete."
+          "Pedido de R$ 189,70 que caiu para R$ 170,73 com o cupom ficou abaixo de R$ 180 e cobrou frete em São Paulo, Curitiba e Salvador.",
+          "Pedido com total líquido de R$ 202,14 após o cupom liberou o frete grátis na sacola."
         ],
         "postParagraphs": [
-          "Confira o frete para o seu CEP no carrinho antes de pagar. Compra pela internet tem direito de desistência de 7 dias, contados do recebimento, pelo Código de Defesa do Consumidor (art. 49)."
+          "Tanto o cupom quanto o desconto do Pix reduzem o total final considerado para os pisos de R$ 180 (frete grátis) e de R$ 249 (brinde). Confira ambos antes de pagar."
         ]
       },
       {
@@ -142307,13 +142303,12 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Comprar agora ou esperar a sexta?",
+        "heading": "Vale comprar depois da Black Friday?",
         "paragraphs": [
-          "Os itens que estavam pela metade do preço na leitura de novembro, como o [Mousse Dark](https://www.skelt.com.br/autobronzeador-dark/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e o [Removedor](https://www.skelt.com.br/removedor-autobronzeador/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), custavam bem menos que em outubro. Nos produtos de preço cheio, o desconto da campanha dependia de quantos itens você levava: três ou mais tinham 25% antes do cupom.",
-          "Uma ação passada não garante que o preço será menor na sexta. Use a tabela de outubro como referência e compare o total do mesmo produto, com cupom, pagamento e frete.",
-          "Se precisa comprar agora, confira o desconto do SKEMCASACOMCECILIA e o total no Pix no carrinho. Se pode esperar, guarde o preço final para comparar com a oferta da sexta, sem presumir que ela será melhor."
+          "Para quem perdeu a sexta-feira de novembro, os itens Dark e o Gel seguiam com 60% OFF na leitura de 03 de dezembro e voltaram a aceitar os 10% cheios do SKEMCASACOMCECILIA por cima, ficando até abaixo do valor líquido registrado em 26 de novembro.",
+          "Nos kits, porém, é essencial somar os itens separados antes de fechar: quando os avulsos estão em oferta maior que o conjunto, comprar separado sai mais barato que levar o kit pronto."
         ],
-        "emphasis": "Se eu não estivesse com pressa, eu esperaria a sexta e compararia o total final com a régua de outubro; se precisasse do produto agora, eu compraria com o SKEMCASACOMCECILIA e conferiria o total antes de pagar.",
+        "emphasis": "Hoje eu compararia o kit com a soma dos avulsos na sacola, aplicaria o SKEMCASACOMCECILIA de 10% OFF e conferiria se o total líquido pós-Pix mantém o frete grátis de R$ 180.",
         "links": [
           {
             "label": "Ir para a Skelt com o cupom",
@@ -142329,15 +142324,12 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. O total com o código aparece no resumo da sacola.",
-          "Quando é a Black Friday da Skelt? A Black Friday do calendário cai na última sexta de novembro, com Cyber Monday na segunda seguinte, mas na véspera o site já anunciava “Começou a Black Friday Skelt!” junto com a November Glow.",
-          "A Skelt tem Black Friday? Sim. Na campanha no ar, o site combina desconto progressivo de 15% a 25% nos avulsos, 20% nos duos, 25% nos kits, até 60% nos itens Dark e no Gel e +10% OFF anunciados no Pix.",
-          "O cupom SKEMCASACOMCECILIA vale na Black Friday? Vale. No nosso teste da campanha, ele tirou mais 5% sobre os avulsos e kits já remarcados (Mousse de R$ 101,92 para R$ 96,82 e Kit Iniciante de R$ 98,18 para R$ 93,27). Confira o total e eventual brinde na sacola antes de pagar.",
-          "Kit ou produto avulso na Black Friday da Skelt? Entre os sete conjuntos comparados, o Kit Iniciante e o Best Sellers 2025 ficaram mais baratos que os avulsos com o SKEMCASACOMCECILIA. Nos outros cinco, os avulsos ganharam. Compare o carrinho completo: o desconto progressivo muda conforme a combinação de produtos.",
-          "O que estava com 50% na November Glow? Na leitura de novembro, o Mousse Dark, a Água Dark, o Gel Autobronzeador e o Removedor. Os body splashes Pink Sands, Grand Bahama e Milos Breeze e o kit de miniaturas Exotic Set estavam com 40%.",
-          "Vale a pena esperar? Compare o preço final do mesmo produto, com cupom, forma de pagamento e frete. A tabela datada de outubro ajuda a verificar se a oferta de novembro ficou melhor.",
-          "O cupom vale no Mercado Livre? Não. Lá vale o preço do anúncio. Link da marca no [Mercado Livre](https://meli.la/2unTb7k).",
-          "O desconto de uma ação anterior vale na sexta da Black Friday? Não presuma que sim. Prazo, percentual e brindes podem mudar; confira as condições da campanha e o resumo do pedido."
+          "Qual é o cupom da Skelt? O cupom da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
+          "A Black Friday 2026 da Skelt já acabou? Sim, a data oficial passou, embora a loja tenha prorrogado parte dos descontos sob o nome November Glow nos primeiros dias seguintes. Confira os preços vigentes na vitrine.",
+          "Quanto o cupom SKEMCASACOMCECILIA desconta hoje? Nos testes pós-Black Friday, o código voltou a tirar 10% cheios tanto nos produtos de tabela quanto nos kits e itens já em promoção.",
+          "Qual é o valor mínimo para frete grátis na Skelt? Pela política atual da marca, o frete é grátis para todo o Brasil em pedidos com valor final a partir de R$ 180 após aplicar o cupom e o eventual desconto do Pix.",
+          "Kit ou produto avulso compensa mais na Skelt? Depende do conjunto: o Kit Iniciante costuma sair abaixo da soma do mousse com a luva, mas vários duos e trios de fragrância ficam mais caros que comprar os itens separados em promoção.",
+          "O cupom vale no Mercado Livre? Não. Lá vale o preço do anúncio na [loja oficial da marca no Mercado Livre](https://meli.la/2unTb7k)."
         ]
       }
     ],
@@ -142365,11 +142357,11 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Já sabe qual produto quer e prefere fechar o total que viu na sacola, sem depender da oferta da sexta.",
-        "Quer comparar o total final do mesmo produto com a régua de outubro antes de decidir."
+        "Quer aproveitar os itens que continuam remarcados no pós-campanha somando os 10% OFF atuais do SKEMCASACOMCECILIA.",
+        "Vai comparar o preço de hoje na sacola com a régua registrada em outubro e novembro antes de fechar."
       ],
       "skipIf": [
-        "Pode esperar a sexta e comparar o mesmo produto com cupom, forma de pagamento e frete.",
+        "Seu carrinho é de kit promocional cujo valor supera a soma dos mesmos produtos avulsos no dia da compra.",
         "Vai comprar pelo Mercado Livre, onde o cupom não entra e vale o preço do anúncio."
       ]
     }
@@ -144286,10 +144278,10 @@ const reviewsChunk0: unknown[] = [
       "url": "/sobre"
     },
     "description": "Os 7 autobronzeadores da Skelt lado a lado: cor-guia, intensidade, tempo de ação, nível e preço por ml em 23/10/2026. Mousse ou água, Dark ou normal, gel, bifásico e kits.",
-    "metaDescription": "Com SKEMCASACOMCECILIA, até 10% OFF na Skelt. Compare mousse, água, gel, bifásico, versões Dark e kits por cor-guia, intensidade e preço.",
+    "metaDescription": "Com SKEMCASACOMCECILIA, 10% OFF na Skelt. Compare mousse, água, gel, bifásico, versões Dark e kits por cor-guia, intensidade e preço.",
     "publishedAt": "23 de outubro de 2026",
     "publishedAtISO": "2026-10-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/skelt/autobronzeador-skelt-qual-escolher-capa-v2.webp",
@@ -144300,7 +144292,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para quem está começando, o Kit Iniciante traz mousse com cor-guia e luva. Água e gel são incolores, e a Skelt os indica a quem já tem prática. Na campanha consultada, os kits Dark saíram mais caros que os avulsos. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá até 10% OFF."
+          "Para quem está começando, o Kit Iniciante traz mousse com cor-guia e luva. Água e gel são incolores, e a Skelt os indica a quem já tem prática. Na campanha consultada, os kits Dark saíram mais caros que os avulsos. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -144395,7 +144387,7 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "Na ordem de mais vendidos do site da Skelt, o Bifásico aparecia primeiro, seguido de Mousse, Mousse Dark, Água Dark, Água e Gel. O Mini Mousse vinha depois.",
           "Rendimento segundo a Skelt: de 5 a 8 aplicações no Mousse, no Mousse Dark, na Água e na Água Dark; de 6 a 8 no Gel; de 2 a 3 no Mini Mousse. A página do Bifásico não informa.",
-          "Ficam fora da tabela o Autobronzeador Facial (30 ml, R$ 79,90) e o Spray Autobronzeador Gradual (120 ml, R$ 80,90), que estavam esgotados."
+          "Ficam fora da tabela o Autobronzeador Facial (30 ml, R$ 79,90) e o Spray Autobronzeador Gradual (120 ml, R$ 80,90), que não estavam disponíveis para compra na consulta."
         ]
       },
       {
@@ -144634,7 +144626,7 @@ const reviewsChunk0: unknown[] = [
           "Quer o que aparecia em primeiro na ordem de mais vendidos da Skelt: o [Bifásico](https://www.skelt.com.br/autobronzeador-bifasico/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), por R$ 119,90, com ação de 8 horas e fragrância de body splash (Grand Bahama). A página não informa se tem cor-guia, então aplique com luva e movimentos circulares."
         ],
         "postParagraphs": [
-          "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, com até 10% OFF no site oficial. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, e a Skelt não tem aplicativo. A loja ainda anuncia desconto extra no Pix no pagamento."
+          "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, com 10% OFF no site oficial. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, e a Skelt não tem aplicativo. A loja ainda anuncia desconto extra no Pix no pagamento."
         ],
         "links": [
           {
@@ -144657,14 +144649,14 @@ const reviewsChunk0: unknown[] = [
           "Qual Skelt não mancha a roupa? Nenhum garante que não mancha. Água, Água Dark e Gel são incolores, sem cor-guia; na página da Água, a Skelt diz que isso diminui a chance de manchar a roupa, e os três pedem mais experiência na aplicação. Em qualquer produto, espere secar antes de se vestir.",
           "Quanto tempo o autobronzeador Skelt leva para fazer efeito? Depende do produto: no Mousse, 3 a 5 horas dão bronze médio e 6 a 8 horas, bronze forte; no Gel, 4 e 8 horas; no Bifásico, 8 horas. Depois do banho, a marca diz que a cor leva 24 horas para se desenvolver por completo.",
           "Quanto tempo dura o bronzeado? Segundo a Skelt, de 7 a 12 dias nos autobronzeadores de corpo.",
-          "Posso passar no rosto? Os autobronzeadores de corpo são indicados para o corpo. Para o rosto a Skelt tem o Autobronzeador Facial, de 30 ml, que estava esgotado.",
+          "Posso passar no rosto? Os autobronzeadores de corpo são indicados para o corpo. Para o rosto a Skelt tem o Autobronzeador Facial, de 30 ml; confira na página oficial se há unidades liberadas para compra.",
           "Precisa da luva? A Skelt a chama de essencial e ela não vem nos autobronzeadores avulsos, só nos kits.",
           "O autobronzeador Skelt tem cheiro? O Bifásico tem fragrância de body splash, a Grand Bahama, e os outros listam fragrância (Parfum) na composição. A ficha não diz se é forte ou suave.",
           "Funciona em pele clara? A Skelt não publica um guia por tom de pele. O controle está no tempo de ação e na versão, então quem tem pouca experiência pode começar pelo Mousse comum, com o menor tempo indicado.",
           "Autobronzeador faz mal? A Skelt declara a linha vegana e cruelty-free e marca o Mousse, a Água, o Gel e o Bifásico como dermatologicamente testados. Com pele sensível, alergia ou gestação, fale com o dermatologista antes de usar.",
           "Como tirar o autobronzeador? Com o Removedor de Autobronzeador, que a Skelt indica para bronzes aplicados há mais de 3 dias, ou esperando a cor sair naturalmente.",
           "Para hoje, qual usar? O [Bronzeado Instantâneo](https://www.skelt.com.br/bronzeado-instantaneo/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), uma maquiagem corporal que dura de 12 a 24 horas, segundo a marca. A diferença para o autobronzeador está no [guia do bronzeado instantâneo](/reviews/bronzeado-instantaneo-skelt-ou-autobronzeador).",
-          "O cupom soma com o Pix nos kits? O Pix tem 5% da loja depois do código. No teste de novembro, o Kit Iniciante recebeu 5% do código sobre o preço da campanha; confira o desconto no resumo da sacola.",
+          "O cupom soma com o Pix nos kits? Sim. O código entra sobre o preço promocional do kit na sacola e o desconto do Pix anunciado pela loja é calculado depois, na etapa de pagamento.",
           "Comprei na farmácia ou no Mercado Livre, o cupom vale? Não. O cupom SKEMCASACOMCECILIA vale só no site oficial da Skelt."
         ]
       }
@@ -145362,7 +145354,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Skelt ou Best Bronze, com o cupom SKEMCASACOMCECILIA de 10% OFF na Skelt: mousse escuro, transparente e kit com luva por preço por 100 ml e duração.",
     "publishedAt": "23 de outubro de 2026",
     "publishedAtISO": "2026-10-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/skelt/skelt-ou-best-bronze-capa-v2.webp",
@@ -145405,7 +145397,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Spray",
-              "Não tem em estoque (o Spray Gradual está esgotado)",
+              "Spray Gradual sem venda ativa na consulta",
               "Spray Fácil 150 ml, R$ 144,00 em promoção, de R$ 170,00, incolor"
             ],
             [
@@ -145420,7 +145412,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Rosto",
-              "Não tem em estoque (o Facial está esgotado)",
+              "Autobronzeador Facial sem venda ativa na consulta",
               "Pocket Bronze, 10 lenços, R$ 148,90"
             ],
             [
@@ -145436,7 +145428,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A Best Bronze não tem mousse com cor-guia de intensidade normal, e a Skelt não tem spray, gotas nem lenço para o rosto em estoque. O Dark Express Pro da Best Bronze na versão Sem Fragrância (R$ 143,90) estava esgotado.",
+          "A Best Bronze não tem mousse com cor-guia de intensidade normal, e a Skelt não tinha spray, gotas nem lenço para o rosto liberados para compra na consulta (na Best Bronze, a variação Sem Fragrância do Dark Express Pro também estava sem venda ativa naquele dia).",
           "A tabela completa da Skelt, com intensidade, nível e preço por ml de cada produto, está em [Autobronzeador Skelt: qual escolher](/reviews/autobronzeador-skelt-qual-escolher)."
         ]
       },
@@ -145587,7 +145579,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "**Best Bronze, preço no cartão no mousse escuro:** em promoção, o Dark Express Pro sai a R$ 81,55 por 100 ml, contra R$ 92,79 do Mousse Dark da Skelt.",
           "**Best Bronze, duração e rendimento declarados:** até 15 dias e cerca de 10 aplicações, contra 7 a 12 dias e 5 a 8 aplicações da Skelt. Dividindo o preço pelo rendimento que cada marca declara, o Dark Express Pro, no preço em promoção, sai a cerca de R$ 12,23 por aplicação (R$ 17,20 a R$ 172,00), e o Mousse Dark da Skelt, entre R$ 16,24 e R$ 25,98 (de R$ 13,88 a R$ 22,21 com cupom e Pix). É estimativa: o rendimento depende de quanto produto você usa.",
-          "**Best Bronze, formatos que a Skelt não tem em estoque:** spray (Spray Fácil), gotas para misturar ao hidratante (Magic Drop) e lenços para o rosto (Pocket Bronze). A página do Spray Fácil lista álcool, propelente (butano e propano) e parabenos.",
+          "**Best Bronze, formatos sem equivalente ativo na Skelt:** spray (Spray Fácil), gotas para misturar ao hidratante (Magic Drop) e lenços para o rosto (Pocket Bronze). A página do Spray Fácil lista álcool, propelente (butano e propano) e parabenos.",
           "**Skelt, transparente mais barato:** a Água sai a R$ 79,93 por 100 ml no cartão, contra R$ 83,33 do Clear Vegan, e o Gel, a R$ 82,42.",
           "**Skelt, kit com luva mais barato:** o Kit Iniciante custa R$ 111,26 em promoção, de R$ 130,90 e o Kit Iniciante Dark, R$ 137,62 em promoção, de R$ 161,90, contra R$ 158,00 do Clear + Luva e R$ 178,00 do Dark Express + Luva da Best Bronze.",
           "**Skelt, cupom e Pix:** o SKEMCASACOMCECILIA dá 10%, o Pix soma mais 5%, e o Mousse Dark cai para R$ 79,33 por 100 ml, abaixo dos R$ 81,55 da Best Bronze em promoção.",
@@ -145602,7 +145594,7 @@ const reviewsChunk0: unknown[] = [
           "href": "https://www.skelt.com.br/kitiniciantedark/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz"
         },
         "postParagraphs": [
-          "**Frete.** A Skelt dá frete grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste, e a partir de R$ 199 no Norte e no Nordeste. A faixa do site da Best Bronze informa frete grátis acima de R$ 210. Confira o valor final do pedido no carrinho das duas."
+          "**Frete.** A Skelt oferece frete grátis para todo o Brasil em pedidos com valor final a partir de R$ 180 após aplicar o cupom e o Pix. A faixa do site da Best Bronze informa frete grátis acima de R$ 210. Confira o valor final do pedido no carrinho das duas."
         ]
       },
       {
@@ -145615,7 +145607,7 @@ const reviewsChunk0: unknown[] = [
           "**Mousse com cor-guia mais escuro:** depende do pagamento. No cartão, o Mousse Dark Express Pro da Best Bronze, em promoção (de R$ 172,00 por R$ 122,32), sai a R$ 81,55 por 100 ml, contra R$ 92,79 do [Mousse Dark](https://www.skelt.com.br/autobronzeador-dark/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) da Skelt (R$ 129,90). Com o cupom e o Pix, a Skelt cai para R$ 79,33 e passa à frente.",
           "**Transparente, sem cor-guia:** a [Água Autobronzeadora](https://www.skelt.com.br/agua-bronzeadora/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) da Skelt, que a marca indica a quem já sabe aplicar. Sai a R$ 79,93 por 100 ml no cartão, contra R$ 83,33 do Mousse Clear Vegan da Best Bronze, e a R$ 68,34 com cupom e Pix.",
           "**Começar com luva:** o [Kit Iniciante](https://www.skelt.com.br/kitiniciante/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) da Skelt, R$ 111,26 em promoção, de R$ 130,90. Na Best Bronze, o Clear + Luva custa R$ 158,00 e o Dark Express + Luva, R$ 178,00.",
-          "**Spray, gotas ou lenço para o rosto:** esses formatos aparecem só na Best Bronze, e o spray e o facial da Skelt estavam sem estoque. Confira o estoque antes de comprar."
+          "**Spray, gotas ou lenço para o rosto:** esses formatos aparecem só na Best Bronze, e o spray e o facial da Skelt estavam sem venda ativa na consulta. Confira a disponibilidade antes de comprar."
         ],
         "postParagraphs": [
           "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial da Skelt. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, e a Skelt não tem aplicativo. O Pix tem ainda 5% da loja depois do código."
@@ -145648,7 +145640,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Leve a Skelt se você quer transparente ou kit com luva: nos modelos comparados, ela sai mais barata.",
-        "Leve a Best Bronze se você procura spray, gotas ou lenço para o rosto; confira o estoque atual."
+        "Leve a Best Bronze se você procura spray, gotas ou lenço para o rosto; confira a disponibilidade atual na loja."
       ],
       "skipIf": [
         "Passe o transparente se você nunca aplicou e quer ver onde passa.",
@@ -146422,13 +146414,13 @@ const reviewsChunk0: unknown[] = [
           "Tem hidratante da mesma fragrância do body splash? Sim, para seis delas, e três também têm creme para mãos; Pink Sands, Grand Bahama, Solar Muse e Milos Breeze não têm hidratante avulso.",
           "Qual a diferença entre body splash e perfume mist da Skelt? A loja não explica diferença: o catálogo chama o produto de body splash no nome e de perfume mist em algumas fotos e kits, no mesmo frasco de 100 ml. Este guia usa body splash.",
           "Qual kit de body splash sai mais barato que os avulsos? Os Duos com hidratante saíam 10,9% mais baratos, o Duo + Creme para Mãos 16,2% e o Kit Hidratação 15,8%. Os kits com perfume para cabelos custavam um pouco mais que os avulsos.",
-          "O cupom vale no kit e soma com o Pix? Sim: o cupom SKEMCASACOMCECILIA vale em kits e em produtos em promoção e soma com os 5% do Pix, e a Skelt aceita um cupom por pedido.",
+          "O cupom vale no kit e soma com o Pix? Sim: o cupom SKEMCASACOMCECILIA vale em kits e em produtos em promoção e soma com o desconto adicional do Pix anunciado pela loja, e a Skelt aceita um cupom por pedido.",
           "Comprei no Mercado Livre, o cupom vale? Não. O cupom SKEMCASACOMCECILIA vale só no site oficial da Skelt.",
           "A Skelt tem body splash masculino? Não. Nenhum dos 106 produtos do catálogo público da Skelt nem as categorias da loja falam em linha masculina ou para homem."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 599,
@@ -149839,7 +149831,7 @@ const reviewsChunk1: unknown[] = [
     },
     "description": "Kits e lembranças para quem treina, de cinco lojas parceiras, por faixa de preço, com o cupom de cada loja.",
     "publishedAt": "25 de outubro de 2026",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-03",
     "publishedAtISO": "2026-10-25",
     "draft": false,
     "isNew": false,
@@ -150181,7 +150173,7 @@ const reviewsChunk1: unknown[] = [
               "[Skelt](/cupons/skelt)",
               "SKEMCASACOMCECILIA",
               "10% OFF",
-              "Todo o site, inclusive kits; soma com as promoções e com os 5% do Pix, que entram sobre o total já com o cupom. Um cupom por pedido."
+              "Todo o site, inclusive kits; soma com as promoções e com o desconto adicional do Pix anunciado pela loja sobre o total já com o cupom. Um cupom por pedido."
             ]
           ]
         },
@@ -150192,8 +150184,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Lembrança de beleza: o Kit Miniaturas da Skelt",
         "paragraphs": [
-          "O Kit Miniaturas é o único item da Skelt neste guia e não tem vínculo com treino: é presente de beleza, com três miniaturas de 15 ml de fragrância, em três conjuntos. O [Exotic](https://www.skelt.com.br/kit-miniaturas-exotic-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) sai por R$ 59,94, de R$ 99,90, e o Trends e o Sellers, por R$ 84,92, de R$ 99,90. Com o cupom SKEMCASACOMCECILIA e os 5% do Pix sobre o total, o Exotic cai para cerca de R$ 51,25 (conta deste guia: 10% e depois 5%).",
-          "A Skelt tem frete grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste. No Norte e no Nordeste, o frete grátis começa em R$ 199. Para escolher a fragrância, veja [body splash da Skelt: qual escolher](/reviews/body-splash-skelt-qual-escolher)."
+          "O Kit Miniaturas é o único item da Skelt neste guia e não tem vínculo com treino: é presente de beleza, com três miniaturas de 15 ml de fragrância, em três conjuntos. O [Exotic](https://www.skelt.com.br/kit-miniaturas-exotic-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) sai por R$ 59,94, de R$ 99,90, e o Trends e o Sellers, por R$ 84,92, de R$ 99,90. Com os 10% do cupom SKEMCASACOMCECILIA, o Exotic cai para R$ 53,95 antes do eventual desconto adicional do Pix na etapa de pagamento.",
+          "A Skelt oferece frete grátis em todo o Brasil para pedidos com valor final a partir de R$ 180 após aplicar cupom e Pix. Para escolher a fragrância, veja [body splash da Skelt: qual escolher](/reviews/body-splash-skelt-qual-escolher)."
         ],
         "image": {
           "src": "/images/reviews/presentes/presente-natal-quem-treina-kit-miniaturas-skelt.webp",
@@ -150228,7 +150220,7 @@ const reviewsChunk1: unknown[] = [
           "Max Titanium. Cupom MAX10EMCASACOMCECILIA, até 10%. Frete grátis a partir de R$ 104 em São Paulo capital, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte; Sedex é sempre pago.",
           "Probiótica. Cupom PRO10EMCASACOMCECILIA, até 10%. Frete grátis a partir de R$ 104 em São Paulo capital, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte, contado depois do cupom.",
           "Dr. Peanut. Cupom DREMCASACOMCECILIA, 10% em todo o site. Frete grátis a partir de R$ 149,90 no Sul e no Sudeste, e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, contado depois do cupom.",
-          "Skelt. Cupom SKEMCASACOMCECILIA, 10% em todo o site, mais 5% no Pix sobre o total com cupom. Frete na seção Lembrança de beleza."
+          "Skelt. Cupom SKEMCASACOMCECILIA, 10% em todo o site, somando com o desconto do Pix sobre o total com cupom. Frete grátis a partir de R$ 180 líquidos."
         ],
         "links": [
           {
@@ -181572,8 +181564,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom e Pix",
         "paragraphs": [
-          "O cupom SKEMCASACOMCECILIA dá 10% em todos os produtos do site oficial, inclusive kits e combos, e soma com o Pix de 5%. Ele entra sobre produtos que já estão em promoção, e o Pix entra depois. Cole o código no campo de cupom de desconto da sacola ou do checkout e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo.",
-          "Com cupom e Pix, o avulso de 200 g sai a R$ 42,71 por 100 g com cupom e Pix, e o Kit Radiante a R$ 35,94. Confira o desconto no resumo antes de pagar. As condições estão na página do [cupom Skelt](/cupons/skelt)."
+          "O cupom SKEMCASACOMCECILIA dá 10% OFF em todos os produtos do site oficial, inclusive kits e combos, entrando também sobre itens em promoção e somando com o desconto adicional do Pix anunciado pela loja.",
+          "Na leitura de outubro (com Pix de 5% na época), o avulso de 200 g saía a R$ 42,71 por 100 g e o Kit Radiante a R$ 35,94. Confira o desconto vigente no resumo antes de fechar."
         ]
       },
       {
@@ -181613,7 +181605,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 710,
@@ -181800,7 +181792,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços de outubro de 2026, sem cupom e sem o desconto do Pix."
         },
         "postParagraphs": [
-          "A regra do cupom SKEMCASACOMCECILIA é 10% em todo o site oficial da Skelt, inclusive kits, somando com as promoções e com os 5% do Pix. Cole o código no campo de cupom de desconto da sacola ou do checkout e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. Pela conta, o avulso de R$ 99,90 sairia a R$ 85,41 com cupom e Pix, e os conjuntos ficariam entre R$ 152,28 e R$ 253,94. Confira o desconto no resumo da sacola. As condições estão na página do [cupom Skelt](/cupons/skelt).",
+          "A regra do cupom SKEMCASACOMCECILIA é 10% em todo o site oficial da Skelt, inclusive kits, somando com as promoções e com o desconto adicional do Pix anunciado pela loja. Cole o código no campo de cupom de desconto da sacola ou do checkout e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. Pela conta, o avulso de R$ 99,90 sairia a R$ 85,41 com cupom e Pix, e os conjuntos ficariam entre R$ 152,28 e R$ 253,94. Confira o desconto no resumo da sacola. As condições estão na página do [cupom Skelt](/cupons/skelt).",
           "Por mililitro, o avulso custa cerca de R$ 1,00 (R$ 99,90 por 100 ml). Os kits de miniaturas de 15 ml da Skelt não trazem o Solar Muse."
         ]
       },
@@ -181850,7 +181842,7 @@ const reviewsChunk1: unknown[] = [
         "Passe nos duos com Hidden Flowers se você espera desconto: a diferença para os avulsos é mínima."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 711,
@@ -191642,10 +191634,10 @@ const reviewsChunk1: unknown[] = [
               "Corpo"
             ]
           ],
-          "caption": "Dados da ficha de cada item na Skelt; preço e estoque mudam, confira no site antes de comprar."
+          "caption": "Dados da ficha de cada item na Skelt; os preços mudam no site; confira antes de comprar."
         },
         "postParagraphs": [
-          "Preço de cartão na loja. Depois do código, o Pix tem ainda 5% de desconto da loja."
+          "Preço de cartão na loja. Depois do código, a loja anuncia desconto adicional para pagamento no Pix."
         ],
         "image": {
           "src": "/images/reviews/skelt/bronzeado-instantaneo-skelt-ou-autobronzeador-frasco.webp",
@@ -191756,7 +191748,7 @@ const reviewsChunk1: unknown[] = [
         "O brilho vem por cima do bronze: o iluminador é outro produto."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 753,
@@ -191788,7 +191780,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Espere pelo menos 3 dias depois de aplicar o autobronzeador. Depois, aplique o Removedor de Autobronzeador Skelt na pele seca, deixe agir por no mínimo 3 minutos e retire com toalha ou esponja molhadas em água morna. O SKEMCASACOMCECILIA dá 10% em todo o site da Skelt."
+          "Antes de 3 dias da aplicação, a cor-guia dos mousses sai no primeiro enxágue após o tempo de pausa (no Bifásico, apenas com água morna), sem usar removedor. Passados pelo menos 3 dias, o bronzeado dura de 7 a 12 dias se você esperar sair nos banhos ou pode ser retirado de uma vez com o Removedor de Autobronzeador Skelt (3 minutos na pele seca e toalha úmida morna; confira se há unidades na loja). O SKEMCASACOMCECILIA dá 10% OFF no site oficial."
         ]
       },
       {
@@ -191818,9 +191810,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quando usar e quando esperar",
         "paragraphs": [
-          "A Skelt pede pelo menos 3 dias depois da aplicação. Antes desse prazo, a página não indica o removedor. Se a ideia é um bronze para hoje, o [bronzeado instantâneo](/reviews/bronzeado-instantaneo-skelt-ou-autobronzeador) é outro produto, com instruções próprias.",
-          "O banho após o tempo de ação do [Autobronzeador Bifásico](https://www.skelt.com.br/autobronzeador-bifasico/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) faz parte do ciclo de aplicação desse produto. Não use essa instrução como alternativa geral ao removedor.",
-          "Para outro autobronzeador, siga as instruções da embalagem. Para brilho por cima do bronze, a linha tem o iluminador corporal."
+          "A Skelt pede pelo menos 3 dias depois da aplicação para usar o spray removedor. Antes desse prazo, o excesso superficial é apenas a cor-guia dos mousses, que segundo a marca sai por completo no primeiro banho (no [Autobronzeador Bifásico](https://www.skelt.com.br/autobronzeador-bifasico/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), a instrução é retirar só com água morna). Já se você usou o [Bronzeado Instantâneo](/reviews/bronzeado-instantaneo-skelt-ou-autobronzeador), trata-se de maquiagem corporal de 12 a 24 horas que sai na lavagem.",
+          "E se você não tiver o Removedor em casa ou ele não estiver liberado para compra na loja? Na página de dúvidas da marca, a Skelt informa que o autobronzeador corporal dura de 7 a 12 dias e vai saindo com o ciclo natural da pele, sem publicar receita caseira substituta.",
+          "Para outro autobronzeador, siga sempre as instruções da embalagem. Para brilho por cima do bronze, a linha tem o iluminador corporal."
         ],
         "image": {
           "src": "/images/reviews/skelt/removedor-autobronzeador-skelt-como-tirar-mao.webp",
@@ -191859,10 +191851,10 @@ const reviewsChunk1: unknown[] = [
               "Aplicar o autobronzeador, não remover"
             ]
           ],
-          "caption": "Preço de cartão, da ficha do produto e da luva na Skelt; preço e estoque mudam, confira no site antes de comprar."
+          "caption": "Preço de cartão, da ficha do produto e da luva na Skelt; os preços mudam no site, confira antes de comprar."
         },
         "postParagraphs": [
-          "Preço de cartão na loja. Depois do código, o Pix tem ainda 5% de desconto da loja."
+          "Preço de cartão na loja. Depois do código, a Skelt anuncia desconto adicional para pagamento via Pix."
         ],
         "image": {
           "src": "/images/reviews/skelt/removedor-autobronzeador-skelt-como-tirar-luva.webp",
@@ -191929,7 +191921,7 @@ const reviewsChunk1: unknown[] = [
         "slug": "cupom-skelt-como-usar"
       }
     ],
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "decision": {
       "takeIf": [
         "Leve o removedor se o autobronzeador já tem pelo menos 3 dias e você quer tirar o bronze do corpo."
@@ -192026,11 +192018,11 @@ const reviewsChunk1: unknown[] = [
               "R$ 191,78 (de R$ 225,62)"
             ]
           ],
-          "caption": "Preços de outubro de 2026, em dados da ficha de cada item; preço e estoque mudam, confira no site antes de comprar."
+          "caption": "Preços de outubro de 2026, em dados da ficha de cada item; os preços mudam no site; confira antes de comprar."
         },
         "postParagraphs": [
           "Comprados separados, o [Mousse Autobronzeador](https://www.skelt.com.br/autobronzeador-em-mousse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (R$ 119,90), a [Luva Aplicadora](https://www.skelt.com.br/luva-aplicadora-skelt-tanning-mitt/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (R$ 34,90) e o iluminador (R$ 99,90) somam R$ 254,70. O kit sai por R$ 191,78, R$ 62,92 a menos. Se quer só o brilho, o iluminador avulso é a compra.",
-          "O [cupom Skelt](/cupons/skelt), o SKEMCASACOMCECILIA, dá 10% em todo o site e soma com os 5% do Pix; a loja aceita um cupom por pedido. Cole o código no campo de cupom de desconto da sacola ou do checkout do site oficial e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. Os valores acima são de cartão, sem cupom."
+          "O [cupom Skelt](/cupons/skelt), o SKEMCASACOMCECILIA, dá 10% em todo o site e soma com o desconto do Pix anunciado pela loja; a loja aceita um cupom por pedido. Cole o código no campo de cupom de desconto da sacola ou do checkout do site oficial e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. Os valores acima são de cartão, sem cupom."
         ],
         "image": {
           "src": "/images/reviews/skelt/iluminador-corporal-skelt-como-usar-kit.webp",
@@ -192113,7 +192105,7 @@ const reviewsChunk1: unknown[] = [
         "Passe no iluminador se você procura uma cor que dure dias: ele é maquiagem corporal e dura de 12 a 24 horas, segundo a marca."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 755,
@@ -204483,7 +204475,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom SKEMCASACOMCECILIA dá 10% OFF em todo o site da Skelt. Autobronzeador, body splash e hidratante pelo rótulo, preço e frete: para quem compensa.",
     "publishedAt": "4 de novembro de 2026",
     "publishedAtISO": "2026-11-04",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/skelt/skelt-e-boa-capa-v2.webp",
@@ -204508,7 +204500,7 @@ const reviewsChunk1: unknown[] = [
           "**Body splash:** dez fragrâncias em frasco de 100 mL, mais os trios e os kits de miniaturas.",
           "**Hidratação corporal:** body cream de 200 g, creme para mãos de 75 g e os duos com body splash.",
           "**Maquiagem corporal:** iluminador, bronzeado instantâneo, glow stick e a luva aplicadora.",
-          "**Protetor solar:** Na consulta, só o Instant Bronzer FPS 8 estava à venda.",
+          "**Protetor solar e bastão com FPS:** o [Protetor Solar com Instant Bronzer](/reviews/protetor-solar-skelt-instant-bronzer) (170 ml, descrito em FPS 8, 15 e 30) e o Iluminador Glow Stick FPS 65 (17 g).",
           "**Kits e combos:** 55, do Kit Iniciante aos conjuntos de fragrância."
         ],
         "postParagraphs": [
@@ -204817,8 +204809,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom, frete e onde comprar",
         "paragraphs": [
-          "O cupom SKEMCASACOMCECILIA dá 10% no site oficial, inclusive em produtos em promoção e kits, em todas as formas de pagamento; o Pix acrescenta 5% sobre o total após o cupom. No teste do cupom, um body splash e um mousse, de R$ 219,80 de lista, foram a R$ 178,04 com a promoção e o cupom, e a R$ 169,13 no Pix. É um cupom por pedido: outro código na sacola troca o nosso. Digite o código no campo \"Cupom de desconto\" da sacola, abaixo do CEP, e confira o total antes de pagar. A página do [cupom Skelt](/cupons/skelt) traz as regras.",
-          "O que muda a conta é o frete. Ele é grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste. No Norte e no Nordeste, o pedido é grátis a partir de R$ 199. Dá para pagar no cartão, com parcelas sem juros que mudam por produto, no Pix, no Apple Pay e no Pagaleve.",
+          "O cupom SKEMCASACOMCECILIA dá 10% no site oficial, inclusive em produtos em promoção e kits, em todas as formas de pagamento; a loja anuncia desconto adicional no Pix sobre o total após o cupom (no teste de outubro, com Pix de 5%, um body splash e um mousse de R$ 219,80 de lista foram a R$ 178,04 com promoção e cupom e a R$ 169,13 no Pix). É um cupom por pedido: outro código na sacola troca o nosso. Digite o código no campo \"Cupom de desconto\" da sacola, abaixo do CEP, e confira o total antes de pagar. A página do [cupom Skelt](/cupons/skelt) traz as regras.",
+          "O que muda a conta é o frete: pela política vigente da loja, ele é grátis para todo o Brasil em pedidos com valor final a partir de R$ 180 depois dos descontos. Dá para pagar no cartão, com parcelas sem juros que mudam por produto, no Pix, no Apple Pay e no Pagaleve.",
           "A Skelt também vende no [Mercado Livre](https://meli.la/2unTb7k), onde o cupom não vale e o preço é o do anúncio. Antes de fechar, compare o preço do anúncio com o site oficial, que é onde o cupom e o Pix entram."
         ]
       },
@@ -204831,7 +204823,7 @@ const reviewsChunk1: unknown[] = [
           "Para cheiro, o body splash pelo perfil das notas; o Solar Muse é o mais vendido, e os kits de miniaturas servem para provar antes.",
           "Para a mesma fragrância em creme, só seis das dez têm body cream, e três têm creme para mãos.",
           "Não vale ir ao Dark na primeira vez: o rótulo o marca como expert.",
-          "Não vale o pedido pequeno no Norte e no Nordeste: o frete grátis pede R$ 199.",
+          "Pedido pequeno paga entrega: o frete grátis exige R$ 180 líquidos após os descontos.",
           "Pele sensível, alergia ou gestação: na dúvida, o dermatologista, antes de qualquer autobronzeador ou fragrância."
         ],
         "emphasis": "Para começar sem erro, o caminho é o Kit Iniciante: ele traz o mousse com cor-guia e a luva por menos que as duas peças avulsas.",
@@ -204866,7 +204858,7 @@ const reviewsChunk1: unknown[] = [
       ],
       "skipIf": [
         "Você quer o bronze intenso logo na primeira vez: as versões Dark dizem \"intensa\" e nível expert no rótulo, e pedem quem já sabe aplicar.",
-        "Você compra pouco e mora no Norte ou no Nordeste: lá o frete grátis pede valor mínimo."
+        "Seu pedido é pequeno e fica abaixo do piso nacional de frete grátis após os descontos."
       ]
     },
     "cta": {
@@ -213798,7 +213790,7 @@ const reviewsChunk1: unknown[] = [
     "description": "A promoção de 48 horas da Skelt, com creme para mãos e Body Cream de brinde no cupom SKEMCASACOMCECILIA, está encerrada. Veja como foram as faixas e o que esperar da Black Friday.",
     "metaDescription": "O SKEMCASACOMCECILIA (10%) na Skelt rendeu dois brindes em 48 horas, promoção já encerrada. Veja as faixas e como o cupom somava.",
     "publishedAt": "5 de novembro de 2026",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "publishedAtISO": "2026-11-05",
     "draft": false,
     "isNew": true,
@@ -213862,7 +213854,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços avulsos da tabela: os dois brindes juntos valiam R$ 132,80. Para conhecer as fragrâncias dos hidratantes, veja [qual hidratante corporal da Skelt escolher](/reviews/hidratante-corporal-skelt-qual-fragrancia). Os brindes valeram enquanto durou a promoção e o estoque."
+          "Conta nossa, pelos preços avulsos da tabela: os dois brindes juntos valiam R$ 132,80. Para conhecer as fragrâncias dos hidratantes, veja [qual hidratante corporal da Skelt escolher](/reviews/hidratante-corporal-skelt-qual-fragrancia). Os brindes valeram enquanto durou a ação promocional."
         ],
         "images": [
           {
@@ -213952,7 +213944,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "E o que vem na Black Friday?",
         "paragraphs": [
-          "A Skelt marca a Black Friday para 27 de novembro e ainda não publicou como será a oferta, nem se haverá brinde. A regra da Política de Brindes segue a mesma: o mínimo conta o valor final do pedido, depois de cupom, promoções e Pix. Os preços e as contas da loja estão em [Black Friday Skelt](/reviews/black-friday-skelt).",
+          "Na Black Friday de novembro, a Skelt manteve a mesma regra da Política de Brindes: o mínimo conta o valor final do pedido, depois de cupom, promoções e Pix. O balanço da campanha está em [Black Friday Skelt](/reviews/black-friday-skelt).",
           "Quando a oferta sair, o caminho é o de sempre: cole SKEMCASACOMCECILIA no campo de cupom de desconto do carrinho ou do checkout do site oficial e aplique; o resumo mostra o desconto e diz se o brinde continua na sacola. O cupom não vale no Mercado Livre, e a Skelt não tem aplicativo."
         ],
         "emphasis": "Quando a Black Friday abrir, eu montaria a sacola e conferiria o resumo antes de pagar, porque o brinde sai do carrinho sozinho se o total cair abaixo da faixa.",
@@ -242671,8 +242663,8 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 912,
     "slug": "cupom-skelt-primeira-compra",
-    "title": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Use SKEMCASACOMCECILIA na 1ª compra da Skelt",
+    "title": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
+    "seoTitle": "Use SKEMCASACOMCECILIA: 10% OFF na 1ª compra Skelt",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -242683,11 +242675,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "O SKEMCASACOMCECILIA dá até 10% OFF no site da Skelt no primeiro pedido e nos seguintes, com kits e combos. Veja o que o pedido exige e como o Pix entra.",
-    "metaDescription": "Para a primeira compra na Skelt, use SKEMCASACOMCECILIA: até 10% OFF em todo o site, inclusive kits. O mesmo código vale para quem já comprou.",
+    "description": "O SKEMCASACOMCECILIA dá 10% OFF no site da Skelt no primeiro pedido e nos seguintes, inclusive em kits e promoções. Veja frete grátis, brinde e Pix.",
+    "metaDescription": "Para a primeira compra na Skelt, use SKEMCASACOMCECILIA: 10% OFF em todo o site, inclusive kits. O mesmo código vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/skelt/cupom-skelt-primeira-compra-capa-v2.webp",
@@ -242720,15 +242712,15 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a primeira compra na Skelt, use o [cupom Skelt](/cupons/skelt) SKEMCASACOMCECILIA: até 10% OFF em todos os produtos do site, kits e combos inclusive. O código soma com as promoções vigentes e vale de novo para quem já comprou; a loja também anuncia desconto no Pix na etapa de pagamento. Ele não soma com outro cupom."
+          "Na primeira compra e nas seguintes na Skelt, use o [cupom Skelt](/cupons/skelt) SKEMCASACOMCECILIA para 10% OFF no site oficial, inclusive em kits e promoções. O código soma com o desconto do Pix na etapa de pagamento e não acumula com outro cupom."
         ]
       },
       {
         "heading": "Qual cupom usar na primeira compra da Skelt?",
         "paragraphs": [
           "A Skelt vende cosméticos, como autobronzeadores, body splashes e produtos para o corpo, no [site oficial](https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
-          "Use o SKEMCASACOMCECILIA: até 10% OFF em todos os produtos do site, kits e combos inclusive, com todas as formas de pagamento. Ele vale no primeiro pedido e nos seguintes: quem já comprou usa o mesmo código para repor o autobronzeador que acabou ou levar o body splash que ficou para depois.",
-          "É o código da nossa parceria com a marca, testado no carrinho. Na Black Friday e November Glow de 26/11/2026, com todos os itens em estoque já remarcados, ele tirou mais 5% na sacola — o Mousse caiu de R$ 101,92 para R$ 96,82 e o Kit Iniciante de R$ 98,18 para R$ 93,27 —; em teste anterior fora dessa campanha, tirou 10% num kit já com 20% da loja. A Skelt aceita um cupom por pedido: se houver outro no campo, aplique SKEMCASACOMCECILIA e confira o desconto no resumo."
+          "Use o SKEMCASACOMCECILIA: 10% OFF em todos os produtos do site, kits e combos inclusive, com todas as formas de pagamento. Ele vale no primeiro pedido e nos seguintes: quem já comprou usa o mesmo código para repor o autobronzeador que acabou ou levar o body splash que ficou para depois.",
+          "É o código da nossa parceria com a marca, testado na sacola. Em 03/12/2026, o SKEMCASACOMCECILIA aplicou 10% cheios no Mousse Autobronzeador (de R$ 119,90 por R$ 107,91), no Kit Iniciante já com 20% da loja (de R$ 104,72 por R$ 94,25) e em itens com até 60% de desconto. Em campanhas de pico como a Black Friday, a loja chegou a reduzir temporariamente os códigos de parceiros na sacola; aplique sempre o código e confira o resumo."
         ]
       },
       {
@@ -242739,11 +242731,11 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Site oficial.** O código entra pela sacola do site. A Skelt não tem aplicativo, e o cupom não vale no Mercado Livre.",
           "**Um cupom por pedido.** Aplicar outro código troca o anterior.",
-          "**Frete por região.** A loja informa: o frete é grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste, e a partir de R$ 199 no Norte e no Nordeste, contados sobre o valor final do pedido.",
-          "**Brinde, quando houver campanha.** O mínimo do brinde também conta o pedido depois dos descontos. Se o cupom deixar o total abaixo dele, o brinde sai do carrinho."
+          "**Frete grátis nacional.** Pela política vigente da loja, o frete é grátis para todo o Brasil em pedidos com valor final a partir de R$ 180,00, contados depois dos descontos.",
+          "**Brinde, quando houver campanha.** O mínimo do brinde também conta o pedido depois do cupom e do Pix. Se os descontos deixarem o total abaixo da faixa, o brinde sai da sacola."
         ],
         "postParagraphs": [
-          "No Norte e no Nordeste, confira o frete depois de aplicar o código e escolher o pagamento. O valor final pode ficar abaixo do mínimo, mesmo que o pedido estivesse acima dele antes dos descontos."
+          "Confira o frete e o brinde depois de aplicar o código e escolher a forma de pagamento: tanto o cupom quanto o desconto do Pix reduzem o valor final considerado pela loja."
         ]
       },
       {
@@ -242773,8 +242765,8 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos valores do teste: promoção e código juntos tiraram 28% do preço do kit. No Pix, a loja tira mais 5%, e esse desconto entra por último, sobre o total que já tem o código.",
-          "A oferta do dia pode ser outra. Aplique o código ao preço promocional e, se escolher Pix, confira os 5% adicionais no resumo."
+          "Conta nossa, pelos valores daquele teste: promoção e código juntos tiraram 28% do preço do kit. No Pix, o desconto anunciado pela loja entra por último, sobre o total que já tem o código.",
+          "A oferta e o percentual do Pix mudam conforme a campanha ativa. Aplique o código ao preço exibido e, se escolher Pix, confira o valor final e o frete antes de concluir."
         ],
         "images": [
           {
@@ -242826,10 +242818,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Serve na primeira compra e nas seguintes.",
-          "Qual cupom Skelt vale para quem já é cliente? O mesmo SKEMCASACOMCECILIA, com até 10% OFF no site oficial; confira o valor abatido no resumo da sacola.",
-          "O cupom Skelt soma com o Pix? O código vale também no Pix e soma com as promoções do site. No teste anterior de 5% no Pix, os dois descontos somaram; na Black Friday, a loja anuncia 10% no Pix na etapa de pagamento, então confira o total antes de concluir.",
-          "O cupom Skelt vale no Mercado Livre? Não. Ele vale no site oficial, pela sacola."
+          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Serve na primeira compra e nas seguintes.",
+          "Qual cupom Skelt vale para quem já é cliente? O mesmo SKEMCASACOMCECILIA, com 10% OFF no site oficial; confira o valor abatido no resumo da sacola.",
+          "O cupom Skelt soma com o Pix? Sim. O código vale no Pix e soma com as promoções do site; o desconto do Pix anunciado pela loja entra na etapa de pagamento sobre o total com cupom e também conta para os pisos de frete grátis e brinde.",
+          "O cupom Skelt vale no Mercado Livre? Não. Ele vale apenas no site oficial, pela sacola."
         ]
       }
     ],
@@ -242840,7 +242832,7 @@ const reviewsChunk1: unknown[] = [
       ],
       "skipIf": [
         "Vai comprar pelo Mercado Livre, onde o código não entra e vale o preço do anúncio.",
-        "Mora no Norte ou no Nordeste e o pedido ficaria perto do mínimo de frete grátis: confira o frete depois do desconto."
+        "Seu pedido ficaria perto do mínimo nacional de frete grátis: confira na sacola se a entrega segue grátis depois dos descontos."
       ]
     }
   },
@@ -278861,7 +278853,7 @@ const reviewsChunk2: unknown[] = [
       "url": "/sobre"
     },
     "description": "Duas intensidades na Skelt ou aplicação com as mãos na Episol Gold? Compare a rotina, o banho depois de aplicar e os preços nos sites oficiais, com o cupom da Skelt.",
-    "metaDescription": "Na Skelt, o SKEMCASACOMCECILIA dá até 10% OFF. Compare com a Episol Gold, da Mantecorp: intensidade, duração, aplicação e preço.",
+    "metaDescription": "Na Skelt, o SKEMCASACOMCECILIA dá 10% OFF. Compare com a Episol Gold, da Mantecorp: intensidade, duração, aplicação e preço.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
     "draft": false,
@@ -278874,7 +278866,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Skelt oferece bronzeado médio ou mais intenso; a Episol Gold, da Mantecorp, pode ser aplicada com as mãos. As duas marcas anunciam duração de 7 a 12 dias. Na promoção consultada, as duas águas da Skelt já custavam menos que a Episol Gold antes do cupom SKEMCASACOMCECILIA (até 10% OFF)."
+          "A Skelt oferece bronzeado médio ou mais intenso; a Episol Gold, da Mantecorp, pode ser aplicada com as mãos. As duas marcas anunciam duração de 7 a 12 dias. Na promoção consultada, as duas águas da Skelt já custavam menos que a Episol Gold antes do cupom SKEMCASACOMCECILIA (10% OFF)."
         ]
       },
       {
@@ -279051,7 +279043,7 @@ const reviewsChunk2: unknown[] = [
         "slug": "removedor-autobronzeador-skelt-como-tirar"
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1076,
@@ -279222,7 +279214,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Qual produto levar para aplicar em casa?",
         "paragraphs": [
           "Confira se o kit inclui a luva antes de acrescentá-la separada: os frascos avulsos não a trazem.",
-          "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, com 10% OFF no site oficial, e soma com as promoções da loja e com os 5% do Pix. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, e a Skelt não tem aplicativo."
+          "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, com 10% OFF no site oficial, e soma com as promoções da loja e com o desconto adicional do Pix anunciado pela loja. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto. Ele não vale no Mercado Livre, e a Skelt não tem aplicativo."
         ],
         "emphasis": "Para aplicar em casa pela primeira vez, eu levaria o Mousse com a luva: a cor-guia mostra onde já passei, e o kit já traz os dois.",
         "links": [
@@ -279274,7 +279266,7 @@ const reviewsChunk2: unknown[] = [
         "slug": "skelt-ou-best-bronze"
       }
     ],
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "decision": {
       "takeIf": [
         "Leve o Mousse com cor-guia se é a sua primeira vez e você quer ver onde já passou.",
@@ -313285,8 +313277,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1203,
     "slug": "protetor-solar-skelt-instant-bronzer",
     "locale": "pt",
-    "title": "Protetor solar Skelt: o que a marca vende hoje, FPS a FPS",
-    "seoTitle": "Protetor solar Skelt: FPS, preço e o que está à venda",
+    "title": "Protetor solar Skelt Instant Bronzer: o que muda entre FPS 8, 15 e 30",
+    "seoTitle": "Skelt tem protetor solar? Qual FPS escolher",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -313297,8 +313289,8 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Só o FPS 8 do protetor solar Skelt Instant Bronzer estava em estoque na consulta. Veja a diferença entre disponibilidade, proteção, modo de uso e preço.",
-    "metaDescription": "Com SKEMCASACOMCECILIA, até 10% OFF na Skelt. Veja as versões do Protetor Solar Instant Bronzer, estoque e a orientação de FPS da SBD.",
+    "description": "O que muda entre as versões FPS 8, 15 e 30 do Protetor Solar Skelt Instant Bronzer, a orientação de FPS 30 ou superior da SBD e o Glow Stick FPS 65.",
+    "metaDescription": "Use SKEMCASACOMCECILIA para 10% OFF na Skelt. Veja o que muda entre os FPS 8, 15 e 30 do Instant Bronzer, a recomendação da SBD e o Glow Stick FPS 65.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
     "draft": false,
@@ -313311,17 +313303,17 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Leve o FPS 8 se esse é o fator que você já usa: é o único à venda hoje.",
-        "Leve se escolhe pelo que a marca declara: toque seco, resistência à água e a fragrância Summer Vibes."
+        "Você busca pelo menos o FPS 30 da linha Instant Bronzer quando liberado para compra, alinhado ao mínimo recomendado pela Sociedade Brasileira de Dermatologia.",
+        "Procura iluminar áreas pontuais do rosto ou do corpo com fator alto e prefere o Iluminador Glow Stick FPS 65 de 17 g."
       ],
       "skipIf": [
-        "Passe se precisa do FPS 15 ou do FPS 30: os dois estão esgotados.",
-        "Passe se quer cor garantida: a página não diz que o protetor deixa cor na pele."
+        "Precisa de proteção solar corporal diária e na consulta do dia só encontrou fatores abaixo de FPS 30 liberados na página.",
+        "Quer cor de bronze garantida de imediato na aplicação: a ficha lista corantes, mas não confirma cobertura pigmentada na pele."
       ]
     },
     "cta": {
       "label": "Ir para a Skelt com o cupom",
-      "text": "Veja as versões e confirme o FPS indicado para você antes de fechar o pedido. Confira no carrinho o desconto do SKEMCASACOMCECILIA.",
+      "text": "Confira na loja oficial qual versão está liberada para compra hoje e aplique o SKEMCASACOMCECILIA na sacola para 10% OFF.",
       "url": "https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz",
       "sponsored": true
     },
@@ -313352,64 +313344,63 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na consulta à Skelt, só o Instant Bronzer FPS 8 estava à venda. A marca também tem versões FPS 15 e 30. Para a proteção solar do dia a dia, a Sociedade Brasileira de Dermatologia orienta usar FPS 30 ou superior. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá até 10% OFF."
+          "O protetor corporal da Skelt é o Instant Bronzer (170 ml, fragrância Summer Vibes), catalogado em FPS 8, 15 e 30; para exposição solar e uso diário, a Sociedade Brasileira de Dermatologia recomenda FPS 30 ou superior. Confira na página oficial qual versão está liberada para compra, e lembre que o Glow Stick FPS 65 (17 g) serve apenas para iluminar pontos de destaque. Com SKEMCASACOMCECILIA, saem 10% OFF no site."
         ]
       },
       {
-        "heading": "Quais versões a Skelt tinha em estoque",
+        "heading": "As versões com FPS no catálogo da Skelt",
         "paragraphs": [
-          "O Protetor Solar com Instant Bronzer é vendido em frasco de 170 ml e tem três versões: FPS 8, 15 e 30. Summer Vibes é a fragrância.",
-          "Hoje só o FPS 8 está à venda. O FPS 15 e o FPS 30 estão esgotados, assim como o Acelerador de Bronzeado e os kits Summer Vibes que juntam protetor e acelerador. A linha Summer Vibes não tem outro protetor além dele. Estoque de loja muda: confira a página antes de contar com um fator."
+          "Na linha solar corporal, a Skelt concentra tudo em um único cadastro: o [Protetor Solar com Instant Bronzer](https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), em frasco de 170 ml com fragrância Summer Vibes, descrito pela marca nas variações FPS 8, FPS 15 e FPS 30. Como a oferta de cada fator oscila ao longo do ano (em 03/12/2026, por exemplo, a página exibia formulário de aviso de retorno para o protetor corporal), vale abrir a ficha antes de planejar a compra.",
+          "Fora da linha Summer Vibes, o catálogo traz o [Iluminador Glow Stick FPS 65](https://www.skelt.com.br/iluminador-glow-stick-fps-65-17g/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), bastão facial e corporal de 17 g com FPS 65 e FPUVA 22. Pelo formato de 17 g e pela aplicação com batidinhas em pontos de destaque, ele funciona como maquiagem iluminadora com filtro, não como substituto de um protetor corporal de 170 ml."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda em 20/11, de campanha da Skelt. A última coluna é o total do carrinho com o código, sem frete.",
+          "caption": "Produtos com FPS catalogados no site oficial da Skelt (preços de tabela consultados em 03/12/2026, antes de promoções e do cupom).",
           "headers": [
             "Produto",
-            "Situação",
-            "Preço de venda",
-            "Com o código"
+            "Volume",
+            "Fator declarado",
+            "Preço de tabela",
+            "Papel na rotina"
           ],
           "rows": [
             [
-              "[Protetor Solar com Instant Bronzer FPS 8](https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-              "À venda",
-              "R$ 71,92",
-              "R$ 68,32"
+              "[Protetor Solar Instant Bronzer FPS 30](https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+              "170 ml",
+              "FPS 30",
+              "R$ 89,90",
+              "Único fator corporal da linha que atinge o mínimo recomendado pela SBD"
             ],
             [
-              "Protetor Solar com Instant Bronzer FPS 15",
-              "Esgotado",
-              "-",
-              "-"
+              "[Protetor Solar Instant Bronzer FPS 15](https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+              "170 ml",
+              "FPS 15",
+              "R$ 89,90",
+              "Abaixo do FPS 30 orientado pela SBD"
             ],
             [
-              "Protetor Solar com Instant Bronzer FPS 30",
-              "Esgotado",
-              "-",
-              "-"
+              "[Protetor Solar Instant Bronzer FPS 8](https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+              "170 ml",
+              "FPS 8",
+              "R$ 89,90",
+              "Baixa proteção UV; abaixo do mínimo recomendado pela SBD"
             ],
             [
-              "Acelerador de Bronzeado Summer Vibes",
-              "Esgotado",
-              "-",
-              "-"
-            ],
-            [
-              "Kits Summer Vibes (protetor e acelerador)",
-              "Esgotado",
-              "-",
-              "-"
+              "[Iluminador Glow Stick FPS 65](https://www.skelt.com.br/iluminador-glow-stick-fps-65-17g/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+              "17 g",
+              "FPS 65 / FPUVA 22",
+              "R$ 89,90",
+              "Bastão iluminador para pontos de destaque (não substitui protetor de corpo inteiro)"
             ]
           ]
         },
         "postParagraphs": [
-          "O SKEMCASACOMCECILIA tirou 5% no carrinho do FPS 8 durante a campanha: de R$ 71,92 por R$ 68,32, antes do frete. A loja anuncia 10%. Confira o desconto no resumo do seu pedido."
+          "Quando o item desejado está liberado para compra no site oficial, o cupom SKEMCASACOMCECILIA aplica 10% OFF na sacola sobre o preço exibido."
         ],
         "images": [
           {
             "src": "/images/reviews/skelt/protetor-solar-skelt-instant-bronzer-fps8.webp",
             "alt": "Frasco amarelo do Protetor Solar com Instant Bronzer FPS 8 da Skelt, de 170 ml, com válvula pump",
-            "caption": "O FPS 8, o único à venda. Foto: Skelt.",
+            "caption": "Protetor Solar com Instant Bronzer FPS 8 (170 ml). Foto: Skelt.",
             "href": "https://www.skelt.com.br/protetor-solar-com-instant-bronzer/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz",
             "objectFit": "contain",
             "aspectRatio": 1
@@ -313417,52 +313408,39 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "O que a Skelt diz do protetor",
+        "heading": "FPS 8, 15 ou 30: o que a Sociedade Brasileira de Dermatologia orienta",
         "paragraphs": [
-          "A Skelt descreve o acabamento como seco e declara resistência à água. A página consultada não informa a duração dessa resistência. O modo de uso da marca pede reaplicação após nadar, suar ou se secar com toalha.",
-          "Serve a quem quer o protetor da marca, com a fragrância Summer Vibes, e aceita o que a página diz."
+          "A [Sociedade Brasileira de Dermatologia](https://www.sbd.org.br/cuidados/cuidados-com-a-pele-no-verao/) orienta o uso de filtro solar com FPS 30 ou superior, reaplicado ao longo da exposição. Dentro da linha Instant Bronzer da Skelt, apenas a variação FPS 30 alcança essa faixa; os fatores 8 e 15 entregam barreira menor contra a radiação UVB.",
+          "Já o Acelerador de Bronzeado Summer Vibes, citado em descrições antigas da linha, não possui fator de proteção UVA nem UVB: a própria Skelt adverte que acelerador nunca deve ser usado sem filtro solar adequado por cima."
         ]
       },
       {
-        "heading": "Instant Bronzer: o que o nome promete e o que a página não diz",
+        "heading": "Instant Bronzer: o que o nome promete e o que a ficha declara",
         "paragraphs": [
-          "A fórmula do FPS 8 lista corantes. A Skelt não descreve a intensidade nem confirma cor imediata na pele. Para cor que dura de 12 a 24 horas, a Skelt vende o Bronzeado Instantâneo, maquiagem corporal, que o [comparativo com o autobronzeador](/reviews/bronzeado-instantaneo-skelt-ou-autobronzeador) explica.",
-          "Protetor também não é autobronzeador: o autobronzeador é outro produto da marca e não substitui o protetor solar. Para escolher entre mousse, água e gel, veja o [guia dos autobronzeadores](/reviews/autobronzeador-skelt-qual-escolher)."
+          "A Skelt descreve o acabamento do protetor como toque seco, com resistência à água (sem informar o tempo em minutos) e ativo antioxidante Thalitan. A composição lista corantes cosméticos (CI 77491, CI 19140 e CI 42090), mas a página não confirma cobertura de cor imediata na pele.",
+          "Para efeito dourado imediato sem sol que sai no banho em 12 a 24 horas, a marca vende o Bronzeado Instantâneo, explicado no [comparativo com o autobronzeador](/reviews/bronzeado-instantaneo-skelt-ou-autobronzeador). E para cor duradoura sem exposição UV, veja o [guia dos autobronzeadores Skelt](/reviews/autobronzeador-skelt-qual-escolher), lembrando que autobronzeador também não protege do sol."
         ]
       },
       {
         "heading": "Como aplicar, pelo modo de uso da Skelt",
         "paragraphs": [
-          "O modo de uso da página cabe em cinco passos:"
+          "O modo de uso publicado pela marca para o Instant Bronzer segue cinco passos:"
         ],
         "bullets": [
           "Agite o frasco antes de usar.",
           "Aplique antes da exposição ao sol, com a pele seca.",
-          "Passe abundantemente por todo o corpo.",
+          "Espalhe abundantemente por todo o corpo.",
           "Reaplique a cada 2 horas.",
-          "Reaplique também depois de suor intenso, de nadar, de tomar banho ou de se secar com toalha."
+          "Reaplique também após sudorese intensa, nadar, banhar-se ou secar-se com toalha."
         ]
       },
       {
-        "heading": "FPS 8, 15 ou 30: o que a página informa",
+        "heading": "O que conferir antes de fechar o pedido",
         "paragraphs": [
-          "A [Sociedade Brasileira de Dermatologia](https://www.sbd.org.br/doencas/envelhecimento/) recomenda protetor com FPS 30 ou maior para o uso diário. Se o fator indicado para você não estiver à venda na Skelt, procure um protetor com o fator adequado de outra linha.",
-          "Para comprar hoje, a escolha já vem feita pelo estoque: só o FPS 8 está à venda. Quem queria o FPS 15 ou o FPS 30 precisa esperar a loja repor."
-        ]
-      },
-      {
-        "heading": "Acelerador e kits Summer Vibes: esgotados",
-        "paragraphs": [
-          "O Acelerador de Bronzeado Summer Vibes e os três kits que o juntam ao protetor estão esgotados e aparecem na tabela sem preço. Quando voltarem, vale o aviso da própria loja: o acelerador não tem fator de proteção e não deve ser usado sem protetor solar."
-        ]
-      },
-      {
-        "heading": "O que conferir antes de comprar",
-        "paragraphs": [
-          "Confira o FPS na frente da embalagem ou na variação selecionada na loja. Depois veja prazo, estoque e valor final.",
-          "O [cupom Skelt](/cupons/skelt) é o SKEMCASACOMCECILIA, anunciado com 10% OFF em todo o site oficial. Cole o código no campo de cupom de desconto do carrinho ou do checkout e aplique; o resumo mostra o desconto (no teste do FPS 8, com a campanha no ar, entraram 5%). Ele não vale no Mercado Livre, e a Skelt não tem aplicativo."
+          "Verifique qual variação de FPS está selecionada na página do produto antes de adicionar à sacola. O frete grátis no site oficial da Skelt vale a partir de R$ 180 para todo o Brasil, calculado sobre o valor final depois dos descontos.",
+          "O [cupom Skelt](/cupons/skelt) da nossa parceria é o SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, somando com as promoções vigentes e com o desconto adicional do Pix anunciado na etapa de pagamento. O código não vale no Mercado Livre."
         ],
-        "emphasis": "Eu levaria o FPS 8 só para quem já escolheu esse fator; para o uso diário, eu procuraria FPS 30 ou superior, como a Sociedade Brasileira de Dermatologia orienta.",
+        "emphasis": "Para proteção corporal ao sol, eu seguiria a recomendação de FPS 30 ou superior da Sociedade Brasileira de Dermatologia e deixaria o Glow Stick FPS 65 apenas para iluminar áreas pequenas.",
         "links": [
           {
             "label": "Ir para a Skelt com o SKEMCASACOMCECILIA",
@@ -313478,16 +313456,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. No teste do Instant Bronzer FPS 8, com a campanha no ar, entraram 5%.",
-          "Qual FPS a Skelt vende hoje? Só o FPS 8 está à venda. O FPS 15 e o FPS 30 estão esgotados; o preço e a situação de cada um estão na tabela do primeiro capítulo.",
-          "O protetor da Skelt deixa cor? A Skelt lista corantes na composição do FPS 8. A página consultada não explica se a cor aparece de imediato na pele.",
-          "Quando reaplicar o protetor da Skelt? A página manda reaplicar a cada 2 horas e depois de suor intenso, de nadar, de tomar banho ou de se secar com toalha.",
-          "Summer Vibes é outro protetor? Não. É o nome da fragrância do mesmo protetor com Instant Bronzer; o acelerador e os kits Summer Vibes estão esgotados.",
-          "FPS 8 serve para o dia a dia? A Sociedade Brasileira de Dermatologia orienta escolher um protetor de FPS 30 ou superior para a proteção diária."
+          "Qual é o cupom da Skelt? O cupom da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento.",
+          "Quais versões de protetor solar a Skelt tem? O Protetor Solar com Instant Bronzer de 170 ml é descrito em FPS 8, 15 e 30 na linha Summer Vibes, e a marca vende ainda o Iluminador Glow Stick FPS 65 de 17 g para áreas pontuais. Confira na página qual opção está liberada para compra.",
+          "Qual FPS escolher? Para o dia a dia e exposição ao sol, a Sociedade Brasileira de Dermatologia orienta FPS 30 ou superior.",
+          "O protetor da Skelt deixa cor na pele? A lista de ingredientes traz corantes, mas a descrição oficial não confirma efeito de maquiagem ou tom imediato ao espalhar.",
+          "Quando reaplicar o protetor da Skelt? A marca orienta reaplicar a cada 2 horas e sempre após transpiração intensa, mergulho, banho ou uso de toalha.",
+          "O Glow Stick FPS 65 substitui o protetor corporal? Não. Ele tem 17 g e é indicado pela marca para aplicar nos pontos que você deseja iluminar no rosto ou no corpo."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1204,
@@ -313506,7 +313484,7 @@ const reviewsChunk2: unknown[] = [
       "url": "/sobre"
     },
     "description": "O mousse e as águas da Panvel Glow saem mais baratos nos pares comparados. Veja os preços por 100 ml e quando a cor-guia do mousse Skelt pesa na escolha.",
-    "metaDescription": "Com SKEMCASACOMCECILIA, até 10% OFF na Skelt. Compare os autobronzeadores Skelt e Panvel Glow por 100 ml e veja onde há cor-guia.",
+    "metaDescription": "Com SKEMCASACOMCECILIA, 10% OFF na Skelt. Compare os autobronzeadores Skelt e Panvel Glow por 100 ml e veja onde há cor-guia.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
     "draft": false,
@@ -313519,7 +313497,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos pares da tabela, a Panvel Glow custa menos por 100 ml. O mousse da Skelt tem cor-guia, que mostra onde você já passou. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá até 10% OFF."
+          "Nos pares da tabela, a Panvel Glow custa menos por 100 ml. O mousse da Skelt tem cor-guia, que mostra onde você já passou. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -313605,7 +313583,7 @@ const reviewsChunk2: unknown[] = [
           "caption": "Preço de venda no site de cada marca em 20/11, antes de frete e luva. A última coluna usa o valor do carrinho da Skelt, só onde houve teste."
         },
         "postParagraphs": [
-          "O SKEMCASACOMCECILIA segue anunciado como 10% na página de cupons. Nos carrinhos dos dois mousses Skelt, o desconto foi de 5% na campanha. Os valores acima usam esse teste.",
+          "Na leitura registrada na tabela acima, a campanha daquele dia havia limitado os cupons a 5%; nos testes pós-campanha, o SKEMCASACOMCECILIA voltou a aplicar 10% OFF cheios nos mousses e kits.",
           ""
         ]
       },
@@ -313756,7 +313734,7 @@ const reviewsChunk2: unknown[] = [
         "slug": "removedor-autobronzeador-skelt-como-tirar"
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1205,
