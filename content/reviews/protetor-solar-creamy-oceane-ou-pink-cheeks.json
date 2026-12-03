@@ -70,17 +70,16 @@
     {
       "heading": "Os protetores lado a lado",
       "paragraphs": [
-        "O que separa os oito protetores é o formato e o FPUVA publicado, não o FPS: todos ficam entre 50 e 99. Cada ficha traz o que a marca decidiu publicar. O traço marca o dado que a página do produto não informa, e esse produto fica fora da conta por unidade. Os preços são de tabela, sem o desconto de campanha do dia e sem frete; o preço do dia vem ao lado."
+        "O que separa os oito protetores é o formato e o FPUVA publicado, não o FPS: todos ficam entre 50 e 99. Cada ficha traz o que a marca decidiu publicar. O traço marca o dado que a página do produto não informa, e esse produto fica fora da conta por unidade. Os preços abaixo são de tabela, sem desconto de campanha nem frete."
       ],
       "comparisonTable": {
-        "caption": "Fluido e loção em ml ou g; bastão em g. Ml e grama não são a mesma medida, então compare o preço só dentro do mesmo formato. Preços dos sites em 26 de novembro de 2026.",
+        "caption": "Fluido e loção em ml ou g; bastão em g. Ml e grama não são a mesma medida, então compare o preço só dentro do mesmo formato. Preços de tabela nos sites das marcas.",
         "headers": [
           "Produto",
           "FPS",
           "FPUVA publicado",
           "Conteúdo",
           "Preço de tabela",
-          "Preço do dia",
           "Por unidade"
         ],
         "rows": [
@@ -90,7 +89,6 @@
             "não publica",
             "40 g",
             "R$ 57,90",
-            "R$ 48,90",
             "R$ 1,45 por g"
           ],
           [
@@ -99,7 +97,6 @@
             "25 (PPD)",
             "50 ml",
             "R$ 69,99",
-            "R$ 62,99",
             "R$ 1,40 por ml"
           ],
           [
@@ -108,7 +105,6 @@
             "—",
             "—",
             "R$ 59,99",
-            "R$ 53,99",
             "—"
           ],
           [
@@ -117,7 +113,6 @@
             "36 (35 sem cor)",
             "30 ml",
             "R$ 119,90",
-            "R$ 89,90",
             "R$ 4,00 por ml"
           ],
           [
@@ -126,7 +121,6 @@
             "—",
             "—",
             "R$ 109,99",
-            "R$ 98,99",
             "—"
           ],
           [
@@ -135,7 +129,6 @@
             "70",
             "15,5 g",
             "R$ 129,90",
-            "R$ 99,90",
             "R$ 8,38 por g"
           ],
           [
@@ -144,7 +137,6 @@
             "—",
             "—",
             "R$ 129,90",
-            "R$ 99,90",
             "—"
           ],
           [
@@ -153,7 +145,6 @@
             "50",
             "12 g",
             "R$ 139,90",
-            "R$ 109,90",
             "R$ 11,66 por g"
           ]
         ]
@@ -366,5 +357,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-03"
 }

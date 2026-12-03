@@ -163,12 +163,12 @@
         "As duas cores custam o mesmo, então o preço não ajuda a escolher entre Pure Gold e Rose Gold. O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. O código vai no campo “Código de desconto ou cartão-presente”, no resumo do checkout; o passo a passo está em [como usar o cupom Pink Cheeks](/reviews/cupom-pinkcheeks-como-usar)."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela no site, 23/11, antes do frete. Com o código: conta nossa, 10% sobre o preço de tabela.",
+        "caption": "Preços no site em 03/12, antes do frete.",
         "headers": [
           "Cor",
           "Volume",
           "Com PNK-EMCASACOMCECILIA",
-          "Preço de tabela",
+          "Preço no site",
           "Por ml com o código"
         ],
         "rows": [
@@ -189,8 +189,7 @@
         ]
       },
       "postParagraphs": [
-        "No dia da consulta, o site vendia cada cor a R$ 99,90, e o código entra sobre esse valor.",
-        "Nos nossos testes de checkout na loja, os 10% entraram também em produto em promoção; confira a linha “Desconto no pedido” no seu carrinho. A conta da tabela é a regra aplicada ao preço de tabela da página. Confira o preço no dia da compra."
+        "O código soma com as promoções da loja. O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom."
       ],
       "checklist": {
         "title": "Antes de fechar o pedido",
@@ -220,5 +219,6 @@
         "O Glow Booster resiste ao suor? A loja informa resistência à água e ao suor e orienta reaplicar a cada 2 horas."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03"
 }

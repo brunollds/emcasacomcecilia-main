@@ -167,15 +167,15 @@
     {
       "heading": "Preço com o código",
       "paragraphs": [
-        "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. Nos nossos testes, ele somou com preço promocional. A coluna do código é conta nossa: 10% sobre o preço de tabela. Confira o desconto no checkout antes de pagar.",
-        "O site está em campanha de Black Friday, e no dia da leitura os cinco itens saíam entre R$ 52,90 e R$ 69,90 antes do código. Esses valores podem mudar quando a campanha acabar."
+        "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. Ele soma com as promoções da loja.",
+        "O frete grátis da Entrega Normal começa em R$ 199, contados depois do cupom."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela no site, 23/11, antes do frete.",
+        "caption": "Preços no site em 03/12, antes do frete.",
         "headers": [
           "Item",
           "Com PNK-EMCASACOMCECILIA",
-          "Preço de tabela"
+          "Preço no site"
         ],
         "rows": [
           [
@@ -228,5 +228,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-03"
 }
