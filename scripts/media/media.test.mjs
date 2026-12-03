@@ -15,7 +15,7 @@ import {
   parseRasterDimensions,
   storageFilenameFor,
 } from './library.mjs';
-import { verifyAsset } from './verify-remote.mjs';
+import { selectRetired, verifyAbsent, verifyAsset } from './verify-remote.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -234,5 +234,24 @@ describe('remote verification contract', () => {
     });
     assert.equal(result.ok, false);
     assert.equal(result.errors.includes('get-integrity-or-mime-mismatch'), true);
+  });
+
+  it('confere que a mídia aposentada sumiu do CDN: 404 ou 410 passam, qualquer resposta servida falha', async () => {
+    const key = `v1/image/${'a'.repeat(64)}/capa-antiga.webp`;
+    const entry = { local_url: '/images/capa antiga.webp', source_path: 'public/images/capa antiga.webp', remote_key: key, remote_url: `https://cdn.emcasacomcecilia.com/${key}` };
+    const answer = (status) => async () => new Response(status === 200 ? 'bytes' : null, { status });
+    assert.equal((await verifyAbsent(entry, { fetchImpl: answer(404) })).ok, true);
+    assert.equal((await verifyAbsent(entry, { fetchImpl: answer(410) })).ok, true);
+    assert.deepEqual((await verifyAbsent(entry, { fetchImpl: answer(200) })).errors, ['still-served:200']);
+    assert.deepEqual((await verifyAbsent(entry, { fetchImpl: answer(403) })).errors, ['still-served:403']);
+    assert.match((await verifyAbsent(entry, { fetchImpl: async () => { throw new Error('redirect'); } })).errors[0], /^get-error:redirect/);
+    assert.deepEqual((await verifyAbsent({ ...entry, remote_url: `https://example.com/${key}` }, { fetchImpl: answer(404) })).errors, ['origin-not-allowlisted:https://example.com']);
+
+    const ledger = { version: 1, retired: [entry] };
+    assert.deepEqual(selectRetired(ledger), [entry]);
+    assert.deepEqual(selectRetired(ledger, [key]), [entry]);
+    assert.deepEqual(selectRetired(ledger, ['public/images/capa antiga.webp']), [entry]);
+    assert.throws(() => selectRetired(ledger, ['/images/outra.webp']), /Not in the retired ledger: \/images\/outra\.webp/);
+    assert.throws(() => selectRetired({ retired: [] }), /version 1/);
   });
 });

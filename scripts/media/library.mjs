@@ -623,7 +623,7 @@ export function parseCliArgs(argv) {
     const argument = argv[index];
     if (argument === '--help' || argument === '-h') options.help = true;
     else if (argument === '--stdout' || argument === '--write' || argument === '--json'
-      || argument === '--merge' || argument === '--append') {
+      || argument === '--merge' || argument === '--append' || argument === '--expect-absent') {
       options[argument.slice(2).replace('-', '_')] = true;
     }
     else if (argument.startsWith('--')) {
