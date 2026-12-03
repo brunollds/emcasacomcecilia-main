@@ -34,7 +34,9 @@ Este arquivo é o roteiro do teste, não o briefing. O briefing sai com os núme
 
 ## Roteiro do teste (depois da instalação no telhado, prevista para 10/12)
 
-1. **Jogo:** Apex Legends é a primeira opção (gratuito). Conferir na loja de cada plataforma, no dia, se está disponível e o tamanho do download. Um jogo que o Bruno já tenha em todas também serve.
+1. **Jogo:** Warframe (escolha provável do Bruno, 03/12). É gratuito e existe no PC, no Xbox, no PS5, no Switch e, desde março de 2026, no Switch 2, com versão própria (38,8 GB segundo a RPG Site). Apex Legends fica de reserva.
+   - **Conferir na Steam:** se ela baixa o jogo inteiro ou só parte, e o launcher do Warframe baixa o resto. O que o launcher baixa não mede a Steam. Se ele baixar quase tudo, usar o Apex em todas as plataformas.
+   - No Switch 2, baixar a versão de Switch 2, não a do Switch 1.
 2. **Rede:** conectar cada aparelho ao Wi-Fi da Starlink, não ao Deco da fibra. Todos no mesmo lugar. Se algum for por cabo, anotar.
 3. **Um download por vez**, com os jogos fechados e sem outro uso pesado na rede.
 4. **Antes de cada download:** um teste de velocidade no celular, no mesmo lugar e na mesma rede.
