@@ -1,0 +1,5690 @@
+{
+ "data": "2026-12-03",
+ "nota": "H1 (title) dos artigos em outros idiomas, mais 4 títulos de busca de cupom acima da largura. Aplicar com aplicar-familias.cjs --tabela h1-idiomas.json --gravar.",
+ "linhas": [
+  {
+   "slug": "is-hostinger-good",
+   "arquivo": "content/reviews/is-hostinger-good.json",
+   "idioma": "en",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Is Hostinger good? Who its hosting, VPS and email suit, and when to skip it",
+    "proposto": "Is Hostinger good? We've run this site on it since 2024"
+   },
+   "seoTitle": {
+    "atual": "Is Hostinger good? Who each plan suits",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps.json",
+   "idioma": "en",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n on Hostinger: managed or VPS, which should you choose and what does each cost?",
+    "proposto": "n8n on Hostinger: managed or VPS?"
+   },
+   "seoTitle": {
+    "atual": "n8n on Hostinger: managed or VPS, which to choose?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-managed-or-vps",
+   "arquivo": "content/reviews/openclaw-hostinger-managed-or-vps.json",
+   "idioma": "en",
+   "familia": "hostinger-openclaw-gerenciado-ou-vps",
+   "title": {
+    "atual": "OpenClaw on Hostinger: managed or VPS, which should you choose?",
+    "proposto": "OpenClaw on Hostinger: managed or VPS?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw on Hostinger: managed or VPS? How to choose",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw",
+   "arquivo": "content/reviews/best-vps-for-openclaw.json",
+   "idioma": "en",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "Best VPS for OpenClaw: requirements and which KVM plan to pick",
+    "proposto": "Best VPS for OpenClaw: which KVM plan should you pick?"
+   },
+   "seoTitle": {
+    "atual": "Best VPS for OpenClaw: which Hostinger KVM plan to pick",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent.json",
+   "idioma": "en",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw vs Hermes Agent: which should you choose and where do you run each one on Hostinger?",
+    "proposto": "OpenClaw vs Hermes Agent: which should you choose?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw vs Hermes Agent: which should you choose?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "how-to-choose-web-host-hostinger",
+   "arquivo": "content/reviews/how-to-choose-web-host-hostinger.json",
+   "idioma": "en",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "How to choose a web host and which Hostinger plan to pick",
+    "proposto": "Choosing a web host: which Hostinger plan should you pick?"
+   },
+   "seoTitle": {
+    "atual": "How to choose a web host: which Hostinger plan to pick?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-guide",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-guide.json",
+   "idioma": "en",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI: what it is, whether it's reliable and how to host it on Hostinger",
+    "proposto": "What is Paperclip AI, and how do you host it on Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI: is it reliable? Managed or VPS on Hostinger",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews.json",
+   "idioma": "en",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger on Trustpilot: the score, what people complain about most and how to turn off auto-renewal",
+    "proposto": "Hostinger on Trustpilot: why does billing come up so often?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Trustpilot reviews: score and complaints",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-legit",
+   "arquivo": "content/reviews/is-hostinger-legit.json",
+   "idioma": "en",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Is Hostinger legit? How long you have to ask for a refund and how automatic renewal works",
+    "proposto": "Is Hostinger legit?"
+   },
+   "seoTitle": {
+    "atual": "Is Hostinger legit? Refunds and automatic renewal",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-on-hostinger",
+   "arquivo": "content/reviews/wordpress-on-hostinger.json",
+   "idioma": "en",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress on Hostinger: which plan to pick and how to start",
+    "proposto": "WordPress on Hostinger: which plan should you pick?"
+   },
+   "seoTitle": {
+    "atual": "WordPress on Hostinger: which plan and how to start",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-proton-mail-worth-it",
+   "arquivo": "content/reviews/is-proton-mail-worth-it.json",
+   "idioma": "en",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Is Proton Mail worth it? When the free plan is enough and when to pay for Mail Plus",
+    "proposto": "Is Proton Mail worth it? Almost ten years on the free plan"
+   },
+   "seoTitle": {
+    "atual": "Is Proton Mail worth it? Free plan, Mail Plus and Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-proton-vpn-safe",
+   "arquivo": "content/reviews/is-proton-vpn-safe.json",
+   "idioma": "en",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Is Proton VPN safe? Who is behind it, what has been audited and what the free plan delivers",
+    "proposto": "Is Proton VPN safe? What about the free plan?"
+   },
+   "seoTitle": {
+    "atual": "Is Proton VPN safe? Company, audits and the free plan",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad.json",
+   "idioma": "en",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN or Mullvad: which should you choose, a long-term discount or a flat €5 a month?",
+    "proposto": "Proton VPN or Mullvad: which should you choose?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN or Mullvad: which VPN should you choose?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn.json",
+   "idioma": "en",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN or NordVPN: which should you choose and what does each cost at renewal?",
+    "proposto": "Proton VPN or NordVPN: which should you choose?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN or NordVPN: which VPN should you choose?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-how-to-cancel",
+   "arquivo": "content/reviews/proton-vpn-refund-how-to-cancel.json",
+   "idioma": "en",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN: how to cancel your subscription and ask for a refund within 30 days",
+    "proposto": "How to cancel Proton VPN and request a refund"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN: how to cancel and request a refund",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-proton-vpn-worth-it",
+   "arquivo": "content/reviews/is-proton-vpn-worth-it.json",
+   "idioma": "en",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Is Proton VPN worth it? When to stay on the free plan and when to pay for Plus",
+    "proposto": "Is Proton VPN worth it? When to pay for Plus"
+   },
+   "seoTitle": {
+    "atual": "Is Proton VPN worth it? Free vs Plus, price and renewal",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews",
+   "arquivo": "content/reviews/shein-trustpilot-reviews.json",
+   "idioma": "en",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN on Trustpilot: the score, what people complain about and what they praise",
+    "proposto": "SHEIN on Trustpilot: can you trust the score?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN on Trustpilot: score and complaints",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide",
+   "arquivo": "content/reviews/shein-size-guide.json",
+   "idioma": "en",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "SHEIN size guide: which size to order and how to read each size chart",
+    "proposto": "SHEIN size guide: which size should you order?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN Size Chart (XS to XXL in cm): Which Size to Order",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-shein-legit-and-safe",
+   "arquivo": "content/reviews/is-shein-legit-and-safe.json",
+   "idioma": "en",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "Is SHEIN legit and safe? Who runs it, where it's from and its return policy",
+    "proposto": "Is SHEIN legit? Is it safe to pay there?"
+   },
+   "seoTitle": {
+    "atual": "Is SHEIN legit and safe? Who runs it, origin and returns",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-shein-worth-it",
+   "arquivo": "content/reviews/is-shein-worth-it.json",
+   "idioma": "en",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "Is SHEIN worth it? When buying pays off and when to skip it",
+    "proposto": "Is SHEIN worth it?"
+   },
+   "seoTitle": {
+    "atual": "Is SHEIN worth it? Delivery, returns and sizing",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide",
+   "arquivo": "content/reviews/shein-party-dress-guide.json",
+   "idioma": "en",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "SHEIN party dresses: how to choose by occasion, fabric and delivery time",
+    "proposto": "SHEIN party dresses: start with the date of the party"
+   },
+   "seoTitle": {
+    "atual": "SHEIN party dress: fabric, size and delivery time",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-contract-cancel-refund",
+   "arquivo": "content/reviews/starlink-contract-cancel-refund.json",
+   "idioma": "en",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Does Starlink have a contract? How the kit rental works and how to cancel",
+    "proposto": "Does Starlink have a contract? How to cancel"
+   },
+   "seoTitle": {
+    "atual": "Does Starlink have a contract? Rental, cancel, refund",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "buy-starlink-official-site-or-retailers",
+   "arquivo": "content/reviews/buy-starlink-official-site-or-retailers.json",
+   "idioma": "en",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Should you buy Starlink on starlink.com or at Best Buy, Amazon, Home Depot or Currys?",
+    "proposto": "Should you buy Starlink on starlink.com or from a retailer?"
+   },
+   "seoTitle": {
+    "atual": "Where to buy Starlink: starlink.com, Best Buy or Amazon?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-reviews",
+   "arquivo": "content/reviews/starlink-trustpilot-reviews.json",
+   "idioma": "en",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink on Trustpilot: a 1.6 score from 879 reviews and what people complain about",
+    "proposto": "Starlink on Trustpilot: why is the score so low?"
+   },
+   "seoTitle": {
+    "atual": "Starlink on Trustpilot: score and complaints",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-starlink-legit",
+   "arquivo": "content/reviews/is-starlink-legit.json",
+   "idioma": "en",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Is Starlink legit? How to find the official site and check who is selling",
+    "proposto": "Is Starlink legit? How to find the official site"
+   },
+   "seoTitle": {
+    "atual": "Is Starlink legit? Official site and authorized sellers",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-starlink-worth-it",
+   "arquivo": "content/reviews/is-starlink-worth-it.json",
+   "idioma": "en",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Is Starlink worth it? Plan cost, unstable local fiber and backup use",
+    "proposto": "Is Starlink worth it? We got it for when our fiber drops"
+   },
+   "seoTitle": {
+    "atual": "Is Starlink worth it? Cost, unstable fiber and backup",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-how-it-works",
+   "arquivo": "content/reviews/starlink-roam-plans-how-it-works.json",
+   "idioma": "en",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Roam: 100GB or Unlimited, Car Use, Pausing and the Referral Credit",
+    "proposto": "Starlink Roam: 100GB or Unlimited?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Roam: plans, car use and pausing",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-first-impressions",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-first-impressions.json",
+   "idioma": "en",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "I tested Starlink Mini X with Router Mini at home: unboxing, balcony setup and first impressions",
+    "proposto": "I tested Starlink Mini X at home: set up in under 20 minutes"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X home test: setup, speed and Router Mini",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-stylekorean-legit",
+   "arquivo": "content/reviews/is-stylekorean-legit.json",
+   "idioma": "en",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "Is StyleKorean legit? The company is real; the complaints are about delivery, fees and refunds",
+    "proposto": "Is StyleKorean legit?"
+   },
+   "seoTitle": {
+    "atual": "Is StyleKorean legit? Who runs it, rating and complaints",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "k-beauty-trend-explained-where-to-buy",
+   "arquivo": "content/reviews/k-beauty-trend-explained-where-to-buy.json",
+   "idioma": "en",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty Explained: Why It Became a Global Trend and Where to Shop",
+    "proposto": "What is K-beauty, and why did it become a trend?"
+   },
+   "seoTitle": {
+    "atual": "What is K-Beauty? Why it's popular and where to buy it",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews.json",
+   "idioma": "en",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle on Trustpilot: the score, what people complain about most and how the store replies",
+    "proposto": "YesStyle on Trustpilot: what do one-star reviews complain about?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Trustpilot reviews: score and complaints",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-us-uk-canada-australia",
+   "arquivo": "content/reviews/yesstyle-shipping-us-uk-canada-australia.json",
+   "idioma": "en",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "Does YesStyle ship to the US, UK, Canada and Australia? Delivery times, shipping costs and customs",
+    "proposto": "Does YesStyle ship to the US, UK, Canada and Australia? How long shipping takes"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Shipping to US, UK, Canada, Australia: Time & Cost",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-yesstyle-legit-and-safe-review",
+   "arquivo": "content/reviews/is-yesstyle-legit-and-safe-review.json",
+   "idioma": "en",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+    "proposto": "Is YesStyle legit? Are the products authentic?"
+   },
+   "seoTitle": {
+    "atual": "Is YesStyle Legit? Yes: Hong Kong Retailer Since 2006",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-olive-young",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-olive-young.json",
+   "idioma": "en",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle vs Stylevana, Olive Young, StyleKorean and Jolse: which ones take returns, and for how long?",
+    "proposto": "YesStyle, Stylevana and 3 more K-beauty stores: which ones take returns?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle vs Stylevana: returns, free shipping, Reward Code",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young.json",
+   "idioma": "en",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle vs Olive Young: which one ships to your country, and which should you choose?",
+    "proposto": "YesStyle vs Olive Young: which one ships to your country?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle vs Olive Young: which ships to your country?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-yesstyle-worth-it",
+   "arquivo": "content/reviews/is-yesstyle-worth-it.json",
+   "idioma": "en",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "Is YesStyle worth it? What K-beauty and J-beauty to buy and when ordering pays off",
+    "proposto": "Is YesStyle worth it? When ordering pays off"
+   },
+   "seoTitle": {
+    "atual": "Is YesStyle Worth It? K-Beauty, Shipping & Rewards",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "korean-skincare-at-30-beginner-routine-abib-yesstyle",
+   "arquivo": "content/reviews/korean-skincare-at-30-beginner-routine-abib-yesstyle.json",
+   "idioma": "en",
+   "familia": "yesstyle-skincare-30",
+   "title": {
+    "atual": "Korean Skincare at 30: I Tried a Beginner Routine with Abib from YesStyle",
+    "proposto": "Korean skincare at 30: I tried a beginner routine with Abib from YesStyle"
+   },
+   "seoTitle": {
+    "atual": "Korean Skincare at 30: Beginner Routine with Abib",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "creador-ia-hostinger-vale-la-pena",
+   "arquivo": "content/reviews/creador-ia-hostinger-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "hostinger-ai-builder",
+   "title": {
+    "atual": "Hostinger AI Builder (el creador con IA, antes Horizons): ¿vale la pena o WordPress?",
+    "proposto": "Hostinger AI Builder (antes Horizons): ¿vale la pena o es mejor WordPress?"
+   },
+   "seoTitle": {
+    "atual": "¿Hostinger Horizons vale la pena? Web sin programar",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-es-bueno",
+   "arquivo": "content/reviews/hostinger-es-bueno.json",
+   "idioma": "es",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "¿Hostinger es bueno? Para quién sirven el hosting, el VPS y el correo, y cuándo no elegirlo",
+    "proposto": "¿Hostinger es bueno? Este sitio funciona ahí desde 2024"
+   },
+   "seoTitle": {
+    "atual": "¿Hostinger es bueno? Para quién sirve cada plan",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-gestionado-o-vps",
+   "arquivo": "content/reviews/n8n-hostinger-gestionado-o-vps.json",
+   "idioma": "es",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n en Hostinger: ¿gestionado o VPS? Cuál elegir y cuánto cuesta cada uno",
+    "proposto": "n8n en Hostinger: ¿gestionado o VPS?"
+   },
+   "seoTitle": {
+    "atual": "n8n en Hostinger: ¿gestionado o VPS? Precio y elección",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-gestionado-o-vps",
+   "arquivo": "content/reviews/openclaw-hostinger-gestionado-o-vps.json",
+   "idioma": "es",
+   "familia": "hostinger-openclaw-gerenciado-ou-vps",
+   "title": {
+    "atual": "OpenClaw en Hostinger: ¿gestionado o VPS? Cuál te conviene",
+    "proposto": "OpenClaw en Hostinger: ¿gestionado o VPS?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw en Hostinger: ¿gestionado o VPS? Cómo elegir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "mejor-vps-para-openclaw",
+   "arquivo": "content/reviews/mejor-vps-para-openclaw.json",
+   "idioma": "es",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "Mejor VPS para OpenClaw: requisitos y qué plan KVM elegir",
+    "proposto": "Mejor VPS para OpenClaw: ¿qué plan KVM elegir?"
+   },
+   "seoTitle": {
+    "atual": "Mejor VPS para OpenClaw: qué KVM de Hostinger elegir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-o-hermes-agent",
+   "arquivo": "content/reviews/openclaw-o-hermes-agent.json",
+   "idioma": "es",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw o Hermes Agent: cuál elegir y cómo ejecutar cada uno en Hostinger",
+    "proposto": "OpenClaw o Hermes Agent: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw o Hermes Agent: ¿cuál elegir?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "como-elegir-hosting-hostinger",
+   "arquivo": "content/reviews/como-elegir-hosting-hostinger.json",
+   "idioma": "es",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "Cómo elegir hosting para tu sitio: ¿compensa Hostinger?",
+    "proposto": "Hosting para tu sitio: ¿qué plan de Hostinger elegir?"
+   },
+   "seoTitle": {
+    "atual": "Cómo elegir hosting: precio y renovación de Hostinger",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-que-es-hostinger",
+   "arquivo": "content/reviews/paperclip-ai-que-es-hostinger.json",
+   "idioma": "es",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI: qué es, si es confiable y cómo alojarlo en Hostinger",
+    "proposto": "¿Qué es Paperclip AI y cómo alojarlo en Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "¿Paperclip AI es confiable? Gestionado o VPS en Hostinger",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-reach-o-mailchimp-brevo",
+   "arquivo": "content/reviews/hostinger-reach-o-mailchimp-brevo.json",
+   "idioma": "es",
+   "familia": "hostinger-reach-ou-mailchimp-brevo",
+   "title": {
+    "atual": "Hostinger Reach, Mailchimp o Brevo: cuál elegir para el email marketing",
+    "proposto": "Hostinger Reach, Mailchimp o Brevo: ¿cuál elegir para email marketing?"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena Hostinger Reach? Vs. Mailchimp y Brevo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-opiniones-trustpilot",
+   "arquivo": "content/reviews/hostinger-opiniones-trustpilot.json",
+   "idioma": "es",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger en Trustpilot: la calificación, de qué se quejan y cómo desactivar la renovación automática",
+    "proposto": "Hostinger en Trustpilot: ¿por qué los cobros salen tanto en las quejas?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger en Trustpilot: calificación y quejas",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-es-confiable",
+   "arquivo": "content/reviews/hostinger-es-confiable.json",
+   "idioma": "es",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "¿Es confiable Hostinger? 30 días para pedir el reembolso y cómo funciona la renovación automática",
+    "proposto": "¿Hostinger es confiable?"
+   },
+   "seoTitle": {
+    "atual": "¿Es confiable Hostinger? Reembolso y renovación",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "vps-o-hosting-compartido-cual-elegir",
+   "arquivo": "content/reviews/vps-o-hosting-compartido-cual-elegir.json",
+   "idioma": "es",
+   "familia": "hostinger-vps-ou-compartilhada",
+   "title": {
+    "atual": "VPS o hosting compartido: cuál conviene para tu sitio en Hostinger",
+    "proposto": "VPS o hosting compartido: ¿cuál conviene para tu sitio en Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "VPS o hosting compartido: cuál elegir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-en-hostinger",
+   "arquivo": "content/reviews/wordpress-en-hostinger.json",
+   "idioma": "es",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress en Hostinger: qué plan elegir y cómo empezar",
+    "proposto": "WordPress en Hostinger: ¿qué plan elegir?"
+   },
+   "seoTitle": {
+    "atual": "WordPress en Hostinger: qué plan y cómo empezar",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-vale-la-pena",
+   "arquivo": "content/reviews/proton-mail-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "¿Vale la pena Proton Mail? Qué da el plan gratis, cuándo pagar Mail Plus y cómo usarlo junto con Gmail",
+    "proposto": "¿Vale la pena Proton Mail? Casi diez años con el plan gratis"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena Proton Mail? Plan gratis, Mail Plus y Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-unlimited-vale-la-pena",
+   "arquivo": "content/reviews/proton-unlimited-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "proton-unlimited-vale-a-pena",
+   "title": {
+    "atual": "¿Vale la pena Proton Unlimited? Cuándo sale mejor que comprar los planes sueltos",
+    "proposto": "¿Vale la pena Proton Unlimited? Cuándo sale mejor que los planes sueltos"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena Proton Unlimited? Qué incluye y su precio real",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-es-confiable",
+   "arquivo": "content/reviews/proton-vpn-es-confiable.json",
+   "idioma": "es",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "¿Es seguro Proton VPN? Quién está detrás, qué se ha auditado y qué ofrece el plan gratuito",
+    "proposto": "¿Proton VPN es seguro? ¿Y el plan gratuito?"
+   },
+   "seoTitle": {
+    "atual": "¿Es seguro Proton VPN? Empresa, auditorías y plan gratis",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-o-mullvad",
+   "arquivo": "content/reviews/proton-vpn-o-mullvad.json",
+   "idioma": "es",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "¿Proton VPN o Mullvad? Cuál elegir: descuento por plazo o 5 € fijos al mes",
+    "proposto": "Proton VPN o Mullvad: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN o Mullvad: ¿cuál elegir?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-o-nordvpn",
+   "arquivo": "content/reviews/proton-vpn-o-nordvpn.json",
+   "idioma": "es",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "¿Proton VPN o NordVPN: cuál elegir y cuánto cuesta cada una al renovar?",
+    "proposto": "Proton VPN o NordVPN: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN o NordVPN: ¿cuál elegir?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-reembolso-cancelar-suscripcion",
+   "arquivo": "content/reviews/proton-vpn-reembolso-cancelar-suscripcion.json",
+   "idioma": "es",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN: cómo cancelar la suscripción y pedir el reembolso en los primeros 30 días",
+    "proposto": "Cómo cancelar Proton VPN y pedir el reembolso"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN: cómo cancelar y pedir el reembolso",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vale-la-pena",
+   "arquivo": "content/reviews/proton-vpn-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "¿Vale la pena Proton VPN? Cuándo basta el plan gratuito y cuándo pagar Plus",
+    "proposto": "¿Vale la pena Proton VPN? Cuándo pagar por Plus"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena Proton VPN? Gratis o Plus y su precio",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-opiniones-trustpilot",
+   "arquivo": "content/reviews/shein-opiniones-trustpilot.json",
+   "idioma": "es",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN en Trustpilot: la calificación, las quejas y lo que se elogia",
+    "proposto": "SHEIN en Trustpilot: ¿se puede confiar en la nota?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN en Trustpilot: calificación y quejas",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "tallas-shein",
+   "arquivo": "content/reviews/tallas-shein.json",
+   "idioma": "es",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "Guía de tallas de SHEIN: qué talla pedir y cómo leer la tabla de cada prenda",
+    "proposto": "Guía de tallas de SHEIN: ¿qué talla pedir?"
+   },
+   "seoTitle": {
+    "atual": "Tabla de tallas SHEIN (XS a XXL en cm): qué talla pedir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-es-confiable-y-seguro",
+   "arquivo": "content/reviews/shein-es-confiable-y-seguro.json",
+   "idioma": "es",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "¿SHEIN es confiable y segura? Quién la opera, de dónde es, devoluciones y aduana",
+    "proposto": "¿SHEIN es confiable? ¿Es seguro pagar ahí?"
+   },
+   "seoTitle": {
+    "atual": "¿SHEIN es confiable? Operador, origen y devoluciones",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "vale-la-pena-shein",
+   "arquivo": "content/reviews/vale-la-pena-shein.json",
+   "idioma": "es",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "¿SHEIN vale la pena? Cuándo compensa comprar y cuándo es mejor pasar",
+    "proposto": "¿Vale la pena SHEIN?"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena SHEIN? Envío, devolución y talla",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "vestido-de-fiesta-shein",
+   "arquivo": "content/reviews/vestido-de-fiesta-shein.json",
+   "idioma": "es",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "Vestido de fiesta en SHEIN: cómo elegir según la ocasión, la tela y el plazo",
+    "proposto": "Vestido de fiesta en SHEIN: empieza por la fecha de la fiesta"
+   },
+   "seoTitle": {
+    "atual": "Vestido de fiesta SHEIN: tela, talla y plazo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-o-aliexpress-cual-elegir",
+   "arquivo": "content/reviews/shein-o-aliexpress-cual-elegir.json",
+   "idioma": "es",
+   "familia": "shein-vs-aliexpress",
+   "title": {
+    "atual": "SHEIN o AliExpress: ¿cuál elegir para comprar?",
+    "proposto": "SHEIN o AliExpress: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN o AliExpress: ¿cuál elegir?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-o-temu-cual-elegir",
+   "arquivo": "content/reviews/shein-o-temu-cual-elegir.json",
+   "idioma": "es",
+   "familia": "shein-vs-shopee-temu",
+   "title": {
+    "atual": "SHEIN o Temu: ¿cuál elegir para comprar?",
+    "proposto": "SHEIN o Temu: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN o Temu: cómo elegir, envío y devoluciones",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-permanencia-cancelar",
+   "arquivo": "content/reviews/starlink-permanencia-cancelar.json",
+   "idioma": "es",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "¿Tiene Starlink permanencia? Alquiler sin contrato en España, 12 meses en México y los 30 días de prueba",
+    "proposto": "¿Starlink tiene permanencia? Cómo cancelar"
+   },
+   "seoTitle": {
+    "atual": "¿Starlink tiene permanencia? España y México",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-enlace-referido-como-funciona",
+   "arquivo": "content/reviews/starlink-enlace-referido-como-funciona.json",
+   "idioma": "es",
+   "familia": "starlink-indicacao",
+   "title": {
+    "atual": "Starlink: cómo recibir 45 € en España o 700 pesos en México al contratar",
+    "proposto": "Starlink: cómo recibir crédito en la factura de tu primera suscripción"
+   },
+   "seoTitle": {
+    "atual": "Starlink: 45 € en España o 700 pesos en México",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-o-estandar-cual-elegir",
+   "arquivo": "content/reviews/starlink-mini-o-estandar-cual-elegir.json",
+   "idioma": "es",
+   "familia": "starlink-mini-ou-padrao",
+   "title": {
+    "atual": "Starlink Mini (Mini X) o Estándar (Standard 4): ¿cuál elegir?",
+    "proposto": "Starlink Mini o Estándar: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini o Estándar: diferencias y cuál elegir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones",
+   "arquivo": "content/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones.json",
+   "idioma": "es",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "Probé Starlink Mini X con Router Mini en casa: unboxing, prueba en el balcón y primeras impresiones",
+    "proposto": "Probé la Starlink Mini X en casa: instalada en menos de 20 minutos"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X en casa: prueba real y Router Mini",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "comprar-starlink-web-oficial-o-tiendas",
+   "arquivo": "content/reviews/comprar-starlink-web-oficial-o-tiendas.json",
+   "idioma": "es",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "¿Comprar Starlink en starlink.com o en El Corte Inglés, MediaMarkt, Mercado Libre y Home Depot?",
+    "proposto": "¿Comprar Starlink en la web oficial o en una tienda?"
+   },
+   "seoTitle": {
+    "atual": "Comprar Starlink: web oficial o MediaMarkt, Mercado Libre",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "planes-starlink-100-200-mbps-o-max",
+   "arquivo": "content/reviews/planes-starlink-100-200-mbps-o-max.json",
+   "idioma": "es",
+   "familia": "starlink-planos-residenciais",
+   "title": {
+    "atual": "¿Qué plan Starlink elegir: 100 Mbps, 200 Mbps o Max?",
+    "proposto": "Planes Starlink de 100 Mbps, 200 Mbps o Max: ¿cuál elegir?"
+   },
+   "seoTitle": {
+    "atual": "Planes Starlink 100 Mbps, 200 Mbps o Max: cuál elegir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-opiniones",
+   "arquivo": "content/reviews/starlink-trustpilot-opiniones.json",
+   "idioma": "es",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink en Trustpilot: nota 1,6, perfil sin reclamar y qué quejas aparecen",
+    "proposto": "Starlink en Trustpilot: ¿por qué la nota es tan baja?"
+   },
+   "seoTitle": {
+    "atual": "Starlink en Trustpilot: nota y opiniones",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-es-fiable",
+   "arquivo": "content/reviews/starlink-es-fiable.json",
+   "idioma": "es",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "¿Es fiable Starlink? Cómo reconocer el sitio oficial y comprobar quién vende",
+    "proposto": "¿Starlink es confiable? Cómo reconocer el sitio oficial"
+   },
+   "seoTitle": {
+    "atual": "¿Es fiable Starlink? Sitio oficial y estafas",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-vale-la-pena",
+   "arquivo": "content/reviews/starlink-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "¿Vale la pena Starlink? Precio real, fibra inestable y uso como respaldo",
+    "proposto": "¿Vale la pena Starlink? La contratamos para cuando se cae la fibra"
+   },
+   "seoTitle": {
+    "atual": "¿Vale la pena Starlink? Precios, fibra y respaldo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-itinerante-roam-planes-como-funciona",
+   "arquivo": "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+   "idioma": "es",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Itinerante (Roam): 100 GB o ilimitado, uso en vehículo, pausa y referido",
+    "proposto": "Starlink Itinerante (Roam): ¿100 GB o ilimitado?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Itinerante (Roam): planes, coche y pausa",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-es-confiable",
+   "arquivo": "content/reviews/stylekorean-es-confiable.json",
+   "idioma": "es",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "¿StyleKorean es confiable? La empresa es real; las quejas son de envío, tasas y reembolso",
+    "proposto": "¿StyleKorean es confiable?"
+   },
+   "seoTitle": {
+    "atual": "¿StyleKorean es confiable? Nota, quejas y qué revisar",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "k-beauty-marcas-coreanas-tendencia-mundial",
+   "arquivo": "content/reviews/k-beauty-marcas-coreanas-tendencia-mundial.json",
+   "idioma": "es",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty: por qué se convirtió en tendencia mundial y dónde comprar las marcas coreanas",
+    "proposto": "¿Qué es el K-Beauty y por qué se volvió tendencia?"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty: marcas coreanas de skincare",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-opiniones-trustpilot",
+   "arquivo": "content/reviews/yesstyle-opiniones-trustpilot.json",
+   "idioma": "es",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle en Trustpilot: la calificación, de qué se quejan y cómo responde la tienda",
+    "proposto": "YesStyle en Trustpilot: ¿de qué se quejan quienes ponen una estrella?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle en Trustpilot: calificación y quejas",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-envios-espana-mexico-chile-peru-argentina-colombia",
+   "arquivo": "content/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia.json",
+   "idioma": "es",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "¿YesStyle envía a España, México, Chile, Perú, Argentina y Colombia? Plazos, costo de envío e impuestos",
+    "proposto": "¿YesStyle envía a España y Latinoamérica? Cuánto tarda en llegar"
+   },
+   "seoTitle": {
+    "atual": "Envíos de YesStyle a España, México, Chile y Perú: plazos",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "es-yesstyle-de-fiar-y-seguro",
+   "arquivo": "content/reviews/es-yesstyle-de-fiar-y-seguro.json",
+   "idioma": "es",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos",
+    "proposto": "¿YesStyle es confiable? ¿Los productos son originales?"
+   },
+   "seoTitle": {
+    "atual": "¿YesStyle es confiable? Sí, de Hong Kong desde 2006",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-o-stylevana-cual-elegir",
+   "arquivo": "content/reviews/yesstyle-o-stylevana-cual-elegir.json",
+   "idioma": "es",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle, Stylevana, Olive Young, StyleKorean o Jolse: ¿cuál acepta devoluciones y en qué plazo?",
+    "proposto": "YesStyle, Stylevana y 3 tiendas más de K-beauty: ¿cuáles aceptan devoluciones?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle o Stylevana: devoluciones, código de recompensa",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-o-olive-young-cual-elegir",
+   "arquivo": "content/reviews/yesstyle-o-olive-young-cual-elegir.json",
+   "idioma": "es",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle o Olive Young: ¿cuál envía a tu país y cuál conviene elegir?",
+    "proposto": "YesStyle o Olive Young: ¿cuál envía a tu país?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle o Olive Young: envío, impuestos y devoluciones",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vale-la-pena",
+   "arquivo": "content/reviews/yesstyle-vale-la-pena.json",
+   "idioma": "es",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "¿YesStyle vale la pena? Qué comprar de belleza asiática y cuándo compensa pedir",
+    "proposto": "¿Vale la pena YesStyle? Cuándo compensa pedir"
+   },
+   "seoTitle": {
+    "atual": "¿YesStyle vale la pena? K-beauty, envíos y ahorro",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "createur-ia-hostinger-avis",
+   "arquivo": "content/reviews/createur-ia-hostinger-avis.json",
+   "idioma": "fr",
+   "familia": "hostinger-ai-builder",
+   "title": {
+    "atual": "Hostinger AI Builder (le créateur IA, ex-Horizons) : vaut-il le coup, ou WordPress ?",
+    "proposto": "Hostinger AI Builder (ex-Horizons) : vaut-il le coup, ou WordPress est-il préférable ?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Horizons vaut-il le coup ? Un site sans coder",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-est-il-un-bon-hebergeur",
+   "arquivo": "content/reviews/hostinger-est-il-un-bon-hebergeur.json",
+   "idioma": "fr",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Hostinger est-il un bon hébergeur ? À qui servent l'hébergement, le VPS et l'e-mail",
+    "proposto": "Hostinger est-il un bon hébergeur ? Nous y avons notre site depuis 2024"
+   },
+   "seoTitle": {
+    "atual": "Hostinger est-il un bon hébergeur ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-gere-ou-vps",
+   "arquivo": "content/reviews/n8n-hostinger-gere-ou-vps.json",
+   "idioma": "fr",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n chez Hostinger : géré ou VPS, lequel choisir et combien coûte chacun ?",
+    "proposto": "n8n chez Hostinger : géré ou VPS ?"
+   },
+   "seoTitle": {
+    "atual": "n8n chez Hostinger : géré ou VPS ? Prix et choix",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "meilleur-vps-pour-openclaw",
+   "arquivo": "content/reviews/meilleur-vps-pour-openclaw.json",
+   "idioma": "fr",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "Meilleur VPS pour OpenClaw : besoins et forfait KVM à choisir",
+    "proposto": "Quel VPS Hostinger choisir pour OpenClaw ?"
+   },
+   "seoTitle": {
+    "atual": "Meilleur VPS pour OpenClaw : quel KVM Hostinger choisir",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-ou-hermes-agent-que-choisir",
+   "arquivo": "content/reviews/openclaw-ou-hermes-agent-que-choisir.json",
+   "idioma": "fr",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw ou Hermes Agent : lequel choisir et comment faire tourner chacun chez Hostinger ?",
+    "proposto": "OpenClaw ou Hermes Agent : lequel choisir ?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw ou Hermes Agent : lequel choisir ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-ou-godaddy-comparatif",
+   "arquivo": "content/reviews/hostinger-ou-godaddy-comparatif.json",
+   "idioma": "fr",
+   "familia": "hostinger-ou-godaddy",
+   "title": {
+    "atual": "Hostinger ou GoDaddy : quel hébergeur vaut le coup une fois le renouvellement compté ?",
+    "proposto": "Hostinger ou GoDaddy : quel hébergeur vaut le coup une fois le renouvellement compté ?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger ou GoDaddy : lequel vaut le coup ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "choisir-hebergeur-hostinger",
+   "arquivo": "content/reviews/choisir-hebergeur-hostinger.json",
+   "idioma": "fr",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "Comment choisir un hébergeur web et quel forfait Hostinger prendre ?",
+    "proposto": "Quel forfait d'hébergement Hostinger choisir ?"
+   },
+   "seoTitle": {
+    "atual": "Choisir un hébergeur : prix et renouvellement Hostinger",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-guide-fr",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-guide-fr.json",
+   "idioma": "fr",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI : ce que c'est, s'il est fiable et comment l'héberger chez Hostinger",
+    "proposto": "Paperclip AI : qu'est-ce que c'est et comment l'héberger chez Hostinger ?"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI est-il fiable ? Hostinger géré ou VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-avis-trustpilot",
+   "arquivo": "content/reviews/hostinger-avis-trustpilot.json",
+   "idioma": "fr",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger sur Trustpilot : la note, les plaintes les plus citées et comment couper le renouvellement automatique",
+    "proposto": "Hostinger sur Trustpilot : pourquoi la facturation revient-elle si souvent dans les avis ?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger sur Trustpilot : note et plaintes",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-est-il-fiable",
+   "arquivo": "content/reviews/hostinger-est-il-fiable.json",
+   "idioma": "fr",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Hostinger est-il fiable ? 30 jours pour demander un remboursement, et comment marche le renouvellement automatique",
+    "proposto": "Hostinger est-il fiable ?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger est-il fiable ? Remboursement et renouvellement",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-chez-hostinger",
+   "arquivo": "content/reviews/wordpress-chez-hostinger.json",
+   "idioma": "fr",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress chez Hostinger : quel forfait choisir et comment commencer",
+    "proposto": "WordPress chez Hostinger : quel forfait choisir ?"
+   },
+   "seoTitle": {
+    "atual": "WordPress chez Hostinger : quel forfait choisir ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-vaut-il-le-coup",
+   "arquivo": "content/reviews/proton-mail-vaut-il-le-coup.json",
+   "idioma": "fr",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mail vaut-il le coup ? Quand l'offre gratuite suffit et quand payer Mail Plus",
+    "proposto": "Proton Mail vaut-il le coup ? Presque dix ans sur l'offre gratuite"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail vaut-il le coup ? Gratuit, Mail Plus et Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-unlimited-vaut-il-le-coup",
+   "arquivo": "content/reviews/proton-unlimited-vaut-il-le-coup.json",
+   "idioma": "fr",
+   "familia": "proton-unlimited-vale-a-pena",
+   "title": {
+    "atual": "Proton Unlimited vaut-il le coup ? Quand il est plus avantageux que les offres à l'unité",
+    "proposto": "Proton Unlimited vaut-il le coup face aux offres à l'unité ?"
+   },
+   "seoTitle": {
+    "atual": "Proton Unlimited vaut-il le coup ? Contenu et prix réel",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-est-il-fiable",
+   "arquivo": "content/reviews/proton-vpn-est-il-fiable.json",
+   "idioma": "fr",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPN est-il fiable ? Qui est derrière, ce qui a été audité et ce que propose l'offre gratuite",
+    "proposto": "Proton VPN est-il fiable ? Et l'offre gratuite ?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN est-il fiable ? Société, audits et offre gratuite",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-ou-mullvad-fr",
+   "arquivo": "content/reviews/proton-vpn-ou-mullvad-fr.json",
+   "idioma": "fr",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN ou Mullvad : lequel choisir, tarif fixe de 5 € par mois ou réduction selon la durée ?",
+    "proposto": "Proton VPN ou Mullvad : lequel choisir ?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN ou Mullvad : quel VPN choisir ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-ou-nordvpn-comparatif",
+   "arquivo": "content/reviews/proton-vpn-ou-nordvpn-comparatif.json",
+   "idioma": "fr",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN ou NordVPN : lequel choisir et que coûte chacun au renouvellement ?",
+    "proposto": "Proton VPN ou NordVPN : lequel choisir ?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN ou NordVPN : quel VPN choisir ?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-remboursement-resilier",
+   "arquivo": "content/reviews/proton-vpn-remboursement-resilier.json",
+   "idioma": "fr",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN : comment résilier l'abonnement et demander un remboursement dans les 30 jours",
+    "proposto": "Comment résilier Proton VPN et se faire rembourser ?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN : résilier et demander un remboursement",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vaut-il-le-coup",
+   "arquivo": "content/reviews/proton-vpn-vaut-il-le-coup.json",
+   "idioma": "fr",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Proton VPN vaut-il le coup ? Quand rester sur l'offre gratuite et quand payer Plus",
+    "proposto": "Proton VPN vaut-il le coup ? Quand passer à Plus"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN vaut-il le coup ? Gratuit, Plus et renouvellement",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-avis-trustpilot",
+   "arquivo": "content/reviews/shein-avis-trustpilot.json",
+   "idioma": "fr",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN sur Trustpilot : la note, les plaintes et les éloges",
+    "proposto": "SHEIN sur Trustpilot : peut-on se fier à la note ?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN sur Trustpilot : note et plaintes",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "tailles-shein",
+   "arquivo": "content/reviews/tailles-shein.json",
+   "idioma": "fr",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "Tailles SHEIN : quelle taille commander et comment lire le guide de chaque article",
+    "proposto": "Tailles SHEIN : quelle taille commander ?"
+   },
+   "seoTitle": {
+    "atual": "Guide des tailles SHEIN (XS à XXL en cm) : comment le lire",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-est-il-fiable-et-sur",
+   "arquivo": "content/reviews/shein-est-il-fiable-et-sur.json",
+   "idioma": "fr",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN est-il fiable et sûr ? Qui l'exploite, d'où il vient, les retours et la douane",
+    "proposto": "SHEIN est-il fiable ? Peut-on y payer sans risque ?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN est-il fiable ? Exploitant, origine et retours",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-ca-vaut-le-coup",
+   "arquivo": "content/reviews/shein-ca-vaut-le-coup.json",
+   "idioma": "fr",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEIN vaut-il le coup ? Quand acheter et quand passer son tour",
+    "proposto": "SHEIN vaut-il le coup ?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN, ça vaut le coup ? Délais, retours et tailles",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "robe-de-soiree-shein",
+   "arquivo": "content/reviews/robe-de-soiree-shein.json",
+   "idioma": "fr",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "Robe de soirée sur SHEIN : comment choisir selon l'occasion, le tissu et le délai",
+    "proposto": "Robe de soirée sur SHEIN : partez de la date de l'événement"
+   },
+   "seoTitle": {
+    "atual": "Robe de soirée SHEIN : tissu, taille et délai",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-engagement-resilier",
+   "arquivo": "content/reviews/starlink-engagement-resilier.json",
+   "idioma": "fr",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Starlink a-t-il un engagement ? Kit loué sans durée fixe, résiliation et les 30 jours pour le renvoyer",
+    "proposto": "Starlink a-t-il un engagement ? Comment résilier"
+   },
+   "seoTitle": {
+    "atual": "Starlink a-t-il un engagement ? Résiliation et retour du kit",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-test-maison-premieres-impressions",
+   "arquivo": "content/reviews/starlink-mini-x-test-maison-premieres-impressions.json",
+   "idioma": "fr",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : déballage, essai sur le balcon et premières impressions",
+    "proposto": "J'ai testé Starlink Mini X chez moi : installé en moins de 20 minutes"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X à la maison : test réel et Routeur Mini",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "acheter-starlink-site-officiel-ou-revendeurs",
+   "arquivo": "content/reviews/acheter-starlink-site-officiel-ou-revendeurs.json",
+   "idioma": "fr",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Acheter Starlink sur le site officiel ou chez FNAC Darty, Boulanger, E.Leclerc et Amazon ?",
+    "proposto": "Acheter Starlink sur le site officiel ou en magasin ?"
+   },
+   "seoTitle": {
+    "atual": "Starlink : site officiel ou FNAC, Boulanger et E.Leclerc",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-avis",
+   "arquivo": "content/reviews/starlink-trustpilot-avis.json",
+   "idioma": "fr",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink sur Trustpilot : la note de 1,6, les 879 avis et ce que disent les plaintes",
+    "proposto": "Starlink sur Trustpilot : pourquoi la note est-elle si basse ?"
+   },
+   "seoTitle": {
+    "atual": "Starlink sur Trustpilot : la note et les avis",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-est-il-fiable",
+   "arquivo": "content/reviews/starlink-est-il-fiable.json",
+   "idioma": "fr",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Starlink est-il fiable ? Reconnaître le site officiel et vérifier qui vend",
+    "proposto": "Starlink est-il fiable ? Comment reconnaître le site officiel"
+   },
+   "seoTitle": {
+    "atual": "Starlink est-il fiable ? Site officiel et arnaques",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-vaut-il-le-coup",
+   "arquivo": "content/reviews/starlink-vaut-il-le-coup.json",
+   "idioma": "fr",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Starlink vaut-il le coup ? Tarifs, fibre instable et connexion de secours",
+    "proposto": "Starlink vaut-il le coup ? Nous l'avons pris pour les pannes de fibre"
+   },
+   "seoTitle": {
+    "atual": "Starlink vaut-il le coup ? Prix, fibre et secours",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-itinerance-roam-forfaits",
+   "arquivo": "content/reviews/starlink-itinerance-roam-forfaits.json",
+   "idioma": "fr",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Itinérance (Roam) : 100 Go ou illimité, usage en voiture, pause et parrainage",
+    "proposto": "Starlink Itinérance (Roam) : 100 Go ou illimité ?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Itinérance (Roam) : forfaits, voiture et pause",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-fiable-avis",
+   "arquivo": "content/reviews/stylekorean-fiable-avis.json",
+   "idioma": "fr",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKorean est-elle fiable ? L'entreprise existe ; les plaintes portent sur la livraison, les taxes et les remboursements",
+    "proposto": "StyleKorean est-il fiable ?"
+   },
+   "seoTitle": {
+    "atual": "StyleKorean est-elle fiable ? Avis, note et plaintes",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "k-beauty-tendance-beaute-coreenne",
+   "arquivo": "content/reviews/k-beauty-tendance-beaute-coreenne.json",
+   "idioma": "fr",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty : pourquoi cette tendance beauté coréenne conquiert le monde et où l'acheter",
+    "proposto": "Qu'est-ce que la K-Beauty, et pourquoi est-elle devenue une tendance ?"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty : tendance beauté coréenne et où l’acheter",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-avis-trustpilot",
+   "arquivo": "content/reviews/yesstyle-avis-trustpilot.json",
+   "idioma": "fr",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle sur Trustpilot : la note, les plaintes et la réponse de la boutique",
+    "proposto": "YesStyle sur Trustpilot : de quoi se plaignent les avis à une étoile ?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle sur Trustpilot : note et plaintes",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-livraison-france-belgique-canada",
+   "arquivo": "content/reviews/yesstyle-livraison-france-belgique-canada.json",
+   "idioma": "fr",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes",
+    "proposto": "YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?"
+   },
+   "seoTitle": {
+    "atual": "Livraison YesStyle France, Belgique, Canada : délais, frais",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-est-il-fiable-et-sur",
+   "arquivo": "content/reviews/yesstyle-est-il-fiable-et-sur.json",
+   "idioma": "fr",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+    "proposto": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle est-il fiable ? Boutique de Hong Kong (2006)",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-ou-stylevana-que-choisir",
+   "arquivo": "content/reviews/yesstyle-ou-stylevana-que-choisir.json",
+   "idioma": "fr",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse : lesquelles reprennent les produits, et sous quel délai ?",
+    "proposto": "YesStyle, Stylevana et trois autres boutiques K-beauty : lesquelles reprennent les produits ?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou Stylevana : retours et code récompense",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-ou-olive-young-que-choisir",
+   "arquivo": "content/reviews/yesstyle-ou-olive-young-que-choisir.json",
+   "idioma": "fr",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle ou Olive Young : laquelle livre chez vous, et laquelle choisir ?",
+    "proposto": "YesStyle ou Olive Young : laquelle livre chez vous ?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou Olive Young : livraison, taxes et retours",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vaut-il-le-coup",
+   "arquivo": "content/reviews/yesstyle-vaut-il-le-coup.json",
+   "idioma": "fr",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyle vaut-il le coup ? Quoi acheter en beauté asiatique et quand commander",
+    "proposto": "YesStyle vaut-il le coup ? Quand commander"
+   },
+   "seoTitle": {
+    "atual": "YesStyle vaut-il le coup ? K-beauty, livraison et prix",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-hostinger-gut",
+   "arquivo": "content/reviews/ist-hostinger-gut.json",
+   "idioma": "de",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Ist Hostinger gut? Meine Erfahrungen mit Webhosting, VPS und E-Mail",
+    "proposto": "Ist Hostinger gut? Wir betreiben diese Website seit 2024 dort"
+   },
+   "seoTitle": {
+    "atual": "Ist Hostinger gut? Erfahrungen nach Tarif",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-verwaltet-oder-vps",
+   "arquivo": "content/reviews/n8n-hostinger-verwaltet-oder-vps.json",
+   "idioma": "de",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n bei Hostinger: verwaltet oder VPS? Was passt, und was kostet jede Variante?",
+    "proposto": "n8n bei Hostinger: verwaltet oder VPS?"
+   },
+   "seoTitle": {
+    "atual": "n8n bei Hostinger: verwaltet oder VPS? Preis und Wahl",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-verwaltet-oder-vps",
+   "arquivo": "content/reviews/openclaw-hostinger-verwaltet-oder-vps.json",
+   "idioma": "de",
+   "familia": "hostinger-openclaw-gerenciado-ou-vps",
+   "title": {
+    "atual": "OpenClaw bei Hostinger: verwaltet oder VPS, was passt zu Ihnen?",
+    "proposto": "OpenClaw bei Hostinger: verwaltet oder VPS?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw Hostinger: verwaltet oder VPS? So wählen Sie",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "bester-vps-fuer-openclaw",
+   "arquivo": "content/reviews/bester-vps-fuer-openclaw.json",
+   "idioma": "de",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "Bester VPS für OpenClaw: Anforderungen und welcher KVM-Tarif passt",
+    "proposto": "Bester VPS für OpenClaw: Welcher KVM-Tarif passt?"
+   },
+   "seoTitle": {
+    "atual": "Bester VPS für OpenClaw: welcher KVM-Tarif passt",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-oder-hermes-agent",
+   "arquivo": "content/reviews/openclaw-oder-hermes-agent.json",
+   "idioma": "de",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw oder Hermes Agent: welcher passt und wie Sie jeden bei Hostinger betreiben",
+    "proposto": "OpenClaw oder Hermes Agent: Welchen sollten Sie nehmen?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw oder Hermes Agent: Welcher passt?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "webhoster-waehlen-hostinger",
+   "arquivo": "content/reviews/webhoster-waehlen-hostinger.json",
+   "idioma": "de",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "Webhosting für eine Website: Was lohnt sich, wenn man auf die Verlängerung schaut?",
+    "proposto": "Webhosting für eine Website: Welchen Hostinger-Tarif sollten Sie nehmen?"
+   },
+   "seoTitle": {
+    "atual": "Webhoster wählen: Hostinger-Preis und Verlängerung",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-anleitung",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-anleitung.json",
+   "idioma": "de",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI: was es ist, ob es vertrauenswürdig ist und wie Sie es bei Hostinger hosten",
+    "proposto": "Was ist Paperclip AI, und wie hosten Sie es bei Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI seriös? Hostinger verwaltet oder VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-bewertungen",
+   "arquivo": "content/reviews/hostinger-trustpilot-bewertungen.json",
+   "idioma": "de",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "proposto": "Hostinger auf Trustpilot: Warum geht es so oft um die Abrechnung?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger auf Trustpilot: Bewertung und Beschwerden",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-hostinger-serioes",
+   "arquivo": "content/reviews/ist-hostinger-serioes.json",
+   "idioma": "de",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Ist Hostinger seriös? Unternehmen, Erstattung und Verlängerung",
+    "proposto": "Ist Hostinger seriös?"
+   },
+   "seoTitle": {
+    "atual": "Ist Hostinger seriös? Erstattung und Verlängerung",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-bei-hostinger",
+   "arquivo": "content/reviews/wordpress-bei-hostinger.json",
+   "idioma": "de",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress bei Hostinger: welcher Tarif passt und wie Sie anfangen",
+    "proposto": "WordPress bei Hostinger: Welcher Tarif passt?"
+   },
+   "seoTitle": {
+    "atual": "WordPress bei Hostinger: welcher Tarif und wie anfangen",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "lohnt-sich-proton-mail",
+   "arquivo": "content/reviews/lohnt-sich-proton-mail.json",
+   "idioma": "de",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Lohnt sich Proton Mail? Wann der Gratis-Tarif reicht und wann Mail Plus sinnvoll ist",
+    "proposto": "Lohnt sich Proton Mail? Fast zehn Jahre im Gratis-Tarif"
+   },
+   "seoTitle": {
+    "atual": "Lohnt sich Proton Mail? Gratis-Tarif, Mail Plus und Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-proton-vpn-serioes",
+   "arquivo": "content/reviews/ist-proton-vpn-serioes.json",
+   "idioma": "de",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Ist Proton VPN seriös? Wer dahintersteckt, was geprüft wurde und was der kostenlose Tarif bietet",
+    "proposto": "Ist Proton VPN sicher? Und der kostenlose Tarif?"
+   },
+   "seoTitle": {
+    "atual": "Ist Proton VPN seriös? Firma, Audits und kostenloser Tarif",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-oder-mullvad",
+   "arquivo": "content/reviews/proton-vpn-oder-mullvad.json",
+   "idioma": "de",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN oder Mullvad: Welches VPN passt zu Ihnen, fester Preis oder Laufzeitrabatt?",
+    "proposto": "Proton VPN oder Mullvad: Welches VPN passt zu Ihnen?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN oder Mullvad: Welches VPN wählen?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-oder-nordvpn",
+   "arquivo": "content/reviews/proton-vpn-oder-nordvpn.json",
+   "idioma": "de",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN oder NordVPN: Welches VPN passt, und was kostet die Verlängerung?",
+    "proposto": "Proton VPN oder NordVPN: Welches VPN passt zu Ihnen?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN oder NordVPN: Welches VPN wählen?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-kuendigen-rueckerstattung",
+   "arquivo": "content/reviews/proton-vpn-kuendigen-rueckerstattung.json",
+   "idioma": "de",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN: Abo kündigen und innerhalb von 30 Tagen eine Rückerstattung beantragen",
+    "proposto": "Proton VPN kündigen und eine Rückerstattung beantragen"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN kündigen und Rückerstattung beantragen",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "lohnt-sich-proton-vpn",
+   "arquivo": "content/reviews/lohnt-sich-proton-vpn.json",
+   "idioma": "de",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Lohnt sich Proton VPN? Wann der Gratis-Tarif reicht und wann Plus sinnvoll ist",
+    "proposto": "Lohnt sich Proton VPN? Wann Sie für Plus zahlen sollten"
+   },
+   "seoTitle": {
+    "atual": "Lohnt sich Proton VPN? Gratis, Plus und Verlängerung",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-bewertungen",
+   "arquivo": "content/reviews/shein-trustpilot-bewertungen.json",
+   "idioma": "de",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "proposto": "SHEIN auf Trustpilot: Kann man der Bewertung trauen?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN auf Trustpilot: Bewertung und Beschwerden",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-groessen",
+   "arquivo": "content/reviews/shein-groessen.json",
+   "idioma": "de",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "Größen bei SHEIN: welche Größe bestellen und wie Sie den Guide jedes Artikels lesen",
+    "proposto": "Größen bei SHEIN: Welche Größe sollten Sie bestellen?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN Größentabelle (XS bis XXL in cm) richtig lesen",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-shein-serioes-und-sicher",
+   "arquivo": "content/reviews/ist-shein-serioes-und-sicher.json",
+   "idioma": "de",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "Ist SHEIN seriös und sicher? Betreiber, Herkunft, Rückgabe und Zoll",
+    "proposto": "Ist SHEIN seriös? Und ist Bezahlen dort sicher?"
+   },
+   "seoTitle": {
+    "atual": "Ist SHEIN seriös? Betreiber, Herkunft, Rückgabe, Zoll",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "lohnt-sich-shein",
+   "arquivo": "content/reviews/lohnt-sich-shein.json",
+   "idioma": "de",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "Lohnt sich SHEIN? Wann sich der Kauf rechnet und wann Sie besser verzichten",
+    "proposto": "Lohnt sich SHEIN?"
+   },
+   "seoTitle": {
+    "atual": "Lohnt sich SHEIN? Lieferzeit, Rückgabe, Größe",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "partykleid-shein",
+   "arquivo": "content/reviews/partykleid-shein.json",
+   "idioma": "de",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "Partykleid bei SHEIN: so wählen Sie nach Anlass, Stoff und Lieferzeit",
+    "proposto": "Partykleid bei SHEIN: Fangen Sie beim Termin der Feier an"
+   },
+   "seoTitle": {
+    "atual": "SHEIN-Partykleid: Stoff, Größe und Lieferzeit",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-vertrag-kuendigen",
+   "arquivo": "content/reviews/starlink-vertrag-kuendigen.json",
+   "idioma": "de",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Hat Starlink eine Vertragslaufzeit? Monatlich kündbar, Kit zur Miete und die 30 Tage zur Rückgabe",
+    "proposto": "Hat Starlink eine Vertragslaufzeit? So kündigen Sie"
+   },
+   "seoTitle": {
+    "atual": "Starlink kündigen: monatlich, Kit-Rückgabe, 30 Tage",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-test-zuhause-erste-eindruecke",
+   "arquivo": "content/reviews/starlink-mini-x-test-zuhause-erste-eindruecke.json",
+   "idioma": "de",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "Ich habe Starlink Mini X mit Router Mini zuhause getestet: Unboxing, Balkon-Aufbau und erste Eindrücke",
+    "proposto": "Ich habe Starlink Mini X zuhause getestet: In unter 20 Minuten eingerichtet"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X zuhause: Praxistest & Router Mini",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-offizielle-seite-oder-haendler",
+   "arquivo": "content/reviews/starlink-offizielle-seite-oder-haendler.json",
+   "idioma": "de",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Starlink auf starlink.com oder bei MediaMarkt Saturn, OTTO, Cyberport und Amazon kaufen?",
+    "proposto": "Starlink auf starlink.com oder im Handel kaufen?"
+   },
+   "seoTitle": {
+    "atual": "Starlink: offizielle Seite oder MediaMarkt, OTTO & Amazon",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-bewertungen",
+   "arquivo": "content/reviews/starlink-trustpilot-bewertungen.json",
+   "idioma": "de",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink bei Trustpilot: TrustScore 1,6 und was Kunden am häufigsten beanstanden",
+    "proposto": "Starlink auf Trustpilot: Warum ist die Bewertung so niedrig?"
+   },
+   "seoTitle": {
+    "atual": "Starlink bei Trustpilot: Bewertung und Beschwerden",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-starlink-serioes",
+   "arquivo": "content/reviews/ist-starlink-serioes.json",
+   "idioma": "de",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Ist Starlink seriös? So finden Sie die offizielle Seite und prüfen, wer verkauft",
+    "proposto": "Ist Starlink seriös? So erkennen Sie die offizielle Seite"
+   },
+   "seoTitle": {
+    "atual": "Ist Starlink seriös? Offizielle Seite und Fälschungen",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "lohnt-sich-starlink",
+   "arquivo": "content/reviews/lohnt-sich-starlink.json",
+   "idioma": "de",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Lohnt sich Starlink? Preise, instabiles Glasfaser-Netz und Backup-Internet",
+    "proposto": "Lohnt sich Starlink? Bei uns springt es ein, wenn die Glasfaser ausfällt"
+   },
+   "seoTitle": {
+    "atual": "Lohnt sich Starlink? Kosten, Glasfaser & Backup",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-reise-roam-tarife",
+   "arquivo": "content/reviews/starlink-reise-roam-tarife.json",
+   "idioma": "de",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt, Nutzung im Auto, Pause und Empfehlung",
+    "proposto": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Reise-Tarif (Roam): Tarife, Auto und Pause",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-stylekorean-serioes",
+   "arquivo": "content/reviews/ist-stylekorean-serioes.json",
+   "idioma": "de",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "Ist StyleKorean seriös? Das Unternehmen ist echt; die Beschwerden betreffen Lieferung, Abgaben und Erstattung",
+    "proposto": "Ist StyleKorean seriös?"
+   },
+   "seoTitle": {
+    "atual": "Ist StyleKorean seriös? Bewertung und Beschwerden",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "k-beauty-trend-koreanische-marken-kaufen",
+   "arquivo": "content/reviews/k-beauty-trend-koreanische-marken-kaufen.json",
+   "idioma": "de",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty: Was dahintersteckt, warum sie zum Trend wurde und wo Sie koreanische Marken kaufen",
+    "proposto": "Was ist K-Beauty, und warum wurde sie zum Trend?"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty kaufen: Marken, Trend & YesStyle",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-bewertungen",
+   "arquivo": "content/reviews/yesstyle-trustpilot-bewertungen.json",
+   "idioma": "de",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "proposto": "YesStyle auf Trustpilot: Worüber beschweren sich die Ein-Stern-Bewertungen?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle auf Trustpilot: Bewertung und Beschwerden",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-versand-deutschland-oesterreich-schweiz",
+   "arquivo": "content/reviews/yesstyle-versand-deutschland-oesterreich-schweiz.json",
+   "idioma": "de",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz? Lieferzeit, Versandkosten und Zoll",
+    "proposto": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Versand: Deutschland, Österreich, Schweiz, Zoll",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "ist-yesstyle-serioes-und-sicher",
+   "arquivo": "content/reviews/ist-yesstyle-serioes-und-sicher.json",
+   "idioma": "de",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "Ist YesStyle seriös und sicher? Wer dahintersteckt und ob die Produkte original sind",
+    "proposto": "Ist YesStyle seriös? Und sind die Produkte original?"
+   },
+   "seoTitle": {
+    "atual": "Ist YesStyle seriös und sicher? Hongkong, seit 2006",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-oder-stylevana-welcher-shop",
+   "arquivo": "content/reviews/yesstyle-oder-stylevana-welcher-shop.json",
+   "idioma": "de",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle oder Stylevana: Welcher Shop nimmt Rückgaben an, und wie lange?",
+    "proposto": "YesStyle, Stylevana und 3 weitere K-Beauty-Shops: Wer nimmt Rückgaben an?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle oder Stylevana: Rückgabe, Versand, Reward Code",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-oder-olive-young-welcher-shop",
+   "arquivo": "content/reviews/yesstyle-oder-olive-young-welcher-shop.json",
+   "idioma": "de",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle oder Olive Young: Wer liefert in Ihr Land, und was lohnt sich?",
+    "proposto": "YesStyle oder Olive Young: Wer liefert in Ihr Land?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle oder Olive Young: Versand, Zoll und Rückgabe",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "lohnt-sich-yesstyle",
+   "arquivo": "content/reviews/lohnt-sich-yesstyle.json",
+   "idioma": "de",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "Lohnt sich YesStyle? Was sich bei asiatischer Kosmetik lohnt und wann die Bestellung aufgeht",
+    "proposto": "Lohnt sich YesStyle? Wann sich eine Bestellung rechnet"
+   },
+   "seoTitle": {
+    "atual": "Lohnt sich YesStyle? K-Beauty, Versand und Ersparnis",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-opinioni",
+   "arquivo": "content/reviews/hostinger-opinioni.json",
+   "idioma": "it",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Hostinger opinioni: per chi vanno bene hosting, VPS ed email, e quando no",
+    "proposto": "Hostinger conviene? Questo sito gira lì dal 2024"
+   },
+   "seoTitle": {
+    "atual": "Hostinger opinioni: a chi serve ogni piano",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-gestito-o-vps",
+   "arquivo": "content/reviews/n8n-hostinger-gestito-o-vps.json",
+   "idioma": "it",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n su Hostinger: gestito o VPS, quale scegliere e quanto costa ciascuno?",
+    "proposto": "n8n su Hostinger: gestito o VPS?"
+   },
+   "seoTitle": {
+    "atual": "n8n su Hostinger: gestito o VPS? Prezzo e scelta",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "miglior-vps-per-openclaw",
+   "arquivo": "content/reviews/miglior-vps-per-openclaw.json",
+   "idioma": "it",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "Miglior VPS per OpenClaw: requisiti e quale piano KVM scegliere",
+    "proposto": "Miglior VPS per OpenClaw: quale piano KVM scegliere?"
+   },
+   "seoTitle": {
+    "atual": "Miglior VPS per OpenClaw: quale KVM Hostinger scegliere",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-o-hermes-agent-quale-scegliere",
+   "arquivo": "content/reviews/openclaw-o-hermes-agent-quale-scegliere.json",
+   "idioma": "it",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw o Hermes Agent: quale scegliere e come farli girare su Hostinger?",
+    "proposto": "OpenClaw o Hermes Agent: quale scegliere?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw o Hermes Agent: quale scegliere?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "scegliere-hosting-hostinger",
+   "arquivo": "content/reviews/scegliere-hosting-hostinger.json",
+   "idioma": "it",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "Hosting per un sito: quale piano Hostinger scegliere, contando il rinnovo?",
+    "proposto": "Quale piano di hosting Hostinger scegliere per il tuo sito?"
+   },
+   "seoTitle": {
+    "atual": "Hosting per un sito: quale conviene? Prezzo e rinnovo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-guida",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-guida.json",
+   "idioma": "it",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI: cos'è, se è affidabile e come ospitarlo su Hostinger",
+    "proposto": "Cos'è Paperclip AI e come ospitarlo su Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI è affidabile? Hostinger gestito o VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-recensioni-trustpilot",
+   "arquivo": "content/reviews/hostinger-recensioni-trustpilot.json",
+   "idioma": "it",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger su Trustpilot: punteggio, reclami più frequenti e come disattivare il rinnovo automatico",
+    "proposto": "Hostinger su Trustpilot: perché la fatturazione compare così spesso?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger su Trustpilot: punteggio e reclami",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-e-affidabile",
+   "arquivo": "content/reviews/hostinger-e-affidabile.json",
+   "idioma": "it",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Hostinger è affidabile? 30 giorni per chiedere il rimborso e come funziona il rinnovo automatico",
+    "proposto": "Hostinger è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger è affidabile? Rimborso e rinnovo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-su-hostinger",
+   "arquivo": "content/reviews/wordpress-su-hostinger.json",
+   "idioma": "it",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress su Hostinger: quale piano scegliere e come iniziare",
+    "proposto": "WordPress su Hostinger: quale piano scegliere?"
+   },
+   "seoTitle": {
+    "atual": "WordPress su Hostinger: quale piano e come iniziare",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-conviene",
+   "arquivo": "content/reviews/proton-mail-conviene.json",
+   "idioma": "it",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mail conviene? Cosa offre il piano gratuito, quando pagare Mail Plus e come usarlo insieme a Gmail",
+    "proposto": "Proton Mail conviene? Quasi dieci anni nel piano gratuito"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail conviene? Piano gratuito, Mail Plus e Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-unlimited-conviene",
+   "arquivo": "content/reviews/proton-unlimited-conviene.json",
+   "idioma": "it",
+   "familia": "proton-unlimited-vale-a-pena",
+   "title": {
+    "atual": "Proton Unlimited conviene? Quando ha senso rispetto ai piani singoli",
+    "proposto": "Proton Unlimited conviene più dei piani singoli?"
+   },
+   "seoTitle": {
+    "atual": "Proton Unlimited conviene? Cosa include e il prezzo reale",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-e-affidabile",
+   "arquivo": "content/reviews/proton-vpn-e-affidabile.json",
+   "idioma": "it",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPN è affidabile? Chi c'è dietro, cosa è stato sottoposto ad audit e cosa offre il piano gratuito",
+    "proposto": "Proton VPN è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN è affidabile? Azienda, audit e piano gratuito",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-o-mullvad-it",
+   "arquivo": "content/reviews/proton-vpn-o-mullvad-it.json",
+   "idioma": "it",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN o Mullvad: quale scegliere tra tariffa fissa di 5 € al mese e sconto in base alla durata?",
+    "proposto": "Proton VPN o Mullvad: quale scegliere?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN o Mullvad: prezzo, privacy e funzioni",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-o-nordvpn-confronto",
+   "arquivo": "content/reviews/proton-vpn-o-nordvpn-confronto.json",
+   "idioma": "it",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN o NordVPN: quale scegliere e quanto costa ciascuna al rinnovo?",
+    "proposto": "Proton VPN o NordVPN: quale scegliere?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN o NordVPN: prezzo, rinnovo e differenze",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-rimborso-come-disdire",
+   "arquivo": "content/reviews/proton-vpn-rimborso-come-disdire.json",
+   "idioma": "it",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN: come disdire l'abbonamento e chiedere il rimborso entro 30 giorni",
+    "proposto": "Come disdire Proton VPN e chiedere il rimborso"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN: come disdire e chiedere il rimborso",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-conviene",
+   "arquivo": "content/reviews/proton-vpn-conviene.json",
+   "idioma": "it",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Proton VPN conviene? Cosa fa il piano gratuito, cosa aggiunge Plus e quanto costa",
+    "proposto": "Proton VPN conviene? Quando pagare Plus"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN conviene? Gratis o Plus, prezzo e rinnovo",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-recensioni-trustpilot",
+   "arquivo": "content/reviews/shein-recensioni-trustpilot.json",
+   "idioma": "it",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN su Trustpilot: punteggio, reclami e cosa lodano i clienti",
+    "proposto": "SHEIN su Trustpilot: puoi fidarti del punteggio?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN su Trustpilot: punteggio e reclami",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "taglie-shein",
+   "arquivo": "content/reviews/taglie-shein.json",
+   "idioma": "it",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "Taglie SHEIN: quale taglia ordinare e come leggere la guida di ogni capo",
+    "proposto": "Taglie SHEIN: quale taglia ordinare?"
+   },
+   "seoTitle": {
+    "atual": "Tabella taglie SHEIN (XS-XXL in cm): quale taglia scegliere",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-e-affidabile-e-sicuro",
+   "arquivo": "content/reviews/shein-e-affidabile-e-sicuro.json",
+   "idioma": "it",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN è affidabile e sicuro? Chi lo gestisce, da dove viene, resi e dogana",
+    "proposto": "SHEIN è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN è affidabile? Gestore, origine, resi e dogana",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-conviene",
+   "arquivo": "content/reviews/shein-conviene.json",
+   "idioma": "it",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEIN conviene? Quando vale la pena comprare e quando è meglio lasciar perdere",
+    "proposto": "SHEIN conviene?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN conviene? Tempi, resi e taglia",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "abito-da-festa-shein",
+   "arquivo": "content/reviews/abito-da-festa-shein.json",
+   "idioma": "it",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "Abito da festa su SHEIN: come scegliere per occasione, tessuto e tempi di consegna",
+    "proposto": "Abito da festa su SHEIN: parti dalla data della festa"
+   },
+   "seoTitle": {
+    "atual": "Abito da festa SHEIN: tessuto, taglia e consegna",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-contratto-disdetta",
+   "arquivo": "content/reviews/starlink-contratto-disdetta.json",
+   "idioma": "it",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Starlink ha un contratto? Nessun vincolo, kit a noleggio da restituire e 30 giorni per il rimborso",
+    "proposto": "Starlink ha un contratto? Come disdire"
+   },
+   "seoTitle": {
+    "atual": "Starlink ha un contratto? Disdetta e rimborso",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-prova-a-casa-prime-impressioni",
+   "arquivo": "content/reviews/starlink-mini-x-prova-a-casa-prime-impressioni.json",
+   "idioma": "it",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "Ho provato Starlink Mini X con Router Mini a casa: unboxing, test sul balcone e prime impressioni",
+    "proposto": "Ho provato Starlink Mini X a casa: installata in meno di 20 minuti"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X a casa: prova reale e Router Mini",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "comprare-starlink-sito-ufficiale-o-negozi",
+   "arquivo": "content/reviews/comprare-starlink-sito-ufficiale-o-negozi.json",
+   "idioma": "it",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Comprare Starlink sul sito ufficiale o da Media World, Unieuro, Euronics e Amazon?",
+    "proposto": "Starlink: meglio comprarlo su starlink.com o in negozio?"
+   },
+   "seoTitle": {
+    "atual": "Starlink: sito ufficiale o Media World, Unieuro e Amazon",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-recensioni",
+   "arquivo": "content/reviews/starlink-trustpilot-recensioni.json",
+   "idioma": "it",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink su Trustpilot: il voto, la distribuzione delle stelle e le lamentele più frequenti",
+    "proposto": "Starlink su Trustpilot: perché il voto è così basso?"
+   },
+   "seoTitle": {
+    "atual": "Starlink su Trustpilot: voto e lamentele",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-e-affidabile",
+   "arquivo": "content/reviews/starlink-e-affidabile.json",
+   "idioma": "it",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Starlink è affidabile? Come trovare il sito ufficiale e controllare chi vende",
+    "proposto": "Starlink è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "Starlink è affidabile? Sito ufficiale e truffe",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-conviene",
+   "arquivo": "content/reviews/starlink-conviene.json",
+   "idioma": "it",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Starlink conviene? Prezzi reali, fibra instabile e uso come backup",
+    "proposto": "Starlink conviene? L'abbiamo preso per quando la fibra non va"
+   },
+   "seoTitle": {
+    "atual": "Starlink conviene? Costi, fibra instabile e backup",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-viaggio-piani",
+   "arquivo": "content/reviews/starlink-roam-viaggio-piani.json",
+   "idioma": "it",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Roaming (Roam): 100 GB o Illimitato, uso in auto, pausa e invito",
+    "proposto": "Starlink Roaming: 100 GB o Illimitato?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Roaming (Roam): piani, uso in auto e pausa",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-e-affidabile",
+   "arquivo": "content/reviews/stylekorean-e-affidabile.json",
+   "idioma": "it",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKorean è affidabile? L'azienda esiste; i reclami riguardano consegna, imposte e rimborsi",
+    "proposto": "StyleKorean è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "StyleKorean è affidabile? Recensioni, reclami e controlli",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "k-beauty-tendenza-bellezza-coreana",
+   "arquivo": "content/reviews/k-beauty-tendenza-bellezza-coreana.json",
+   "idioma": "it",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty spiegata: perché la bellezza coreana è diventata una tendenza globale e dove comprarla",
+    "proposto": "Cos'è la K-Beauty e perché è diventata una tendenza?"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty: cos'è e dove comprare la bellezza coreana",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-recensioni-trustpilot",
+   "arquivo": "content/reviews/yesstyle-recensioni-trustpilot.json",
+   "idioma": "it",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle su Trustpilot: punteggio, reclami e come risponde il negozio",
+    "proposto": "YesStyle su Trustpilot: di cosa si lamentano le recensioni a una stella?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle su Trustpilot: punteggio e reclami",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-spedizione-italia-tempi-costi-dogana",
+   "arquivo": "content/reviews/yesstyle-spedizione-italia-tempi-costi-dogana.json",
+   "idioma": "it",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyle spedisce in Italia? Tempi di consegna, spese di spedizione e dogana",
+    "proposto": "YesStyle spedisce in Italia? In quanto tempo arriva"
+   },
+   "seoTitle": {
+    "atual": "YesStyle spedisce in Italia? Tempi, costi e dogana",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-e-affidabile-e-sicuro",
+   "arquivo": "content/reviews/yesstyle-e-affidabile-e-sicuro.json",
+   "idioma": "it",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyle è affidabile e sicuro? Azienda, prodotti originali e resi",
+    "proposto": "YesStyle è affidabile?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle è affidabile e sicuro? Azienda, originali e resi",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-o-stylevana-quale-scegliere",
+   "arquivo": "content/reviews/yesstyle-o-stylevana-quale-scegliere.json",
+   "idioma": "it",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle o Stylevana (e Olive Young, StyleKorean, Jolse): chi accetta i resi e per quanto tempo?",
+    "proposto": "YesStyle, Stylevana e altri 3 negozi di K-beauty: chi accetta i resi?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle o Stylevana: resi e codice ricompensa",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-o-olive-young-quale-scegliere",
+   "arquivo": "content/reviews/yesstyle-o-olive-young-quale-scegliere.json",
+   "idioma": "it",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle o Olive Young: quale spedisce nel tuo paese e quale scegliere?",
+    "proposto": "YesStyle o Olive Young: quale spedisce nel tuo paese?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle o Olive Young: spedizione, dogana e resi",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-conviene",
+   "arquivo": "content/reviews/yesstyle-conviene.json",
+   "idioma": "it",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyle conviene? Cosa comprare nella bellezza asiatica e quando ha senso ordinare",
+    "proposto": "YesStyle conviene? Quando vale la pena ordinare"
+   },
+   "seoTitle": {
+    "atual": "YesStyle conviene? K-beauty, spedizione e risparmi",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-good-ja",
+   "arquivo": "content/reviews/is-hostinger-good-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Hostingerの評判は？ホスティング・VPS・メールの使い方と向かない人",
+    "proposto": "Hostingerはおすすめ？このサイトは2024年から使っています"
+   },
+   "seoTitle": {
+    "atual": "Hostingerの評判と使い方",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps-ja",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "Hostinger の n8n：マネージドか VPS か？どちらを選び、いくらかかる？",
+    "proposto": "Hostinger の n8n：マネージドか VPS か？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger の n8n：マネージドか VPS か？料金と選び方",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-managed-or-vps-ja",
+   "arquivo": "content/reviews/openclaw-hostinger-managed-or-vps-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-openclaw-gerenciado-ou-vps",
+   "title": {
+    "atual": "Hostinger の OpenClaw：マネージドか VPS か？どちらを選ぶ？",
+    "proposto": "Hostinger の OpenClaw：マネージドか VPS か？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw Hostinger：マネージドか VPS か？選び方",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw-ja",
+   "arquivo": "content/reviews/best-vps-for-openclaw-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "OpenClaw に最適な VPS：必要な条件と選ぶべき KVM プラン",
+    "proposto": "OpenClaw に最適な VPS：どの KVM プランを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 向け VPS：どの Hostinger KVM プランを選ぶか",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent-ja",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw か Hermes Agent か：どちらを選び、Hostinger でそれぞれどう動かすか",
+    "proposto": "OpenClaw か Hermes Agent か：どちらを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw か Hermes Agent か：どちらを選ぶ？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "choose-web-host-hostinger-ja",
+   "arquivo": "content/reviews/choose-web-host-hostinger-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "サイト用のレンタルサーバーはどれが得？Hostingerならどのプラン？",
+    "proposto": "レンタルサーバーはHostingerのどのプランを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "レンタルサーバーの選び方：Hostingerはどのプラン？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-ja",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI とは：信頼できるか、Hostinger で運用する方法",
+    "proposto": "Paperclip AI とは？Hostinger で動かす方法"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI は信頼できる？ Hostinger での運用方法",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews-ja",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger の Trustpilot 評価は？苦情の中心と自動更新の止め方",
+    "proposto": "Hostinger の Trustpilot：請求の苦情が多いのはなぜ？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger の Trustpilot 評価と苦情",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trust-guide-ja",
+   "arquivo": "content/reviews/hostinger-trust-guide-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Hostingerは信頼できる？30日以内の返金申請と自動更新のしくみ",
+    "proposto": "Hostingerは信頼できる？"
+   },
+   "seoTitle": {
+    "atual": "Hostingerは信頼できる？ 返金と更新",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-hostinger-ja",
+   "arquivo": "content/reviews/wordpress-hostinger-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "Hostinger の WordPress：どのプランを選び、どう始めるか",
+    "proposto": "Hostinger の WordPress：どのプランを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger の WordPress：プランの選び方と始め方",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-worth-it-ja",
+   "arquivo": "content/reviews/proton-mail-worth-it-ja.json",
+   "idioma": "ja",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mailは価値がある？無料プランでできること、Mail Plusにお金を払うとき、Gmailとの併用法",
+    "proposto": "Proton Mailは価値がある？無料プランで10年近く使ってみて"
+   },
+   "seoTitle": {
+    "atual": "Proton Mailは価値がある？無料、Mail Plus、Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-trust-ja",
+   "arquivo": "content/reviews/proton-vpn-trust-ja.json",
+   "idioma": "ja",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPNは安全？運営会社、監査の内容、無料プランでできること",
+    "proposto": "Proton VPNは安全？無料プランも信頼できる？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPNは安全？運営会社、監査、無料プラン",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad-ja",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad-ja.json",
+   "idioma": "ja",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPNかMullvadか：月5ユーロの固定料金か、期間別の割引か",
+    "proposto": "Proton VPNかMullvadか：どちらを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPNとMullvad：月5ユーロの固定料金か割引か",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn-ja",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn-ja.json",
+   "idioma": "ja",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPNかNordVPNか：どちらを選ぶ？更新後の料金は？",
+    "proposto": "Proton VPNかNordVPNか：どちらを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPNかNordVPNか：料金、更新、違い",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-ja",
+   "arquivo": "content/reviews/proton-vpn-refund-ja.json",
+   "idioma": "ja",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPNの解約方法と、30日以内に返金を申請する手順",
+    "proposto": "Proton VPNの解約方法と返金の申請方法"
+   },
+   "seoTitle": {
+    "atual": "Proton VPNの解約方法と30日以内の返金申請",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-worth-it-ja",
+   "arquivo": "content/reviews/proton-vpn-worth-it-ja.json",
+   "idioma": "ja",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Proton VPNは有料にする価値がある？無料で足りる人とPlusが向く人",
+    "proposto": "Proton VPNは有料にする価値がある？Plusにするのはいつ？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPNは有料にする価値は？無料とPlus、料金、更新",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews-ja",
+   "arquivo": "content/reviews/shein-trustpilot-reviews-ja.json",
+   "idioma": "ja",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN の Trustpilot 評価は？スコアと苦情、称賛されている点",
+    "proposto": "SHEIN の Trustpilot 評価は信じていい？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN の Trustpilot 評価と苦情",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide-ja",
+   "arquivo": "content/reviews/shein-size-guide-ja.json",
+   "idioma": "ja",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "SHEINのサイズの選び方：商品ごとのサイズガイドの読み方",
+    "proposto": "SHEINのサイズ選び：どのサイズを注文する？"
+   },
+   "seoTitle": {
+    "atual": "SHEINサイズ表（XS〜XXL・cm）：商品ごとの見方",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trust-guide-ja",
+   "arquivo": "content/reviews/shein-trust-guide-ja.json",
+   "idioma": "ja",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN は安全？信頼できる？運営会社、どこの国の会社か、返品期限と関税",
+    "proposto": "SHEINは信頼できる？安全に支払える？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN は信頼できる？運営会社・国・返品・関税",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-worth-it-ja",
+   "arquivo": "content/reviews/shein-worth-it-ja.json",
+   "idioma": "ja",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEINは買う価値がある？買うべきときと見送るべきとき",
+    "proposto": "SHEINは買う価値がある？"
+   },
+   "seoTitle": {
+    "atual": "SHEINは買う価値あり？配送・返品・サイズ",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide-ja",
+   "arquivo": "content/reviews/shein-party-dress-guide-ja.json",
+   "idioma": "ja",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "SHEINのパーティードレス：場面・生地・納期で選ぶ方法",
+    "proposto": "SHEINのパーティードレス：まずパーティーの日から逆算"
+   },
+   "seoTitle": {
+    "atual": "SHEINのパーティードレス：場面・生地・納期で選ぶ",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-vs-aliexpress-ja",
+   "arquivo": "content/reviews/shein-vs-aliexpress-ja.json",
+   "idioma": "ja",
+   "familia": "shein-vs-aliexpress",
+   "title": {
+    "atual": "SHEIN と AliExpress どちらを選ぶ？送料・返品・関税の違い",
+    "proposto": "SHEIN と AliExpress：どちらを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN と AliExpress の選び方：送料・返品・関税",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-vs-temu-ja",
+   "arquivo": "content/reviews/shein-vs-temu-ja.json",
+   "idioma": "ja",
+   "familia": "shein-vs-shopee-temu",
+   "title": {
+    "atual": "SHEIN と Temu どちらを選ぶ？送料・返品・関税の違い",
+    "proposto": "SHEIN と Temu：どちらを選ぶ？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN と Temu の選び方：送料・返品・関税",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-cancel-ja",
+   "arquivo": "content/reviews/starlink-cancel-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Starlinkに契約縛りはある？レンタル、解約、30日間の返却",
+    "proposto": "Starlinkに契約縛りはある？解約するには？"
+   },
+   "seoTitle": {
+    "atual": "Starlinkの契約と解約：レンタルと30日間の返却",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-ja",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "自宅でStarlink Mini Xとミニルーターを実機テスト：開封、ベランダ仮設置、初期レビュー",
+    "proposto": "Starlink Mini Xを自宅で試した：20分もかからず設置できました"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X 自宅実機テスト：200 Mbpsとミニルーター",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-buy-official-or-retail-ja",
+   "arquivo": "content/reviews/starlink-buy-official-or-retail-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Starlinkは公式サイトと量販店（コストコ・ビックカメラ・ヤマダデンキ）・Amazon.co.jpや楽天市場のどこで買うべき？",
+    "proposto": "Starlinkは公式サイトと量販店のどちらで買う？"
+   },
+   "seoTitle": {
+    "atual": "Starlinkはどこで買う？公式サイトか量販店・通販か",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-plans-100-200-max-ja",
+   "arquivo": "content/reviews/starlink-plans-100-200-max-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-planos-residenciais",
+   "title": {
+    "atual": "Starlinkの住宅プランはどれを選ぶ？100・200・Maxと日本の「ホーム」",
+    "proposto": "Starlinkの住宅プラン：日本で選べるのは「ホーム」だけ？"
+   },
+   "seoTitle": {
+    "atual": "Starlink 100・200・Maxの選び方と日本のホーム",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-ja",
+   "arquivo": "content/reviews/starlink-trustpilot-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "StarlinkのTrustpilot評価：スコア1.6と、多い不満の内容",
+    "proposto": "StarlinkのTrustpilot評価はなぜ低い？"
+   },
+   "seoTitle": {
+    "atual": "StarlinkのTrustpilot評価と不満の内容",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trust-ja",
+   "arquivo": "content/reviews/starlink-trust-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Starlinkは信頼できる？ 公式サイトの見分け方と、販売元の確認",
+    "proposto": "Starlinkは信頼できる？公式サイトの見分け方"
+   },
+   "seoTitle": {
+    "atual": "Starlinkは信頼できる？ 公式サイトと偽サイト",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-worth-it-ja",
+   "arquivo": "content/reviews/starlink-worth-it-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Starlinkは買う価値がある？不安定な光回線の乗り換えとバックアップ",
+    "proposto": "Starlinkは買う価値がある？光回線が不安定なときの備えとして"
+   },
+   "seoTitle": {
+    "atual": "Starlinkは買う価値がある？不安定な光回線とバックアップ",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-ja",
+   "arquivo": "content/reviews/starlink-roam-plans-ja.json",
+   "idioma": "ja",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlinkポータブルプラン（Roam）：100GBか無制限か、車での利用・一時停止・紹介クレジット",
+    "proposto": "Starlinkポータブルプラン（Roam）：100GBか無制限か？"
+   },
+   "seoTitle": {
+    "atual": "Starlinkポータブルプラン（Roam）：100GBか無制限か",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-reliable-ja",
+   "arquivo": "content/reviews/stylekorean-reliable-ja.json",
+   "idioma": "ja",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKoreanは信頼できる？ 会社は実在し、不満は配送・税金・返金に集中",
+    "proposto": "StyleKoreanは信頼できる？"
+   },
+   "seoTitle": {
+    "atual": "StyleKoreanは信頼できる？運営会社・評価・不満",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-kbeauty-guide-ja",
+   "arquivo": "content/reviews/yesstyle-kbeauty-guide-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beautyがなぜ世界中で流行？韓国コスメの特徴と購入方法",
+    "proposto": "K-Beautyとは？なぜ世界で流行したの？"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty：世界で流行する韓国コスメの魅力と購入方法",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews-ja",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyleのTrustpilot評価は？スコア、苦情、ショップの返信",
+    "proposto": "YesStyleのTrustpilot：星1つのレビューは何に不満？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleのTrustpilot評価：スコアと苦情",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-japan-ja",
+   "arquivo": "content/reviews/yesstyle-shipping-japan-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyleの日本への配送：日数・送料・関税",
+    "proposto": "YesStyleは日本に届く？何日かかる？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleの日本配送：日数・送料・関税ガイド",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "abib-skincare-routine-30-ja",
+   "arquivo": "content/reviews/abib-skincare-routine-30-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-skincare-30",
+   "title": {
+    "atual": "30歳で始めた韓国スキンケア：YesStyleで届いたアビブ（Abib）で初めてのルーティンを試してみました",
+    "proposto": "30歳で始める韓国スキンケア：YesStyleのAbibで初心者ルーティンを試した"
+   },
+   "seoTitle": {
+    "atual": "30代 韓国スキンケア入門｜アビブ3点を使ってみた初印象",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trust-guide-ja",
+   "arquivo": "content/reviews/yesstyle-trust-guide-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyleは安全？どこの会社で、商品は本物か、返品はどうなるか",
+    "proposto": "YesStyleは信頼できる？商品は本物？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleは安全・本物？2006年創業の香港企業",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-ja",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyleとStylevana、返品しやすいのはどっち？5店の返品条件の違い",
+    "proposto": "YesStyleやStylevanaなど韓国コスメ5店：返品できるのはどこ？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleとStylevana：返品・リワードコード",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young-ja",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyleとOlive Young：どちらがあなたの国に届く？どちらを選ぶ？",
+    "proposto": "YesStyleとOlive Young：あなたの国に届くのはどちら？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleとOlive Young：送料無料・税金・返品の違い",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-worth-it-ja",
+   "arquivo": "content/reviews/yesstyle-worth-it-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyleは買う価値ある？アジアコスメで狙う商品と、まとめ買いが得になるとき",
+    "proposto": "YesStyleは買う価値ある？まとめ買いが得になるのはいつ？"
+   },
+   "seoTitle": {
+    "atual": "YesStyleは買う価値ある？K-beauty・配送・割引",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-good-ko",
+   "arquivo": "content/reviews/is-hostinger-good-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "호스팅어 괜찮을까? 호스팅, VPS, 이메일은 누구에게 맞을까",
+    "proposto": "호스팅어 괜찮을까? 이 사이트를 2024년부터 여기서 운영합니다"
+   },
+   "seoTitle": {
+    "atual": "호스팅어 괜찮을까? 플랜별로 맞는 사람",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps-ko",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "호스팅어 n8n: 관리형과 VPS 중 무엇을 고를까? 비용은 각각 얼마일까?",
+    "proposto": "호스팅어 n8n: 관리형과 VPS 중 무엇을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "호스팅어 n8n: 관리형 또는 VPS? 가격과 선택",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw-ko",
+   "arquivo": "content/reviews/best-vps-for-openclaw-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "OpenClaw에 가장 좋은 VPS: 요구 사항과 골라야 할 KVM 플랜",
+    "proposto": "OpenClaw에 가장 좋은 VPS: 어떤 KVM 플랜을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw VPS: 어떤 호스팅어 KVM 플랜을 고를까",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent-ko",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw 또는 Hermes Agent: 어떤 것을 고르고 호스팅어에서 각각 어떻게 돌릴까",
+    "proposto": "OpenClaw 또는 Hermes Agent: 어떤 것을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 또는 Hermes Agent: 어떤 것을 고를까?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-ko",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI란? 믿을 만한지, 호스팅어에서 운영하는 방법",
+    "proposto": "Paperclip AI란? 호스팅어에서 어떻게 운영할까?"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI 믿을 만한가? 호스팅어 관리형 또는 VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews-ko",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger Trustpilot 평점과 가장 많은 불만, 자동 갱신 끄는 법",
+    "proposto": "Hostinger Trustpilot 평점: 청구 불만이 왜 이렇게 많을까?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Trustpilot 리뷰: 평점과 불만",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trust-guide-ko",
+   "arquivo": "content/reviews/hostinger-trust-guide-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "호스팅어는 믿을 만한가요? 회사, 30일 이내 환불 신청, 자동 갱신",
+    "proposto": "호스팅어는 믿을 만한가요?"
+   },
+   "seoTitle": {
+    "atual": "호스팅어는 믿을 만한가요? 환불과 갱신",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-hostinger-ko",
+   "arquivo": "content/reviews/wordpress-hostinger-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "호스팅어 WordPress: 어떤 플랜을 고를지, 어떻게 시작할지",
+    "proposto": "호스팅어 WordPress: 어떤 플랜을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "호스팅어 WordPress: 플랜 고르기와 시작 방법",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-worth-it-ko",
+   "arquivo": "content/reviews/proton-mail-worth-it-ko.json",
+   "idioma": "ko",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mail 쓸 만할까요? 무료로 충분한 경우와 Mail Plus를 결제할 때",
+    "proposto": "Proton Mail 쓸 만할까요? 거의 10년째 무료 플랜을 씁니다"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail 쓸 만할까? 무료, Mail Plus, Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-trust-ko",
+   "arquivo": "content/reviews/proton-vpn-trust-ko.json",
+   "idioma": "ko",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPN은 안전할까요? 운영 회사, 감사 내용, 무료 플랜으로 되는 것",
+    "proposto": "Proton VPN은 안전할까요? 무료 플랜도 괜찮을까요?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN은 안전할까요? 회사, 감사, 무료 플랜",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad-ko",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad-ko.json",
+   "idioma": "ko",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN 아니면 Mullvad: 월 5유로 고정 요금과 장기 할인 중 무엇이 나을까?",
+    "proposto": "Proton VPN 아니면 Mullvad: 어느 쪽을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 아니면 Mullvad: 어떤 VPN을 고를까?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn-ko",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn-ko.json",
+   "idioma": "ko",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까? 갱신 가격은 각각 얼마일까?",
+    "proposto": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까?",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-ko",
+   "arquivo": "content/reviews/proton-vpn-refund-ko.json",
+   "idioma": "ko",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN 구독 해지 방법과 30일 이내 환불 신청하는 법",
+    "proposto": "Proton VPN 구독 해지와 환불 신청하는 법"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 해지 방법과 30일 이내 환불 신청",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-worth-it-ko",
+   "arquivo": "content/reviews/proton-vpn-worth-it-ko.json",
+   "idioma": "ko",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Proton VPN, 유료로 쓸 만할까요? 무료로 충분한 경우와 Plus가 필요한 경우",
+    "proposto": "Proton VPN, 유료로 쓸 만할까요? Plus를 결제할 때"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 쓸 만할까? 무료와 Plus, 가격, 갱신",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews-ko",
+   "arquivo": "content/reviews/shein-trustpilot-reviews-ko.json",
+   "idioma": "ko",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN(쉬인) Trustpilot 평점과 가장 많은 불만, 칭찬",
+    "proposto": "SHEIN(쉬인) Trustpilot 평점, 믿어도 될까요?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN Trustpilot 리뷰: 평점과 불만",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide-ko",
+   "arquivo": "content/reviews/shein-size-guide-ko.json",
+   "idioma": "ko",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "SHEIN 사이즈는 어떻게 고를까? 글자 대신 상품 치수(cm)로",
+    "proposto": "SHEIN 사이즈: 어떤 사이즈로 주문할까?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN(쉬인) 사이즈표 (XS~XXL·cm): 상품별로 보는 법",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trust-guide-ko",
+   "arquivo": "content/reviews/shein-trust-guide-ko.json",
+   "idioma": "ko",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN(쉬인)은 믿을 만하고 안전한가요? 운영 회사, 어느 나라 회사인지, 반품 기한",
+    "proposto": "SHEIN(쉬인)은 믿을 만하고 안전한가요?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN(쉬인) 믿을 만한가요? 운영 회사, 국가, 반품",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-worth-it-ko",
+   "arquivo": "content/reviews/shein-worth-it-ko.json",
+   "idioma": "ko",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEIN은 살 만할까요? 언제 사면 좋고 언제 건너뛰어야 할지",
+    "proposto": "SHEIN은 살 만할까요?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 살 만한가요? 배송, 반품, 사이즈",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide-ko",
+   "arquivo": "content/reviews/shein-party-dress-guide-ko.json",
+   "idioma": "ko",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "SHEIN 파티 드레스: 행사, 소재, 배송 기간으로 고르는 법",
+    "proposto": "SHEIN 파티 드레스는 어떻게 고를까? 행사 날짜부터"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 파티 드레스: 연말 모임, 졸업식에 고르는 법",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-cancel-ko",
+   "arquivo": "content/reviews/starlink-cancel-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "스타링크 약정이 있나요? 한국은 키트 구매 방식, 약정 표시는 없고 30일 반납과 해지 방법",
+    "proposto": "스타링크 약정이 있나요? 해지하는 방법"
+   },
+   "seoTitle": {
+    "atual": "스타링크 약정과 해지, 키트 구매와 30일 반납",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-ko",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "집에서 스타링크 Mini X와 미니 라우터 직접 써 본 후기: 개봉기, 베란다 설치와 첫인상",
+    "proposto": "집에서 스타링크 Mini X를 써 봤어요: 20분도 안 돼 설치 완료"
+   },
+   "seoTitle": {
+    "atual": "스타링크 Mini X 실사용 첫인상: 200 Mbps 속도·미니 라우터",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-buy-official-or-retail-ko",
+   "arquivo": "content/reviews/starlink-buy-official-or-retail-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "스타링크는 공식 사이트와 이마트·쿠팡·네이버 중 어디서 사야 할까?",
+    "proposto": "스타링크는 공식 사이트와 이마트·오픈마켓 중 어디서 사야 할까?"
+   },
+   "seoTitle": {
+    "atual": "스타링크 어디서 살까? 공식 사이트 vs 이마트·쿠팡·네이버",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-ko",
+   "arquivo": "content/reviews/starlink-trustpilot-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "스타링크 트러스트파일럿 평점: TrustScore 1.6과 가장 많은 불만",
+    "proposto": "스타링크 트러스트파일럿 평점: 왜 이렇게 낮을까?"
+   },
+   "seoTitle": {
+    "atual": "스타링크 트러스트파일럿 평점과 불만",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-worth-it-ko",
+   "arquivo": "content/reviews/starlink-worth-it-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "스타링크 가입할 만한가요? 12개월 계산과 불안정한 광랜 대안·백업 활용",
+    "proposto": "스타링크 가입할 만한가요? 광랜이 끊길 때를 대비해 계약했습니다"
+   },
+   "seoTitle": {
+    "atual": "스타링크 가입할 만한가요? 비용·불안정 광랜 대안·백업",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-ko",
+   "arquivo": "content/reviews/starlink-roam-plans-ko.json",
+   "idioma": "ko",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "스타링크 로밍(Roam): 100GB vs 무제한, 차량 사용, 일시정지와 추천 크레딧",
+    "proposto": "스타링크 로밍(Roam): 100GB와 무제한 중 무엇을 고를까?"
+   },
+   "seoTitle": {
+    "atual": "스타링크 로밍(Roam) 플랜: 100GB와 무제한, 차량 사용",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-reliable-ko",
+   "arquivo": "content/reviews/stylekorean-reliable-ko.json",
+   "idioma": "ko",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKorean 믿어도 될까? 회사는 실재하고, 불만은 배송·세금·환불에 몰려 있다",
+    "proposto": "StyleKorean 믿어도 될까?"
+   },
+   "seoTitle": {
+    "atual": "StyleKorean 믿어도 될까? 평점, 불만, 확인할 점",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-kbeauty-guide-ko",
+   "arquivo": "content/reviews/yesstyle-kbeauty-guide-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-뷰티가 세계를 사로잡은 이유와 한국 브랜드 구매처 찾기",
+    "proposto": "K-뷰티란? 왜 세계적인 트렌드가 됐을까?"
+   },
+   "seoTitle": {
+    "atual": "K-뷰티 열풍의 비결과 구매 가이드 | YesStyle",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews-ko",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle의 Trustpilot 평점과 가장 많은 불만, 쇼핑몰의 답변",
+    "proposto": "YesStyle의 Trustpilot 평점: 별 1개 리뷰는 무엇을 불평할까?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Trustpilot 평점과 불만 사항",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-korea-ko",
+   "arquivo": "content/reviews/yesstyle-shipping-korea-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+    "proposto": "YesStyle 한국 배송은 며칠 걸릴까?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 한국 배송: 기간, 무료배송 기준, 관세",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trust-guide-ko",
+   "arquivo": "content/reviews/yesstyle-trust-guide-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyle은 믿을 수 있을까? 홍콩 기업, 정품 여부, 반품",
+    "proposto": "YesStyle은 믿을 수 있을까? 상품은 정품일까?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 믿을 수 있을까? 2006년 설립 홍콩 기업, 정품, 반품",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-ko",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle, Stylevana, Olive Young, StyleKorean, Jolse: 반품은 어디서 며칠까지 될까?",
+    "proposto": "YesStyle, Stylevana 등 K-뷰티 쇼핑몰 5곳: 어디서 반품이 될까?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle vs Stylevana: 반품, 무료 배송, 리워드 코드",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young-ko",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle vs Olive Young Global: 사는 나라에는 어디가 배송하고, 어느 쪽이 나을까?",
+    "proposto": "YesStyle vs Olive Young Global: 내 나라에는 어디가 배송할까?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle vs Olive Young: 무료배송, 세금, 반품",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-worth-it-ko",
+   "arquivo": "content/reviews/yesstyle-worth-it-ko.json",
+   "idioma": "ko",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyle 살 만할까? K-뷰티 추천 품목과 직구가 유리한 경우",
+    "proposto": "YesStyle 살 만할까? 직구가 이득인 경우"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 살 만할까? K-뷰티, 배송, 리워드 코드",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-good-zh-hans",
+   "arquivo": "content/reviews/is-hostinger-good-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Hostinger 好用吗？主机、VPS 和邮箱适合谁，什么时候别选",
+    "proposto": "Hostinger 好用吗？这个网站从 2024 年起就放在上面"
+   },
+   "seoTitle": {
+    "atual": "Hostinger 好用吗？每个方案适合谁",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps-zh-hans",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "Hostinger 上的 n8n：托管还是 VPS，该选哪个，各要多少钱？",
+    "proposto": "Hostinger 上的 n8n：托管还是 VPS？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger n8n：托管还是 VPS？价格与选择",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw-zh-hans",
+   "arquivo": "content/reviews/best-vps-for-openclaw-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "OpenClaw 最适合的 VPS：要求与该选哪个 KVM 套餐",
+    "proposto": "OpenClaw 用哪个 KVM 套餐的 VPS 才够？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 最佳 VPS：该选哪个 Hostinger KVM 套餐",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent-zh-hans",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw 还是 Hermes Agent？怎么选，以及在 Hostinger 上各自怎么跑",
+    "proposto": "OpenClaw 还是 Hermes Agent：该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 还是 Hermes Agent：该选哪个？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "choose-web-host-hostinger-zh-hans",
+   "arquivo": "content/reviews/choose-web-host-hostinger-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "怎么选主机？Hostinger 哪个套餐更适合你的网站",
+    "proposto": "Hostinger 的主机套餐怎么选：Premium 还是 Unlimited？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger 套餐怎么选？价格与续费",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-zh-hans",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI 是什么：是否可靠，以及如何在 Hostinger 上托管",
+    "proposto": "Paperclip AI 是什么？怎么放在 Hostinger 上跑？"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI 靠谱吗？Hostinger 托管还是 VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews-zh-hans",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger 在 Trustpilot 的评分如何？投诉集中在账单与续费",
+    "proposto": "Hostinger 在 Trustpilot：为什么常有人抱怨账单？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Trustpilot 评价：评分与投诉",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trust-guide-zh-hans",
+   "arquivo": "content/reviews/hostinger-trust-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Hostinger 靠谱吗？公司背景、30 天内申请退款和自动续费",
+    "proposto": "Hostinger 靠谱吗？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger 靠谱吗？退款与续费",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "vps-or-shared-hosting-zh-hans",
+   "arquivo": "content/reviews/vps-or-shared-hosting-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-vps-ou-compartilhada",
+   "title": {
+    "atual": "VPS 还是共享主机？在 Hostinger 上哪种更适合你的网站",
+    "proposto": "VPS 还是共享主机：Hostinger 上该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "VPS 还是共享主机：该选哪一种？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-hostinger-zh-hans",
+   "arquivo": "content/reviews/wordpress-hostinger-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "Hostinger WordPress：该选哪个套餐？怎么开始",
+    "proposto": "Hostinger 上的 WordPress：该选哪个套餐？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger WordPress：选哪个套餐与如何开始",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-worth-it-zh-hans",
+   "arquivo": "content/reviews/proton-mail-worth-it-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mail 值得用吗？免费套餐何时够用，何时该升级 Mail Plus",
+    "proposto": "Proton Mail 值得用吗？免费套餐用了将近十年"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail 值得用吗？免费、Mail Plus 与 Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-trust-zh-hans",
+   "arquivo": "content/reviews/proton-vpn-trust-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPN 安全吗？背后是谁、哪些经过审计，以及免费套餐能做什么",
+    "proposto": "Proton VPN 安全吗？免费套餐也一样吗？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 安全吗？公司背景、审计与免费套餐",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad-zh-hans",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN 还是 Mullvad：该选哪个？固定月费还是长期折扣",
+    "proposto": "Proton VPN 还是 Mullvad：该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 还是 Mullvad：该选哪个 VPN？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn-zh-hans",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN 还是 NordVPN：该选哪个，续订各要多少钱？",
+    "proposto": "Proton VPN 还是 NordVPN：该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 还是 NordVPN：该选哪个 VPN？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-zh-hans",
+   "arquivo": "content/reviews/proton-vpn-refund-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN：如何取消订阅，并在 30 天内申请退款",
+    "proposto": "Proton VPN 怎么取消订阅并申请退款？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN：如何取消订阅并在 30 天内申请退款",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews-zh-hans",
+   "arquivo": "content/reviews/shein-trustpilot-reviews-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN 在 Trustpilot 的评分如何？投诉集中在哪里",
+    "proposto": "SHEIN 在 Trustpilot 的评分可信吗？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN Trustpilot 评价：评分与投诉",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide-zh-hans",
+   "arquivo": "content/reviews/shein-size-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "SHEIN 尺码怎么选：如何看每件商品的尺码表",
+    "proposto": "SHEIN 该下单哪个尺码？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 尺码对照表（XS 至 XXL 厘米）：每件商品怎么看",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trust-guide-zh-hans",
+   "arquivo": "content/reviews/shein-trust-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN 可靠吗？谁在运营、是哪国公司，退货与进口税怎么算",
+    "proposto": "SHEIN 可靠吗？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 可靠吗？运营公司、来历与退货规则",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-worth-it-zh-hans",
+   "arquivo": "content/reviews/shein-worth-it-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEIN 值得买吗？什么时候买划算，什么时候别买",
+    "proposto": "SHEIN 值得买吗？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 值得买吗？配送、退货与尺码",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide-zh-hans",
+   "arquivo": "content/reviews/shein-party-dress-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "SHEIN 派对礼服：按场合、面料和到货时间怎么选",
+    "proposto": "SHEIN 派对礼服怎么选？先看聚会的日期"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 派对礼服：圣诞、跨年和毕业典礼怎么选",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-vs-aliexpress-zh-hans",
+   "arquivo": "content/reviews/shein-vs-aliexpress-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-vs-aliexpress",
+   "title": {
+    "atual": "SHEIN 还是 AliExpress？新加坡和马来西亚怎么选：运费、退货与税费",
+    "proposto": "SHEIN 还是 AliExpress：在新加坡和马来西亚该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 还是 AliExpress？新马运费、退货与税费",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-vs-temu-zh-hans",
+   "arquivo": "content/reviews/shein-vs-temu-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "shein-vs-shopee-temu",
+   "title": {
+    "atual": "SHEIN 还是 Temu？新加坡和马来西亚怎么选：运费、时效与退货",
+    "proposto": "SHEIN 还是 Temu：在新加坡和马来西亚该选哪个？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 还是 Temu？新马运费、时效与退货",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-cancel-zh-hans",
+   "arquivo": "content/reviews/starlink-cancel-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Starlink 有合约吗？购买、租用还是 12 个月合约，怎么取消",
+    "proposto": "Starlink 有合约吗？怎么取消"
+   },
+   "seoTitle": {
+    "atual": "Starlink 有合约吗？三种设备模式与取消退款",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-zh-hans",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "我在家实测 Starlink Mini X 搭配 Mini 路由器：开箱、阳台暂放与初体验",
+    "proposto": "我在家实测 Starlink Mini X：不到 20 分钟就装好了"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X 居家实测：阳台初测与 Mini 路由器",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-buy-official-or-retail-zh-hans",
+   "arquivo": "content/reviews/starlink-buy-official-or-retail-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Starlink 在哪买：官网还是马来西亚授权经销商、虾皮和 Lazada？",
+    "proposto": "Starlink 该在官网买，还是找经销商买？"
+   },
+   "seoTitle": {
+    "atual": "Starlink 在哪买：官网还是授权经销商、虾皮、Lazada？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-zh-hans",
+   "arquivo": "content/reviews/starlink-trustpilot-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink 在 Trustpilot 上的评分：1.6 分，差评集中在哪里",
+    "proposto": "Starlink 在 Trustpilot 上为什么评分这么低？"
+   },
+   "seoTitle": {
+    "atual": "Starlink 的 Trustpilot 评分与差评",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trust-zh-hans",
+   "arquivo": "content/reviews/starlink-trust-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Starlink 靠谱吗？怎么认出官网，怎么确认卖家",
+    "proposto": "Starlink 靠谱吗？怎么认出官网"
+   },
+   "seoTitle": {
+    "atual": "Starlink 靠谱吗？官网与防骗",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-worth-it-zh-hans",
+   "arquivo": "content/reviews/starlink-worth-it-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Starlink 值得买吗？光纤不稳或想要备用网络，一年要花多少",
+    "proposto": "Starlink 值得买吗？我们买它是为了光纤掉线时备用"
+   },
+   "seoTitle": {
+    "atual": "Starlink 值得买吗？成本、光纤不稳与备用",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-zh-hans",
+   "arquivo": "content/reviews/starlink-roam-plans-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？车上使用、暂停与推荐抵扣",
+    "proposto": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？"
+   },
+   "seoTitle": {
+    "atual": "Starlink Roam 漫游方案：车上使用、暂停与推荐",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-reliable-zh-hans",
+   "arquivo": "content/reviews/stylekorean-reliable-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKorean 可靠吗？公司是真实存在的，投诉集中在配送、税费和退款",
+    "proposto": "StyleKorean 可靠吗？"
+   },
+   "seoTitle": {
+    "atual": "StyleKorean 可靠吗？评分、投诉与配送税费",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-kbeauty-guide-zh-hans",
+   "arquivo": "content/reviews/yesstyle-kbeauty-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty 是什么？为什么风靡全球，在哪里买",
+    "proposto": "K-Beauty 是什么？为什么会成为全球潮流？"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty 是什么？韩国护肤品风靡全球的原因与购买渠道",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews-zh-hans",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle 在 Trustpilot 的评分如何？投诉集中在哪里",
+    "proposto": "YesStyle 在 Trustpilot 上的一星评价都在抱怨什么？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Trustpilot 评价：评分与投诉",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-singapore-malaysia-zh-hans",
+   "arquivo": "content/reviews/yesstyle-shipping-singapore-malaysia-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyle 寄往新加坡与马来西亚：运送时间、运费与税费",
+    "proposto": "YesStyle 寄到新加坡和马来西亚要多久？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 新加坡与马来西亚：运送时间、运费与税费",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trust-guide-zh-hans",
+   "arquivo": "content/reviews/yesstyle-trust-guide-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyle 值得信赖吗？公司背景、正品与退货",
+    "proposto": "YesStyle 值得信赖吗？商品是正品吗？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 值得信赖吗？香港上市母公司、正品与退货",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-zh-hans",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle、Stylevana 等五家韩妆店：谁接受退货、期限多久？",
+    "proposto": "YesStyle、Stylevana 等五家韩妆店：哪家接受退货？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 还是 Stylevana？退货、免运费与奖励码",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young-zh-hans",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle 还是 Olive Young？哪家寄到你的国家，该选哪家",
+    "proposto": "YesStyle 还是 Olive Young：哪家能寄到你的国家？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 还是 Olive Young？哪家寄到你的国家",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylekorean-zh-hans",
+   "arquivo": "content/reviews/yesstyle-vs-stylekorean-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-vs-stylekorean",
+   "title": {
+    "atual": "YesStyle 还是 StyleKorean？买韩国护肤品哪家更划算",
+    "proposto": "YesStyle 还是 StyleKorean：买韩国护肤品该选哪家？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 还是 StyleKorean？价格与运费比较",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-worth-it-zh-hans",
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hans.json",
+   "idioma": "zh-hans",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyle 值得买吗？亚洲美妆买什么、什么时候下单划算",
+    "proposto": "YesStyle 值得买吗？什么时候下单才划算"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 值得买吗？韩妆、运送与奖励码指南",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-good-zh-hant",
+   "arquivo": "content/reviews/is-hostinger-good-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "Hostinger 好用嗎？主機、VPS 與郵箱適合誰，什麼時候別選",
+    "proposto": "Hostinger 好用嗎？這個網站從 2024 年起就放在上面"
+   },
+   "seoTitle": {
+    "atual": "Hostinger 好用嗎？每個方案適合誰",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps-zh-hant",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "Hostinger 上的 n8n：託管還是 VPS，該選哪個？各要多少錢？",
+    "proposto": "Hostinger 上的 n8n：託管還是 VPS？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger n8n：託管還是 VPS？價格與選擇",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw-zh-hant",
+   "arquivo": "content/reviews/best-vps-for-openclaw-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "OpenClaw 最適合的 VPS：需求與該選哪個 KVM 方案",
+    "proposto": "OpenClaw 要用哪個 KVM 方案的 VPS 才夠？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 最佳 VPS：該選哪個 Hostinger KVM 方案",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent-zh-hant",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw 還是 Hermes Agent？怎麼選，以及在 Hostinger 上各自怎麼跑",
+    "proposto": "OpenClaw 還是 Hermes Agent：該選哪個？"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw 還是 Hermes Agent：該選哪個？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-zh-hant",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI 是什麼：是否可靠，以及如何在 Hostinger 上託管",
+    "proposto": "Paperclip AI 是什麼？怎麼放在 Hostinger 上跑？"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI 可靠嗎？Hostinger 託管還是 VPS",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-reach-zh-hant",
+   "arquivo": "content/reviews/hostinger-reach-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-reach-ou-mailchimp-brevo",
+   "title": {
+    "atual": "Hostinger Reach、Mailchimp 還是 Brevo：郵件行銷該選哪個",
+    "proposto": "Hostinger Reach、Mailchimp 還是 Brevo：郵件行銷該選哪個？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Reach 值得用嗎？與 Mailchimp、Brevo 比較",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews-zh-hant",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger 在 Trustpilot 的評分與投訴：最常被抱怨什麼？",
+    "proposto": "Hostinger 在 Trustpilot：為什麼常有人抱怨帳單？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Trustpilot 評價：評分與投訴",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trust-guide-zh-hant",
+   "arquivo": "content/reviews/hostinger-trust-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "Hostinger 可靠嗎？公司、30 天內申請退款與自動續訂",
+    "proposto": "Hostinger 可靠嗎？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger 可靠嗎？退款與續訂",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-hostinger-zh-hant",
+   "arquivo": "content/reviews/wordpress-hostinger-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "Hostinger WordPress：該選哪個方案，怎麼開始",
+    "proposto": "Hostinger 上的 WordPress：該選哪個方案？"
+   },
+   "seoTitle": {
+    "atual": "Hostinger WordPress：選哪個方案與如何開始",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-worth-it-zh-hant",
+   "arquivo": "content/reviews/proton-mail-worth-it-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "Proton Mail 值得用嗎？免費方案何時夠用，何時該升級 Mail Plus",
+    "proposto": "Proton Mail 值得用嗎？免費方案用了將近十年"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail 值得用嗎？免費、Mail Plus 與 Gmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-trust-zh-hant",
+   "arquivo": "content/reviews/proton-vpn-trust-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "Proton VPN 安全嗎？背後是誰、哪些經過稽核，以及免費方案能做什麼",
+    "proposto": "Proton VPN 安全嗎？免費方案也一樣嗎？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 安全嗎？公司背景、稽核與免費方案",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad-zh-hant",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN 還是 Mullvad：長期折扣和每月固定 5 歐元，哪個划算？",
+    "proposto": "Proton VPN 還是 Mullvad：該選哪個？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 還是 Mullvad：價格與功能，哪個划算？",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn-zh-hant",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN 還是 NordVPN：該選哪個？續訂各要多少錢？",
+    "proposto": "Proton VPN 還是 NordVPN：該選哪個？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 還是 NordVPN：價格、續訂與差異",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-zh-hant",
+   "arquivo": "content/reviews/proton-vpn-refund-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN：如何取消訂閱，並在 30 天內申請退款",
+    "proposto": "Proton VPN 怎麼取消訂閱並申請退款？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN：如何取消訂閱並在 30 天內申請退款",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-worth-it-zh-hant",
+   "arquivo": "content/reviews/proton-vpn-worth-it-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "Proton VPN 值得買嗎？免費版何時夠用，何時該付費升級 Plus",
+    "proposto": "Proton VPN 值得買嗎？免費版夠用，還是該升級 Plus？"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN 值得買嗎？免費版與 Plus、價格和續訂",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews-zh-hant",
+   "arquivo": "content/reviews/shein-trustpilot-reviews-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN 在 Trustpilot 的評分與投訴：大家抱怨什麼、稱讚什麼？",
+    "proposto": "SHEIN 在 Trustpilot 的評分可信嗎？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN Trustpilot 評價：評分與投訴",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide-zh-hant",
+   "arquivo": "content/reviews/shein-size-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "SHEIN 尺碼怎麼選：如何看每件商品的尺碼表",
+    "proposto": "SHEIN 該下單哪個尺碼？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 尺碼對照表（XS 至 XXL 公分）：每件商品怎麼看",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trust-guide-zh-hant",
+   "arquivo": "content/reviews/shein-trust-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "SHEIN 可靠嗎？誰在營運、是哪個國家的公司，以及台灣站的退貨規則",
+    "proposto": "SHEIN 可靠嗎？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 可靠嗎？營運公司、來自哪裡與退貨規則",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-worth-it-zh-hant",
+   "arquivo": "content/reviews/shein-worth-it-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "SHEIN 值得買嗎？什麼時候買划算，什麼時候別買",
+    "proposto": "SHEIN 值得買嗎？"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 值得買嗎？運送時間、退貨與付款前要看的事",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide-zh-hant",
+   "arquivo": "content/reviews/shein-party-dress-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "SHEIN 派對禮服：依場合、布料與到貨時間怎麼選",
+    "proposto": "SHEIN 派對禮服怎麼選？先看聚會的日期"
+   },
+   "seoTitle": {
+    "atual": "SHEIN 派對禮服：聖誕、跨年與畢業典禮怎麼選",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-cancel-zh-hant",
+   "arquivo": "content/reviews/starlink-cancel-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "Starlink 有合約嗎？購買、租賃與 12 個月合約的差別，以及怎麼取消",
+    "proposto": "Starlink 有合約嗎？怎麼取消"
+   },
+   "seoTitle": {
+    "atual": "Starlink 有合約嗎？三種設備模式與取消退款",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-zh-hant",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "我在家實測 Starlink Mini X 搭配 Mini 路由器：開箱、陽台暫放與初體驗",
+    "proposto": "我在家實測 Starlink Mini X：不到 20 分鐘就裝好了"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini X 居家實測：陽台 200 Mbps 與 Mini 路由器",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-buy-official-or-retail-zh-hant",
+   "arquivo": "content/reviews/starlink-buy-official-or-retail-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "Starlink 該在官網買，還是找經銷商、蝦皮、Lazada 買？",
+    "proposto": "Starlink 該在官網買，還是找經銷商買？"
+   },
+   "seoTitle": {
+    "atual": "Starlink 官網下單 vs 授權經銷商與蝦皮 Lazada 比較",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-zh-hant",
+   "arquivo": "content/reviews/starlink-trustpilot-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink 在 Trustpilot 的評分：1.6 分，以及最常見的抱怨",
+    "proposto": "Starlink 在 Trustpilot 上為什麼評分這麼低？"
+   },
+   "seoTitle": {
+    "atual": "Starlink Trustpilot 評分與抱怨",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trust-zh-hant",
+   "arquivo": "content/reviews/starlink-trust-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "Starlink 可靠嗎？如何找到官方網站，並確認誰在賣",
+    "proposto": "Starlink 可靠嗎？怎麼認出官網"
+   },
+   "seoTitle": {
+    "atual": "Starlink 可靠嗎？官方網站與詐騙",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-worth-it-zh-hant",
+   "arquivo": "content/reviews/starlink-worth-it-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "Starlink 值得買嗎？成本試算、光纖不穩地區與備援網路評估",
+    "proposto": "Starlink 值得買嗎？我們買它是為了光纖斷線時備援"
+   },
+   "seoTitle": {
+    "atual": "Starlink 值得買嗎？成本試算、光纖不穩與備援",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-zh-hant",
+   "arquivo": "content/reviews/starlink-roam-plans-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink Roam 漫遊方案：100 GB 還是 Unlimited？車上能用嗎？",
+    "proposto": "Starlink Roam 漫遊方案：100 GB 還是 Unlimited？"
+   },
+   "seoTitle": {
+    "atual": "Starlink Roam 漫遊方案：車上使用、暫停與推薦",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-reliable-zh-hant",
+   "arquivo": "content/reviews/stylekorean-reliable-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "StyleKorean 可靠嗎？公司真實存在；客訴集中在寄送、稅費與退款",
+    "proposto": "StyleKorean 可靠嗎？"
+   },
+   "seoTitle": {
+    "atual": "StyleKorean 可靠嗎？公司、評分與客訴",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-kbeauty-guide-zh-hant",
+   "arquivo": "content/reviews/yesstyle-kbeauty-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "K-Beauty 韓妝：什麼是韓國美妝、為何流行，以及哪裡買得到",
+    "proposto": "K-Beauty 是什麼？為什麼會成為全球潮流？"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty 韓妝：全球趨勢與 YesStyle 購買指南",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews-zh-hant",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle 在 Trustpilot 的評分與投訴：大家最常抱怨什麼？",
+    "proposto": "YesStyle 在 Trustpilot 上的一星評價都在抱怨什麼？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle Trustpilot 評價：評分與投訴",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-taiwan-hong-kong-zh-hant",
+   "arquivo": "content/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+    "proposto": "YesStyle 寄到台灣、香港與澳門要等多久？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 台灣、香港、澳門運送時間、運費與稅費",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trust-guide-zh-hant",
+   "arquivo": "content/reviews/yesstyle-trust-guide-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "YesStyle 值得信賴嗎？公司背景、商品是否正品與退貨",
+    "proposto": "YesStyle 值得信賴嗎？商品是正品嗎？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 值得信賴嗎？香港上市母公司背景與收貨檢查指南",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-zh-hant",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle、Stylevana 等五家韓妝店：誰接受退貨、期限多久？",
+    "proposto": "YesStyle、Stylevana 等五家韓妝店：哪家接受退貨？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 與 Stylevana 比較：退貨、免運與獎勵碼",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young-zh-hant",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle 還是 Olive Young：哪家寄到你的國家，該選哪個？",
+    "proposto": "YesStyle 還是 Olive Young：哪家能寄到你的國家？"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 與 Olive Young 比較：免運、稅金與退貨",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-worth-it-zh-hant",
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hant.json",
+   "idioma": "zh-hant",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "YesStyle 值得買嗎？哪些亞洲美妝值得買，何時該拆單？",
+    "proposto": "YesStyle 值得買嗎？什麼時候下單才划算"
+   },
+   "seoTitle": {
+    "atual": "YesStyle 值得買嗎？韓妝、運送與獎勵碼指南",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "is-hostinger-good-ar",
+   "arquivo": "content/reviews/is-hostinger-good-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-e-boa",
+   "title": {
+    "atual": "هل Hostinger جيدة؟ لمن تناسب استضافتها وVPS والبريد، ومتى تتجاوزها",
+    "proposto": "هل Hostinger جيدة؟ نستخدمها لتشغيل هذا الموقع منذ 2024"
+   },
+   "seoTitle": {
+    "atual": "هل Hostinger جيدة؟ لمن تناسب كل خطة",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "n8n-hostinger-managed-or-vps-ar",
+   "arquivo": "content/reviews/n8n-hostinger-managed-or-vps-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-n8n-gerenciado-ou-vps",
+   "title": {
+    "atual": "n8n على Hostinger: مُدار أم VPS؟ أيهما تختار وكم يكلّف كل منهما؟",
+    "proposto": "n8n على Hostinger: مُدار أم VPS؟"
+   },
+   "seoTitle": {
+    "atual": "n8n على Hostinger: مُدار أم VPS؟ السعر والاختيار",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-managed-or-vps-ar",
+   "arquivo": "content/reviews/openclaw-hostinger-managed-or-vps-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-openclaw-gerenciado-ou-vps",
+   "title": {
+    "atual": "OpenClaw على Hostinger: مُدار أم VPS؟ أيهما تختار؟",
+    "proposto": "OpenClaw على Hostinger: مُدار أم VPS؟"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw على Hostinger: مُدار أم VPS؟ كيف تختار",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "best-vps-for-openclaw-ar",
+   "arquivo": "content/reviews/best-vps-for-openclaw-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-openclaw-melhor-vps",
+   "title": {
+    "atual": "أفضل VPS لتشغيل OpenClaw: المتطلبات وأي خطة KVM تختار",
+    "proposto": "أفضل VPS لتشغيل OpenClaw: أي خطة KVM تختار؟"
+   },
+   "seoTitle": {
+    "atual": "أفضل VPS لـ OpenClaw: أي خطة KVM من Hostinger تختار",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "openclaw-vs-hermes-agent-ar",
+   "arquivo": "content/reviews/openclaw-vs-hermes-agent-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-openclaw-ou-hermes-agent",
+   "title": {
+    "atual": "OpenClaw أم Hermes Agent: أيهما تختار وأين تشغّل كلًّا منهما على Hostinger؟",
+    "proposto": "OpenClaw أم Hermes Agent: أيهما تختار؟"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw أم Hermes Agent: أيهما تختار؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "choose-web-host-hostinger-ar",
+   "arquivo": "content/reviews/choose-web-host-hostinger-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-ou-hostgator",
+   "title": {
+    "atual": "كيف تختار استضافة ويب وأي خطة من Hostinger تناسبك؟",
+    "proposto": "Premium أم Unlimited من Hostinger: أيهما تختار؟"
+   },
+   "seoTitle": {
+    "atual": "كيف تختار استضافة ويب؟ أي خطة من Hostinger تناسبك؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "paperclip-ai-hostinger-ar",
+   "arquivo": "content/reviews/paperclip-ai-hostinger-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-paperclip-ai",
+   "title": {
+    "atual": "Paperclip AI: ما هو، وهل هو موثوق، وكيف تستضيفه على Hostinger",
+    "proposto": "ما هو Paperclip AI وكيف تستضيفه على Hostinger؟"
+   },
+   "seoTitle": {
+    "atual": "Paperclip AI: هل هو موثوق؟ مُدار أم VPS على Hostinger",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trustpilot-reviews-ar",
+   "arquivo": "content/reviews/hostinger-trustpilot-reviews-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-reputation",
+   "title": {
+    "atual": "Hostinger على Trustpilot: التقييم وأكثر الشكاوى وكيف توقف التجديد التلقائي",
+    "proposto": "Hostinger على Trustpilot: لماذا تتكرر الفوترة في الشكاوى؟"
+   },
+   "seoTitle": {
+    "atual": "مراجعات Hostinger على Trustpilot: التقييم والشكاوى",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-trust-guide-ar",
+   "arquivo": "content/reviews/hostinger-trust-guide-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-trust-guide",
+   "title": {
+    "atual": "هل Hostinger جديرة بالثقة؟ 30 يومًا لطلب الاسترداد وكيف يعمل التجديد التلقائي",
+    "proposto": "هل Hostinger جديرة بالثقة؟"
+   },
+   "seoTitle": {
+    "atual": "هل Hostinger جديرة بالثقة؟ الاسترداد والتجديد التلقائي",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "wordpress-hostinger-ar",
+   "arquivo": "content/reviews/wordpress-hostinger-ar.json",
+   "idioma": "ar",
+   "familia": "hostinger-wordpress",
+   "title": {
+    "atual": "WordPress على Hostinger: أي خطة تختار وكيف تبدأ",
+    "proposto": "WordPress على Hostinger: أي خطة تختار؟"
+   },
+   "seoTitle": {
+    "atual": "WordPress على Hostinger: أي خطة وكيف تبدأ",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-mail-worth-it-ar",
+   "arquivo": "content/reviews/proton-mail-worth-it-ar.json",
+   "idioma": "ar",
+   "familia": "proton-mail-vale-a-pena",
+   "title": {
+    "atual": "هل يستحق Proton Mail؟ متى تكفيك الخطة المجانية ومتى تدفع مقابل Mail Plus",
+    "proposto": "هل يستحق Proton Mail الاستخدام؟ نستخدمه مجانًا منذ نحو عشر سنوات"
+   },
+   "seoTitle": {
+    "atual": "هل يستحق Proton Mail؟ المجاني وMail Plus وGmail",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-trust-ar",
+   "arquivo": "content/reviews/proton-vpn-trust-ar.json",
+   "idioma": "ar",
+   "familia": "proton-vpn-e-confiavel",
+   "title": {
+    "atual": "هل Proton VPN آمنة؟ من يقف خلفها، وما الذي خضع للتدقيق، وماذا تقدّم الخطة المجانية",
+    "proposto": "هل Proton VPN آمنة؟ وماذا عن الخطة المجانية؟"
+   },
+   "seoTitle": {
+    "atual": "هل Proton VPN آمنة؟ الشركة والتدقيق والخطة المجانية",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-or-mullvad-ar",
+   "arquivo": "content/reviews/proton-vpn-or-mullvad-ar.json",
+   "idioma": "ar",
+   "familia": "proton-vpn-ou-mullvad",
+   "title": {
+    "atual": "Proton VPN أم Mullvad: أيهما تختار، سعر ثابت 5 يورو شهريًا أم خصم بحسب المدة؟",
+    "proposto": "Proton VPN أم Mullvad: أيهما تختار؟"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN أم Mullvad: أي VPN تختار؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-vs-nordvpn-ar",
+   "arquivo": "content/reviews/proton-vpn-vs-nordvpn-ar.json",
+   "idioma": "ar",
+   "familia": "proton-vpn-ou-nordvpn",
+   "title": {
+    "atual": "Proton VPN أم NordVPN: أيهما تختار وكم تكلّف كل منهما عند التجديد؟",
+    "proposto": "Proton VPN أم NordVPN: أيهما تختار؟"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN أم NordVPN: أي VPN تختار؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-refund-ar",
+   "arquivo": "content/reviews/proton-vpn-refund-ar.json",
+   "idioma": "ar",
+   "familia": "proton-vpn-reembolso",
+   "title": {
+    "atual": "Proton VPN: كيف تلغي اشتراكك وتطلب استرداد المبلغ خلال 30 يومًا",
+    "proposto": "كيف تلغي Proton VPN وتطلب استرداد المبلغ؟"
+   },
+   "seoTitle": {
+    "atual": "Proton VPN: كيف تلغي اشتراكك وتطلب استرداد المبلغ",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "proton-vpn-worth-it-ar",
+   "arquivo": "content/reviews/proton-vpn-worth-it-ar.json",
+   "idioma": "ar",
+   "familia": "proton-vpn-vale-a-pena",
+   "title": {
+    "atual": "هل Proton VPN تستحق الاشتراك؟ متى تكفيك الخطة المجانية ومتى تدفع مقابل Plus",
+    "proposto": "هل تستحق Proton VPN الاشتراك؟ متى تدفع مقابل Plus"
+   },
+   "seoTitle": {
+    "atual": "هل Proton VPN تستحق الاشتراك؟ المجانية أم Plus",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trustpilot-reviews-ar",
+   "arquivo": "content/reviews/shein-trustpilot-reviews-ar.json",
+   "idioma": "ar",
+   "familia": "shein-reputation",
+   "title": {
+    "atual": "SHEIN على Trustpilot: التقييم والشكاوى وما يمدحه الناس",
+    "proposto": "SHEIN على Trustpilot: هل تثق بالتقييم؟"
+   },
+   "seoTitle": {
+    "atual": "SHEIN على Trustpilot: التقييم والشكاوى",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-size-guide-ar",
+   "arquivo": "content/reviews/shein-size-guide-ar.json",
+   "idioma": "ar",
+   "familia": "shein-tamanho",
+   "title": {
+    "atual": "دليل مقاسات SHEIN: أي مقاس تطلب وكيف تقرأ جدول مقاسات كل قطعة",
+    "proposto": "مقاسات SHEIN: أي مقاس تطلب؟"
+   },
+   "seoTitle": {
+    "atual": "جدول مقاسات SHEIN بالسنتيمتر (XS إلى XXL): أي مقاس تطلب",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-trust-guide-ar",
+   "arquivo": "content/reviews/shein-trust-guide-ar.json",
+   "idioma": "ar",
+   "familia": "shein-trust",
+   "title": {
+    "atual": "هل SHEIN موثوقة وآمنة؟ من يديرها، وما بلد منشئها، وما سياسة الإرجاع",
+    "proposto": "هل SHEIN موثوقة؟ وهل الدفع فيها آمن؟"
+   },
+   "seoTitle": {
+    "atual": "هل SHEIN موثوقة وآمنة؟ الجهة المشغّلة والمنشأ والإرجاع",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-worth-it-ar",
+   "arquivo": "content/reviews/shein-worth-it-ar.json",
+   "idioma": "ar",
+   "familia": "shein-vale-a-pena",
+   "title": {
+    "atual": "هل تستحق SHEIN الشراء؟ متى يجدي الشراء ومتى تتجنبه",
+    "proposto": "هل تستحق SHEIN الشراء؟"
+   },
+   "seoTitle": {
+    "atual": "هل تستحق SHEIN الشراء؟ التسليم والإرجاع والمقاس",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "shein-party-dress-guide-ar",
+   "arquivo": "content/reviews/shein-party-dress-guide-ar.json",
+   "idioma": "ar",
+   "familia": "shein-vestido-festa",
+   "title": {
+    "atual": "فستان سهرة من SHEIN: كيف تختاره بحسب المناسبة والقماش وموعد التسليم",
+    "proposto": "فستان سهرة من SHEIN: ابدأ بموعد الحفلة"
+   },
+   "seoTitle": {
+    "atual": "فستان سهرة من SHEIN: القماش والمقاس وموعد التسليم",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-cancel-ar",
+   "arquivo": "content/reviews/starlink-cancel-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-fidelidade",
+   "title": {
+    "atual": "هل لدى Starlink عقد التزام؟ في عُمان وقطر الجهاز مشترى بلا تعاقد، والاسترداد خلال 30 يومًا",
+    "proposto": "هل لدى Starlink عقد التزام؟ كيف تلغي الاشتراك"
+   },
+   "seoTitle": {
+    "atual": "هل لدى Starlink عقد التزام؟ الإلغاء والاسترداد",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-mini-x-home-test-ar",
+   "arquivo": "content/reviews/starlink-mini-x-home-test-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-mini-x-primeiras-impressoes",
+   "title": {
+    "atual": "تجربتي المنزلية لطقم Starlink Mini X مع راوتر ميني: فتح الصندوق، الوضع المؤقت بالشرفة والانطباعات الأولى",
+    "proposto": "جرّبنا Starlink Mini X في المنزل: ركّبناه في أقل من 20 دقيقة"
+   },
+   "seoTitle": {
+    "atual": "تجربة Starlink Mini X في المنزل: 200 ميجابت وراوتر ميني",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-buy-official-or-retail-ar",
+   "arquivo": "content/reviews/starlink-buy-official-or-retail-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-onde-comprar",
+   "title": {
+    "atual": "شراء Starlink من الموقع الرسمي أم من نون وأمازون والمتاجر في عُمان وقطر والخليج؟",
+    "proposto": "هل تشتري Starlink من الموقع الرسمي أم من متجر؟"
+   },
+   "seoTitle": {
+    "atual": "شراء Starlink: الموقع الرسمي أم نون وأمازون؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-plans-100-200-max-ar",
+   "arquivo": "content/reviews/starlink-plans-100-200-max-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-planos-residenciais",
+   "title": {
+    "atual": "باقات Starlink المنزلية: أيها تختار، باقتا عُمان وقطر أم 100 و200 وMax الدولية؟",
+    "proposto": "باقات Starlink المنزلية: أيها تختار؟"
+   },
+   "seoTitle": {
+    "atual": "باقات Starlink: 100 و200 وMax مقابل عُمان وقطر",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trustpilot-ar",
+   "arquivo": "content/reviews/starlink-trustpilot-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-reputation",
+   "title": {
+    "atual": "Starlink على Trustpilot: تقييم 1.6 من 879 مراجعة وما يشتكي منه الناس",
+    "proposto": "Starlink على Trustpilot: لماذا التقييم منخفض جدًا؟"
+   },
+   "seoTitle": {
+    "atual": "Starlink على Trustpilot: التقييم والشكاوى",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-trust-ar",
+   "arquivo": "content/reviews/starlink-trust-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-trust-guide",
+   "title": {
+    "atual": "هل Starlink موثوقة؟ كيف تجد الموقع الرسمي وتتحقق من البائع",
+    "proposto": "هل Starlink موثوقة؟ كيف تجد الموقع الرسمي"
+   },
+   "seoTitle": {
+    "atual": "هل Starlink موثوقة؟ الموقع الرسمي والاحتيال",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-worth-it-ar",
+   "arquivo": "content/reviews/starlink-worth-it-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-vale-a-pena",
+   "title": {
+    "atual": "هل تستحق Starlink الاشتراك؟ التكلفة، تقطّع الألياف المحلية والاستخدام كخط احتياطي",
+    "proposto": "هل تستحق Starlink الاشتراك؟ اشتركنا فيها لأيام تنقطع فيها الألياف"
+   },
+   "seoTitle": {
+    "atual": "هل تستحق Starlink الاشتراك؟ السعر والخط الاحتياطي",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "starlink-roam-plans-ar",
+   "arquivo": "content/reviews/starlink-roam-plans-ar.json",
+   "idioma": "ar",
+   "familia": "starlink-viagem-roam",
+   "title": {
+    "atual": "Starlink التجوال (Roam): 100 غيغابايت أم غير محدود؟ الاستخدام في السيارة والإيقاف المؤقت ورصيد الإحالة",
+    "proposto": "Starlink التجوال (Roam): 100 غيغابايت أم غير محدود؟"
+   },
+   "seoTitle": {
+    "atual": "Starlink التجوال (Roam): السيارة والإيقاف والإحالة",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "stylekorean-reliable-ar",
+   "arquivo": "content/reviews/stylekorean-reliable-ar.json",
+   "idioma": "ar",
+   "familia": "stylekorean-trust",
+   "title": {
+    "atual": "هل StyleKorean موثوق؟ الشركة حقيقية، والشكاوى تدور حول التوصيل والرسوم والاسترداد",
+    "proposto": "هل StyleKorean موثوق؟"
+   },
+   "seoTitle": {
+    "atual": "هل StyleKorean موثوق؟ من يديره والتقييم والشكاوى",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-kbeauty-guide-ar",
+   "arquivo": "content/reviews/yesstyle-kbeauty-guide-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-kbeauty",
+   "title": {
+    "atual": "شرح K-Beauty: لماذا أصبحت ظاهرة عالمية وأين تتسوق منتجاتها",
+    "proposto": "ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟"
+   },
+   "seoTitle": {
+    "atual": "K-Beauty: لماذا هي عالمية وأين تشتريها",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trustpilot-reviews-ar",
+   "arquivo": "content/reviews/yesstyle-trustpilot-reviews-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-reputation",
+   "title": {
+    "atual": "YesStyle على Trustpilot: التقييم وأكثر الشكاوى وكيف يرد المتجر",
+    "proposto": "YesStyle على Trustpilot: مم تشكو مراجعات النجمة الواحدة؟"
+   },
+   "seoTitle": {
+    "atual": "مراجعات YesStyle على Trustpilot: التقييم والشكاوى",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-shipping-by-country-ar",
+   "arquivo": "content/reviews/yesstyle-shipping-by-country-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-shipping-by-country",
+   "title": {
+    "atual": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ مدد التوصيل وتكاليف الشحن والجمارك",
+    "proposto": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ كم يستغرق التوصيل"
+   },
+   "seoTitle": {
+    "atual": "شحن YesStyle إلى أمريكا وبريطانيا وكندا وأستراليا",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-trust-guide-ar",
+   "arquivo": "content/reviews/yesstyle-trust-guide-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-trust",
+   "title": {
+    "atual": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+    "proposto": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟"
+   },
+   "seoTitle": {
+    "atual": "هل YesStyle موثوق؟ نعم: متجر من هونغ كونغ منذ 2006",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-stylevana-ar",
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-vs-alternatives",
+   "title": {
+    "atual": "YesStyle أم Stylevana أم Olive Young أم StyleKorean أم Jolse: أيها يقبل الإرجاع وبأي مهلة؟",
+    "proposto": "YesStyle وStylevana و3 متاجر K-beauty أخرى: أيها يقبل الإرجاع؟"
+   },
+   "seoTitle": {
+    "atual": "YesStyle مقابل Stylevana: الإرجاع والشحن المجاني",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-vs-olive-young-ar",
+   "arquivo": "content/reviews/yesstyle-vs-olive-young-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-vs-olive-young",
+   "title": {
+    "atual": "YesStyle أم Olive Young Global: أيهما يشحن إلى بلدك وأيهما تختار؟",
+    "proposto": "YesStyle أم Olive Young: أيهما يشحن إلى بلدك؟"
+   },
+   "seoTitle": {
+    "atual": "YesStyle أم Olive Young: أيهما يشحن إلى بلدك؟",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "yesstyle-worth-it-ar",
+   "arquivo": "content/reviews/yesstyle-worth-it-ar.json",
+   "idioma": "ar",
+   "familia": "yesstyle-worth-it",
+   "title": {
+    "atual": "هل متجر YesStyle يستحق الشراء؟ ماذا تشتري من الجمال الآسيوي ومتى يناسبك الطلب",
+    "proposto": "هل YesStyle يستحق الشراء؟ متى يجدي الطلب"
+   },
+   "seoTitle": {
+    "atual": "هل YesStyle يستحق الشراء؟ الجمال الكوري والشحن والتوفير",
+    "proposto": null
+   }
+  },
+  {
+   "slug": "hostinger-referral-code-ja",
+   "arquivo": "content/reviews/hostinger-referral-code-ja.json",
+   "idioma": "ja",
+   "familia": "hostinger-cupom-como-funciona",
+   "title": {
+    "atual": "Hostingerクーポン SONAR20：20%割引、入力する場所と対象範囲",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Hostinger クーポン・紹介コード SONAR20 の使い方（20%オフ）",
+    "proposto": "Hostinger クーポン SONAR20 の使い方（20%オフ）"
+   }
+  },
+  {
+   "slug": "hostinger-referral-code-ko",
+   "arquivo": "content/reviews/hostinger-referral-code-ko.json",
+   "idioma": "ko",
+   "familia": "hostinger-cupom-como-funciona",
+   "title": {
+    "atual": "Hostinger 쿠폰 SONAR20: 20% 할인, 코드를 넣을 곳과 적용 범위",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Hostinger 쿠폰·추천 코드 SONAR20 사용법 (첫 기간 20% 할인)",
+    "proposto": "Hostinger 쿠폰 SONAR20 사용법 (첫 기간 20% 할인)"
+   }
+  },
+  {
+   "slug": "yesstyle-valid-coupon-guide-ja",
+   "arquivo": "content/reviews/yesstyle-valid-coupon-guide-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-coupon-guide",
+   "title": {
+    "atual": "YesStyleクーポンの見つけ方とCECILIA010の併用方法",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "YesStyleクーポンの探し方とCECILIA010併用ガイド（最大5%）",
+    "proposto": "YesStyleクーポンの探し方とCECILIA010併用（最大5%）"
+   }
+  },
+  {
+   "slug": "yesstyle-reward-code-cecilia010-ja",
+   "arquivo": "content/reviews/yesstyle-reward-code-cecilia010-ja.json",
+   "idioma": "ja",
+   "familia": "yesstyle-reward-code",
+   "title": {
+    "atual": "YesStyle リワードコード CECILIA010：最大5%オフ（初回購入 5% / リピーター 2%）",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "YesStyle リワードコード CECILIA010の使い方：最大5%追加オフ",
+    "proposto": "YesStyle リワードコード CECILIA010の使い方（最大5%）"
+   }
+  }
+ ],
+ "rotulos": [
+  {
+   "arquivo": "content/reviews/shein-vs-temu-which-to-choose.json",
+   "slug": "is-shein-legit-and-safe",
+   "url": "/en/reviews/is-shein-legit-and-safe",
+   "de": "Is SHEIN legit and safe? Who runs it, where it's from and its return policy",
+   "para": "Is SHEIN legit? Is it safe to pay there?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-reward-code-coupon-cecilia010.json",
+   "slug": "k-beauty-trend-explained-where-to-buy",
+   "url": "/en/reviews/k-beauty-trend-explained-where-to-buy",
+   "de": "K-Beauty Explained: Why It Became a Global Trend and Where to Shop",
+   "para": "What is K-beauty, and why did it become a trend?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-reward-code-coupon-cecilia010.json",
+   "slug": "yesstyle-shipping-us-uk-canada-australia",
+   "url": "/en/reviews/yesstyle-shipping-us-uk-canada-australia",
+   "de": "Does YesStyle ship to the US, UK, Canada and Australia? Delivery times, shipping costs and customs",
+   "para": "Does YesStyle ship to the US, UK, Canada and Australia? How long shipping takes",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-reward-code-coupon-cecilia010.json",
+   "slug": "is-yesstyle-legit-and-safe-review",
+   "url": "/en/reviews/is-yesstyle-legit-and-safe-review",
+   "de": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+   "para": "Is YesStyle legit? Are the products authentic?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-us-uk-canada-australia.json",
+   "slug": "is-yesstyle-legit-and-safe-review",
+   "url": "/en/reviews/is-yesstyle-legit-and-safe-review",
+   "de": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+   "para": "Is YesStyle legit? Are the products authentic?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/wordpress-en-hostinger.json",
+   "slug": "creador-ia-hostinger-vale-la-pena",
+   "url": "/es/reviews/creador-ia-hostinger-vale-la-pena",
+   "de": "Hostinger AI Builder (el creador con IA, antes Horizons): ¿vale la pena o WordPress?",
+   "para": "Hostinger AI Builder (antes Horizons): ¿vale la pena o es mejor WordPress?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/como-elegir-hosting-hostinger.json",
+   "slug": "vps-o-hosting-compartido-cual-elegir",
+   "url": "/es/reviews/vps-o-hosting-compartido-cual-elegir",
+   "de": "VPS o hosting compartido: cuál conviene para tu sitio en Hostinger",
+   "para": "VPS o hosting compartido: ¿cuál conviene para tu sitio en Hostinger?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-o-temu-cual-elegir.json",
+   "slug": "shein-es-confiable-y-seguro",
+   "url": "/es/reviews/shein-es-confiable-y-seguro",
+   "de": "¿SHEIN es confiable y segura? Quién la opera, de dónde es, devoluciones y aduana",
+   "para": "¿SHEIN es confiable? ¿Es seguro pagar ahí?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/codigo-de-recompensa-yesstyle-cupon-cecilia010.json",
+   "slug": "yesstyle-envios-espana-mexico-chile-peru-argentina-colombia",
+   "url": "/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia",
+   "de": "¿YesStyle envía a España, México, Chile, Perú, Argentina y Colombia? Plazos, costo de envío e impuestos",
+   "para": "¿YesStyle envía a España y Latinoamérica? Cuánto tarda en llegar",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/codigo-de-recompensa-yesstyle-cupon-cecilia010.json",
+   "slug": "es-yesstyle-de-fiar-y-seguro",
+   "url": "/es/reviews/es-yesstyle-de-fiar-y-seguro",
+   "de": "¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos",
+   "para": "¿YesStyle es confiable? ¿Los productos son originales?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia.json",
+   "slug": "es-yesstyle-de-fiar-y-seguro",
+   "url": "/es/reviews/es-yesstyle-de-fiar-y-seguro",
+   "de": "¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos",
+   "para": "¿YesStyle es confiable? ¿Los productos son originales?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/wordpress-chez-hostinger.json",
+   "slug": "createur-ia-hostinger-avis",
+   "url": "/fr/reviews/createur-ia-hostinger-avis",
+   "de": "Hostinger AI Builder (le créateur IA, ex-Horizons) : vaut-il le coup, ou WordPress ?",
+   "para": "Hostinger AI Builder (ex-Horizons) : vaut-il le coup, ou WordPress est-il préférable ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/black-friday-hostinger-offres.json",
+   "slug": "hostinger-avis-trustpilot",
+   "url": "/fr/reviews/hostinger-avis-trustpilot",
+   "de": "Hostinger sur Trustpilot : la note, les plaintes les plus citées et comment couper le renouvellement automatique",
+   "para": "Hostinger sur Trustpilot : pourquoi la facturation revient-elle si souvent dans les avis ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/black-friday-hostinger-offres.json",
+   "slug": "wordpress-chez-hostinger",
+   "url": "/fr/reviews/wordpress-chez-hostinger",
+   "de": "WordPress chez Hostinger : quel forfait choisir et comment commencer",
+   "para": "WordPress chez Hostinger : quel forfait choisir ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-ou-temu-comment-choisir.json",
+   "slug": "shein-est-il-fiable-et-sur",
+   "url": "/fr/reviews/shein-est-il-fiable-et-sur",
+   "de": "SHEIN est-il fiable et sûr ? Qui l'exploite, d'où il vient, les retours et la douane",
+   "para": "SHEIN est-il fiable ? Peut-on y payer sans risque ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/code-recompense-yesstyle-cecilia010.json",
+   "slug": "yesstyle-livraison-france-belgique-canada",
+   "url": "/fr/reviews/yesstyle-livraison-france-belgique-canada",
+   "de": "YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes",
+   "para": "YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-premiere-commande-code-cecilia010.json",
+   "slug": "yesstyle-livraison-france-belgique-canada",
+   "url": "/fr/reviews/yesstyle-livraison-france-belgique-canada",
+   "de": "YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes",
+   "para": "YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/code-recompense-yesstyle-cecilia010.json",
+   "slug": "yesstyle-est-il-fiable-et-sur",
+   "url": "/fr/reviews/yesstyle-est-il-fiable-et-sur",
+   "de": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+   "para": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-livraison-france-belgique-canada.json",
+   "slug": "yesstyle-est-il-fiable-et-sur",
+   "url": "/fr/reviews/yesstyle-est-il-fiable-et-sur",
+   "de": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+   "para": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-oder-temu-was-waehlen.json",
+   "slug": "ist-shein-serioes-und-sicher",
+   "url": "/de/reviews/ist-shein-serioes-und-sicher",
+   "de": "Ist SHEIN seriös und sicher? Betreiber, Herkunft, Rückgabe und Zoll",
+   "para": "Ist SHEIN seriös? Und ist Bezahlen dort sicher?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-versand-deutschland-oesterreich-schweiz.json",
+   "slug": "ist-yesstyle-serioes-und-sicher",
+   "url": "/de/reviews/ist-yesstyle-serioes-und-sicher",
+   "de": "Ist YesStyle seriös und sicher? Wer dahintersteckt und ob die Produkte original sind",
+   "para": "Ist YesStyle seriös? Und sind die Produkte original?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-o-temu-come-scegliere.json",
+   "slug": "shein-e-affidabile-e-sicuro",
+   "url": "/it/reviews/shein-e-affidabile-e-sicuro",
+   "de": "SHEIN è affidabile e sicuro? Chi lo gestisce, da dove viene, resi e dogana",
+   "para": "SHEIN è affidabile?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/stylekorean-e-affidabile.json",
+   "slug": "yesstyle-recensioni-trustpilot",
+   "url": "/it/reviews/yesstyle-recensioni-trustpilot",
+   "de": "YesStyle su Trustpilot: punteggio, reclami e come risponde il negozio",
+   "para": "YesStyle su Trustpilot: di cosa si lamentano le recensioni a una stella?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-spedizione-italia-tempi-costi-dogana.json",
+   "slug": "yesstyle-e-affidabile-e-sicuro",
+   "url": "/it/reviews/yesstyle-e-affidabile-e-sicuro",
+   "de": "YesStyle è affidabile e sicuro? Azienda, prodotti originali e resi",
+   "para": "YesStyle è affidabile?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-vs-temu-ja.json",
+   "slug": "shein-trust-guide-ja",
+   "url": "/ja/reviews/shein-trust-guide-ja",
+   "de": "SHEIN は安全？信頼できる？運営会社、どこの国の会社か、返品期限と関税",
+   "para": "SHEINは信頼できる？安全に支払える？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-ja.json",
+   "slug": "yesstyle-shipping-japan-ja",
+   "url": "/ja/reviews/yesstyle-shipping-japan-ja",
+   "de": "YesStyleの日本への配送：日数・送料・関税",
+   "para": "YesStyleは日本に届く？何日かかる？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-japan-ja.json",
+   "slug": "yesstyle-trust-guide-ja",
+   "url": "/ja/reviews/yesstyle-trust-guide-ja",
+   "de": "YesStyleは安全？どこの会社で、商品は本物か、返品はどうなるか",
+   "para": "YesStyleは信頼できる？商品は本物？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-ja.json",
+   "slug": "yesstyle-vs-stylevana-ja",
+   "url": "/ja/reviews/yesstyle-vs-stylevana-ja",
+   "de": "YesStyleとStylevana、返品しやすいのはどっち？5店の返品条件の違い",
+   "para": "YesStyleやStylevanaなど韓国コスメ5店：返品できるのはどこ？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-vs-temu-vs-ali-ko.json",
+   "slug": "shein-trust-guide-ko",
+   "url": "/ko/reviews/shein-trust-guide-ko",
+   "de": "SHEIN(쉬인)은 믿을 만하고 안전한가요? 운영 회사, 어느 나라 회사인지, 반품 기한",
+   "para": "SHEIN(쉬인)은 믿을 만하고 안전한가요?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-ko.json",
+   "slug": "yesstyle-shipping-korea-ko",
+   "url": "/ko/reviews/yesstyle-shipping-korea-ko",
+   "de": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+   "para": "YesStyle 한국 배송은 며칠 걸릴까?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-korea-ko.json",
+   "slug": "yesstyle-trust-guide-ko",
+   "url": "/ko/reviews/yesstyle-trust-guide-ko",
+   "de": "YesStyle은 믿을 수 있을까? 홍콩 기업, 정품 여부, 반품",
+   "para": "YesStyle은 믿을 수 있을까? 상품은 정품일까?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-ko.json",
+   "slug": "yesstyle-vs-stylevana-ko",
+   "url": "/ko/reviews/yesstyle-vs-stylevana-ko",
+   "de": "YesStyle, Stylevana, Olive Young, StyleKorean, Jolse: 반품은 어디서 며칠까지 될까?",
+   "para": "YesStyle, Stylevana 등 K-뷰티 쇼핑몰 5곳: 어디서 반품이 될까?",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-vs-temu-zh-hans.json",
+   "slug": "shein-trust-guide-zh-hans",
+   "url": "/zh-hans/reviews/shein-trust-guide-zh-hans",
+   "de": "SHEIN 可靠吗？谁在运营、是哪国公司，退货与进口税怎么算",
+   "para": "SHEIN 可靠吗？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hans.json",
+   "slug": "yesstyle-shipping-singapore-malaysia-zh-hans",
+   "url": "/zh-hans/reviews/yesstyle-shipping-singapore-malaysia-zh-hans",
+   "de": "YesStyle 寄往新加坡与马来西亚：运送时间、运费与税费",
+   "para": "YesStyle 寄到新加坡和马来西亚要多久？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-singapore-malaysia-zh-hans.json",
+   "slug": "yesstyle-trust-guide-zh-hans",
+   "url": "/zh-hans/reviews/yesstyle-trust-guide-zh-hans",
+   "de": "YesStyle 值得信赖吗？公司背景、正品与退货",
+   "para": "YesStyle 值得信赖吗？商品是正品吗？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hans.json",
+   "slug": "yesstyle-vs-stylevana-zh-hans",
+   "url": "/zh-hans/reviews/yesstyle-vs-stylevana-zh-hans",
+   "de": "YesStyle、Stylevana 等五家韩妆店：谁接受退货、期限多久？",
+   "para": "YesStyle、Stylevana 等五家韩妆店：哪家接受退货？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hans.json",
+   "slug": "yesstyle-vs-olive-young-zh-hans",
+   "url": "/zh-hans/reviews/yesstyle-vs-olive-young-zh-hans",
+   "de": "YesStyle 还是 Olive Young？哪家寄到你的国家，该选哪家",
+   "para": "YesStyle 还是 Olive Young：哪家能寄到你的国家？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-vs-stylevana-zh-hans.json",
+   "slug": "yesstyle-vs-stylekorean-zh-hans",
+   "url": "/zh-hans/reviews/yesstyle-vs-stylekorean-zh-hans",
+   "de": "YesStyle 还是 StyleKorean？买韩国护肤品哪家更划算",
+   "para": "YesStyle 还是 StyleKorean：买韩国护肤品该选哪家？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hant.json",
+   "slug": "yesstyle-shipping-taiwan-hong-kong-zh-hant",
+   "url": "/zh-hant/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant",
+   "de": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+   "para": "YesStyle 寄到台灣、香港與澳門要等多久？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant.json",
+   "slug": "yesstyle-trust-guide-zh-hant",
+   "url": "/zh-hant/reviews/yesstyle-trust-guide-zh-hant",
+   "de": "YesStyle 值得信賴嗎？公司背景、商品是否正品與退貨",
+   "para": "YesStyle 值得信賴嗎？商品是正品嗎？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hant.json",
+   "slug": "yesstyle-vs-stylevana-zh-hant",
+   "url": "/zh-hant/reviews/yesstyle-vs-stylevana-zh-hant",
+   "de": "YesStyle、Stylevana 等五家韓妝店：誰接受退貨、期限多久？",
+   "para": "YesStyle、Stylevana 等五家韓妝店：哪家接受退貨？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-zh-hant.json",
+   "slug": "yesstyle-vs-olive-young-zh-hant",
+   "url": "/zh-hant/reviews/yesstyle-vs-olive-young-zh-hant",
+   "de": "YesStyle 還是 Olive Young：哪家寄到你的國家，該選哪個？",
+   "para": "YesStyle 還是 Olive Young：哪家能寄到你的國家？",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/shein-vs-temu-ar.json",
+   "slug": "shein-trust-guide-ar",
+   "url": "/ar/reviews/shein-trust-guide-ar",
+   "de": "هل SHEIN موثوقة وآمنة؟ من يديرها، وما بلد منشئها، وما سياسة الإرجاع",
+   "para": "هل SHEIN موثوقة؟ وهل الدفع فيها آمن؟",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-worth-it-ar.json",
+   "slug": "yesstyle-kbeauty-guide-ar",
+   "url": "/ar/reviews/yesstyle-kbeauty-guide-ar",
+   "de": "شرح K-Beauty: لماذا أصبحت ظاهرة عالمية وأين تتسوق منتجاتها",
+   "para": "ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-reward-code-cecilia010-ar.json",
+   "slug": "yesstyle-shipping-by-country-ar",
+   "url": "/ar/reviews/yesstyle-shipping-by-country-ar",
+   "de": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ مدد التوصيل وتكاليف الشحن والجمارك",
+   "para": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ كم يستغرق التوصيل",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-reward-code-cecilia010-ar.json",
+   "slug": "yesstyle-trust-guide-ar",
+   "url": "/ar/reviews/yesstyle-trust-guide-ar",
+   "de": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+   "para": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟",
+   "vezes": 1
+  },
+  {
+   "arquivo": "content/reviews/yesstyle-shipping-by-country-ar.json",
+   "slug": "yesstyle-trust-guide-ar",
+   "url": "/ar/reviews/yesstyle-trust-guide-ar",
+   "de": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+   "para": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟",
+   "vezes": 1
+  }
+ ]
+}

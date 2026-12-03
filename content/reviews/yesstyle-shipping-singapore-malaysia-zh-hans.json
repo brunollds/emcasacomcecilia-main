@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-singapore-malaysia-zh-hans",
   "locale": "zh-hans",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyle 寄往新加坡与马来西亚：运送时间、运费与税费",
+  "title": "YesStyle 寄到新加坡和马来西亚要多久？",
   "seoTitle": "YesStyle 新加坡与马来西亚：运送时间、运费与税费",
   "type": "运送指南",
   "category": "guias-praticos-utilidade",
@@ -175,7 +175,7 @@
       ],
       "links": [
         {
-          "label": "YesStyle 值得信赖吗？公司背景、正品与退货",
+          "label": "YesStyle 值得信赖吗？商品是正品吗？",
           "href": "/zh-hans/reviews/yesstyle-trust-guide-zh-hans"
         }
       ]

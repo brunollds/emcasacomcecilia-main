@@ -3,7 +3,7 @@
   "slug": "yesstyle-livraison-france-belgique-canada",
   "locale": "fr",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes",
+  "title": "YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?",
   "seoTitle": "Livraison YesStyle France, Belgique, Canada : délais, frais",
   "type": "Guide de livraison",
   "category": "guias-praticos-utilidade",
@@ -182,7 +182,7 @@
       ],
       "links": [
         {
-          "label": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+          "label": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?",
           "href": "/fr/reviews/yesstyle-est-il-fiable-et-sur"
         }
       ]

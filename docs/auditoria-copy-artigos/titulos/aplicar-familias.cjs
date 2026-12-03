@@ -5,6 +5,7 @@
 //   node docs/auditoria-copy-artigos/titulos/aplicar-familias.cjs --gravar         grava
 //   node docs/auditoria-copy-artigos/titulos/aplicar-familias.cjs --tudo           inclui o título de busca ainda na trava
 //   node docs/auditoria-copy-artigos/titulos/aplicar-familias.cjs --data 2026-12-19   simula outro dia (não grava)
+//   node docs/auditoria-copy-artigos/titulos/aplicar-familias.cjs --tabela h1-idiomas.json   outra tabela no mesmo formato
 //
 // Trava de 30 dias (PROGRAMA.md, seção 2.3, item 4): o título de busca de artigo com menos de 30 dias no ar só é
 // gravado a partir da data "liberaEm" da linha. O H1 e os rótulos de link não têm trava e entram sempre.
@@ -28,7 +29,8 @@ const hoje = iData >= 0 ? args[iData + 1] : new Intl.DateTimeFormat('en-CA', { t
 if (!/^\d{4}-\d{2}-\d{2}$/.test(hoje || '')) { console.log('data inválida: use --data AAAA-MM-DD'); process.exit(1); }
 if (gravar && iData >= 0) { console.log('--data é só para simular: com --gravar vale o dia de hoje'); process.exit(1); }
 
-const { linhas, rotulos } = require('./familias.json');
+const iTabela = args.indexOf('--tabela');
+const { linhas, rotulos } = require(`./${iTabela >= 0 ? args[iTabela + 1] : 'familias.json'}`);
 const BASELINE = path.join('scripts', 'review-title-width-baseline.json');
 
 // A linha de uma chave do primeiro nível do JSON (dois espaços de recuo), com ou sem \r no fim.
