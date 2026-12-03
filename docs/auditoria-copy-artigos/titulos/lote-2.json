@@ -1,0 +1,2479 @@
+{
+ "base": "a0a189658",
+ "data": "2026-12-02",
+ "nota": "Lote 2 da força-tarefa de títulos: só o H1 (title) muda, e só no artigo em português. seoTitle e description ficam. \"seoTitle.atual\" é o campo como está no artigo (null quando o artigo não tem o campo) e serve para o aplicador conferir que ele não mudou.",
+ "linhas": [
+  {
+   "slug": "tasty-iso-adaptogen-vale-a-pena",
+   "grupo": "3.1",
+   "loja": "adaptogen",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Tasty Iso da Adaptogen vale a pena? Rótulo e custo por 100 g de proteína",
+    "proposto": "Tasty Iso da Adaptogen vale a pena? Para quem compensa pagar mais pelo whey isolado"
+   },
+   "seoTitle": {
+    "atual": "Tasty Iso da Adaptogen vale a pena? Rótulo e preço",
+    "proposto": null
+   },
+   "tituloNoResultado": "Tasty Iso da Adaptogen vale a pena? Rótulo e preço",
+   "larguraPx": {
+    "atual": 511
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo e custo por 100 g de proteína\", que é o método. O artigo responde que vale para quem quer isolado e aceita pagar mais por proteína que no Tasty Whey 3W e no Gold Whey."
+  },
+  {
+   "slug": "arm-fitness-e-boa",
+   "grupo": "3.1",
+   "loja": "arm-fitness",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Arm Fitness é boa? Tecidos das fichas, medidas em cm e preços",
+    "proposto": "Arm Fitness é boa? Leggings, tops e conjuntos de treino: para quem vale a pena"
+   },
+   "seoTitle": {
+    "atual": "Arm Fitness é boa? Tecidos, medidas e preços",
+    "proposto": null
+   },
+   "tituloNoResultado": "Arm Fitness é boa? Tecidos, medidas e preços",
+   "larguraPx": {
+    "atual": 459
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Tecidos das fichas, medidas em cm e preços\". Entram os produtos da marca e a pergunta que o quadro de decisão responde."
+  },
+  {
+   "slug": "barbours-e-confiavel",
+   "grupo": "3.2",
+   "loja": "barbours",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução antes de comprar",
+    "proposto": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução"
+   },
+   "seoTitle": {
+    "atual": "Barbour's Beauty é confiável? CNPJ, nota e devolução",
+    "proposto": null
+   },
+   "tituloNoResultado": "Barbour's Beauty é confiável? CNPJ, nota e devolução",
+   "larguraPx": {
+    "atual": 535
+   },
+   "gsc3Meses": null,
+   "nota": "Corte mínimo: sai \"antes de comprar\". A lista de provas é a resposta e fica."
+  },
+  {
+   "slug": "baw-clothing-e-boa",
+   "grupo": "3.1",
+   "loja": "baw",
+   "publicado": "2026-11-16",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "BAW Clothing é boa? Tecidos, medidas e cuidados antes de comprar",
+    "proposto": "BAW Clothing é boa? Camisetas e moletons de streetwear: para quem vale a pena"
+   },
+   "seoTitle": {
+    "atual": "BAW Clothing é boa? Tecidos, tamanhos e troca",
+    "proposto": null
+   },
+   "tituloNoResultado": "BAW Clothing é boa? Tecidos, tamanhos e troca",
+   "larguraPx": {
+    "atual": 477
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Tecidos, medidas e cuidados antes de comprar\" (o artigo nem fala de cuidados). Entram os produtos que ele cobre e a pergunta que o quadro de decisão responde, na forma do guia da Arm Fitness."
+  },
+  {
+   "slug": "baw-clothing-e-confiavel",
+   "grupo": "3.3",
+   "loja": "baw",
+   "publicado": "2026-11-16",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "BAW Clothing é confiável? De quem é a marca, CNPJ, entrega e trocas",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "BAW Clothing é confiável? Dono, CNPJ e trocas",
+    "proposto": null
+   },
+   "tituloNoResultado": "BAW Clothing é confiável? Dono, CNPJ e trocas",
+   "larguraPx": {
+    "atual": 473
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "baw-ou-pace",
+   "grupo": "3.1",
+   "loja": "baw",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "BAW ou Pace? Preço, peças, tênis e para quem é cada marca de streetwear",
+    "proposto": "BAW ou Pace: qual marca de streetwear escolher?"
+   },
+   "seoTitle": {
+    "atual": "BAW ou Pace? Preço, tênis e para quem é cada uma",
+    "proposto": null
+   },
+   "tituloNoResultado": "BAW ou Pace? Preço, tênis e para quem é cada uma",
+   "larguraPx": {
+    "atual": 515
+   },
+   "gsc3Meses": null,
+   "nota": "Sai a lista de critérios. O artigo decide: quem decide pelo preço fica com a BAW."
+  },
+  {
+   "slug": "belive-e-boa",
+   "grupo": "3.3",
+   "loja": "belive",
+   "publicado": "2026-11-03",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Belive é boa? Os doces sem açúcar, os salgadinhos, os pães e o que vale comprar da marca",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Belive é boa? Doces, salgadinhos e pães sem glúten",
+    "proposto": null
+   },
+   "tituloNoResultado": "Belive é boa? Doces, salgadinhos e pães sem glúten",
+   "larguraPx": {
+    "atual": 513
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "belive-e-confiavel",
+   "grupo": "3.3",
+   "loja": "belive",
+   "publicado": "2026-10-16",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Belive é confiável? Quem vende, CNPJ, trocas, frete e onde comprar",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Belive é confiável? CNPJ, trocas e site oficial",
+    "proposto": null
+   },
+   "tituloNoResultado": "Belive é confiável? CNPJ, trocas e site oficial",
+   "larguraPx": {
+    "atual": 440
+   },
+   "gsc3Meses": {
+    "impressoes": 80,
+    "cliques": 0,
+    "posicao": 8.2
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "snack-proteico-ou-snack-de-arroz-belive",
+   "grupo": "3.1",
+   "loja": "belive",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Snack proteico ou snack de arroz da Belive: qual compensa por grama de proteína",
+    "proposto": "Snack proteico ou snack de arroz da Belive: qual compensa?"
+   },
+   "seoTitle": {
+    "atual": "Snack proteico ou de arroz da Belive: qual compensa?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Snack proteico ou de arroz da Belive: qual compensa?",
+   "larguraPx": {
+    "atual": 534
+   },
+   "gsc3Meses": {
+    "impressoes": 8,
+    "cliques": 0,
+    "posicao": 8.25
+   },
+   "nota": "Sai \"por grama de proteína\", final de método, e entra o ponto de interrogação."
+  },
+  {
+   "slug": "biobio-e-boa",
+   "grupo": "3.3",
+   "loja": "biobio",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "BioBio Cosméticos é boa? Bastões, protetor e kits: quando vale a pena comprar",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "BioBio Cosméticos é boa? Protetor, bastões e kits",
+    "proposto": null
+   },
+   "tituloNoResultado": "BioBio Cosméticos é boa? Protetor, bastões e kits",
+   "larguraPx": {
+    "atual": 495
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "biobio-e-confiavel",
+   "grupo": "3.1",
+   "loja": "biobio",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "BioBio é confiável? Quem vende, o que o Reclame Aqui mostra, entrega e trocas",
+    "proposto": "BioBio é confiável? Quem vende, Reclame Aqui, entrega e trocas"
+   },
+   "seoTitle": {
+    "atual": "BioBio é confiável? Reclame Aqui, entrega e trocas",
+    "proposto": null
+   },
+   "tituloNoResultado": "BioBio é confiável? Reclame Aqui, entrega e trocas",
+   "larguraPx": {
+    "atual": 502
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"o que o Reclame Aqui mostra\", da mesma família de \"o que a página mostra\". A lista de provas fica, como na Barbour's."
+  },
+  {
+   "slug": "black-skull-e-confiavel",
+   "grupo": "3.3",
+   "loja": "black-skull",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Black Skull é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Black Skull é confiável? Site oficial e de quem é",
+    "proposto": null
+   },
+   "tituloNoResultado": "Black Skull é confiável? Site oficial e de quem é",
+   "larguraPx": {
+    "atual": 462
+   },
+   "gsc3Meses": {
+    "impressoes": 77,
+    "cliques": 1,
+    "posicao": 8.53
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "creatina-black-skull-qual-escolher",
+   "grupo": "3.2",
+   "loja": "black-skull",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual pote compensa",
+    "proposto": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?"
+   },
+   "seoTitle": {
+    "atual": "Creatina Black Skull: Creator, Creatine ou Turbo?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Creatina Black Skull: Creator, Creatine ou Turbo?",
+   "larguraPx": {
+    "atual": 483
+   },
+   "gsc3Meses": {
+    "impressoes": 412,
+    "cliques": 0,
+    "posicao": 8.79
+   },
+   "nota": "Entra o ponto de interrogação, e \"pote\" vira \"tamanho\": o mais barato por grama é um refil, e o capítulo do artigo fala em tamanho."
+  },
+  {
+   "slug": "barra-bold-e-boa",
+   "grupo": "3.1",
+   "loja": "bold",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Barra BOLD é boa? O que o rótulo entrega e quanto custa a proteína",
+    "proposto": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube: qual linha vale a pena?"
+   },
+   "seoTitle": {
+    "atual": "Barra BOLD é boa? O que o rótulo e a conta mostram",
+    "proposto": null
+   },
+   "tituloNoResultado": "Barra BOLD é boa? O que o rótulo e a conta mostram",
+   "larguraPx": {
+    "atual": 527
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"O que o rótulo entrega\". Entra a escolha entre as cinco linhas, que é o miolo do artigo. O custo da proteína segue no subtítulo, e açúcar, glúten e lactose ficam com o guia irmão \"Barra BOLD é saudável?\"."
+  },
+  {
+   "slug": "bold-snacks-e-boa",
+   "grupo": "3.3",
+   "loja": "bold",
+   "publicado": "2026-11-25",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "BOLD Snacks é boa? O que comprar entre barras, wafers, tubes e whey",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "BOLD Snacks é boa? Barras, wafers, tubes e whey",
+    "proposto": null
+   },
+   "tituloNoResultado": "BOLD Snacks é boa? Barras, wafers, tubes e whey",
+   "larguraPx": {
+    "atual": 494
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "whey-bold-e-bom",
+   "grupo": "3.1",
+   "loja": "bold",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Whey BOLD é bom? O rótulo do 3W, 450 g ou 900 g e o preço por dose com o cupom",
+    "proposto": "Whey BOLD é bom? 450 g, 900 g ou sachê: qual compensa?"
+   },
+   "seoTitle": {
+    "atual": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
+    "proposto": null
+   },
+   "tituloNoResultado": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
+   "larguraPx": {
+    "atual": 512
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"O rótulo do 3W\" e \"o preço por dose com o cupom\". Fica a escolha entre as três embalagens, com as palavras do capítulo do artigo."
+  },
+  {
+   "slug": "camiseta-clea-store-e-boa",
+   "grupo": "3.1",
+   "loja": "clea-store",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Camiseta Cléa Store é boa? Tecido, modelagem, tamanhos, kit e preço por peça",
+    "proposto": "Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa"
+   },
+   "seoTitle": {
+    "atual": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
+    "proposto": null
+   },
+   "tituloNoResultado": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
+   "larguraPx": {
+    "atual": 542
+   },
+   "gsc3Meses": {
+    "impressoes": 187,
+    "cliques": 1,
+    "posicao": 8.51
+   },
+   "nota": "Sai a lista de critérios. Entram as duas escolhas que o artigo resolve: o modelo e quando levar o kit (que só existe na oversized)."
+  },
+  {
+   "slug": "clea-store-e-confiavel",
+   "grupo": "3.3",
+   "loja": "clea-store",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Cléa Store é confiável? Quem vende, site oficial, trocas e reputação",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Cléa Store é confiável? Site oficial, CNPJ e trocas",
+    "proposto": null
+   },
+   "tituloNoResultado": "Cléa Store é confiável? Site oficial, CNPJ e trocas",
+   "larguraPx": {
+    "atual": 487
+   },
+   "gsc3Meses": {
+    "impressoes": 620,
+    "cliques": 2,
+    "posicao": 9.63
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "clea-store-ou-hering-camiseta-feminina",
+   "grupo": "3.3",
+   "loja": "clea-store",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Cléa Store ou Hering: camiseta oversized e de algodão peruano, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Cléa Store ou Hering: qual camiseta feminina escolher?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Cléa Store ou Hering: qual camiseta feminina escolher?",
+   "larguraPx": {
+    "atual": 546
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "colaedecora-e-boa",
+   "grupo": "3.3",
+   "loja": "colaedecora",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Cola e Decora é boa? Móveis montessorianos, decoração infantil e quando vale a pena",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Loja Cola e Decora é boa? Móveis e quarto infantil",
+    "proposto": null
+   },
+   "tituloNoResultado": "Loja Cola e Decora é boa? Móveis e quarto infantil",
+   "larguraPx": {
+    "atual": 496
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "poltrona-charles-eames-design-iconico-e-alternativas",
+   "grupo": "3.1",
+   "loja": "damie",
+   "publicado": "2026-09-02",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Como Escolher uma Poltrona Decorativa: da Eames à Aurora e Levita",
+    "proposto": "Como escolher uma poltrona decorativa: Aurora ou Levita da DAMIE, com a Eames como referência"
+   },
+   "seoTitle": {
+    "atual": "Poltrona decorativa: Eames, Aurora ou Levita?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Poltrona decorativa: Eames, Aurora ou Levita?",
+   "larguraPx": {
+    "atual": 456
+   },
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 10.62
+   },
+   "nota": "Sai a maiúscula em cada palavra. \"Da Eames à Aurora e Levita\" punha a Eames como opção de compra; o artigo decide entre as duas da DAMIE e trata a Eames como referência de desenho."
+  },
+  {
+   "slug": "poltrona-moon-design-que-parece-obra-de-arte",
+   "grupo": "3.1",
+   "loja": "damie",
+   "publicado": "2026-04-18",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Poltrona Moon da Damie vale a pena? Design giratório, materiais e para quem é",
+    "proposto": "Poltrona Moon da DAMIE saiu do site: mais de um ano de uso e o que comprar no lugar"
+   },
+   "seoTitle": {
+    "atual": "Poltrona Moon Damie: saiu do site? Uso real e alternativas",
+    "proposto": null
+   },
+   "tituloNoResultado": "Poltrona Moon Damie: saiu do site? Uso real e alternativas",
+   "larguraPx": {
+    "atual": 571
+   },
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 9.35
+   },
+   "nota": "O H1 ainda vende a poltrona como se estivesse no catálogo. Passa a dizer o que o título de busca, o subtítulo e a resposta rápida já dizem."
+  },
+  {
+   "slug": "poltronas-reclinaveis-damie-vale-o-investimento",
+   "grupo": "3.2",
+   "loja": "damie",
+   "publicado": "2026-04-17",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Poltrona reclinável Damie vale o investimento? Uso diário, tecido e amamentação",
+    "proposto": "Poltrona reclinável DAMIE vale o investimento? Uso diário, tecido e amamentação"
+   },
+   "seoTitle": {
+    "atual": "Poltrona reclinável Damie vale a pena? Mais de 1 ano",
+    "proposto": null
+   },
+   "tituloNoResultado": "Poltrona reclinável Damie vale a pena? Mais de 1 ano",
+   "larguraPx": {
+    "atual": 517
+   },
+   "gsc3Meses": {
+    "impressoes": 64,
+    "cliques": 3,
+    "posicao": 7.88
+   },
+   "nota": "Só a grafia da marca: DAMIE, como nas outras linhas da série."
+  },
+  {
+   "slug": "sofa-damie-modular-vale-a-pena",
+   "grupo": "3.1",
+   "loja": "damie",
+   "publicado": "2026-06-26",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Sofá Damie Modular: vale a pena? Entrega, puff, tecido e o que observar antes de comprar",
+    "proposto": "Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado"
+   },
+   "seoTitle": {
+    "atual": "Sofá modular Damie vale a pena? Entrega, puff e tecido",
+    "proposto": null
+   },
+   "tituloNoResultado": "Sofá modular Damie vale a pena? Entrega, puff e tecido",
+   "larguraPx": {
+    "atual": 549
+   },
+   "gsc3Meses": {
+    "impressoes": 10,
+    "cliques": 0,
+    "posicao": 5.2
+   },
+   "nota": "Sai \"o que observar antes de comprar\", final de defesa. Entra o que o artigo tem de próprio: mais de um ano de uso, cada módulo numa caixa e o puff separado. \"Tecido\" segue no título de busca."
+  },
+  {
+   "slug": "sofa-modular-ou-retratil-qual-escolher",
+   "grupo": "3.1",
+   "loja": "damie",
+   "publicado": "2026-08-25",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Sofá Modular ou Retrátil: Qual Escolher em 2026? Comparativo Real de Espaço e Conforto",
+    "proposto": "Sofá modular ou retrátil: qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Sofá modular ou retrátil: qual escolher? Comparativo 2026",
+    "proposto": null
+   },
+   "tituloNoResultado": "Sofá modular ou retrátil: qual escolher? Comparativo 2026",
+   "larguraPx": {
+    "atual": 578
+   },
+   "gsc3Meses": {
+    "impressoes": 112,
+    "cliques": 0,
+    "posicao": 6.71
+   },
+   "nota": "Sai a maiúscula em cada palavra, \"Comparativo Real de Espaço e Conforto\" e o ano, que envelhece o título."
+  },
+  {
+   "slug": "laranja-moro-denavita-ou-desincha",
+   "grupo": "3.1",
+   "loja": "denavita",
+   "publicado": "2026-11-27",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Laranja Moro Denavita ou Desinchá Moro: cápsula com Morosil® contra chá em sachê e Moro HD",
+    "proposto": "Laranja Moro Denavita, chá Desinchá Moro ou Moro HD: qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Laranja Moro Denavita ou Desinchá: cápsula ou sachê?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Laranja Moro Denavita ou Desinchá: cápsula ou sachê?",
+   "larguraPx": {
+    "atual": 542
+   },
+   "gsc3Meses": null,
+   "nota": "O H1 descrevia os produtos. Passa a perguntar o que o capítulo final responde, com os três produtos pelo nome (o Moro HD também é cápsula)."
+  },
+  {
+   "slug": "trio-magnesio-ou-bio-magnesio-denavita",
+   "grupo": "3.1",
+   "loja": "denavita",
+   "publicado": "2026-11-27",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Trio Magnésio ou Bio Magnésio Denavita: diferença no rótulo, cápsula vegana e a conta dos kits",
+    "proposto": "Trio Magnésio ou Bio Magnésio Denavita: qual a diferença e qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Trio Magnésio ou Bio Magnésio Denavita: qual escolher?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Trio Magnésio ou Bio Magnésio Denavita: qual escolher?",
+   "larguraPx": {
+    "atual": 556
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"diferença no rótulo, cápsula vegana e a conta dos kits\"."
+  },
+  {
+   "slug": "promocao-dolce-gusto-caixas-mini-me-gratis",
+   "grupo": "3.3",
+   "loja": "dolce-gusto",
+   "publicado": "2026-06-29",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Mini Me da Dolce Gusto: combo com 20 caixas, avulsa ou na promoção?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Mini Me Dolce Gusto: combo com 20 caixas ou avulsa?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Mini Me Dolce Gusto: combo com 20 caixas ou avulsa?",
+   "larguraPx": {
+    "atual": 543
+   },
+   "gsc3Meses": {
+    "impressoes": 106,
+    "cliques": 1,
+    "posicao": 6.62
+   },
+   "nota": "Já é a pergunta, com as três formas de compra. \"Na promoção\" é vago (a campanha da Mini Me grátis pede de 45 a 80 caixas), mas o artigo tem 156 dias no ar e a troca não melhora a promessa."
+  },
+  {
+   "slug": "quanto-custa-capsula-dolce-gusto",
+   "grupo": "3.2",
+   "loja": "dolce-gusto",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+    "proposto": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara"
+   },
+   "seoTitle": {
+    "atual": "Quanto custa uma cápsula Dolce Gusto? Preço por bebida",
+    "proposto": null
+   },
+   "tituloNoResultado": "Quanto custa uma cápsula Dolce Gusto? Preço por bebida",
+   "larguraPx": {
+    "atual": 580
+   },
+   "gsc3Meses": {
+    "impressoes": 124,
+    "cliques": 1,
+    "posicao": 6.91
+   },
+   "nota": "Só o ponto de interrogação. A lista é o que a pessoa procura."
+  },
+  {
+   "slug": "dr-peanut-e-confiavel",
+   "grupo": "3.3",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut é confiável? De quem é e site oficial",
+    "proposto": null
+   },
+   "tituloNoResultado": "Dr. Peanut é confiável? De quem é e site oficial",
+   "larguraPx": {
+    "atual": 463
+   },
+   "gsc3Meses": {
+    "impressoes": 55,
+    "cliques": 1,
+    "posicao": 8.85
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "snacks-dr-peanut-qual-escolher",
+   "grupo": "3.1",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher (proteína, açúcar e preço por unidade)",
+    "proposto": "Doctor Bar, alfajor ou Doctor Wafer: qual snack da Dr. Peanut escolher?"
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut: Doctor Bar, alfajor ou wafer? Proteína",
+    "proposto": null
+   },
+   "tituloNoResultado": "Dr. Peanut: Doctor Bar, alfajor ou wafer? Proteína",
+   "larguraPx": {
+    "atual": 487
+   },
+   "gsc3Meses": {
+    "impressoes": 29,
+    "cliques": 0,
+    "posicao": 7.45
+   },
+   "nota": "Saem os critérios entre parênteses."
+  },
+  {
+   "slug": "holyfoods-e-confiavel",
+   "grupo": "3.3",
+   "loja": "holyfoods",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "HolyFoods é confiável? CNPJ, site oficial, entrega e a garantia de 30 dias",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "HolyFoods é confiável? CNPJ, site oficial e garantia",
+    "proposto": null
+   },
+   "tituloNoResultado": "HolyFoods é confiável? CNPJ, site oficial e garantia",
+   "larguraPx": {
+    "atual": 505
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança. Um conferente notou que \"entrega\" aparece na lista como se fosse ponto a favor, e o artigo a trata como o ponto de atenção; fica registrado para a série de reputação."
+  },
+  {
+   "slug": "hostinger-e-confiavel",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-10-19",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Hostinger é confiável? Empresa, reembolso, renovação e o que checar antes de contratar",
+    "proposto": "Hostinger é confiável? Empresa, reembolso de 30 dias e renovação automática"
+   },
+   "seoTitle": {
+    "atual": "Hostinger é confiável? Reembolso e renovação",
+    "proposto": null
+   },
+   "tituloNoResultado": "Hostinger é confiável? Reembolso e renovação",
+   "larguraPx": {
+    "atual": 467
+   },
+   "gsc3Meses": {
+    "impressoes": 31,
+    "cliques": 0,
+    "posicao": 13.68
+   },
+   "nota": "Sai \"o que checar antes de contratar\", final de defesa."
+  },
+  {
+   "slug": "hostinger-horizons-vale-a-pena",
+   "grupo": "3.2",
+   "loja": "hostinger",
+   "publicado": "2026-10-28",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou WordPress?",
+    "proposto": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou é melhor ir de WordPress?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Horizons vale a pena? Site sem programar",
+    "proposto": null
+   },
+   "tituloNoResultado": "Hostinger Horizons vale a pena? Site sem programar",
+   "larguraPx": {
+    "atual": 520
+   },
+   "gsc3Meses": {
+    "impressoes": 73,
+    "cliques": 0,
+    "posicao": 12.51
+   },
+   "nota": "Só o português: \"vale a pena ou WordPress?\" juntava duas perguntas que não combinam."
+  },
+  {
+   "slug": "hostinger-ou-godaddy",
+   "grupo": "3.3",
+   "loja": "hostinger",
+   "publicado": "2026-11-06",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Hostinger ou GoDaddy: qual hospedagem compensa, contando a renovação?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Hostinger ou GoDaddy: qual compensa com a renovação?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Hostinger ou GoDaddy: qual compensa com a renovação?",
+   "larguraPx": {
+    "atual": 578
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "hostinger-ou-hetzner-vps",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-11-29",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "VPS da Hostinger ou Hetzner: preço, região e o que vem pronto",
+    "proposto": "VPS da Hostinger ou Hetzner: qual compensa?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger ou Hetzner: qual VPS compensa",
+    "proposto": null
+   },
+   "tituloNoResultado": "Hostinger ou Hetzner: qual VPS compensa",
+   "larguraPx": {
+    "atual": 418
+   },
+   "gsc3Meses": null,
+   "nota": "Sai a lista de critérios. O artigo decide: para quem está no Brasil, a Hostinger."
+  },
+  {
+   "slug": "hostinger-reach-ou-mailchimp-brevo",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-10-30",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Hostinger Reach, Mailchimp ou Brevo: qual escolher para e-mail marketing",
+    "proposto": "Hostinger Reach vale a pena para e-mail marketing ou é melhor ir de Mailchimp ou Brevo?"
+   },
+   "seoTitle": {
+    "atual": "Hostinger Reach vale a pena? Reach vs Mailchimp e Brevo",
+    "proposto": null
+   },
+   "tituloNoResultado": "Hostinger Reach vale a pena? Reach vs Mailchimp e Brevo",
+   "larguraPx": {
+    "atual": 573
+   },
+   "gsc3Meses": {
+    "impressoes": 32,
+    "cliques": 0,
+    "posicao": 7.44
+   },
+   "nota": "O artigo decide entre o Reach e os outros dois, e não entre Mailchimp e Brevo. O H1 passa a perguntar isso, como o título de busca."
+  },
+  {
+   "slug": "hostinger-renovacao-cupom-sonar20",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-11-05",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Renovação Hostinger: preço, cupom SONAR20 e reembolso antes de pagar",
+    "proposto": "Renovação Hostinger: o cupom SONAR20 vale, quanto custa e até quando pedir reembolso?"
+   },
+   "seoTitle": {
+    "atual": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
+    "proposto": null
+   },
+   "tituloNoResultado": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
+   "larguraPx": {
+    "atual": 572
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"antes de pagar\". As três dúvidas viram uma pergunta só, com o ponto de interrogação no fim. \"Cupom\" fica: não está no título de busca nem no subtítulo."
+  },
+  {
+   "slug": "n8n-hostinger-gerenciado-ou-vps",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-11-29",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "n8n na Hostinger: gerenciado ou VPS? Preço, backup e o que cada um exige",
+    "proposto": "n8n na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?"
+   },
+   "seoTitle": {
+    "atual": "n8n na Hostinger: gerenciado ou VPS? Preço e escolha",
+    "proposto": null
+   },
+   "tituloNoResultado": "n8n na Hostinger: gerenciado ou VPS? Preço e escolha",
+   "larguraPx": {
+    "atual": 541
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Preço, backup e o que cada um exige\". Uma pergunta só."
+  },
+  {
+   "slug": "openclaw-hostinger-gerenciado-ou-vps",
+   "grupo": "3.1",
+   "loja": "hostinger",
+   "publicado": "2026-10-21",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "OpenClaw na Hostinger: gerenciado ou VPS? Preço, o que cada um exige e para quem serve",
+    "proposto": "OpenClaw na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw Hostinger: gerenciado ou VPS? Preço e escolha",
+    "proposto": null
+   },
+   "tituloNoResultado": "OpenClaw Hostinger: gerenciado ou VPS? Preço e escolha",
+   "larguraPx": {
+    "atual": 580
+   },
+   "gsc3Meses": {
+    "impressoes": 17,
+    "cliques": 0,
+    "posicao": 19.59
+   },
+   "nota": "Sai \"Preço, o que cada um exige e para quem serve\". Uma pergunta só, na mesma forma do n8n."
+  },
+  {
+   "slug": "openclaw-ou-hermes-agent",
+   "grupo": "3.2",
+   "loja": "hostinger",
+   "publicado": "2026-10-21",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "OpenClaw ou Hermes Agent: qual escolher e como rodar cada um na Hostinger",
+    "proposto": "OpenClaw ou Hermes Agent: qual escolher e onde rodar cada um na Hostinger?"
+   },
+   "seoTitle": {
+    "atual": "OpenClaw ou Hermes Agent: qual escolher em 2026?",
+    "proposto": null
+   },
+   "tituloNoResultado": "OpenClaw ou Hermes Agent: qual escolher em 2026?",
+   "larguraPx": {
+    "atual": 530
+   },
+   "gsc3Meses": {
+    "impressoes": 33,
+    "cliques": 1,
+    "posicao": 14.76
+   },
+   "nota": "Entra o ponto de interrogação, e \"como rodar\" vira \"onde rodar\": o artigo diz onde (gerenciado ou VPS), sem passo a passo."
+  },
+  {
+   "slug": "i-wanna-sleep-cobertor-igloo-ficha-tecnica",
+   "grupo": "3.1",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-07-16",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Cobertor Igloo da I Wanna Sleep: lado gelado, lado quente e primeira noite",
+    "proposto": "Cobertor Igloo da I Wanna Sleep é bom? Lado gelado, lado quente e a nossa primeira noite"
+   },
+   "seoTitle": {
+    "atual": "Cobertor Igloo IWS é bom? Dupla face e tamanhos",
+    "proposto": null
+   },
+   "tituloNoResultado": "Cobertor Igloo IWS é bom? Dupla face e tamanhos",
+   "larguraPx": {
+    "atual": 502
+   },
+   "gsc3Meses": {
+    "impressoes": 2324,
+    "cliques": 22,
+    "posicao": 8.76
+   },
+   "nota": "O H1 assume a pergunta do título de busca. As palavras ficam."
+  },
+  {
+   "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep",
+   "grupo": "3.1",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-09-04",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Qual travesseiro escolher? Guia das linhas I Wanna Sleep por posição, material e altura",
+    "proposto": "Qual travesseiro escolher na I Wanna Sleep? Pela posição de dormir, altura e material, não pela linha"
+   },
+   "seoTitle": {
+    "atual": "Qual travesseiro escolher? Guia das linhas IWS",
+    "proposto": null
+   },
+   "tituloNoResultado": "Qual travesseiro escolher? Guia das linhas IWS",
+   "larguraPx": {
+    "atual": 461
+   },
+   "gsc3Meses": {
+    "impressoes": 568,
+    "cliques": 2,
+    "posicao": 7.54
+   },
+   "nota": "Sai \"Guia das linhas\". Entra a resposta do artigo, que é a primeira frase da resposta rápida: decidir pela posição e pelo material, e não pelo nome da linha. A altura fica: é o eixo do quadro de decisão."
+  },
+  {
+   "slug": "bermuda-insider-masculina-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-29",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Bermuda Insider masculina: Future Shorts, Endorphine ou Sail-IN, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Bermuda Insider masculina: Future, Endorphine ou Sail-IN?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Bermuda Insider masculina: Future, Endorphine ou Sail-IN?",
+   "larguraPx": {
+    "atual": 577
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "calca-insider-feminina-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Calça feminina Insider: FutureForm ou Wide Leg, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Calça feminina Insider: FutureForm ou Wide Leg?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Calça feminina Insider: FutureForm ou Wide Leg?",
+   "larguraPx": {
+    "atual": 486
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "calca-insider-masculina-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Calça masculina Insider: FutureForm, Director ou Hybrid Jogger, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Calça masculina Insider: FutureForm, Director ou Jogger?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Calça masculina Insider: FutureForm, Director ou Jogger?",
+   "larguraPx": {
+    "atual": 570
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "camisa-social-insider-feminina",
+   "grupo": "3.1",
+   "loja": "insider",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Camisa social Insider feminina: corte, tamanho, tecido e o preço com o cupom",
+    "proposto": "Camisa social Insider feminina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho"
+   },
+   "seoTitle": {
+    "atual": "Camisa social Insider feminina é boa? Tamanho e cupom",
+    "proposto": null
+   },
+   "tituloNoResultado": "Camisa social Insider feminina é boa? Tamanho e cupom",
+   "larguraPx": {
+    "atual": 560
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"o preço com o cupom\", que segue no subtítulo e no título de busca. O H1 assume a pergunta do título de busca e fecha com o que o artigo ensina: como acertar o tamanho."
+  },
+  {
+   "slug": "camisa-social-insider-masculina",
+   "grupo": "3.1",
+   "loja": "insider",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Camisa social Insider masculina: corte, tamanho, tecido e o preço com o cupom",
+    "proposto": "Camisa social Insider masculina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho"
+   },
+   "seoTitle": {
+    "atual": "Camisa social Insider masculina é boa? Tamanho e 15% OFF",
+    "proposto": null
+   },
+   "tituloNoResultado": "Camisa social Insider masculina é boa? Tamanho e 15% OFF",
+   "larguraPx": {
+    "atual": 589
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"o preço com o cupom\", que segue no subtítulo e no título de busca. O H1 assume a pergunta do título de busca e fecha com o que o artigo ensina: como acertar o tamanho."
+  },
+  {
+   "slug": "cueca-insider-comfort-ou-performance",
+   "grupo": "3.2",
+   "loja": "insider",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher",
+    "proposto": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Cueca Insider: qual escolher? Comfort, Performance e mais",
+    "proposto": null
+   },
+   "tituloNoResultado": "Cueca Insider: qual escolher? Comfort, Performance e mais",
+   "larguraPx": {
+    "atual": 590
+   },
+   "gsc3Meses": {
+    "impressoes": 1353,
+    "cliques": 9,
+    "posicao": 8.5
+   },
+   "nota": "Só o ponto de interrogação."
+  },
+  {
+   "slug": "gift-card-insider-como-funciona-cupom",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-09",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Gift card da Insider: como funciona, aceita cupom e quando compensa?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Gift card Insider: como funciona e aceita cupom?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Gift card Insider: como funciona e aceita cupom?",
+   "larguraPx": {
+    "atual": 488
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a dúvida do leitor, e o resto do título é a resposta que o artigo dá."
+  },
+  {
+   "slug": "insider-vale-a-pena",
+   "grupo": "3.1",
+   "loja": "insider",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Insider vale a pena? O que a marca entrega, quanto custa e para quem compensa",
+    "proposto": "Insider vale a pena? Garantia de cor da Tech T-Shirt, regras de troca e para quem a marca compensa"
+   },
+   "seoTitle": {
+    "atual": "Insider vale a pena? Tech, cuecas e linha feminina",
+    "proposto": null
+   },
+   "tituloNoResultado": "Insider vale a pena? Tech, cuecas e linha feminina",
+   "larguraPx": {
+    "atual": 489
+   },
+   "gsc3Meses": {
+    "impressoes": 1236,
+    "cliques": 18,
+    "posicao": 6.59
+   },
+   "nota": "Sai \"O que a marca entrega, quanto custa\", que serve em qualquer artigo. Entram os dois pontos do quadro de decisão. \"Troca sem custo\" vira \"regras de troca\": a troca é gratuita, mas underwear e moda praia só trocam por defeito."
+  },
+  {
+   "slug": "meia-insider-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-29",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Meia Insider: Spectrum Low, Mid ou High, SneakIN ou NoHo, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Meia Insider: Spectrum Low, Mid, High ou SneakIN?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Meia Insider: Spectrum Low, Mid, High ou SneakIN?",
+   "larguraPx": {
+    "atual": 506
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "regata-insider-feminina-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-29",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Regata Insider feminina: Intech, High Neck ou Structure, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Regata Insider feminina: Intech, High Neck ou Structure?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Regata Insider feminina: Intech, High Neck ou Structure?",
+   "larguraPx": {
+    "atual": 558
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "sutia-insider-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Sutiã Insider: Comfy, Flex, Lounge ou NakedFeel, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Sutiã Insider: Comfy, Flex, Lounge ou NakedFeel?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Sutiã Insider: Comfy, Flex, Lounge ou NakedFeel?",
+   "larguraPx": {
+    "atual": 486
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "vestido-insider-qual-escolher",
+   "grupo": "3.3",
+   "loja": "insider",
+   "publicado": "2026-11-29",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Vestido Insider: Tube Dress, Rush ou FutureForm, qual escolher?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Vestido Insider: Tube Dress, Rush ou FutureForm?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Vestido Insider: Tube Dress, Rush ou FutureForm?",
+   "larguraPx": {
+    "atual": 493
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome."
+  },
+  {
+   "slug": "doce-de-leite-zero-la-ganexa-e-bom",
+   "grupo": "3.1",
+   "loja": "la-ganexa",
+   "publicado": "2026-12-02",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Doce de Leite Zero La Ganexa é bom? Tabela nutricional, ingredientes e preço com cupom",
+    "proposto": "Doce de Leite Zero La Ganexa é bom? Zero lactose, sem açúcar adicionado e para quem vale a pena"
+   },
+   "seoTitle": {
+    "atual": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
+    "proposto": null
+   },
+   "tituloNoResultado": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
+   "larguraPx": {
+    "atual": 528
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Tabela nutricional, ingredientes e preço com cupom\". Entra o que o rótulo declara e a resposta rápida diz."
+  },
+  {
+   "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato",
+   "grupo": "3.2",
+   "loja": "la-ganexa",
+   "publicado": "2026-11-15",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Kit La Ganexa ou pote avulso: qual sai mais barato com o cupom CECILIA",
+    "proposto": "Kit La Ganexa ou avulso: qual sai mais barato com o cupom CECILIA?"
+   },
+   "seoTitle": {
+    "atual": "Kit La Ganexa ou avulso: qual sai mais barato?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Kit La Ganexa ou avulso: qual sai mais barato?",
+   "larguraPx": {
+    "atual": 452
+   },
+   "gsc3Meses": null,
+   "nota": "Entra o ponto de interrogação e sai \"pote\": a conta também cobre suspiros, alfajores e cookies."
+  },
+  {
+   "slug": "la-ganexa-e-boa",
+   "grupo": "3.3",
+   "loja": "la-ganexa",
+   "publicado": "2026-11-13",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "La Ganexa é boa? Pastas de amendoim, doce de leite, ingredientes e cupom",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "La Ganexa é boa? Pastas de amendoim e doce de leite",
+    "proposto": null
+   },
+   "tituloNoResultado": "La Ganexa é boa? Pastas de amendoim e doce de leite",
+   "larguraPx": {
+    "atual": 539
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "lamazonie-e-boa",
+   "grupo": "3.3",
+   "loja": "lamazonie",
+   "publicado": "2026-11-16",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "L’Amazonie é boa? Sérum de sobrancelhas, linha facial, garantia e cupom",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "L’Amazonie é boa? Linha facial, sérum e garantia",
+    "proposto": null
+   },
+   "tituloNoResultado": "L’Amazonie é boa? Linha facial, sérum e garantia",
+   "larguraPx": {
+    "atual": 479
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método. \"Linha facial\" tem pouco peso no artigo (uma frase de catálogo); fica porque está também no título de busca."
+  },
+  {
+   "slug": "lamazonie-e-confiavel",
+   "grupo": "3.3",
+   "loja": "lamazonie",
+   "publicado": "2026-11-16",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "L’Amazonie é confiável? CNPJ, Anvisa, garantia de 60 dias e devolução",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "L’Amazonie é confiável? CNPJ, Anvisa e devolução",
+    "proposto": null
+   },
+   "tituloNoResultado": "L’Amazonie é confiável? CNPJ, Anvisa e devolução",
+   "larguraPx": {
+    "atual": 502
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "lejour-e-confiavel",
+   "grupo": "3.3",
+   "loja": "lejour",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Lejour é confiável? Fast Shop, taxas e saques",
+    "proposto": null
+   },
+   "tituloNoResultado": "Lejour é confiável? Fast Shop, taxas e saques",
+   "larguraPx": {
+    "atual": 445
+   },
+   "gsc3Meses": {
+    "impressoes": 101,
+    "cliques": 0,
+    "posicao": 8.99
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança. \"Quem está por trás, Fast Shop\" pode ser lido como se a Fast Shop fosse a dona; o artigo diz que é parceria. Fica para a série de reputação."
+  },
+  {
+   "slug": "aparelho-de-jantar-quantas-pecas-escolher",
+   "grupo": "3.2",
+   "loja": "letseatit",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Aparelho de jantar: 16, 30 ou 42 peças, para quantas pessoas cada um serve",
+    "proposto": "Aparelho de jantar de 16, 30 ou 42 peças: para quantas pessoas cada um serve?"
+   },
+   "seoTitle": {
+    "atual": "Aparelho de jantar de 16, 30 ou 42 peças: quantas pessoas?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Aparelho de jantar de 16, 30 ou 42 peças: quantas pessoas?",
+   "larguraPx": {
+    "atual": 588
+   },
+   "gsc3Meses": null,
+   "nota": "A pergunta ganha o ponto de interrogação."
+  },
+  {
+   "slug": "faqueiro-laguiole-la-maison-qual-escolher",
+   "grupo": "3.1",
+   "loja": "letseatit",
+   "publicado": "2026-10-29",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Faqueiro Laguiole La Maison: qual escolher (12, 18 ou 30 peças) e se vale a pena",
+    "proposto": "Faqueiro Laguiole La Maison de 12, 18 ou 30 peças: qual escolher e quando vale a pena?"
+   },
+   "seoTitle": {
+    "atual": "Faqueiro Laguiole La Maison: 12, 18 ou 30 peças?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Faqueiro Laguiole La Maison: 12, 18 ou 30 peças?",
+   "larguraPx": {
+    "atual": 479
+   },
+   "gsc3Meses": {
+    "impressoes": 164,
+    "cliques": 3,
+    "posicao": 6.98
+   },
+   "nota": "Saem os parênteses. As duas dúvidas do H1 atual ficam, numa pergunta só; o artigo responde \"vale a pena\" por perfil de uso."
+  },
+  {
+   "slug": "faqueiro-wolff-qual-escolher",
+   "grupo": "3.1",
+   "loja": "letseatit",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Faqueiro Wolff: 24, 54, 101 ou 130 peças, para quantas pessoas e qual linha escolher",
+    "proposto": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: para quantas pessoas cada um serve e qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: qual escolher?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: qual escolher?",
+   "larguraPx": {
+    "atual": 573
+   },
+   "gsc3Meses": null,
+   "nota": "A pergunta ganha o ponto de interrogação, e sai \"linha\": o artigo escolhe o tamanho e diz que a linha pesa pouco."
+  },
+  {
+   "slug": "le-creuset-vale-a-pena",
+   "grupo": "3.2",
+   "loja": "letseatit",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Le Creuset vale a pena? Indução, forno, lava-louças e queimado, e a comparação com Staub",
+    "proposto": "Le Creuset vale a pena? Indução, forno, lava-louças, panela queimada e a comparação com a Staub"
+   },
+   "seoTitle": {
+    "atual": "Le Creuset vale a pena? Indução, forno e limpeza",
+    "proposto": null
+   },
+   "tituloNoResultado": "Le Creuset vale a pena? Indução, forno e limpeza",
+   "larguraPx": {
+    "atual": 485
+   },
+   "gsc3Meses": {
+    "impressoes": 250,
+    "cliques": 2,
+    "posicao": 9.12
+   },
+   "nota": "Só o português: \"queimado\" solto vira \"panela queimada\" e \"com Staub\" ganha o artigo. As palavras ficam."
+  },
+  {
+   "slug": "lets-eat-it-e-boa",
+   "grupo": "3.3",
+   "loja": "letseatit",
+   "publicado": "2026-11-04",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Let's Eat It é boa? Le Creuset, Porto Brasil, mesa posta e o que a loja vende",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Let's Eat It é boa? Le Creuset, Porto Brasil e mesa posta",
+    "proposto": null
+   },
+   "tituloNoResultado": "Let's Eat It é boa? Le Creuset, Porto Brasil e mesa posta",
+   "larguraPx": {
+    "atual": 548
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "lets-eat-it-e-confiavel",
+   "grupo": "3.1",
+   "loja": "letseatit",
+   "publicado": "2026-10-03",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Let's Eat It é confiável? CNPJ, políticas e o que observar antes de comprar",
+    "proposto": "Let's Eat It é confiável? CNPJ, localizador da Le Creuset, regras de devolução e pós-venda"
+   },
+   "seoTitle": {
+    "atual": "Let's Eat It é confiável? CNPJ, Le Creuset e políticas",
+    "proposto": null
+   },
+   "tituloNoResultado": "Let's Eat It é confiável? CNPJ, Le Creuset e políticas",
+   "larguraPx": {
+    "atual": 510
+   },
+   "gsc3Meses": {
+    "impressoes": 358,
+    "cliques": 4,
+    "posicao": 7.62
+   },
+   "nota": "Sai \"o que observar antes de comprar\", final de defesa. Entram as provas do artigo. \"Troca em 30 dias\" não vai para o título: o artigo registra 30 dias na política e 7 no portal de trocas. \"Loja física\" fica com o guia irmão."
+  },
+  {
+   "slug": "lets-eat-it-loja-fisica-endereco",
+   "grupo": "3.3",
+   "loja": "letseatit",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Let's Eat It tem loja física? Endereço, horário e o que dá para fazer na Casa Let's",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Let's Eat It tem loja física? Endereço e horário",
+    "proposto": null
+   },
+   "tituloNoResultado": "Let's Eat It tem loja física? Endereço e horário",
+   "larguraPx": {
+    "atual": 449
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a dúvida do leitor, e o resto do título é a resposta que o artigo dá."
+  },
+  {
+   "slug": "porto-brasil-e-boa",
+   "grupo": "3.2",
+   "loja": "letseatit",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e comparação com a Oxford",
+    "proposto": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e a comparação com a Oxford"
+   },
+   "seoTitle": {
+    "atual": "Porto Brasil é boa? Cerâmica, forno e micro-ondas",
+    "proposto": null
+   },
+   "tituloNoResultado": "Porto Brasil é boa? Cerâmica, forno e micro-ondas",
+   "larguraPx": {
+    "atual": 502
+   },
+   "gsc3Meses": {
+    "impressoes": 231,
+    "cliques": 1,
+    "posicao": 7.03
+   },
+   "nota": "Só o artigo que faltava em \"a comparação\"."
+  },
+  {
+   "slug": "max-titanium-e-confiavel",
+   "grupo": "3.3",
+   "loja": "max-titanium",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Max Titanium é confiável? Quem fabrica, site oficial, trocas e reputação",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Max Titanium é confiável? Quem fabrica e site oficial",
+    "proposto": null
+   },
+   "tituloNoResultado": "Max Titanium é confiável? Quem fabrica e site oficial",
+   "larguraPx": {
+    "atual": 520
+   },
+   "gsc3Meses": {
+    "impressoes": 276,
+    "cliques": 1,
+    "posicao": 8.57
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança. Ponto para a onda dos títulos de busca: \"quem fabrica\" está no H1 e no título de busca, e o artigo diz quem opera a loja e a quem a marca pertence, sem afirmar quem fabrica."
+  },
+  {
+   "slug": "whey-max-titanium-qual-escolher",
+   "grupo": "3.1",
+   "loja": "max-titanium",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença",
+    "proposto": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença e qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Qual o melhor Whey Max Titanium? 100%, Pro, 3W ou Iso",
+    "proposto": null
+   },
+   "tituloNoResultado": "Qual o melhor Whey Max Titanium? 100%, Pro, 3W ou Iso",
+   "larguraPx": {
+    "atual": 562
+   },
+   "gsc3Meses": null,
+   "nota": "Entra o ponto de interrogação e a escolha, que o quadro de decisão responde."
+  },
+  {
+   "slug": "colageno-nestle-nutre-qual-escolher",
+   "grupo": "3.3",
+   "loja": "nestle-nutre",
+   "publicado": "2026-11-06",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Colágeno da Nestlé: Nutren Mov Flex, FiberMais Colágeno ou Nutren Protein com Colágeno?",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Colágeno Nestlé: Mov Flex, FiberMais ou Nutren Protein?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Colágeno Nestlé: Mov Flex, FiberMais ou Nutren Protein?",
+   "larguraPx": {
+    "atual": 563
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a pergunta, com as opções pelo nome. É o único da série sem \"qual escolher\" por extenso; a pergunta já fecha com o ponto de interrogação."
+  },
+  {
+   "slug": "nestle-nutre-produtos-para-que-servem",
+   "grupo": "3.2",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Qual Nutren escolher: Senior, Protein, Control ou Active, para que serve cada um",
+    "proposto": "Qual Nutren escolher? Senior, Protein, Control ou Active e para que serve cada um"
+   },
+   "seoTitle": {
+    "atual": "Qual Nutren escolher? Senior, Protein, Control ou Active",
+    "proposto": null
+   },
+   "tituloNoResultado": "Qual Nutren escolher? Senior, Protein, Control ou Active",
+   "larguraPx": {
+    "atual": 558
+   },
+   "gsc3Meses": {
+    "impressoes": 884,
+    "cliques": 8,
+    "posicao": 5.94
+   },
+   "nota": "A pergunta ganha o ponto de interrogação. As palavras ficam."
+  },
+  {
+   "slug": "nutren-senior-kit-combo-ou-assinatura",
+   "grupo": "3.1",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Nutren Senior: qual tamanho e qual forma de compra compensam (370 g, 740 g, kit, combo ou assinatura)",
+    "proposto": "Nutren Senior de 370 g ou 740 g, kit, combo ou assinatura: qual compensa?"
+   },
+   "seoTitle": {
+    "atual": "Nutren Senior 370 g ou 740 g: kit ou assinatura compensa?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Nutren Senior 370 g ou 740 g: kit ou assinatura compensa?",
+   "larguraPx": {
+    "atual": 583
+   },
+   "gsc3Meses": {
+    "impressoes": 39,
+    "cliques": 0,
+    "posicao": 7.9
+   },
+   "nota": "Saem os parênteses. A pergunta fica no fim, com o ponto de interrogação."
+  },
+  {
+   "slug": "petz-e-boa",
+   "grupo": "3.2",
+   "loja": "petz",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Petz é boa? Quando vale a pena comprar no site e no app (e como pagar menos)",
+    "proposto": "Petz é boa? Quando vale a pena comprar no site e no app, e como pagar menos"
+   },
+   "seoTitle": {
+    "atual": "Petz é boa? Comprar no site e app vale a pena?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Petz é boa? Comprar no site e app vale a pena?",
+   "larguraPx": {
+    "atual": 469
+   },
+   "gsc3Meses": null,
+   "nota": "Só saem os parênteses."
+  },
+  {
+   "slug": "petz-entrega-expressa-ou-retirar-na-loja",
+   "grupo": "3.1",
+   "loja": "petz",
+   "publicado": "2026-11-11",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Entrega Expressa ou Retire na Loja na Petz: prazo, custo e desconto",
+    "proposto": "Entrega Expressa, Agendada ou Retire na Loja: qual escolher na Petz?"
+   },
+   "seoTitle": {
+    "atual": "Petz: entrega expressa, agendada ou retirar na loja?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Petz: entrega expressa, agendada ou retirar na loja?",
+   "larguraPx": {
+    "atual": 513
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"prazo, custo e desconto\". Entra a Agendada, que está no artigo e no título de busca."
+  },
+  {
+   "slug": "pink-stick-qual-cor-escolher",
+   "grupo": "3.3",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Pink Stick: como escolher entre oito tons e a versão incolor",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Pink Stick da Pink Cheeks: qual cor escolher?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Pink Stick da Pink Cheeks: qual cor escolher?",
+   "larguraPx": {
+    "atual": 443
+   },
+   "gsc3Meses": null,
+   "nota": "O H1 diz \"como escolher\", que é o que o artigo entrega: ele não indica um tom, manda decidir pelas paletas e pela prova virtual. Trocar para \"qual cor escolher?\" prometeria mais. O título de busca promete isso hoje e vai para a onda dos títulos de busca."
+  },
+  {
+   "slug": "pinkcheeks-e-boa",
+   "grupo": "3.3",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Pink Cheeks é boa? Como escolher entre Pink Stick, Pro Stick e Clear Stick",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Pink Cheeks é boa? Pink Stick, Pro Stick e Clear Stick",
+    "proposto": null
+   },
+   "tituloNoResultado": "Pink Cheeks é boa? Pink Stick, Pro Stick e Clear Stick",
+   "larguraPx": {
+    "atual": 519
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "probiotica-e-confiavel",
+   "grupo": "3.3",
+   "loja": "probiotica",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Probiótica é confiável? Quem fabrica e site oficial",
+    "proposto": null
+   },
+   "tituloNoResultado": "Probiótica é confiável? Quem fabrica e site oficial",
+   "larguraPx": {
+    "atual": 490
+   },
+   "gsc3Meses": {
+    "impressoes": 197,
+    "cliques": 0,
+    "posicao": 8.04
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança. Mesmo ponto da Max Titanium: \"quem fabrica\" está no H1 e no título de busca, e o artigo diz que a loja é operada pela Supley, sem afirmar quem fabrica."
+  },
+  {
+   "slug": "cabelo-fino-e-fraco-qual-linha-prohall",
+   "grupo": "3.2",
+   "loja": "prohall",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher",
+    "proposto": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher?"
+   },
+   "seoTitle": {
+    "atual": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair?",
+   "larguraPx": {
+    "atual": 575
+   },
+   "gsc3Meses": null,
+   "nota": "Só o ponto de interrogação."
+  },
+  {
+   "slug": "prohall-e-boa",
+   "grupo": "3.1",
+   "loja": "prohall",
+   "publicado": "2026-11-12",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Prohall é boa? As linhas da marca, cuidados e para quem vale a pena",
+    "proposto": "Prohall é boa? Select One, Burix One e as linhas de tratamento: para quem vale a pena"
+   },
+   "seoTitle": {
+    "atual": "Prohall é boa? Linhas, cuidados e se vale a pena",
+    "proposto": null
+   },
+   "tituloNoResultado": "Prohall é boa? Linhas, cuidados e se vale a pena",
+   "larguraPx": {
+    "atual": 470
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"As linhas da marca, cuidados\", que serve em qualquer artigo. Entram os produtos que a resposta rápida cita."
+  },
+  {
+   "slug": "queda-de-cabelo-ozempic",
+   "grupo": "3.1",
+   "loja": "prohall",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Ozempic causa queda de cabelo? O que fazer e como deixar os fios mais fortes",
+    "proposto": "Ozempic causa queda de cabelo? O que a bula diz e como cuidar dos fios finos e fracos nessa fase"
+   },
+   "seoTitle": {
+    "atual": "Ozempic causa queda de cabelo? O que fazer pelos fios",
+    "proposto": null
+   },
+   "tituloNoResultado": "Ozempic causa queda de cabelo? O que fazer pelos fios",
+   "larguraPx": {
+    "atual": 557
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"como deixar os fios mais fortes\", que o artigo não promete (a queda é assunto do médico). Entra o que o subtítulo já diz."
+  },
+  {
+   "slug": "proton-mail-vale-a-pena",
+   "grupo": "3.1",
+   "loja": "proton",
+   "publicado": "2026-11-29",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Proton Mail vale a pena? O que o plano grátis entrega, quando pagar o Mail Plus e como usar junto com o Gmail",
+    "proposto": "Proton Mail vale a pena? Quando o grátis basta, quando pagar o Mail Plus e como usar com o Gmail"
+   },
+   "seoTitle": {
+    "atual": "Proton Mail vale a pena? Plano grátis, Mail Plus e Gmail",
+    "proposto": null
+   },
+   "tituloNoResultado": "Proton Mail vale a pena? Plano grátis, Mail Plus e Gmail",
+   "larguraPx": {
+    "atual": 537
+   },
+   "gsc3Meses": null,
+   "nota": "Mesmo conteúdo em menos palavras (de 109 para 95 caracteres)."
+  },
+  {
+   "slug": "proton-unlimited-vale-a-pena",
+   "grupo": "3.1",
+   "loja": "proton",
+   "publicado": "2026-11-27",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Proton Unlimited vale a pena? O que vem nos 500 GB e a conta contra os planos avulsos",
+    "proposto": "Proton Unlimited vale a pena? O que vem nos 500 GB e quando compensa mais que os planos avulsos"
+   },
+   "seoTitle": {
+    "atual": "Proton Unlimited vale a pena? O que inclui e preço real",
+    "proposto": null
+   },
+   "tituloNoResultado": "Proton Unlimited vale a pena? O que inclui e preço real",
+   "larguraPx": {
+    "atual": 540
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"a conta contra os planos avulsos\"."
+  },
+  {
+   "slug": "proton-vpn-e-confiavel",
+   "grupo": "3.3",
+   "loja": "proton",
+   "publicado": "2026-11-17",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Proton VPN é confiável? Quem está por trás, o que foi auditado e o que o plano grátis entrega",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Proton VPN é confiável? Empresa, auditorias e plano grátis",
+    "proposto": null
+   },
+   "tituloNoResultado": "Proton VPN é confiável? Empresa, auditorias e plano grátis",
+   "larguraPx": {
+    "atual": 578
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "proton-vpn-vale-a-pena",
+   "grupo": "3.3",
+   "loja": "proton",
+   "publicado": "2026-11-17",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Proton VPN vale a pena? Quando ficar no grátis e quando pagar pelo Plus",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Proton VPN vale a pena? Grátis ou Plus, preço em reais",
+    "proposto": null
+   },
+   "tituloNoResultado": "Proton VPN vale a pena? Grátis ou Plus, preço em reais",
+   "larguraPx": {
+    "atual": 542
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "rituaria-brain-para-que-serve",
+   "grupo": "3.2",
+   "loja": "rituaria",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Rituária Brain+: para que serve, o que vem no frasco e quanto custa",
+    "proposto": "Rituária Brain+ para que serve? O que vem no frasco e quanto custa"
+   },
+   "seoTitle": {
+    "atual": "Rituária Brain+ para que serve? Composição e preço",
+    "proposto": null
+   },
+   "tituloNoResultado": "Rituária Brain+ para que serve? Composição e preço",
+   "larguraPx": {
+    "atual": 519
+   },
+   "gsc3Meses": null,
+   "nota": "A pergunta ganha o ponto de interrogação."
+  },
+  {
+   "slug": "haier-e-boa-marca-de-onde-e",
+   "grupo": "3.1",
+   "loja": "sem loja",
+   "publicado": "2026-11-15",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Haier é boa marca? De onde é, o que vende no Brasil e como é o atendimento",
+    "proposto": "Haier é boa marca? De onde é, o que vende no Brasil e como procurar a assistência"
+   },
+   "seoTitle": {
+    "atual": "Haier é boa marca? De onde é e o que vende no Brasil",
+    "proposto": null
+   },
+   "tituloNoResultado": "Haier é boa marca? De onde é e o que vende no Brasil",
+   "larguraPx": {
+    "atual": 533
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"como é o atendimento\", que o artigo diz não avaliar. Entra o que ele entrega: onde procurar a assistência."
+  },
+  {
+   "slug": "shein-e-confiavel",
+   "grupo": "3.3",
+   "loja": "shein",
+   "publicado": "2026-10-13",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "SHEIN é confiável? Quem opera a loja, a nota no Reclame Aqui, o prazo e a taxa",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "SHEIN é confiável? Reclame Aqui, país, prazo e taxa",
+    "proposto": null
+   },
+   "tituloNoResultado": "SHEIN é confiável? Reclame Aqui, país, prazo e taxa",
+   "larguraPx": {
+    "atual": 507
+   },
+   "gsc3Meses": {
+    "impressoes": 432,
+    "cliques": 0,
+    "posicao": 8.09
+   },
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "shein-ou-aliexpress-qual-escolher",
+   "grupo": "3.1",
+   "loja": "shein+aliexpress",
+   "publicado": "2026-11-17",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "SHEIN ou AliExpress: qual escolher (frete, prazo, devolução e imposto)",
+    "proposto": "SHEIN ou AliExpress: qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN ou AliExpress: qual escolher para comprar?",
+    "proposto": null
+   },
+   "tituloNoResultado": "SHEIN ou AliExpress: qual escolher para comprar?",
+   "larguraPx": {
+    "atual": 492
+   },
+   "gsc3Meses": null,
+   "nota": "Saem os critérios entre parênteses, que estão no subtítulo."
+  },
+  {
+   "slug": "shein-ou-shopee-temu",
+   "grupo": "3.1",
+   "loja": "shein+shopee",
+   "publicado": "2026-10-13",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "SHEIN ou Shopee: qual escolher para comprar roupa (prazo, devolução e imposto)",
+    "proposto": "SHEIN ou Shopee: qual escolher para comprar roupa?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN ou Shopee: qual escolher para comprar roupa?",
+    "proposto": null
+   },
+   "tituloNoResultado": "SHEIN ou Shopee: qual escolher para comprar roupa?",
+   "larguraPx": {
+    "atual": 529
+   },
+   "gsc3Meses": {
+    "impressoes": 3908,
+    "cliques": 4,
+    "posicao": 7.48
+   },
+   "nota": "Saem os critérios entre parênteses, que estão no subtítulo."
+  },
+  {
+   "slug": "shein-ou-temu-qual-escolher",
+   "grupo": "3.1",
+   "loja": "shein+temu",
+   "publicado": "2026-11-17",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "SHEIN ou Temu: qual escolher (frete, prazo, devolução e imposto)",
+    "proposto": "SHEIN ou Temu: qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "SHEIN ou Temu: qual escolher para comprar?",
+    "proposto": null
+   },
+   "tituloNoResultado": "SHEIN ou Temu: qual escolher para comprar?",
+   "larguraPx": {
+    "atual": 446
+   },
+   "gsc3Meses": null,
+   "nota": "Saem os critérios entre parênteses, que estão no subtítulo."
+  },
+  {
+   "slug": "simple-organic-e-boa",
+   "grupo": "3.3",
+   "loja": "simple-organic",
+   "publicado": "2026-11-03",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Simple Organic é boa? Tudo que você precisa saber antes de comprar",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Simple Organic é boa? Linhas, séruns e preços",
+    "proposto": null
+   },
+   "tituloNoResultado": "Simple Organic é boa? Linhas, séruns e preços",
+   "larguraPx": {
+    "atual": 460
+   },
+   "gsc3Meses": null,
+   "nota": "Exceção da Trilha A (decisão de 02/12): a fórmula fica no H1 dos guias de marca `oceane-e-boa` e `simple-organic-e-boa`."
+  },
+  {
+   "slug": "simple-organic-e-confiavel",
+   "grupo": "3.3",
+   "loja": "simple-organic",
+   "publicado": "2026-11-03",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Simple Organic é confiável? CNPJ, Hypera, site oficial, lojas e trocas",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Simple Organic é confiável? CNPJ, site oficial e trocas",
+    "proposto": null
+   },
+   "tituloNoResultado": "Simple Organic é confiável? CNPJ, site oficial e trocas",
+   "larguraPx": {
+    "atual": 533
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e a lista depois do ponto de interrogação são as provas que o artigo traz, o que a regra permite em artigo de confiança."
+  },
+  {
+   "slug": "skelt-e-boa",
+   "grupo": "3.3",
+   "loja": "skelt",
+   "publicado": "2026-11-04",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Skelt é boa? Autobronzeadores, body splash e o que vale comprar da marca",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Skelt é boa? Autobronzeador, body splash e hidratante",
+    "proposto": null
+   },
+   "tituloNoResultado": "Skelt é boa? Autobronzeador, body splash e hidratante",
+   "larguraPx": {
+    "atual": 543
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "starlink-e-confiavel",
+   "grupo": "3.3",
+   "loja": "starlink",
+   "publicado": "2026-11-19",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Starlink é confiável? Como achar o site oficial e conferir quem vende",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Starlink é confiável? Site oficial e golpes",
+    "proposto": null
+   },
+   "tituloNoResultado": "Starlink é confiável? Site oficial e golpes",
+   "larguraPx": {
+    "atual": 394
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o resto é a tarefa do leitor nesse caso: achar o site oficial e conferir quem vende. Para a onda dos títulos de busca: o título de busca promete \"golpes\", e a palavra aparece uma vez no artigo."
+  },
+  {
+   "slug": "starlink-fidelidade-como-cancelar",
+   "grupo": "3.3",
+   "loja": "starlink",
+   "publicado": "2026-11-19",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Starlink tem fidelidade? Quando há contrato de 12 meses e como cancelar",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Starlink tem fidelidade? Contrato e cancelamento",
+    "proposto": null
+   },
+   "tituloNoResultado": "Starlink tem fidelidade? Contrato e cancelamento",
+   "larguraPx": {
+    "atual": 492
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a dúvida do leitor, e o resto do título é a resposta que o artigo dá."
+  },
+  {
+   "slug": "starlink-mini-ou-padrao-qual-escolher",
+   "grupo": "3.1",
+   "loja": "starlink",
+   "publicado": "2026-11-24",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Starlink Mini (Mini X) ou Padrão (Standard V4)? Diferenças, roteador, consumo e qual escolher",
+    "proposto": "Starlink Mini (Mini X) ou Padrão (Standard V4): qual escolher?"
+   },
+   "seoTitle": {
+    "atual": "Starlink Mini ou Padrão (Standard): qual escolher?",
+    "proposto": null
+   },
+   "tituloNoResultado": "Starlink Mini ou Padrão (Standard): qual escolher?",
+   "larguraPx": {
+    "atual": 489
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"Diferenças, roteador, consumo\". Os nomes do pedido ficam entre parênteses, como hoje."
+  },
+  {
+   "slug": "starlink-vale-a-pena",
+   "grupo": "3.3",
+   "loja": "starlink",
+   "publicado": "2026-11-19",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Starlink vale a pena? Conta real, fibra instável e uso como backup",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Starlink vale a pena? Preço, fibra ruim e backup",
+    "proposto": null
+   },
+   "tituloNoResultado": "Starlink vale a pena? Preço, fibra ruim e backup",
+   "larguraPx": {
+    "atual": 466
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método. Um conferente leu \"conta real\" como promessa de fatura nossa; o artigo traz o custo em 12 meses pelos planos que testamos no pedido. Fica, com a família."
+  },
+  {
+   "slug": "fita-up-cuidados-cola-pele-agua",
+   "grupo": "3.1",
+   "loja": "toda-up",
+   "publicado": "2026-11-06",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Fita Up não cola ou descola? Pele, alergia, suor, água e quanto dura",
+    "proposto": "Fita Up não cola ou descola? Por que acontece, se dá alergia, se pode molhar e quanto tempo dura"
+   },
+   "seoTitle": {
+    "atual": "Fita Up descola? Alergia, suor, água e quanto dura",
+    "proposto": null
+   },
+   "tituloNoResultado": "Fita Up descola? Alergia, suor, água e quanto dura",
+   "larguraPx": {
+    "atual": 494
+   },
+   "gsc3Meses": null,
+   "nota": "A fila de substantivos vira as dúvidas que os capítulos respondem. \"Suor\" e \"água\" seguem no título de busca."
+  },
+  {
+   "slug": "skinup-marca-na-roupa",
+   "grupo": "3.3",
+   "loja": "toda-up",
+   "publicado": "2026-11-08",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "SkinUp marca na roupa? O que muda entre Top, Clássico, calcinhas e Cotton Up",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "SkinUp marca na roupa? Top, Clássico e calcinhas",
+    "proposto": null
+   },
+   "tituloNoResultado": "SkinUp marca na roupa? Top, Clássico e calcinhas",
+   "larguraPx": {
+    "atual": 490
+   },
+   "gsc3Meses": null,
+   "nota": "Já é a dúvida do leitor, e o resto do título é a resposta que o artigo dá."
+  },
+  {
+   "slug": "toda-up-e-boa",
+   "grupo": "3.3",
+   "loja": "toda-up",
+   "publicado": "2026-11-04",
+   "familia": false,
+   "decisao": "Manter",
+   "title": {
+    "atual": "Toda Up é boa? Sutiãs, segunda pele, Fita Up e kits: o que vale comprar da marca",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "Toda Up é boa? Sutiã Comfort, SkinUp e Fita Up",
+    "proposto": null
+   },
+   "tituloNoResultado": "Toda Up é boa? Sutiã Comfort, SkinUp e Fita Up",
+   "larguraPx": {
+    "atual": 468
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "stylekorean-e-confiavel",
+   "grupo": "3.3",
+   "loja": "yesstyle",
+   "publicado": "2026-11-09",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "StyleKorean é confiável? A empresa é real; as queixas são de entrega, taxa e reembolso",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "StyleKorean é confiável? Nota, queixas e o que conferir",
+    "proposto": null
+   },
+   "tituloNoResultado": "StyleKorean é confiável? Nota, queixas e o que conferir",
+   "larguraPx": {
+    "atual": 547
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta e já dá a resposta do artigo. Para a onda dos títulos de busca: o título de busca fecha com \"o que conferir\"."
+  },
+  {
+   "slug": "yesstyle-ou-stylekorean",
+   "grupo": "3.1",
+   "loja": "yesstyle",
+   "publicado": "2026-11-09",
+   "familia": true,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "YesStyle ou StyleKorean: qual compensa pro seu bolso? Comparação direta",
+    "proposto": "YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?"
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou StyleKorean: qual compensa? Preços e frete",
+    "proposto": null
+   },
+   "tituloNoResultado": "YesStyle ou StyleKorean: qual compensa? Preços e frete",
+   "larguraPx": {
+    "atual": 559
+   },
+   "gsc3Meses": null,
+   "nota": "Saem \"pro seu bolso\", que reduz a escolha ao preço, e \"Comparação direta\"."
+  },
+  {
+   "slug": "yesstyle-vale-a-pena",
+   "grupo": "3.3",
+   "loja": "yesstyle",
+   "publicado": "2026-11-25",
+   "familia": true,
+   "decisao": "Manter",
+   "title": {
+    "atual": "YesStyle vale a pena? O que comprar de beleza asiática e quando compensa importar",
+    "proposto": null
+   },
+   "seoTitle": {
+    "atual": "YesStyle vale a pena? K-beauty, entrega e descontos",
+    "proposto": null
+   },
+   "tituloNoResultado": "YesStyle vale a pena? K-beauty, entrega e descontos",
+   "larguraPx": {
+    "atual": 526
+   },
+   "gsc3Meses": null,
+   "nota": "Já pergunta, e o que vem depois são os produtos da marca ou a decisão que o artigo entrega, sem final de método."
+  },
+  {
+   "slug": "bolsas-arezzo-schutz-zz-mall",
+   "grupo": "3.1",
+   "loja": "zz-mall",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "title": {
+    "atual": "Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código",
+    "proposto": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa e quando o código entra?"
+   },
+   "seoTitle": {
+    "atual": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
+    "proposto": null
+   },
+   "tituloNoResultado": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
+   "larguraPx": {
+    "atual": 552
+   },
+   "gsc3Meses": null,
+   "nota": "Sai \"linhas, material declarado e preço com o código\". O artigo dá a regra de quando o código entra (preço único sim; com segundo preço, depende da peça), com as palavras dos capítulos dele."
+  }
+ ]
+}
