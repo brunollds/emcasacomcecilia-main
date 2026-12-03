@@ -99126,7 +99126,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O brinde entra por cima dessa conta. Com qualquer peça na sacola, o bloco \"Brindes disponíveis\" libera uma T-Shirt Oversized Algodão por R$ 0,00, e você escolhe cor e tamanho. Quem compra a Comfort, portanto, leva também uma oversized. A loja não publica as regras do brinde além da faixa do site: confira se ele aparece na sacola antes de pagar.",
-          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa](/reviews/camiseta-clea-store-e-boa)."
+          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?](/reviews/camiseta-clea-store-e-boa)."
         ]
       },
       {
@@ -110810,7 +110810,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-e-confiavel",
     "locale": "pt",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger é confiável? Empresa, reembolso de 30 dias e renovação automática",
+    "title": "Hostinger é confiável? Empresa, 30 dias para pedir reembolso e renovação automática",
     "seoTitle": "Hostinger é confiável? Reembolso e renovação",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -146444,7 +146444,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 599,
     "slug": "camiseta-clea-store-e-boa",
-    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa",
+    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?",
     "seoTitle": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -211029,7 +211029,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-renovacao-cupom-sonar20",
     "locale": "pt",
     "translationKey": "hostinger-renovacao-cupom",
-    "title": "Renovação Hostinger: o cupom SONAR20 vale, quanto custa e até quando pedir reembolso?",
+    "title": "O cupom SONAR20 vale na renovação da Hostinger? Preço e reembolso",
     "seoTitle": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
     "type": "Guia de Decisão",
     "category": "guias-praticos-utilidade",
@@ -343709,7 +343709,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-ou-padrao-qual-escolher",
     "translationKey": "starlink-mini-ou-padrao",
     "locale": "pt",
-    "title": "Starlink Mini (Mini X) ou Padrão (Standard V4): qual escolher?",
+    "title": "Starlink Mini ou Padrão: qual escolher?",
     "seoTitle": "Starlink Mini ou Padrão (Standard): qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -359789,7 +359789,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited vale a pena? O que vem nos 500 GB e quando compensa mais que os planos avulsos",
+    "title": "Proton Unlimited vale a pena? Quando compensa mais que os planos avulsos",
     "seoTitle": "Proton Unlimited vale a pena? O que inclui e preço real",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
