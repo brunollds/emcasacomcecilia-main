@@ -387,7 +387,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-07-21',
       },
       {
-        title: 'DAMIE no Reclame Aqui: o que os dados mostram',
         url: '/reviews/damie-reclame-aqui-o-que-os-dados-mostram',
         type: 'review',
         publishedAt: '2026-06-20',
@@ -1351,7 +1350,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-04',
       },
       {
-        title: 'Le Creuset vale a pena?',
         url: '/reviews/le-creuset-vale-a-pena',
         type: 'review',
         publishedAt: '2026-10-12',
@@ -1362,13 +1360,11 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-26',
       },
       {
-        title: 'Porto Brasil é boa?',
         url: '/reviews/porto-brasil-e-boa',
         type: 'review',
         publishedAt: '2026-10-12',
       },
       {
-        title: 'Mesa posta de Natal: o que precisa e quanto custa',
         url: '/reviews/mesa-posta-natal-o-que-precisa-quanto-custa',
         type: 'review',
         publishedAt: '2026-10-20',
@@ -2737,9 +2733,9 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       { url: '/reviews/cupom-black-skull-como-usar', type: 'review', publishedAt: '2026-10-14' },
-      { title: 'Black Friday Black Skull 2026: qual whey, creatina e pré-treino comprar com o CECILIA10', url: '/reviews/black-friday-black-skull', type: 'review', publishedAt: '2026-10-15' },
+      { url: '/reviews/black-friday-black-skull', type: 'review', publishedAt: '2026-10-15' },
       { url: '/reviews/whey-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
-      { title: 'Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher', url: '/reviews/creatina-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
+      { url: '/reviews/creatina-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
       { url: '/reviews/pre-treino-black-skull-bope-ou-bone-crusher', type: 'review', publishedAt: '2026-10-23' },
       { url: '/reviews/black-skull-e-boa', type: 'review', publishedAt: '2026-11-02' },
       { url: '/reviews/black-skull-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-14' },
