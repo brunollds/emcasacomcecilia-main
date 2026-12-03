@@ -1,0 +1,2155 @@
+{
+ "linhas": [
+  {
+   "n": 1,
+   "slug": "adaptogen-e-boa",
+   "arquivo": "content/reviews/adaptogen-e-boa.json",
+   "title": {
+    "atual": "Adaptogen é boa? Gold Whey, Tasty Iso, creatina e cupom",
+    "proposto": "Adaptogen é boa?"
+   }
+  },
+  {
+   "n": 2,
+   "slug": "arm-fitness-e-boa",
+   "arquivo": "content/reviews/arm-fitness-e-boa.json",
+   "title": {
+    "atual": "Arm Fitness é boa? Leggings, tops e conjuntos de treino: para quem vale a pena",
+    "proposto": "Arm Fitness é boa?"
+   }
+  },
+  {
+   "n": 3,
+   "slug": "bagaggio-e-boa-malas-mochilas",
+   "arquivo": "content/reviews/bagaggio-e-boa-malas-mochilas.json",
+   "title": {
+    "atual": "Bagaggio é boa? Malas, mochilas, garantia e cupom",
+    "proposto": "Bagaggio é boa? Malas que não deixam você na mão"
+   }
+  },
+  {
+   "n": 4,
+   "slug": "barbours-e-boa",
+   "arquivo": "content/reviews/barbours-e-boa.json",
+   "title": {
+    "atual": "Barbour's Beauty é boa? Body splash, linhas, preços e cupom",
+    "proposto": "Barbour's Beauty é boa?"
+   }
+  },
+  {
+   "n": 5,
+   "slug": "baw-clothing-e-boa",
+   "arquivo": "content/reviews/baw-clothing-e-boa.json",
+   "title": {
+    "atual": "BAW Clothing é boa? Camisetas e moletons de streetwear: para quem vale a pena",
+    "proposto": "BAW Clothing é boa?"
+   }
+  },
+  {
+   "n": 6,
+   "slug": "belive-e-boa",
+   "arquivo": "content/reviews/belive-e-boa.json",
+   "title": {
+    "atual": "Belive é boa? Os doces sem açúcar, os salgadinhos, os pães e o que vale comprar da marca",
+    "proposto": "Belive é boa? Prove e Belive"
+   }
+  },
+  {
+   "n": 7,
+   "slug": "biobio-e-boa",
+   "arquivo": "content/reviews/biobio-e-boa.json",
+   "title": {
+    "atual": "BioBio Cosméticos é boa? Bastões, protetor e kits: quando vale a pena comprar",
+    "proposto": "BioBio Cosméticos é boa? Quando o kit sai mais barato"
+   }
+  },
+  {
+   "n": 8,
+   "slug": "black-skull-e-boa",
+   "arquivo": "content/reviews/black-skull-e-boa.json",
+   "title": {
+    "atual": "Black Skull é boa? O whey, a creatina e o que vale comprar da marca",
+    "proposto": "Black Skull é boa? Por qual whey começar"
+   }
+  },
+  {
+   "n": 9,
+   "slug": "bold-snacks-e-boa",
+   "arquivo": "content/reviews/bold-snacks-e-boa.json",
+   "title": {
+    "atual": "BOLD Snacks é boa? O que comprar entre barras, wafers, tubes e whey",
+    "proposto": "BOLD Snacks é boa? O que pedir na primeira compra"
+   }
+  },
+  {
+   "n": 10,
+   "slug": "clea-store-e-boa",
+   "arquivo": "content/reviews/clea-store-e-boa.json",
+   "title": {
+    "atual": "Cléa Store é boa? As camisetas, os bodies, a alfaiataria e o que vale comprar da marca",
+    "proposto": "Cléa Store é boa?"
+   }
+  },
+  {
+   "n": 11,
+   "slug": "colaedecora-e-boa",
+   "arquivo": "content/reviews/colaedecora-e-boa.json",
+   "title": {
+    "atual": "Cola e Decora é boa? Móveis montessorianos, decoração infantil e quando vale a pena",
+    "proposto": "Cola e Decora é boa? O quarto infantil inteiro numa loja só"
+   }
+  },
+  {
+   "n": 12,
+   "slug": "damie-e-boa",
+   "arquivo": "content/reviews/damie-e-boa.json",
+   "title": {
+    "atual": "DAMIE é boa? Poltronas, sofás e o que vale o investimento",
+    "proposto": "DAMIE é boa? O que a gente usa em casa"
+   }
+  },
+  {
+   "n": 13,
+   "slug": "denavita-e-boa",
+   "arquivo": "content/reviews/denavita-e-boa.json",
+   "title": {
+    "atual": "Denavita é boa? Suplementos, kits e o que vale comprar da marca",
+    "proposto": "Denavita é boa? Quanto custa cada suplemento por dia"
+   }
+  },
+  {
+   "n": 14,
+   "slug": "dr-peanut-e-boa",
+   "arquivo": "content/reviews/dr-peanut-e-boa.json",
+   "title": {
+    "atual": "Dr. Peanut é boa? A pasta de amendoim, o whey, os snacks e o que vale comprar da marca",
+    "proposto": "Dr. Peanut é boa?"
+   }
+  },
+  {
+   "n": 15,
+   "slug": "gocase-e-boa",
+   "arquivo": "content/reviews/gocase-e-boa.json",
+   "title": {
+    "atual": "Gocase é boa? Como escolher garrafa térmica, bolsa e capinha",
+    "proposto": "Gocase é boa?"
+   }
+  },
+  {
+   "n": 16,
+   "slug": "haier-e-boa-marca-de-onde-e",
+   "arquivo": "content/reviews/haier-e-boa-marca-de-onde-e.json",
+   "title": {
+    "atual": "Haier é boa marca? De onde é, o que vende no Brasil e como procurar a assistência",
+    "proposto": "Haier é boa marca? De onde ela é?"
+   }
+  },
+  {
+   "n": 17,
+   "slug": "holyfoods-e-boa",
+   "arquivo": "content/reviews/holyfoods-e-boa.json",
+   "title": {
+    "atual": "HolyFoods é boa? Sopas, risotos, macarrões, preços e cupom",
+    "proposto": "HolyFoods é boa? Comida que fica na despensa, sem freezer"
+   }
+  },
+  {
+   "n": 18,
+   "slug": "i-wanna-sleep-e-boa",
+   "arquivo": "content/reviews/i-wanna-sleep-e-boa.json",
+   "title": {
+    "atual": "I Wanna Sleep é boa? Travesseiros, melatonina e o que vale comprar da marca",
+    "proposto": "I Wanna Sleep é boa?"
+   }
+  },
+  {
+   "n": 19,
+   "slug": "la-ganexa-e-boa",
+   "arquivo": "content/reviews/la-ganexa-e-boa.json",
+   "title": {
+    "atual": "La Ganexa é boa? Pastas de amendoim, doce de leite, ingredientes e cupom",
+    "proposto": "La Ganexa é boa?"
+   }
+  },
+  {
+   "n": 20,
+   "slug": "lamazonie-e-boa",
+   "arquivo": "content/reviews/lamazonie-e-boa.json",
+   "title": {
+    "atual": "L’Amazonie é boa? Sérum de sobrancelhas, linha facial, garantia e cupom",
+    "proposto": "L’Amazonie é boa?"
+   }
+  },
+  {
+   "n": 21,
+   "slug": "lets-eat-it-e-boa",
+   "arquivo": "content/reviews/lets-eat-it-e-boa.json",
+   "title": {
+    "atual": "Let's Eat It é boa? Le Creuset, Porto Brasil, mesa posta e o que a loja vende",
+    "proposto": "Let's Eat It é boa? A loja para montar a cozinha dos sonhos"
+   }
+  },
+  {
+   "n": 22,
+   "slug": "mais-mu-e-boa",
+   "arquivo": "content/reviews/mais-mu-e-boa.json",
+   "title": {
+    "atual": "Mais Mu é boa? O whey, o Exquenta, as barras e o que vale comprar da marca",
+    "proposto": "Mais Mu é boa? Sabores diferentes do que se encontra por aí"
+   }
+  },
+  {
+   "n": 23,
+   "slug": "max-titanium-e-boa",
+   "arquivo": "content/reviews/max-titanium-e-boa.json",
+   "title": {
+    "atual": "Max Titanium é boa? O whey, a creatina e o que vale comprar da marca",
+    "proposto": "Max Titanium é boa? Os dois wheys que mais compensam"
+   }
+  },
+  {
+   "n": 24,
+   "slug": "petz-e-boa",
+   "arquivo": "content/reviews/petz-e-boa.json",
+   "title": {
+    "atual": "Petz é boa? Quando vale a pena comprar no site e no app, e como pagar menos",
+    "proposto": "Petz é boa? Tudo do pet num lugar só"
+   }
+  },
+  {
+   "n": 25,
+   "slug": "pinkcheeks-e-boa",
+   "arquivo": "content/reviews/pinkcheeks-e-boa.json",
+   "title": {
+    "atual": "Pink Cheeks é boa? Como escolher entre Pink Stick, Pro Stick e Clear Stick",
+    "proposto": "Pink Cheeks é boa?"
+   }
+  },
+  {
+   "n": 26,
+   "slug": "probiotica-e-boa",
+   "arquivo": "content/reviews/probiotica-e-boa.json",
+   "title": {
+    "atual": "Probiótica é boa? O whey, a creatina e o que vale comprar da marca",
+    "proposto": "Probiótica é boa?"
+   }
+  },
+  {
+   "n": 27,
+   "slug": "prohall-e-boa",
+   "arquivo": "content/reviews/prohall-e-boa.json",
+   "title": {
+    "atual": "Prohall é boa? Select One, Burix One e as linhas de tratamento: para quem vale a pena",
+    "proposto": "Prohall é boa? Qual linha combina com o seu cabelo"
+   }
+  },
+  {
+   "n": 28,
+   "slug": "rituaria-e-boa",
+   "arquivo": "content/reviews/rituaria-e-boa.json",
+   "title": {
+    "atual": "Rituária é boa? 4Mag, Prebiótica, NAC e o que vale comprar da marca",
+    "proposto": "Rituária é boa?"
+   }
+  },
+  {
+   "n": 29,
+   "slug": "skelt-e-boa",
+   "arquivo": "content/reviews/skelt-e-boa.json",
+   "title": {
+    "atual": "Skelt é boa? Autobronzeadores, body splash e o que vale comprar da marca",
+    "proposto": "Skelt é boa? Um kit para começar sem erro"
+   }
+  },
+  {
+   "n": 30,
+   "slug": "toda-up-e-boa",
+   "arquivo": "content/reviews/toda-up-e-boa.json",
+   "title": {
+    "atual": "Toda Up é boa? Sutiãs, segunda pele, Fita Up e kits: o que vale comprar da marca",
+    "proposto": "Toda Up é boa? Qual peça resolve cada roupa"
+   }
+  },
+  {
+   "n": 31,
+   "slug": "yesstyle-vale-a-pena",
+   "arquivo": "content/reviews/yesstyle-vale-a-pena.json",
+   "title": {
+    "atual": "YesStyle vale a pena? O que comprar de beleza asiática e quando compensa importar",
+    "proposto": "YesStyle vale a pena? Quando compensa importar"
+   }
+  },
+  {
+   "n": 32,
+   "slug": "hostinger-e-boa",
+   "arquivo": "content/reviews/hostinger-e-boa.json",
+   "title": {
+    "atual": "Hostinger é boa? O que uso e para quem cada serviço compensa",
+    "proposto": "Hostinger é boa? Este site está nela desde 2024"
+   }
+  },
+  {
+   "n": 33,
+   "slug": "shein-vale-a-pena",
+   "arquivo": "content/reviews/shein-vale-a-pena.json",
+   "title": {
+    "atual": "SHEIN vale a pena? Quando compensa comprar e quando é melhor passar",
+    "proposto": "SHEIN vale a pena?"
+   }
+  },
+  {
+   "n": 34,
+   "slug": "arm-fitness-e-confiavel",
+   "arquivo": "content/reviews/arm-fitness-e-confiavel.json",
+   "title": {
+    "atual": "Arm Fitness é confiável? CNPJ, entrega e regras de troca",
+    "proposto": "Arm Fitness é confiável?"
+   }
+  },
+  {
+   "n": 35,
+   "slug": "bagaggio-e-confiavel",
+   "arquivo": "content/reviews/bagaggio-e-confiavel.json",
+   "title": {
+    "atual": "Bagaggio é confiável? Empresa, CNPJ, site oficial e garantia",
+    "proposto": "Bagaggio é confiável?"
+   }
+  },
+  {
+   "n": 36,
+   "slug": "barbours-e-confiavel",
+   "arquivo": "content/reviews/barbours-e-confiavel.json",
+   "title": {
+    "atual": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução",
+    "proposto": "Barbour's Beauty é confiável?"
+   }
+  },
+  {
+   "n": 37,
+   "slug": "baw-clothing-e-confiavel",
+   "arquivo": "content/reviews/baw-clothing-e-confiavel.json",
+   "title": {
+    "atual": "BAW Clothing é confiável? De quem é a marca, CNPJ, entrega e trocas",
+    "proposto": "BAW Clothing é confiável? A marca voltou para os fundadores"
+   }
+  },
+  {
+   "n": 38,
+   "slug": "belive-e-confiavel",
+   "arquivo": "content/reviews/belive-e-confiavel.json",
+   "title": {
+    "atual": "Belive é confiável? Quem vende, CNPJ, trocas, frete e onde comprar",
+    "proposto": "Belive é confiável?"
+   }
+  },
+  {
+   "n": 39,
+   "slug": "biobio-e-confiavel",
+   "arquivo": "content/reviews/biobio-e-confiavel.json",
+   "title": {
+    "atual": "BioBio é confiável? Quem vende, Reclame Aqui, entrega e trocas",
+    "proposto": "BioBio é confiável?"
+   }
+  },
+  {
+   "n": 40,
+   "slug": "black-skull-e-confiavel",
+   "arquivo": "content/reviews/black-skull-e-confiavel.json",
+   "title": {
+    "atual": "Black Skull é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": "Black Skull é confiável? É brasileira, apesar do USA no nome"
+   }
+  },
+  {
+   "n": 41,
+   "slug": "bold-snacks-e-confiavel",
+   "arquivo": "content/reviews/bold-snacks-e-confiavel.json",
+   "title": {
+    "atual": "BOLD Snacks é confiável? CNPJ, Ferrero, site oficial e trocas",
+    "proposto": "BOLD Snacks é confiável? A Ferrero comprou a marca?"
+   }
+  },
+  {
+   "n": 42,
+   "slug": "clea-store-e-confiavel",
+   "arquivo": "content/reviews/clea-store-e-confiavel.json",
+   "title": {
+    "atual": "Cléa Store é confiável? Quem vende, site oficial, trocas e reputação",
+    "proposto": "Cléa Store é confiável?"
+   }
+  },
+  {
+   "n": 43,
+   "slug": "colaedecora-e-confiavel",
+   "arquivo": "content/reviews/colaedecora-e-confiavel.json",
+   "title": {
+    "atual": "Cola e Decora é confiável? Quem vende, Reclame Aqui, prazo de entrega e trocas",
+    "proposto": "Cola e Decora é confiável?"
+   }
+  },
+  {
+   "n": 44,
+   "slug": "denavita-e-confiavel",
+   "arquivo": "content/reviews/denavita-e-confiavel.json",
+   "title": {
+    "atual": "Denavita é confiável? CNPJ, prazo de entrega e trocas",
+    "proposto": "Denavita é confiável?"
+   }
+  },
+  {
+   "n": 45,
+   "slug": "dr-peanut-e-confiavel",
+   "arquivo": "content/reviews/dr-peanut-e-confiavel.json",
+   "title": {
+    "atual": "Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete",
+    "proposto": "Dr. Peanut é confiável? É do mesmo grupo da Max Titanium"
+   }
+  },
+  {
+   "n": 46,
+   "slug": "gocase-e-confiavel",
+   "arquivo": "content/reviews/gocase-e-confiavel.json",
+   "title": {
+    "atual": "Gocase é confiável? Quem vende, como entrega e como faz trocas",
+    "proposto": "Gocase é confiável? Dá para trocar item personalizado?"
+   }
+  },
+  {
+   "n": 47,
+   "slug": "holyfoods-e-confiavel",
+   "arquivo": "content/reviews/holyfoods-e-confiavel.json",
+   "title": {
+    "atual": "HolyFoods é confiável? CNPJ, site oficial, entrega e a garantia de 30 dias",
+    "proposto": "HolyFoods é confiável? Dá para devolver até o que você provou"
+   }
+  },
+  {
+   "n": 48,
+   "slug": "hostinger-e-confiavel",
+   "arquivo": "content/reviews/hostinger-e-confiavel.json",
+   "title": {
+    "atual": "Hostinger é confiável? Empresa, 30 dias para pedir reembolso e renovação automática",
+    "proposto": "Hostinger é confiável?"
+   }
+  },
+  {
+   "n": 49,
+   "slug": "i-wanna-sleep-e-confiavel",
+   "arquivo": "content/reviews/i-wanna-sleep-e-confiavel.json",
+   "title": {
+    "atual": "I Wanna Sleep é confiável? CNPJ, lojas físicas, Sleeptest e regras de troca",
+    "proposto": "I Wanna Sleep é confiável?"
+   }
+  },
+  {
+   "n": 50,
+   "slug": "insider-store-e-confiavel",
+   "arquivo": "content/reviews/insider-store-e-confiavel.json",
+   "title": {
+    "atual": "Insider Store é confiável? CNPJ, loja física, trocas e reputação",
+    "proposto": "Insider Store é confiável?"
+   }
+  },
+  {
+   "n": 51,
+   "slug": "la-ganexa-e-confiavel",
+   "arquivo": "content/reviews/la-ganexa-e-confiavel.json",
+   "title": {
+    "atual": "La Ganexa é confiável? De onde é, site oficial, entrega e trocas",
+    "proposto": "La Ganexa é confiável?"
+   }
+  },
+  {
+   "n": 52,
+   "slug": "lamazonie-e-confiavel",
+   "arquivo": "content/reviews/lamazonie-e-confiavel.json",
+   "title": {
+    "atual": "L’Amazonie é confiável? CNPJ, Anvisa, garantia de 60 dias e devolução",
+    "proposto": "L’Amazonie é confiável? A garantia devolve o dinheiro?"
+   }
+  },
+  {
+   "n": 53,
+   "slug": "lejour-e-confiavel",
+   "arquivo": "content/reviews/lejour-e-confiavel.json",
+   "title": {
+    "atual": "Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques",
+    "proposto": "Lejour é confiável? Como o dinheiro dos presentes chega ao casal"
+   }
+  },
+  {
+   "n": 54,
+   "slug": "mais-mu-e-confiavel",
+   "arquivo": "content/reviews/mais-mu-e-confiavel.json",
+   "title": {
+    "atual": "Mais Mu é confiável? Empresa, CNPJ, site oficial e trocas",
+    "proposto": "Mais Mu é confiável?"
+   }
+  },
+  {
+   "n": 55,
+   "slug": "max-titanium-e-confiavel",
+   "arquivo": "content/reviews/max-titanium-e-confiavel.json",
+   "title": {
+    "atual": "Max Titanium é confiável? De quem é a marca, site oficial, trocas e reputação",
+    "proposto": "Max Titanium é confiável?"
+   }
+  },
+  {
+   "n": 56,
+   "slug": "nestle-nutre-e-confiavel",
+   "arquivo": "content/reviews/nestle-nutre-e-confiavel.json",
+   "title": {
+    "atual": "Nestlé Nutre é confiável? É a loja oficial da Nestlé: CNPJ, SAC, entrega e devolução",
+    "proposto": "Nestlé Nutre é confiável? É a loja oficial da Nestlé"
+   }
+  },
+  {
+   "n": 57,
+   "slug": "oceane-e-confiavel",
+   "arquivo": "content/reviews/oceane-e-confiavel.json",
+   "title": {
+    "atual": "Océane é confiável? Quem vende, onde comprar, pagamento e trocas",
+    "proposto": "Océane é confiável?"
+   }
+  },
+  {
+   "n": 58,
+   "slug": "petz-e-confiavel",
+   "arquivo": "content/reviews/petz-e-confiavel.json",
+   "title": {
+    "atual": "Petz é confiável? CNPJ, fusão com a Cobasi, entrega e trocas",
+    "proposto": "Petz é confiável? Ela e a Cobasi agora são do mesmo grupo"
+   }
+  },
+  {
+   "n": 59,
+   "slug": "pinkcheeks-e-confiavel",
+   "arquivo": "content/reviews/pinkcheeks-e-confiavel.json",
+   "title": {
+    "atual": "Pink Cheeks é confiável? Quem vende, nota no Reclame Aqui e trocas",
+    "proposto": "Pink Cheeks é confiável?"
+   }
+  },
+  {
+   "n": 60,
+   "slug": "probiotica-e-confiavel",
+   "arquivo": "content/reviews/probiotica-e-confiavel.json",
+   "title": {
+    "atual": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+    "proposto": "Probiótica é confiável?"
+   }
+  },
+  {
+   "n": 61,
+   "slug": "prohall-e-confiavel",
+   "arquivo": "content/reviews/prohall-e-confiavel.json",
+   "title": {
+    "atual": "Prohall é confiável? CNPJ, site oficial, entrega e trocas",
+    "proposto": "Prohall é confiável?"
+   }
+  },
+  {
+   "n": 62,
+   "slug": "rituaria-e-confiavel",
+   "arquivo": "content/reviews/rituaria-e-confiavel.json",
+   "title": {
+    "atual": "Rituária é confiável? CNPJ, Anvisa, pagamento e trocas",
+    "proposto": "Rituária é confiável?"
+   }
+  },
+  {
+   "n": 63,
+   "slug": "shein-e-confiavel",
+   "arquivo": "content/reviews/shein-e-confiavel.json",
+   "title": {
+    "atual": "SHEIN é confiável? Quem opera a loja, a nota no Reclame Aqui, o prazo e a taxa",
+    "proposto": "SHEIN é confiável? É seguro pagar por lá?"
+   }
+  },
+  {
+   "n": 64,
+   "slug": "simple-organic-e-confiavel",
+   "arquivo": "content/reviews/simple-organic-e-confiavel.json",
+   "title": {
+    "atual": "Simple Organic é confiável? CNPJ, Hypera, site oficial, lojas e trocas",
+    "proposto": "Simple Organic é confiável? A marca é da Hypera"
+   }
+  },
+  {
+   "n": 65,
+   "slug": "skelt-e-confiavel",
+   "arquivo": "content/reviews/skelt-e-confiavel.json",
+   "title": {
+    "atual": "Skelt é confiável? Empresa, CNPJ, site oficial e trocas",
+    "proposto": "Skelt é confiável?"
+   }
+  },
+  {
+   "n": 66,
+   "slug": "starlink-e-confiavel",
+   "arquivo": "content/reviews/starlink-e-confiavel.json",
+   "title": {
+    "atual": "Starlink é confiável? Como achar o site oficial e conferir quem vende",
+    "proposto": "Starlink é confiável? Como achar o site oficial"
+   }
+  },
+  {
+   "n": 67,
+   "slug": "stylekorean-e-confiavel",
+   "arquivo": "content/reviews/stylekorean-e-confiavel.json",
+   "title": {
+    "atual": "StyleKorean é confiável? A empresa é real; as queixas são de entrega, taxa e reembolso",
+    "proposto": "StyleKorean é confiável?"
+   }
+  },
+  {
+   "n": 68,
+   "slug": "toda-up-e-confiavel",
+   "arquivo": "content/reviews/toda-up-e-confiavel.json",
+   "title": {
+    "atual": "Fita Up (Toda Up) é confiável? Empresa, CNPJ, site oficial e trocas",
+    "proposto": "Fita Up é confiável? Agora a marca se chama Toda Up"
+   }
+  },
+  {
+   "n": 69,
+   "slug": "yesstyle-e-confiavel",
+   "arquivo": "content/reviews/yesstyle-e-confiavel.json",
+   "title": {
+    "atual": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
+    "proposto": "YesStyle é confiável? Os produtos são originais?"
+   }
+  },
+  {
+   "n": 70,
+   "slug": "zz-mall-e-boa",
+   "arquivo": "content/reviews/zz-mall-e-boa.json",
+   "title": {
+    "atual": "ZZ Mall é confiável? De quem é a loja e como funciona a devolução",
+    "proposto": "ZZ Mall é confiável? É a loja do grupo da Arezzo"
+   }
+  },
+  {
+   "n": 71,
+   "slug": "arm-fitness-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/arm-fitness-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Arm Fitness no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
+    "proposto": "Arm Fitness no Reclame Aqui: o primeiro lugar em moda fitness"
+   }
+  },
+  {
+   "n": 72,
+   "slug": "bagaggio-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/bagaggio-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Bagaggio no Reclame Aqui: nota, reputação e principais reclamações",
+    "proposto": "Bagaggio no Reclame Aqui: a loja melhorou?"
+   }
+  },
+  {
+   "n": 73,
+   "slug": "barbours-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/barbours-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Barbour's Beauty no Reclame Aqui: a nota, o selo RA1000 e o que mais gera reclamação",
+    "proposto": "Barbour's Beauty no Reclame Aqui: o que o selo RA1000 quer dizer?"
+   }
+  },
+  {
+   "n": 74,
+   "slug": "baw-clothing-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/baw-clothing-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "BAW Clothing no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "BAW Clothing no Reclame Aqui: quanto tempo a loja leva para responder?"
+   }
+  },
+  {
+   "n": 75,
+   "slug": "belive-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/belive-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Belive no Reclame Aqui: nota, reputação e reclamações",
+    "proposto": "Belive no Reclame Aqui: nenhuma reclamação ficou sem resposta"
+   }
+  },
+  {
+   "n": 76,
+   "slug": "black-skull-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/black-skull-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Black Skull no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Black Skull no Reclame Aqui: e se o pedido for extraviado?"
+   }
+  },
+  {
+   "n": 77,
+   "slug": "bold-snacks-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/bold-snacks-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "BOLD Snacks no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "BOLD Snacks no Reclame Aqui: cuidado com o anúncio falso das 48 barras"
+   }
+  },
+  {
+   "n": 78,
+   "slug": "clea-store-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/clea-store-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Cléa Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Cléa Store no Reclame Aqui: como devolver uma peça"
+   }
+  },
+  {
+   "n": 79,
+   "slug": "colaedecora-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/colaedecora-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Cola e Decora no Reclame Aqui: nota 7,1, tempo de resposta e entregas",
+    "proposto": "Cola e Decora no Reclame Aqui: veja o prazo pelo CEP antes de pagar"
+   }
+  },
+  {
+   "n": 80,
+   "slug": "denavita-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/denavita-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Denavita no Reclame Aqui: reputação Ótima, tempo de resposta e entregas",
+    "proposto": "Denavita no Reclame Aqui: a reputação subiu de Boa para Ótima"
+   }
+  },
+  {
+   "n": 81,
+   "slug": "dolce-gusto-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/dolce-gusto-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Dolce Gusto no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
+    "proposto": "Dolce Gusto no Reclame Aqui: você tem 90 dias para avisar que não chegou"
+   }
+  },
+  {
+   "n": 82,
+   "slug": "dr-peanut-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/dr-peanut-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Dr. Peanut no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Dr. Peanut no Reclame Aqui: a queixa é da pasta ou da entrega?"
+   }
+  },
+  {
+   "n": 83,
+   "slug": "gocase-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/gocase-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Gocase no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Gocase no Reclame Aqui: quanto esperar antes de reclamar do atraso?"
+   }
+  },
+  {
+   "n": 84,
+   "slug": "holyfoods-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/holyfoods-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "HolyFoods no Reclame Aqui: nota, reputação e do que as pessoas reclamam",
+    "proposto": "HolyFoods no Reclame Aqui: por que comprar com folga no prazo"
+   }
+  },
+  {
+   "n": 85,
+   "slug": "i-wanna-sleep-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/i-wanna-sleep-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "I Wanna Sleep no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "I Wanna Sleep no Reclame Aqui: quem reclamou voltaria a comprar?"
+   }
+  },
+  {
+   "n": 86,
+   "slug": "insider-store-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/insider-store-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Insider Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Insider Store no Reclame Aqui: cupom vazado pode cancelar o pedido"
+   }
+  },
+  {
+   "n": 87,
+   "slug": "la-ganexa-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/la-ganexa-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "La Ganexa no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "La Ganexa no Reclame Aqui: o que mudou desde 2024"
+   }
+  },
+  {
+   "n": 88,
+   "slug": "lamazonie-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/lamazonie-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "L’Amazonie no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "L’Amazonie no Reclame Aqui: quando o prazo de entrega começa a contar"
+   }
+  },
+  {
+   "n": 89,
+   "slug": "lejour-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/lejour-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Lejour no Reclame Aqui: nota 9,8, reputação Ótima e reclamações",
+    "proposto": "Lejour no Reclame Aqui: por que a nota é quase 10?"
+   }
+  },
+  {
+   "n": 90,
+   "slug": "lets-eat-it-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/lets-eat-it-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Let's Eat It no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Let's Eat It no Reclame Aqui: a loja repõe peça quebrada?"
+   }
+  },
+  {
+   "n": 91,
+   "slug": "mais-mu-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/mais-mu-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Mais Mu no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Mais Mu no Reclame Aqui: a reputação caiu e voltou a Boa"
+   }
+  },
+  {
+   "n": 92,
+   "slug": "max-titanium-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/max-titanium-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Max Titanium no Reclame Aqui: o atraso é o que mais gera queixa"
+   }
+  },
+  {
+   "n": 93,
+   "slug": "oceane-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/oceane-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Océane no Reclame Aqui: a nota e o que mais gera queixa",
+    "proposto": "Océane no Reclame Aqui: dá para comprar com pressa?"
+   }
+  },
+  {
+   "n": 94,
+   "slug": "petz-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/petz-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Petz no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "Petz no Reclame Aqui: por que aparecem dois perfis?"
+   }
+  },
+  {
+   "n": 95,
+   "slug": "pinkcheeks-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/pinkcheeks-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Pink Cheeks no Reclame Aqui: nota, queixas e como falar com a loja",
+    "proposto": "Pink Cheeks no Reclame Aqui: e se o produto vier com defeito?"
+   }
+  },
+  {
+   "n": 96,
+   "slug": "probiotica-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/probiotica-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Probiótica no Reclame Aqui: a nota, o que mais gera reclamação e como falar com a loja",
+    "proposto": "Probiótica no Reclame Aqui: reclamar com ela ou com a Supley?"
+   }
+  },
+  {
+   "n": 97,
+   "slug": "prohall-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/prohall-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Prohall no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "Prohall no Reclame Aqui: o perfil certo é o Prohall Professional"
+   }
+  },
+  {
+   "n": 98,
+   "slug": "rituaria-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/rituaria-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Rituária no Reclame Aqui: nota, reputação e o que mais gera reclamação",
+    "proposto": "Rituária no Reclame Aqui: o selo máximo garante a entrega?"
+   }
+  },
+  {
+   "n": 99,
+   "slug": "shein-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/shein-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "SHEIN no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "SHEIN no Reclame Aqui: o que fazer se o pacote parar"
+   }
+  },
+  {
+   "n": 100,
+   "slug": "simple-organic-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/simple-organic-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Simple Organic no Reclame Aqui: nota, reputação e do que as pessoas reclamam",
+    "proposto": "Simple Organic no Reclame Aqui: a nota junta site, Shopee e lojas físicas"
+   }
+  },
+  {
+   "n": 101,
+   "slug": "skelt-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/skelt-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Skelt no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
+    "proposto": "Skelt no Reclame Aqui: quantos dias você tem para trocar?"
+   }
+  },
+  {
+   "n": 102,
+   "slug": "starlink-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/starlink-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Starlink no Reclame Aqui: a nota, a queda de Ótima para Boa e o que mais gera reclamação",
+    "proposto": "Starlink no Reclame Aqui: a nota mede o atendimento, não o sinal"
+   }
+  },
+  {
+   "n": 103,
+   "slug": "toda-up-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/toda-up-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Toda Up (antiga Fita Up) no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "Toda Up no Reclame Aqui: é a antiga Fita Up"
+   }
+  },
+  {
+   "n": 104,
+   "slug": "zz-mall-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/zz-mall-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "ZZ Mall no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "ZZ Mall no Reclame Aqui: em quanto tempo sai o estorno?"
+   }
+  },
+  {
+   "n": 105,
+   "slug": "yesstyle-trustpilot-nota-reclamacoes",
+   "arquivo": "content/reviews/yesstyle-trustpilot-nota-reclamacoes.json",
+   "title": {
+    "atual": "YesStyle na Trustpilot: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "YesStyle na Trustpilot: do que reclama quem dá uma estrela?"
+   }
+  },
+  {
+   "n": 106,
+   "slug": "assinatura-dolce-gusto-vale-a-pena",
+   "arquivo": "content/reviews/assinatura-dolce-gusto-vale-a-pena.json",
+   "title": {
+    "atual": "Assinatura Dolce Gusto vale a pena? Valor, cupom CECI e máquina grátis",
+    "proposto": "Assinatura Dolce Gusto vale a pena? E a máquina grátis?"
+   }
+  },
+  {
+   "n": 107,
+   "slug": "barra-bold-e-boa",
+   "arquivo": "content/reviews/barra-bold-e-boa.json",
+   "title": {
+    "atual": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube: qual linha vale a pena?",
+    "proposto": "Barra BOLD é boa? Qual das cinco linhas escolher"
+   }
+  },
+  {
+   "n": 108,
+   "slug": "barra-bold-saudavel-rotulo",
+   "arquivo": "content/reviews/barra-bold-saudavel-rotulo.json",
+   "title": {
+    "atual": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha",
+    "proposto": "Barra BOLD é saudável? Quanto açúcar tem cada uma"
+   }
+  },
+  {
+   "n": 109,
+   "slug": "camisa-social-insider-feminina",
+   "arquivo": "content/reviews/camisa-social-insider-feminina.json",
+   "title": {
+    "atual": "Camisa social Insider feminina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
+    "proposto": "Camisa social Insider feminina é boa? Dá para usar aberta, sobre a blusa"
+   }
+  },
+  {
+   "n": 110,
+   "slug": "camiseta-clea-store-e-boa",
+   "arquivo": "content/reviews/camiseta-clea-store-e-boa.json",
+   "title": {
+    "atual": "Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?",
+    "proposto": "Camiseta Cléa Store é boa? Oversized ou Comfort?"
+   }
+  },
+  {
+   "n": 111,
+   "slug": "camiseta-insider-encolhe-como-lavar",
+   "arquivo": "content/reviews/camiseta-insider-encolhe-como-lavar.json",
+   "title": {
+    "atual": "Camiseta Insider encolhe? Como lavar e tirar a mancha da axila",
+    "proposto": "Camiseta Insider encolhe? Como lavar"
+   }
+  },
+  {
+   "n": 112,
+   "slug": "creatina-adaptogen-e-boa",
+   "arquivo": "content/reviews/creatina-adaptogen-e-boa.json",
+   "title": {
+    "atual": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor e qual pote compensa",
+    "proposto": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor: qual escolher?"
+   }
+  },
+  {
+   "n": 113,
+   "slug": "creatina-mais-mu-e-pura",
+   "arquivo": "content/reviews/creatina-mais-mu-e-pura.json",
+   "title": {
+    "atual": "Creatina Mais Mu é pura? Tem Creapure e quanto custa a dose?",
+    "proposto": "Creatina Mais Mu é pura?"
+   }
+  },
+  {
+   "n": 114,
+   "slug": "dr-peanut-e-saudavel",
+   "arquivo": "content/reviews/dr-peanut-e-saudavel.json",
+   "title": {
+    "atual": "Dr. Peanut é saudável? Açúcar, adoçantes, lactose e glúten da pasta, das barras e do whey",
+    "proposto": "Dr. Peanut é saudável?"
+   }
+  },
+  {
+   "n": 115,
+   "slug": "holyfoods-ou-mexidona",
+   "arquivo": "content/reviews/holyfoods-ou-mexidona.json",
+   "title": {
+    "atual": "HolyFoods ou Mexidona: qual escolher? Sopa, risoto e mac lado a lado",
+    "proposto": "HolyFoods ou Mexidona: qual escolher?"
+   }
+  },
+  {
+   "n": 116,
+   "slug": "lets-eat-it-loja-fisica-endereco",
+   "arquivo": "content/reviews/lets-eat-it-loja-fisica-endereco.json",
+   "title": {
+    "atual": "Let's Eat It tem loja física? Endereço, horário e o que dá para fazer na Casa Let's",
+    "proposto": "Let's Eat It tem loja física? Fica na Avenida Pacaembu, em São Paulo"
+   }
+  },
+  {
+   "n": 117,
+   "slug": "magazine-voce-e-confiavel",
+   "arquivo": "content/reviews/magazine-voce-e-confiavel.json",
+   "title": {
+    "atual": "Magazine Você é confiável? É golpe? Como funciona a loja de influenciador do Magalu",
+    "proposto": "Magazine Você é confiável? É golpe?"
+   }
+  },
+  {
+   "n": 118,
+   "slug": "nestle-nutre-produtos-para-que-servem",
+   "arquivo": "content/reviews/nestle-nutre-produtos-para-que-servem.json",
+   "title": {
+    "atual": "Qual Nutren escolher? Senior, Protein, Control ou Active e para que serve cada um",
+    "proposto": "Nutren Senior, Protein, Control ou Active: qual escolher?"
+   }
+  },
+  {
+   "n": 119,
+   "slug": "nutren-creatina-e-boa-comparativo-growth-ftw-cimed",
+   "arquivo": "content/reviews/nutren-creatina-e-boa-comparativo-growth-ftw-cimed.json",
+   "title": {
+    "atual": "Nutren Creatina é boa? Comparativo com Growth, FTW e Cimed (Lavitan)",
+    "proposto": null
+   }
+  },
+  {
+   "n": 120,
+   "slug": "panetone-belive-e-bom",
+   "arquivo": "content/reviews/panetone-belive-e-bom.json",
+   "title": {
+    "atual": "Panetone Belive é bom? Chocotone, zero açúcar adicionado e sem glúten",
+    "proposto": "Panetone Belive é bom? De chocolate ou de frutas?"
+   }
+  },
+  {
+   "n": 121,
+   "slug": "poltronas-reclinaveis-damie-vale-o-investimento",
+   "arquivo": "content/reviews/poltronas-reclinaveis-damie-vale-o-investimento.json",
+   "title": {
+    "atual": "Poltrona reclinável DAMIE vale o investimento? Uso diário, tecido e amamentação",
+    "proposto": "Poltrona reclinável DAMIE vale o investimento? A nossa é usada todo dia"
+   }
+  },
+  {
+   "n": 122,
+   "slug": "pre-treino-exquenta-mais-mu-e-bom",
+   "arquivo": "content/reviews/pre-treino-exquenta-mais-mu-e-bom.json",
+   "title": {
+    "atual": "Pré-treino Exquenta Mais Mu é bom? Sabores, sachê, versão sem cafeína e dose",
+    "proposto": "Pré-treino Exquenta Mais Mu é bom? Tem versão sem cafeína"
+   }
+  },
+  {
+   "n": 123,
+   "slug": "protetor-solar-biobio-e-bom",
+   "arquivo": "content/reviews/protetor-solar-biobio-e-bom.json",
+   "title": {
+    "atual": "Protetor solar BioBio é bom? Mineral FPS 30, infantil FPS 50 e preços",
+    "proposto": "Protetor solar BioBio é bom? Facial ou Kids: qual escolher?"
+   }
+  },
+  {
+   "n": 124,
+   "slug": "qual-cobertor-escolher-guia-linhas-i-wanna-sleep",
+   "arquivo": "content/reviews/qual-cobertor-escolher-guia-linhas-i-wanna-sleep.json",
+   "title": {
+    "atual": "Qual cobertor escolher na I Wanna Sleep? Igloo, Huggy, Puffer Ultralight ou Cozy",
+    "proposto": "Qual cobertor da I Wanna Sleep escolher?"
+   }
+  },
+  {
+   "n": 125,
+   "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep",
+   "arquivo": "content/reviews/qual-travesseiro-escolher-guia-linhas-i-wanna-sleep.json",
+   "title": {
+    "atual": "Qual travesseiro escolher na I Wanna Sleep? Pela posição de dormir, altura e material, não pela linha",
+    "proposto": "Qual travesseiro da I Wanna Sleep escolher? Depende de como você dorme"
+   }
+  },
+  {
+   "n": 126,
+   "slug": "quanto-custa-capsula-dolce-gusto",
+   "arquivo": "content/reviews/quanto-custa-capsula-dolce-gusto.json",
+   "title": {
+    "atual": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
+    "proposto": "Quanto custa cada bebida Dolce Gusto?"
+   }
+  },
+  {
+   "n": 127,
+   "slug": "rituaria-brain-para-que-serve",
+   "arquivo": "content/reviews/rituaria-brain-para-que-serve.json",
+   "title": {
+    "atual": "Rituária Brain+ para que serve? O que vem no frasco e quanto custa",
+    "proposto": "Rituária Brain+ para que serve?"
+   }
+  },
+  {
+   "n": 128,
+   "slug": "skinup-marca-na-roupa",
+   "arquivo": "content/reviews/skinup-marca-na-roupa.json",
+   "title": {
+    "atual": "SkinUp marca na roupa? O que muda entre Top, Clássico, calcinhas e Cotton Up",
+    "proposto": "SkinUp marca na roupa?"
+   }
+  },
+  {
+   "n": 129,
+   "slug": "solucao-pdrn-simple-organic",
+   "arquivo": "content/reviews/solucao-pdrn-simple-organic.json",
+   "title": {
+    "atual": "PDRN da Simple Organic é bom? Para que serve, como usar e quanto custa",
+    "proposto": "PDRN da Simple Organic é bom? Para qual pele ele é indicado"
+   }
+  },
+  {
+   "n": 130,
+   "slug": "starlink-fidelidade-como-cancelar",
+   "arquivo": "content/reviews/starlink-fidelidade-como-cancelar.json",
+   "title": {
+    "atual": "Starlink tem fidelidade? Quando há contrato de 12 meses e como cancelar",
+    "proposto": "Starlink tem fidelidade? Como cancelar"
+   }
+  },
+  {
+   "n": 131,
+   "slug": "starlink-vale-a-pena",
+   "arquivo": "content/reviews/starlink-vale-a-pena.json",
+   "title": {
+    "atual": "Starlink vale a pena? Conta real, fibra instável e uso como backup",
+    "proposto": "Starlink vale a pena? Contratamos para quando a fibra cai"
+   }
+  },
+  {
+   "n": 132,
+   "slug": "tenis-baw-e-bom",
+   "arquivo": "content/reviews/tenis-baw-e-bom.json",
+   "title": {
+    "atual": "Tênis BAW é bom? Modelos, numeração, preços e cupom",
+    "proposto": "Tênis BAW é bom?"
+   }
+  },
+  {
+   "n": 133,
+   "slug": "whey-bold-e-bom",
+   "arquivo": "content/reviews/whey-bold-e-bom.json",
+   "title": {
+    "atual": "Whey BOLD é bom? 450 g, 900 g ou sachê: qual compensa?",
+    "proposto": null
+   }
+  },
+  {
+   "n": 134,
+   "slug": "yesstyle-entrega-no-brasil-e-portugal",
+   "arquivo": "content/reviews/yesstyle-entrega-no-brasil-e-portugal.json",
+   "title": {
+    "atual": "YesStyle entrega no Brasil e em Portugal? Prazo, frete e imposto",
+    "proposto": "YesStyle entrega no Brasil e em Portugal? Em quanto tempo chega"
+   }
+  },
+  {
+   "n": 135,
+   "slug": "proton-vpn-vale-a-pena",
+   "arquivo": "content/reviews/proton-vpn-vale-a-pena.json",
+   "title": {
+    "atual": "Proton VPN vale a pena? Quando ficar no grátis e quando pagar pelo Plus",
+    "proposto": "Proton VPN vale a pena? Quando pagar pelo Plus"
+   }
+  },
+  {
+   "n": 136,
+   "slug": "aliv-head-gel-iws-mascara-termica-enxaqueca",
+   "arquivo": "content/reviews/aliv-head-gel-iws-mascara-termica-enxaqueca.json",
+   "title": {
+    "atual": "Aliv Head Gel IWS: máscara térmica fria ou quente, como usar e para quem serve",
+    "proposto": "Aliv Head Gel IWS: a máscara que você usa fria ou quente"
+   }
+  },
+  {
+   "n": 137,
+   "slug": "alternativas-a-bendu",
+   "arquivo": "content/reviews/alternativas-a-bendu.json",
+   "title": {
+    "atual": "Alternativas à Bendu: salgadinho, wafer, barra, doce de leite e pasta por menos",
+    "proposto": "Alternativas à Bendu: o que comprar no lugar de cada produto"
+   }
+  },
+  {
+   "n": 138,
+   "slug": "alternativas-a-creamy",
+   "arquivo": "content/reviews/alternativas-a-creamy.json",
+   "title": {
+    "atual": "Alternativas à Creamy: retinol, niacinamida e gel de limpeza por menos",
+    "proposto": "Alternativas à Creamy: três produtos por menos"
+   }
+  },
+  {
+   "n": 139,
+   "slug": "alternativas-a-creatina-da-growth",
+   "arquivo": "content/reviews/alternativas-a-creatina-da-growth.json",
+   "title": {
+    "atual": "Alternativas à creatina da Growth: pó, sachê e cápsula",
+    "proposto": "Alternativas à creatina da Growth: qual custa menos por grama?"
+   }
+  },
+  {
+   "n": 140,
+   "slug": "alternativas-a-donna-carioca",
+   "arquivo": "content/reviews/alternativas-a-donna-carioca.json",
+   "title": {
+    "atual": "Alternativas à Donna Carioca: 4 lojas para comparar preços, modelos e tamanhos",
+    "proposto": "Alternativas à Donna Carioca: quatro lojas para comparar"
+   }
+  },
+  {
+   "n": 141,
+   "slug": "assinatura-dolce-gusto-como-funciona",
+   "arquivo": "content/reviews/assinatura-dolce-gusto-como-funciona.json",
+   "title": {
+    "atual": "Assinatura Dolce Gusto: como funciona, regras e como cancelar",
+    "proposto": "Como funciona a assinatura Dolce Gusto?"
+   }
+  },
+  {
+   "n": 142,
+   "slug": "autobronzeador-skelt-como-usar",
+   "arquivo": "content/reviews/autobronzeador-skelt-como-usar.json",
+   "title": {
+    "atual": "Como usar o autobronzeador Skelt: passo a passo, tempo de ação e se mancha a roupa",
+    "proposto": "Como usar o autobronzeador Skelt sem manchar a roupa"
+   }
+  },
+  {
+   "n": 143,
+   "slug": "bagaggio-garantia-vitalicia",
+   "arquivo": "content/reviews/bagaggio-garantia-vitalicia.json",
+   "title": {
+    "atual": "Garantia vitalícia Bagaggio: o que cobre, o que não cobre e como acionar",
+    "proposto": "Garantia vitalícia Bagaggio: o que ela cobre?"
+   }
+  },
+  {
+   "n": 144,
+   "slug": "barra-de-proteina-black-skull-whey-bar",
+   "arquivo": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+   "title": {
+    "atual": "Whey Bar Gourmet Zero Black Skull: lactose, açúcar, sabores e preço por barra",
+    "proposto": "Whey Bar Gourmet Zero da Black Skull tem açúcar?"
+   }
+  },
+  {
+   "n": 145,
+   "slug": "base-biobio-bastao-cores",
+   "arquivo": "content/reviews/base-biobio-bastao-cores.json",
+   "title": {
+    "atual": "Base BioBio em bastão: os 8 tons, o FPS 33 e como escolher a cor",
+    "proposto": "Base BioBio em bastão: qual dos oito tons é o seu?"
+   }
+  },
+  {
+   "n": 146,
+   "slug": "bicama-infantil-colaedecora-theo-nina",
+   "arquivo": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+   "title": {
+    "atual": "Bicama infantil Cola e Decora (Theo e Nina) e Cama Theo: medidas, colchão auxiliar e carga",
+    "proposto": "Bicama Theo, Bicama Nina ou Cama Theo: qual escolher na Cola e Decora?"
+   }
+  },
+  {
+   "n": 147,
+   "slug": "biomask-prohall-para-que-serve",
+   "arquivo": "content/reviews/biomask-prohall-para-que-serve.json",
+   "title": {
+    "atual": "Biomask Prohall: para que serve, como usar e quanto custa cada tamanho",
+    "proposto": "Biomask Prohall: para que serve?"
+   }
+  },
+  {
+   "n": 148,
+   "slug": "body-splash-skelt-milos-breeze",
+   "arquivo": "content/reviews/body-splash-skelt-milos-breeze.json",
+   "title": {
+    "atual": "Body Splash Skelt Milos Breeze: notas, kits e preço",
+    "proposto": "Body Splash Skelt Milos Breeze: que cheiro ele tem?"
+   }
+  },
+  {
+   "n": 149,
+   "slug": "body-splash-skelt-solar-muse",
+   "arquivo": "content/reviews/body-splash-skelt-solar-muse.json",
+   "title": {
+    "atual": "Body Splash Skelt Solar Muse: notas, kits e preço",
+    "proposto": "Body Splash Skelt Solar Muse: avulso ou no kit?"
+   }
+  },
+  {
+   "n": 150,
+   "slug": "bolinho-kids-belive-lancheira",
+   "arquivo": "content/reviews/bolinho-kids-belive-lancheira.json",
+   "title": {
+    "atual": "Bolinho kids da Belive para a lancheira: calorias, açúcar, adoçantes e preço",
+    "proposto": "Bolinho kids da Belive na lancheira: quanto açúcar tem?"
+   }
+  },
+  {
+   "n": 151,
+   "slug": "cafe-au-lait-dolce-gusto",
+   "arquivo": "content/reviews/cafe-au-lait-dolce-gusto.json",
+   "title": {
+    "atual": "Café au Lait Dolce Gusto: tem açúcar, quantos ml, calorias e ingredientes",
+    "proposto": "Café au Lait Dolce Gusto tem açúcar?"
+   }
+  },
+  {
+   "n": 152,
+   "slug": "calca-para-viagem-de-aviao",
+   "arquivo": "content/reviews/calca-para-viagem-de-aviao.json",
+   "title": {
+    "atual": "Calça para viagem de avião: o que olhar no tecido, no cós e nos bolsos",
+    "proposto": "Calça para viagem de avião: como escolher a mais confortável"
+   }
+  },
+  {
+   "n": 153,
+   "slug": "camiseta-que-nao-amassa",
+   "arquivo": "content/reviews/camiseta-que-nao-amassa.json",
+   "title": {
+    "atual": "Camiseta que não amassa: tecidos e modelos masculinos e femininos, com o preço",
+    "proposto": "Camiseta que não amassa: qual tecido escolher?"
+   }
+  },
+  {
+   "n": 154,
+   "slug": "caramelo-salgado-dolce-gusto",
+   "arquivo": "content/reviews/caramelo-salgado-dolce-gusto.json",
+   "title": {
+    "atual": "Caramelo Salgado Dolce Gusto: ingredientes, calorias e se tem cafeína",
+    "proposto": "Caramelo Salgado Dolce Gusto: um cappuccino com toque de sal"
+   }
+  },
+  {
+   "n": 155,
+   "slug": "clube-dolce-gusto-como-funciona",
+   "arquivo": "content/reviews/clube-dolce-gusto-como-funciona.json",
+   "title": {
+    "atual": "Clube Dolce Gusto: como cadastrar códigos, acumular pontos e trocar por prêmios",
+    "proposto": "Clube Dolce Gusto: como trocar pontos por prêmios"
+   }
+  },
+  {
+   "n": 156,
+   "slug": "como-evitar-mancha-de-suor-na-camisa-social",
+   "arquivo": "content/reviews/como-evitar-mancha-de-suor-na-camisa-social.json",
+   "title": {
+    "atual": "Como evitar mancha de suor na camisa social: o que usar por baixo, tecido, cor e lavagem",
+    "proposto": "Como evitar mancha de suor na camisa social"
+   }
+  },
+  {
+   "n": 157,
+   "slug": "conhecendo-mais-rabanada",
+   "arquivo": "content/reviews/conhecendo-mais-rabanada.json",
+   "title": {
+    "atual": "Rabanada: a origem do doce de Natal, o pão certo e as variações",
+    "proposto": "De onde vem a rabanada?"
+   }
+  },
+  {
+   "n": 158,
+   "slug": "creatina-max-titanium-qual-pote",
+   "arquivo": "content/reviews/creatina-max-titanium-qual-pote.json",
+   "title": {
+    "atual": "Creatina Max Titanium: qual pote compensa (100 g, 300 g, 500 g) e se é Creapure",
+    "proposto": "Creatina Max Titanium: qual pote compensa?"
+   }
+  },
+  {
+   "n": 159,
+   "slug": "denavita-tons",
+   "arquivo": "content/reviews/denavita-tons.json",
+   "title": {
+    "atual": "Denavita Tons: o que tem no rótulo, como a loja manda tomar e o preço por dia",
+    "proposto": "Denavita Tons: o que tem em cada cápsula?"
+   }
+  },
+  {
+   "n": 160,
+   "slug": "dolce-gusto-cnpj-negocios-combos",
+   "arquivo": "content/reviews/dolce-gusto-cnpj-negocios-combos.json",
+   "title": {
+    "atual": "Dolce Gusto para CNPJ: conta Business, 10% extra e os combos de 20 a 50 caixas com o CECI",
+    "proposto": "Dolce Gusto para CNPJ: como ganhar 10% extra nos combos"
+   }
+  },
+  {
+   "n": 161,
+   "slug": "espresso-dolce-gusto",
+   "arquivo": "content/reviews/espresso-dolce-gusto.json",
+   "title": {
+    "atual": "Espresso Dolce Gusto: intensidade 5 ou Intenso 7, xícara, cafeína e preço",
+    "proposto": "Espresso ou Espresso Intenso da Dolce Gusto: qual escolher?"
+   }
+  },
+  {
+   "n": 162,
+   "slug": "fibermais-como-usar-em-receitas-e-bebidas",
+   "arquivo": "content/reviews/fibermais-como-usar-em-receitas-e-bebidas.json",
+   "title": {
+    "atual": "FiberMais Nestlé: como usar em receitas e bebidas quentes ou frias",
+    "proposto": "FiberMais Nestlé: como usar em receitas e bebidas"
+   }
+  },
+  {
+   "n": 163,
+   "slug": "fita-up-onde-comprar-original",
+   "arquivo": "content/reviews/fita-up-onde-comprar-original.json",
+   "title": {
+    "atual": "Fita Up original: onde comprar, no site da Toda Up e nas outras lojas",
+    "proposto": "Fita Up original: onde comprar?"
+   }
+  },
+  {
+   "n": 164,
+   "slug": "force-hair-prohall-para-que-serve",
+   "arquivo": "content/reviews/force-hair-prohall-para-que-serve.json",
+   "title": {
+    "atual": "Force Hair Prohall: o que vem na linha, como usar e quanto custa",
+    "proposto": "Force Hair Prohall: o que vem na linha?"
+   }
+  },
+  {
+   "n": 165,
+   "slug": "guia-linha-ninho-nestle-leite-vs-composto-lacteo",
+   "arquivo": "content/reviews/guia-linha-ninho-nestle-leite-vs-composto-lacteo.json",
+   "title": {
+    "atual": "Leite Ninho: tipos, qual usar no bolo e onde comprar com desconto",
+    "proposto": "Leite Ninho: qual tipo usar no bolo e no recheio?"
+   }
+  },
+  {
+   "n": 166,
+   "slug": "holyfoods-como-preparar",
+   "arquivo": "content/reviews/holyfoods-como-preparar.json",
+   "title": {
+    "atual": "Como preparar HolyFoods: sopa, risoto e mac, com a água e o tempo de cada ficha",
+    "proposto": "Como preparar a sopa, o risoto e o mac da HolyFoods"
+   }
+  },
+  {
+   "n": 167,
+   "slug": "holyfoods-projeto-21-dias",
+   "arquivo": "content/reviews/holyfoods-projeto-21-dias.json",
+   "title": {
+    "atual": "Projeto 21 Dias HolyFoods: o que vem no kit, quanto custa por sachê e como preparar",
+    "proposto": "Projeto 21 Dias HolyFoods: o que vem no kit?"
+   }
+  },
+  {
+   "n": 168,
+   "slug": "horus-elite-max-titanium-e-bom",
+   "arquivo": "content/reviews/horus-elite-max-titanium-e-bom.json",
+   "title": {
+    "atual": "Hórus Elite Max Titanium: 390 g, tabela nutricional e 400 mg de cafeína",
+    "proposto": "Hórus Elite Max Titanium: quanta cafeína tem?"
+   }
+  },
+  {
+   "n": 169,
+   "slug": "i-wanna-sleep-ou-ortobom",
+   "arquivo": "content/reviews/i-wanna-sleep-ou-ortobom.json",
+   "title": {
+    "atual": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher por material, altura e jeito de dormir",
+    "proposto": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher?"
+   }
+  },
+  {
+   "n": 170,
+   "slug": "i-wanna-sleep-travesseiro-snow-ficha-tecnica",
+   "arquivo": "content/reviews/i-wanna-sleep-travesseiro-snow-ficha-tecnica.json",
+   "title": {
+    "atual": "Travesseiro IWS Snow: ficha técnica, preço e como comprar",
+    "proposto": "Travesseiro IWS Snow: você acerta a altura em casa"
+   }
+  },
+  {
+   "n": 171,
+   "slug": "iluminador-corporal-skelt-como-usar",
+   "arquivo": "content/reviews/iluminador-corporal-skelt-como-usar.json",
+   "title": {
+    "atual": "Iluminador corporal Skelt: como usar e se compensa comprar sozinho ou no kit",
+    "proposto": "Como usar o iluminador corporal Skelt"
+   }
+  },
+  {
+   "n": 172,
+   "slug": "isosource-1-5-para-que-serve",
+   "arquivo": "content/reviews/isosource-1-5-para-que-serve.json",
+   "title": {
+    "atual": "Isosource 1.5 Sem Sabor: para que serve, tabela nutricional e quanto rende o litro",
+    "proposto": "Isosource 1.5 Sem Sabor: para que serve?"
+   }
+  },
+  {
+   "n": 173,
+   "slug": "k-beauty-o-que-e-onde-comprar",
+   "arquivo": "content/reviews/k-beauty-o-que-e-onde-comprar.json",
+   "title": {
+    "atual": "K-Beauty: o que é, por que virou tendência e onde comprar as marcas coreanas",
+    "proposto": "K-Beauty: o que é e por que virou tendência?"
+   }
+  },
+  {
+   "n": 174,
+   "slug": "le-creuset-travessa-qual-escolher",
+   "arquivo": "content/reviews/le-creuset-travessa-qual-escolher.json",
+   "title": {
+    "atual": "Travessa Le Creuset: qual tamanho escolher, com ou sem tampa e se vai ao forno",
+    "proposto": "Travessa Le Creuset: qual tamanho escolher?"
+   }
+  },
+  {
+   "n": 175,
+   "slug": "lejour-como-funciona",
+   "arquivo": "content/reviews/lejour-como-funciona.json",
+   "title": {
+    "atual": "O que é a Lejour e como funciona: site de casamento, lista de presentes, taxas e planos",
+    "proposto": "O que é a Lejour e como funciona?"
+   }
+  },
+  {
+   "n": 176,
+   "slug": "looks-com-camiseta-basica-feminina",
+   "arquivo": "content/reviews/looks-com-camiseta-basica-feminina.json",
+   "title": {
+    "atual": "Looks com camiseta básica feminina: jeans, saia, alfaiataria e blazer",
+    "proposto": "Como montar looks com camiseta básica feminina"
+   }
+  },
+  {
+   "n": 177,
+   "slug": "mala-23kg-medidas-latam-gol-azul",
+   "arquivo": "content/reviews/mala-23kg-medidas-latam-gol-azul.json",
+   "title": {
+    "atual": "Mala de 23 kg: as medidas da LATAM, GOL e Azul e quais malas cabem",
+    "proposto": "Mala de 23 kg: qual medida cabe na LATAM, na GOL e na Azul?"
+   }
+  },
+  {
+   "n": 178,
+   "slug": "maquiagem-natal-reveillon-oceane-biobio",
+   "arquivo": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+   "title": {
+    "atual": "Maquiagem para o Natal e o réveillon: pele e iluminado com Océane e BioBio",
+    "proposto": "Maquiagem para o Natal e o réveillon com Océane e BioBio"
+   }
+  },
+  {
+   "n": 179,
+   "slug": "melatonina-gummy-iws-para-que-serve-como-tomar",
+   "arquivo": "content/reviews/melatonina-gummy-iws-para-que-serve-como-tomar.json",
+   "title": {
+    "atual": "Melatonina Gummy IWS: para que serve, como tomar e cuidados",
+    "proposto": "Melatonina Gummy IWS: como tomar?"
+   }
+  },
+  {
+   "n": 180,
+   "slug": "melatonina-liquida-iws-ficha-tecnica",
+   "arquivo": "content/reviews/melatonina-liquida-iws-ficha-tecnica.json",
+   "title": {
+    "atual": "Melatonina Líquida IWS 30 ml: mg por gota, quanto rende e preço",
+    "proposto": "Melatonina Líquida IWS: quanto tem em cada gota?"
+   }
+  },
+  {
+   "n": 181,
+   "slug": "mesa-posta-ano-novo-o-que-precisa-quanto-custa",
+   "arquivo": "content/reviews/mesa-posta-ano-novo-o-que-precisa-quanto-custa.json",
+   "title": {
+    "atual": "Mesa posta de Ano Novo para seis pessoas: o que precisa, quanto custa e como montar",
+    "proposto": "Mesa posta de Ano Novo: quanto custa para seis pessoas?"
+   }
+  },
+  {
+   "n": 182,
+   "slug": "mesa-posta-natal-o-que-precisa-quanto-custa",
+   "arquivo": "content/reviews/mesa-posta-natal-o-que-precisa-quanto-custa.json",
+   "title": {
+    "atual": "Mesa posta de Natal: o que precisa, quanto custa e como montar",
+    "proposto": "Mesa posta de Natal: monte com os pratos que você já tem"
+   }
+  },
+  {
+   "n": 183,
+   "slug": "mochaccino-canela-dolce-gusto",
+   "arquivo": "content/reviews/mochaccino-canela-dolce-gusto.json",
+   "title": {
+    "atual": "Mochaccino Canela Dolce Gusto: calorias, ingredientes, cafeína e como preparar",
+    "proposto": "Mochaccino Canela Dolce Gusto: quantas calorias tem?"
+   }
+  },
+  {
+   "n": 184,
+   "slug": "nanlac-supreme-pro-1-a-3-anos",
+   "arquivo": "content/reviews/nanlac-supreme-pro-1-a-3-anos.json",
+   "title": {
+    "atual": "Nanlac Supreme Pro 1 a 3 anos: composição, preparo e quanto rende a lata de 800 g",
+    "proposto": "Nanlac Supreme Pro 1 a 3 anos: o que diz o rótulo"
+   }
+  },
+  {
+   "n": 185,
+   "slug": "nanlac-supreme-pro-ou-aptanutri-profutura",
+   "arquivo": "content/reviews/nanlac-supreme-pro-ou-aptanutri-profutura.json",
+   "title": {
+    "atual": "Nanlac Supreme Pro ou Aptanutri Profutura 3: diferenças de rótulo, preparo e preço (1 a 3 anos)",
+    "proposto": "Nanlac Supreme Pro ou Aptanutri Profutura 3: diferenças de rótulo (1 a 3 anos)"
+   }
+  },
+  {
+   "n": 186,
+   "slug": "novasource-proline-para-que-serve",
+   "arquivo": "content/reviews/novasource-proline-para-que-serve.json",
+   "title": {
+    "atual": "Novasource Proline: para que serve, caixinha, pó ou litro e quanto custa cada formato",
+    "proposto": "Novasource Proline: para que serve?"
+   }
+  },
+  {
+   "n": 187,
+   "slug": "nutren-a-z-multi-para-que-serve",
+   "arquivo": "content/reviews/nutren-a-z-multi-para-que-serve.json",
+   "title": {
+    "atual": "Nutren A-Z Multi 60 cápsulas: para que serve, composição por cápsula e como tomar",
+    "proposto": "Nutren A-Z Multi: para que serve?"
+   }
+  },
+  {
+   "n": 188,
+   "slug": "nutren-active-para-que-serve",
+   "arquivo": "content/reviews/nutren-active-para-que-serve.json",
+   "title": {
+    "atual": "Nutren Active: para que serve, como tomar e a diferença para o Senior e o Protein",
+    "proposto": "Nutren Active: para que serve?"
+   }
+  },
+  {
+   "n": 189,
+   "slug": "nutren-fortify-para-que-serve",
+   "arquivo": "content/reviews/nutren-fortify-para-que-serve.json",
+   "title": {
+    "atual": "Nutren Fortify: para que serve, tabela nutricional e quanto custa por porção",
+    "proposto": "Nutren Fortify: para que serve?"
+   }
+  },
+  {
+   "n": 190,
+   "slug": "nutren-just-protein-para-que-serve",
+   "arquivo": "content/reviews/nutren-just-protein-para-que-serve.json",
+   "title": {
+    "atual": "Nutren Just Protein: para que serve, como usar em receitas e tabela nutricional",
+    "proposto": "Nutren Just Protein: para que serve?"
+   }
+  },
+  {
+   "n": 191,
+   "slug": "nutren-senior-zero-lactose-ficha-tecnica",
+   "arquivo": "content/reviews/nutren-senior-zero-lactose-ficha-tecnica.json",
+   "title": {
+    "atual": "Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata",
+    "proposto": "Nutren Senior Zero Lactose: sem sabor ou baunilha?"
+   }
+  },
+  {
+   "n": 192,
+   "slug": "outlet-insider-feminino-vale-a-pena",
+   "arquivo": "content/reviews/outlet-insider-feminino-vale-a-pena.json",
+   "title": {
+    "atual": "Outlet Insider feminino: o que vale a pena, por tipo de peça, e o preço com o cupom",
+    "proposto": "Outlet Insider feminino: o que vale a pena?"
+   }
+  },
+  {
+   "n": 193,
+   "slug": "pao-sem-gluten-belive",
+   "arquivo": "content/reviews/pao-sem-gluten-belive.json",
+   "title": {
+    "atual": "Pão sem glúten Belive: tabela nutricional, ingredientes e preço de cada pão",
+    "proposto": "Pão sem glúten Belive: qual rende mais pelo preço?"
+   }
+  },
+  {
+   "n": 194,
+   "slug": "paperclip-ai-hostinger",
+   "arquivo": "content/reviews/paperclip-ai-hostinger.json",
+   "title": {
+    "atual": "Paperclip AI: o que é, se é confiável e como hospedar na Hostinger",
+    "proposto": "O que é o Paperclip AI e como hospedar na Hostinger?"
+   }
+  },
+  {
+   "n": 195,
+   "slug": "peitoral-cachorro",
+   "arquivo": "content/reviews/peitoral-cachorro.json",
+   "title": {
+    "atual": "Peitoral para cachorro: os modelos da Petz, com preço e medidas",
+    "proposto": "Peitoral para cachorro: qual escolher para quem puxa a guia?"
+   }
+  },
+  {
+   "n": 196,
+   "slug": "pinkcheeks-glow-booster-pure-gold-ou-rose-gold",
+   "arquivo": "content/reviews/pinkcheeks-glow-booster-pure-gold-ou-rose-gold.json",
+   "title": {
+    "atual": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, como escolher a cor",
+    "proposto": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold?"
+   }
+  },
+  {
+   "n": 197,
+   "slug": "poltrona-charles-eames-design-iconico-e-alternativas",
+   "arquivo": "content/reviews/poltrona-charles-eames-design-iconico-e-alternativas.json",
+   "title": {
+    "atual": "Como escolher uma poltrona decorativa: Aurora ou Levita da DAMIE, com a Eames como referência",
+    "proposto": "Poltrona decorativa DAMIE: Aurora ou Levita?"
+   }
+  },
+  {
+   "n": 198,
+   "slug": "poltrona-de-amamentacao-como-escolher",
+   "arquivo": "content/reviews/poltrona-de-amamentacao-como-escolher.json",
+   "title": {
+    "atual": "Poltrona de amamentação: como escolher entre com puff, com balanço e reclinável",
+    "proposto": "Poltrona de amamentação com puff, com balanço ou reclinável: qual escolher?"
+   }
+  },
+  {
+   "n": 199,
+   "slug": "poltrona-do-papai-eletrica-quanto-custa",
+   "arquivo": "content/reviews/poltrona-do-papai-eletrica-quanto-custa.json",
+   "title": {
+    "atual": "Poltrona do papai elétrica: quanto custa e qual compensa, do corino ao couro",
+    "proposto": "Poltrona do papai elétrica: quanto custa?"
+   }
+  },
+  {
+   "n": 200,
+   "slug": "pre-treino-probiotica-epic-e-bom",
+   "arquivo": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+   "title": {
+    "atual": "Pré-treino Probiótica Epic: 200 mg de cafeína por porção, sabores e custo por dose",
+    "proposto": "Pré-treino Probiótica Epic: quanto custa cada dose?"
+   }
+  },
+  {
+   "n": 201,
+   "slug": "presente-de-natal-insider-kits-gift-card",
+   "arquivo": "content/reviews/presente-de-natal-insider-kits-gift-card.json",
+   "title": {
+    "atual": "Presente de Natal na Insider: kits, gift card, sacola e troca de presente",
+    "proposto": "Presente de Natal na Insider: kit ou gift card?"
+   }
+  },
+  {
+   "n": 202,
+   "slug": "presente-de-natal-para-adolescente",
+   "arquivo": "content/reviews/presente-de-natal-para-adolescente.json",
+   "title": {
+    "atual": "Presente de Natal para adolescente por faixa de preço: capinha, garrafa e maquiagem, com a troca de cada loja",
+    "proposto": "Presente de Natal para adolescente: o que dar sem saber o tamanho"
+   }
+  },
+  {
+   "n": 203,
+   "slug": "presente-de-natal-para-avo-e-pais-idosos",
+   "arquivo": "content/reviews/presente-de-natal-para-avo-e-pais-idosos.json",
+   "title": {
+    "atual": "Presente de Natal para avó e pais idosos por faixa de preço: travesseiro, cobertor e máquina de café",
+    "proposto": "Presente de Natal para avó e pais idosos: na dúvida, um travesseiro"
+   }
+  },
+  {
+   "n": 204,
+   "slug": "presente-de-natal-para-casa-moveis",
+   "arquivo": "content/reviews/presente-de-natal-para-casa-moveis.json",
+   "title": {
+    "atual": "Presente de Natal para a casa: sofá, poltrona, cinema em casa e área de piscina",
+    "proposto": "Presente de Natal para a casa: sofá ou poltrona?"
+   }
+  },
+  {
+   "n": 205,
+   "slug": "protetor-solar-skelt-instant-bronzer",
+   "arquivo": "content/reviews/protetor-solar-skelt-instant-bronzer.json",
+   "title": {
+    "atual": "Protetor solar Skelt Instant Bronzer: o que muda entre FPS 8, 15 e 30",
+    "proposto": null
+   }
+  },
+  {
+   "n": 206,
+   "slug": "queda-de-cabelo-o-que-fazer",
+   "arquivo": "content/reviews/queda-de-cabelo-o-que-fazer.json",
+   "title": {
+    "atual": "Queda de cabelo: quando é normal, quando procurar o dermatologista e como fortalecer os fios",
+    "proposto": "Queda de cabelo: quantos fios por dia é normal perder?"
+   }
+  },
+  {
+   "n": 207,
+   "slug": "queda-de-cabelo-wegovy",
+   "arquivo": "content/reviews/queda-de-cabelo-wegovy.json",
+   "title": {
+    "atual": "Queda de cabelo com Wegovy: o que a bula diz e como cuidar dos fios durante e depois",
+    "proposto": "Queda de cabelo com Wegovy: o que a bula diz"
+   }
+  },
+  {
+   "n": 208,
+   "slug": "removedor-autobronzeador-skelt-como-tirar",
+   "arquivo": "content/reviews/removedor-autobronzeador-skelt-como-tirar.json",
+   "title": {
+    "atual": "Como tirar o autobronzeador Skelt: removedor, banho e o que a empresa anuncia",
+    "proposto": "Como tirar o autobronzeador Skelt?"
+   }
+  },
+  {
+   "n": 209,
+   "slug": "samsung-lava-seca-13kg-primeiro-uso",
+   "arquivo": "content/reviews/samsung-lava-seca-13kg-primeiro-uso.json",
+   "title": {
+    "atual": "Minha primeira lava e seca: Samsung 13 kg, unboxing e primeiro uso",
+    "proposto": "Minha primeira lava e seca: a estreia da Samsung de 13 kg"
+   }
+  },
+  {
+   "n": 210,
+   "slug": "sandalia-linus-baw",
+   "arquivo": "content/reviews/sandalia-linus-baw.json",
+   "title": {
+    "atual": "Sandália Linus + BAW: cores, numeração e preço, e os slides da BAW",
+    "proposto": "Sandália Linus + BAW: qual número escolher?"
+   }
+  },
+  {
+   "n": 211,
+   "slug": "sandalia-reveillon-arezzo-schutz-zz-mall",
+   "arquivo": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+   "title": {
+    "atual": "Sandália para o réveillon na ZZ Mall: branca, dourada, prata e rasteira, com preço e código",
+    "proposto": "Sandália para o réveillon na ZZ Mall: 12 modelos para escolher"
+   }
+  },
+  {
+   "n": 212,
+   "slug": "secar-sem-frizz-prohall",
+   "arquivo": "content/reviews/secar-sem-frizz-prohall.json",
+   "title": {
+    "atual": "Secar sem Frizz Prohall: os itens da linha, a ordem de uso e qual comprar",
+    "proposto": "Secar sem Frizz Prohall: kit ou itens avulsos?"
+   }
+  },
+  {
+   "n": 213,
+   "slug": "serum-vitamina-c20-lamazonie",
+   "arquivo": "content/reviews/serum-vitamina-c20-lamazonie.json",
+   "title": {
+    "atual": "Sérum Vitamina C20 L’Amazonie: o que a fórmula declara, como usar e quanto custa",
+    "proposto": "Sérum Vitamina C20 L’Amazonie: como usar?"
+   }
+  },
+  {
+   "n": 214,
+   "slug": "simple-organic-rotina-de-uso",
+   "arquivo": "content/reviews/simple-organic-rotina-de-uso.json",
+   "title": {
+    "atual": "Rotina Simple Organic: a ordem de uso e o que cada produto diz sobre manhã e noite",
+    "proposto": "Rotina Simple Organic: o que vai de manhã e o que fica para a noite"
+   }
+  },
+  {
+   "n": 215,
+   "slug": "sleeptest-i-wanna-sleep-como-funciona",
+   "arquivo": "content/reviews/sleeptest-i-wanna-sleep-como-funciona.json",
+   "title": {
+    "atual": "Sleeptest da I Wanna Sleep: como funciona na prática (100 noites, 30 dias e as regras que ninguém lê)",
+    "proposto": "Sleeptest da I Wanna Sleep: as regras que ninguém lê"
+   }
+  },
+  {
+   "n": 216,
+   "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes",
+   "arquivo": "content/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes.json",
+   "title": {
+    "atual": "Testei a Starlink Mini X com Mini Roteador em casa: unboxing, instalação na varanda e primeiras impressões",
+    "proposto": "Testei a Starlink Mini X em casa: instalada em menos de 20 minutos"
+   }
+  },
+  {
+   "n": 217,
+   "slug": "starlink-viagem-roam-planos-como-funciona",
+   "arquivo": "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+   "title": {
+    "atual": "Starlink Viagem (Roam): 100 GB ou Ilimitado, uso no carro, pausa e indicação",
+    "proposto": "Starlink Viagem (Roam): 100 GB ou Ilimitado?"
+   }
+  },
+  {
+   "n": 218,
+   "slug": "tabela-de-medidas-insider",
+   "arquivo": "content/reviews/tabela-de-medidas-insider.json",
+   "title": {
+    "atual": "Tabela de medidas Insider: como escolher o tamanho (camiseta, Tech T-Shirt, cueca e feminino)",
+    "proposto": "Tabela de medidas Insider: como escolher o tamanho"
+   }
+  },
+  {
+   "n": 219,
+   "slug": "tabela-medidas-baw",
+   "arquivo": "content/reviews/tabela-medidas-baw.json",
+   "title": {
+    "atual": "Tabela de medidas BAW: regular ou oversized, como escolher o tamanho",
+    "proposto": "Tabela de medidas BAW: regular ou oversized?"
+   }
+  },
+  {
+   "n": 220,
+   "slug": "taca-base-esfera-e-tacas-coloridas",
+   "arquivo": "content/reviews/taca-base-esfera-e-tacas-coloridas.json",
+   "title": {
+    "atual": "Taça base esfera: conjunto ou unidade, e qual cor escolher",
+    "proposto": "Taça base esfera: qual cor escolher?"
+   }
+  },
+  {
+   "n": 221,
+   "slug": "tamanho-shein-brasil",
+   "arquivo": "content/reviews/tamanho-shein-brasil.json",
+   "title": {
+    "atual": "Tamanho na SHEIN: qual letra pedir, o tamanho brasileiro e como ler o guia de cada peça",
+    "proposto": "Tamanho na SHEIN: qual letra pedir?"
+   }
+  },
+  {
+   "n": 222,
+   "slug": "tamanho-toda-up-como-escolher",
+   "arquivo": "content/reviews/tamanho-toda-up-como-escolher.json",
+   "title": {
+    "atual": "Como descobrir seu tamanho na Toda Up: Comfort, SkinUp, Cotton Up, silicone e Fita Up",
+    "proposto": "Como descobrir seu tamanho na Toda Up"
+   }
+  },
+  {
+   "n": 223,
+   "slug": "thermo-flame-black-skull-e-bom",
+   "arquivo": "content/reviews/thermo-flame-black-skull-e-bom.json",
+   "title": {
+    "atual": "Thermo Flame Black Skull: 60 ou 120 tabletes, cafeína por porção e preço por porção",
+    "proposto": "Thermo Flame Black Skull: 60 ou 120 tabletes?"
+   }
+  },
+  {
+   "n": 224,
+   "slug": "vestido-de-festa-shein",
+   "arquivo": "content/reviews/vestido-de-festa-shein.json",
+   "title": {
+    "atual": "Vestido de festa na SHEIN: como escolher pela ocasião, pelo tecido e pelo prazo",
+    "proposto": "Vestido de festa na SHEIN: comece pela data da festa"
+   }
+  },
+  {
+   "n": 225,
+   "slug": "le-creuset-vale-a-pena",
+   "arquivo": "content/reviews/le-creuset-vale-a-pena.json",
+   "title": {
+    "atual": "Le Creuset vale a pena? Indução, forno, lava-louças, panela queimada e a comparação com a Staub",
+    "proposto": "Le Creuset vale a pena?"
+   }
+  },
+  {
+   "n": 226,
+   "slug": "porto-brasil-e-boa",
+   "arquivo": "content/reviews/porto-brasil-e-boa.json",
+   "title": {
+    "atual": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e a comparação com a Oxford",
+    "proposto": "Porto Brasil é boa?"
+   }
+  },
+  {
+   "n": 227,
+   "slug": "insider-vale-a-pena",
+   "arquivo": "content/reviews/insider-vale-a-pena.json",
+   "title": {
+    "atual": "Insider vale a pena? Garantia de cor da Tech T-Shirt, regras de troca e para quem a marca compensa",
+    "proposto": "Insider vale a pena? É muito mais que uma camiseta"
+   }
+  },
+  {
+   "n": 228,
+   "slug": "sofa-damie-modular-vale-a-pena",
+   "arquivo": "content/reviews/sofa-damie-modular-vale-a-pena.json",
+   "title": {
+    "atual": "Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado",
+    "proposto": "Sofá modular DAMIE vale a pena? O que o puff mudou na sala"
+   }
+  },
+  {
+   "n": 229,
+   "slug": "proton-mail-vale-a-pena",
+   "arquivo": "content/reviews/proton-mail-vale-a-pena.json",
+   "title": {
+    "atual": "Proton Mail vale a pena? Quando o grátis basta, quando pagar o Mail Plus e como usar com o Gmail",
+    "proposto": "Proton Mail vale a pena? Quase dez anos no plano grátis"
+   }
+  },
+  {
+   "n": 230,
+   "slug": "i-wanna-sleep-cobertor-igloo-ficha-tecnica",
+   "arquivo": "content/reviews/i-wanna-sleep-cobertor-igloo-ficha-tecnica.json",
+   "title": {
+    "atual": "Cobertor Igloo da I Wanna Sleep é bom? Lado gelado, lado quente e a nossa primeira noite",
+    "proposto": "Cobertor Igloo da I Wanna Sleep é bom? O lado gelado funciona?"
+   }
+  },
+  {
+   "n": 231,
+   "slug": "camisa-social-insider-masculina",
+   "arquivo": "content/reviews/camisa-social-insider-masculina.json",
+   "title": {
+    "atual": "Camisa social Insider masculina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
+    "proposto": "Camisa social Insider masculina é boa? Como acertar o tamanho"
+   }
+  },
+  {
+   "n": 232,
+   "slug": "doce-de-leite-zero-la-ganexa-e-bom",
+   "arquivo": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+   "title": {
+    "atual": "Doce de Leite Zero La Ganexa é bom? Zero lactose, sem açúcar adicionado e para quem vale a pena",
+    "proposto": "Doce de Leite Zero La Ganexa é bom?"
+   }
+  },
+  {
+   "n": 233,
+   "slug": "dolce-gusto-e-confiavel",
+   "arquivo": "content/reviews/dolce-gusto-e-confiavel.json",
+   "title": {
+    "atual": "Dolce Gusto é confiável? CNPJ da Nestlé, prazo de entrega, devolução e assistência das máquinas",
+    "proposto": "Dolce Gusto é confiável? E se a máquina der defeito?"
+   }
+  },
+  {
+   "n": 234,
+   "slug": "lets-eat-it-e-confiavel",
+   "arquivo": "content/reviews/lets-eat-it-e-confiavel.json",
+   "title": {
+    "atual": "Let's Eat It é confiável? CNPJ, localizador da Le Creuset, regras de devolução e pós-venda",
+    "proposto": "Let's Eat It é confiável? A loja está no site oficial da Le Creuset"
+   }
+  },
+  {
+   "n": 235,
+   "slug": "proton-vpn-e-confiavel",
+   "arquivo": "content/reviews/proton-vpn-e-confiavel.json",
+   "title": {
+    "atual": "Proton VPN é confiável? Quem está por trás, o que foi auditado e o que o plano grátis entrega",
+    "proposto": "Proton VPN é confiável? O plano grátis também?"
+   }
+  },
+  {
+   "n": 236,
+   "slug": "damie-reclame-aqui-o-que-os-dados-mostram",
+   "arquivo": "content/reviews/damie-reclame-aqui-o-que-os-dados-mostram.json",
+   "title": {
+    "atual": "DAMIE no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "proposto": "DAMIE no Reclame Aqui: a loja resolve as reclamações?"
+   }
+  },
+  {
+   "n": 237,
+   "slug": "hostinger-reclame-aqui-nota-reputacao",
+   "arquivo": "content/reviews/hostinger-reclame-aqui-nota-reputacao.json",
+   "title": {
+    "atual": "Hostinger no Reclame Aqui: a nota, o que mais gera reclamação e como desligar a renovação automática",
+    "proposto": "Hostinger no Reclame Aqui: por que a cobrança lidera as queixas?"
+   }
+  },
+  {
+   "n": 238,
+   "slug": "fita-up-cuidados-cola-pele-agua",
+   "arquivo": "content/reviews/fita-up-cuidados-cola-pele-agua.json",
+   "title": {
+    "atual": "Fita Up não cola ou descola? Por que acontece, se dá alergia, se pode molhar e quanto tempo dura",
+    "proposto": "Fita Up não cola ou descola? O que fazer"
+   }
+  },
+  {
+   "n": 239,
+   "slug": "queda-de-cabelo-ozempic",
+   "arquivo": "content/reviews/queda-de-cabelo-ozempic.json",
+   "title": {
+    "atual": "Ozempic causa queda de cabelo? O que a bula diz e como cuidar dos fios finos e fracos nessa fase",
+    "proposto": "Ozempic causa queda de cabelo?"
+   }
+  }
+ ]
+}

@@ -75,8 +75,8 @@ Para não duplicar conteúdo nem deixar o guia de marca pesado:
 Exemplo: `oceane-e-boa`, `simple-organic-e-boa`, `probiotica-e-boa`, `baw-clothing-e-boa`, `hostinger-e-boa`, `shein-vale-a-pena`.
 
 - **Título (H1):** direto, convidativo e orientado a quem vai comprar.
-  - **Permitido nesta série:** `"<Marca> é boa? Tudo o que você precisa saber antes de comprar"` ou `"<Marca> é boa? História, principais linhas, o que comprar e cupom"` (quando o artigo realmente cobre origem, linhas, produtos, preços e cupom).
-  - **Proibido no H1 e no título de busca:** final de método ou de defesa, como *"pelo que a loja informa"*, *"o que dá para conferir antes de comprar"*, *"pelo rótulo, um a um"*, *"o que a página mostra"* (`REGRAS-GLOBAIS.md`, seção 2). A fórmula "Tudo que você precisa saber" só vale no H1: o título de busca lista os produtos-chave.
+  - **H1:** a pergunta pura (`"<Marca> é boa?"`) ou a pergunta com um gancho próprio da marca, provado no artigo. `"Tudo que você precisa saber antes de comprar"` fica só onde já está (Océane e Simple Organic).
+  - **Proibido no H1 e no título de busca:** final de método ou de defesa, como *"pelo que a loja informa"*, *"o que dá para conferir antes de comprar"*, *"pelo rótulo, um a um"*, *"o que a página mostra"* (`REGRAS-GLOBAIS.md`, seção 2). O título de busca lista os produtos-chave.
 - **Esqueleto padrão (7 a 10 capítulos):**
   1. **`Resposta rápida`** (`1` parágrafo, `40` a `65` palavras, preço com `"R$"` permitido e zero datas):
      - **1ª frase:** resposta afirmativa natural (**`"Sim..."`**, **`"Vale, sim..."`**, **`"É boa, sim..."`**, **`"Com certeza vale..."`**, **`"Compensa, sim..."`**) + o **perfil de compra** + a **amplitude real e benefício concreto** da marca/linha (sem citar `"pelo rótulo"` e sem jogar exceção operacional nem água fria na abertura).
