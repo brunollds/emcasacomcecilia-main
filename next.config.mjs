@@ -76,8 +76,22 @@ const nextConfig = {
     // completo (src/app/global-not-found.js; ver "404 e rotas dinâmicas" no CLAUDE.md).
     globalNotFound: true,
   },
+  async headers() {
+    // Anuncia o llms.txt aos agentes de IA (RFC 8288) em toda página HTML; arquivos e /api ficam de fora.
+    return [
+      {
+        source: '/((?!api/|_next/|.*\\..*).*)',
+        headers: [{ key: 'Link', value: '</llms.txt>; rel="describedby"; type="text/plain"' }],
+      },
+    ];
+  },
   images: {
     remotePatterns: IMAGE_REMOTE_PATTERNS,
+    // O padrão do Next gera 15 larguras por srcset, e a home levava 1,8 MB só nessas listas. O site tem no máximo
+    // 1200 px de largura: 10 larguras bastam. O 3840 fica como a maior porque é ela que vai no src de toda imagem:
+    // tirar mudaria o endereço que o Google Imagens já indexou (largura fora da lista dá 400).
+    deviceSizes: [640, 828, 1200, 1920, 3840],
+    imageSizes: [64, 96, 128, 256, 384],
   },
   // NÃO use output: 'export' - precisamos de SSR!
   // Hostinger Node.js Web App suporta SSR perfeitamente

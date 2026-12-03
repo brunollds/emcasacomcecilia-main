@@ -3757,6 +3757,15 @@ function homeProblems(body: string, expected: HomeExpectations): string[] {
     (body.match(/id="painel-loja-/g) ?? []).length === expected.tabs.length,
     'vitrine: número de painéis de loja diferente do de lojas ativas'
   );
+  // Só a aba que abre com a página leva imagens no HTML; as fechadas ganham as delas no clique. Com as fotos e os
+  // srcset de todas, a home passava de 3 MB e o rodapé ficava depois do corte de leitura dos robôs de IA.
+  const [openTab, ...closedTabs] = expected.tabs;
+  if (openTab) {
+    check(/<img\b/.test(panelIn(body, `loja-${openTab.slug}`)), `painel ${openTab.slug}: a aba que abre com a página sem imagem`);
+  }
+  for (const tab of closedTabs) {
+    check(!/<img\b/.test(panelIn(body, `loja-${tab.slug}`)), `painel ${tab.slug}: aba fechada com imagem no HTML do servidor`);
+  }
   // Os textos que o negócio exige de três lojas só valem enquanto a loja estiver ativa: pausá-la em
   // couponsData.ts é mudança de conteúdo e tira a aba e o painel dela.
   const isActive = (slug: string) => expected.tabs.some((tab) => tab.slug === slug);
@@ -4028,6 +4037,10 @@ const brokenHomes = [
   // O primeiro card com `revela` da home é o primeiro da lista do celular do "Acabou de sair".
   homeBody.replace('<li class="revela ', '<li class="'),
   homeBody.replace(LATEST_SECTION, `id="painel-loja-inativa" ${LATEST_SECTION}`),
+  // Uma imagem no painel de uma aba fechada (a última da vitrine).
+  ...(homeExpected.tabs.length > 1
+    ? [homeBody.replace(`id="painel-loja-${homeExpected.tabs.at(-1)!.slug}"`, (open) => `${open}><img src="/x.webp" alt=""`)]
+    : []),
   homeBody.replace(LATEST_SECTION, `${LATEST_SECTION}><a href="/reviews/artigo-a-mais"></a`),
   ...forStore('shein', [homeBody.replace('id="painel-loja-shein"', 'id="painel-loja-shein"><span>Cupom SHEIN</span')]),
   // Fora de ordem, sem um artigo ou com um artigo repetido em só um dos desenhos: a lista do celular e a grade.
@@ -5151,6 +5164,12 @@ assert.equal(hreflangOf(ptFaqHead, 'x-default'), `${SITE_URL}/en/faq`, '/faqs: x
   }
   assert.ok(robotsBody.includes('Disallow: /api/'), 'robots.txt sem Disallow: /api/');
   assert.ok(robotsBody.includes(`Sitemap: ${SITE_URL}/sitemap.xml`), 'robots.txt sem Sitemap');
+  // O Content-Signal em cada grupo: o robô com grupo próprio não lê o do *.
+  const groups = robotsBody.split(/\n\s*\n/).filter((block) => block.includes('User-Agent:'));
+  assert.equal(groups.length, 2, `robots.txt: ${groups.length} grupos, esperava o * e o dos buscadores e da IA`);
+  for (const block of groups) {
+    assert.ok(block.includes('Content-Signal: search=yes, ai-input=yes, ai-train=yes'), `robots.txt: grupo sem o Content-Signal\n${block}`);
+  }
 }
 
 // sitemap.xml: lastmod real nas páginas agregadoras com fonte de data e ausente nas páginas sem data verificada.
