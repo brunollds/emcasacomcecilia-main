@@ -394907,7 +394907,7 @@ const reviewsChunk3: unknown[] = [
       ],
       "skipIf": [
         "Você prefere uma loção para passar duas ou três vezes por semana e manter o tom aos poucos.",
-        "Você já tem prática, dispensa a cor-guia e prefere chegar ao tom em camadas."
+        "Você prefere chegar ao tom em camadas, reaplicando até a cor que quer."
       ]
     },
     "cta": {
@@ -394943,16 +394943,16 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O mousse da Skelt atende melhor quem está começando: tem cor-guia, a marca declara de 7 a 12 dias de bronze, e o Kit Iniciante traz a luva. O da Australian Gold, com até 7 dias declarados, serve a quem já tem prática e prefere aumentar o tom em camadas. No site da Skelt, o SKEMCASACOMCECILIA dá 10% OFF."
+          "Na primeira vez, o mousse da Skelt ajuda: a cor-guia mostra onde você já passou, e o Kit Iniciante inclui a luva. Se você prefere aumentar o tom aos poucos, o Kakadu Bronzer da Australian Gold escurece com novas aplicações. No site da Skelt, o SKEMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
         "heading": "O que muda entre os dois mousses",
         "paragraphs": [
-          "Quem compara os dois mousses costuma olhar só o preço, que fica perto, e esquece a duração, a cor-guia e a luva. Os dois vêm em frascos de 140 ml, mas a Skelt declara de 7 a 12 dias de bronze, e a Australian Gold, até 7. O mousse da Skelt sai do frasco com uma cor-guia terrosa, que mostra onde você já passou e sai no banho; a Australian Gold não anuncia cor-guia no Kakadu Bronzer."
+          "A cor-guia da Skelt deixa um tom terroso e temporário na pele, então dá para ver onde você já espalhou o mousse; ela sai no banho. A Australian Gold não anuncia cor-guia no Kakadu Bronzer, e o tom dela aumenta com novas aplicações. Os dois vêm em frascos de 140 ml, e a duração muda: a Skelt declara de 7 a 12 dias de bronze, e a Australian Gold, até 7."
         ],
         "comparisonTable": {
-          "caption": "Pelas páginas de cada produto: o site oficial da Skelt e a ficha da Drogasil para a Australian Gold.",
+          "caption": "Pelas páginas de cada produto: o site oficial da Skelt e a página da Drogasil para a Australian Gold.",
           "headers": [
             "",
             "Skelt, Mousse Autobronzeador",
@@ -394966,7 +394966,7 @@ const reviewsChunk3: unknown[] = [
             ],
             [
               "Tempo antes do banho",
-              "3 a 5 horas para o bronze médio; 6 a 8 horas para o mais forte",
+              "3 a 5 horas para o bronze médio; 6 a 8 horas para o mais forte; cor completa 24 horas depois do banho",
               "8 horas; resultado final em 24 horas"
             ],
             [
@@ -394987,7 +394987,7 @@ const reviewsChunk3: unknown[] = [
             [
               "Luva",
               "Vendida à parte ou no Kit Iniciante",
-              "A ficha manda usar; a marca vende uma à parte"
+              "A página indica o uso; a marca vende uma à parte"
             ],
             [
               "Rosto",
@@ -395002,7 +395002,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na prática, a cor-guia e a luva são o que mais ajuda quem está começando: sem elas, é fácil passar duas vezes no mesmo lugar ou esquecer uma faixa. A Skelt diz que o frasco rende de 5 a 8 aplicações. O passo a passo completo está em [como usar o autobronzeador da Skelt](/reviews/autobronzeador-skelt-como-usar)."
+          "Na prática, a cor-guia e a luva são o que mais ajuda quem está começando: sem elas, é fácil passar duas vezes no mesmo lugar ou esquecer uma faixa. A Skelt pede para esperar secar por completo antes de se vestir e diz que o frasco rende de 5 a 8 aplicações. O passo a passo completo está em [como usar o autobronzeador da Skelt](/reviews/autobronzeador-skelt-como-usar)."
         ],
         "images": [
           {
@@ -395018,7 +395018,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quanto custa, com e sem luva",
         "paragraphs": [
-          "Quem compara preço olha o frasco e esquece a luva, que as duas marcas mandam usar e nenhuma põe na caixa do mousse. Mousse com mousse, a Skelt no site oficial, com o código, sai um pouco mais barata; com a luva, o Kit Iniciante custa quase o mesmo que o mousse da Australian Gold sozinho."
+          "As duas marcas orientam usar luva, e nenhuma põe uma na caixa do mousse; na Skelt, ela já vem no Kit Iniciante. Mousse com mousse, a Skelt no site oficial, com o código, sai um pouco mais barata; com a luva, o Kit Iniciante custa quase o mesmo que o mousse da Australian Gold sozinho."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela em 3 de dezembro de 2026. Skelt: site oficial; mousse médio com o código visto no carrinho, os outros pela regra dos 10%. Australian Gold: Drogasil, onde o código não vale.",
@@ -395044,7 +395044,7 @@ const reviewsChunk3: unknown[] = [
               "R$ 117,81"
             ],
             [
-              "Skelt, mousse médio e luva avulsos",
+              "Skelt, mousse médio e luva avulsa (R$ 34,90)",
               "R$ 154,80",
               "R$ 139,32"
             ],
@@ -395056,9 +395056,9 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pela tabela, o mousse da Skelt com o código fica R$ 9,08 abaixo do da Australian Gold. É pouco: o que pesa é a duração que cada marca declara, a cor-guia e a luva.",
-          "Com luva, a conta muda a favor do kit: ele sai R$ 21,51 abaixo do mousse e da luva comprados separados. A Australian Gold também vende a luva à parte, e o mousse dela não vem com uma.",
-          "No site da Skelt, o código vai no campo de cupom da sacola, e o frete é grátis a partir de R$ 180, contados depois dos descontos; um mousse ou um kit sozinho não chega lá. O passo a passo está no [cupom Skelt](/cupons/skelt)."
+          "Pela tabela e antes do frete, o mousse da Skelt com o código fica R$ 9,08 abaixo do da Australian Gold; na Drogasil, o Kakadu Bronzer aparecia por R$ 111,49 com desconto, e a diferença caía para R$ 3,58. É pouco: o que pesa é a duração que cada marca declara, a cor-guia e a luva.",
+          "Se você precisa da luva, o Kit Iniciante sai por menos que comprar os dois separados. A Australian Gold também vende a luva à parte, e o mousse dela não vem com uma.",
+          "No site da Skelt, o código vai no campo de cupom da sacola, e o frete é grátis a partir de R$ 180, contados depois do código e do desconto do Pix, quando houver; um mousse ou um kit sozinho não chega lá. O passo a passo está no [cupom Skelt](/cupons/skelt)."
         ],
         "images": [
           {
@@ -395091,7 +395091,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "E a loção da Australian Gold?",
         "paragraphs": [
-          "A loção Kakadu Bronzer não concorre com o mousse: é para outro uso. Vem em 120 ml, e a marca fala em cor leve depois de 8 horas e em passar de 2 a 3 vezes por semana para manter o tom. Na Drogasil, custava R$ 64,99.",
+          "A loção Kakadu Bronzer é uma opção para quem quer uma cor mais leve e prefere manter o tom com duas ou três aplicações por semana. Vem em 120 ml, e a marca fala em cor leve depois de 8 horas e em passar de 2 a 3 vezes por semana para manter o tom. Na Drogasil, custava R$ 64,99.",
           "Serve a quem quer construir a cor aos poucos e não se importa em repetir a aplicação toda semana. Quem quer passar uma vez e ter o bronze por mais dias fica com um mousse."
         ]
       },
@@ -395104,10 +395104,10 @@ const reviewsChunk3: unknown[] = [
           "Primeira vez com autobronzeador: o Kit Iniciante da Skelt, com cor-guia e luva.",
           "Quer o bronze por mais dias: Skelt, que declara de 7 a 12 dias.",
           "Quer escolher o tom na compra, sem depender de camadas: o Dark, que a Skelt diz ser duas vezes mais intenso que o médio dela.",
-          "Já tem prática e prefere aumentar o tom em camadas: o mousse da Australian Gold.",
+          "Prefere aumentar o tom aos poucos, com novas aplicações: o mousse da Australian Gold.",
           "Quer manter a cor com aplicações durante a semana: a loção da Australian Gold."
         ],
-        "emphasis": "Vai depender de quanto você já sabe passar autobronzeador. Se é a primeira vez e você vai passar sozinha, na véspera de uma festa, a cor-guia mostra na hora a faixa da perna que ficou sem produto, e a luva poupa a palma da mão. Quem já tem prática pode abrir mão da cor-guia, e aí o Kakadu Bronzer entra na escolha."
+        "emphasis": "Vai depender de como você quer aplicar. Se for passar sozinha antes de uma festa, a cor-guia ajuda a ver se ficou alguma faixa da perna sem produto, e a luva evita manchar as mãos. Se prefere ir escurecendo aos poucos, com novas camadas, o Kakadu Bronzer entra na escolha."
       },
       {
         "heading": "Perguntas frequentes",
