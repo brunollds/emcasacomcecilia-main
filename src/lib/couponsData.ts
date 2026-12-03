@@ -1352,7 +1352,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-12',
       },
       {
-        title: 'Le Creuset 20 ou 24 cm: qual tamanho escolher',
         url: '/reviews/le-creuset-qual-tamanho-escolher',
         type: 'review',
         publishedAt: '2026-10-26',
@@ -2736,7 +2735,7 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Black Friday Black Skull 2026: qual whey, creatina e pré-treino comprar com o CECILIA10', url: '/reviews/black-friday-black-skull', type: 'review', publishedAt: '2026-10-15' },
       { url: '/reviews/whey-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
       { title: 'Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher', url: '/reviews/creatina-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-23' },
-      { title: 'Pré-treino Black Skull: BOPE ou Bone Crusher', url: '/reviews/pre-treino-black-skull-bope-ou-bone-crusher', type: 'review', publishedAt: '2026-10-23' },
+      { url: '/reviews/pre-treino-black-skull-bope-ou-bone-crusher', type: 'review', publishedAt: '2026-10-23' },
       { url: '/reviews/black-skull-e-boa', type: 'review', publishedAt: '2026-11-02' },
       { url: '/reviews/black-skull-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-14' },
       { url: '/reviews/cupom-black-skull-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
