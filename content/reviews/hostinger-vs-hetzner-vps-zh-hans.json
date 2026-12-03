@@ -92,13 +92,13 @@
     {
       "heading": "地区与流量",
       "paragraphs": [
-        "在 Hostinger 的购物车里，可选的地点有巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
+        "在 Hostinger 的购物车里，可选的地点有美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
         "两家在中国大陆或香港都没有服务器。亚洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼与马来西亚。这里不比较延迟，我们没有测量。",
         "Hetzner 的内含流量也随地区而异：欧洲每月 20 TB，美国 1 到 5 TB，新加坡 0.5 到 5 TB，依套餐而定。Hostinger 的流量从 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
       ],
       "image": {
         "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
-        "alt": "服务器位置对照图：Hostinger 在巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚；Hetzner 在德国、芬兰、美国与新加坡。",
+        "alt": "服务器位置对照图：Hostinger 在美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地；Hetzner 在德国、芬兰、美国与新加坡。",
         "caption": "依 Hostinger 购物车与 Hetzner 官网。"
       }
     },
@@ -132,7 +132,7 @@
     {
       "heading": "SONAR20 优惠码与续费",
       "paragraphs": [
-        "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
+        "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
         "要在托管与 VPS 之间为 n8n 做选择，见[Hostinger 上的 n8n：托管还是 VPS](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans)。"
       ]
     },

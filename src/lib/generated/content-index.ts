@@ -132519,7 +132519,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger の OpenClaw：SONAR20 を使うと VPS は最初の24か月が安く、マネージドは更新が安く、サーバー管理も任せられます。向いている人も紹介します。",
+    "description": "Hostinger の OpenClaw：マネージドは VPS（KVM 1）より安く、サーバー管理も任せられます。SONAR20 で20%引きになるのは VPS です。向いている人も紹介します。",
     "metaDescription": "SONAR20 は Hostinger の VPS で20%割引。OpenClaw をマネージドにするか VPS にするか、AI クレジット、Telegram と WhatsApp、サーバーを誰が管理するかを比べます。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132535,7 +132535,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、同じサーバーに他のプログラムを入れ、設定を自分で管理したいなら VPS を選んでください（マネージドにも SSH と Web コンソールで root があります）。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。ブラジルのカートでは、SONAR20 を使った VPS のほうが最初の24か月は安く、マネージドは更新が安くなります。決め手は、引き受けられる管理の範囲です。"
+          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、同じサーバーに他のプログラムを入れ、設定を自分で管理したいなら VPS を選んでください（マネージドにも SSH と Web コンソールで root があります）。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。それでも、最初の24か月も更新も、マネージド（APP 1）のほうが VPS（KVM 1）より安くなります。決め手は、引き受けられる管理の範囲です。"
         ]
       },
       {
@@ -132656,14 +132656,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**VPS を選ぶのは次の場合です：** root のフルアクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合。サーバーを扱い慣れている、または学びたく、システムの更新と保護を自分で行える場合。あるいは、より多くのメモリとディスクが必要な場合です。KVM プランは RAM 4 GB から 32 GB まであります。",
-          "**迷ったら、マネージドから始めてください。** サーバーの知識は要らず、更新時の料金も安くなります。VPS が安いのは、SONAR20 を使った最初の24か月だけです。"
+          "**迷ったら、マネージドから始めてください。** サーバーの知識は要らず、更新時の料金も安くなります。最初の24か月も、SONAR20 を使った VPS（KVM 1）より安く済みます。"
         ],
-        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。SONAR20 を使うと最初の24か月は VPS（KVM 1）のほうが安くなりますが、マネージドは更新が安く、Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
+        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。SONAR20 を使った VPS（KVM 1）より最初の24か月も更新も安く、Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
       },
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。マネージドでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが無効と表示されました。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
+          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。マネージドでは、私たちのテスト（APP 1、24か月）でコードが無効と表示されました。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
         ],
         "postParagraphs": [
           "Hostinger はブラックフライデーのキャンペーン中で、価格が変わります。[Hostinger のブラックフライデー](/ja/reviews/hostinger-black-friday-ja) を見て、支払う前にカートで金額を確認してください。"
@@ -132673,9 +132673,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ Hostinger のクーポンは SONAR20 で、対象の新規購入の最初の期間が20%割引になります。カートの「Have a coupon code?」欄にコードを入力し、支払う前に「Coupon applied」の行を確認してください。更新は割引なしの通常料金です。",
-          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。更新は VPS より安くなりますが、SONAR20 を使った VPS のほうが最初の24か月は安くなります。root のフルアクセスや他のプログラムをサーバーで動かしたい人には VPS が向いています。この価格比較はブラジルのカートの結果です。",
+          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。最初の24か月も更新も、SONAR20 を使った VPS（KVM 1）より安くなります。root のフルアクセスや他のプログラムをサーバーで動かしたい人には VPS が向いています。",
           "OpenAI や Anthropic のアカウントは必要ですか？ いいえ。どちらの方法でも Hostinger の AI クレジットを使えます。プロバイダーのアカウントが必要なのは、自分の API キーを使いたい場合だけです。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "マネージドプランで Hermes Agent や Paperclip も使えますか？ はい。OpenClaw、この二つ、n8n は同じマネージドプランで、料金も同じです。1プランにつき1アプリです。Paperclip のページには AI クレジットが載っていないので、自分のキーを用意してください。",
           "既存ユーザーもSONAR20を使えますか？ 同じアカウントでも対象の新規購入には使える場合がありますが、現在のサービスの更新には使えません。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
@@ -132747,7 +132747,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：用 SONAR20 時 VPS 前 24 個月較便宜，託管版續訂較便宜。看看各自適合誰。",
+    "description": "Hostinger 上的 OpenClaw：託管版比 VPS（KVM 1）便宜，SONAR20 的 20% 折扣用於 VPS。看看各自適合誰。",
     "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 選託管還是 VPS：AI 額度、Telegram 與 WhatsApp，以及誰來維護伺服器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132763,7 +132763,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花時間管伺服器、想讓助理直接上線，就選託管；想在同一台伺服器上安裝其他程式並自己管理設定，就選 VPS（託管版也有透過 SSH 和網頁主控台的 root）。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。在巴西購物車裡，用 SONAR20 的 VPS 前 24 個月較便宜，託管版續訂較便宜。關鍵在於你願意承擔的維護。"
+          "不想花時間管伺服器、想讓助理直接上線，就選託管；想在同一台伺服器上安裝其他程式並自己管理設定，就選 VPS（託管版也有透過 SSH 和網頁主控台的 root）。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。即便如此，依 Hostinger 的美元價格，託管版（APP 1）前 24 個月和續訂都比 VPS（KVM 1）便宜。關鍵在於你願意承擔的維護。"
         ]
       },
       {
@@ -132884,14 +132884,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**如果你符合以下情況，選 VPS：** 你想要完整 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式；你熟悉伺服器，或想學習，並願意自己更新與保護系統；或者你需要更多記憶體與硬碟。KVM 方案提供 4 GB 到 32 GB 的 RAM。",
-          "**拿不定主意，先從託管開始。** 它不需要伺服器知識，續訂也較便宜；VPS 只有在用 SONAR20 的前 24 個月比較便宜。"
+          "**拿不定主意，先從託管開始。** 它不需要伺服器知識，前 24 個月和續訂也都比 VPS（KVM 1）便宜，即使 VPS 用上 SONAR20。"
         ],
-        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管：用 SONAR20 時 VPS（KVM 1）前 24 個月較便宜，但託管版續訂較便宜，而且更新與安全由 Hostinger 負責，VPS 這兩件事都要自己來。"
+        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管：前 24 個月和續訂都比用 SONAR20 的 VPS（KVM 1）便宜，而且更新與安全由 Hostinger 負責，VPS 這兩件事都要自己來。"
       },
       {
         "heading": "SONAR20 優惠碼",
         "paragraphs": [
-          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。在託管版，我們的測試（巴西購物車、APP 1、24 個月）中，這個代碼顯示無效。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
+          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。在託管版，我們的測試（APP 1、24 個月）中，這個代碼顯示無效。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在進行黑五活動，價格會變動。請看[Hostinger 黑五](/zh-hant/reviews/hostinger-black-friday-zh-hant)，付款前在購物車確認金額。"
@@ -132901,9 +132901,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？Hostinger 優惠碼是 SONAR20，符合資格的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」那一行。續訂按定價計算，沒有折扣。",
-          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：續訂比 VPS 便宜，不過用 SONAR20 的 VPS 前 24 個月比較便宜。需要完整 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。這個價格比較是巴西購物車的結果。",
+          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：前 24 個月和續訂都比用 SONAR20 的 VPS（KVM 1）便宜。需要完整 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。",
           "需要 OpenAI 或 Anthropic 帳戶嗎？不需要。兩種方式都能使用 Hostinger 的 AI 額度。只有想用自己的 API 金鑰時，才需要該供應商的帳戶。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "託管方案能用於 Hermes Agent 或 Paperclip 嗎？可以。OpenClaw、這兩者和 n8n 使用相同的託管方案，價格也相同，每個方案一個應用。Paperclip 的頁面沒有列出 AI 額度，所以請自備金鑰。",
           "舊客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續訂不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
@@ -132975,7 +132975,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：用 SONAR20 时 VPS 前 24 个月更便宜，托管版续费更便宜。看看各自适合谁。",
+    "description": "Hostinger 上的 OpenClaw：托管版比 VPS（KVM 1）便宜，SONAR20 的 20% 折扣用于 VPS。看看各自适合谁。",
     "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132991,7 +132991,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。在巴西购物车里，用 SONAR20 的 VPS 前 24 个月更便宜，托管版续费更便宜。关键在于你愿意承担的维护。"
+          "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。即便如此，按 Hostinger 的美元价格，托管版（APP 1）前 24 个月和续费都比 VPS（KVM 1）便宜。关键在于你愿意承担的维护。"
         ]
       },
       {
@@ -133112,14 +133112,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**如果符合以下情况，选 VPS：** 你需要完整 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
-          "**拿不定主意，就从托管开始。** 它不需要服务器知识，续费也更便宜；VPS 只有在用 SONAR20 的前 24 个月更便宜。"
+          "**拿不定主意，就从托管开始。** 它不需要服务器知识，前 24 个月和续费也都比 VPS（KVM 1）便宜，即使 VPS 用上 SONAR20。"
         ],
-        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：用 SONAR20 时 VPS（KVM 1）前 24 个月更便宜，但托管版续费更便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
+        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：前 24 个月和续费都比用 SONAR20 的 VPS（KVM 1）便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
       },
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（巴西购物车、APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
+          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在进行黑五活动，价格会变动。请看[Hostinger 黑五](/zh-hans/reviews/hostinger-black-friday-zh-hans)，付款前在购物车确认金额。"
@@ -133129,9 +133129,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？Hostinger 优惠码是 SONAR20，符合条件的新购首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”那一行。续费按标价收费，没有折扣。",
-          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：续费比 VPS 便宜，不过用 SONAR20 的 VPS 前 24 个月更便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。这个价格比较是巴西购物车的结果。",
+          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：前 24 个月和续费都比用 SONAR20 的 VPS（KVM 1）便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。",
           "需要 OpenAI 或 Anthropic 账户吗？不需要。两种方式都可以使用 Hostinger 的 AI 额度。只有想用自己的 API 密钥时，才需要该服务商的账户。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。OpenClaw、这两者和 n8n 使用相同的托管套餐，价格也相同，每个套餐一个应用。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
@@ -137787,7 +137787,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。マネージドアプリでは、私たちのテスト（APP 1、24か月）でコードが拒否されました。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
           "コードを貼り付ける場所は、[SONAR20 クーポンの使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
@@ -137800,7 +137800,7 @@ const reviewsChunk0: unknown[] = [
           "プログラミングの知識は必要ですか？マネージドを立ち上げるだけなら不要です。チャンネルを選んでトークンを貼り付けます。VPS では、root、Docker、更新といったサーバーの基本が必要です。プログラミングが必要になるのは、プロジェクトのコードを触りたいときだけです。",
           "安全ですか？使い方しだいです。二つのセキュリティポリシーは同じ注意を求めています。信頼できる一人、または互いに信頼し合うチームが使い、インターネットに直接さらさず、サードパーティのものをインストールする前に中身を確認することです。",
           "すでに Claude Code を使っていたら、どちらを選べばいいですか？Claude Code はターミナルで開発するためのツールで、どちらの代わりにもなりません。どちらも Anthropic のキーに対応しています。OpenClaw はプロバイダーの一つに Anthropic を挙げ、Hermes Agent の README は Anthropic のキーをシークレットの一つとして挙げています。使うほど学習するエージェントがほしいなら Hermes Agent が合います。チャンネルが多くスマートフォンのアプリもほしいなら OpenClaw です。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "既存ユーザーもSONAR20を使える？ はい、同じアカウントで対象の新規購入に使えます。現在のサービスの更新は対象外です。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
       }
@@ -138345,7 +138345,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。在托管应用，我们的测试（APP 1、24 个月）中，代码被拒绝。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
           "代码填在哪里，见[如何使用 SONAR20 优惠码](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
@@ -138358,7 +138358,7 @@ const reviewsChunk0: unknown[] = [
           "需要会编程吗？启动托管版不需要：选好渠道，粘贴令牌就行。用 VPS 则需要懂服务器基础，比如 root、Docker 和更新。只有想改项目代码时才需要编程。",
           "安全吗？取决于你怎么用。两个安全政策要求的注意事项是一样的：由一位受信任的人或互相信任的团队使用，不直接暴露在互联网上，并审查你安装的第三方内容。",
           "如果我已经在用 Claude Code，该选哪个？Claude Code 是在终端里编程的工具，不能替代这两者中的任何一个。两者都支持 Anthropic 的密钥：OpenClaw 把 Anthropic 列为服务商之一，Hermes Agent 的 README 把 Anthropic 密钥列在密钥项里。想要越用越会学习的智能体，Hermes Agent 更合适；想要很多渠道和手机应用，选 OpenClaw。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
       }
@@ -138624,7 +138624,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。在託管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。在託管應用，我們的測試（APP 1、24 個月）中，代碼被拒絕。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
           "代碼填在哪裡，見[如何使用 SONAR20 優惠碼](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
@@ -138637,7 +138637,7 @@ const reviewsChunk0: unknown[] = [
           "需要會寫程式嗎？啟動託管版不需要：選好管道，貼上權杖就行。用 VPS 則需要懂伺服器基礎，例如 root、Docker 和更新。只有想修改專案程式碼時才需要寫程式。",
           "安全嗎？取決於你怎麼用。兩個安全政策要求的注意事項是一樣的：由一位受信任的人或互相信任的團隊使用，不直接暴露在網際網路上，並審查你安裝的第三方內容。",
           "如果我已經在用 Claude Code，該選哪個？Claude Code 是在終端機裡寫程式的工具，無法取代這兩者中的任何一個。兩者都支援 Anthropic 的金鑰：OpenClaw 把 Anthropic 列為供應商之一，Hermes Agent 的 README 把 Anthropic 金鑰列在密鑰項目裡。想要越用越會學習的代理，Hermes Agent 比較合適；想要很多管道和手機應用程式，選 OpenClaw。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "既有客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續約不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
       }
@@ -140016,7 +140016,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。マネージドアプリでは、私たちのテスト（APP 1、24か月）でコードが拒否されました。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
       {
@@ -140041,7 +140041,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip は信頼できますか？ 確認できるのは、コードが公開されていること、リポジトリが Paperclip チーム（著作権表示では Paperclip Labs, Inc.）を責任者としていること、セキュリティ上の不具合は GitHub の公式窓口で報告されることです。",
           "API キーは必要ですか？ ほとんどの場合は必要です。マネージド版では、OpenAI、Anthropic、Gemini、Cursor のいずれかの API キー、または有効な ChatGPT サブスクリプションが使えます。VPS では、ページがご自身のキーを持ち込むよう求めています。コンピューターで動かす場合は、README により Claude または Codex のサブスクリプションでも、API キーなしで利用できます。",
           "Ollama で動きますか？ 接続するエージェント次第です。Paperclip の README には、AI モデルを自分のコンピューターで動かすプログラムである Ollama への言及がありません。たとえば OpenClaw はローカルモデルを文書化していますが、Paperclip ではモデルは接続したエージェント側にあります。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "SONAR20はすでにHostingerのお客様でも使えますか？ はい、新規購入なら使えます。すでにアカウントをお持ちの方が新しいプランや商品を契約する場合も、20%割引が適用されます。すでにお持ちのプランの更新は通常料金で、割引はありません。"
         ]
       }
@@ -140466,7 +140466,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
       {
@@ -140491,7 +140491,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠吗？ 可以核实的是：代码是公开的，仓库指明 Paperclip 团队（版权声明中为 Paperclip Labs, Inc.）为负责方，安全漏洞通过 GitHub 上的官方渠道报告。",
           "需要 API 密钥吗？ 大多数情况下需要。托管版可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 密钥，或有效的 ChatGPT 订阅；VPS 则要求您自带密钥。在电脑上运行时，README 也支持 Claude 或 Codex 的订阅，无需 API 密钥。",
           "能搭配 Ollama 使用吗？ 取决于您连接的智能体。Paperclip 的 README 没有提到 Ollama，这是一个在自己电脑上运行 AI 模型的程序。例如 OpenClaw 记录了本地模型的用法；而在 Paperclip 中，模型取决于您连接的智能体。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣。已有套餐的续费按标价收费，没有折扣。"
         ]
       }
@@ -140691,7 +140691,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。在代管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。在代管應用，我們的測試（APP 1、24 個月）中，代碼被拒絕。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
       {
@@ -140716,7 +140716,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠嗎？ 可以查證的是：程式碼是公開的，儲存庫指明 Paperclip 團隊（著作權聲明中為 Paperclip Labs, Inc.）為負責方，安全漏洞透過 GitHub 上的官方管道回報。",
           "需要 API 金鑰嗎？ 大多數情況下需要。代管方案可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 金鑰，或有效的 ChatGPT 訂閱；VPS 則要求您自備金鑰。在電腦上執行時，README 也支援 Claude 或 Codex 的訂閱，不需要 API 金鑰。",
           "能搭配 Ollama 使用嗎？ 取決於您連接的代理。Paperclip 的 README 沒有提到 Ollama，這是一個在自己電腦上執行 AI 模型的程式。例如 OpenClaw 記錄了本機模型的用法；而在 Paperclip 中，模型取決於您連接的代理。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "SONAR20 適用於已是 Hostinger 客戶的人嗎？適用，限新購買：已有帳號的人購買新方案或新產品，同樣享有 20% 折扣。已有方案的續約按定價計算，沒有折扣。"
         ]
       }
@@ -301381,7 +301381,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "国によって変わる3つのモデル",
         "paragraphs": [
-          "Starlinkには世界共通の契約ルールがありません。日本のようにキットをレンタルして、キャンセル時に返す国があります。韓国のように、キットを購入して終わりの国もあります。ブラジルやメキシコでは、補助つきのキットを受け取る代わりに12か月の契約と中途解約の費用が付く場合があります。",
+          "Starlinkには世界共通の契約ルールがありません。日本のようにキットをレンタルして、キャンセル時に返す国があります。韓国のように、キットを購入して終わりの国もあります。メキシコでは、補助つきのキットを受け取る代わりに12か月の契約と中途解約の費用が付く場合があります。",
           "日本で見えたのは1つ目のレンタル型です。ただし、ほかの住所や将来の画面で同じとは限らないので、支払いの前に、自分の注文の概要で機器の行を読んでください。"
         ]
       },
@@ -301460,7 +301460,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはありません。Ceciliaの紹介リンクから登録した人は、日本では請求サイクル2回分の支払い後に7,000円が請求へのクレジットとして付与され、紹介した人も同じ額を受け取ります。",
-          "Starlinkに契約縛りはありますか？ 東京駅の住所で読んだ画面では、キットは月額0円のレンタルで、契約期間の表示は見つかりませんでした。キャンセル時にはレンタル機器の返却が必要です。ブラジルなど、補助つきのキットに12か月の契約が付く国もあります。",
+          "Starlinkに契約縛りはありますか？ 東京駅の住所で読んだ画面では、キットは月額0円のレンタルで、契約期間の表示は見つかりませんでした。キャンセル時にはレンタル機器の返却が必要です。メキシコなど、補助つきのキットに12か月の契約が付く国もあります。",
           "Starlinkを解約するといくらかかりますか？ 日本の画面では、解約の費用の表示を確認できませんでした。キャンセルを確定する前に、あなたの注文の条件を確認してください。",
           "Starlinkはいつでも解約できますか？ アカウントから申請できます。請求日のUTC 0:00より前に済ませないと、変更は次の請求サイクルからになります。",
           "Starlink Miniは購入ですか、レンタルですか？ 日本の画面では、Miniと小型ルーターはレンタルで、初期費用も月額も0円でした。購入型の国もあるので、注文の概要で確認してください。",
@@ -304634,7 +304634,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hant/coupons/starlink) 沒有一套全球通用的合約規則，設備條件依地址而不同，而且官方訂購頁沒有繁體中文版。我們看到三種模式：購買設備且沒有合約期限，例如馬來西亞的 100 Mbps；0 元租賃設備、取消時須歸還，例如馬來西亞的 Max、美國、日本與歐洲；以及補貼設備但綁 12 個月合約並有提前解約費，例如巴西的 Max 與墨西哥的 Standard 4 X。各種模式都有 30 天的歸還與退款期，請以你自己訂單上的條款為準。",
+          "[Starlink](/zh-hant/coupons/starlink) 沒有一套全球通用的合約規則，設備條件依地址而不同，而且官方訂購頁沒有繁體中文版。我們看到三種模式：購買設備且沒有合約期限，例如馬來西亞的 100 Mbps；0 元租賃設備、取消時須歸還，例如馬來西亞的 Max、美國、日本與歐洲；以及補貼設備但綁 12 個月合約並有提前解約費，例如墨西哥的 Standard 4 X。各種模式都有 30 天的歸還與退款期，請以你自己訂單上的條款為準。",
           "首次訂閱符合資格的方案可獲得帳單折抵。以馬來西亞為例，獎勵為 RM180。請先打開我們的推薦連結，確認你的地址及獎勵金額，再維持方案有效並按時繳費滿兩個完整帳單週期。"
         ],
         "links": [
@@ -304673,7 +304673,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "第一種是購買設備，沒有合約期限。馬來西亞的 100 Mbps、韓國與阿曼都是這樣：設備買斷，30 天內可依條件歸還並退款。我們讀到的頁面沒有出現合約期限或違約金。",
           "第二種是 0 元租賃，取消時須歸還。馬來西亞的 Max、美國、日本與歐洲的多數市場是這樣。頁面會寫明如果取消服務，必須歸還租賃的 Starlink 硬體，但沒有 12 個月的綁約。",
-          "第三種是補貼設備加 12 個月合約。巴西的 Residencial Max 用 R$ 49 取得 Mini X，頁面寫明 12 個月合約，提前解約費最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 個月期限，解約費最高 4,600 墨西哥披索。同一個國家也可能並排出現兩種模式，例如巴西的 100 Mbps 買下 Mini X R$ 299，頁面沒有 12 個月的字樣。"
+          "第三種是補貼設備加 12 個月合約。墨西哥的 Standard 4 X 有 12 個月期限，解約費最高 4,600 墨西哥披索。同一個國家也可能並排出現兩種模式，例如馬來西亞的 100 Mbps 要買下設備，Max 則是 0 元租賃。"
         ],
         "comparisonTable": {
           "caption": "各模式的例子取自官方訂購頁，實際條款以你的地址為準。",
@@ -304698,9 +304698,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "補貼設備加合約",
-              "巴西 Max；墨西哥 Standard 4 X",
-              "Mini X R$ 49；Standard 4 X 打折後購買",
-              "12 個月合約，提前解約費最高 R$ 1,099 或 4,600 披索"
+              "墨西哥 Standard 4 X",
+              "Standard 4 X 打折後購買",
+              "12 個月合約，提前解約費最高 4,600 墨西哥披索"
             ]
           ]
         }
@@ -304779,7 +304779,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Starlink 有優惠碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂購的人，付滿兩個完整計費週期後會以帳單抵扣的方式獲得獎勵，推薦人獲得同樣金額。金額依國家而異，例如在馬來西亞是 RM180。",
-          "Starlink 有合約嗎？依地址不同。馬來西亞的 100 Mbps 是購買設備，我們沒有看到合約期限；馬來西亞的 Max 是 0 元租賃；巴西的 Max 與墨西哥的 Standard 4 X 則綁 12 個月。請在訂購頁的設備一欄確認。",
+          "Starlink 有合約嗎？依地址不同。馬來西亞的 100 Mbps 是購買設備，我們沒有看到合約期限；馬來西亞的 Max 是 0 元租賃；墨西哥的 Standard 4 X 則綁 12 個月。請在訂購頁的設備一欄確認。",
           "Starlink 隨時可以取消嗎？可以在帳戶中提出取消，並在扣款日 00:00 UTC 前完成。如果你的訂單有合約，提前退出前請先看適用的條件。",
           "取消後要歸還硬體嗎？租賃設備的地區，取消時須歸還。購買設備的地區，則依 30 天歸還條款處理。",
           "官網有中文版嗎？沒有。語言選單沒有繁體中文，也沒有簡體中文，請用英文或當地語言的頁面，並在設備一欄確認你的模式。",
@@ -306301,7 +306301,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hans/coupons/starlink) 没有一套全球通用的合约规则，设备条件因地址而不同，而且官方订购页没有简体中文版。我们看到三种模式：购买设备且没有合约期限，例如马来西亚的 100 Mbps；0 元租用设备、取消时须退回，例如马来西亚的 Max、美国、日本和欧洲；以及补贴设备但绑 12 个月合约并有提前解约费，例如巴西的 Max 和墨西哥的 Standard 4 X。各种模式都有 30 天的退回与退款期，请以你自己订单上的条款为准。",
+          "[Starlink](/zh-hans/coupons/starlink) 没有一套全球通用的合约规则，设备条件因地址而不同，而且官方订购页没有简体中文版。我们看到三种模式：购买设备且没有合约期限，例如马来西亚的 100 Mbps；0 元租用设备、取消时须退回，例如马来西亚的 Max、美国、日本和欧洲；以及补贴设备但绑 12 个月合约并有提前解约费，例如墨西哥的 Standard 4 X。各种模式都有 30 天的退回与退款期，请以你自己订单上的条款为准。",
           "首次订阅符合条件的套餐可获得账单抵扣。以马来西亚为例，奖励为 RM180。请先打开我们的推荐链接，在订单页确认你的地址与奖励金额，然后保持套餐有效并按时付费满两个完整账单周期。"
         ],
         "links": [
@@ -306340,7 +306340,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "第一种是购买设备，没有合约期限。马来西亚的 100 Mbps、韩国和阿曼都是这样：设备买断，30 天内可按条件退回并退款。我们读到的页面没有出现合约期限或违约金。",
           "第二种是 0 元租用，取消时须退回。马来西亚的 Max、美国、日本和欧洲的多数市场是这样。页面会写明如果取消服务，必须退回租用的 Starlink 硬件，但没有 12 个月的绑约。",
-          "第三种是补贴设备加 12 个月合约。巴西的 Residencial Max 用 R$ 49 拿到 Mini X，页面写明 12 个月合约，提前解约费最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 个月期限，解约费最高 4,600 墨西哥比索。同一个国家也可能并排出现两种模式，例如巴西的 100 Mbps 买下 Mini X R$ 299，页面没有 12 个月的字样。"
+          "第三种是补贴设备加 12 个月合约。墨西哥的 Standard 4 X 有 12 个月期限，解约费最高 4,600 墨西哥比索。同一个国家也可能并排出现两种模式，例如马来西亚的 100 Mbps 要买下设备，Max 则是 0 元租用。"
         ],
         "comparisonTable": {
           "caption": "各模式的例子取自官方订购页，实际条款以你的地址为准。",
@@ -306365,9 +306365,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "补贴设备加合约",
-              "巴西 Max；墨西哥 Standard 4 X",
-              "Mini X R$ 49；Standard 4 X 打折后购买",
-              "12 个月合约，提前解约费最高 R$ 1,099 或 4,600 比索"
+              "墨西哥 Standard 4 X",
+              "Standard 4 X 打折后购买",
+              "12 个月合约，提前解约费最高 4,600 墨西哥比索"
             ]
           ]
         }
@@ -306444,8 +306444,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Starlink 有优惠码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订购的人，在付满两个完整计费周期后会以账单抵扣的形式获得奖励，推荐人获得同样的金额。金额因国家而异，例如在马来西亚是 RM180。",
-          "Starlink 有合约吗？因地址而异。马来西亚的 100 Mbps 是购买设备，我们没有看到合约期限；马来西亚的 Max 是 0 元租用；巴西的 Max 和墨西哥的 Standard 4 X 则绑 12 个月。请在订购页的设备一栏确认。",
-          "取消 Starlink 有违约金吗？以你的订单页为准。巴西 Max 的订单写明提前解约费最高 R$ 1,099，墨西哥 Standard 4 X 最高 4,600 比索；租用和购买设备的页面我们没有看到违约金。",
+          "Starlink 有合约吗？因地址而异。马来西亚的 100 Mbps 是购买设备，我们没有看到合约期限；马来西亚的 Max 是 0 元租用；墨西哥的 Standard 4 X 则绑 12 个月。请在订购页的设备一栏确认。",
+          "取消 Starlink 有违约金吗？以你的订单页为准。墨西哥 Standard 4 X 的订单写明提前解约费最高 4,600 墨西哥比索；租用和购买设备的页面我们没有看到违约金。",
           "Starlink 可以随时取消吗？可以在账户里提交，并在计费日 UTC 00:00 之前完成。如果订单里有合约条款，提前退出前请先核对。",
           "官网有中文版吗？没有。语言菜单里没有简体中文，也没有繁体中文，请用英文或当地语言的页面，并在设备一栏确认你的模式。",
           "取消要在什么时候之前操作？计费按 UTC 时间，要在计费日 UTC 00:00 之前完成，否则下个周期照常扣款。"
@@ -345455,7 +345455,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "公式仕様で比べるStarlink MiniとStandard 4 Xの違い",
         "paragraphs": [
-          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認したブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、住宅プランの注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認した注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ],
         "comparisonTable": {
           "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard 4 X（V4、Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
@@ -345649,7 +345649,7 @@ const reviewsChunk2: unknown[] = [
           "7,000円の紹介クレジットはMiniとStandardのどちらでも受け取れますか？ はい。starlink.comの専用紹介リンクから新規で住宅または旅行プランを申し込めば、使用するキットの種類に関わらず対象になります。2請求サイクルの継続・支払い後に請求クレジットとして反映されます。",
           "停電時にポータブル電源やUPSで動かすならどちらが有利ですか？ 消費電力が平均25〜40 WのStarlink Miniが圧倒的に有利です。Standard（75〜100 W）に比べて消費電力が大幅に少ないため、同じバッテリーでも長く稼働させやすいうえ、MiniはDC電源入力や100 W以上のUSB PD出力にも対応するため長時間運用に向いています。",
           "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。",
-          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。ブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトが「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。当サイトの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ]
       }
     ],
@@ -346132,7 +346132,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 與 Starlink Standard 4 X（V4，含 Router 3）官方規格比較。",
@@ -346327,7 +346327,7 @@ const reviewsChunk2: unknown[] = [
           "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard 4 X（V4）＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
           "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
           "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在巴西、葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+          "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ]
       }
     ],
@@ -346471,7 +346471,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方规格对比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们在巴西下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（巴西 Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同。Starlink 帮助中心把 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定义为一台 Starlink Mini 加一个 Router Mini，官方发布的“规格：Mini X”文件也把天线描述为 Mini，重量同为 1.10 kg，平均功耗同为 25–40 W。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
+          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同。Starlink 帮助中心把 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定义为一台 Starlink Mini 加一个 Router Mini，官方发布的“规格：Mini X”文件也把天线描述为 Mini，重量同为 1.10 kg，平均功耗同为 25–40 W。在我们查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 与 Starlink Standard 4 X（V4，配 Router 3）官方硬件参数对比。",
@@ -346666,7 +346666,7 @@ const reviewsChunk2: unknown[] = [
           "只靠 Mini 内置的 Wi-Fi 够覆盖整套房子吗？Mini 内置 Wi-Fi 5（标称最大 112 m²），当机身装在室外且房屋墙体较厚时，室内信号容易衰减。大房子建议选用 Standard 4 X（V4）＋Router 3，或把网线拉进室内接独立路由器。",
           "选 Mini 或 Standard 都能拿到推荐奖励吗？可以，只要是在 starlink.com 通过推荐链接发起的符合条件的家用或旅行新订单都能参与，并于付清两个完整账单周期后入账。在马来西亚是 RM180，各地实际金额均以你付款前订单页实际显示为准。",
           "Mini 能直接插家里普通的网线接路由器吗？Mini 有 1 个锁紧式 Ethernet LAN 口，专用网线需另购，且在户外插普通 RJ45 插头会破坏 IP67 防水等级。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 兼容 Router Mini、Router 3 与第 2 代路由器（最多 3 节点，不兼容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什么区别？按 Starlink 帮助中心的说法，Mini X 是套件名称：一台 Starlink Mini 加一个 Router Mini。天线就是同一台 Mini，Mini X 规格表重复了它的数据。在巴西、葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们在巴西按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
+          "Starlink Mini 和 Starlink Mini X 有什么区别？按 Starlink 帮助中心的说法，Mini X 是套件名称：一台 Starlink Mini 加一个 Router Mini。天线就是同一台 Mini，Mini X 规格表重复了它的数据。在葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。在我们查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ]
       }
     ],
@@ -349079,7 +349079,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "速度以外に変わること：アンテナ（MiniとStandard）、契約、設置費用",
         "paragraphs": [
           "100 Mbps・200 Mbps・Maxの区別がある地域では、選択するタブによって届くアンテナと付属費用が変わります。欧州では100 MbpsにMini X（0 €レンタル）が付く一方、200 MbpsとMaxは大型のStandard 4系（0 €レンタル）へ切り替わり、専門設置の無料枠（172 €相当）はMaxのみに付きます。英国では3プランともStandard 4（£0レンタル）で、設置は£74／£74／無料です。米国では100 MbpsがStarlink V5（設置$99任意）、200 MbpsとMaxがStandard 4 Xで、設置は200 Mbpsが$49、Maxが$0です。",
-          "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、ブラジルのMaxやメキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
+          "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、メキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349172,7 +349172,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "結論：どのプランを選ぶべきか",
         "paragraphs": [
-          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛りの回避には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
         ],
         "emphasis": "プラン変更で月額料金が変わったりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
       },
@@ -349713,7 +349713,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "除了 Mbps 之外還差在哪：天線（Mini 與 Standard）、合約與安裝費",
         "paragraphs": [
           "在多數海外 100 / 200 / Max 市場裡，方案分級會直接連動你收到的硬體世代與安裝福利。在葡萄牙、西班牙、法國、德國與義大利，100 Mbps 搭配緊湊型 Mini X（0 € 租賃，選配專業安裝 172 €），但選到 200 Mbps 與 Max 時會改發較大的 Standard 4（葡萄牙的 Max 則是 Standard 4 X，同樣 0 € 租賃），且只有 Max 免除 172 € 的專業安裝費；英國三個方案都是 Standard 4（£0 租賃），專業安裝費 £74、£74，Max 免費。在美國內華達，100 Mbps 搭配 Starlink V5 + Router Mini（專業安裝 $99 選配），200 Mbps 與 Max 則都是 Standard 4 X，專業安裝費分別降為 $49 與 $0，Max 另可選一台 $0 的 Router Mini。",
-          "合約條款也高度取決於地區與方案：巴西 Residencial 100 Mbps 買斷 Mini X 不綁 12 個月約，但 Max 的補貼套件卻強制綁約 12 個月並設提前解約違約金；墨西哥 Standard 4 X 同樣有 12 個月期限；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
+          "合約條款也高度取決於地區與方案：墨西哥 Standard 4 X 有 12 個月期限，並設提前解約違約金；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349726,7 +349726,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方速率與延遲規格（DOC-1470-99699-90、說明中心 886607c4 與舊表 DOC-1414-37800-64）",
         "paragraphs": [
-          "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、巴西、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
+          "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
           "許多網路舊文章之所以仍寫「25–100 Mbps」，是因為舊版法務文件 DOC-1414-37800-64 僅列單一「STANDARD (FIXED)」條目（下載 25–100 Mbps、上傳 5–10 Mbps、延遲 25–60 ms、一般正文寫 25–220 Mbps）。實務選購原則（非本站實測）：1–2 人遠距辦公、視訊會議與備援網路選 100 Mbps 通常已足夠；3–4 人多裝置同時 4K 串流或頻繁下載可考慮 200 Mbps；大家庭或需要最高上限與免費歐美安裝則選 Max。"
         ],
         "comparisonTable": {
@@ -350030,7 +350030,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "除了 Mbps 之外还差在哪：天线（Mini 与 Standard）、合约与安装费",
         "paragraphs": [
           "在提供 100 / 200 / Max 的海外地区，不同档次往往对应不同的天线与安装费政策。在葡萄牙、西班牙、法国、德国和意大利，100 Mbps 配送紧凑型 Mini X（0 € 租用，可选专业安装 172 €），而选 200 Mbps 或 Max 会改为 Standard 4 天线（葡萄牙的 Max 为 Standard 4 X，同为 0 € 租用），且只有 Max 免除 172 € 安装费。在英国（埃克塞特），三档都配 Standard 4（£0 租用），100 Mbps 和 200 Mbps 的专业安装为 £74，Max 免费。在美国内华达，100 Mbps 配发 Starlink V5 + Router Mini（专业安装 $99 可选），200 Mbps 起改配 Standard 4 X（专业安装 200 Mbps 为 $49，Max 为 $0），Max 另附一台 $0 的 Router Mini。",
-          "合约绑定同样随国家变化：巴西 Residencial 100 Mbps 买断 Mini X 无 12 个月合约，但 Max 补贴套件绑定 12 个月合约及提前解约费；墨西哥 Standard 4 X 也设 12 个月期限；德国明确标注按月自动续订且可免费随时取消；马来西亚则同城分别执行买断与租用。各地解约和退货细则见[合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)，Mini 内置路由器与 Standard 独立路由器的功耗及 Wi-Fi 覆盖对比见[Starlink Mini 与 Standard 对比](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。"
+          "合约绑定同样随国家变化：墨西哥 Standard 4 X 设 12 个月期限和提前解约费；德国明确标注按月自动续订且可免费随时取消；马来西亚则同城分别执行买断与租用。各地解约和退货细则见[合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)，Mini 内置路由器与 Standard 独立路由器的功耗及 Wi-Fi 覆盖对比见[Starlink Mini 与 Standard 对比](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -350043,7 +350043,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方速率与延迟规格（DOC-1470-99699-90、帮助中心 886607c4 与旧表 DOC-1414-37800-64）",
         "paragraphs": [
-          "查对各档网速时，要注意区分 Starlink 现行规格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）与旧版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。根据帮助中心 886607c4 说明，Starlink 已在美国、巴西和欧洲等市场将原 Residential 更名为 Residential Max，将原 Residential Lite 更名为 Residential 100 Mbps。现行 DOC-1470-99699-90 明确给出 100 Mbps（下载 80–100 Mbps 上限）、200 Mbps（下载 80–200 Mbps 上限）和 Max（下载 80–400 Mbps，帮助中心 886607c4 写明典型最高 400+ Mbps），三者上传均为 15–35 Mbps（Max 在帮助中心标注 20–40 Mbps）、延迟低于 50 ms、可用性 ≥99%。",
+          "查对各档网速时，要注意区分 Starlink 现行规格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）与旧版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。根据帮助中心 886607c4 说明，Starlink 已在美国和欧洲等市场将原 Residential 更名为 Residential Max，将原 Residential Lite 更名为 Residential 100 Mbps。现行 DOC-1470-99699-90 明确给出 100 Mbps（下载 80–100 Mbps 上限）、200 Mbps（下载 80–200 Mbps 上限）和 Max（下载 80–400 Mbps，帮助中心 886607c4 写明典型最高 400+ Mbps），三者上传均为 15–35 Mbps（Max 在帮助中心标注 20–40 Mbps）、延迟低于 50 ms、可用性 ≥99%。",
           "不少早期评测仍写“25–100 Mbps”，源于旧版法律文档 DOC-1414-37800-64 仅列有一条“STANDARD (FIXED)”（下载 25–100 Mbps、上传 5–10 Mbps、延迟 25–60 ms，正文泛指 25–220 Mbps）。实用选档参考（非本站实测）：1–2 人居家办公、视频会议或光纤备用选 100 Mbps 通常已够用；3–4 人多设备同时 4K 串流与大文件下载可考虑 200 Mbps；多人口家庭或需要无上限高速及欧美免费安装则选 Max。"
         ],
         "comparisonTable": {
@@ -357777,7 +357777,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "ブラジルの自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
+    "description": "自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
     "metaDescription": "Starlink Mini Xとミニルーター自宅実機レビュー：15〜20分で開通、初回実測200 Mbpsと2 GBの安定アップロード、厚い壁の室内Wi-Fi検証。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
@@ -357797,7 +357797,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "テーブルの上に置かれた未開封のStarlink Mini Xキットの段ボール箱",
-        "caption": "ブラジルの自宅に届いたStarlink Mini Xキットの外箱。",
+        "caption": "自宅に届いたStarlink Mini Xキットの外箱。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -357810,7 +357810,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、ブラジル通信認証ラベル",
+        "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、通信認証ラベル",
         "caption": "Mini Xの背面スタンドの下には電源コネクタと防水キャップで保護されたRJ45ポートが配置されています。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -357824,7 +357824,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "1番・2番の番号付き有線Ethernetポート2口とブラジル通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
+        "alt": "1番・2番の番号付き有線Ethernetポート2口と通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
         "caption": "ミニルーターには専用の金属ベースが付属し、底面に1番と2番の有線LANポートを2口備えています。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357849,10 +357849,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "自宅エリアの光回線が仕事中に不安定になったり切断されたりする場合、都市部の回線提供エリア内であっても独立した通信経路を持っておく価値があります。",
           "2026年11月19日にStarlink Mini Xのキットを住宅向け上位プラン（Residencial Max）で購入しました。キットにはアンテナと電源類に加えて、専用の台座付きのミニルーターが入っていました。注文品は7日後の2026年11月26日に届き、しっかり梱包され、各パーツが成形パルプの仕切りに分けて収まっていました。",
-          "公式サイトで注文を確定した直後、ブラジル向けプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
+          "公式サイトで注文を確定した直後、契約したプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
         ],
         "comparisonTable": {
-          "caption": "ブラジル・ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
+          "caption": "ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
           "headers": [
             "注文した機材",
             "型番と認証番号",
@@ -357862,7 +357862,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini Xキット（ルーター内蔵）",
               "UTA-231、防塵防水IP67 Type 4、Anatel 01537-25-13890",
-              "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P・ブラジル仕様プラグ）、パイプアダプター"
+              "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P）、パイプアダプター"
             ],
             [
               "Starlinkミニルーター（Mini Xキットに同梱）",
@@ -357912,7 +357912,7 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "ブラジル向けポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
+          "alt": "ポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
           "caption": "初期アップデート実行中にホームMaxプランでのMini有効化を示すポルトガル語版アプリ画面。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -357944,7 +357944,7 @@ const reviewsChunk2: unknown[] = [
               "label": "初回テスト上り速度",
               "value": "19",
               "unit": " Mbps",
-              "note": "ブラジル・ホームMaxプラン"
+              "note": "ホームMaxプラン"
             },
             {
               "label": "応答速度（ping）",
@@ -357998,7 +357998,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "ルーターとStarlinkタブ、スリープ時間、障害物マップのリセット項目が並ぶポルトガル語版Starlinkアプリの設定メニュー",
-          "caption": "ブラジル向けポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
+          "caption": "ポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358150,8 +358150,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "我在巴西住家自費購買並實測 Starlink Mini X 與 Mini 路由器：配送開箱、陽台暫放開通、首次測速 200 Mbps 與厚牆環境 Wi-Fi 覆蓋表現。",
-    "metaDescription": "我在巴西實測 Starlink Mini X 與 Mini 路由器：15 至 20 分鐘開通、首測 200 Mbps 與 2 GB 穩定上傳、厚牆室內訊號實感。",
+    "description": "我在家自費購買並實測 Starlink Mini X 與 Mini 路由器：配送開箱、陽台暫放開通、首次測速 200 Mbps 與厚牆環境 Wi-Fi 覆蓋表現。",
+    "metaDescription": "我在家實測 Starlink Mini X 與 Mini 路由器：15 至 20 分鐘開通、首測 200 Mbps 與 2 GB 穩定上傳、厚牆室內訊號實感。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -358170,7 +358170,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "放在桌上的 Starlink Mini X 套件未開封瓦楞紙箱",
-        "caption": "寄送到巴西住家的 Starlink Mini X 套件外箱包裝。",
+        "caption": "寄送到家中的 Starlink Mini X 套件外箱包裝。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358183,7 +358183,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "展開後方折疊支架後的 Starlink Mini X 天線背面，顯示 DC 電源插孔、帶防水塞的 RJ45 網路埠與巴西電信認證標籤",
+        "alt": "展開後方折疊支架後的 Starlink Mini X 天線背面，顯示 DC 電源插孔、帶防水塞的 RJ45 網路埠與電信認證標籤",
         "caption": "Mini X 背面的折疊支架下方設有電源插孔，以及附有防水塞保護的 RJ45 網路埠。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358197,7 +358197,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Starlink Mini 路由器金屬底座與底部特寫，顯示標號 1 與 2 的兩個有線網路埠與巴西電信認證資訊",
+        "alt": "Starlink Mini 路由器金屬底座與底部特寫，顯示標號 1 與 2 的兩個有線網路埠與電信認證資訊",
         "caption": "Mini 路由器隨附專用金屬底座，底部配有兩個標有 1 與 2 的有線網路埠。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358222,10 +358222,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "只要社區光纖在工作時段偶爾不穩或突然斷線，即使住在有線寬頻覆蓋的市區住宅，擁有一條獨立的衛星線路仍然相當值得。",
           "2026 年 11 月 19 日，我訂購了 Starlink Mini X 套件，選的是住宅最高階方案（Residencial Max）。套件內有天線、電源配件和一顆自帶底座的 Mini 路由器。訂單在七天後的 2026 年 11 月 26 日送達，包裝完整，每件物品都分開放在模壓紙漿分格裡。",
-          "在官網完成結帳後，我隨即依照 Starlink 指引連往合作夥伴網站，直接預約巴西方案內含的免費專業安裝服務（各國情況不同），上門時間排在 2026 年 12 月 10 日。如果你是初次訂閱，透過 [Starlink 推薦說明頁面](/zh-hant/coupons/starlink) 的官方連結前往 starlink.com 下單並按時繳清兩個計費週期，即可獲得所在國家對應的帳單抵扣（例如馬來西亞為 RM 180，實際金額請務必在付款前於訂單頁面確認），推薦人也會拿到相同額度；此外還有 30 天試用期，若訊號不符合住家需求，可在無損壞情況下退回套件。"
+          "在官網完成結帳後，我隨即依照 Starlink 指引連往合作夥伴網站，直接預約方案內含的免費專業安裝服務（各國情況不同），上門時間排在 2026 年 12 月 10 日。如果你是初次訂閱，透過 [Starlink 推薦說明頁面](/zh-hant/coupons/starlink) 的官方連結前往 starlink.com 下單並按時繳清兩個計費週期，即可獲得所在國家對應的帳單抵扣（例如馬來西亞為 RM 180，實際金額請務必在付款前於訂單頁面確認），推薦人也會拿到相同額度；此外還有 30 天試用期，若訊號不符合住家需求，可在無損壞情況下退回套件。"
         ],
         "comparisonTable": {
-          "caption": "本次巴西家用 Max 方案訂單實際收到的硬體項目與標籤標示規格。",
+          "caption": "本次家用 Max 方案訂單實際收到的硬體項目與標籤標示規格。",
           "headers": [
             "訂單設備項目",
             "型號與認證標示",
@@ -358235,7 +358235,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini X 套件（內建路由器）",
               "UTA-231、防塵防水 IP67 Type 4、Anatel 01537-25-13890",
-              "後方折疊支架、灰色 DC 電源線、60 W 電源供應器（UTP-231P，巴西插頭）與管柱轉接座"
+              "後方折疊支架、灰色 DC 電源線、60 W 電源供應器（UTP-231P）與管柱轉接座"
             ],
             [
               "Starlink Mini 路由器（Mini X 套件已含）",
@@ -358285,8 +358285,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "在巴西使用的葡萄牙文版 Starlink App 儀表板畫面，顯示家用 Max 方案的 Mini 天線正下載更新至 86%",
-          "caption": "初期更新期間，葡萄牙文 App 畫面確認 Mini 已啟用於巴西家用 Max 方案。",
+          "alt": "葡萄牙文版 Starlink App 儀表板畫面，顯示家用 Max 方案的 Mini 天線正下載更新至 86%",
+          "caption": "初期更新期間，葡萄牙文 App 畫面確認 Mini 已啟用於家用 Max 方案。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358317,7 +358317,7 @@ const reviewsChunk2: unknown[] = [
               "label": "首次測試上傳",
               "value": "19",
               "unit": " Mbps",
-              "note": "巴西家用 Max 方案"
+              "note": "家用 Max 方案"
             },
             {
               "label": "連線延遲（ping）",
@@ -358370,7 +358370,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "在巴西使用的葡萄牙文版 Starlink App 設定選單，顯示路由器與 Starlink 分頁、休眠排程與重設遮蔽物地圖選項",
+          "alt": "葡萄牙文版 Starlink App 設定選單，顯示路由器與 Starlink 分頁、休眠排程與重設遮蔽物地圖選項",
           "caption": "葡萄牙文版 Starlink App 內的天線設定選單。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -358523,8 +358523,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "我在巴西家中自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
-    "metaDescription": "我在巴西实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
+    "description": "我在家自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
+    "metaDescription": "我在家实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -358543,7 +358543,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "放在桌上的 Starlink Mini X 套件未拆封瓦楞纸箱",
-        "caption": "寄送到巴西家中的 Starlink Mini X 套件外箱包装。",
+        "caption": "寄送到家中的 Starlink Mini X 套件外箱包装。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358556,7 +358556,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及巴西电信认证标签",
+        "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及电信认证标签",
         "caption": "Mini X 背面折叠支架下方有电源接口和带防水塞保护的 RJ45 有线网口。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358570,7 +358570,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及巴西电信认证信息",
+        "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及电信认证信息",
         "caption": "Mini 路由器配备专用金属底座，底部带有两个编号为 1 和 2 的有线以太网口。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358595,10 +358595,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "当小区光纤在工作时间波动或突然断线时，哪怕住在有线宽带覆盖的城市住宅，多准备一条独立链路也很划算。",
           "2026 年 11 月 19 日，我订购了 Starlink Mini X 套件，选的是家用高阶套餐（Residencial Max）。套件里有天线、电源配件和一台自带底座的 Mini 路由器。订单在七天后的 2026 年 11 月 26 日送达，包装很好，每件物品都分开放在模压纸浆格挡里。",
-          "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了巴西套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
+          "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
         ],
         "comparisonTable": {
-          "caption": "本次巴西家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
+          "caption": "本次家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
           "headers": [
             "订单中的设备",
             "型号与认证标识",
@@ -358608,7 +358608,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini X 套件（内置路由器）",
               "UTA-231、防护等级 IP67 Type 4、Anatel 01537-25-13890",
-              "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P，巴西插头）和抱杆转接座"
+              "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P）和抱杆转接座"
             ],
             [
               "Starlink Mini 路由器（Mini X 套件已含）",
@@ -358658,8 +358658,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "在巴西使用的葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
-          "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为巴西家用 Max 套餐。",
+          "alt": "葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
+          "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为家用 Max 套餐。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358690,7 +358690,7 @@ const reviewsChunk2: unknown[] = [
               "label": "首次测速上传",
               "value": "19",
               "unit": " Mbps",
-              "note": "巴西家用 Max 套餐"
+              "note": "家用 Max 套餐"
             },
             {
               "label": "网络延迟（ping）",
@@ -358743,7 +358743,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "在巴西使用的葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
+          "alt": "葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
           "caption": "葡萄牙语版 Starlink App 中的天线设置菜单。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -376415,7 +376415,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "数分で自動化を動かしたく、動かすのが n8n だけならマネージドを選んでください。パネルのバックアップ、すぐ使えるキューモード、または同じサーバーで他のプログラムも動かしたいなら VPS です。SONAR20 の20%は、私たちのブラジルのカートのテストで VPS に効き、マネージドでは拒否されました。日本円の合計は試算です。料金表で、これが計算をどう変えるかを確認してください。"
+          "数分で自動化を動かしたく、動かすのが n8n だけならマネージドを選んでください。パネルのバックアップ、すぐ使えるキューモード、または同じサーバーで他のプログラムも動かしたいなら VPS です。SONAR20 の20%は、私たちのカートのテストで VPS に効き、マネージドでは拒否されました。日本円の合計は試算です。料金表で、これが計算をどう変えるかを確認してください。"
         ]
       },
       {
@@ -376442,7 +376442,7 @@ const reviewsChunk3: unknown[] = [
               "毎週無料。毎日は有料オプション"
             ],
             [
-              "ブラジルのカートテストでの SONAR20",
+              "カートのテストでの SONAR20",
               "拒否された",
               "KVM 2 で適用された"
             ],
@@ -376591,14 +376591,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クーポン SONAR20 と更新",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。日本円の合計は、その率で計算した試算です。一方、ブラックフライデー中の APP 1（1か月、12か月、24か月）と APP 2（24か月）では、カートがコードを無効として拒否しました。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。"
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のカートのテストで KVM 2 の24か月から引かれました。日本円の合計は、その率で計算した試算です。一方、ブラックフライデー中の APP 1（1か月、12か月、24か月）と APP 2（24か月）では、カートがコードを無効として拒否しました。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。"
         ]
       },
       {
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ SONAR20 です。新規購入の最初の期間が20%割引になり、VPS のカートで入力します。更新は通常料金です。",
-          "n8n のマネージドで SONAR20 は使えますか？ 私たちのテストでは使えませんでした。カートは APP 1 と APP 2 でコードを拒否しました。VPS の KVM 2 では、ブラジルのカートのテストで最初の期間が20%割引になりました。",
+          "n8n のマネージドで SONAR20 は使えますか？ 私たちのテストでは使えませんでした。カートは APP 1 と APP 2 でコードを拒否しました。VPS の KVM 2 では、最初の期間が20%割引になりました。",
           "n8n のマネージドから VPS に変えられますか？ 直接はできません。マネージドのプランは VPS になりません。VPS を契約し、フローと認証情報をエクスポートして、同じ暗号化キーで新しいサーバーにインポートします。",
           "n8n にはどれだけのメモリが必要ですか？ ドキュメントは本番の下限を決めていません。Docker Compose でのインストールは RAM 4 GB と 2 vCPU を求めており、APP 2 と KVM 2 は満たしています。",
           "n8n のマネージドにバックアップはありますか？ 私たちが読んだ時点では、Hostinger の比較表にマネージドのバックアップはまだ提供されていないとありました。フローと認証情報のエクスポート、暗号化キーを自分で保管してください。",
@@ -376955,7 +376955,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的巴西購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
+          "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
         ]
       },
       {
@@ -376982,7 +376982,7 @@ const reviewsChunk3: unknown[] = [
               "每週免費；每日備份為付費加購"
             ],
             [
-              "巴西購物車測試中的 SONAR20",
+              "購物車測試中的 SONAR20",
               "被拒絕",
               "KVM 2 可用"
             ],
@@ -377131,14 +377131,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 優惠碼與續訂",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
+          "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
         ]
       },
       {
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？是 SONAR20：新購首期享 20% 折扣，在 VPS 的購物車輸入。續訂按定價計算。",
-          "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，巴西購物車測試中它為首期減了 20%。",
+          "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，它為首期減了 20%。",
           "能從託管版 n8n 改成 VPS 嗎？不能直接改：託管方案不會變成 VPS。做法是購買 VPS，匯出工作流程和憑證，再以同一把加密金鑰匯入新伺服器。",
           "n8n 需要多少記憶體？文件沒有訂出正式環境的最低值。用 Docker Compose 安裝要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都達標。",
           "託管版 n8n 有備份嗎？依我們的閱讀，Hostinger 的比較表寫著託管版的備份尚未提供。請自行保存工作流程與憑證的匯出檔，以及加密金鑰。",
@@ -377225,7 +377225,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的巴西购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
+          "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
         ]
       },
       {
@@ -377252,7 +377252,7 @@ const reviewsChunk3: unknown[] = [
               "每周免费；每日备份为付费加购"
             ],
             [
-              "巴西购物车测试中的 SONAR20",
+              "购物车测试中的 SONAR20",
               "被拒绝",
               "KVM 2 可用"
             ],
@@ -377401,14 +377401,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 优惠码与续费",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
         ]
       },
       {
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
-          "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，巴西购物车测试中它为首期减了 20%。",
+          "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，它为首期减了 20%。",
           "能从托管版 n8n 改成 VPS 吗？不能直接改：托管套餐不会变成 VPS。做法是购买 VPS，导出工作流和凭据，再以同一把加密密钥导入新服务器。",
           "n8n 需要多少内存？文件没有订出正式环境的最低值。用 Docker Compose 安装要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都达标。",
           "托管版 n8n 有备份吗？依我们的阅读，Hostinger 的比较表写著托管版的备份尚未提供。请自行保存工作流与凭据的导出档，以及加密密钥。",
@@ -378759,12 +378759,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地域とトラフィック",
         "paragraphs": [
-          "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア、ブラジルから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
+          "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなどから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
           "Hetzner の含まれるトラフィックも地域で変わります。欧州は月 20 TB、米国はプランにより 1〜5 TB、シンガポールは 0.5〜5 TB です。Hostinger は KVM 1 の 4 TB から KVM 8 の 32 TB までです。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
-          "alt": "サーバーの場所の表：Hostinger はブラジル、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア。Hetzner はドイツ、フィンランド、米国、シンガポール。",
+          "alt": "サーバーの場所の表：Hostinger は米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなど。Hetzner はドイツ、フィンランド、米国、シンガポール。",
           "caption": "Hostinger のカートと、Hetzner の公式サイトによる。"
         }
       },
@@ -378798,7 +378798,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クーポン SONAR20 と更新",
         "paragraphs": [
-          "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
+          "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
           "n8n でマネージドと VPS のどちらにするか迷うなら、[Hostinger の n8n：マネージドか VPS か](/ja/reviews/n8n-hostinger-managed-or-vps-ja) を見てください。"
         ]
       },
@@ -379135,13 +379135,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地區與流量",
         "paragraphs": [
-          "在 Hostinger 的購物車裡，可選的地點有巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞。Hetzner 的伺服器在德國、芬蘭、美國（奧勒岡與維吉尼亞）和新加坡。",
+          "在 Hostinger 的購物車裡，可選的地點有美國、法國、英國、德國、立陶宛、印度、印尼、馬來西亞等地。Hetzner 的伺服器在德國、芬蘭、美國（奧勒岡與維吉尼亞）和新加坡。",
           "兩家在台灣或香港都沒有伺服器。亞洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼與馬來西亞。這裡不比較延遲，我們沒有量測。",
           "Hetzner 的內含流量也隨地區而異：歐洲每月 20 TB，美國 1 到 5 TB，新加坡 0.5 到 5 TB，依方案而定。Hostinger 的流量從 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
-          "alt": "伺服器位置對照圖：Hostinger 在巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞；Hetzner 在德國、芬蘭、美國與新加坡。",
+          "alt": "伺服器位置對照圖：Hostinger 在美國、法國、英國、德國、立陶宛、印度、印尼、馬來西亞等地；Hetzner 在德國、芬蘭、美國與新加坡。",
           "caption": "依 Hostinger 購物車與 Hetzner 官網。"
         }
       },
@@ -379175,7 +379175,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 優惠碼與續訂",
         "paragraphs": [
-          "在 VPS 購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額是依這個比率估算的。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。",
+          "在 VPS 購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額是依這個比率估算的。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。",
           "要在託管與 VPS 之間為 n8n 做選擇，見[Hostinger 上的 n8n：託管還是 VPS](/zh-hant/reviews/n8n-hostinger-managed-or-vps-zh-hant)。"
         ]
       },
@@ -379324,13 +379324,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地区与流量",
         "paragraphs": [
-          "在 Hostinger 的购物车里，可选的地点有巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
+          "在 Hostinger 的购物车里，可选的地点有美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
           "两家在中国大陆或香港都没有服务器。亚洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼与马来西亚。这里不比较延迟，我们没有测量。",
           "Hetzner 的内含流量也随地区而异：欧洲每月 20 TB，美国 1 到 5 TB，新加坡 0.5 到 5 TB，依套餐而定。Hostinger 的流量从 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
-          "alt": "服务器位置对照图：Hostinger 在巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚；Hetzner 在德国、芬兰、美国与新加坡。",
+          "alt": "服务器位置对照图：Hostinger 在美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地；Hetzner 在德国、芬兰、美国与新加坡。",
           "caption": "依 Hostinger 购物车与 Hetzner 官网。"
         }
       },
@@ -379364,7 +379364,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 优惠码与续费",
         "paragraphs": [
-          "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
+          "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
           "要在托管与 VPS 之间为 n8n 做选择，见[Hostinger 上的 n8n：托管还是 VPS](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans)。"
         ]
       },
