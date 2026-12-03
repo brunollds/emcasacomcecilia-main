@@ -17,6 +17,9 @@ export type ArticleSimulatorProps = {
 // O valor curto fica inteiro numa linha; o longo quebra, em vez de sair cortado do cartão no celular.
 const VALUE_FIT = 'max-w-[60%] sm:max-w-[70%] shrink-0 text-end wrap-break-word';
 
+// Valor com texto em árabe lê da direita para a esquerda; em ltr, os números trocam de lugar com as palavras.
+const valueDir = (value: string) => (/\p{Script=Arabic}/u.test(value) ? 'rtl' : 'ltr');
+
 // Simulador rápido de cenários reais verificados no carrinho (ex.: "Pix + cupom" vs "Cartão" ou faixas de compra).
 // Todos os cenários saem no HTML inicial (abas escondidas com `hidden`), garantindo indexação integral.
 export function ArticleSimulator({ simulator, locale = 'pt' }: ArticleSimulatorProps) {
@@ -127,7 +130,7 @@ export function ArticleSimulator({ simulator, locale = 'pt' }: ArticleSimulatorP
                   <HighlightCoupon text={line.label} />
                 </dt>
                 <dd className={`${VALUE_FIT} text-sm font-extrabold`}>
-                  <bdi dir="ltr">{keepCurrencyTogether(line.value)}</bdi>
+                  <bdi dir={valueDir(line.value)}>{keepCurrencyTogether(line.value)}</bdi>
                 </dd>
               </div>
             ))}
@@ -138,7 +141,7 @@ export function ArticleSimulator({ simulator, locale = 'pt' }: ArticleSimulatorP
               {scenario.totalLabel || copy.simulatorTotalLabel}
             </span>
             <span className={`${VALUE_FIT} font-condensada text-[26px] leading-none font-black font-stretch-extra-condensed text-marinho`}>
-              <bdi dir="ltr">{keepCurrencyTogether(scenario.totalValue)}</bdi>
+              <bdi dir={valueDir(scenario.totalValue)}>{keepCurrencyTogether(scenario.totalValue)}</bdi>
             </span>
           </div>
 
