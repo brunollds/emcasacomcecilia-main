@@ -30249,7 +30249,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 25,
     "slug": "sofa-damie-modular-vale-a-pena",
-    "title": "Sofá Damie Modular: vale a pena? Entrega, puff, tecido e o que observar antes de comprar",
+    "title": "Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado",
     "seoTitle": "Sofá modular Damie vale a pena? Entrega, puff e tecido",
     "type": "Móveis & Conforto",
     "category": "produtos-experiencias",
@@ -34548,7 +34548,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 9,
     "slug": "poltrona-moon-design-que-parece-obra-de-arte",
-    "title": "Poltrona Moon da Damie vale a pena? Design giratório, materiais e para quem é",
+    "title": "Poltrona Moon da DAMIE saiu do site: mais de um ano de uso e o que comprar no lugar",
     "type": "Decoração & Design",
     "category": "produtos-experiencias",
     "reviewKind": "produto",
@@ -34768,7 +34768,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 8,
     "slug": "poltronas-reclinaveis-damie-vale-o-investimento",
-    "title": "Poltrona reclinável Damie vale o investimento? Uso diário, tecido e amamentação",
+    "title": "Poltrona reclinável DAMIE vale o investimento? Uso diário, tecido e amamentação",
     "seoTitle": "Poltrona reclinável Damie vale a pena? Mais de 1 ano",
     "type": "Móveis & Conforto",
     "category": "produtos-experiencias",
@@ -35534,7 +35534,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
@@ -35775,7 +35775,7 @@ const reviewsChunk0: unknown[] = [
             "href": "/cupons/dolce-gusto"
           },
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
@@ -36276,7 +36276,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+            "label": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
             "href": "/reviews/quanto-custa-capsula-dolce-gusto"
           },
           {
@@ -36832,7 +36832,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 227,
     "slug": "i-wanna-sleep-cobertor-igloo-ficha-tecnica",
-    "title": "Cobertor Igloo da I Wanna Sleep: lado gelado, lado quente e primeira noite",
+    "title": "Cobertor Igloo da I Wanna Sleep é bom? Lado gelado, lado quente e a nossa primeira noite",
     "seoTitle": "Cobertor Igloo IWS é bom? Dupla face e tamanhos",
     "type": "Editorial",
     "category": "produtos-experiencias",
@@ -37392,7 +37392,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 224,
     "slug": "nestle-nutre-produtos-para-que-servem",
-    "title": "Qual Nutren escolher: Senior, Protein, Control ou Active, para que serve cada um",
+    "title": "Qual Nutren escolher? Senior, Protein, Control ou Active e para que serve cada um",
     "seoTitle": "Qual Nutren escolher? Senior, Protein, Control ou Active",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -46616,7 +46616,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 274,
     "slug": "sofa-modular-ou-retratil-qual-escolher",
-    "title": "Sofá Modular ou Retrátil: Qual Escolher em 2026? Comparativo Real de Espaço e Conforto",
+    "title": "Sofá modular ou retrátil: qual escolher?",
     "seoTitle": "Sofá modular ou retrátil: qual escolher? Comparativo 2026",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -47722,7 +47722,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 278,
     "slug": "poltrona-charles-eames-design-iconico-e-alternativas",
-    "title": "Como Escolher uma Poltrona Decorativa: da Eames à Aurora e Levita",
+    "title": "Como escolher uma poltrona decorativa: Aurora ou Levita da DAMIE, com a Eames como referência",
     "seoTitle": "Poltrona decorativa: Eames, Aurora ou Levita?",
     "type": "Guia de Design",
     "category": "produtos-experiencias",
@@ -48036,7 +48036,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 279,
     "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep",
-    "title": "Qual travesseiro escolher? Guia das linhas I Wanna Sleep por posição, material e altura",
+    "title": "Qual travesseiro escolher na I Wanna Sleep? Pela posição de dormir, altura e material, não pela linha",
     "seoTitle": "Qual travesseiro escolher? Guia das linhas IWS",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -54124,7 +54124,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 319,
     "slug": "lets-eat-it-e-confiavel",
-    "title": "Let's Eat It é confiável? CNPJ, políticas e o que observar antes de comprar",
+    "title": "Let's Eat It é confiável? CNPJ, localizador da Le Creuset, regras de devolução e pós-venda",
     "seoTitle": "Let's Eat It é confiável? CNPJ, Le Creuset e políticas",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -57988,7 +57988,7 @@ const reviewsChunk0: unknown[] = [
           "[Poltrona Cinema 2.0](https://www.damie.com.br/products/poltrona-cinema-damie-2-0): fileira reclinável de 2 a 9 lugares. A de 2 lugares parte de R$ 5.438 no site, R$ 4.785,44 com o CECILIA12 e R$ 4.306,90 com o cupom e o Pix. A de 3 lugares parte de R$ 8.457."
         ],
         "postParagraphs": [
-          "Escolha o número de lugares pela sala e por quem senta nela, e não pelo desconto de uma configuração maior. Entrega, puff e tecido do sofá estão em [Sofá Damie Modular: vale a pena? Entrega, puff, tecido e o que observar antes de comprar](/reviews/sofa-damie-modular-vale-a-pena)."
+          "Escolha o número de lugares pela sala e por quem senta nela, e não pelo desconto de uma configuração maior. Entrega, puff e tecido do sofá estão em [Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado](/reviews/sofa-damie-modular-vale-a-pena)."
         ],
         "images": [
           {
@@ -76508,7 +76508,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 358,
     "slug": "porto-brasil-e-boa",
-    "title": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e comparação com a Oxford",
+    "title": "Porto Brasil é boa? Cerâmica ou porcelana, o que vai ao forno e a comparação com a Oxford",
     "seoTitle": "Porto Brasil é boa? Cerâmica, forno e micro-ondas",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -77046,7 +77046,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 360,
     "slug": "le-creuset-vale-a-pena",
-    "title": "Le Creuset vale a pena? Indução, forno, lava-louças e queimado, e a comparação com Staub",
+    "title": "Le Creuset vale a pena? Indução, forno, lava-louças, panela queimada e a comparação com a Staub",
     "seoTitle": "Le Creuset vale a pena? Indução, forno e limpeza",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -78342,7 +78342,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 362,
     "slug": "insider-vale-a-pena",
-    "title": "Insider vale a pena? O que a marca entrega, quanto custa e para quem compensa",
+    "title": "Insider vale a pena? Garantia de cor da Tech T-Shirt, regras de troca e para quem a marca compensa",
     "seoTitle": "Insider vale a pena? Tech, cuecas e linha feminina",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -78980,7 +78980,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 364,
     "slug": "quanto-custa-capsula-dolce-gusto",
-    "title": "Quanto custa cada bebida Dolce Gusto: preço por cápsula, por caixa e por xícara",
+    "title": "Quanto custa cada bebida Dolce Gusto? Preço por cápsula, por caixa e por xícara",
     "seoTitle": "Quanto custa uma cápsula Dolce Gusto? Preço por bebida",
     "type": "Guia de custo",
     "category": "guias-praticos-utilidade",
@@ -82665,7 +82665,7 @@ const reviewsChunk0: unknown[] = [
     "id": 385,
     "slug": "shein-ou-shopee-temu",
     "locale": "pt",
-    "title": "SHEIN ou Shopee: qual escolher para comprar roupa (prazo, devolução e imposto)",
+    "title": "SHEIN ou Shopee: qual escolher para comprar roupa?",
     "seoTitle": "SHEIN ou Shopee: qual escolher para comprar roupa?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -83081,7 +83081,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-ou-temu-qual-escolher",
     "locale": "pt",
     "translationKey": "shein-vs-shopee-temu",
-    "title": "SHEIN ou Temu: qual escolher (frete, prazo, devolução e imposto)",
+    "title": "SHEIN ou Temu: qual escolher?",
     "seoTitle": "SHEIN ou Temu: qual escolher para comprar?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -89816,7 +89816,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "StyleKorean: frete, limite e devolução",
         "paragraphs": [
           "Na StyleKorean, o frete é calculado por peso e os pedidos saem de um armazém na Coreia. O frete grátis vale só para produtos de beleza e, na tabela da página de frete, começa em US$ 60 a US$ 100, conforme o país; em Portugal, em US$ 80. O pedido tem limite de US$ 500, sem contar o frete. A devolução por desistência pede produto lacrado e sem uso, e o frete do envio é descontado do reembolso.",
-          "Para ver a StyleKorean ao lado da YesStyle, com preços, frete, imposto e devolução, leia [YesStyle ou StyleKorean: qual compensa pro seu bolso? Comparação direta](/reviews/yesstyle-ou-stylekorean)."
+          "Para ver a StyleKorean ao lado da YesStyle, com preços, frete, imposto e devolução, leia [YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?](/reviews/yesstyle-ou-stylekorean)."
         ],
         "links": [
           {
@@ -97325,7 +97325,7 @@ const reviewsChunk0: unknown[] = [
           "[Creatine Turbo](https://www.blackskullusa.com.br/creatine-turbo--300g/p): só para quem quer a creatina já misturada com carboidrato. Cada porção custa cerca de 2,7 vezes a porção do refil da Creator."
         ],
         "postParagraphs": [
-          "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual pote compensa](/reviews/creatina-black-skull-qual-escolher)."
+          "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?](/reviews/creatina-black-skull-qual-escolher)."
         ]
       },
       {
@@ -99126,7 +99126,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O brinde entra por cima dessa conta. Com qualquer peça na sacola, o bloco \"Brindes disponíveis\" libera uma T-Shirt Oversized Algodão por R$ 0,00, e você escolhe cor e tamanho. Quem compra a Comfort, portanto, leva também uma oversized. A loja não publica as regras do brinde além da faixa do site: confira se ele aparece na sacola antes de pagar.",
-          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Tecido, modelagem, tamanhos, kit e preço por peça](/reviews/camiseta-clea-store-e-boa)."
+          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa](/reviews/camiseta-clea-store-e-boa)."
         ]
       },
       {
@@ -104108,7 +104108,7 @@ const reviewsChunk0: unknown[] = [
           "**Combos:** vêm com os quatro sabores em quantidades fixas. Se você quer só um sabor, monte a sacola com o avulso e confira o total."
         ],
         "postParagraphs": [
-          "A comparação pelo rótulo está em [Snack proteico ou snack de arroz da Belive: qual compensa por grama de proteína](/reviews/snack-proteico-ou-snack-de-arroz-belive)."
+          "A comparação pelo rótulo está em [Snack proteico ou snack de arroz da Belive: qual compensa?](/reviews/snack-proteico-ou-snack-de-arroz-belive)."
         ]
       },
       {
@@ -110810,7 +110810,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-e-confiavel",
     "locale": "pt",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger é confiável? Empresa, reembolso, renovação e o que checar antes de contratar",
+    "title": "Hostinger é confiável? Empresa, reembolso de 30 dias e renovação automática",
     "seoTitle": "Hostinger é confiável? Reembolso e renovação",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -124161,7 +124161,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 522,
     "slug": "cueca-insider-comfort-ou-performance",
-    "title": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher",
+    "title": "Cueca Insider: Comfort, Performance, Seamless Touch ou Slip, qual escolher?",
     "seoTitle": "Cueca Insider: qual escolher? Comfort, Performance e mais",
     "type": "Guia de compra",
     "category": "guias-praticos-utilidade",
@@ -130851,7 +130851,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-gerenciado-ou-vps",
     "locale": "pt",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw na Hostinger: gerenciado ou VPS? Preço, o que cada um exige e para quem serve",
+    "title": "OpenClaw na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
     "seoTitle": "OpenClaw Hostinger: gerenciado ou VPS? Preço e escolha",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -137281,7 +137281,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-ou-hermes-agent",
     "locale": "pt",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw ou Hermes Agent: qual escolher e como rodar cada um na Hostinger",
+    "title": "OpenClaw ou Hermes Agent: qual escolher e onde rodar cada um na Hostinger?",
     "seoTitle": "OpenClaw ou Hermes Agent: qual escolher em 2026?",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -145692,7 +145692,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 597,
     "slug": "creatina-black-skull-qual-escolher",
-    "title": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual pote compensa",
+    "title": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?",
     "seoTitle": "Creatina Black Skull: Creator, Creatine ou Turbo?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -146444,7 +146444,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 599,
     "slug": "camiseta-clea-store-e-boa",
-    "title": "Camiseta Cléa Store é boa? Tecido, modelagem, tamanhos, kit e preço por peça",
+    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa",
     "seoTitle": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -147702,7 +147702,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 603,
     "slug": "snacks-dr-peanut-qual-escolher",
-    "title": "Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher (proteína, açúcar e preço por unidade)",
+    "title": "Doctor Bar, alfajor ou Doctor Wafer: qual snack da Dr. Peanut escolher?",
     "seoTitle": "Dr. Peanut: Doctor Bar, alfajor ou wafer? Proteína",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -155385,7 +155385,7 @@ const reviewsChunk1: unknown[] = [
     "id": 626,
     "slug": "nutren-senior-kit-combo-ou-assinatura",
     "locale": "pt",
-    "title": "Nutren Senior: qual tamanho e qual forma de compra compensam (370 g, 740 g, kit, combo ou assinatura)",
+    "title": "Nutren Senior de 370 g ou 740 g, kit, combo ou assinatura: qual compensa?",
     "seoTitle": "Nutren Senior 370 g ou 740 g: kit ou assinatura compensa?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -155907,7 +155907,7 @@ const reviewsChunk1: unknown[] = [
     "id": 628,
     "slug": "snack-proteico-ou-snack-de-arroz-belive",
     "locale": "pt",
-    "title": "Snack proteico ou snack de arroz da Belive: qual compensa por grama de proteína",
+    "title": "Snack proteico ou snack de arroz da Belive: qual compensa?",
     "seoTitle": "Snack proteico ou de arroz da Belive: qual compensa?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -168834,7 +168834,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-horizons-vale-a-pena",
     "locale": "pt",
     "translationKey": "hostinger-ai-builder",
-    "title": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou WordPress?",
+    "title": "Criador com IA da Hostinger (antigo Horizons): vale a pena ou é melhor ir de WordPress?",
     "seoTitle": "Hostinger Horizons vale a pena? Site sem programar",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -182064,7 +182064,7 @@ const reviewsChunk1: unknown[] = [
     "id": 712,
     "slug": "faqueiro-laguiole-la-maison-qual-escolher",
     "locale": "pt",
-    "title": "Faqueiro Laguiole La Maison: qual escolher (12, 18 ou 30 peças) e se vale a pena",
+    "title": "Faqueiro Laguiole La Maison de 12, 18 ou 30 peças: qual escolher e quando vale a pena?",
     "seoTitle": "Faqueiro Laguiole La Maison: 12, 18 ou 30 peças?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -183169,7 +183169,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-reach-ou-mailchimp-brevo",
     "locale": "pt",
     "translationKey": "hostinger-reach-ou-mailchimp-brevo",
-    "title": "Hostinger Reach, Mailchimp ou Brevo: qual escolher para e-mail marketing",
+    "title": "Hostinger Reach vale a pena para e-mail marketing ou é melhor ir de Mailchimp ou Brevo?",
     "seoTitle": "Hostinger Reach vale a pena? Reach vs Mailchimp e Brevo",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -188401,7 +188401,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Se você não quer WordPress",
         "paragraphs": [
-          "Se prefere reduzir a manutenção de temas e plugins, compare o Criador com IA com WordPress. Escolha pelas funções necessárias, integrações e forma de manter o site; saber o nome de um plugin não decide sozinho. Veja a comparação por projeto em [Criador com IA da Hostinger (antigo Horizons): vale a pena ou WordPress?](/reviews/hostinger-horizons-vale-a-pena)."
+          "Se prefere reduzir a manutenção de temas e plugins, compare o Criador com IA com WordPress. Escolha pelas funções necessárias, integrações e forma de manter o site; saber o nome de um plugin não decide sozinho. Veja a comparação por projeto em [Criador com IA da Hostinger (antigo Horizons): vale a pena ou é melhor ir de WordPress?](/reviews/hostinger-horizons-vale-a-pena)."
         ]
       },
       {
@@ -211029,7 +211029,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-renovacao-cupom-sonar20",
     "locale": "pt",
     "translationKey": "hostinger-renovacao-cupom",
-    "title": "Renovação Hostinger: preço, cupom SONAR20 e reembolso antes de pagar",
+    "title": "Renovação Hostinger: o cupom SONAR20 vale, quanto custa e até quando pedir reembolso?",
     "seoTitle": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
     "type": "Guia de Decisão",
     "category": "guias-praticos-utilidade",
@@ -216401,7 +216401,7 @@ const reviewsChunk1: unknown[] = [
     "id": 835,
     "slug": "whey-max-titanium-qual-escolher",
     "locale": "pt",
-    "title": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença",
+    "title": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença e qual escolher?",
     "seoTitle": "Qual o melhor Whey Max Titanium? 100%, Pro, 3W ou Iso",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -217304,7 +217304,7 @@ const reviewsChunk1: unknown[] = [
     "id": 838,
     "slug": "fita-up-cuidados-cola-pele-agua",
     "locale": "pt",
-    "title": "Fita Up não cola ou descola? Pele, alergia, suor, água e quanto dura",
+    "title": "Fita Up não cola ou descola? Por que acontece, se dá alergia, se pode molhar e quanto tempo dura",
     "seoTitle": "Fita Up descola? Alergia, suor, água e quanto dura",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -222315,7 +222315,7 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Podemos receber comissão pelos links e pelo cupom. Não vestimos a camisa; testamos o desconto no carrinho.",
     "id": 855,
     "slug": "camisa-social-insider-masculina",
-    "title": "Camisa social Insider masculina: corte, tamanho, tecido e o preço com o cupom",
+    "title": "Camisa social Insider masculina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
     "seoTitle": "Camisa social Insider masculina é boa? Tamanho e 15% OFF",
     "description": "A FutureForm é a camisa social da Insider para homens, alongada e oversized segundo a loja. Veja o que a tabela mostra, como acertar o tamanho e quanto ela saiu com o cupom.",
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider e valeu na camisa FutureForm masculina no carrinho. Corte, tecido, tamanho e preço com o cupom.",
@@ -222593,7 +222593,7 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Podemos receber comissão pelos links e pelo cupom. Não vestimos a camisa; testamos o desconto no carrinho.",
     "id": 856,
     "slug": "camisa-social-insider-feminina",
-    "title": "Camisa social Insider feminina: corte, tamanho, tecido e o preço com o cupom",
+    "title": "Camisa social Insider feminina é boa? Tecido FutureForm, corte oversized e como acertar o tamanho",
     "seoTitle": "Camisa social Insider feminina é boa? Tamanho e cupom",
     "description": "A Camisa Oversized FutureForm é a camisa social da Insider para mulheres, comprida e solta. Veja o que a tabela mostra, como acertar o tamanho e quanto ela saiu com o cupom.",
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider e valeu na camisa FutureForm feminina no carrinho. Corte, tecido, tamanho e preço com o cupom.",
@@ -226837,7 +226837,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-ou-stylekorean",
     "locale": "pt",
     "translationKey": "yesstyle-vs-stylekorean",
-    "title": "YesStyle ou StyleKorean: qual compensa pro seu bolso? Comparação direta",
+    "title": "YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?",
     "seoTitle": "YesStyle ou StyleKorean: qual compensa? Preços e frete",
     "type": "Comparativo de Lojas",
     "category": "guias-praticos-utilidade",
@@ -241583,7 +241583,7 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 907,
     "slug": "petz-entrega-expressa-ou-retirar-na-loja",
-    "title": "Entrega Expressa ou Retire na Loja na Petz: prazo, custo e desconto",
+    "title": "Entrega Expressa, Agendada ou Retire na Loja: qual escolher na Petz?",
     "seoTitle": "Petz: entrega expressa, agendada ou retirar na loja?",
     "type": "Guia",
     "category": "guias-praticos-utilidade",
@@ -247297,7 +247297,7 @@ const reviewsChunk1: unknown[] = [
     "id": 936,
     "slug": "prohall-e-boa",
     "locale": "pt",
-    "title": "Prohall é boa? As linhas da marca, cuidados e para quem vale a pena",
+    "title": "Prohall é boa? Select One, Burix One e as linhas de tratamento: para quem vale a pena",
     "seoTitle": "Prohall é boa? Linhas, cuidados e se vale a pena",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -256553,7 +256553,7 @@ const reviewsChunk1: unknown[] = [
     "imageFit": "contain",
     "imageAspect": "landscape",
     "editorialNote": "Recebemos o aparelho para teste. Não há contrato, pagamento nem cupom, e a marca não leu este texto antes da publicação. Os links para Amazon e Mercado Livre são de afiliado e podemos receber comissão, sem custo extra para você.",
-    "title": "Haier é boa marca? De onde é, o que vende no Brasil e como é o atendimento",
+    "title": "Haier é boa marca? De onde é, o que vende no Brasil e como procurar a assistência",
     "seoTitle": "Haier é boa marca? De onde é e o que vende no Brasil",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
@@ -257844,7 +257844,7 @@ const reviewsChunk1: unknown[] = [
   {
     "id": 985,
     "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato",
-    "title": "Kit La Ganexa ou pote avulso: qual sai mais barato com o cupom CECILIA",
+    "title": "Kit La Ganexa ou avulso: qual sai mais barato com o cupom CECILIA?",
     "seoTitle": "Kit La Ganexa ou avulso: qual sai mais barato?",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -259375,7 +259375,7 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
-    "title": "BAW Clothing é boa? Tecidos, medidas e cuidados antes de comprar",
+    "title": "BAW Clothing é boa? Camisetas e moletons de streetwear: para quem vale a pena",
     "seoTitle": "BAW Clothing é boa? Tecidos, tamanhos e troca",
     "type": "Guia de Marca",
     "description": "Veja para quem a BAW Clothing vale a pena, compare tecidos de camisetas e moletons, confira medidas de regular e oversized e use o cupom BAWEMCASACOMCECILIA.",
@@ -266669,7 +266669,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-ou-aliexpress-qual-escolher",
     "locale": "pt",
     "translationKey": "shein-vs-aliexpress",
-    "title": "SHEIN ou AliExpress: qual escolher (frete, prazo, devolução e imposto)",
+    "title": "SHEIN ou AliExpress: qual escolher?",
     "seoTitle": "SHEIN ou AliExpress: qual escolher para comprar?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -275823,7 +275823,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
-    "title": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução antes de comprar",
+    "title": "Barbour's Beauty é confiável? CNPJ, Reclame Aqui, entrega e devolução",
     "seoTitle": "Barbour's Beauty é confiável? CNPJ, nota e devolução",
     "type": "Análise de Reputação",
     "description": "O site oficial da Barbour's Beauty, a reputação RA1000 no Reclame Aqui, as empresas que aparecem no site, o prazo de entrega e como funciona a devolução.",
@@ -277912,7 +277912,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia de Marca",
-    "title": "Barra BOLD é boa? O que o rótulo entrega e quanto custa a proteína",
+    "title": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube: qual linha vale a pena?",
     "seoTitle": "Barra BOLD é boa? O que o rótulo e a conta mostram",
     "description": "O que o rótulo da barra BOLD entrega em cada linha, quanto custa a proteína de cada uma e para quem a conta fecha, com o resultado do cupom no nosso carrinho.",
     "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja o rótulo da barra BOLD, o preço por proteína e para quem a conta fecha.",
@@ -308300,7 +308300,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASABIOBIO",
     "affiliate": "biobio",
     "type": "Editorial",
-    "title": "BioBio é confiável? Quem vende, o que o Reclame Aqui mostra, entrega e trocas",
+    "title": "BioBio é confiável? Quem vende, Reclame Aqui, entrega e trocas",
     "seoTitle": "BioBio é confiável? Reclame Aqui, entrega e trocas",
     "description": "Quem vende a BioBio, o que o Reclame Aqui mostra do atendimento e da entrega, como reconhecer o site oficial e como funcionam as trocas e o reembolso.",
     "metaDescription": "EMCASABIOBIO dá 10% OFF na BioBio. Veja quem vende, o que o Reclame Aqui mostra, como achar o site oficial, a entrega e as trocas.",
@@ -308614,7 +308614,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "type": "Guia de Marca",
-    "title": "Whey BOLD é bom? O rótulo do 3W, 450 g ou 900 g e o preço por dose com o cupom",
+    "title": "Whey BOLD é bom? 450 g, 900 g ou sachê: qual compensa?",
     "seoTitle": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
     "description": "O que o rótulo do whey BOLD 3W mostra, quanta proteína vem em cada dose, se compensa o pacote de 450 g, o de 900 g ou o sachê e quanto sai com o código.",
     "metaDescription": "CECILIA15 dá 10% OFF no whey BOLD. Veja o rótulo do 3W, a proteína por dose, 450 g ou 900 g e o preço por dose com o código.",
@@ -311561,7 +311561,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1195,
     "slug": "aparelho-de-jantar-quantas-pecas-escolher",
     "locale": "pt",
-    "title": "Aparelho de jantar: 16, 30 ou 42 peças, para quantas pessoas cada um serve",
+    "title": "Aparelho de jantar de 16, 30 ou 42 peças: para quantas pessoas cada um serve?",
     "seoTitle": "Aparelho de jantar de 16, 30 ou 42 peças: quantas pessoas?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -311778,7 +311778,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1196,
     "slug": "faqueiro-wolff-qual-escolher",
     "locale": "pt",
-    "title": "Faqueiro Wolff: 24, 54, 101 ou 130 peças, para quantas pessoas e qual linha escolher",
+    "title": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: para quantas pessoas cada um serve e qual escolher?",
     "seoTitle": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: qual escolher?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -315473,7 +315473,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1210,
     "slug": "queda-de-cabelo-ozempic",
     "locale": "pt",
-    "title": "Ozempic causa queda de cabelo? O que fazer e como deixar os fios mais fortes",
+    "title": "Ozempic causa queda de cabelo? O que a bula diz e como cuidar dos fios finos e fracos nessa fase",
     "seoTitle": "Ozempic causa queda de cabelo? O que fazer pelos fios",
     "type": "Guia Prático",
     "category": "guias-praticos-utilidade",
@@ -316021,7 +316021,7 @@ const reviewsChunk2: unknown[] = [
     "id": 1213,
     "slug": "cabelo-fino-e-fraco-qual-linha-prohall",
     "locale": "pt",
-    "title": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher",
+    "title": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair, qual linha da Prohall escolher?",
     "seoTitle": "Cabelo fino e fraco: Encorpax, Selve Power ou Force Hair?",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -316513,7 +316513,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
-    "title": "BAW ou Pace? Preço, peças, tênis e para quem é cada marca de streetwear",
+    "title": "BAW ou Pace: qual marca de streetwear escolher?",
     "seoTitle": "BAW ou Pace? Preço, tênis e para quem é cada uma",
     "type": "Comparativo",
     "description": "BAW e Pace lado a lado: quanto custam camiseta, calça e tênis em cada marca, o que as fichas dos tênis dizem e para quem faz mais sentido cada uma delas.",
@@ -331812,7 +331812,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "adaptogen",
     "type": "Guia de Produto",
-    "title": "Tasty Iso da Adaptogen vale a pena? Rótulo e custo por 100 g de proteína",
+    "title": "Tasty Iso da Adaptogen vale a pena? Para quem compensa pagar mais pelo whey isolado",
     "seoTitle": "Tasty Iso da Adaptogen vale a pena? Rótulo e preço",
     "description": "O Tasty Iso da Adaptogen pela página oficial: 25 g de proteína por dose, sete sabores, pote de 900 g e o preço por 100 g de proteína com o cupom CECILIA.",
     "metaDescription": "CECILIA dá 10% OFF na Adaptogen. Veja o que a loja informa do Tasty Iso: 25 g de proteína por dose, sabores e o preço por 100 g de proteína.",
@@ -332043,7 +332043,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "rituaria",
     "type": "Guia de Produto",
-    "title": "Rituária Brain+: para que serve, o que vem no frasco e quanto custa",
+    "title": "Rituária Brain+ para que serve? O que vem no frasco e quanto custa",
     "seoTitle": "Rituária Brain+ para que serve? Composição e preço",
     "description": "O Brain+ da Rituária pela página da loja: para que serve, composição com doses, 2 cápsulas ao dia, fórmula sem cafeína e o preço por dia com o EMCASA.",
     "metaDescription": "EMCASA dá 10% OFF na Rituária. Brain+: para que serve segundo a loja, composição, sem cafeína e quanto sai por dia no avulso e nos kits.",
@@ -343709,7 +343709,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-ou-padrao-qual-escolher",
     "translationKey": "starlink-mini-ou-padrao",
     "locale": "pt",
-    "title": "Starlink Mini (Mini X) ou Padrão (Standard V4)? Diferenças, roteador, consumo e qual escolher",
+    "title": "Starlink Mini (Mini X) ou Padrão (Standard V4): qual escolher?",
     "seoTitle": "Starlink Mini ou Padrão (Standard): qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -350907,7 +350907,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "petz",
-    "title": "Petz é boa? Quando vale a pena comprar no site e no app (e como pagar menos)",
+    "title": "Petz é boa? Quando vale a pena comprar no site e no app, e como pagar menos",
     "seoTitle": "Petz é boa? Comprar no site e app vale a pena?",
     "type": "Guia de Marca",
     "description": "Veja o que a Petz vende, como são as marcas próprias Selections e Nutrifresh, como funciona a troca garantida delas e qual desconto vale em cada compra.",
@@ -359238,7 +359238,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Comparativo de Suplemento",
-    "title": "Laranja Moro Denavita ou Desinchá Moro: cápsula com Morosil® contra chá em sachê e Moro HD",
+    "title": "Laranja Moro Denavita, chá Desinchá Moro ou Moro HD: qual escolher?",
     "seoTitle": "Laranja Moro Denavita ou Desinchá: cápsula ou sachê?",
     "description": "Compare o Laranja Moro da Denavita em cápsula vegana com Morosil® ao chá Desinchá Moro em sachê e à cápsula Moro HD pela dose declarada, cafeína e preço por dia.",
     "metaDescription": "O código EMCASA dá 10% OFF na Denavita. Compare o Laranja Moro com Morosil® ao Desinchá Moro em sachê e ao Moro HD pela dose e pelo preço por dia.",
@@ -359541,7 +359541,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Comparativo de Suplemento",
-    "title": "Trio Magnésio ou Bio Magnésio Denavita: diferença no rótulo, cápsula vegana e a conta dos kits",
+    "title": "Trio Magnésio ou Bio Magnésio Denavita: qual a diferença e qual escolher?",
     "seoTitle": "Trio Magnésio ou Bio Magnésio Denavita: qual escolher?",
     "description": "Compare o Trio Magnésio (210 mg em 2 cápsulas) e o Bio Magnésio (270 mg em 1 cápsula vegana) da Denavita pelos sais, alergênicos e preço dos potes e combos.",
     "metaDescription": "O código EMCASA dá 10% OFF na Denavita. Compare o Trio Magnésio e o Bio Magnésio por sais, miligramas, cápsula vegana, alergênicos e preço por dia.",
@@ -359789,7 +359789,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited vale a pena? O que vem nos 500 GB e a conta contra os planos avulsos",
+    "title": "Proton Unlimited vale a pena? O que vem nos 500 GB e quando compensa mais que os planos avulsos",
     "seoTitle": "Proton Unlimited vale a pena? O que inclui e preço real",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -373468,7 +373468,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-gerenciado-ou-vps",
     "locale": "pt",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n na Hostinger: gerenciado ou VPS? Preço, backup e o que cada um exige",
+    "title": "n8n na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
     "seoTitle": "n8n na Hostinger: gerenciado ou VPS? Preço e escolha",
     "type": "Guia de Hospedagem",
     "category": "guias-praticos-utilidade",
@@ -373737,7 +373737,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "hostinger-ou-hetzner-vps",
     "locale": "pt",
     "translationKey": "hostinger-ou-hetzner-vps",
-    "title": "VPS da Hostinger ou Hetzner: preço, região e o que vem pronto",
+    "title": "VPS da Hostinger ou Hetzner: qual compensa?",
     "seoTitle": "Hostinger ou Hetzner: qual VPS compensa",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -378900,7 +378900,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail vale a pena? O que o plano grátis entrega, quando pagar o Mail Plus e como usar junto com o Gmail",
+    "title": "Proton Mail vale a pena? Quando o grátis basta, quando pagar o Mail Plus e como usar com o Gmail",
     "seoTitle": "Proton Mail vale a pena? Plano grátis, Mail Plus e Gmail",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
@@ -384819,7 +384819,7 @@ const reviewsChunk3: unknown[] = [
     "coupon": "ZZCUPOM43177",
     "affiliate": "zz-mall",
     "type": "Guia de Compra",
-    "title": "Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código",
+    "title": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa e quando o código entra?",
     "seoTitle": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
     "description": "Linhas Arezzo e Schutz da ZZ Mall, o material que cada ficha declara, o que ela não traz e o preço de tabela, com a conta do ZZCUPOM43177 nas bolsas sem segundo preço.",
     "metaDescription": "ZZCUPOM43177 dá até 15% OFF em bolsas Arezzo e Schutz na ZZ Mall, no campo Possui voucher da sacola. Veja as linhas, o material declarado e o preço.",
@@ -385977,7 +385977,7 @@ const reviewsChunk3: unknown[] = [
     "coupon": "EMCASARM",
     "affiliate": "arm-fitness",
     "type": "Guia de Marca",
-    "title": "Arm Fitness é boa? Tecidos das fichas, medidas em cm e preços",
+    "title": "Arm Fitness é boa? Leggings, tops e conjuntos de treino: para quem vale a pena",
     "seoTitle": "Arm Fitness é boa? Tecidos, medidas e preços",
     "description": "Veja para quem a Arm Fitness vale a pena, o que dizem as fichas de composição, a tabela de medidas em cm, os preços por linha e a política de trocas.",
     "metaDescription": "Arm Fitness é boa? Com o código EMCASARM você ganha 5% OFF no site oficial. Veja tecidos das fichas, tabelas em cm, preços de linha e política de troca.",
@@ -391870,7 +391870,7 @@ const reviewsChunk3: unknown[] = [
     "id": 1639,
     "slug": "doce-de-leite-zero-la-ganexa-e-bom",
     "locale": "pt",
-    "title": "Doce de Leite Zero La Ganexa é bom? Tabela nutricional, ingredientes e preço com cupom",
+    "title": "Doce de Leite Zero La Ganexa é bom? Zero lactose, sem açúcar adicionado e para quem vale a pena",
     "seoTitle": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
     "type": "Guia de Produto",
     "category": "guias-praticos-utilidade",
