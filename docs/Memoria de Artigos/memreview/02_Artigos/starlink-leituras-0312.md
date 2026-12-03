@@ -45,14 +45,14 @@ Fonte dos preços da passada de dezembro nos 7 guias da Starlink e na família d
 | Carson City (EUA) | US$ 55 / 85 / 130 | 27,50 / 42,50 / 65 | aluguel US$ 0; Starlink V5 no 100, Standard 4 X no 200 e no Max (resumo do pedido); US$ 21,52 hoje; instalação US$ 99 / 49 / 0 |
 | Cidade do México | Max MXN 1.485 | 742,50 | só o Max; + MXN 55 de taxa regulatória; Kit Mini 2.999 − 696 = 2.303; envio 475; 2.778 hoje; a FAQ cita 12 meses |
 | Tóquio, Estação | Home ¥7.100 | ¥3.550 (oferta local até 31/12) | aluguel do Mini ¥0, roteador pequeno ¥0, envio ¥3.000 |
-| Seul, City Hall | 100 Mbps ₩68.000; Max ₩93.000 | ₩34.000 / ₩46.500 (oferta local até 31/12) | Kit Mini ₩160.000 (290.909 − 145.455 + imposto); total ₩192.000 hoje; só 100 Mbps e Max |
+| Seul, City Hall | 100 Mbps ₩68.000; Max ₩93.000 | ₩34.000 / ₩46.500 (oferta local até 31/12) | Kit Mini ₩160.000 (290.909 − 145.455 + imposto), total ₩192.000 hoje; Standard 4 X ₩275.000 (500.000 − 250.000 + imposto), total ₩307.000 hoje; os dois preços já têm imposto; só 100 Mbps e Max |
 | Kuala Lumpur | 100 Mbps RM 135; Max RM 235 | sem oferta | Mini X RM 900 (RM 989 hoje); Max com aluguel RM 0 (RM 89 hoje); Router Mini RM 230 |
 | Mascate | OMR 30 | sem oferta, sem contrato | Standard 4 X OMR 160; OMR 170 hoje |
 | Doha | Residential Lite QAR 220 | sem oferta | Standard 4 X QAR 1.500; QAR 1.580 hoje |
 
 **Roam (fora da oferta residencial):** BR R$ 339 / 619; PT, ES, FR, DE e IT 45 / 95 €; EUA US$ 55 / 80 / 175; Reino Unido £55 / 100; México 950 / 2.150; Malásia 235 / 455; Catar 190 / 370. Japão (¥3.460 / ¥7.800) e Coreia (₩38.500 / ₩76.500) são valores promocionais, sem preço fixo confirmado. A página dos EUA não mostra mais o Mini Kit de US$ 99.
 
-**Não relido em 03/12:** o plano Residencial (não Lite) e o Mini em Doha, o Mini em Mascate, o Standard 4 X em Seul (₩275.000 em novembro). Se um artigo cita um destes, o valor é da leitura de novembro e pode ficar, sem data nova.
+**Não relido em 03/12:** o plano Residencial (não Lite) e o Mini em Doha, o Mini em Mascate. Se um artigo cita um destes, o valor é da leitura de novembro e pode ficar, sem data nova.
 
 ## Regras do texto (revisão do ChatGPT e do Gemini, aprovada pelo Bruno)
 

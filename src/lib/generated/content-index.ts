@@ -290584,7 +290584,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por que vale pedir pelo link (e quanto os R$ 200 abatem de verdade)",
         "paragraphs": [
-          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem mais de uma mensalidade do 100 Mbps, que sai por R$ 189 nos endereços consultados. Em Portugal, os 45 € equivalem a uma mensalidade do 100 Mbps (35 €) e mais 10 €.",
+          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. Em Alto Paraíso de Goiás, os R$ 200 cobrem uma mensalidade de R$ 189 do plano de 100 Mbps e ainda sobram R$ 11 de crédito. Na Avenida Paulista, onde ela custa R$ 207,90, faltam R$ 7,90. Em Portugal, os 45 € equivalem a uma mensalidade do 100 Mbps (35 €) e mais 10 €.",
           "O crédito não baixa o preço do kit no dia: ele entra na fatura depois dos dois primeiros ciclos mensais. Os números abaixo vêm de endereços de referência. No seu endereço, preço, kit e contrato podem ser outros, e só o pedido mostra."
         ],
         "image": {
@@ -290908,7 +290908,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da [Starlink](/cupons/starlink) acabou, mas há uma oferta de fim de ano: em áreas selecionadas, novos clientes pagam metade da mensalidade por seis meses se assinarem até 26 de dezembro. Pelo nosso link, você ainda pode receber R$ 200 de crédito na fatura (45 € em Portugal) depois de dois ciclos pagos."
+          "A Black Friday da [Starlink](/cupons/starlink) acabou, mas há outra oferta: em áreas selecionadas, novos clientes pagam metade da mensalidade por seis meses se assinarem até as 4h59 de 27 de dezembro, no horário de Brasília. Pelo nosso link, você ainda pode receber R$ 200 de crédito (45 € em Portugal) depois de dois ciclos pagos."
         ],
         "links": [
           {
@@ -291556,7 +291556,7 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Brasil: o Max a 49 reais prende 12 meses",
+        "heading": "Brasil: quando o Max exige 12 meses de contrato",
         "paragraphs": [
           "No Residencial Max, a mensalidade em Alto Paraíso é de R$ 249 sem promoção, com o Mini X a R$ 49 e a instalação profissional incluída. É aqui, no bloco Equipamento, que aparece a frase \"Contrato de 12 meses obrigatório. 30 dias para devolver.\"",
           "O resumo do pedido repete a regra na pergunta frequente: prazo de 12 meses obrigatório e taxa de rescisão antecipada de até R$ 1.099. Pense nisso como o preço do subsídio: você paga pouco hoje e se compromete a ficar um ano. Se for se mudar ou trocar de provedor antes disso, o kit barato pode sair caro."
@@ -296643,7 +296643,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "En France, le kit Starlink est loué à 0 €, sans durée minimale, et doit être renvoyé si vous annulez. Voyez les trois forfaits, les 30 jours et comment résilier.",
-    "metaDescription": "Starlink en France : kit loué à 0 €, pas de durée fixe, à renvoyer en cas d'annulation, remboursement sous 30 jours et résiliation depuis le compte.",
+    "metaDescription": "Starlink en France : kit loué à 0 €, sans durée fixe. Comment résilier, renvoyer le kit et demander un remboursement.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
     "updatedAt": "2026-12-03",
@@ -302707,7 +302707,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "서울 주문 화면: 할인가와 정가",
         "paragraphs": [
-          "서울시청 주소로 주문 화면을 읽었습니다. 결제는 완료하지 않았습니다. 주거용 100Mbps는 정가 월 ₩68,000이 50% 할인된 ₩34,000이었고, 맥스는 정가 ₩93,000이 ₩46,500이었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 미니 키트는 ₩160,000(정가 약 ₩290,909에서 50% 할인, 세금 별도), 스탠다드 4 X는 ₩275,000이었습니다.",
+          "서울시청 주소로 주문 화면을 읽었습니다. 결제는 완료하지 않았습니다. 주거용 100Mbps는 정가 월 ₩68,000이 50% 할인된 ₩34,000이었고, 맥스는 정가 ₩93,000이 ₩46,500이었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 미니 키트는 ₩160,000(50% 할인가, 세금 포함), 스탠다드 4 X는 ₩275,000이었습니다.",
           "미니 키트와 100Mbps를 고르면 첫날 결제액은 배송비 ₩29,091과 세금 ₩17,455를 포함해 ₩192,000이었고, 맥스와 스탠다드 4 X는 ₩307,000이었습니다. 추천 크레딧은 국가마다 다르며 한국 기준 금액은 65,000원입니다(반드시 추천 링크로 연 본인 주문 화면에서 결제 전 표시 금액을 확인해야 합니다). 만약 100Mbps의 50% 할인가(월 ₩34,000)가 첫 두 청구 주기 모두에 그대로 적용되는 조건이라면, 첫날 결제액과 두 달치 요금을 정상 납부한 뒤 들어오는 65,000원 크레딧은 할인 월 요금 거의 2개월분에 해당합니다(키트 구매가는 낮추지 않음)."
         ],
         "comparisonTable": {
@@ -303039,11 +303039,11 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "미니 키트 (주문 화면 표시 가격)",
-              "₩160,000, 세금 별도"
+              "₩160,000, 세금 포함"
             ],
             [
               "스탠다드 4 X 키트 (주문 화면 표시 가격)",
-              "₩275,000, 세금 별도"
+              "₩275,000, 세금 포함"
             ],
             [
               "100Mbps + 미니, 오늘 결제",
@@ -342629,7 +342629,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "starlink.com과 이마트·오픈마켓 구매의 실질적 차이",
         "paragraphs": [
-          "서울시청 주소 기준으로 starlink.com 공개 주문 화면과 공식 공인 판매처 목록을 직접 확인했습니다(결제는 진행하지 않음). 한국 공식 스토어는 키트를 임대하지 않고 직접 구매하는 방식이며, 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000) 요금제에 Mini(주문 화면에 표시된 키트 가격 ₩160,000) 또는 Standard 4 X(₩275,000) 키트를 선택할 수 있습니다(배송비 ₩29,091 및 세금 별도, 한국 발급 카드 필요).",
+          "서울시청 주소 기준으로 starlink.com 공개 주문 화면과 공식 공인 판매처 목록을 직접 확인했습니다(결제는 진행하지 않음). 한국 공식 스토어는 키트를 임대하지 않고 직접 구매하는 방식이며, 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000) 요금제에 Mini(주문 화면에 표시된 키트 가격 ₩160,000) 또는 Standard 4 X(₩275,000) 키트를 선택할 수 있습니다(키트 가격은 세금 포함, 배송비 별도, 한국 발급 카드 필요).",
           "외부 쇼핑몰이나 오픈마켓의 개별 판매 가격과 카드 할인은 다루지 않으며, 공식 규정상 채널별로 달라지는 구조만 정리했습니다. 한국 추천 보상은 65,000원이며, 결제 전에 주문 화면에서 확인하세요. 신규 고객 대상 캠페인에서는 일부 주소에 첫 몇 달 요금 할인이 적용되기도 하니, 지금 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 확인하세요."
         ],
         "comparisonTable": {
@@ -343747,11 +343747,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak e portabilidade. A Padrão (Standard 4 X) ganha em alcance Wi-Fi e portas de rede. Pelo link oficial, os dois kits recebem R$ 200 (45 € em Portugal) na fatura depois de dois ciclos mensais completos."
+          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak e portabilidade. A Padrão (Standard 4 X) ganha em alcance Wi-Fi e portas de rede. Na primeira assinatura pelo nosso link, você pode receber R$ 200 (45 € em Portugal) na fatura depois de dois ciclos pagos."
         ],
         "links": [
           {
-            "label": "Conferir kit no meu CEP com R$ 200 na fatura após 2 ciclos (45 € PT)",
+            "label": "Consultar meu endereço e conferir o bônus",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -344433,7 +344433,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Con el enlace oficial, los dos kits reciben el crédito en factura (45 € en España y 700 MXN de referencia en México, según tu pedido) tras dos ciclos mensuales completos pagados; mira cómo aparece cada uno abajo."
+          "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Si eres cliente nuevo y pides por nuestro enlace, con cualquiera de los dos kits puedes recibir el crédito en factura (45 € en España y 700 MXN de referencia en México, según tu pedido) tras dos ciclos mensuales completos pagados; mira cómo aparece cada uno abajo."
         ],
         "links": [
           {
@@ -345113,7 +345113,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Über den Empfehlungslink erhalten beide Kits nach zwei bezahlten Abrechnungszyklen 45 € Rechnungsgutschrift auf starlink.com, den Betrag bestätigt die Bestellung; unten sehen Sie, welcher Tarif welches Kit liefert."
+          "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Als Neukunde können Sie über den Empfehlungslink bei beiden Kits nach zwei bezahlten Abrechnungszyklen 45 € Rechnungsgutschrift erhalten, den Betrag bestätigt die Bestellung; unten sehen Sie, welcher Tarif welches Kit liefert."
         ],
         "links": [
           {
@@ -346139,7 +346139,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "서울 주문 화면에서 확인한 두 키트의 위치",
         "paragraphs": [
           "서울시청 주소로 공개 주문 화면을 확인했을 때, 한국은 미국·유럽·일본처럼 0원 임대 키트를 쓰는 나라가 아니라 하드웨어를 직접 구매하는 방식이었습니다. 요금제는 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000) 두 가지입니다. 신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다. 하단 하드웨어 탭에서는 사용자가 Mini와 Standard 중 하나를 자유롭게 전환할 수 있었습니다.",
-          "주문 화면에 표시된 키트 가격은 Mini 키트 ₩160,000(세금 별도), 스탠다드 4 X 키트 ₩275,000(세금 별도)였습니다. 100Mbps + Mini 조합의 오늘 결제 금액은 배송비(₩29,091)와 세금(₩17,455)을 합쳐 ₩192,000이었고, 맥스 + 스탠다드 4 X 조합은 오늘 결제 금액이 ₩307,000이었습니다. 두 조합 모두 약정 문구는 보이지 않았고, 결제는 한국에서 발급한 카드만 지원된다는 안내가 붙어 있었습니다. 해지 및 반납 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서 자세히 볼 수 있습니다."
+          "주문 화면에 표시된 키트 가격은 Mini 키트 ₩160,000(세금 포함), 스탠다드 4 X 키트 ₩275,000(세금 포함)였습니다. 100Mbps + Mini 조합의 오늘 결제 금액은 배송비(₩29,091)와 세금(₩17,455)을 합쳐 ₩192,000이었고, 맥스 + 스탠다드 4 X 조합은 오늘 결제 금액이 ₩307,000이었습니다. 두 조합 모두 약정 문구는 보이지 않았고, 결제는 한국에서 발급한 카드만 지원된다는 안내가 붙어 있었습니다. 해지 및 반납 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서 자세히 볼 수 있습니다."
         ],
         "comparisonTable": {
           "caption": "서울시청 주소 기준 공개 주문 화면과 해외 참고 사례 비교. 실제 가격은 주소와 시점에 따라 달라집니다.",
@@ -346283,7 +346283,7 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "Mini 키트 (주문 화면 표시 가격)",
-                  "value": "₩160,000 (세금 별도)"
+                  "value": "₩160,000 (세금 포함)"
                 },
                 {
                   "label": "월 요금",
@@ -346304,7 +346304,7 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "스탠다드 4 X 키트 (주문 화면 표시 가격)",
-                  "value": "₩275,000 (세금 별도)"
+                  "value": "₩275,000 (세금 포함)"
                 },
                 {
                   "label": "월 요금",
@@ -347703,7 +347703,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredito: qual plano Starlink escolher",
         "paragraphs": [
           "Para a maioria das casas no Brasil onde o 100 Mbps aparece sem contrato de 12 meses, começar pelo plano de 100 Mbps reduz o risco financeiro e mantém a liberdade de cancelar ou mudar depois sem multa pesada. Só vale partir direto para o Residencial Max no Brasil se você realmente precisa da banda maior, vai ficar no mínimo um ano no mesmo endereço e quer aproveitar a instalação incluída.",
-          "Em Portugal, o 200 Mbps costuma ser o meio-termo mais equilibrado para quem quer receber o kit Standard 4 em aluguel pagando mensalidade intermediária, enquanto o Max compensa principalmente quando você precisa da instalação profissional gratuita de 172 € e da máxima prioridade residencial disponível na região."
+          "Em Portugal, o 200 Mbps costuma ser o meio-termo mais equilibrado para quem quer receber o kit Standard 4 em aluguel pagando mensalidade intermediária, enquanto o Max vale para quem precisa de mais velocidade. Ele inclui a instalação profissional de 172 €, mas custa 20 € a mais por mês, e essa economia acaba no nono mês."
         ],
         "emphasis": "Mais importante do que o número em Mbps no título é conferir no Resumo do pedido três linhas antes de pagar: modelo exato da antena, presença de contrato de 12 meses e aviso de indicação aplicada."
       },
@@ -347958,7 +347958,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Starlink's current Broadband Facts documentation (DOC-1470-99699-90) and Help Center residential plan specification (886607c4) define all three tiers with unlimited data, typical latency under 50 ms, and 99% or better typical availability. Download ceilings separate the tiers: Residential 100 Mbps delivers 80 to 100 Mbps typical download (capped at 100 Mbps), Residential 200 Mbps delivers 80 to 200 Mbps typical download (capped at 200 Mbps), and Residential Max delivers 80 to 400 Mbps typical download, reaching 400+ Mbps under light local network load.",
           "Published upload speeds are 15 to 35 Mbps typical across the broadband specification sheet, with Help Center guidance listing 20 to 40 Mbps for Max. Older legacy documentation (DOC-1414-37800-64) listed only a single Standard Fixed profile at 25 to 100 Mbps, which has now been superseded in markets where all three tiers appear.",
-          "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks the Standard 4 X hardware and a lower $49 install fee in the US; Max makes the most sense for heavy cloud backups, very large households, or UK buyers who want free £74 installation bundled with Standard 4."
+          "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks the Standard 4 X hardware and a lower $49 install fee in the US; Max makes the most sense for heavy cloud backups, or very large households, and it includes professional installation."
         ],
         "comparisonTable": {
           "caption": "Official speed and latency metrics from DOC-1470-99699-90 and Help Center article 886607c4. Legacy document DOC-1414-37800-64 previously showed only 25 to 100 Mbps Standard Fixed.",
@@ -348024,8 +348024,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Verdict: which Starlink plan should you pick",
         "paragraphs": [
-          "In the United States, Residential 200 Mbps often represents the sweet spot: for $30/month above 100 Mbps, you upgrade to the Standard 4 X hardware, cut the optional installation fee from $99 to $49 and double your download ceiling to 200 Mbps. Only pick 100 Mbps if keeping monthly outlay lowest matters more than installation savings and upgraded hardware.",
-          "In the United Kingdom, all three plans ship with the Standard 4 rental, so the choice is mostly speed and installation: 100 Mbps keeps bills lowest at £40/month, 200 Mbps costs £60/month, and Max at £80/month only pays off if you specifically want the £74 professional install included alongside maximum speed headroom."
+          "In the United States, pick by speed. Residential 200 Mbps comes with the Standard 4 X and cuts the optional installation from $99 to $49, but it costs $30 more a month than 100 Mbps, so that $50 is gone by the second month. Choose it if several people work, upload or stream at once; otherwise, 100 Mbps keeps the bill lowest.",
+          "In the United Kingdom, all three plans ship with the Standard 4 rental, so the choice is mostly speed and installation: 100 Mbps keeps bills lowest at £40/month, 200 Mbps costs £60/month, and Max costs £80/month. Max includes the £74 professional installation, but it costs £20 more a month than 200 Mbps, so that saving is gone by the fourth month. Choose it for the speed."
         ],
         "emphasis": "Never choose a tier from the speed label alone: verify the assigned hardware generation, whether professional installation gets cheaper or free on the next tier up, and whether rental status restricts later plan switches."
       },
@@ -348034,7 +348034,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Can I switch plans later if I take a free rental kit? No via self-service: Starlink states that residential plans tied to a hardware rental do not permit plan changes through account self-service.",
           "Does the referral bonus make the dish or installation cheaper at checkout? No. Whether US$ 100 in the US or £40 in the UK, the bonus arrives as a service bill credit after two complete paid monthly cycles.",
-          "Is the US 200 Mbps plan better value than 100 Mbps? Often yes if you want professional installation, because 200 Mbps cuts the install charge from $99 to $49 and upgrades hardware from V5 and Router Mini to the Standard 4 X.",
+          "Is the US 200 Mbps plan better value than 100 Mbps? Only if you need the speed or the Standard 4 X. The cheaper installation ($49 instead of $99) saves $50 once, and the plan costs $30 more every month.",
           "Does downgrading immediately refund the rest of my paid month? No. Choosing an immediate downgrade lowers your speed right away without refunding the remaining days of the current billing cycle.",
           "How does the 30-day trial period work? You can cancel service and return the undamaged kit within 30 days of the payment due date to receive a refund for the kit and the first month of service per order terms."
         ]
@@ -348643,7 +348643,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Verdict : quel forfait Starlink choisir",
         "paragraphs": [
           "Pour la majorité des foyers en France, le palier Résidentiel 200 Mbit/s offre le meilleur équilibre à 45 €/mois : pour 10 € de plus par mois que le 100 Mbit/s, vous doublez la capacité théorique et vous recevez l'équipement Standard 4 au lieu du Mini X.",
-          "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max se justifie surtout si vous souhaitez faire appel à un installateur professionnel pour profiter des 172 € inclus gratuitement."
+          "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max convient si vous avez besoin de la vitesse maximale. Il inclut la pose professionnelle à 172 €, mais coûte 20 € de plus par mois que le 200 Mbit/s : cet avantage disparaît au neuvième mois."
         ],
         "emphasis": "Ne choisissez pas votre offre uniquement d'après les Mbit/s affichés : vérifiez l'antenne attribuée, le coût de la pose professionnelle et l'impossibilité de changer d'offre en libre-service sur un kit loué."
       },
@@ -348946,7 +348946,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Fazit: Welcher Starlink-Tarif passt am besten",
         "paragraphs": [
           "Für die meisten Haushalte in Deutschland ist Privathaushalte 100 Mbit/s mit 35 € im Monat preislich sehr stark, solange Sie das Mini-X-Kit selbst aufstellen und keine hohen Parallel-Downloads fahren. Wer Wert auf die größere Standard-4-Antenne und reichlich Reserve für Homeoffice und mehrere Streams legt, findet bei 200 Mbit/s für 55 € im Monat die rundere Allround-Wahl.",
-          "Der Tarif Max rechnet sich bei 75 € regulär vor allem dann, wenn Sie ohnehin eine professionelle Dachmontage für 172 € beauftragen wollten und so die Installationskosten direkt durch den Tarif einsparen."
+          "Der Tarif Max für 75 € im Monat passt, wenn Sie das höchste Tempo brauchen. Die professionelle Montage für 172 € ist enthalten, doch Max kostet 20 € mehr im Monat als 200 Mbit/s: Ab dem neunten Monat ist dieser Vorteil aufgebraucht."
         ],
         "emphasis": "Entscheiden Sie in Deutschland nicht nur nach dem Tempo: Rechnen Sie mit dem Monatspreis Ihrer Adresse, wählen Sie zwischen Mini X und Standard 4 und beachten Sie die Tarifwechsel-Sperre beim Mietkit."
       },
@@ -349249,7 +349249,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Verdetto: quale piano Starlink conviene scegliere",
         "paragraphs": [
           "In Italia il piano Residenziale 200 Mbps rappresenta il miglior punto d'equilibrio per la maggior parte delle abitazioni: con 45 € al mese raddoppi il limite rispetto al piano da 100 Mbps e ottieni il kit Standard 4 pagando soltanto 10 € al mese in più rispetto al piano base.",
-          "Scegli 100 Mbps se installi da solo l'antenna Mini X e vuoi contenere la spesa mensile a 35 €, oppure passa a Max soprattutto se intendi richiedere l'installazione professionale inclusa risparmiando subito 172 €."
+          "Scegli 100 Mbps se installi da solo l'antenna Mini X e vuoi contenere la spesa mensile a 35 €, oppure passa a Max se ti serve la velocità massima. L'installazione professionale da 172 € è inclusa, ma il piano costa 20 € al mese in più del 200 Mbps: il risparmio si esaurisce al nono mese."
         ],
         "emphasis": "Non valutare solo i megabit: confronta il canone mensile, la differenza tra Mini X e Standard 4 e il blocco sul cambio piano per i kit a noleggio."
       },
@@ -349566,7 +349566,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "結論：どのプランを選ぶべきか",
         "paragraphs": [
-          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国で無料設置とStarlink V4が欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
         ],
         "emphasis": "プラン変更で月額料金が変わったりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
       },
@@ -349730,8 +349730,8 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "오늘 결제 + 월 요금 대비 보상",
-              "totalValue": "₩192,000 + 약 1개월분 수준",
+              "totalLabel": "오늘 결제 금액",
+              "totalValue": "₩192,000",
               "note": "오늘 결제는 키트·배송비(₩192,000)만 포함되며, 추천 보상은 2회 결제 후 청구서 크레딧으로 들어옵니다."
             },
             {
@@ -349751,8 +349751,8 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "오늘 결제 + 월 요금 대비 보상",
-              "totalValue": "₩307,000 + 약 0.7개월분 수준",
+              "totalLabel": "오늘 결제 금액",
+              "totalValue": "₩307,000",
               "note": "오늘 결제는 키트·배송비(₩307,000)만 포함되며, 추천 보상은 2회 결제 후 청구서 크레딧으로 들어오며, 월 요금 ₩93,000과 비교하면 약 0.7개월분입니다."
             },
             {
@@ -350200,7 +350200,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "總結：哪一檔住宅方案最值得選",
         "paragraphs": [
-          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若在美國想拿 Standard 4 X 且把專業安裝費降到 $49，200 Mbps 往往是甜蜜點；若在歐洲需要免費專業安裝或多人重度傳輸，則直接選 Max。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
+          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若多人同時工作或看影片，可選 200 Mbps；需要最高速度，則選 Max。Max 雖含專業安裝，但月費較高，省下的安裝費幾個月內就會被月費差額抵銷。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
         ],
         "emphasis": "由於租賃方案會限制自助換方案，且變更檔次可能讓促銷價失效，下單前就依人數、硬體歸屬（買斷或租賃）與免費安裝門檻一次選對方案，並從推薦連結進 starlink.com 保留 30 天退貨期，才是最穩妥的做法。"
       },
@@ -350517,7 +350517,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "总结：家用到底选哪一档",
         "paragraphs": [
-          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；美国想免掉专业安装费可直接看 Max（100 Mbps 为 $99，200 Mbps 为 $49）；欧洲想免掉 172 €／£74 专业安装或多人高并发使用，同样选 Max。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
+          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；多人同时在线办公或看视频选 200 Mbps，需要最高速度选 Max。Max 虽含专业安装，但每月更贵，省下的安装费几个月内就会被月费差额抵消。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
         ],
         "emphasis": "由于租用套餐无法自助切换档次，且变更套餐可能取消促销折扣，下单前根据人数、硬件模式（买断或租用）及安装费减免一次性选对套餐，并通过推荐链接在 starlink.com 保留 30 天退货保障，是最稳妥的选择方式。"
       },

@@ -200,7 +200,7 @@
       "paragraphs": [
         "Starlink's current Broadband Facts documentation (DOC-1470-99699-90) and Help Center residential plan specification (886607c4) define all three tiers with unlimited data, typical latency under 50 ms, and 99% or better typical availability. Download ceilings separate the tiers: Residential 100 Mbps delivers 80 to 100 Mbps typical download (capped at 100 Mbps), Residential 200 Mbps delivers 80 to 200 Mbps typical download (capped at 200 Mbps), and Residential Max delivers 80 to 400 Mbps typical download, reaching 400+ Mbps under light local network load.",
         "Published upload speeds are 15 to 35 Mbps typical across the broadband specification sheet, with Help Center guidance listing 20 to 40 Mbps for Max. Older legacy documentation (DOC-1414-37800-64) listed only a single Standard Fixed profile at 25 to 100 Mbps, which has now been superseded in markets where all three tiers appear.",
-        "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks the Standard 4 X hardware and a lower $49 install fee in the US; Max makes the most sense for heavy cloud backups, very large households, or UK buyers who want free £74 installation bundled with Standard 4."
+        "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks the Standard 4 X hardware and a lower $49 install fee in the US; Max makes the most sense for heavy cloud backups, or very large households, and it includes professional installation."
       ],
       "comparisonTable": {
         "caption": "Official speed and latency metrics from DOC-1470-99699-90 and Help Center article 886607c4. Legacy document DOC-1414-37800-64 previously showed only 25 to 100 Mbps Standard Fixed.",
@@ -266,8 +266,8 @@
     {
       "heading": "Verdict: which Starlink plan should you pick",
       "paragraphs": [
-        "In the United States, Residential 200 Mbps often represents the sweet spot: for $30/month above 100 Mbps, you upgrade to the Standard 4 X hardware, cut the optional installation fee from $99 to $49 and double your download ceiling to 200 Mbps. Only pick 100 Mbps if keeping monthly outlay lowest matters more than installation savings and upgraded hardware.",
-        "In the United Kingdom, all three plans ship with the Standard 4 rental, so the choice is mostly speed and installation: 100 Mbps keeps bills lowest at £40/month, 200 Mbps costs £60/month, and Max at £80/month only pays off if you specifically want the £74 professional install included alongside maximum speed headroom."
+        "In the United States, pick by speed. Residential 200 Mbps comes with the Standard 4 X and cuts the optional installation from $99 to $49, but it costs $30 more a month than 100 Mbps, so that $50 is gone by the second month. Choose it if several people work, upload or stream at once; otherwise, 100 Mbps keeps the bill lowest.",
+        "In the United Kingdom, all three plans ship with the Standard 4 rental, so the choice is mostly speed and installation: 100 Mbps keeps bills lowest at £40/month, 200 Mbps costs £60/month, and Max costs £80/month. Max includes the £74 professional installation, but it costs £20 more a month than 200 Mbps, so that saving is gone by the fourth month. Choose it for the speed."
       ],
       "emphasis": "Never choose a tier from the speed label alone: verify the assigned hardware generation, whether professional installation gets cheaper or free on the next tier up, and whether rental status restricts later plan switches."
     },
@@ -276,7 +276,7 @@
       "bullets": [
         "Can I switch plans later if I take a free rental kit? No via self-service: Starlink states that residential plans tied to a hardware rental do not permit plan changes through account self-service.",
         "Does the referral bonus make the dish or installation cheaper at checkout? No. Whether US$ 100 in the US or £40 in the UK, the bonus arrives as a service bill credit after two complete paid monthly cycles.",
-        "Is the US 200 Mbps plan better value than 100 Mbps? Often yes if you want professional installation, because 200 Mbps cuts the install charge from $99 to $49 and upgrades hardware from V5 and Router Mini to the Standard 4 X.",
+        "Is the US 200 Mbps plan better value than 100 Mbps? Only if you need the speed or the Standard 4 X. The cheaper installation ($49 instead of $99) saves $50 once, and the plan costs $30 more every month.",
         "Does downgrading immediately refund the rest of my paid month? No. Choosing an immediate downgrade lowers your speed right away without refunding the remaining days of the current billing cycle.",
         "How does the 30-day trial period work? You can cancel service and return the undamaged kit within 30 days of the payment due date to receive a refund for the kit and the first month of service per order terms."
       ]
