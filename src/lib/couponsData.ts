@@ -3999,7 +3999,7 @@ const STORE_COUPONS: Coupon[] = [
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'No teste, os 5% entraram sobre o preço promocional de um kit e no produto pago do Leve 2, Pague 1' },
       { benefit: 'pix', stacks: 'sim', condition: 'O código vale com qualquer forma de pagamento; no teste, o checkout não mostrou desconto próprio no Pix' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149 em produtos, contados depois do cupom: no teste, R$ 153,00 caíram para R$ 145,35 e o frete grátis saiu' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149 em produtos, contados depois do cupom: no teste, R$ 153,00 caíram para R$ 145,35 e o pedido perdeu o frete grátis' },
     ],
     paymentPerks: [
       'Até 5x sem juros no cartão, com parcela mínima de R$ 30',
