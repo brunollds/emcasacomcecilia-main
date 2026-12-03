@@ -14,7 +14,7 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Nove brinquedos de madeira da Cola e Decora com idade recomendada para criança de 1 a 3 anos, com preço de tabela, faixa de preço e o código EMCASACOMCECILIA para 10% OFF.",
+  "description": "Oito brinquedos de madeira da Cola e Decora com idade recomendada para criança de 1 a 3 anos, com preço de tabela, faixa de preço e o código EMCASACOMCECILIA para 10% OFF.",
   "metaDescription": "Com o código EMCASACOMCECILIA e 10% OFF na Cola e Decora, brinquedos de madeira por idade e preço para criança de 1 a 3 anos.",
   "publishedAt": "1 de dezembro de 2026",
   "publishedAtISO": "2026-12-01",
@@ -42,7 +42,7 @@
     {
       "heading": "Por idade",
       "paragraphs": [
-        "Três produtos indicam 12 meses, dois indicam 18 meses e quatro indicam 3 anos. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses. Nenhum dos brinquedos que analisamos é recomendado para crianças com menos de 1 ano."
+        "Três produtos indicam 12 meses, dois indicam 18 meses e três indicam 3 anos. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses. Nenhum dos brinquedos que analisamos é recomendado para crianças com menos de 1 ano."
       ],
       "comparisonTable": {
         "caption": "Idade recomendada e preço de tabela, lidos no site da loja em 27/11.",
@@ -82,12 +82,6 @@
             "18 meses",
             "R$ 399,90",
             "Até R$ 400"
-          ],
-          [
-            "Carretinha de Encaixe",
-            "Acima de 3 anos",
-            "R$ 249,90",
-            "Até R$ 250"
           ],
           [
             "Kit Batedeira",
@@ -242,7 +236,7 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual brinquedo dar para criança de 1 ano? Entre os nove com idade recomendada, o Aramado Foguete (12 meses ou mais), a Mesa Musical e a Floresta Aramada são indicados a partir de 12 meses. Confira a idade antes de escolher.",
+        "Qual brinquedo dar para criança de 1 ano? Entre os oito com idade recomendada, o Aramado Foguete (12 meses ou mais), a Mesa Musical e a Floresta Aramada são indicados a partir de 12 meses. Confira a idade antes de escolher.",
         "E se o brinquedo não tiver idade recomendada? A decisão fica com os pais e responsáveis. Na dúvida, fale com a loja e converse com o pediatra da criança.",
         "Dá para trocar brinquedo de presente? Dá, em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal.",
         "O cupom vale com promoção? Vale. No nosso teste, os 10% entraram sobre o preço de promoção de um quadro e de uma prateleira.",
@@ -252,7 +246,7 @@
   ],
   "decision": {
     "takeIf": [
-      "Você quer um dos nove brinquedos com idade recomendada, de 12 meses a 3 anos.",
+      "Você quer um dos oito brinquedos com idade recomendada, de 12 meses a 3 anos.",
       "Você quer uma peça de madeira e já sabe em que faixa de preço cabe."
     ],
     "skipIf": [
