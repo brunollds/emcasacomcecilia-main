@@ -191780,7 +191780,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Antes de 3 dias da aplicação, a cor-guia dos mousses sai no primeiro enxágue após o tempo de pausa (no Bifásico, apenas com água morna), sem usar removedor. Passados pelo menos 3 dias, o bronzeado dura de 7 a 12 dias se você esperar sair nos banhos ou pode ser retirado de uma vez com o Removedor de Autobronzeador Skelt (3 minutos na pele seca e toalha úmida morna; confira se há unidades na loja). O SKEMCASACOMCECILIA dá 10% OFF no site oficial."
+          "Antes de 3 dias da aplicação, a cor-guia dos mousses sai no primeiro enxágue após o tempo de pausa, sem removedor (no Bifásico, só com água morna). Depois de 3 dias, o bronzeado sai sozinho nos banhos, em 7 a 12 dias, ou de uma vez com o Removedor de Autobronzeador Skelt, no passo a passo abaixo. O SKEMCASACOMCECILIA dá 10% OFF no site oficial."
         ]
       },
       {
@@ -313344,7 +313344,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O protetor corporal da Skelt é o Instant Bronzer (170 ml, fragrância Summer Vibes), catalogado em FPS 8, 15 e 30; para exposição solar e uso diário, a Sociedade Brasileira de Dermatologia recomenda FPS 30 ou superior. Confira na página oficial qual versão está liberada para compra, e lembre que o Glow Stick FPS 65 (17 g) serve apenas para iluminar pontos de destaque. Com SKEMCASACOMCECILIA, saem 10% OFF no site."
+          "O protetor corporal da Skelt é o Instant Bronzer, de 170 ml, catalogado em FPS 8, 15 e 30; para o sol do dia a dia, a Sociedade Brasileira de Dermatologia recomenda FPS 30 ou superior. O Glow Stick FPS 65 é um iluminador para pontos de destaque e não substitui o protetor. Com o SKEMCASACOMCECILIA, saem 10% OFF no site."
         ]
       },
       {
