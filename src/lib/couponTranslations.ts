@@ -2237,7 +2237,7 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
     shortDescription: 'hasta un 80 % de descuento en el plan mensual de Proton Mail, Pass y Drive y hasta un 70 % en la VPN con los enlaces de Cecília',
     longDescription:
       'Proton tiene hasta un 80 % de descuento con los enlaces de Cecília, y el descuento cambia según el producto y la duración: Mail, Pass y Drive llegan hasta el 80 % en el plan mensual, Proton VPN hasta el 70 % en el de 2 años y Lumo hasta el 23 % en el de 1 año. Solo tienes que tocar el botón del producto, elegir el plan y suscribirte, sin ningún código que copiar. Y, si no te gusta, Proton devuelve el importe de la suscripción si pides el reembolso en un plazo de 30 días.',
-    metaTitle: '¿Cupón Proton? Hasta 80 % en Mail y Drive, hasta 70 % en VPN',
+    metaTitle: '¿Cupón Proton? Hasta 80 % en Mail, hasta 70 % en VPN',
     metaDescription:
       'Proton: hasta un 80 % menos en el plan mensual de Mail, Pass y Drive y hasta un 70 % en VPN con los enlaces de Cecília. Sin código, reembolso en 30 días.',
     eligibleCategories: 'Planes de pago de Proton VPN, Proton Mail, Proton Pass, Proton Drive y Lumo',
