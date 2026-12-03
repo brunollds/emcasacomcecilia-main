@@ -1,0 +1,57 @@
+=== LEITURAS BRUTAS — BARBOUR'S BEAUTY + CONCORRENTES (02/12/2026) ===
+Parceiro: Barbour's Beauty (BEAUTY HUB VAREJO LTDA · CNPJ 60.453.162/0001-07)
+Cupom testado: CECILIALINHARES (10% OFF confirmado nos 3 carrinhos em 02/12/2026)
+Domínios lidos no navegador (sem clicar em offerUrl barbours.gogroup.com.br/emcasacomcecilia):
+- https://www.thebarboursbeauty.com.br/ (home, /collections/body-splash-homme, /collections/all, /cart, /pages/politica-de-frete-gratis, /policies/shipping-policy, /policies/refund-policy)
+- https://app.goconnect360.com.br/hc/barbours-beauty/pt_BR
+- https://seguro.thebarboursbeauty.com.br/ (checkout oficial — zero dados pessoais enviados; sacola esvaziada para 0 itens ao final)
+- https://www.reclameaqui.com.br/empresa/barbours-beauty/
+- https://primacial.com.br/ (linha Body Man 200ml, kits, /troca-e-devolucao e /garantia-incondicional-da-primacial)
+- https://www.wepink.com.br/ (body splashes 200ml femininos e masculinos)
+- Google Search Console, Bing Webmaster Tools, Google Trends (BR, 90d/12m), Google SERP e Meta Ad Library
+
+1. CAMPANHA DE NATAL, PREÇOS E CATÁLOGO DA BARBOUR'S (02/12/2026)
+- Black Week encerrada na home e nos menus; campanha vigente: Natal ("Presenteie com Barbour's" / "Seu presente com Barbour's Beauty" / "Chega Antes do Natal").
+- Linha Masculina Homme (/collections/body-splash-homme — 18 itens disponíveis, zero categorias novas):
+  * 6 avulsos 200 ml (Bold, Seduction, Ocean, Midnight, Signature, Urban): De R$ 69,90 Por R$ 59,90.
+  * 8 Duos (2x 200 ml): De R$ 119,80 Por R$ 99,90 (R$ 49,95/frasco; até 3x sem juros).
+  * 2 Trios masculinos (3x 200 ml — Kit Clássicos Masculinos [Bold + Seduction + Ocean] e Kit 3 [Signature + Midnight + Urban]): De R$ 179,70 Por R$ 139,90 (R$ 46,63/frasco; até 4x sem juros).
+  * 2 Sextetos (6x 200 ml — 6 Homme ou 3 fem + 3 masc): De R$ 359,40 Por R$ 249,90 (R$ 41,65/frasco; até 4x sem juros).
+- Demais linhas (312 itens em /collections/all):
+  * Body splashes femininos padrão 200 ml: De R$ 69,90 Por R$ 59,90 (Trio Viral/Favoritos R$ 139,90; Trilogia Essencial R$ 99,90; Kit 4 R$ 179,90; Kit 6 R$ 249,90).
+  * Coleção Feliz no Simples by Theodoro 200 ml: R$ 79,90 avulso; Duo R$ 139,90; Kit 4 R$ 259,90.
+  * Perfume Capilar: R$ 49,90 | Body Cream 230g: R$ 49,90 | Iluminador Golden Glow 115ml: R$ 49,90 | Geleia Corporal 200g: R$ 39,90 | Óleo de Banho Divine Bath 120ml: R$ 39,90 | BB Charm 34ml: R$ 39,90 | Kit Layering 3x55ml: R$ 79,90.
+  * Roll-on: ausente do catálogo (0 resultados).
+  * Conferência individual: Celestial Glow (/products/body-splash-angelical-deo-colonia-6948c96697fbc, Angel - T. Mugler, R$ 59,90 — busca por "Angelical" retorna o mesmo SKU); Senseless (Paradoxe - Prada, R$ 59,90); Solar Citrus (R$ 59,90, Cítrica Aromática, sem grife citada); Rose Fresh (R$ 59,90, Floral Frutal, sem grife citada).
+
+2. FRETE E TESTES REAIS DE CHECKOUT (02/12/2026 — seguro.thebarboursbeauty.com.br)
+- /pages/politica-de-frete-gratis (HTTP 200) + Central de Ajuda: mapa regional confirma SP > R$ 119; ES/RJ/MG > R$ 149; Sul e CO > R$ 169; Nordeste > R$ 199; Norte > R$ 259.
+- Ausência de calculadora de CEP: confirmado que NÃO há campo de CEP na PDP, na sacola lateral nem em /cart (sacola mostra barra estática de R$ 99 e topo mostra R$ 149*). O cálculo por CEP só abre na etapa "2 de 3 · Entrega" do checkout, bloqueada atrás de Nome, E-mail, CPF e WhatsApp.
+- Campo de cupom em seguro.thebarboursbeauty.com.br: "Inserir cupom de desconto" -> "Cupom (opcional)" (vazio ao abrir):
+  * Teste A (1x Bold Homme 200ml): Produtos R$ 59,90 -> Descontos - R$ 5,99 (10,00%) -> Total R$ 53,91.
+  * Teste B (1x Kit Clássicos Masculinos): Produtos R$ 139,90 -> Descontos - R$ 13,99 (10,00%) -> Total R$ 125,91.
+  * Teste C (1x Kit Clássicos Masculinos + 1x Midnight Homme 200ml): Produtos R$ 199,80 -> Descontos - R$ 19,98 (10,00%) -> Total R$ 179,82.
+- Cupom removido e carrinho esvaziado para 0 itens ao final.
+
+3. RECLAME AQUI BARBOUR'S BEAUTY (02/12/2026 — /empresa/barbours-beauty/)
+- Selos: RA1000 e Empresa verificada | 6 anos no RA | 2º Melhor empresa em Perfumarias | CNPJ 60.453.162/0001-07.
+- 6 meses (01/06/2026 a 30/11/2026): RA1000 · 9,0/10 | 1.256 recebidas | 98,6% respondidas | 17 aguardando | 787 avaliadas | 97,6% resolvidas | 79,6% voltariam | consumidor 8,52 | 3 dias e 22 horas.
+- 12 meses (01/12/2025 a 30/11/2026): RA1000 · 8,6/10 | 3.511 recebidas | 99,5% respondidas | 17 aguardando | 2.252 avaliadas | 94,7% resolvidas | 73,6% voltariam | consumidor 7,66 | 4 dias e 4 horas.
+- 2025: RA1000 · 8,6/10 | 1.825 recebidas | 100% respondidas | 94,0% resolvidas | 74,9% voltariam | consumidor 7,49 | 2d17h.
+- 2024: Boa · 7,1/10 | 2.555 recebidas | 100% respondidas | 78,9% resolvidas | 53,0% voltariam | consumidor 5,62 | 1d7h.
+- Geral (02/12/2023 a 01/12/2026): Ótima · 8,2/10 | 7.470 recebidas | 99,6% respondidas | 32 aguardando | 4.621 avaliadas | 89,8% resolvidas | 67,9% voltariam | consumidor 7,03 | 2d18h.
+- Principais problemas (Geral): Produto não recebido 32,57% (2.437), Atraso na entrega (1.277); categoria Higiene e Limpeza Pessoal 14,38% (1.076).
+
+4. PRIMACIAL E WEPINK (02/12/2026)
+- Primacial (primacial.com.br):
+  * Linha Body Man 200 ml avulsos: Barbarius (Sauvage EDT, R$ 45,90), Midtown (212 Men na PDP / 212 VIP Men no Kit, R$ 45,90), Enigma (MYSLF YSL, R$ 45,90), Blunn ("Inspirado no Importado" / pirâmide Bleu de Chanel, R$ 45,90), Adventus (Creed Aventus, R$ 45,90), Vibration (Sospiro Vibrato, R$ 45,90), Banker (1 Million EDT, R$ 45,90), Infalível Pour Homme (autoral, R$ 45,90), Infalível Fero (autoral, R$ 44,90), mais Collabs Lucas Lobo e Arthur Picoli (R$ 45,90).
+  * Kits Body Man no site oficial: Kit Trio Barbarius + Midtown + Enigma R$ 109,90 (de R$ 209,90, 3x R$ 36,63 s/ juros); Kit Trio Vibration + Blunn + Fero R$ 120,00; Duos R$ 89,90; Kits de 4 R$ 149,90–R$ 159,60. Sem desconto extra no Pix; frete grátis anunciado R$ 199 no topo/FAQ e R$ 299 na PDP/carrinho.
+  * Garantia Incondicional (/garantia-incondicional-da-primacial e /troca-e-devolucao): 15 dias corridos exclusivamente para pedidos realizados em primacial.com.br, com regra na página da Garantia especificando "Categoria: Apenas perfumes"; primeira postagem reversa gratuita com etiqueta enviada por e-mail; troca via vale-compras sem incluir o frete do novo envio; kits Leve mais e Pague menos sem devolução parcial.
+- Wepink (wepink.com.br): Body splashes 200 ml (De R$ 115,00) por R$ 31,90 (VF, Infinity, Obsessed e masculinos Bourbon, Bourbon Silver, Lauv Green, Heaven Groom, Martin, Ember Divinus) e R$ 34,90 (Liberté, Heaven V, VF Golden, Fatal Black For Her); até 6x sem juros, sem desconto extra no Pix, frete calculado por CEP.
+
+5. GSC, BING, TRENDS E META ADS (02/12/2026)
+- GSC 28d (= 3m, Página contém barbours): 25 cliques | 7.407 imp. | CTR 0,3% | pos 8,3 (7d vs 7d ant.: 1 -> 24 cliques, 900 -> 6.507 imp.). 100% das 197 consultas "barbour" são de cosméticos.
+- Cupom regex (cupom.*barbour.*|barbour.*cupom.*, 28d): 0 cliques, 318 imp., pos 9,9 (cupom-barbours-primeira-compra 316 imp. pos 9,7; /cupons/barbours 4 imp. pos 40,5).
+- Body splash masculino regex (28d): 62 imp., pos 8,8 (barbours-body-splash-masculino 58 imp. em 7d; top query: "qual o melhor body splash da barbour's beauty masculino" 22 imp.).
+- Indexação: Google 10/10 indexadas; Bing 10/10 indexadas; Bing AI Performance (30d/3m): 29 citações no Copilot (17 em inspiracoes, 10 em black-friday, 2 em e-confiavel).
+- Meta Ad Library: Barbour's ~670 + ~760 anúncios ativos nas duas páginas; Primacial ~400 ativos (~49 em masculino/body man).

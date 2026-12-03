@@ -3,16 +3,18 @@ parceiro: "Barbour's Beauty"
 slug_cupom: "barbours"
 fonte_dados_comerciais: "src/lib/couponsData.ts"
 status_parceria: "ativo"
-revisao_geral_ate: "2026-12-18"
+revisao_geral_ate: "2027-03-02"
 ---
 
 # Dossiê Factual: Barbour's Beauty
 
-Loja de código com link de afiliado, cadastrada em 18/11/2026 a pedido do Bruno ("Novo afiliado:
-https://barbours.gogroup.com.br/emcasacomcecilia & https://www.thebarboursbeauty.com.br/ cupom CECILIALINHARES 10% OFF").
-Página `/cupons/barbours`, só em português. Marca de fragrâncias para o corpo (body splash, perfume para cabelo,
-hidratantes, óleo de banho, linha masculina Homme). A vitrine roda no Shopify, mas o carrinho leva a um checkout próprio,
-em `seguro.thebarboursbeauty.com.br`, onde o cupom entra.
+Loja de código com link de afiliado, cadastrada em 18/11/2026 a pedido do Bruno (`CECILIALINHARES`, `10% OFF`).
+Página `/cupons/barbours` e cluster de 9 artigos dedicados em PT (+ guias multi-loja de presentes). Marca de fragrâncias
+para o corpo (body splash, perfume para cabelo, geleia, body cream, óleo de banho, iluminador Golden Glow e a linha masculina
+Homme; roll-on não consta mais nos 312 itens do catálogo em `02/12/2026`). A vitrine roda no Shopify, mas o botão
+`Finalizar a compra` da sacola leva ao checkout próprio `seguro.thebarboursbeauty.com.br`, onde o cupom entra.
+
+Reforço `v1.2` executado em `02/12/2026` ([[barbours-reforco-fatos-0212]] e `05_Demanda/parceiros/barbours/1-bruto/20261202-reforco/`).
 
 ---
 
@@ -20,34 +22,35 @@ em `seguro.thebarboursbeauty.com.br`, onde o cupom entra.
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom CECILIALINHARES, 10% OFF, cliente novo e antigo | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `barbours`) | 2026-11-18 | 2026-12-18 | Link de afiliado `https://barbours.gogroup.com.br/emcasacomcecilia` (GoGroup; nunca abrir) | Alta |
-| Teste 1 (print do Bruno e depois no nosso Chrome): Kit Clássicos Masculinos, de R$ 209,70 por R$ 109,90: Descontos − R$ 10,99, total R$ 98,91 | teste_carrinho | Checkout `seguro.thebarboursbeauty.com.br`, pelo Finalizar a compra do carrinho, sem login, sem finalizar | 2026-11-18 | 2026-12-01 | Kit em promoção | Alta |
-| Teste 2: o kit + Necessaire + Perfume + Body My Sweet Delight (R$ 109,90, sem promoção): R$ 219,80 → − R$ 21,98 → R$ 197,82 | teste_carrinho | Idem | 2026-11-18 | 2026-12-01 | Print do resumo no `cartPrint` | Alta |
-| O `/checkout` do www (checkout padrão do Shopify) recusa o código: "Insira um código de desconto válido" | teste_carrinho | Teste de 18/11, três carrinhos | 2026-11-18 | 2026-12-01 | Não é o caminho do cliente: o botão do carrinho leva ao `seguro.` | Alta |
-| Pagamento: Pix e cartões (Visa, Mastercard, Elo, Amex, Hipercard, Diners, Discover, Aura); até 4x sem juros | condicao_comercial_volatil | Rodapé do checkout e faixa da home | 2026-11-18 | 2026-12-18 | O produto de R$ 109,90 mostrava 3x; desconto no Pix não lido (o pagamento pede nome, e-mail e CPF) | Média |
-| Frete grátis: SP acima de R$ 119; ES, RJ e MG acima de R$ 149; Sul e Centro-Oeste acima de R$ 169; Nordeste acima de R$ 199; Norte acima de R$ 259 | condicao_comercial_volatil | Central de ajuda, Política de Frete (`app.goconnect360.com.br/hc/barbours-beauty`) | 2026-11-18 | 2026-12-18 | Não diz se o mínimo conta antes ou depois do cupom; prazo médio de 7 a 10 dias úteis (`/policies/shipping-policy`) | Alta |
+| Cupom `CECILIALINHARES`, `10% OFF`, cliente novo e antigo | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `barbours`, `#1694`) | 2026-12-02 | 2027-01-02 | Link de afiliado `https://barbours.gogroup.com.br/emcasacomcecilia` (GoGroup; nunca abrir). Em `01/12` (fim da Cyber Monday) chegou a dar `15%` num teste pontual, mas voltou a `10,00%` exatos nos 3 carrinhos testados em `02/12` | Alta |
+| Teste A (`02/12`, Natal): `1x Body Splash Bold Homme 200ml` (`R$ 59,90`) → `Descontos - R$ 5,99` (`10%`) → `R$ 53,91` | teste_carrinho | Checkout `seguro.thebarboursbeauty.com.br` (`Cupom (opcional)`) | 2026-12-02 | 2027-01-02 | Avulso na campanha de Natal (`De R$ 69,90 Por R$ 59,90`) | Alta |
+| Teste B (`02/12`, Natal): `1x Kit Clássicos Masculinos` (`De R$ 179,70 Por R$ 139,90`) → `Descontos - R$ 13,99` (`10%`) → `R$ 125,91` | teste_carrinho | Checkout `seguro.thebarboursbeauty.com.br` (`Cupom (opcional)`) | 2026-12-02 | 2027-01-02 | Kit promocional (`R$ 41,97`/frasco com o código) | Alta |
+| Teste C (`02/12`, Natal): `1x Kit Clássicos Masculinos` + `1x Midnight Homme 200ml` (`R$ 199,80`) → `Descontos - R$ 19,98` (`10%`) → `R$ 179,82` | teste_carrinho | Checkout `seguro.thebarboursbeauty.com.br` (`Cupom (opcional)`) | 2026-12-02 | 2027-01-02 | Carrinho misto (kit + avulso) | Alta |
+| Preço de tabela vs preço promocional: a loja vende sempre em formato `"De X por Y"` (`De R$ 69,90` no avulso de 200 ml tanto na Black quanto no Natal). Em `02/12` (campanha de Natal): avulsos 200 ml `R$ 59,90`, *Feliz no Simples* `R$ 79,90`, Duos `R$ 99,90`, Trios `R$ 139,90` (`Trilogia Essencial` a `R$ 99,90`), Kit 6 `R$ 249,90`, Perfume Capilar/Body Cream/Golden Glow `R$ 49,90`, Geleia/Óleo de Banho/BB Charm `R$ 39,90` | condicao_comercial_volatil | Vitrine `thebarboursbeauty.com.br` | 2026-12-02 | 2027-01-02 | Tratar `R$ 69,90` como valor de lista cheio do avulso para régua de faixas de presente, e os valores `"Por"` sempre datados na campanha vigente (nunca como `"preço regular"`) | Alta |
+| O `/checkout` direto do `www` (Shopify) recusa o código (`"Insira um código de desconto válido"`) | teste_carrinho | Teste de 18/11 | 2026-11-18 | 2027-01-02 | Usar sempre `COMPRAR` → sacola → `Finalizar a compra` (`seguro.`) | Alta |
+| Pagamento: Pix (sem desconto extra divulgado) e cartões em até `4x sem juros` conforme o valor (trios de `R$ 139,90` e sextetos de `R$ 249,90` em `4x`) | condicao_comercial_volatil | Vitrine e checkout | 2026-12-02 | 2027-01-02 | — | Alta |
+| Frete grátis publicado: SP acima de `R$ 119`; ES, RJ e MG acima de `R$ 149`; Sul e Centro-Oeste acima de `R$ 169`; Nordeste acima de `R$ 199`; Norte acima de `R$ 259` | condicao_comercial_volatil | `/pages/politica-de-frete-gratis` (`HTTP 200`) e Central de Ajuda (`app.goconnect360.com.br/hc/barbours-beauty`) | 2026-12-02 | 2027-01-02 | Não há calculadora de CEP na página de produto, na sacola lateral nem em `/cart`; o cálculo real por CEP só abre na etapa `2 de 3 · Entrega` do checkout (após identificação). Prazo médio informado: 7 a 10 dias úteis | Alta |
 
 ---
 
-## 2. Fatos Oficiais (Estáveis)
+## 2. Fatos Oficiais & Reputação
 
 | Fato / Especificação | Tipo | Fonte | Consultado Em | Rever Até | Notas |
 |---|---|---|---|---|---|
-| Empresa: BEAUTY HUB VAREJO LTDA, CNPJ 60.453.162/0001-07, Serra (ES) | fato_oficial | Rodapé do checkout | 2026-11-18 | 2027-02-18 | Privacidade e programa de embaixadoras em domínios da GoGroup |
-| Linha: body splash (inclusive a coleção Feliz no Simples by Theodoro), perfume para cabelo, geleia e body cream, óleo de banho, iluminador Golden Glow, roll-on e a linha masculina Homme | fato_oficial | Menu e vitrine | 2026-11-18 | 2027-02-18 | |
-| Cancelamento e troca: desistência em até 7 dias do recebimento; pedido enviado não se cancela, mas pode ser recusado na entrega, com reembolso quando volta à loja; trocas pelo portal `thebarboursbeauty.troque.app.br` | fato_oficial | `/policies/refund-policy` e rodapé | 2026-11-18 | 2027-02-18 | Reembolso no cartão em uma a duas faturas; no Pix, por depósito em conta |
+| Empresa do checkout e do RA: `BEAUTY HUB VAREJO LTDA`, CNPJ `60.453.162/0001-07`, Serra (ES) | fato_oficial | Rodapé do checkout e Reclame Aqui | 2026-12-02 | 2027-03-02 | Termos citam `BB VAREJO LTDA` (`54.137.817/0001-35`) e rodapé do site cita `Lescent Varejo LTDA` (`57.344.563/0002-03`) |
+| Linhas ativas (`312` itens em `/collections/all`): body splash 200 ml (inclusive *Feliz no Simples by Theodoro*, *Oriental Sweetness*, *Shimmer* e masculina *Homme*), mini *BB Charm* 34 ml e *Layering* 55 ml, perfume para cabelo, geleia corporal, body cream, óleo de banho e iluminador *Golden Glow* | fato_oficial | Menu e vitrine | 2026-12-02 | 2027-03-02 | Roll-on ausente do catálogo em `02/12` |
+| Cancelamento e troca: desistência em até 7 dias corridos do recebimento (caixa fechada) e 30 dias para defeito; pedido já enviado deve ser recusado na entrega; trocas pelo portal `thebarboursbeauty.troque.app.br`; estorno cartão em 1 a 2 faturas e Pix em até 7 dias úteis | fato_oficial | `/policies/refund-policy` e Central de Ajuda | 2026-12-02 | 2027-03-02 | — |
+| Reclame Aqui (`/empresa/barbours-beauty/`, 6 anos, `2º` em Perfumarias, Empresa verificada): **6m (`01/06–30/11/2026`) RA1000 · `9,0/10`** (`1.256` rec., `98,6%` resp., `17` aguard., `787` aval., `97,6%` sol., `79,6%` volt., cons. `8,52`, `3d22h`); **12m RA1000 `8,6`**; **2025 RA1000 `8,6`**; **2024 Boa `7,1`**; **Geral Ótima `8,2`** (`7.470` rec., `32,57%` *Produto não recebido*) | reputacao_terceiros | `reclameaqui.com.br/empresa/barbours-beauty/` | 2026-12-02 | 2027-01-02 | Oscilou de `9,1` (`100%` resp.) para `9,0` (`98,6%` resp., `17` aguardando) na virada para jun–nov/2026 |
 
 ---
 
 ## 3. Alertas Editoriais
 
-- **Teste pelo caminho do cliente:** COMPRAR no produto, carrinho, Finalizar a compra. O `/checkout` direto e o carrinho
-  montado pela API caem no checkout do Shopify e dão uma recusa falsa. Os popups de roleta e de presentes podem engolir o
-  primeiro clique no COMPRAR, e o bloco "Leve mais e pague menos" tem chaves que acrescentam kits.
-- O checkout mostra um cupom de primeira compra da própria loja e a roleta oferece cupons: nunca citar.
-- A home avisa que a loja não é endossada nem afiliada às marcas mencionadas, e avaliações dizem que as fragrâncias
-  "lembram perfumes famosos": não comparar com perfumes de outras marcas nos artigos sem decisão do Bruno.
-- Nos artigos, usar `affiliate: "barbours"`, `coupon: "CECILIALINHARES"` (o código) e link relativo para `/cupons/barbours`, com a âncora exata "cupom Barbour's".
+- **Teste pelo caminho do cliente:** `COMPRAR` no produto → sacola → `Finalizar a compra`. O `/checkout` direto cai no Shopify e dá recusa falsa.
+- O checkout e popups de roleta oferecem cupons próprios da loja: nunca citar.
+- Zero palavras de disponibilidade/estoque (`em estoque`, `esgotado`, `indisponível`) no texto publicado.
+- A loja avisa que não possui vínculo com as grifes citadas como referência olfativa e que a menção não promete resultado idêntico: sempre atribuir a referência à loja e nunca prometer cheiro idêntico ou duração em horas.
+- Nos artigos, usar `affiliate: "barbours"`, `coupon: "CECILIALINHARES"` e link relativo para `/cupons/barbours`, com a âncora `"cupom Barbour's"`.
 
 ---
 

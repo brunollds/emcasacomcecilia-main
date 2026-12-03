@@ -275470,7 +275470,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os dois carrinhos e o passo a passo."
+          "O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No checkout aberto pelo botão Finalizar a compra, clique em Inserir cupom de desconto, digite o código e clique em Adicionar. Nos nossos testes, ele entrou sobre um kit em promoção; abaixo estão os três carrinhos e o passo a passo."
         ]
       },
       {
@@ -275492,7 +275492,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/barbours/cupom-barbours-checkout-com-cupom.webp",
             "alt": "Resumo da compra no checkout da Barbour's Beauty com o código CECILIALINHARES no campo Cupom (opcional), a linha Descontos com R$ 21,98 a menos e o total de R$ 197,82",
-            "caption": "O CECILIALINHARES aplicado no resumo do checkout. A linha Descontos mostra quanto o cupom tirou do pedido.",
+            "caption": "O CECILIALINHARES aplicado no resumo do checkout, num pedido de teste anterior. A linha Descontos mostra quanto o cupom tirou do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.79
           }
@@ -275501,10 +275501,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira nos testes",
         "paragraphs": [
-          "Conta nossa: nos dois carrinhos testados em 18 de novembro, o cupom tirou 10% do total dos produtos, como mostra a tabela. No reteste de 21 de novembro, o kit sozinho deu o mesmo desconto."
+          "Nos três carrinhos que testamos em 2 de dezembro de 2026, durante a campanha de Natal da loja, o cupom tirou exatos 10% do subtotal dos produtos, tanto no frasco avulso quanto no kit promocional e no carrinho misto:"
         ],
         "comparisonTable": {
-          "caption": "Carrinhos testados, com 10% sobre o total dos produtos",
+          "caption": "Carrinhos testados no checkout oficial, com 10% sobre o total dos produtos, antes do frete",
           "headers": [
             "Carrinho",
             "Produtos",
@@ -275513,16 +275513,22 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 209,70 por R$ 109,90",
-              "R$ 109,90",
-              "− R$ 10,99",
-              "R$ 98,91"
+              "[Body Splash Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) avulso (200 ml)",
+              "R$ 59,90",
+              "− R$ 5,99",
+              "R$ 53,91"
             ],
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight)",
-              "R$ 219,80",
-              "− R$ 21,98",
-              "R$ 197,82"
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 179,70 por R$ 139,90",
+              "R$ 139,90",
+              "− R$ 13,99",
+              "R$ 125,91"
+            ],
+            [
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml)",
+              "R$ 199,80",
+              "− R$ 19,98",
+              "R$ 179,82"
             ]
           ]
         },
@@ -275533,7 +275539,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp",
             "alt": "Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja",
-            "caption": "O Kit Clássicos Masculinos, que entrou nos dois carrinhos do teste. Foto oficial da loja.",
+            "caption": "O Kit Clássicos Masculinos, incluído nos testes do checkout. Foto oficial da loja.",
             "objectFit": "square",
             "href": "https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme"
           }
@@ -275542,10 +275548,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O cupom soma com promoção e com kit?",
         "paragraphs": [
-          "Nos nossos testes, o cupom somou com a promoção. O primeiro carrinho era o [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), que estava de R$ 209,70 por R$ 109,90, e os 10% saíram sobre o preço promocional.",
-          "No segundo carrinho, o kit em promoção entrou junto com a [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight), sem promoção, a R$ 109,90. Os 10% saíram sobre os R$ 219,80 do carrinho, nos dois produtos.",
-          "A conta vale também para produto avulso: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), por R$ 39,90 na vitrine, sairia por R$ 35,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
-          "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para a Black Friday, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
+          "Nos nossos testes, o cupom somou com os descontos já aplicados nos produtos. No [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), anunciado de R$ 179,70 por R$ 139,90, os 10% saíram inteiros sobre os R$ 139,90.",
+          "No carrinho misto, o kit em promoção entrou junto com um frasco avulso de R$ 59,90, e os 10% incidiram sobre os R$ 199,80 totais, fechando em R$ 179,82.",
+          "Em outras categorias da vitrine a lógica é a mesma: o iluminador [Golden Glow](https://www.thebarboursbeauty.com.br/products/golden-glow-iluminador-hidratante-desodorante-corporal-115ml), a R$ 49,90 na mesma leitura, sairia por R$ 44,91 com os 10%, pela conta. Para escolher a fragrância, veja o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes).",
+          "Para a primeira compra, veja o [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra). Para o histórico da campanha de novembro, veja [Black Friday na Barbour's](/reviews/black-friday-barbours)."
         ]
       },
       {
@@ -275590,14 +275596,14 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom: com o kit de R$ 109,90, ela avisava que faltavam R$ 10 para o frete grátis. A política não diz se o checkout refaz a conta depois do desconto, então confira o frete com o seu CEP no resumo. A loja informa prazo médio de 7 a 10 dias úteis."
+          "Os valores acima vêm da página de política de frete grátis e da central de ajuda da loja. Como a sacola não tem simulador de CEP e o cálculo só abre na etapa de entrega do checkout (depois da identificação), confira o frete grátis e o prazo para o seu CEP no resumo antes de pagar. A loja informa prazo médio de 7 a 10 dias úteis."
         ]
       },
       {
         "heading": "Pix e cartão",
         "paragraphs": [
           "A loja aceita Pix e cartão, e o cupom vale com as duas formas de pagamento. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix.",
-          "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 109,90 aparecia em até 3x de R$ 36,63."
+          "No cartão, o parcelamento sem juros vai até 4x conforme o valor da compra: o kit de R$ 139,90 aparecia em até 4x sem juros."
         ]
       },
       {
@@ -275625,7 +275631,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1060,
@@ -275653,8 +275659,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Black Friday Barbour's Beauty 2026: as promoções da loja e como o cupom CECILIALINHARES entra",
     "seoTitle": "Black Friday Barbour's 2026: ofertas e CECILIALINHARES",
     "type": "Guia & Cupons",
-    "description": "As ofertas anunciadas na Black Week da Barbour's Beauty, os dois carrinhos com CECILIALINHARES testado sobre o preço promocional e o que conferir de frete e prazo.",
-    "metaDescription": "CECILIALINHARES dá 10% OFF na Barbour's Beauty e entrou sobre um kit em promoção no nosso teste. Veja o que a loja mostrou na Black Week e o que conferir.",
+    "description": "O que a Barbour's Beauty anunciou na Black Week de 2026, os dois carrinhos em que o CECILIALINHARES entrou sobre o preço promocional e o que segue valendo no checkout.",
+    "metaDescription": "CECILIALINHARES dá 10% OFF na Barbour's Beauty e somou com kit em promoção nos testes da Black Week. Veja o balanço da campanha e o que segue valendo.",
     "image": "/images/reviews/barbours/black-friday-barbours-capa-v2.webp",
     "imageAlt": "Três frascos do Kit Clássicos Masculinos da Barbour’s Beauty, de imagem oficial, sobre uma bancada escura em um cenário ilustrativo com luz dourada. A capa traz o logo Barbour’s Beauty, a chamada “Black Friday — 2026” e o cupom CECILIALINHARES.",
     "cta": {
@@ -275679,31 +275685,31 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black Week da Barbour's Beauty, o cupom Barbour's CECILIALINHARES dá 10% OFF e entrou sobre o preço promocional do Kit Clássicos Masculinos nos nossos testes. O código vai no checkout aberto por Finalizar a compra. Abaixo estão as ofertas que a loja mostrava e os dois carrinhos testados; confira o total com frete antes de pagar."
+          "A Black Week da Barbour's Beauty de 2026 já encerrou, e a vitrine passou para a campanha de Natal. Fora da Black Friday, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES segue dando 10% OFF no checkout aberto por Finalizar a compra, inclusive sobre os kits promocionais vigentes. Abaixo ficam o registro das ofertas que a loja praticou em novembro e o que conferir hoje antes de pagar."
         ]
       },
       {
-        "heading": "O cupom vale na Black Friday?",
+        "heading": "Como o cupom funcionou na Black Friday",
         "paragraphs": [
-          "CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. As condições conhecidas ficam na página do [cupom Barbour's](/cupons/barbours).",
-          "Nos nossos testes, os 10% entraram também sobre um kit que já estava em promoção. Não testamos todos os itens da loja.",
-          "Não encontramos regulamento nem data de fim para a Black Week nas páginas consultadas. Isso não amplia o teste para todos os produtos: confira a aplicação do código no seu pedido."
+          "CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. As condições vigentes hoje ficam na página do [cupom Barbour's](/cupons/barbours).",
+          "Nos testes feitos durante a Black Week, os 10% entraram também sobre um kit que já estava em promoção, e o mesmo comportamento se repetiu nos testes pós-campanha, em dezembro.",
+          "A loja não publicou regulamento nem data oficial de término da Black Week nas páginas consultadas; na leitura de 2 de dezembro de 2026, os banners da campanha já tinham dado lugar às seleções de presentes de fim de ano."
         ]
       },
       {
-        "heading": "O que a loja mostrava em promoção",
+        "heading": "O que a loja mostrou em promoção na Black Week",
         "paragraphs": [
-          "A home ganhou banners Black Week em 18 de novembro e seguia com eles, com os mesmos preços, em 21 de novembro. Os banners não trazem datas nem regulamento."
+          "A home ganhou banners Black Week em 18 de novembro e manteve os mesmos valores na leitura de 21 de novembro, sem calendário publicado:"
         ],
         "bullets": [
-          "**Body splashes femininos** a R$ 39,90, de R$ 69,90, com exceção dos lançamentos, como o [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8).",
-          "**Body splashes masculinos** a R$ 39,90, os da [coleção Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme).",
-          "**Perfume para cabelo** a R$ 34,90, como o [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6).",
-          "**Kit com três body splashes** a R$ 109,90, de R$ 209,70, o equivalente a R$ 36,63 cada, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84).",
-          "**Iluminador mais body splash** a R$ 79,90, como o [Kit Glow](https://www.thebarboursbeauty.com.br/products/kit-glow-golden-glow-iluminador-hidratante-e-shimmer-body-splash-golden-tropic-glow), com o iluminador Golden Glow."
+          "**Body splashes femininos** saíram a R$ 39,90 (de R$ 69,90), como o [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8).",
+          "**Body splashes masculinos** saíram a R$ 39,90 na [coleção Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme).",
+          "**Perfume para cabelo** saiu a R$ 34,90, como o [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6).",
+          "**Kit com três body splashes** saiu a R$ 109,90 (de R$ 209,70, ou R$ 36,63 cada), como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84).",
+          "**Iluminador mais body splash** saiu a R$ 79,90, como o [Kit Glow](https://www.thebarboursbeauty.com.br/products/kit-glow-golden-glow-iluminador-hidratante-e-shimmer-body-splash-golden-tropic-glow), com o iluminador Golden Glow."
         ],
         "postParagraphs": [
-          "Os banners chamam os preços de menor preço do ano; não temos histórico de preço da loja para conferir isso. Como a campanha não tem data de fim publicada, o preço da vitrine pode mudar sem aviso. Vale o que aparecer no carrinho no dia da compra.",
+          "Encerrada a Black Week, os body splashes avulsos passaram a R$ 59,90 e os trios principais a R$ 139,90 na leitura de 2 de dezembro de 2026, na campanha de Natal. Como a vitrine muda conforme a ação comercial do momento, vale sempre o valor exibido no carrinho no dia da compra.",
           "Para escolher as fragrâncias do kit, o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes) traz as notas de cada uma."
         ],
         "images": [
@@ -275774,8 +275780,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete, prazo e pagamento",
         "paragraphs": [
-          "O frete sai grátis acima de um valor que muda por região: R$ 119 em São Paulo e R$ 259 no Norte. Os valores das outras regiões estão no [guia do cupom](/reviews/cupom-barbours-como-usar).",
-          "A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom, e a política não diz se o checkout refaz a conta depois do desconto. O prazo médio é de 7 a 10 dias úteis, e a desistência vale em até 7 dias após o recebimento.",
+          "Na página de política de frete grátis e na central de ajuda, a loja publica pisos por região: R$ 119 em São Paulo, R$ 149 no restante do Sudeste, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte. Os valores detalhados estão no [guia do cupom](/reviews/cupom-barbours-como-usar).",
+          "Como o cálculo por CEP só abre na etapa de entrega do checkout (depois da identificação), confira o frete grátis e o prazo para o seu CEP no resumo antes de pagar. O prazo médio informado pela política é de 7 a 10 dias úteis, e a desistência vale em até 7 dias após o recebimento.",
           "A loja aceita Pix e cartão, com até 4x sem juros conforme o valor. Não vimos desconto extra para o Pix nas páginas de produto nem no começo do checkout."
         ]
       },
@@ -275783,22 +275789,22 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que conferir antes de pagar",
         "bullets": [
           "**A linha Descontos.** Ela precisa mostrar o desconto do cupom sobre os produtos.",
-          "**O total com o seu CEP.** O frete grátis depende da região.",
+          "**O total com o seu CEP.** Confira o frete grátis e o prazo na etapa de entrega do checkout.",
           "**O prazo mostrado no checkout.** Pode ser diferente do prazo médio que a loja informa."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Tem cupom Barbour's na Black Friday? É o cupom de sempre, CECILIALINHARES, com 10% OFF no site oficial. Sobre a campanha, veja a seção de preços.",
-          "O cupom soma com kit em promoção? Sim, nos nossos testes. O detalhe está na seção A conta com o cupom.",
-          "A Barbour's Beauty dá frete grátis na Black Friday? O frete sai grátis acima de um valor que muda por região. Não encontramos regra específica da campanha publicada.",
+          "A Black Friday da Barbour's Beauty já acabou? Sim: os banners de Black Week saíram da home e deram lugar à campanha de Natal, mas o cupom CECILIALINHARES segue dando 10% OFF no site oficial.",
+          "O cupom soma com kit em promoção? Sim, tanto nos testes da Black Week quanto nos testes pós-campanha. O detalhe está na seção A conta com o cupom.",
+          "A Barbour's Beauty teve frete grátis na Black Friday? Não houve regra específica da campanha publicada; vale a política regional da loja, conferida pelo CEP na etapa de entrega do checkout.",
           "Qual o prazo de entrega? O prazo médio é de 7 a 10 dias úteis. Vale o prazo mostrado no checkout para o seu pedido."
         ]
       }
     ],
     "bodyDatesReason": "campanha",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1061,
@@ -275852,7 +275858,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Barbour's Beauty vende pelo site oficial thebarboursbeauty.com.br e tem reputação RA1000, com nota 9,1, no Reclame Aqui. O CNPJ do checkout, 60.453.162/0001-07, é o mesmo do perfil na plataforma. Se decidir comprar, o cupom Barbour's CECILIALINHARES dá 10% OFF; antes de pagar, confira o prazo para o seu CEP."
+          "A Barbour's Beauty vende pelo site oficial thebarboursbeauty.com.br e mantém reputação RA1000, com nota 9,0, no Reclame Aqui. O CNPJ do checkout, 60.453.162/0001-07, é o mesmo do perfil na plataforma. Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF; antes de pagar, confira o frete e o prazo para o seu CEP na etapa de entrega do checkout."
         ]
       },
       {
@@ -275889,15 +275895,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "No semestre de maio a outubro, o perfil da Barbours Beauty tinha reputação RA1000 e nota 9,1. A loja respondeu 100% das reclamações recebidas, com tempo médio de 3 dias e 19 horas, e o perfil tem o selo de empresa verificada.",
-          "Entre as reclamações que os consumidores encerraram e avaliaram, 97,9% foram consideradas resolvidas e 80,8% dos autores voltariam a fazer negócio. Esses dois índices valem para quem reclamou e avaliou, não para todos os clientes.",
-          "O ponto de atenção está na aba geral, que reúne até três anos: produto não recebido é o problema mais citado, com 32,6% dos principais problemas. Os números completos estão na [análise da reputação no Reclame Aqui](/reviews/barbours-reclame-aqui-nota-reputacao)."
+          "No semestre de junho a novembro de 2026, o perfil da Barbours Beauty mantinha reputação RA1000 e nota 9,0. A loja respondeu 98,6% das 1.256 reclamações recebidas (com 17 aguardando resposta na leitura), em tempo médio de 3 dias e 22 horas, e o perfil exibe o selo de empresa verificada.",
+          "Entre as 787 reclamações que os consumidores encerraram e avaliaram, 97,6% foram consideradas resolvidas e 79,6% dos autores voltariam a fazer negócio. Esses dois índices valem para quem reclamou e avaliou, não para todos os clientes.",
+          "O ponto de atenção está na aba geral, que reúne até três anos: produto não recebido é o problema mais citado, com 32,57% dos principais problemas. Os números completos estão na [análise da reputação no Reclame Aqui](/reviews/barbours-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Quanto tempo demora a entrega",
         "paragraphs": [
-          "A política da loja informa prazo médio de 7 a 10 dias úteis. O prazo exato sai pelo CEP antes de finalizar a compra, e as entregas são feitas pelos Correios (Sedex e PAC) e por transportadoras parceiras.",
+          "A política da loja informa prazo médio de 7 a 10 dias úteis. Tanto o prazo exato quanto o frete grátis saem pelo CEP na etapa de entrega do checkout, depois da identificação, e as entregas são feitas pelos Correios (Sedex e PAC) e por transportadoras parceiras.",
           "Como produto não recebido lidera as queixas da aba geral do Reclame Aqui, vale guardar o número do pedido, acompanhar o rastreio desde a postagem e fotografar a caixa e os produtos ao abrir. Vazamento e item faltando aparecem entre as reclamações recentes do perfil."
         ]
       },
@@ -275905,13 +275911,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Devolução e troca",
         "paragraphs": [
           "A loja informa prazo de até 7 dias após o recebimento para solicitar desistência. Para pedidos já enviados, a política orienta recusar a entrega e aguardar o retorno do pacote para reembolso. As trocas passam por um portal próprio.",
-          "Pela política, o reembolso no cartão aparece em até duas faturas. No Pix, o dinheiro volta por depósito em conta."
+          "Pela política, o reembolso no cartão aparece em até duas faturas. No Pix, o dinheiro volta em até 7 dias úteis."
         ]
       },
       {
         "heading": "Formas de pagamento e onde entra o cupom",
         "paragraphs": [
-          "A loja aceita Pix e cartões. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o parcelamento sem juros vai até 4x conforme o valor, e um kit de R$ 109,90 aparecia em 3x.",
+          "A loja aceita Pix e cartões. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o parcelamento sem juros vai até 4x conforme o valor, e os trios de R$ 139,90 apareciam em 4x sem juros.",
           "O cupom entra no checkout próprio da loja, depois do botão Finalizar a compra do carrinho: abra Inserir cupom de desconto, digite o código no campo Cupom (opcional) e clique em Adicionar.",
           "Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. Os carrinhos testados estão em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar), e quem vai fazer o primeiro pedido encontra o caminho em [cupom na primeira compra](/reviews/cupom-barbours-primeira-compra)."
         ],
@@ -275928,7 +275934,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Então, é confiável?",
         "paragraphs": [
-          "Os sinais que dá para conferir são favoráveis: site oficial com checkout identificado, o mesmo CNPJ no checkout e no Reclame Aqui, reputação RA1000 com todas as reclamações respondidas e política de devolução publicada. O cuidado que o perfil indica é com a entrega: acompanhe o rastreio e fotografe a caixa ao receber.",
+          "Os sinais que dá para conferir são favoráveis: site oficial com checkout identificado, o mesmo CNPJ no checkout e no Reclame Aqui, reputação RA1000 com quase todas as reclamações respondidas e política de devolução publicada. O cuidado que o perfil indica é com a entrega: acompanhe o rastreio e fotografe a caixa ao receber.",
           "Para saber se os produtos agradam, veja [se a Barbour's Beauty é boa](/reviews/barbours-e-boa) e o [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes)."
         ]
       },
@@ -275943,7 +275949,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1062,
@@ -275969,9 +275975,9 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
     "title": "Barbour's Beauty no Reclame Aqui: a nota, o selo RA1000 e o que mais gera reclamação",
-    "seoTitle": "Barbour's Beauty no Reclame Aqui: nota 9,1 e selo RA1000",
+    "seoTitle": "Barbour's Beauty no Reclame Aqui: nota e selo RA1000",
     "type": "Análise de Reputação",
-    "description": "O perfil da Barbour's Beauty no Reclame Aqui: RA1000 e nota 9,1, os pontos positivos, a queixa mais citada e o que conferir antes do primeiro pedido na loja.",
+    "description": "O perfil da Barbour's Beauty no Reclame Aqui: o selo RA1000, os indicadores do semestre, a queixa mais citada e o que conferir antes do primeiro pedido na loja.",
     "metaDescription": "CECILIALINHARES dá 10% de desconto na Barbour's Beauty. Veja a nota no Reclame Aqui, o selo RA1000, as reclamações resolvidas e o que mais gera reclamação.",
     "image": "/images/reviews/barbours/barbours-reclame-aqui-nota-reputacao-capa-v3.webp",
     "imageAlt": "Body splashes Good Graces, Very Sexy e My Sweet Delight da Barbour's Beauty, em foto oficial da loja. Na faixa, o topo do perfil da Barbours Beauty no Reclame Aqui, com a reputação RA 1000 e o selo de empresa verificada, e a chamada Reputação no Reclame Aqui.",
@@ -275997,16 +276003,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Barbour's Beauty tinha reputação RA1000 e nota 9,1 no Reclame Aqui no semestre de maio a outubro, com 100% das reclamações respondidas e 97,9% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, é produto não recebido. Se decidir comprar, o cupom Barbour's CECILIALINHARES dá 10% OFF."
+          "A Barbour's Beauty mantém reputação RA1000 e nota 9,0 no Reclame Aqui no semestre de junho a novembro de 2026, com 98,6% das reclamações respondidas e 97,6% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, segue sendo produto não recebido. Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do semestre",
         "paragraphs": [
-          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 21 de novembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de maio a outubro de 2026, e é dela que saem a reputação e a nota."
+          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 2 de dezembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de junho a novembro de 2026, e é dela que saem a reputação e a nota."
         ],
         "comparisonTable": {
-          "caption": "Indicadores da aba de seis meses (maio a outubro) no perfil da Barbours Beauty no Reclame Aqui. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
+          "caption": "Indicadores da aba de seis meses (junho a novembro de 2026) no perfil da Barbours Beauty no Reclame Aqui. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
           "headers": [
             "Indicador",
             "Valor"
@@ -276018,44 +276024,44 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota",
-              "9,1 de 10"
+              "9,0 de 10"
             ],
             [
               "Reclamações recebidas",
-              "1.176"
+              "1.256"
             ],
             [
               "Respondidas",
-              "100%"
+              "98,6%"
             ],
             [
               "Aguardando resposta",
-              "0"
+              "17"
             ],
             [
               "Avaliadas",
-              "825"
+              "787"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "97,9%"
+              "97,6%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "80,8%"
+              "79,6%"
             ],
             [
               "Nota média do consumidor",
-              "8,55"
+              "8,52"
             ],
             [
               "Tempo médio de resposta",
-              "3 dias e 19 horas"
+              "3 dias e 22 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Quando publicamos este artigo, uma reclamação aguardava resposta. Na consulta mais recente, nenhuma."
+          "Das 1.256 reclamações abertas no semestre, 17 aguardavam resposta no momento da leitura."
         ]
       },
       {
@@ -276063,13 +276069,13 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede cheiro, fixação, embalagem nem a qualidade dos produtos, e muda conforme novas reclamações entram e são avaliadas.",
           "O RA1000 é a reputação mais alta da plataforma. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), a empresa precisa cumprir cinco critérios ao mesmo tempo, na mesma aba de período: pelo menos 50 avaliações, 90% ou mais de reclamações respondidas, 90% ou mais de solução, nota do consumidor de 7 ou mais e 70% ou mais de consumidores que voltariam a fazer negócio. No semestre consultado, a Barbour's passou dos cinco.",
-          "Há duas notas diferentes no perfil. A de 9,1 é a nota geral, calculada pela plataforma com os indicadores da tabela. A de 8,55 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação."
+          "Há duas notas diferentes no perfil. A de 9,0 é a nota geral, calculada pela plataforma com os indicadores da tabela. A de 8,52 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação."
         ],
         "images": [
           {
             "src": "/images/reviews/barbours/barbours-reclame-aqui-ra1000.webp",
-            "alt": "Bloco Desempenho do perfil da Barbour's Beauty no Reclame Aqui, na aba de seis meses, com a reputação RA1000 e a nota 9,1/10",
-            "caption": "A reputação RA1000 e a nota 9,1 na aba de seis meses do perfil. Fonte: Reclame Aqui.",
+            "alt": "Bloco Desempenho do perfil da Barbour's Beauty no Reclame Aqui, na aba de seis meses, com a reputação RA1000 e nota 9,1/10 da leitura inicial",
+            "caption": "Bloco do selo RA1000 na aba de seis meses do perfil, na captura da leitura inicial (9,1/10); na consulta atual da tabela, a nota é 9,0/10. Fonte: Reclame Aqui.",
             "objectFit": "contain",
             "aspectRatio": 3.41
           }
@@ -276081,22 +276087,22 @@ const reviewsChunk2: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostrava:"
         ],
         "bullets": [
-          "**Reputação estável.** O histórico do perfil mostra RA1000 em todos os seis meses do semestre, de maio a outubro.",
-          "**Resposta.** 100% das 1.176 reclamações do semestre tiveram resposta, e nenhuma aguardava resposta na consulta. O tempo médio foi de 3 dias e 19 horas.",
-          "**Solução e recompra, nas avaliadas.** Entre as 825 reclamações que os consumidores encerraram e avaliaram, 97,9% foram consideradas resolvidas e 80,8% dos autores disseram que voltariam a fazer negócio com a loja. Os dois índices não valem para todos os clientes, só para quem reclamou e avaliou.",
+          "**Reputação estável.** O perfil mantém o selo RA1000 nos 6 meses (9,0), nos 12 meses (8,6) e no fechado de 2025 (8,6).",
+          "**Resposta alta.** 98,6% das 1.256 reclamações do semestre tiveram resposta (com 17 aguardando na leitura). O tempo médio foi de 3 dias e 22 horas.",
+          "**Solução e recompra, nas avaliadas.** Entre as 787 reclamações que os consumidores encerraram e avaliaram, 97,6% foram consideradas resolvidas e 79,6% dos autores disseram que voltariam a fazer negócio com a loja. Os dois índices não valem para todos os clientes, só para quem reclamou e avaliou.",
           "**Empresa verificada.** O perfil tem o selo de empresa verificada, que o Reclame Aqui dá às empresas aprovadas na verificação mensal de que existem de fato.",
           "**Tempo de casa.** O perfil está no Reclame Aqui há 6 anos, e a descrição escrita pela própria loja diz que a marca existe desde 2018.",
           "**Ranking.** Na consulta, o perfil aparecia em 2º lugar entre as melhores empresas da categoria Perfumarias."
         ],
         "postParagraphs": [
-          "As 1.176 reclamações são um número absoluto do semestre. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
+          "As 1.256 reclamações são um número absoluto do semestre. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Os motivos de reclamação ficam na aba geral do perfil, que reúne até três anos, e não no semestre da tabela. Nessa aba, produto não recebido é o problema mais citado, com 32,6% dos principais problemas. Na lista por produto, a categoria Higiene e Limpeza Pessoal aparece com 14,1%.",
-          "Entre as últimas reclamações listadas na consulta, todas respondidas, os temas eram estes:"
+          "Os motivos de reclamação ficam na aba geral do perfil, que reúne até três anos (7.470 reclamações, reputação Ótima, nota 8,2), e não no semestre da tabela. Nessa aba, produto não recebido é o problema mais citado, com 32,57% dos principais problemas, seguido por atraso na entrega. Na lista por categoria, Higiene e Limpeza Pessoal lidera com 14,38%.",
+          "Entre as reclamações recentes listadas na consulta, os temas recorrentes eram estes:"
         ],
         "bullets": [
           "**Produto vazado.** Frasco que chegou vazando e manchou o resto da caixa.",
@@ -276127,23 +276133,23 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale a pena comprar na Barbour's Beauty?",
         "paragraphs": [
-          "Pelo Reclame Aqui, o atendimento a quem reclama é forte: RA1000 em todos os meses do semestre, todas as reclamações respondidas e solução alta entre as avaliadas. O ponto fraco que o perfil mostra está na entrega, com produto não recebido no topo da aba geral, e vale acompanhar o rastreio e fotografar a caixa ao receber.",
+          "Pelo Reclame Aqui, o atendimento a quem reclama é forte: selo RA1000 mantido no semestre e nos 12 meses, 98,6% das reclamações respondidas e solução de 97,6% entre as avaliadas. O ponto fraco que o perfil mostra está na entrega, com produto não recebido no topo da aba geral, e vale acompanhar o rastreio e fotografar a caixa ao receber.",
           "Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. O passo a passo do checkout está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Barbour's Beauty no Reclame Aqui? A nota da aba de seis meses é 9,1 de 10, com reputação RA1000. A média que os consumidores deram ao atendimento é 8,55.",
+          "Qual a nota da Barbour's Beauty no Reclame Aqui? Na leitura mais recente, a nota da aba de seis meses é 9,0 de 10, com reputação RA1000. A média que os consumidores deram ao atendimento é 8,52.",
           "O que é o selo RA1000? É a reputação mais alta do Reclame Aqui. A empresa precisa de pelo menos 50 avaliações e de 90% ou mais de respostas e de solução, nota do consumidor de 7 ou mais e 70% ou mais de quem voltaria a fazer negócio, tudo na mesma aba de período.",
-          "A Barbour's Beauty responde e resolve as reclamações? No semestre consultado, respondeu 100% das reclamações recebidas, e 97,9% das avaliadas foram consideradas resolvidas.",
+          "A Barbour's Beauty responde e resolve as reclamações? No semestre consultado, respondeu 98,6% das reclamações recebidas (com 17 aguardando), e 97,6% das avaliadas foram consideradas resolvidas.",
           "A Barbour's Beauty demora para entregar? A loja informa prazo médio de 7 a 10 dias úteis. Na aba geral do Reclame Aqui, a queixa mais citada é produto não recebido, então vale acompanhar o rastreio.",
           "Tem cupom de desconto na Barbour's Beauty? Tem. O cupom CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo, e entrou também sobre kits em promoção no nosso teste."
         ]
       }
     ],
     "bodyDatesReason": "reclame-aqui",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1063,
@@ -276221,7 +276227,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "As linhas de body splash e formatos de 200 ml",
         "paragraphs": [
           "O carro-chefe da marca é o body splash de 200 ml, classificado pela loja como desodorante colônia. No [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), a ficha traz lichia, ruibarbo e bergamota na saída, rosa turca e peônia no corpo e cedro com vetiver ao fundo.",
-          "Além das linhas femininas e da coleção Feliz no Simples by Theodoro, o catálogo inclui itens de cuidado corporal (geleia, body cream, óleo de banho e roll-on) e a [coleção masculina Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme), com opções como [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) e [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) no mesmo frasco de 200 ml."
+          "Além das linhas femininas e da coleção Feliz no Simples by Theodoro, o catálogo inclui itens de cuidado corporal (geleia, body cream, óleo de banho e iluminador) e a [coleção masculina Homme](https://www.thebarboursbeauty.com.br/collections/body-splash-homme), com opções como [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) e [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) no mesmo frasco de 200 ml."
         ],
         "images": [
           {
@@ -276244,8 +276250,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custam os avulsos e trios com o código",
         "paragraphs": [
-          "Na vitrine oficial, a maior parte dos body splashes avulsos de 200 ml aparece por R$ 39,90, com opções como o [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) a R$ 34,90. Os trios, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84) (Good Graces, Very Sexy e My Sweet Delight), saem por R$ 109,90 antes do código, reduzindo o preço unitário frente a três avulsos de R$ 39,90.",
-          "Aplicando CECILIALINHARES pelo botão Finalizar a compra do carrinho (no checkout seguro da loja, já que o /checkout direto não aceita cupom), o desconto é de 10% para clientes novos e antigos. No teste em carrinho do [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), o trio de R$ 109,90 caiu para R$ 98,91. A política de frete grátis varia por região (a partir de R$ 119 em SP, R$ 149 no restante do Sudeste, R$ 169 no Sul e Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte), com prazo médio de 7 a 10 dias úteis. Confira detalhes no [cupom Barbour's](/cupons/barbours) e em [como usar o cupom](/reviews/cupom-barbours-como-usar)."
+          "Na leitura de 2 de dezembro de 2026, na campanha de Natal da loja, os body splashes avulsos de 200 ml das linhas feminina padrão e masculina Homme saíam por R$ 59,90 (de R$ 69,90), enquanto a coleção Feliz no Simples by Theodoro saía por R$ 79,90. Nos pacotes, os duos apareciam a R$ 99,90 e os trios principais, como o [Trio Favoritos](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-good-graces-my-sweet-delight-e-very-sexy-69456fdca0517-6947f59d6db84) e os dois trios da linha Homme, a R$ 139,90 antes do código, reduzindo o valor por frasco frente a três avulsos.",
+          "Aplicando CECILIALINHARES pelo botão Finalizar a compra do carrinho (no checkout seguro da loja, já que o /checkout direto não aceita cupom), o desconto é de 10% para clientes novos e antigos. Nos nossos testes da mesma leitura, um frasco avulso de R$ 59,90 caiu para R$ 53,91 e o [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) passou de R$ 139,90 para R$ 125,91. A página de política de frete grátis informa mínimos por região (de R$ 119 em SP a R$ 259 no Norte), com prazo médio de 7 a 10 dias úteis; confira o frete grátis e o prazo para o seu CEP na etapa de entrega do checkout. Detalhes no [cupom Barbour's](/cupons/barbours) e em [como usar o cupom](/reviews/cupom-barbours-como-usar)."
         ]
       },
       {
@@ -276272,7 +276278,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1064,
@@ -276340,13 +276346,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Por onde começar",
         "paragraphs": [
           "Quem nunca comprou na marca costuma escolher entre um body splash avulso e um kit. O [guia das inspirações de cada body splash](/reviews/barbours-body-splash-inspiracoes) mostra a linha inteira, com as notas de cada fragrância, e ajuda a escolher a primeira.",
-          "Na vitrine da Black Week, estes eram os preços de alguns produtos de entrada:"
+          "Na vitrine da campanha de Natal, em 2 de dezembro de 2026, estes eram os preços de alguns produtos de entrada:"
         ],
         "bullets": [
-          "**Body splash de 200 ml.** O [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), o mais avaliado da loja, sai por R$ 39,90, preço da maior parte dos body splashes.",
-          "**Perfume para cabelo.** O [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6) sai por R$ 34,90.",
-          "**Óleo de banho.** O [Divine Bath My Sweet Delight](https://www.thebarboursbeauty.com.br/products/divine-bath-sabonete-liquido-oleo-de-banho-my-sweet-delight-120ml), de 120 ml, sai por R$ 49,90.",
-          "**Kit para presente.** A [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight) sai por R$ 109,90, sem desconto de vitrine."
+          "**Body splash de 200 ml.** O [My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8), o mais avaliado da loja, saía por R$ 59,90, valor da maior parte dos body splashes avulsos.",
+          "**Perfume para cabelo.** O [perfume para cabelo My Sweet Delight](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-delight-finalizador-termoativo-ref-olfativa-delina-694803dd48bd6) saía por R$ 49,90.",
+          "**Óleo de banho.** O [Divine Bath My Sweet Delight](https://www.thebarboursbeauty.com.br/products/divine-bath-sabonete-liquido-oleo-de-banho-my-sweet-delight-120ml), de 120 ml, saía por R$ 39,90.",
+          "**Kit de três frascos.** O [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) saía por R$ 139,90, abaixo da soma de três avulsos."
         ],
         "postParagraphs": [
           "Os 10% do cupom entram sobre esses preços. O valor final é o da linha Descontos no resumo do seu pedido."
@@ -276355,7 +276361,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira em dois carrinhos testados",
         "paragraphs": [
-          "Em 18 de novembro, montamos dois carrinhos no checkout do site oficial, sem finalizar a compra. Nos dois, o desconto foi de 10% sobre o subtotal dos produtos, inclusive sobre o kit em promoção. No reteste de 21 de novembro, o kit sozinho deu o mesmo resultado."
+          "Na mesma leitura, montamos dois carrinhos no checkout do site oficial, sem finalizar a compra. Nos dois, o desconto foi de 10% sobre o subtotal dos produtos, tanto no frasco avulso quanto no kit em promoção."
         ],
         "comparisonTable": {
           "caption": "Valores observados no resumo dos dois carrinhos, sem frete. A entrega depende do CEP.",
@@ -276367,34 +276373,34 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 209,70 por R$ 109,90",
-              "R$ 109,90",
-              "− R$ 10,99",
-              "R$ 98,91"
+              "[Body Splash Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml) avulso (200 ml)",
+              "R$ 59,90",
+              "− R$ 5,99",
+              "R$ 53,91"
             ],
             [
-              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) + [Necessaire + Perfume + Body My Sweet Delight](https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight)",
-              "R$ 219,80",
-              "− R$ 21,98",
-              "R$ 197,82"
+              "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme), de R$ 179,70 por R$ 139,90",
+              "R$ 139,90",
+              "− R$ 13,99",
+              "R$ 125,91"
             ]
           ]
         },
         "postParagraphs": [
-          "O preço de vitrine muda. Vale o que aparece no resumo do checkout do seu pedido."
+          "O preço de vitrine muda conforme a campanha ativa. Vale o que aparece no resumo do checkout do seu pedido."
         ],
         "images": [
           {
             "src": "/images/reviews/barbours/cupom-barbours-primeira-compra-kit-necessaire-my-sweet-delight.webp",
             "alt": "Kit Necessaire + Perfume + Body My Sweet Delight da Barbour's Beauty: necessaire bege, body splash de 200 ml e perfume, em foto oficial da loja",
-            "caption": "A Necessaire + Perfume + Body My Sweet Delight, o produto pelo preço cheio do segundo carrinho. Foto oficial da loja.",
+            "caption": "Kit Necessaire + Perfume + Body My Sweet Delight, uma das opções presenteáveis da marca. Foto oficial da loja.",
             "objectFit": "square",
             "href": "https://www.thebarboursbeauty.com.br/products/necessaire-perfume-body-my-sweet-delight"
           },
           {
             "src": "/images/reviews/barbours/cupom-barbours-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Barbour's Beauty com o cupom CECILIALINHARES aplicado e a linha Descontos no pedido",
-            "caption": "Linha Descontos do segundo carrinho, com o CECILIALINHARES aplicado.",
+            "caption": "Linha Descontos num pedido de teste anterior, com o CECILIALINHARES aplicado.",
             "objectFit": "contain",
             "aspectRatio": 0.79
           }
@@ -276419,8 +276425,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "E na segunda compra?",
         "paragraphs": [
           "O código é o mesmo. O CECILIALINHARES é o cupom da parceria com o Em Casa com Cecília e vale para cliente novo e antigo: não é um desconto de boas-vindas que some depois do primeiro pedido.",
-          "Na recompra, ele também entra sobre o preço de kit em promoção. No nosso teste, o Kit Clássicos Masculinos estava de R$ 209,70 por R$ 109,90, e o cupom tirou mais R$ 10,99, fechando em R$ 98,91.",
-          "O cupom vale no Pix e no cartão. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o kit de R$ 109,90 aparecia em até 3x sem juros, e a loja anuncia parcelamento em até 4x conforme o valor."
+          "Na recompra, ele também entra sobre o preço de kit em promoção. No nosso teste da campanha de Natal, o Kit Clássicos Masculinos estava de R$ 179,70 por R$ 139,90, e o cupom tirou mais R$ 13,99, fechando em R$ 125,91.",
+          "O cupom vale no Pix e no cartão. Nas páginas de produto e no começo do checkout, não vimos desconto extra para o Pix; o kit de R$ 139,90 aparecia em até 4x sem juros, limite máximo anunciado pela loja conforme o valor."
         ]
       },
       {
@@ -276429,8 +276435,8 @@ const reviewsChunk2: unknown[] = [
           "Sobre frete, prazo e devolução, a loja informa:"
         ],
         "bullets": [
-          "**Frete.** É grátis acima de um valor que muda por região, de R$ 119 em São Paulo a R$ 259 no Norte. A tabela completa está no [guia de como usar](/reviews/cupom-barbours-como-usar).",
-          "**Frete e cupom.** A barra do carrinho conta o frete grátis pelo valor dos produtos, antes do cupom. A política não diz se o checkout refaz a conta depois do desconto; confira o frete no resumo com o seu CEP.",
+          "**Frete.** Na página de política de frete grátis e na central de ajuda, os mínimos variam por região, de R$ 119 em São Paulo a R$ 259 no Norte. A tabela completa está no [guia de como usar](/reviews/cupom-barbours-como-usar).",
+          "**Frete pelo CEP.** A sacola não traz calculadora de CEP; confira o frete grátis e o prazo para o seu endereço na etapa de entrega do checkout antes de pagar.",
           "**Prazo.** Em média, 7 a 10 dias úteis.",
           "**Desistência.** Você pode desistir em até 7 dias do recebimento.",
           "**Pedido enviado.** Segundo a política da loja, recuse a entrega e aguarde a devolução do pacote para o reembolso.",
@@ -276447,7 +276453,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1065,
@@ -332509,7 +332515,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -332616,7 +332622,7 @@ const reviewsChunk2: unknown[] = [
           "São seis fragrâncias florais e frutadas em frasco de 200 ml. Na penúltima coluna estão as principais notas listadas na página de cada body splash."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na página de cada body splash em 21 de novembro de 2026, frasco de 200 ml. A referência é o que a loja indica no campo “Cheiro inspirado por”.",
+          "caption": "Preço de venda na página de cada body splash em 2 de dezembro de 2026, na campanha de Natal, frasco de 200 ml. A referência é o que a loja indica no campo “Cheiro inspirado por”.",
           "headers": [
             "Body splash",
             "Referência que a loja indica",
@@ -332628,37 +332634,37 @@ const reviewsChunk2: unknown[] = [
               "[My Sweet Delight](https://www.thebarboursbeauty.com.br/products/body-splash-delight-deo-colonia-6947ecad195b8)",
               "Delina - Parfums de Marly",
               "Lichia, ruibarbo, bergamota, rosa turca, peônia, cedro e vetiver do Haiti",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Living Grace](https://www.thebarboursbeauty.com.br/products/body-splash-la-vie-deo-colonia-69480977f018b)",
               "La Vie est Belle - Lancôme",
               "Groselha preta, pera, íris, jasmim, flor de laranjeira, pralinê, baunilha e fava tonka",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Soft Breeze](https://www.thebarboursbeauty.com.br/products/body-splash-soft-breeze-desodorante-colonia-200ml-694828df72f1c)",
               "Light Blue - Dolce & Gabbana",
               "Limão siciliano, maçã, bambu, jasmim, rosa branca, almíscar e âmbar",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Very Sexy](https://www.thebarboursbeauty.com.br/products/body-splash-very-sexy-deo-colonia)",
               "J'adore - Dior",
               "Pera, melão, pêssego, jasmim, tuberosa, rosa, baunilha e almíscar, entre outras",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Endless Soul](https://www.thebarboursbeauty.com.br/products/body-splash-endless-soul-69481e18de96f)",
               "Libre - YSL",
               "Mandarina, groselha preta, folha de figo, rosa, peônia, jasmim, baunilha e âmbar",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Affair](https://www.thebarboursbeauty.com.br/products/body-splash-affair-deo-colonia-6947ebb08b116)",
               "Scandal - Jean-Paul Gaultier",
               "Mandarina, mel, gardênia, jasmim, pêssego, caramelo e patchouli, entre outras",
-              "R$ 39,90"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332705,54 +332711,54 @@ const reviewsChunk2: unknown[] = [
             [
               "[Roses](https://www.thebarboursbeauty.com.br/products/body-splash-roses-deo-col-6947ef11ed6cb)",
               "212 VIP Rose - C. Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Alter Ego](https://www.thebarboursbeauty.com.br/products/body-splash-alter-ego-deo-colonia-6947ceb34346f)",
               "Good Girl - C. Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Good Graces](https://www.thebarboursbeauty.com.br/products/body-splash-good-graces-desodorante-colonia-200ml-69482a05844a2)",
               "English Pear & Freesia - Jo Malone",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Icon](https://www.thebarboursbeauty.com.br/products/body-splash-icon-deo-colonia-ref-idole-69482064afdc6)",
               "Idole - Lancôme",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Rich](https://www.thebarboursbeauty.com.br/products/body-splash-rich-deo-colonia-ref-olfativa-chloe-694824730f322)",
               "Chloé Eau de Parfum - Chloé",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Flowers](https://www.thebarboursbeauty.com.br/products/body-splash-flowers-deo-colonia-6947efaa19678)",
               "L'Interdit - Givenchy",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Sienna Glow](https://www.thebarboursbeauty.com.br/products/body-splash-sienna-glow-694825eb0737a)",
               "Coco Mademoiselle - Chanel",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Celestial Glow](https://www.thebarboursbeauty.com.br/products/body-splash-angelical-deo-colonia-6948c96697fbc)",
               "Angel - T. Mugler",
-              "R$ 39,90 (esgotado na consulta)"
+              "R$ 59,90"
             ],
             [
               "[Senseless](https://www.thebarboursbeauty.com.br/products/body-splash-senseless-deo-colonia-ref-olfativa-paradoxe-6948252f250f4)",
               "Paradoxe - Prada",
-              "R$ 39,90 (esgotado na consulta)"
+              "R$ 59,90"
             ]
           ]
         },
         "postParagraphs": [
-          "O Living Grace também é vendido na versão [Living Grace perfume para cabelo](https://www.thebarboursbeauty.com.br/products/new-perfume-para-cabelo-finalizador-termoativo-la-vie-694275e1e6ead) (R$ 34,90 na consulta), e a página dele traz a mesma referência do body splash.",
-          "O Celestial Glow era vendido como Angelical, e o endereço da página ainda traz esse nome. Ele e o Senseless também existem como [perfume para cabelo Celestial Glow](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-angelical-finalizador-termoativo-ref-olfativa-angel-69480185443bb) (R$ 34,90, esgotado na consulta) e [perfume para cabelo Senseless](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-senseless-finalizador-termoativo-6947fecfb122d) (R$ 34,90), com a mesma referência do body splash.",
-          "O [perfume para cabelo Tropic Sun](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-tropic-sun) (R$ 34,90) cita Cheirosa 62, da Sol de Janeiro. A loja não tem body splash com esse nome."
+          "O Living Grace também é vendido na versão [Living Grace perfume para cabelo](https://www.thebarboursbeauty.com.br/products/new-perfume-para-cabelo-finalizador-termoativo-la-vie-694275e1e6ead) (R$ 49,90 na consulta), e a página dele traz a mesma referência do body splash.",
+          "O Celestial Glow era vendido como Angelical, e tanto o endereço da página quanto a busca interna da loja ainda levam a esse mesmo frasco. Ele e o Senseless também existem como [perfume para cabelo Celestial Glow](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-angelical-finalizador-termoativo-ref-olfativa-angel-69480185443bb) e [perfume para cabelo Senseless](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-senseless-finalizador-termoativo-6947fecfb122d) (R$ 49,90), com a mesma referência do body splash.",
+          "O [perfume para cabelo Tropic Sun](https://www.thebarboursbeauty.com.br/products/perfume-para-cabelo-tropic-sun) (R$ 49,90) cita Cheirosa 62, da Sol de Janeiro. A loja não tem body splash com esse nome."
         ]
       },
       {
@@ -332771,17 +332777,17 @@ const reviewsChunk2: unknown[] = [
             [
               "[Vanilla Rum](https://www.thebarboursbeauty.com.br/products/bodysplash-vanilla-rum-oriental-sweetness-69482d78224d4)",
               "Khamrah Lattafa",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Pink Chantilly](https://www.thebarboursbeauty.com.br/products/bodysplash-pink-chantilly-oriental-sweetness-69482b6da81dc)",
               "Yara de Lattafa",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Caramel Kiss](https://www.thebarboursbeauty.com.br/products/bodysplash-vanilla-kiss-oriental-sweetness-69482e59ed2cb)",
               "Eclaire Lattafa",
-              "R$ 39,90 (indisponível na consulta)"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332812,37 +332818,37 @@ const reviewsChunk2: unknown[] = [
             [
               "[Pure Grace](https://www.thebarboursbeauty.com.br/products/body-splash-pure-grace-desodorante-colonia-200ml)",
               "Inspirada em Palatine - Parfums de Marly",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Fine Touch](https://www.thebarboursbeauty.com.br/products/body-splash-fine-touch-desodorante-colonia-200ml)",
               "Inspirada em Valaya - Parfums de Marly",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Kiss in Paradise](https://www.thebarboursbeauty.com.br/products/body-splash-kiss-in-paradise-desodorante-colonia-200ml)",
               "Love, Don’t Be Shy - Kilian (a página grafa “Love don´t be shy by Killian”)",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Amber Mystic, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-amber-mystic-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Baccarat Rouge 540 MFK",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Citrus Nectar, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-citrus-nectar-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Erba Pura Xerjoff",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Golden Vanille, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-golden-vanille-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Libre Vanille Couture YSL",
-              "R$ 59,90"
+              "R$ 79,90"
             ],
             [
               "[Rose Intense, Feliz no Simples](https://www.thebarboursbeauty.com.br/products/body-splash-desodorante-corporal-rose-intense-feliz-no-simples-barbour-s-by-theodoro-200ml)",
               "Carmina Creed",
-              "R$ 59,90"
+              "R$ 79,90"
             ]
           ]
         },
@@ -332860,10 +332866,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Masculinos (Homme)",
         "paragraphs": [
-          "A linha Homme tem seis body splashes de 200 ml, todos com a referência indicada pela marca no mesmo campo. A aba de texto das notas está sem conteúdo no site, e as notas de cabeça, corpo e fundo aparecem em imagens da loja. Elas estão no [guia do body splash masculino da Barbour's](/reviews/barbours-body-splash-masculino), com o kit e o preço por frasco."
+          "A linha Homme tem seis body splashes de 200 ml, todos com a referência indicada pela marca no mesmo campo. A aba de texto das notas está sem conteúdo no site, e as notas de cabeça, corpo e fundo aparecem em imagens da loja. Elas estão no [guia do body splash masculino da Barbour's](/reviews/barbours-body-splash-masculino), com os dois trios, os duos, o kit de seis e o preço por frasco."
         ],
         "comparisonTable": {
-          "caption": "Referência que a loja indica em cada página. Preço de venda em 23 de novembro de 2026.",
+          "caption": "Referência que a loja indica em cada página, com os preços da mesma leitura na campanha de Natal.",
           "headers": [
             "Body splash",
             "Referência que a loja indica",
@@ -332873,32 +332879,32 @@ const reviewsChunk2: unknown[] = [
             [
               "[Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml)",
               "Sauvage - Dior",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Seduction Homme](https://www.thebarboursbeauty.com.br/products/body-splash-seduction-homme-desodorante-colonia-200ml)",
               "Bleu - Chanel",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Ocean Homme](https://www.thebarboursbeauty.com.br/products/body-splash-ocean-homme-desodorante-colonia-200ml)",
               "Acqua di Giò Elixir - Giorgio Armani",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml)",
               "212 Vip Black - Carolina Herrera",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Signature Homme](https://www.thebarboursbeauty.com.br/products/body-splash-signature-homme-desodorante-colonia-200ml)",
               "Imagination - Louis Vuitton",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Urban Homme](https://www.thebarboursbeauty.com.br/products/body-splash-urban-homme-desodorante-colonia-200ml)",
               "MYSLF - Yves Saint Laurent",
-              "R$ 39,90"
+              "R$ 59,90"
             ]
           ]
         },
@@ -332916,7 +332922,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os que não trazem perfume de referência",
         "paragraphs": [
-          "Os cinco body splashes da linha Shimmer usam o mesmo campo para uma descrição olfativa, não para um perfume famoso. O [Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml) e o [Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml) não trazem o campo. Também não o trazem o [BB Charm Rose Bloom, de 34 ml](https://www.thebarboursbeauty.com.br/products/bb-charm-rose-bloom-body-splash-desodorante-corporal-34-ml) (R$ 39,90) e o [kit Linha Layering, com três mini body splashes de 55 ml](https://www.thebarboursbeauty.com.br/products/kit-linha-layering-3-mini-body-splashes-petal-crush-vanilla-dreamer-e-fruity-tale-55ml-cada) (R$ 79,90)."
+          "Os cinco body splashes da linha Shimmer usam o mesmo campo para uma descrição olfativa, não para um perfume famoso. O [Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml) e o [Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml) trazem só a família olfativa, sem citar perfume famoso. Também não trazem referência o [BB Charm Rose Bloom, de 34 ml](https://www.thebarboursbeauty.com.br/products/bb-charm-rose-bloom-body-splash-desodorante-corporal-34-ml) (R$ 39,90) e o [kit Linha Layering, com três mini body splashes de 55 ml](https://www.thebarboursbeauty.com.br/products/kit-linha-layering-3-mini-body-splashes-petal-crush-vanilla-dreamer-e-fruity-tale-55ml-cada) (R$ 79,90)."
         ],
         "comparisonTable": {
           "caption": "O que o campo traz em cada página, entre aspas.",
@@ -332929,37 +332935,37 @@ const reviewsChunk2: unknown[] = [
             [
               "[Blue Ocean Glow](https://www.thebarboursbeauty.com.br/products/body-splash-blue-ocean-glow-desodorante-colonia-200ml)",
               "“frescor oceânico”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Golden Tropic Glow](https://www.thebarboursbeauty.com.br/products/body-splash-golden-tropic-glow-desodorante-colonia-200ml)",
               "“aroma de ‘verão eterno’”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Lavender Lagoon Glow](https://www.thebarboursbeauty.com.br/products/body-splash-lavender-lagoon-glow-desodorante-colonia-200ml)",
               "“de banho tomado e elegância suave”",
-              "R$ 34,90"
+              "R$ 59,90"
             ],
             [
               "[Moonlight Shimmer](https://www.thebarboursbeauty.com.br/products/body-splash-moonlight-shimmer-desodorante-colonia-200ml)",
               "“frescor e sofisticação”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Pink Sunset Shine](https://www.thebarboursbeauty.com.br/products/body-splash-pink-sunset-shine-desodorante-colonia-200ml)",
               "“suculência das frutas e a doçura do caramelo”",
-              "R$ 39,90"
+              "R$ 59,90"
             ],
             [
               "[Solar Citrus](https://www.thebarboursbeauty.com.br/products/body-splash-solar-citrus-desodorante-colonia-200ml)",
-              "sem o campo",
-              "R$ 39,90"
+              "sem marca citada (cítrica aromática)",
+              "R$ 59,90"
             ],
             [
               "[Rose Fresh](https://www.thebarboursbeauty.com.br/products/body-splash-rose-fresh-desodorante-colonia-200ml)",
-              "sem o campo",
-              "R$ 39,90"
+              "sem marca citada (floral frutal)",
+              "R$ 59,90"
             ]
           ]
         },
@@ -332985,7 +332991,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cupom e frete",
         "paragraphs": [
           "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. O passo a passo do checkout está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
-          "Pela central de ajuda da loja, o frete é grátis acima de R$ 119 em São Paulo e de valores maiores nas outras regiões. O frete e o prazo do seu CEP aparecem no checkout."
+          "Na página de política de frete grátis e na central de ajuda, a loja informa frete grátis acima de R$ 119 em São Paulo e de valores maiores nas outras regiões. Confira o frete grátis e o prazo do seu CEP na etapa de entrega do checkout."
         ]
       },
       {
@@ -337229,7 +337235,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "23 de novembro de 2026",
     "publishedAtISO": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -337286,8 +337292,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A linha Homme da Barbour's em números",
         "paragraphs": [
-          "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml, alguns misturando fragrâncias femininas. No catálogo que consultamos, não há mini, roll-on nem perfume para cabelo masculino.",
-          "A loja vende o produto como desodorante colônia, e os seis frascos avulsos aparecem como disponíveis pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
+          "A coleção Homme da loja reúne 18 itens: seis body splashes avulsos de 200 ml e 12 kits de frascos de 200 ml (duos, dois trios masculinos e dois sextetos, um deles misturando fragrâncias femininas). No catálogo consultado, não há mini nem perfume para cabelo masculino.",
+          "A loja vende o produto como desodorante colônia, e os seis frascos avulsos saem pelo mesmo preço. Se a dúvida é se a Barbour's vale a pena, o guia [Barbour's Beauty é boa?](/reviews/barbours-e-boa) reúne avaliações e reputação. Este aqui fica na linha masculina."
         ]
       },
       {
@@ -337403,25 +337409,25 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Como escolher pelas notas",
+        "heading": "Como escolher pelas notas e pelo perfil",
         "paragraphs": [
-          "Regra prática, sem teste nosso: a leitura abaixo olha só os nomes das notas que a loja publica. Não é ranking nem diz como cada frasco cheira na pele."
+          "Regra prática, sem teste nosso: a divisão abaixo olha só as notas e famílias que a loja publica na ficha de cada frasco. Não é ranking nem diz como cada um cheira ou dura na pele, mas ajuda a separar os seis por perfil:"
         ],
         "bullets": [
-          "Todos os seis abrem com algum cítrico (bergamota, toranja, pomelo ou mandarina), então o que separa um do outro está no corpo e no fundo.",
-          "O Ocean é o único que lista notas aquáticas, no coração, e é também o único com couro no fundo.",
-          "Bold, Midnight e Urban são os três que a loja classifica como fougère. Midnight e Urban têm lavanda no corpo e baunilha e fava tonka no fundo; o Bold traz bergamota, lavanda e patchouli no subtítulo.",
-          "Bold e Seduction têm pimenta-rosa no coração. O Bold fecha com patchouli e musgo de carvalho, e o Seduction, com cedro e sândalo.",
-          "O Signature é o único com cardamomo no corpo e chá preto e olíbano no fundo, e a loja o chama de cítrica aromática."
+          "**Cítrico aquático:** o **Ocean Homme** (referência Acqua di Giò Elixir) é o único que traz notas aquáticas e folhas de violeta no corpo, fechando com couro, patchouli e vetiver.",
+          "**Cítrico especiado e chá preto:** o **Signature Homme** (referência Imagination) combina três cítricos na saída com gengibre, cardamomo e flor de laranjeira, sobre fundo de chá preto, olíbano e guaiaco.",
+          "**Fougère seco e aromático:** o **Bold Homme** (referência Sauvage) abre com bergamota, toranja e maçã e junta lavanda, pimenta-rosa, cedro, patchouli e musgo de carvalho, sem baunilha no fundo.",
+          "**Amadeirado fresco com menta e sândalo:** o **Seduction Homme** (referência Bleu) mistura toranja, gengibre e menta na abertura e no corpo e fecha em cedro, sândalo e lábdano.",
+          "**Fougère adocicado com baunilha e fava tonka:** o **Midnight Homme** (referência 212 Vip Black) e o **Urban Homme** (referência MYSLF) dividem lavanda no corpo e baunilha com fava tonka no fundo; o Midnight puxa para anis e agulhas de pinho, enquanto o Urban traz flor de laranjeira e gerânio."
         ]
       },
       {
         "heading": "Frasco avulso ou kit: qual sai por menos",
         "paragraphs": [
-          "O Kit Clássicos Masculinos reúne Bold, Seduction e Ocean Homme, três frascos de 200 ml. Em cada frasco avulso, a loja também mostra o bloco “Leve mais e pague menos”, com preço menor por frasco em 2, 3 ou 6 unidades."
+          "Na campanha de Natal da loja, a coleção Homme oferece dois trios masculinos sem sobreposição de fragrâncias: o Kit Clássicos Masculinos (Bold, Seduction e Ocean) e o trio com Signature, Midnight e Urban. Também há seis duos masculinos (mais dois duos mistos com fragrâncias femininas) e o kit com os seis frascos da linha."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda no site da loja em 23 de novembro de 2026, frascos de 200 ml, antes do código e do frete.",
+          "caption": "Preço de venda no site da loja em 2 de dezembro de 2026, na campanha de Natal, frascos de 200 ml, antes do código e do frete.",
           "headers": [
             "Opção",
             "Preço",
@@ -337429,46 +337435,46 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "1 frasco avulso",
-              "R$ 39,90",
-              "R$ 39,90"
+              "1 frasco avulso (200 ml)",
+              "R$ 59,90",
+              "R$ 59,90"
             ],
             [
-              "2 frascos",
-              "R$ 69,90",
-              "R$ 34,95"
-            ],
-            [
-              "3 frascos",
+              "Duos masculinos (2 frascos de 200 ml)",
               "R$ 99,90",
-              "R$ 33,30"
+              "R$ 49,95"
             ],
             [
               "[Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) (Bold, Seduction e Ocean)",
-              "R$ 99,90",
-              "R$ 33,30"
+              "R$ 139,90",
+              "R$ 46,63"
             ],
             [
-              "6 frascos",
-              "R$ 209,90",
-              "R$ 34,98"
+              "[Kit 3 Signature, Midnight e Urban Homme](https://www.thebarboursbeauty.com.br/products/kit-3-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-e-urban-homme)",
+              "R$ 139,90",
+              "R$ 46,63"
+            ],
+            [
+              "[Kit 6 linha Homme completa](https://www.thebarboursbeauty.com.br/products/kit-6-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-urban-homme-ocean-homme-seduction-homme-e-bold-homme)",
+              "R$ 249,90",
+              "R$ 41,65"
             ]
           ]
         },
         "postParagraphs": [
-          "O kit de três custa R$ 19,80 menos que os mesmos três frascos avulsos (R$ 119,70). Entre os pacotes, o de três é o que dá o menor preço por frasco: o de seis fica em R$ 34,98."
+          "Qualquer um dos dois trios custa R$ 39,80 menos do que somar três frascos avulsos (R$ 179,70). O preço unitário cai a cada degrau, de R$ 59,90 no avulso até R$ 41,65 no kit com as seis versões."
         ],
-        "emphasis": "Para quem quer três frascos, o kit de três sai melhor: R$ 33,30 por frasco contra R$ 39,90 no avulso; para um frasco só, o avulso."
+        "emphasis": "Para conhecer metade da linha gastando menos por unidade, escolha entre o Kit Clássicos (Bold, Seduction e Ocean) e o trio Signature, Midnight e Urban; o menor custo por frasco está no kit de seis."
       },
       {
         "heading": "Código e frete",
         "paragraphs": [
-          "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso, o checkout aberto por Finalizar a compra mostrou Descontos de R$ 3,99 e total de R$ 35,91, em vez de R$ 39,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
-          "Nos kits, o código também entrou sobre o preço promocional em outro teste nosso: um kit de três a R$ 109,90 saiu por R$ 98,91. Com o kit a R$ 99,90, a conta de 10% daria R$ 89,91, mas esse valor é conta nossa. Confira a linha Descontos antes de pagar.",
-          "O frete grátis muda por região, e a barra do carrinho conta o valor antes do cupom. Um frasco avulso e o kit de três ficam abaixo do mínimo de qualquer região. O kit de seis, de R$ 209,90, cai para R$ 188,91 com o código. Ele só passa o mínimo de R$ 199 do Nordeste se a loja considerar o subtotal antes do cupom, como a barra do carrinho mostrou na nossa conferência; o frete grátis com o código não está garantido."
+          "O [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. No nosso teste com um Bold Homme avulso no checkout seguro da loja, o resumo mostrou Descontos de R$ 5,99 e total de R$ 53,91, em vez de R$ 59,90. O passo a passo está em [como usar o cupom CECILIALINHARES](/reviews/cupom-barbours-como-usar).",
+          "Nos kits em promoção, o código também entrou: no teste com o Kit Clássicos Masculinos (R$ 139,90), o cupom tirou R$ 13,99 e o total fechou em R$ 125,91 (R$ 41,97 por frasco), e num carrinho misto com o kit mais um Midnight Homme (R$ 199,80) caiu para R$ 179,82. Pela simulação de 10% (conta nossa, antes do frete), os duos sairiam por R$ 89,91 (R$ 44,96 por frasco) e o kit de seis por R$ 224,91 (R$ 37,49 por frasco, o menor custo entre os kits Homme comparados). Confira sempre a linha Descontos antes de pagar.",
+          "Na página de política de frete grátis e na central de ajuda, a loja informa os mínimos por região abaixo. Como não há simulador de CEP na sacola e o cálculo só abre na etapa de entrega do checkout, confira o frete grátis e o prazo para o seu CEP antes de concluir o pagamento."
         ],
         "comparisonTable": {
-          "caption": "Mínimo para frete grátis na Barbour's, segundo a central de ajuda da loja.",
+          "caption": "Mínimo para frete grátis na Barbour's, segundo a página de política de frete e a central de ajuda da loja.",
           "headers": [
             "Região",
             "Frete grátis acima de"
@@ -337545,7 +337551,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "23 de novembro de 2026",
     "publishedAtISO": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -337602,16 +337608,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os valores por frasco",
         "paragraphs": [
-          "Na Wepink, o body splash de 200 ml aparece a R$ 31,90 ou R$ 33,90 nos exemplos que conferimos. Na Barbour's, o frasco avulso custa R$ 39,90 e fica em R$ 35,91 com o CECILIALINHARES. São valores de frasco, antes do frete."
+          "Na leitura de 2 de dezembro de 2026 nos dois sites oficiais, o body splash de 200 ml da Wepink aparecia a R$ 31,90 ou R$ 34,90 nos exemplos conferidos. Na Barbour's, em campanha de Natal, o frasco avulso saía a R$ 59,90 e ficou em R$ 53,91 no checkout com o CECILIALINHARES. São valores de frasco, antes do frete."
         ]
       },
       {
         "heading": "Qual sai por menos por ml",
         "paragraphs": [
-          "Os dois vendem body splash de 200 ml, então a comparação é direta: o preço do frasco dividido por 200 ml, com o código da Barbour's aplicado primeiro. A Wepink não tem código nosso. Entram só frascos avulsos, sem kit, frete nem outra promoção, e a conclusão vale antes do frete."
+          "Os dois vendem body splash de 200 ml, então a comparação é direta: o preço do frasco dividido por 200 ml, com o código da Barbour's aplicado primeiro. A Wepink não tem código nosso. Entram na tabela os frascos avulsos, sem kit nem frete, e a conclusão vale antes do frete."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda nos sites oficiais em 23 de novembro de 2026, frasco avulso de 200 ml, sem o valor riscado e antes do frete. O CECILIALINHARES foi testado no frasco avulso da Barbour's.",
+          "caption": "Preço de venda nos sites oficiais em 2 de dezembro de 2026 (na Barbour's, durante a campanha de Natal), frasco avulso de 200 ml, sem o valor riscado e antes do frete. O CECILIALINHARES foi testado no checkout no frasco avulso da Barbour's.",
           "headers": [
             "Frasco de 200 ml",
             "Preço",
@@ -337620,10 +337626,10 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Barbour's, faixa de R$ 39,90 (como o [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml))",
-              "R$ 39,90",
-              "R$ 35,91 com o CECILIALINHARES",
-              "R$ 17,96"
+              "Barbour's, faixa de R$ 59,90 (como o [Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml))",
+              "R$ 59,90",
+              "R$ 53,91 com o CECILIALINHARES",
+              "R$ 26,96"
             ],
             [
               "Wepink, faixa de R$ 31,90",
@@ -337632,16 +337638,16 @@ const reviewsChunk2: unknown[] = [
               "R$ 15,95"
             ],
             [
-              "Wepink, faixa de R$ 33,90",
-              "R$ 33,90",
-              "R$ 33,90, sem código nosso",
-              "R$ 16,95"
+              "Wepink, faixa de R$ 34,90",
+              "R$ 34,90",
+              "R$ 34,90, sem código nosso",
+              "R$ 17,45"
             ]
           ]
         },
         "postParagraphs": [
-          "Mesmo com o código, o frasco da Barbour's sai R$ 4,01 acima do de R$ 31,90 da Wepink e R$ 2,01 acima do de R$ 33,90. Na busca pública da Wepink, a maior parte dos body splashes avulsos de 200 ml está a R$ 31,90, e alguns a R$ 33,90. As duas lojas estão em campanha de novembro, então os preços podem mudar: confira antes de comprar.",
-          "No kit de três da Barbour's (R$ 99,90, ou R$ 33,30 o frasco), a conta de 10% daria R$ 29,97 por frasco e R$ 14,99 por 100 ml, abaixo dos R$ 15,95 da Wepink. É conta nossa, não testada nesse preço. Os kits da Wepink não foram comparados."
+          "Mesmo com o código, o frasco avulso da Barbour's sai R$ 22,01 acima do de R$ 31,90 da Wepink e R$ 19,01 acima do de R$ 34,90. Como as duas marcas trabalham com preços promocionais que mudam conforme a ação ativa, confira sempre os valores do dia antes de comprar.",
+          "Nos kits da Barbour's na mesma leitura, o trio de R$ 139,90 caiu para R$ 125,91 no teste com o CECILIALINHARES (R$ 41,97 por frasco, ou R$ 20,99 por 100 ml), e no kit de seis (R$ 249,90) a simulação de 10% daria R$ 224,91 (R$ 37,49 por frasco, ou R$ 18,74 por 100 ml), ainda acima do frasco avulso de R$ 31,90 da Wepink. Os kits da Wepink não foram comparados."
         ]
       },
       {
@@ -337694,13 +337700,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Variedade de fragrâncias e a linha masculina",
         "paragraphs": [
           "Na busca pública da Wepink, a maior parte dos body splashes avulsos de 200 ml é feminina pelo campo de gênero da ficha, e há também masculinos e unissex. A Wepink também vende kits com perfume e colônia de 100 ml, que ficam fora desta comparação.",
-          "Da Barbour's, o [guia das inspirações](/reviews/barbours-body-splash-inspiracoes) lista 38 body splashes de 200 ml, com os esgotados, e o [guia do body splash masculino](/reviews/barbours-body-splash-masculino) detalha os seis da linha Homme. A lista do guia não é o catálogo completo da loja."
+          "Da Barbour's, o [guia das inspirações](/reviews/barbours-body-splash-inspiracoes) reúne as fragrâncias de 200 ml listadas nas coleções da marca, e o [guia do body splash masculino](/reviews/barbours-body-splash-masculino) detalha os seis da linha Homme. A lista do guia não é o catálogo completo da loja."
         ]
       },
       {
         "heading": "Frete e entrega",
         "paragraphs": [
-          "A Barbour's publica o frete grátis por região na central de ajuda, e a barra do carrinho conta o valor antes do cupom. Um frasco avulso, de R$ 39,90 ou de R$ 35,91 com o código, fica abaixo do mínimo de todas as regiões."
+          "A Barbour's publica o frete grátis por região na página de política de frete e na central de ajuda, e o cálculo final sai pelo CEP na etapa de entrega do checkout. Um frasco avulso, de R$ 59,90 ou de R$ 53,91 com o código, fica abaixo dos pisos regionais da tabela."
         ],
         "comparisonTable": {
           "caption": "Mínimo para frete grátis na Barbour's.",
@@ -337738,10 +337744,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A reputação das duas no Reclame Aqui",
         "paragraphs": [
-          "Na aba de seis meses, de maio a outubro, as duas têm reputação RA1000. A nota mede como a empresa atende quem reclama na plataforma, não o cheiro nem a qualidade do produto. Solução e “voltariam a fazer negócio” valem só para as reclamações avaliadas."
+          "Na aba de seis meses, as duas marcas mantêm reputação RA1000. A nota mede como a empresa atende quem reclama na plataforma, não o cheiro nem a qualidade do produto. Solução e “voltariam a fazer negócio” valem só para as reclamações avaliadas."
         ],
         "comparisonTable": {
-          "caption": "Aba de seis meses (maio a outubro) no Reclame Aqui. Perfil da Barbour's consultado em 21 de novembro de 2026 e o da Wepink em 23 de novembro de 2026.",
+          "caption": "Aba de seis meses no Reclame Aqui. Perfil da Barbour's consultado em 2 de dezembro de 2026 (junho a novembro) e o da Wepink em 23 de novembro de 2026 (maio a outubro).",
           "headers": [
             "Indicador",
             "Barbour's",
@@ -337755,72 +337761,72 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota",
-              "9,1 de 10",
+              "9,0 de 10",
               "8,5 de 10"
             ],
             [
               "Reclamações recebidas",
-              "1.176",
+              "1.256",
               "84.570"
             ],
             [
               "Respondidas",
-              "100%",
+              "98,6%",
               "97,3%"
             ],
             [
               "Aguardando resposta",
-              "0",
+              "17",
               "2.275"
             ],
             [
               "Avaliadas",
-              "825",
+              "787",
               "24.869"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "97,9%",
+              "97,6%",
               "90,8%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "80,8%",
+              "79,6%",
               "82,6%"
             ],
             [
               "Nota média do consumidor",
-              "8,55",
+              "8,52",
               "7,12"
             ],
             [
               "Tempo médio de resposta",
-              "3 dias e 19 horas",
+              "3 dias e 22 horas",
               "10 dias e 7 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Na aba de seis meses, a Barbour's aparece com nota maior, índice de solução maior entre as avaliadas e resposta mais rápida. A fatia dos que voltariam a comprar é parecida, um pouco maior na Wepink. Na aba de 12 meses, a nota da Wepink é 8,6.",
+          "Na aba de seis meses, a Barbour's aparece com nota maior, índice de solução maior entre as avaliadas e resposta mais rápida. A fatia dos que voltariam a comprar é próxima, um pouco maior na Wepink. Na aba de 12 meses, as duas marcavam 8,6 nas respectivas consultas.",
           "Os números de reclamações são absolutos: sem o total de pedidos de cada loja, não dá para transformá-los em taxa nem dizer qual tem proporção menor. Os dados do semestre mudam a cada virada de mês. Os detalhes da Barbour's estão no [artigo sobre a reputação da loja](/reviews/barbours-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Onde cada uma ganha",
         "paragraphs": [
-          "A Wepink ganha para quem compra pelo preço por ml e quer escolher entre muitas fragrâncias, a R$ 31,90 ou R$ 33,90, contra R$ 35,91 na Barbour's já com o código.",
+          "A Wepink ganha para quem compra pelo preço por ml e quer escolher entre muitas fragrâncias, a R$ 31,90 ou R$ 34,90 o frasco avulso, contra R$ 53,91 na Barbour's já com o código.",
           "A Barbour's ganha para quem quer a referência olfativa e as notas na ficha, usa o [cupom Barbour's](/cupons/barbours) CECILIALINHARES e dá peso à nota maior no Reclame Aqui. Ela avisa que a referência não promete cheiro idêntico ao do perfume citado.",
-          "No kit de três da Barbour's, a conta de 10% (nossa, não testada nesse preço) daria R$ 14,99 por 100 ml, abaixo dos R$ 15,95 da Wepink no frasco avulso. Os kits da Wepink não foram comparados.",
-          "Quem precisa de frete grátis deve conferir o mínimo da região: só o mínimo regional da Barbour's foi confirmado, e nele um frasco avulso fica abaixo."
+          "Nos kits da Barbour's, o valor por 100 ml cai para R$ 20,99 no trio testado com o código e para R$ 18,74 na simulação com o kit de seis, aproximando a diferença para quem vai levar mais de um frasco.",
+          "Quem precisa de frete grátis deve conferir o valor para o seu CEP no checkout antes de fechar a compra."
         ],
-        "emphasis": "Para quem compra frasco avulso pelo preço por ml, a Wepink sai na frente: R$ 31,90 o frasco de 200 ml contra R$ 35,91 na Barbour's já com o código; para quem quer a referência e as notas na ficha, a Barbour's."
+        "emphasis": "Para quem compra frasco avulso pelo preço por ml, a Wepink sai na frente: R$ 31,90 o frasco de 200 ml contra R$ 53,91 na Barbour's já com o código; para quem quer a referência e as notas na ficha, a Barbour's."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Barbour's Beauty? O CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. A conta está no capítulo de preço. Para a Wepink não temos cupom.",
           "Barbour's ou Wepink: qual é melhor? Depende do critério. Pelo preço por ml, a Wepink; pela referência olfativa e pelas notas na ficha, a Barbour's. O resumo está em Onde cada uma ganha.",
-          "Qual body splash é mais barato por ml? Pelos preços da tabela, a Wepink: R$ 15,95 por 100 ml no frasco de R$ 31,90, contra R$ 17,96 na Barbour's já com o código.",
+          "Qual body splash é mais barato por ml? Pelos preços da tabela, a Wepink: R$ 15,95 por 100 ml no frasco de R$ 31,90, contra R$ 26,96 no avulso da Barbour's já com o código.",
           "A Wepink tem body splash masculino? Tem. Na busca pública da loja, há body splashes masculinos e unissex pelo campo de gênero da ficha.",
           "Qual dos dois informa o perfume de referência? A Barbour's, no campo “Cheiro inspirado por” da página de cada body splash. Nas cinco fichas da Wepink que conferimos, não há perfume de referência."
         ]
@@ -389906,7 +389912,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Como ler as faixas",
         "paragraphs": [
-          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 12% em compras a partir de R$ 99,90."
+          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o valor de lista cheio do frasco de 200 ml (R$ 69,90) e seus múltiplos, porque a loja vende sempre em formato promocional. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 10%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 12% em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -390069,7 +390075,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
+          "A Barbour's publica frete grátis por região na página de política de frete, mas o valor final só fecha na etapa de entrega do checkout. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
           "O prazo é o que a loja informa depois do CEP. No carrinho, confira a data de entrega; nenhuma das três lojas promete chegada até o Natal."
         ]
       },
