@@ -18,7 +18,7 @@
   "metaDescription": "Presente de Natal para adolescente por faixa de preço: capinha, garrafa e maquiagem, com o código de cada loja e a troca.",
   "publishedAt": "1 de dezembro de 2026",
   "publishedAtISO": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v1.webp",
@@ -111,6 +111,11 @@
             "R$ 89,90"
           ],
           [
+            "Duo Labial para presente",
+            "Pink Cheeks",
+            "R$ 79,90"
+          ],
+          [
             "Kit Ameixa com Lip Case",
             "Pink Cheeks",
             "R$ 65,80"
@@ -128,7 +133,7 @@
     {
       "heading": "Até R$ 150",
       "paragraphs": [
-        "Iluminador e Pink Stick entram aqui, para quem já usa maquiagem. Os dois levam FPS 90 no nome."
+        "Iluminador e Pink Stick entram aqui, para quem já usa maquiagem (os dois levam FPS 90 no nome). Vale priorizar os kits montados para presente: o Pink Stick Para Presente permite escolher o tom e já traz cartucho e sacola por R$ 119,90 (R$ 10 menos que o bastão avulso, caindo para R$ 107,91 com PNK-EMCASACOMCECILIA no teste), e a Dupla Blush + Máscara Para Presente sai a R$ 139,90 (contra R$ 169,80 separados)."
       ],
       "comparisonTable": {
         "caption": "Preços de tabela da mesma leitura.",
@@ -139,14 +144,24 @@
         ],
         "rows": [
           [
+            "Pink Stick para presente (escolha do tom + sacola)",
+            "Pink Cheeks",
+            "R$ 119,90"
+          ],
+          [
             "Iluminador multifuncional FPS 90",
             "Pink Cheeks",
             "R$ 129,90"
           ],
           [
-            "Pink Stick FPS 90",
+            "Pink Stick FPS 90 avulso",
             "Pink Cheeks",
             "R$ 129,90"
+          ],
+          [
+            "Dupla Blush + Máscara para presente",
+            "Pink Cheeks",
+            "R$ 139,90"
           ]
         ]
       },
@@ -161,7 +176,7 @@
     {
       "heading": "Acima de R$ 150",
       "paragraphs": [
-        "Acima de R$ 150, a Gocase tem a garrafa térmica Mini, e a Pink Cheeks tem dois kits de maquiagem: a Dupla Blush com o Pink Stick, já montada para presente, e o Kit Pronta em 2 Passos."
+        "Acima de R$ 150, a Gocase tem a garrafa térmica Mini, e a Pink Cheeks tem kits de presente com desconto embutido frente aos avulsos: a Dupla Blush + Pink Stick Para Presente (R$ 179,90 contra R$ 219,80), a Dupla Cera Capilar + Duo Stick Para Presente (R$ 199,90 contra R$ 239,80) e o Kit 2 Sticks + Nécessaire Para Presente (R$ 209,90 contra R$ 264,70), além do Kit Pronta em 2 Passos."
       ],
       "comparisonTable": {
         "caption": "Preços de tabela da mesma leitura.",
@@ -182,6 +197,16 @@
             "R$ 179,90"
           ],
           [
+            "Dupla Cera Capilar + Duo Stick para presente",
+            "Pink Cheeks",
+            "R$ 199,90"
+          ],
+          [
+            "Kit 2 Sticks + Nécessaire para presente",
+            "Pink Cheeks",
+            "R$ 209,90"
+          ],
+          [
             "Kit Pronta em 2 Passos",
             "Pink Cheeks",
             "R$ 209,80"
@@ -199,7 +224,7 @@
     {
       "heading": "Frete e prazo",
       "paragraphs": [
-        "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199, segundo a loja. A faixa de frete grátis da Gocase muda por estado, e o valor que vale para o seu aparece no carrinho, depois do CEP. A BAW calcula frete e prazo pelo CEP, no carrinho. Confira o prazo antes de pagar."
+        "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199 contados depois do cupom; como houve relatos recentes de atraso pós-Black Friday, confira o prazo de entrega pelo seu CEP antes de fechar o pedido. A faixa de frete grátis da Gocase muda por estado, e o valor que vale para o seu aparece no carrinho, depois do CEP. A BAW calcula frete e prazo pelo CEP, no carrinho."
       ]
     },
     {

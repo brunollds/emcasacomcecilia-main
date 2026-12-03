@@ -1,0 +1,30 @@
+# Leituras Consolidadas — Pink Cheeks (2026-12-03)
+
+1. Vitrine & Catálogo Shopify (`https://pinkcheeks.com.br/`):
+   - 125 produtos no `/products.json` (124 disponíveis; 0 com `compare_at_price > price` — Black Friday encerrada).
+   - Faixa do topo (3 frases): "FRETE GRÁTIS NAS COMPRAS ACIMA DE R$199" | "PARCELE EM ATÉ 5X SEM JUROS" | "10% OFF NA PRIMEIRA COMPRA CUPOM: BEMVINDO*".
+   - Política `/pages/regras-de-frete`: "Receba seu pedido sob a política de frete grátis na modalidade Entrega Normal ao atingir, em uma única compra, o valor mínimo elegível mínimo de R$199 na compra de produtos em nosso site. Modalidade entrega Expressa valor e prazo conforme informação na finalização do pedido."
+   - Gramaturas impressas nos frascos: Pink Stick FPS90 FPUVA70 = 15,5 g (todos os 8 tons com cor e o 5 KM sem cor); Pro Stick FPS96 = 16 g; Clear Stick FPS70 = 12 g; Pro Cream FPS96 e Speedo FPS96 = 14 g.
+   - Preços de tabela em 03/12: Pink Stick R$ 129,90; Pro Stick R$ 129,90; Pro Cream R$ 109,90; Speedo FPS96 R$ 109,90; Clear Stick R$ 139,90; Shield 45g R$ 139,90; Bifásico 100ml R$ 139,90; Antioleosidade 18g R$ 139,90; Glow Booster 30ml R$ 144,90; Blush All In One 4,5g R$ 89,90; Redless Bastão 18g R$ 79,90; Redless Chamois Cream 100g R$ 79,90; Redless Spray 35ml R$ 74,90 / 75ml R$ 99,90; Bastão Speedo 13g R$ 74,90; Kit Natação R$ 269,70; Kit Speedo R$ 274,70; Kit Performance II R$ 349,70.
+   - 8 Kits "Para Presente": Pink Stick Para Presente R$ 119,90 (escolha do tom + cartucho + sacola P, contra R$ 129,90 avulso); Duo Labial Para Presente R$ 79,90 (contra R$ 99,80); Dupla Blush + Máscara Para Presente R$ 139,90 (contra R$ 169,80); Dupla Blush + Pink Stick Para Presente R$ 179,90 (contra R$ 219,80); Dupla Cera + Duo Stick Para Presente R$ 199,90 (contra R$ 239,80); Kit 2 Sticks + Nécessaire Para Presente R$ 209,90 (contra R$ 264,70); Kit Collabs by Manu Cit R$ 319,90 (contra R$ 394,60); Blush Para Presente R$ 89,90.
+   - Fora do `/products.json`: `kit-favoritos-manu-cit`, `protetor-solar-po-translucido-sport-powder-fps30-fpuva13-5g-1` (resta apenas o refil de R$ 49,90) e `Kit Favoritos da Juh Pasa`.
+
+2. Testes de Checkout (`PNK-EMCASACOMCECILIA`, Shopify, CEP `01001-000` SP, sem finalizar pedido):
+   - Carrinho 1 (limiar de frete R$ 199): 1x Pink Stick 21 KM (R$ 129,90) + 1x Antiatrito Redless 18g (R$ 79,90) = R$ 209,80 -> sem cupom, Frete GRÁTIS (Expresso e Standard). Com `PNK-EMCASACOMCECILIA` (- R$ 20,98, 10,00%), produtos = R$ 188,82 e frete passou a ser cobrado (R$ 9,77 Expresso / R$ 11,09 Standard; total entregue R$ 198,59). Piso de R$ 199 é contado após o cupom (mínimo R$ 221,12 antes dos 10%).
+   - Carrinho 2 (kit regular + avulsos): 1x Kit Natação (R$ 269,70) + 3x Ultra Balm (R$ 149,70) = R$ 419,40 -> `PNK-EMCASACOMCECILIA` abateu - R$ 41,94 (10,00%) -> R$ 377,46 + Frete GRÁTIS.
+   - Carrinho 3 (kit de presente + Pix): 1x Pink Stick Para Presente 21 KM (R$ 119,90) -> `PNK-EMCASACOMCECILIA` abateu - R$ 11,99 (10,00%) -> R$ 107,91 + Frete Loggi R$ 9,89 = R$ 117,80. Selecionando Pix (processado pela PagBrasil), o valor permaneceu R$ 117,80 (sem desconto extra no Pix).
+   - Observação técnica de quantidade: 3x Ultra Balm (R$ 149,70) cobrou frete (R$ 9,94); 4x Ultra Balm (R$ 199,60 -> R$ 179,64 pós-cupom) ainda zerou o frete no checkout, apesar de a regra "acima de 3 itens" ter saído do topo e não constar em `/pages/regras-de-frete`.
+
+3. Reclame Aqui (`reclameaqui.com.br/empresa/pink-cheeks-comercio-de-cosmeticos/`, lido em 03/12/2026):
+   - 6 meses (01/06–30/11/2026): Regular, 6,9/10 | 95 recebidas | 100% respondidas (0 aguardando) | 40 avaliadas | 65% resolvidas | 62,5% voltariam | nota consumidor 5,65 | 2 dias e 2 horas.
+   - 12 meses (01/12/2025–30/11/2026): Boa, 7,5/10 | 136 recebidas | 100% respondidas | 67 avaliadas | 71,6% resolvidas | 70,1% voltariam | nota consumidor 6,45 | 1 dia e 23 horas.
+   - 2025: Ótima, 8,3/10 (71 recebidas, 100% resp., 41 aval., 82,9% resolv., 73,2% volt., 7,78, 1d 2h).
+   - 2024: Boa, 7,7/10 (101 recebidas, 100% resp., 53 aval., 75,5% resolv., 69,8% volt., 6,96, 6d 16h).
+   - Geral (04/12/2023–03/12/2026): Boa, 7,8/10 | 310 recebidas | 98,7% respondidas (4 aguardando) | 155 avaliadas | 76,1% resolvidas | 71% voltariam | nota consumidor 6,99 | 3 dias e 10 horas.
+   - Principais problemas (Geral): Produto com defeito 10,58% (33), Qualidade do produto (27), Produto errado (11). Produto mais citado: Protetor solar 14,42% (45).
+   - Últimas 5 reclamações em 03/12 (todas há <= 1 dia, ainda não respondidas): 4 sobre pedido não entregue, extraviado ou sem atualização de rastreio pós-Black Friday; 1 sobre pó rachado comprado em marketplace.
+
+4. GSC (`04/11–01/12/2026`, 13 URLs da Pink Cheeks):
+   - 6 cliques | 1.017 impressões | CTR 0,59% | pos média ~8,0 (+254% na 2ª semana).
+   - Top páginas: `pinkcheeks-ou-ollie-protetor-bastao` (3 cliques, 278 impr, pos 5,4), `pinkcheeks-antiatrito-bastao-spray-creme` (2 cliques, 61 impr, pos 9,7), `pink-stick-qual-cor-escolher` (1 clique, 72 impr, pos 9,8), `cupom-pinkcheeks-primeira-compra` (0 cliques, 311 impr, pos 8,3, #7 orgânico para `cupom pink cheeks`).
+   - Top Mais Vendidos (`?sort_by=best-selling`): #1 Pro Stick PRO20, #2 Máscara Sport Eyelash, #3 Pro Stick PRO15, #4 Pink Stick 21 KM, #5 Cera by Manu Cit.

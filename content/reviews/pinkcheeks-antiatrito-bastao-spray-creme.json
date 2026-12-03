@@ -167,11 +167,11 @@
     {
       "heading": "Preço com o código",
       "paragraphs": [
-        "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. Nos nossos testes, ele somou com preço promocional. A coluna do código é conta nossa: 10% sobre o preço de tabela. Confira o desconto no checkout antes de pagar.",
-        "O site está em campanha de Black Friday, e no dia da leitura os cinco itens saíam entre R$ 52,90 e R$ 69,90 antes do código. Esses valores podem mudar quando a campanha acabar."
+        "O [cupom Pink Cheeks](/cupons/pinkcheeks) PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo. Cole o código no campo \"Código de desconto ou cartão-presente\", no checkout, e clique em Aplicar. No nosso teste com o Bastão Redless de 18 g (R$ 79,90) e um Pink Stick (R$ 129,90), o código tirou exatos 10% do subtotal (de R$ 209,80 para R$ 188,82), e também somou quando houve promoção na vitrine.",
+        "Com o fim da Black Friday, os cinco antiatritos voltaram aos preços regulares listados abaixo. Lembre-se de que o frete grátis da Entrega Normal pede pelo menos R$ 199 contados depois do cupom."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela no site, 23/11, antes do frete.",
+        "caption": "Preço de tabela no site em 03/12, antes do frete.",
         "headers": [
           "Item",
           "Com PNK-EMCASACOMCECILIA",
@@ -228,5 +228,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-03"
 }
