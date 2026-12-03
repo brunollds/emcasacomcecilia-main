@@ -5798,10 +5798,9 @@ const STORE_COUPONS: Coupon[] = [
     brandWatermark: '/images/logos/watermarks/pinkcheeks.webp',
     brandColor: '#FF7800',
     cartPrint: {
-      article: 'cupom-pinkcheeks-como-usar',
-      src: '/images/reviews/pinkcheeks/cupom-pinkcheeks-checkout-com-cupom.webp',
-      alt: 'Resumo do checkout da Pink Cheeks com dois itens, o código PNK-EMCASACOMCECILIA aplicado, a linha Desconto no pedido de menos R$ 16,98 e o total de R$ 152,82',
-      aspectRatio: 0.96,
+      src: '/images/reviews/pinkcheeks/cupom-pinkcheeks-checkout-cupom-18882-0312.webp',
+      alt: 'Resumo do checkout da Pink Cheeks com o Antiatrito Redless 18 g e o Pink Stick 21 KM, o código PNK-EMCASACOMCECILIA aplicado, a linha Desconto no pedido de menos R$ 20,98, frete de R$ 9,77 e o total de R$ 198,59',
+      aspectRatio: 0.8,
     },
     code: 'PNK-EMCASACOMCECILIA',
     codeFieldLabel: 'Código de desconto ou cartão-presente',
