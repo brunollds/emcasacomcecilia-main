@@ -14,11 +14,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Niacinamida, retinol, vitamina C e gel de limpeza das duas marcas lado a lado: a concentração que empata, o perfume que separa e quanto custa cada frasco com o código.",
+  "description": "Niacinamida, retinol, vitamina C e gel de limpeza das duas marcas lado a lado: a concentração que empata, o perfume que separa e quanto custa no avulso e na promoção POP.",
   "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Niacinamida, retinol, vitamina C e gel lado a lado com a Principia: fórmula, perfume e preço por mL.",
   "publishedAt": "10 de novembro de 2026",
   "publishedAtISO": "2026-11-10",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-ou-principia-capa-v2.webp",
@@ -29,19 +29,19 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Leve a Simple Organic se perfume em produto de rosto não te incomoda e você compra durante a Clean Friday: os quatro frascos comparados saem mais baratos com o código.",
-      "Leve o Gel de Limpeza Suave se quer um gel indicado para pele sensível sem perfume na lista de ingredientes.",
-      "Leve o Ultra Sérum Retinol se quer retinol a 0,3% pelo menor preço: ele custa menos também pelo preço de referência."
+      "Leve a Simple Organic se quer retinol a 0,3% ou vitamina C derivada pelo menor preço por frasco avulso com o código, ou se vai aproveitar dois itens da linha POP juntos.",
+      "Leve o Gel de Limpeza Suave da Simple Organic se procura um gel indicado para pele sensível sem perfume e sem lauril éter sulfato na lista de ingredientes.",
+      "Leve a Simple Organic se prefere fórmulas apresentadas como veganas e de beleza limpa, aceitando fragrância nos três séruns comparados."
     ],
     "skipIf": [
-      "Prefira a Principia se evita perfume nos séruns: a niacinamida, o retinol e a vitamina C dela não têm fragrância.",
-      "Prefira a NC-10 da Principia se quer zinco PCA no mesmo frasco da niacinamida.",
-      "Compare de novo se a Simple Organic voltar ao preço de referência: a niacinamida e os géis passam a custar menos na Principia."
+      "Prefira a Principia se evita perfume nos séruns: a niacinamida, o retinol e a vitamina C dela declaram ausência de fragrância.",
+      "Prefira a NC-10 da Principia se vai comprar apenas um frasco avulso de niacinamida ou se faz questão de zinco PCA na mesma fórmula.",
+      "Prefira os géis da Principia se busca o menor desembolso na compra de uma única embalagem fora de combo."
     ]
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "Entre pelo link da parceria: a loja abre com o S-EMCASACOMCECILIA, de 5% OFF na loja online, já aplicado. Confira a linha do desconto no carrinho antes de pagar.",
+    "text": "Entre pelo botão da parceria para abrir a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
@@ -69,13 +69,13 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Nos três séruns, Simple Organic e Principia usam a mesma concentração do ativo principal. O que muda é o perfume, presente só na Simple Organic, e o ativo de apoio; no gel, as fórmulas são outras. Durante a Clean Friday, o frasco da Simple Organic sai mais barato nos quatro, e o cupom S-EMCASACOMCECILIA dá 5% OFF na loja oficial."
+        "Nos três séruns, Simple Organic e Principia declaram a mesma concentração do ativo principal, mas só a Simple Organic traz perfume; nos géis, o Suave da Simple não leva fragrância nem sulfato. Na compra de um frasco avulso, a Principia sai mais barata na niacinamida e nos géis, enquanto a Simple Organic fica abaixo no retinol e na vitamina C com o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF)."
       ]
     },
     {
       "heading": "Qual marca é melhor, Simple Organic ou Principia?",
       "paragraphs": [
-        "Depende do que você evita, não de qual marca põe mais ativo. Na niacinamida, no retinol e na vitamina C, as duas imprimem a mesma porcentagem no frasco. A diferença está no resto da lista de ingredientes."
+        "Muitas pessoas olham só para a porcentagem estampada no rótulo e acham que os frascos entregam a mesma coisa. Na niacinamida, no retinol e na vitamina C, as duas marcas imprimem o mesmo percentual do ativo principal; o que muda a escolha de verdade é a presença de perfume, os ativos secundários e se você vai levar uma unidade só ou dois itens na promoção da linha POP."
       ],
       "comparisonTable": {
         "caption": "Pela página e pelo rótulo de cada produto.",
@@ -90,7 +90,7 @@
             "Niacinamida",
             "Ultra Sérum Niacinamida: 10%, com perfume",
             "NC-10: 10% e zinco PCA 1%, sem fragrância",
-            "O zinco e o perfume"
+            "O zinco, o perfume e o preço avulso"
           ],
           [
             "Retinol",
@@ -102,40 +102,40 @@
             "Vitamina C",
             "Ultra Sérum Vitamina C: ascorbil fosfato de sódio 10% e ácido ferúlico 0,5%, com perfume",
             "VC-10: o mesmo derivado a 10% e ácido ferúlico 0,5%, sem perfume",
-            "Só o perfume"
+            "O perfume e o volume informado"
           ],
           [
             "Gel de limpeza",
             "Profunda, com ácido salicílico 2%, e Suave, sem perfume",
             "GL-01, com ácido salicílico 2%, e GL-02, com perfume",
-            "O perfume e os tensoativos"
+            "O perfume, os tensoativos e o preço avulso"
           ]
         ]
       },
       "postParagraphs": [
-        "A loja informa: a Principia escreve na caixa e na página que os três séruns não têm fragrância, e a Simple Organic lista perfume (Parfum) na composição dos três Ultra Séruns. Regra prática, sem teste nosso: a mesma porcentagem não quer dizer o mesmo resultado, porque o restante da fórmula também conta.",
-        "Na dúvida, comece pelo perfume. Se ele não te incomoda, o preço decide; se incomoda, a resposta nos séruns já está dada. O guia [Simple Organic é boa?](/reviews/simple-organic-e-boa) traz o resto da linha da marca."
+        "A Principia informa na caixa e na página que os três séruns não têm fragrância, enquanto a Simple Organic lista perfume (Parfum) na composição dos três Ultra Séruns. Encerrada a Clean Friday, a Simple Organic voltou aos preços regulares nos avulsos na leitura de 2 de dezembro de 2026, o que virou o placar de preço unitário na niacinamida e nos géis.",
+        "Na dúvida, comece pelo perfume. Se você evita fragrância nos séruns, a Principia resolve; se não evita, compare abaixo o preço de cada frasco avulso e veja no capítulo próprio quando a promoção leve 2, pague 1 da linha POP derruba a conta pela metade. O guia [Simple Organic é boa?](/reviews/simple-organic-e-boa) cobre o restante do catálogo."
       ]
     },
     {
       "heading": "Niacinamida: Simple Organic ou Principia?",
       "paragraphs": [
-        "Quem quer niacinamida a 10% sem perfume fica com a NC-10 da Principia. Quem não se importa com perfume paga menos na Simple Organic enquanto dura a Clean Friday. As duas vêm em 30 mL e, segundo as marcas, servem de manhã e à noite."
+        "Na compra de um único frasco fora da Black Friday, a NC-10 da Principia custa menos, soma 1% de zinco PCA e não leva perfume. As duas vêm em 30 mL e são indicadas pelas marcas para uso diurno e noturno."
       ],
       "comparisonTable": {
-        "caption": "Preços de 10/11. Na Simple Organic, o preço da Clean Friday com os 5% do código.",
+        "caption": "Preços avulsos conferidos nas duas lojas. Na Simple Organic, valor com os 5% do S-EMCASACOMCECILIA testado na sacola.",
         "headers": [
           "Produto e embalagem",
           "Composição relevante",
-          "Preço",
+          "Preço avulso",
           "Por 100 mL"
         ],
         "rows": [
           [
             "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida), Simple Organic, 30 mL",
             "Niacinamida 10%; perfume na lista",
-            "R$ 39,33 com o código",
-            "R$ 131,10"
+            "R$ 65,55 com o código (de R$ 69,00)",
+            "R$ 218,50"
           ],
           [
             "NC-10, Principia, 30 mL",
@@ -146,29 +146,28 @@
         ]
       },
       "postParagraphs": [
-        "Conta nossa, pelos preços das duas lojas: o frasco da Simple Organic sai R$ 19,67 mais barato. A diferença vem da promoção, e o capítulo do preço de referência mostra o que acontece sem ela.",
-        "O zinco PCA no mesmo frasco só a Principia traz. Fique com a Simple Organic se o preço do frasco decide e o perfume não pesa; fique com a Principia se você evita fragrância no rosto ou quer o zinco junto."
+        "Levando só um frasco, a Principia sai R$ 6,55 mais barata e entrega o zinco PCA junto. A Simple Organic só vira o preço quando entra em dupla na ação da linha POP, detalhada mais adiante."
       ]
     },
     {
       "heading": "Retinol: Simple Organic ou Principia?",
       "paragraphs": [
-        "Aqui a Simple Organic custa menos com promoção ou sem. Os dois séruns têm 0,3% de retinol e, pelas duas marcas, são só para a noite; a Simple Organic pede protetor solar todo dia durante o uso. O que separa é o apoio: esqualano na Simple Organic, vitamina E e bisabolol na Principia, que também é a única sem fragrância."
+        "No retinol a 0,3%, a Simple Organic segue um pouco abaixo mesmo no preço cheio, com o cupom aplicado. Os dois séruns são de uso exclusivamente noturno, com protetor solar pela manhã; o que separa a fórmula é o esqualano na Simple Organic contra vitamina E, bisabolol e ausência de fragrância na Principia."
       ],
       "comparisonTable": {
-        "caption": "Na Simple Organic, o preço da Clean Friday com os 5% do código.",
+        "caption": "Preços avulsos nas duas lojas; na Simple Organic, valor com os 5% do código.",
         "headers": [
           "Produto e embalagem",
           "Composição relevante",
-          "Preço",
+          "Preço avulso",
           "Por 100 mL"
         ],
         "rows": [
           [
             "[Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol), Simple Organic, 30 mL",
             "Retinol 0,3% e esqualano 0,5%; perfume na lista",
-            "R$ 39,33 com o código",
-            "R$ 131,10"
+            "R$ 65,55 com o código (de R$ 69,00)",
+            "R$ 218,50"
           ],
           [
             "RN-0,3, Principia, 30 mL",
@@ -179,28 +178,28 @@
         ]
       },
       "postParagraphs": [
-        "A Simple Organic orienta quem tem pele sensível a usar com cautela, de preferência com orientação profissional, e a começar com menos aplicações por semana. A mesma cautela vale para o retinol da Principia.",
-        "O erro comum é comparar com a [Solução Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like), da mesma Simple Organic: ela não tem retinol, e o ativo é o bakuchiol, a 1%. Quem procura retinol compara o Ultra Sérum Retinol. A comparação entre os dois está em [Retinol ou Retinol-Like na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol)."
+        "A Simple Organic orienta quem tem pele sensível a começar com menos aplicações por semana e buscar orientação profissional. A mesma cautela vale para o retinol da Principia.",
+        "Não confunda o Ultra Sérum Retinol com a [Solução Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like), que usa bakuchiol a 1% sem retinol e custa R$ 99,00 na tabela. A diferença completa está em [Retinol ou Retinol-Like na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol)."
       ]
     },
     {
       "heading": "Vitamina C: Simple Organic ou Principia?",
       "paragraphs": [
-        "Na vitamina C as fórmulas são quase espelho: as duas usam o mesmo derivado, o ascorbil fosfato de sódio, a 10%, com 0,5% de ácido ferúlico. Na lista de ingredientes, a diferença é o perfume, presente só na Simple Organic."
+        "Na vitamina C derivada, as duas fórmulas usam ascorbil fosfato de sódio a 10% com 0,5% de ácido ferúlico. Com o cupom, o frasco avulso da Simple Organic custa um pouco menos; a Principia ganha por não ter perfume e por declarar os 30 mL na página."
       ],
       "comparisonTable": {
-        "caption": "Na Simple Organic, o preço da Clean Friday com os 5% do código.",
+        "caption": "Preços avulsos nas duas lojas; na Simple Organic, simulação de 5% sobre o preço regular.",
         "headers": [
           "Produto e embalagem",
           "Composição relevante",
-          "Preço",
+          "Preço avulso",
           "Por 100 mL"
         ],
         "rows": [
           [
             "[Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c), Simple Organic",
             "Ascorbil fosfato de sódio 10% e ácido ferúlico 0,5%; perfume na lista",
-            "R$ 39,33 com o código",
+            "R$ 65,55 com o código (de R$ 69,00)",
             "Volume não informado pela loja"
           ],
           [
@@ -212,8 +211,7 @@
         ]
       },
       "postParagraphs": [
-        "A Simple Organic não informa o volume desse frasco. Ele custa menos, mas não dá para dizer que rende mais. A [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c), da mesma marca, tem 30 mL (volume informado na página do kit), usa outro derivado em outra concentração e fica fora deste par. Para decidir entre vitamina C e niacinamida na marca, veja [Vitamina C ou niacinamida na Simple Organic](/reviews/simple-organic-vitamina-c-ou-niacinamida).",
-        "Fique com a Principia se você evita perfume ou quer saber quanto vem no frasco; fique com a Simple Organic se o preço do frasco decide."
+        "Como a página do Ultra Sérum Vitamina C não informa os mililitros, não dá para cravar o rendimento por mL. Já a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) tem 30 mL, usa outro derivado a 15% e custa R$ 99,00 antes do cupom. Veja como escolher entre as duas em [Vitamina C ou niacinamida na Simple Organic](/reviews/simple-organic-vitamina-c-ou-niacinamida)."
       ],
       "images": [
         {
@@ -228,22 +226,22 @@
     {
       "heading": "Gel de limpeza: Simple Organic ou Principia?",
       "paragraphs": [
-        "No gel, as duas marcas têm um para oleosidade e um para pele sensível, e as fórmulas não se espelham. Para quem procura um gel sem perfume na composição, o Gel de Limpeza Suave da Simple Organic atende a esse critério; o GL-02, que a Principia indica para pele sensível, leva perfume."
+        "Com a volta do preço regular de R$ 59,00 na Simple Organic, os dois géis de 350 g da Principia passaram a custar menos na compra de uma embalagem avulsa. A vantagem de fórmula da Simple Organic continua clara para quem busca limpeza sem sulfatos ou um gel para pele sensível sem perfume: o Gel Suave não leva fragrância, enquanto o GL-02 da Principia leva."
       ],
       "comparisonTable": {
-        "caption": "Na Simple Organic, o preço da Clean Friday com os 5% do código.",
+        "caption": "Embalagens de 350 g nas duas lojas; na Simple Organic, simulação de 5% sobre R$ 59,00.",
         "headers": [
           "Produto e embalagem",
           "Composição relevante",
-          "Preço",
+          "Preço avulso",
           "Por 100 g"
         ],
         "rows": [
           [
             "[Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda), Simple Organic, 350 g",
             "Ácido salicílico 2%, ácidos glicólico e lático, glicerina 10% e óleo de hortelã",
-            "Cerca de R$ 28 com o código",
-            "R$ 8,01"
+            "R$ 56,05 com o código (de R$ 59,00)",
+            "R$ 16,01"
           ],
           [
             "GL-01, Principia, 350 g",
@@ -254,8 +252,8 @@
           [
             "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave), Simple Organic, 350 g",
             "Glicerina 10% e prebióticos; sem perfume na lista",
-            "Cerca de R$ 28 com o código",
-            "R$ 8,01"
+            "R$ 56,05 com o código (de R$ 59,00)",
+            "R$ 16,01"
           ],
           [
             "GL-02, Principia, 350 g",
@@ -266,8 +264,7 @@
         ]
       },
       "postParagraphs": [
-        "Os dois de oleosidade têm 2% de ácido salicílico: a Simple Organic indica o Profunda para pele oleosa, mista e com tendência a acne. Quem evita o lauril éter sulfato de sódio encontra os dois géis da Simple Organic sem ele.",
-        "A Principia vende os dois géis também em 200 g e 500 g, e o de 500 g sai mais barato por grama. Durante a Clean Friday, nem ele chega ao preço por grama da Simple Organic com o código, que só vende o de 350 g."
+        "Nos dois géis de oleosidade há 2% de ácido salicílico, mas a Simple Organic dispensa o lauril éter sulfato de sódio nas duas versões. A Principia também vende frascos de 200 g (R$ 44 e R$ 39) e de 500 g (R$ 69 e R$ 64), que reduzem o valor por grama na compra unitária."
       ],
       "images": [
         {
@@ -281,47 +278,33 @@
       ]
     },
     {
-      "heading": "Quanto sairia pelo preço de referência",
+      "heading": "A promoção Linha POP (leve 2, pague 1) muda a conta",
       "paragraphs": [
-        "A Simple Organic mostra um preço anterior cortado em cada produto. Se ela voltar a esse preço e o cupom continuar valendo, a niacinamida e os géis comparados passam a custar menos na Principia; o retinol e a vitamina C seguem mais baratos na Simple Organic."
+        "Entre 1º de dezembro de 2026 e 3 de janeiro de 2027, a Simple Organic colocou toda a [linha POP](https://simpleorganic.com.br/collections/linha-pop) em leve 2, pague 1, dando grátis o item de menor valor no carrinho. Os três Ultra Séruns e os dois Géis de Limpeza deste comparativo fazem parte dessa seleção.",
+        "No nosso teste de checkout com um Ultra Sérum Niacinamida e um Ultra Sérum Retinol (R$ 69,00 cada), o primeiro ficou grátis pela promoção POP e o S-EMCASACOMCECILIA ainda abateu 5% do segundo, fechando os dois frascos em R$ 65,55 antes do frete (R$ 32,78 por sérum). Nos géis de R$ 59,00, a mesma regra daria R$ 56,05 pelos dois frascos (R$ 28,03 cada, em simulação)."
       ],
       "comparisonTable": {
-        "caption": "Preço anterior cortado que a Simple Organic mostra, com os 5% do código. Não é previsão de preço.",
+        "caption": "Comparação levando duas unidades na ação Linha POP da Simple Organic contra dois avulsos na Principia, antes do frete.",
         "headers": [
-          "Produto",
-          "Simple Organic, com o código",
-          "Principia"
+          "Par na linha POP",
+          "Simple Organic (2 unidades)",
+          "Principia (2 avulsos)"
         ],
         "rows": [
           [
-            "Niacinamida, 30 mL",
-            "R$ 65,55",
-            "R$ 59,00"
+            "2 Ultra Séruns (ex.: Niacinamida + Retinol)",
+            "R$ 65,55 no teste com o código (R$ 32,78 cada)",
+            "R$ 118,00 a R$ 138,00"
           ],
           [
-            "Retinol, 30 mL",
-            "R$ 65,55",
-            "R$ 69,00"
-          ],
-          [
-            "Vitamina C",
-            "R$ 65,55",
-            "R$ 69,00"
-          ],
-          [
-            "Gel para oleosidade, 350 g",
-            "R$ 56,05",
-            "R$ 54,00"
-          ],
-          [
-            "Gel para pele sensível, 350 g",
-            "R$ 56,05",
-            "R$ 49,00"
+            "2 Géis de Limpeza de 350 g (simulação)",
+            "R$ 56,05 simulados com o código (R$ 28,03 cada)",
+            "R$ 98,00 a R$ 108,00"
           ]
         ]
       },
       "postParagraphs": [
-        "Nos avulsos comparados, a Principia vende pelo preço de sempre; a Black Friday dela é de kits. O cupom da Simple Organic soma com a promoção da loja, e o frete é grátis a partir de R$ 99, contados depois do desconto."
+        "Como a política escrita da Simple Organic exclui promoções do uso de cupom, confira se o desconto aparece no resumo do checkout antes de pagar; se faltar, aplique o S-EMCASACOMCECILIA no campo de cupom do checkout. O frete grátis da Simple Organic agora começa em R$ 149,00 contados depois do cupom, e a Principia costuma oferecer descontos próprios em compras a partir de três itens no site dela."
       ],
       "links": [
         {
@@ -333,23 +316,22 @@
     {
       "heading": "Qual escolher",
       "paragraphs": [
-        "Sem vencedora em tudo: a escolha sai do que você evita e de quando compra. Se a dúvida é trocar de marca, [Alternativas à Creamy](/reviews/alternativas-a-creamy) compara a Simple Organic com outra linha de ativos. Para montar a rotina depois da compra, veja [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso), e, para pele com acne, [Simple Organic para acne](/reviews/simple-organic-para-acne)."
+        "A escolha depende da tolerância a fragrância e do tamanho do carrinho. Se quiser comparar a Simple Organic com outras marcas, veja [Alternativas à Creamy](/reviews/alternativas-a-creamy), [Rotina Simple Organic](/reviews/simple-organic-rotina-de-uso) e [Simple Organic para acne](/reviews/simple-organic-para-acne)."
       ],
       "bullets": [
-        "Evita perfume no sérum: a Principia, na niacinamida, no retinol e na vitamina C.",
-        "Evita perfume no gel: o Gel de Limpeza Suave da Simple Organic.",
-        "Quer o frasco mais barato durante a Clean Friday: a Simple Organic com o código, nos quatro produtos. No custo por mL ou por grama, a conta só fecha na niacinamida, no retinol e nos géis, porque a loja não informa o volume do Ultra Sérum Vitamina C.",
-        "Quer zinco junto com a niacinamida: a NC-10 da Principia.",
-        "Compra gel em quantidade fora da promoção: o de 500 g da Principia, o mais barato por grama entre os tamanhos dela."
+        "Evita perfume no sérum: Principia na niacinamida, no retinol e na vitamina C.",
+        "Evita perfume e sulfato no gel: Gel de Limpeza Suave da Simple Organic.",
+        "Compra só um frasco avulso pelo menor preço: Principia na niacinamida (NC-10) e nos géis; Simple Organic com código no retinol e na vitamina C.",
+        "Vai levar dois itens da linha POP até 3 de janeiro: Simple Organic, onde dois séruns saíram pelo preço de um com 5% extras no teste."
       ],
-      "emphasis": "A porcentagem no frasco empata nos três séruns. Quem decide é o perfume, se ele te incomoda, e a promoção, se não incomoda."
+      "emphasis": "Nos três séruns a porcentagem do ativo empata: quem separa a compra é o perfume na fórmula e se você vai levar um frasco avulso ou aproveitar o leve 2, pague 1."
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "O cupom da Simple Organic vale nos produtos em promoção? Vale: o S-EMCASACOMCECILIA tira 5% também do preço da Clean Friday, e os preços das tabelas já estão com ele.",
-        "Qual niacinamida é melhor, Simple Organic ou Principia? As duas têm 10%; a Principia soma zinco PCA e não tem fragrância, e a Simple Organic custa menos durante a promoção. O capítulo da niacinamida mostra o preço por mL.",
-        "Qual retinol é melhor, Principia ou Simple Organic? Os dois têm 0,3% de retinol e são de uso noturno; a diferença está no perfume e nos ativos de apoio, como mostra o capítulo do retinol.",
+        "O cupom da Simple Organic vale na promoção da linha POP? No nosso teste de checkout, sim: o S-EMCASACOMCECILIA tirou 5% do item pago no leve 2, pague 1. Como a política publicada exclui promoções, confira o resumo do pedido antes de pagar.",
+        "Qual niacinamida é mais barata, Simple Organic ou Principia? Em um frasco avulso, a NC-10 da Principia custa menos (R$ 59 contra R$ 65,55 com o código na Simple Organic) e não tem fragrância. Levando dois itens na ação da linha POP, a Simple Organic cai pela metade.",
+        "Qual retinol é melhor, Principia ou Simple Organic? Os dois declaram 0,3% de retinol para uso noturno; a Simple Organic leva esqualano e perfume, enquanto a Principia traz vitamina E, bisabolol e fórmula sem fragrância.",
         "O Retinol-Like da Simple Organic é retinol? Não: o ativo dele é o bakuchiol, a 1%. O sérum com retinol da marca é o Ultra Sérum Retinol."
       ]
     }

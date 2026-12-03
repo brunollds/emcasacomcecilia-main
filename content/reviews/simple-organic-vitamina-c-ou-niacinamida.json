@@ -18,6 +18,8 @@
   "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Vitamina C ou niacinamida: qual escolher, o que a loja diz da ordem de uso e o preço do frasco.",
   "publishedAt": "21 de novembro de 2026",
   "publishedAtISO": "2026-11-21",
+  "updatedAt": "2026-12-03",
+  "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-vitamina-c-ou-niacinamida-capa-v2.webp",
@@ -38,7 +40,7 @@
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "Entre pelo link da parceria: a loja abre com o S-EMCASACOMCECILIA, de 5% OFF na loja online, já aplicado. Confira a linha do desconto no carrinho antes de pagar.",
+    "text": "Entre pelo botão da parceria para abrir a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
@@ -148,9 +150,9 @@
     {
       "heading": "Vitamina C e niacinamida juntos",
       "paragraphs": [
-        "A loja vende as duas num kit, a [Dupla Best-Seller](https://simpleorganic.com.br/products/niacinamida-vitamina-c), com niacinamida e vitamina C de 30 mL cada, segundo a descrição do kit. A página não deixa claro qual frasco vem dentro, se Solução ou Ultra Sérum. As páginas dos produtos avulsos não trazem instrução de uso em conjunto.",
-        "Na Clean Friday, a Dupla Best-Seller aparece a R$ 234 (de R$ 289). Para usar o [cupom Simple Organic](/cupons/simple-organic) no kit, cole S-EMCASACOMCECILIA no campo de desconto do checkout; o frete é grátis a partir de R$ 99 em produtos, contados depois do desconto.",
-        "Os kits de skincare da loja estão no guia de [kit ou avulsos na Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
+        "As páginas avulsas não informam qual dos dois aplicar primeiro quando ambos entram na mesma rotina. No bolso, porém, a combinação dos dois Ultra Séruns ([Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) e [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida)) entra direto na campanha [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop), válida de 1º de dezembro de 2026 a 3 de janeiro de 2027.",
+        "Nessa ação, um dos dois frascos de R$ 69,00 sai grátis; aplicando o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA no checkout, os dois juntos ficam por R$ 65,55 antes do frete (o frete grátis começa em R$ 149,00 contados após o desconto).",
+        "Os conjuntos prontos da marca estão no guia de [kits de skincare na Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
       ]
     },
     {
@@ -181,53 +183,52 @@
     {
       "heading": "Quanto custa cada um com o código",
       "paragraphs": [
-        "Os preços abaixo são de campanha: a loja anuncia a Clean Friday até 30/11, e o preço de venda do dia é o que entra na conta. Sobre ele, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF na loja online."
+        "Na leitura de 2 de dezembro de 2026, os frascos avulsos voltaram aos valores regulares de catálogo, com os dois Ultra Séruns elegíveis ao leve 2, pague 1 da linha POP até 3 de janeiro de 2027. Sobre o valor do carrinho entra o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF)."
       ],
       "comparisonTable": {
-        "caption": "Preço de venda de 22/11, na Clean Friday. Com o código, 5% sobre o preço do dia.",
+        "caption": "Preços regulares na vitrine de simpleorganic.com.br e simulação com os 5% do S-EMCASACOMCECILIA, antes do frete.",
         "headers": [
           "Produto",
           "Volume",
-          "Preço do dia",
-          "Simulação com 5%"
+          "Preço regular",
+          "Com 5%"
         ],
         "rows": [
           [
-            "[Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c)",
+            "[Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) (Linha POP)",
             "Não informado",
-            "R$ 41,40",
-            "R$ 39,33"
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
             "[Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c)",
             "30 mL",
-            "R$ 59,40",
-            "R$ 56,43"
+            "R$ 99,00",
+            "R$ 94,05"
           ],
           [
-            "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida)",
+            "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) (Linha POP)",
             "30 mL",
-            "R$ 41,40",
-            "R$ 39,33"
+            "R$ 69,00",
+            "R$ 65,55 (testado)"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa: por mL, o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) sai a R$ 1,38 pelo preço do dia e R$ 1,31 com o código, e a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c), a R$ 1,98 e R$ 1,88. O [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) fica fora dessa conta, porque a loja não declara o volume dele.",
-        "A política da loja diz que o cupom não soma com promoção, e nos testes do guia de [como usar o cupom](/reviews/cupom-simple-organic-como-usar) ele entrou sobre o preço promocional. Confira a linha do desconto no carrinho antes de pagar.",
-        "Os preços da campanha estão no [guia da Black Friday da Simple Organic](/reviews/black-friday-simple-organic)."
+        "Por mililitro no avulso, o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) sai a R$ 2,30 (R$ 2,19 com o código), enquanto a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) sai a R$ 3,30 (R$ 3,14 com o código). O [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) fica fora da conta por mL porque a loja não declara o volume na página.",
+        "Confira sempre se o desconto aparece no resumo de checkout.simpleorganic.com.br; se faltar, aplique o código lá, como explicamos em [como usar o cupom](/reviews/cupom-simple-organic-como-usar)."
       ]
     },
     {
       "heading": "Qual escolher",
       "paragraphs": [
-        "Para comparar o preço por mL, a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) e o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) têm 30 mL, e a Solução custa mais por mL na campanha. O volume do [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) a loja não informa."
+        "Para comparar o preço por mL, a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) e o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) têm 30 mL, e a Solução custa mais por mL. O volume do [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) a loja não informa."
       ],
       "bullets": [
         "Procura o que a página liga a manchas: a Solução Vitamina C.",
         "Procura o que a página liga a oleosidade e tom: o Ultra Sérum Niacinamida.",
         "Evita fragrância no rosto: os três produtos da tabela listam Parfum na composição.",
-        "Quer a vitamina C de menor preço de venda: o Ultra Sérum Vitamina C, sem volume declarado pela loja.",
+        "Quer a vitamina C de menor preço de venda (ou combinar com outro item POP): o Ultra Sérum Vitamina C.",
         "Quer usar os dois: a loja não diz a ordem, então veja a rotina de uso e pergunte ao atendimento."
       ],
       "postParagraphs": [
@@ -238,10 +239,10 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Vitamina C ou niacinamida primeiro? A loja não diz. A página do Ultra Sérum Vitamina C manda aplicar após a higienização e antes do hidratante, e a da niacinamida, após a limpeza, mas nenhuma informa qual vem antes entre as duas. O capítulo da ordem mostra o que cada página diz.",
-        "Vitamina C e niacinamida juntos? A loja vende os dois num kit, a Dupla Best-Seller, mas as páginas dos produtos avulsos não trazem instrução de uso em conjunto. O capítulo dos dois juntos mostra o que a loja informa.",
+        "Dá para comprar vitamina C e niacinamida juntas com desconto? Nos Ultra Séruns, sim: na promoção vigente da linha POP (leve 2, pague 1), os dois juntos saem por R$ 65,55 com o S-EMCASACOMCECILIA.",
         "A niacinamida da Simple Organic pode usar de dia? A página manda usar diariamente, após a limpeza, e a loja diz que ela serve de manhã e à noite.",
         "A niacinamida da Simple Organic pode usar na gravidez? A loja manda gestantes e lactantes consultarem o médico antes de usar os produtos.",
-        "O cupom Simple Organic vale nesses produtos? O S-EMCASACOMCECILIA dá 5% OFF na loja online. Como a política da loja diz que o cupom não soma com promoção, confira a linha do desconto no carrinho antes de pagar."
+        "O cupom Simple Organic vale nesses produtos? O S-EMCASACOMCECILIA dá 5% OFF na loja online; confira a linha Descontos no resumo do checkout antes de pagar."
       ]
     }
   ]

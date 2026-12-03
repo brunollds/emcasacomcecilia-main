@@ -621,24 +621,23 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "simple-organic-clean-friday-2026",
+    "id": "simple-organic-linha-pop-2026",
     "affiliate": "simple-organic",
     "slot": "top",
     "href": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "art": {
-      "kind": "tag",
-      "value": "70%"
+      "kind": "bag"
     },
+    "endsAt": "2027-01-03T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "Clean Friday da Simple Organic: tudo com até 70% OFF",
-        "text": "Campanha da própria Simple Organic. O até 70% vale para parte dos produtos; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
+        "headline": "Linha POP da Simple Organic: leve 2, pague 1",
+        "text": "Campanha da própria Simple Organic até 3/1: na compra de dois produtos da linha POP, o de menor valor sai grátis. As condições aparecem no site da loja.",
+        "action": "Ver a campanha"
       }
     },
-    "source": "Banner da home de simpleorganic.com.br (\"Clean Friday chegou! Tudo com até 70% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Banner da home de simpleorganic.com.br (\"LEVE 2 PAGUE 1 — Em toda a linha POP! *Ação válida de 01/12/2026 a 03/01/2027\") e /collections/linha-pop, lidos no navegador em 02/12/2026",
+    "verifiedAt": "2026-12-02"
   },
   {
     "id": "yesstyle-black-friday-sale-2026",

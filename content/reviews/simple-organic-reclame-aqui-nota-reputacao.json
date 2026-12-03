@@ -2,7 +2,7 @@
   "id": 781,
   "slug": "simple-organic-reclame-aqui-nota-reputacao",
   "title": "Simple Organic no Reclame Aqui: nota, reputação e do que as pessoas reclamam",
-  "seoTitle": "Simple Organic no Reclame Aqui: nota 8,5 e reclamações",
+  "seoTitle": "Simple Organic no Reclame Aqui: nota e reclamações",
   "type": "Análise de Reputação",
   "category": "confianca-reputacao",
   "reviewKind": "editorial",
@@ -13,11 +13,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Simple Organic no Reclame Aqui: reputação Ótima, nota 8,5 e 89,5% de solução entre as avaliadas dos últimos 6 meses. As queixas e o que conferir antes do pedido.",
-  "metaDescription": "O cupom S-EMCASACOMCECILIA dá 5% OFF na loja online. Simple Organic no Reclame Aqui: nota 8,5, 89,5% de solução e as queixas mais comuns.",
+  "description": "Simple Organic no Reclame Aqui: a reputação atual no semestre e nas outras abas, o que as pessoas relatam sobre entrega e embalagem e o que conferir antes do pedido.",
+  "metaDescription": "O cupom S-EMCASACOMCECILIA dá 5% OFF na loja online. Veja a reputação da Simple Organic no Reclame Aqui, as queixas mais comuns e como a loja responde.",
   "publishedAt": "3 de novembro de 2026",
   "publishedAtISO": "2026-11-03",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -28,13 +28,13 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Simple Organic tem reputação Ótima, nota 8,5, no Reclame Aqui nos últimos 6 meses, com 100% das reclamações respondidas e 89,5% de solução entre as avaliadas. O ponto de atenção é o atraso na entrega. O selo RA1000 já apareceu no histórico, mas hoje não. No site oficial, o S-EMCASACOMCECILIA dá 5% OFF."
+        "Dá para comprar, deixando folga no prazo de entrega e conferindo o frasco ao abrir a caixa: a Simple Organic respondeu todas as queixas do semestre mais recente com reputação Boa (7,9) e mantém faixa Ótima nos recortes mais longos do Reclame Aqui. Na loja online, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF."
       ]
     },
     {
       "heading": "A nota e os indicadores do período",
       "paragraphs": [
-        "Consultamos o perfil da Simple Organic no Reclame Aqui em 22/11/2026, nas cinco abas que ele mostra: 6 meses, 12 meses, 2025, 2024 e Geral. O perfil certo é o \"Simple Organic\", na página empresa/simple-organic, com o CNPJ 24.692.452/0001-40, o mesmo do rodapé da loja, em nome da Simple Organic Beauty S.A., de Florianópolis."
+        "Consultamos o perfil oficial da Simple Organic no Reclame Aqui em 2 de dezembro de 2026, nas cinco abas exibidas pela plataforma: 6 meses (junho a novembro de 2026), 12 meses, 2025, 2024 e Geral. O cadastro está vinculado ao CNPJ 24.692.452/0001-40, o mesmo do rodapé da loja online, em nome da Simple Organic Beauty S.A., de Florianópolis."
       ],
       "comparisonTable": {
         "headers": [
@@ -48,7 +48,7 @@
         "rows": [
           [
             "Reputação",
-            "Ótima",
+            "Boa",
             "Ótima",
             "Ótima",
             "Ótima",
@@ -56,19 +56,19 @@
           ],
           [
             "Nota",
-            "8,5",
-            "8,5",
+            "7,9",
+            "8,4",
             "8,0",
             "8,3",
             "8,2"
           ],
           [
             "Reclamações recebidas",
-            "153",
-            "385",
+            "165",
+            "369",
             "516",
             "766",
-            "1.738"
+            "1.720"
           ],
           [
             "Respondidas",
@@ -79,101 +79,104 @@
             "99,9%"
           ],
           [
+            "Aguardando resposta",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
             "Tempo médio de resposta",
-            "2 dias e 11 h",
-            "2 dias e 15 h",
+            "2 dias e 7 h",
+            "2 dias e 10 h",
             "2 dias e 5 h",
             "1 dia e 8 h",
-            "2 dias e 22 h"
+            "2 dias e 13 h"
           ],
           [
             "Reclamações avaliadas",
-            "86",
-            "224",
+            "81",
+            "198",
             "301",
             "487",
-            "1.022"
+            "1.011"
           ],
           [
-            "Índice de solução (finalizadas e avaliadas)",
-            "89,5%",
-            "87,9%",
+            "Índice de solução (avaliadas)",
+            "82,7%",
+            "87,4%",
             "84,4%",
             "87,7%",
-            "86,7%"
+            "86,6%"
           ],
           [
             "Voltariam a fazer negócio (avaliadas)",
-            "74,4%",
+            "69,1%",
             "76,8%",
             "70,1%",
             "74,3%",
-            "72,3%"
+            "72,5%"
           ],
           [
             "Nota média do consumidor",
-            "7,63",
-            "7,63",
+            "6,89",
+            "7,55",
             "6,98",
             "7,43",
-            "7,23"
+            "7,26"
           ]
         ],
-        "caption": "Abas do perfil Simple Organic no Reclame Aqui, consultadas em 22/11/2026. A aba Geral cobre os últimos 3 anos. Solução e voltariam a fazer negócio contam só as reclamações avaliadas."
+        "caption": "Indicadores por aba do perfil Simple Organic no Reclame Aqui. A aba Geral reúne até três anos de histórico. Solução e voltariam a fazer negócio consideram apenas as reclamações avaliadas."
       },
       "postParagraphs": [
-        "Cada coluna descreve a sua janela e não garante o atendimento de um chamado novo. A aba Geral cobre até três anos e não se mistura com o semestre: quando este texto cita um motivo de reclamação, diz de qual aba ele vem."
+        "Cada coluna reflete sua própria janela de tempo. Na virada do semestre de junho a novembro de 2026, a nota de seis meses recuou para 7,9 (faixa Boa), enquanto os recortes de 12 meses (8,4), 2025 (8,0), 2024 (8,3) e Geral (8,2) permaneceram na faixa Ótima."
       ]
     },
     {
       "heading": "O que a nota e o selo medem, e o que não medem",
       "paragraphs": [
-        "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede textura, cheiro nem a qualidade dos produtos, e muda conforme novas reclamações entram e são avaliadas.",
-        "A Simple Organic está hoje na faixa Ótima, com nota 8,5 nos 6 e nos 12 meses. O selo RA1000, a reputação mais alta da plataforma, já esteve no histórico do perfil, mas não aparece na consulta de 22/11. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), ele exige cinco critérios ao mesmo tempo na mesma aba: pelo menos 50 avaliações, 90% ou mais de respostas, 90% ou mais de solução, nota do consumidor de 7 ou mais e 70% ou mais de quem voltaria a fazer negócio. Aqui o índice de solução ficou em 89,5% no semestre, abaixo dos 90%.",
-        "Há duas notas diferentes no perfil. A de 8,5 é a nota de reputação, calculada pela plataforma. A de 7,63 é a média que os próprios consumidores deram ao atendimento depois de encerrar a reclamação, e fica abaixo da outra em todas as abas.",
-        "O selo de Empresa Verificada é outra coisa: confirma quem é o dono do perfil, não é nota. A descrição no topo (\"vegana, matéria-prima orgânica, natural, cruelty-free e sem gênero\") é texto da própria empresa, não avaliação do Reclame Aqui."
+        "A nota do Reclame Aqui mede como a empresa atende quem registra uma queixa na plataforma: taxa de resposta, índice de solução, nota atribuída ao atendimento e intenção de recompra. Ela não avalia eficácia cosmética, textura nem adaptação na pele, e oscila conforme novos chamados são encerrados.",
+        "O perfil exibe o selo de Empresa Verificada (9 anos na plataforma e 17º lugar no ranking de e-commerce de cosméticos, beleza e estética), mas não carrega hoje o selo RA1000. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), o RA1000 exige simultaneamente pelo menos 50 avaliações, 90% de resposta, 90% de solução, nota do consumidor a partir de 7 e 70% de recompra na mesma aba, patamar que o semestre atual não alcançou em solução (82,7%), nota do consumidor (6,89) e recompra (69,1%).",
+        "Repare também na diferença entre as duas notas da tabela: 7,9 é a pontuação global calculada pelo algoritmo da plataforma nos 6 meses, enquanto 6,89 é a média direta que os consumidores deram ao atendimento após encerrar o chamado."
       ]
     },
     {
       "heading": "Pontos positivos identificados",
       "paragraphs": [
-        "Estes são os sinais favoráveis que o perfil mostrava:"
+        "Estes são os sinais favoráveis observados no perfil:"
       ],
       "bullets": [
-        "**Faixa Ótima nas cinco abas.** Nota 8,5 nos 6 e nos 12 meses, 8,0 em 2025, 8,3 em 2024 e 8,2 na Geral.",
-        "**Empresa Verificada e tempo de casa.** O perfil tem o selo de verificada e está no Reclame Aqui há 9 anos. Na consulta, aparecia em 8º lugar na categoria Maquiagens.",
-        "**Resposta.** 100% das reclamações foram respondidas nas quatro abas mais recentes (6 meses, 12 meses, 2025 e 2024), e 99,9% na Geral, com 2 aguardando. O tempo médio foi de 2 dias e 11 horas no semestre.",
-        "**Solução e recompra, nas avaliadas.** Das 86 reclamações avaliadas nos 6 meses, 89,5% foram consideradas resolvidas, e 74,4% dos autores voltariam a fazer negócio. Os dois índices valem só para quem reclamou e avaliou, não para todos os clientes.",
-        "**Menos reclamações recebidas.** O perfil registrou 766 em 2024 e 516 em 2025. É a comparação de dois números absolutos, sem o total de pedidos de cada ano."
+        "**Atendimento que responde tudo.** 100% das queixas foram respondidas nas abas de 6 meses, 12 meses, 2025 e 2024 (e 99,9% na Geral, com apenas 1 aguardando na leitura), em tempo médio de 2 dias e 7 horas no semestre.",
+        "**Histórico consistente em 12 meses e anos fechados.** A reputação segue Ótima nos 12 meses (8,4), em 2025 (8,0), em 2024 (8,3) e na Geral (8,2).",
+        "**Solução acima de 80% nas avaliadas.** Entre as 81 reclamações avaliadas no semestre, 82,7% foram marcadas como resolvidas (e 87,4% nos 12 meses).",
+        "**Empresa Verificada e CNPJ confirmado.** O selo confirma a titularidade do cadastro, com o mesmo CNPJ do site oficial."
       ],
       "postParagraphs": [
-        "As 153 reclamações do semestre, as 385 dos 12 meses e as 1.738 da aba Geral são totais absolutos. Sem o total de pedidos da loja no mesmo período, eles não viram proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
+        "As 165 reclamações do semestre e as 1.720 da aba Geral são números absolutos: sem o total de pedidos despachados pela marca no mesmo período, não indicam taxa percentual de problemas."
       ]
     },
     {
       "heading": "Pontos de atenção e principais queixas",
       "paragraphs": [
-        "Os motivos de reclamação ficam na aba Geral, que reúne até três anos, e não no semestre da tabela. Nessa aba, atraso na entrega é a queixa mais comum, com 21,86% dos principais problemas. Nas categorias, a maior fatia é Cosméticos naturais, com 33,72%, seguida de Produtos Naturais, com 29,92%, o que é o que a loja vende.",
-        "As reclamações mais recentes que listamos na primeira consulta contam o resto da história. Entre as últimas oito, apareceram: conta-gotas de sérum que chegou quebrado ou torto (duas vezes), produto reformulado com embalagem e quantidade novas, pedido de devolução feito no dia do recebimento, pedido que não deu para cancelar junto com tampa de creme que quebra, pedido não recebido e o mesmo produto pela metade do preço logo depois da compra. Todas tinham resposta da loja.",
-        "Parte dessas queixas trata de frasco, tampa e reformulação, não só de entrega. Ao receber um sérum, confira o conta-gotas e fotografe o estado em que chegou antes de usar.",
-        "Uma das reclamações de conta-gotas veio de compra na loja oficial da Simple na Shopee. O perfil do Reclame Aqui junta pedidos de todos os canais, então a nota não é só do site. Guarde onde comprou: o pedido da Shopee se resolve primeiro na Shopee, e o do site, no atendimento do site."
+        "No semestre mais recente, a passagem da faixa Ótima para Boa acompanha uma parcela menor de clientes avaliadores dispostos a voltar a comprar (69,1%, frente a 76,8% nos 12 meses). Na aba Geral (até três anos), o principal motivo apontado é atraso na entrega, com 21,5% dos problemas (370 registros), seguido por produto não recebido (278), produto com defeito (263) e alergia (219).",
+        "Entre os relatos abertos recentemente na consulta, apareceram pedidos pagos em novembro ainda sem envio, dificuldade de retorno rápido no SAC, tampa ou conta-gotas quebrado e questionamento sobre oxidação de sérum de vitamina C.",
+        "Lembre ainda que o perfil do Reclame Aqui concentra queixas do site oficial, de marketplaces (como Shopee) e de lojas físicas: guarde sempre o comprovante do canal exato onde comprou, porque cada canal segue fila própria de atendimento."
       ]
     },
     {
       "heading": "Como a loja responde e o que conferir antes de comprar",
       "paragraphs": [
-        "No Reclame Aqui, a loja responde: na aba de 6 meses, o tempo médio foi de 2 dias e 11 horas, contra 1 dia e 8 horas em 2024. A nota do consumidor, que avalia a resposta recebida, foi 7,63 no semestre.",
-        "Quem compra no site resolve o pedido pelos canais da própria Simple Organic. A loja publica que o pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento, por PAC, Sedex ou JadLog, e que em ações grandes, como a Clean Friday, o prazo pode chegar a 5 dias úteis. A troca por preferência e a desistência valem por 7 dias corridos depois do recebimento, com o produto na embalagem original, sem uso e com o lacre inviolado, pedidas por e-mail ao atendimento com o número do pedido. Defeito é outro caso: peça ao atendimento, com as fotos.",
-        "O FAQ do site separa o pedido online do pedido feito numa loja física, que tem WhatsApp e e-mail próprios na página Onde encontrar. Se o seu caso é da loja física, fale com a loja; se é do site, com o atendimento do site. A empresa, o CNPJ, as lojas físicas e as regras de troca estão em [Simple Organic é confiável?](/reviews/simple-organic-e-confiavel).",
-        "O que guardar do pedido: o número, o CPF da compra, o canal onde comprou (site, Shopee ou loja física) e as fotos do frasco e do conta-gotas como chegaram, tiradas ao abrir a caixa."
+        "Para compras feitas em simpleorganic.com.br, a loja informa prazo de faturamento e despacho de 3 a 5 dias úteis após a confirmação do pagamento, somado ao transporte por PAC, Sedex ou JadLog. A desistência ou troca por preferência vale por 7 dias corridos após o recebimento, exigindo embalagem original, sem uso e lacre inviolado pelo e-mail shop@simpleorganic.com.br; já defeito de embalagem ou produto segue atendimento próprio com fotos.",
+        "Pedidos feitos em lojas físicas têm WhatsApp e e-mail separados na página Onde encontrar. Os dados societários, a participação da Hypera Pharma e as regras completas estão em [Simple Organic é confiável?](/reviews/simple-organic-e-confiavel).",
+        "Ao receber a caixa, fotografe o lacre, a tampa, o conta-gotas e o aspecto do líquido antes do primeiro uso, guardando o número do pedido."
       ]
     },
     {
       "heading": "Vale a pena comprar na Simple Organic?",
       "paragraphs": [
-        "Pelo Reclame Aqui, o atendimento a quem reclama é bom: faixa Ótima nas cinco abas, todas as reclamações respondidas nas quatro mais recentes, solução de 89,5% entre as avaliadas no semestre e menos reclamações em 2025 do que em 2024. Os pontos de atenção são o atraso na entrega, que lidera a aba Geral, e os relatos de conta-gotas quebrado: vale conferir o prazo de despacho e fotografar o frasco ao receber.",
-        "O Em Casa com Cecília tem parceria com a Simple Organic e pode receber comissão pelas compras com o S-EMCASACOMCECILIA, o [cupom Simple Organic](/cupons/simple-organic): 5% OFF na loja online. Os números deste artigo vêm do perfil público no Reclame Aqui e não mudam por causa disso.",
-        "No teste de 22/11, um carrinho de R$ 68,40 foi a R$ 64,98 com o código, e o checkout não mostrou desconto no Pix. O passo a passo está em [Cupom Simple Organic: como usar](/reviews/cupom-simple-organic-como-usar). Entrando pelo botão da parceria, o código já vem aplicado na home; por página de produto, copie o código e cole no campo de desconto do checkout. O código é da loja online, não das lojas físicas nem das farmácias."
+        "Pelo histórico no Reclame Aqui, o suporte responde praticamente todas as demandas e resolve mais de quatro em cada cinco queixas avaliadas, mas a entrega e eventuais avarias de frasco ou tampa pedem folga de prazo e conferência imediata ao abrir o pacote.",
+        "Se decidir comprar na loja online, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF (podemos receber comissão pelas compras com o código, sem qualquer influência nos dados públicos acima). Confira se o desconto aparece no resumo do pedido e, se faltar, aplique o código no campo de cupom do checkout; o passo a passo está em [como usar o cupom da Simple Organic](/reviews/cupom-simple-organic-como-usar)."
       ],
       "images": [
         {
@@ -189,11 +192,11 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual a nota da Simple Organic no Reclame Aqui? A reputação é Ótima, com nota 8,5 nas abas de 6 e de 12 meses e 8,2 na Geral. A média que os consumidores deram ao atendimento é 7,63 no semestre.",
-        "A Simple Organic tem selo RA1000? Hoje não: o perfil está na faixa Ótima. O selo já apareceu no histórico, e o Reclame Aqui o dá a quem cumpre cinco critérios ao mesmo tempo, entre eles 90% ou mais de solução, que na aba de 6 meses ficou em 89,5%.",
-        "A Simple Organic responde às reclamações no Reclame Aqui? Sim: todas as reclamações das abas de 6 meses, 12 meses, 2025 e 2024 foram respondidas, e 99,9% na Geral. O tempo médio no semestre foi de 2 dias e 11 horas.",
-        "Do que as pessoas reclamam da Simple Organic? Na aba Geral, atraso na entrega é o problema mais citado, com 21,86%. Nas reclamações recentes aparecem também conta-gotas quebrado, produto reformulado e pedido que não deu para cancelar.",
-        "O que fazer se o pedido da Simple Organic atrasar ou chegar com defeito? Fale com o atendimento da loja, com o número do pedido e as fotos do produto e do conta-gotas como chegaram. A troca por preferência e a desistência valem por 7 dias corridos do recebimento, com o lacre inviolado; defeito tem caminho próprio."
+        "Qual a nota da Simple Organic no Reclame Aqui? Na leitura mais recente, o perfil registra reputação Boa e nota 7,9 na aba de 6 meses, e reputação Ótima nos 12 meses (8,4), em 2025 (8,0) e na Geral (8,2).",
+        "A Simple Organic tem selo RA1000? Hoje não: o perfil traz o selo de Empresa Verificada, mas está na faixa Boa nos 6 meses, abaixo dos critérios simultâneos de 90% de solução e 70% de recompra exigidos pelo RA1000.",
+        "A Simple Organic responde às reclamações no Reclame Aqui? Sim: respondeu 100% das queixas nas abas de 6 meses, 12 meses, 2025 e 2024, com tempo médio de 2 dias e 7 horas no semestre.",
+        "Do que as pessoas mais reclamam da Simple Organic? Na aba Geral, atraso na entrega lidera com 21,5% dos registros, seguido por produto não recebido e produto com defeito (como tampa ou conta-gotas avariado).",
+        "O que fazer se o pedido atrasar ou chegar com defeito? Acione o atendimento do site oficial (shop@simpleorganic.com.br) informando o número do pedido e anexando fotos da embalagem e do frasco logo ao receber."
       ]
     }
   ],
@@ -201,16 +204,16 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Você compra na loja online, guarda o número do pedido e aceita esperar de 3 a 5 dias úteis até o despacho.",
-      "Você confere a reputação do perfil no dia da compra, porque a faixa e os índices mudam com o tempo."
+      "Você compra na loja online, guarda o número do pedido e deixa margem para os 3 a 5 dias úteis de despacho antes do prazo da transportadora.",
+      "Você fotografa o frasco e o conta-gotas ao abrir a caixa e acompanha o rastreio."
     ],
     "skipIf": [
-      "Um atraso de entrega estraga a compra, porque é a queixa mais comum do perfil.",
-      "Você precisa contar com cancelamento imediato antes do envio e ainda não confirmou o procedimento com a loja."
+      "Você tem data rígida em cima da hora e não pode correr risco de atraso na entrega.",
+      "Você espera devolver um cosmético depois de abrir o lacre por simples preferência pessoal."
     ]
   },
   "cta": {
-    "text": "Se for comprar, entre na loja online pelo botão, confira o 5% do S-EMCASACOMCECILIA no carrinho e guarde o número do pedido.",
+    "text": "Se for comprar, entre na loja online pelo botão e confira se os 5% do S-EMCASACOMCECILIA aparecem no resumo do checkout antes de pagar.",
     "label": "Ir para a Simple Organic com o cupom",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
