@@ -5928,7 +5928,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'A loja dá frete grátis na Entrega Normal a partir de R$ 199 em produtos, contados depois do cupom, então o desconto pode deixar o pedido abaixo do mínimo. No nosso teste, um carrinho de R$ 209,80 tinha frete grátis; com o código, foi a R$ 188,82 mais R$ 9,77 de frete Expresso para São Paulo, R$ 198,59 no total, ainda menos que sem o cupom. Com R$ 221,12 ou mais em produtos, os 10% não tiram o frete grátis. Confira sempre o frete do seu CEP no checkout.',
+          'A loja dá frete grátis na Entrega Normal a partir de R$ 199 em produtos, contados depois do cupom, então o desconto pode deixar o pedido abaixo do mínimo. No nosso teste, um carrinho de R$ 209,80 tinha frete grátis; com o código, foi a R$ 188,82 e passou a pagar frete para São Paulo: R$ 11,09 na Entrega Normal ou R$ 9,77 na Expressa. Com a Expressa, o total ficou em R$ 198,59, ainda menos que sem o cupom. Com R$ 221,12 ou mais em produtos, os 10% não tiram o frete grátis. Confira sempre o frete do seu CEP no checkout.',
       },
       {
         question: 'Como funciona a troca na Pink Cheeks?',
