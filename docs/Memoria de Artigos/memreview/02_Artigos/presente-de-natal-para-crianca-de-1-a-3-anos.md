@@ -81,7 +81,7 @@ O artigo responde a uma pergunta de compra: **o que dar a uma criança de 1 a 3 
 - **Até R$ 100:** carrinho Jacaré e carrinho Dinossauro (R$ 89,90). Sem idade na ficha. Só 2 itens: sugestão de juntar esta faixa com "até R$ 150" (pergunta 3).
 - **Até R$ 150:** Cavalo (R$ 129,90); Alfabeto de Encaixe e Alfabeto Crocodilo (R$ 119,90, sem idade); linha "Cortando" (R$ 149,90, sem idade).
 - **Até R$ 200:** Vilarejo (R$ 199,90, 18 meses); bichos de puxar (R$ 199,90, sem idade); Chocalho de Ursinho (R$ 169,90, sem idade).
-- **Até R$ 250:** Aramado Foguete (R$ 229,90, 12 meses ou mais); Temperos e Saladas e Frutas Diversas (R$ 229,90, sem idade); Carretinha de Encaixe (R$ 249,90, acima de 3 anos).
+- **Até R$ 250:** Aramado Foguete (R$ 229,90, 12 meses ou mais); Temperos e Saladas e Frutas Diversas (R$ 229,90, sem idade); Carretinha de Encaixe (R$ 249,90, acima de 3 anos; saiu do artigo em 03/12).
 - **Até R$ 300:** Minha Horta e Kit Feirinha (R$ 259,90, sem idade); Kit Pizzaiolo e Bolo de Aniversário (R$ 299,90, sem idade); Kit Batedeira (R$ 299,90, 3 anos).
 - **Até R$ 400:** Mesa Musical e Floresta Aramada (R$ 399,90, 12 meses); Cidadela (R$ 399,90, 18 meses); Caixa Registradora e Super Cafeteria (R$ 399,90, 3 anos). Cozinha e mercadinho começam em R$ 329,90: o preço de cada item a conferir na releitura (pendência 3).
 - **Acima de R$ 400:** cozinha e mercadinho que passam de R$ 400 de tabela, por item. A leitura só deu o intervalo (R$ 329,90 a R$ 699,90), não o preço de cada um. Nenhum item desta faixa entra no texto antes da releitura.
