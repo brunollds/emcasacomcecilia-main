@@ -394266,7 +394266,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Depende de quantos frascos você leva. Com o CECILIALINHARES, que dá 10% OFF na Barbour's, o kit das seis fragrâncias Homme sai por R$ 224,91, abaixo dos R$ 229,90 do kit de seis da Primacial, antes do frete. Em um frasco e no trio, a Primacial custa menos; no duo, a diferença é de um centavo."
+          "Depende de quantos frascos você leva. Com o CECILIALINHARES, que dá 10% OFF na Barbour's, o kit das seis fragrâncias Homme sai mais barato que o equivalente da Primacial, antes do frete. Em um frasco e no trio, a Primacial custa menos; no duo, a diferença é de um centavo. Mas a regra de frete grátis favorece a Barbour's."
         ]
       },
       {
