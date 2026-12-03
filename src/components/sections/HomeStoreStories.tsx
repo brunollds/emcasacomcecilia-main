@@ -66,12 +66,17 @@ export function HomeStoreStories({ tabs, ceciliaPanel, ceciliaPhoto, copy, defau
   );
   // O lado de entrada da última troca. A aba que abre com a página não anima: null até a primeira.
   const [entryFrom, setEntryFrom] = useState<TabDirection | null>(null);
+  // As imagens de um painel só entram no HTML quando ele abre: o HTML do servidor leva as da aba que abre com a
+  // página, e a aba aberta pelo clique segue com as dela depois de fechada. O texto, os códigos e os links de todos
+  // os painéis continuam no HTML; só as fotos e os logos das abas fechadas ficam de fora (eram ~1,8 MB de srcset).
+  const [visited, setVisited] = useState<ReadonlySet<string>>(() => new Set([defaultTab]));
 
   function select(tabId: string, direction: TabDirection) {
     if (tabId === selected) return;
     window.history.replaceState(null, '', `#${getTabAnchor(tabId)}`);
     window.dispatchEvent(new Event(TAB_CHANGE_EVENT));
     setEntryFrom(direction);
+    setVisited((seen) => (seen.has(tabId) ? seen : new Set(seen).add(tabId)));
     trackEvent('home_store_select', getHomeStoreSelectParameters(tabId));
   }
 
@@ -106,26 +111,39 @@ export function HomeStoreStories({ tabs, ceciliaPanel, ceciliaPhoto, copy, defau
           hidden={selected !== tab.slug}
           className={panelClass}
         >
-          <StorePanel tab={tab} eager={tab.slug === defaultTab} copy={copy} />
+          <StorePanel
+            tab={tab}
+            eager={tab.slug === defaultTab}
+            showImages={selected === tab.slug || visited.has(tab.slug)}
+            copy={copy}
+          />
         </div>
       ))}
     </section>
   );
 }
 
-function StorePanel({ tab, eager, copy }: { tab: HomeStoreTab; eager: boolean; copy: HomeCopy }) {
+function StorePanel({ tab, eager, showImages, copy }: { tab: HomeStoreTab; eager: boolean; showImages: boolean; copy: HomeCopy }) {
   const [current, setCurrent] = useState(0);
   const count = tab.articles.length;
   const move = (step: number) => setCurrent((index) => (index + step + count) % count);
 
   return (
     <div className="flex flex-col gap-4 md:gap-[22px]">
-      <StoreCodeBanner tab={tab} copy={copy} />
+      <StoreCodeBanner tab={tab} showImages={showImages} copy={copy} />
       <div className="flex flex-col gap-5 lg:flex-row lg:items-start">
         {count > 0 ? (
-          <ArticleStory article={tab.articles[current]} index={current} count={count} onMove={move} eager={eager} copy={copy} />
+          <ArticleStory
+            article={tab.articles[current]}
+            index={current}
+            count={count}
+            onMove={move}
+            eager={eager}
+            showImage={showImages}
+            copy={copy}
+          />
         ) : null}
-        <ArticleList tab={tab} current={current} onPick={setCurrent} />
+        <ArticleList tab={tab} current={current} onPick={setCurrent} showImages={showImages} />
       </div>
     </div>
   );
@@ -133,27 +151,32 @@ function StorePanel({ tab, eager, copy }: { tab: HomeStoreTab; eager: boolean; c
 
 // Dentro do prazo de um código com prazo, o recorte mostra ele e o desconto dele no lugar do código de sempre; fora
 // dos prazos, o de sempre. A troca acontece sozinha no navegador quando o prazo começa ou acaba.
-function StoreCodeBanner({ tab, copy }: { tab: HomeStoreTab; copy: HomeCopy }) {
+function StoreCodeBanner({ tab, showImages, copy }: { tab: HomeStoreTab; showImages: boolean; copy: HomeCopy }) {
   const limitedCodes = tab.limitedCodes ?? [];
-  if (limitedCodes.length === 0) return <CodeBanner tab={tab} copy={copy} />;
+  if (limitedCodes.length === 0) return <CodeBanner tab={tab} showImage={showImages} copy={copy} />;
 
   const windows = limitedCodes.map(({ startsAt, endsAt }) => ({ from: startsAt, until: endsAt }));
   return (
     <>
       {limitedCodes.map((item) => (
         <CampaignWindow key={item.startsAt} from={item.startsAt} until={item.endsAt} hiddenInHtml={!item.inHtml}>
-          <CodeBanner tab={{ ...tab, code: item.code, discount: item.discount, copyAria: item.copyAria }} deadline={item.deadline} copy={copy} />
+          <CodeBanner
+            tab={{ ...tab, code: item.code, discount: item.discount, copyAria: item.copyAria }}
+            deadline={item.deadline}
+            showImage={showImages}
+            copy={copy}
+          />
         </CampaignWindow>
       ))}
       <OutsideCampaignWindows windows={windows} hiddenInHtml={limitedCodes.some((item) => item.inHtml)}>
-        <CodeBanner tab={tab} copy={copy} />
+        <CodeBanner tab={tab} showImage={showImages} copy={copy} />
       </OutsideCampaignWindows>
     </>
   );
 }
 
 // O recorte do código: parte laranja com logo, rótulo e oferta; parte creme com o código e os links.
-function CodeBanner({ tab, deadline, copy }: { tab: HomeStoreTab; deadline?: string; copy: HomeCopy }) {
+function CodeBanner({ tab, deadline, showImage, copy }: { tab: HomeStoreTab; deadline?: string; showImage: boolean; copy: HomeCopy }) {
   const titleId = `titulo-${getTabAnchor(tab.slug)}`;
 
   return (
@@ -163,7 +186,7 @@ function CodeBanner({ tab, deadline, copy }: { tab: HomeStoreTab; deadline?: str
     >
       <div className="relative flex items-center gap-3.5 border-b-[3px] border-dashed border-marinho bg-laranja p-4 md:gap-5 md:border-e-[3px] md:border-b-0 md:px-7 md:py-5">
         <span className="relative flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-marinho bg-creme md:size-[76px]">
-          <StoreMark tab={tab} imageClassName="h-1/2 w-[68%]" sizes="(min-width: 768px) 60px, 44px" />
+          {showImage ? <StoreMark tab={tab} imageClassName="h-1/2 w-[68%]" sizes="(min-width: 768px) 60px, 44px" /> : null}
         </span>
         <div className="flex min-w-0 flex-col gap-1.5">
           <h2 id={titleId} className="font-condensada text-[26px] leading-none font-black text-marinho font-stretch-extra-condensed md:text-[34px]">
@@ -241,10 +264,11 @@ type ArticleStoryProps = {
   count: number;
   onMove: (step: number) => void;
   eager: boolean;
+  showImage: boolean;
 };
 
 // Só no desktop: o artigo atual em destaque, com cores alternadas como no canvas.
-function ArticleStory({ article, index, count, onMove, eager, copy }: ArticleStoryProps & { copy: HomeCopy }) {
+function ArticleStory({ article, index, count, onMove, eager, showImage, copy }: ArticleStoryProps & { copy: HomeCopy }) {
   const dark = index % 2 === 1;
   // A primeira imagem da aba que abre com a página é a do LCP no desktop: carrega já e com prioridade.
   const eagerImage = eager && index === 0;
@@ -253,7 +277,7 @@ function ArticleStory({ article, index, count, onMove, eager, copy }: ArticleSto
   return (
     <article className="hidden min-w-0 flex-[1_1_420px] flex-col overflow-hidden rounded-[14px] border-2 border-marinho bg-white lg:flex">
       <div className="relative h-[300px] bg-creme">
-        {article.image ? (
+        {article.image && showImage ? (
           // Abaixo de 1024 px o story fica escondido; o sizes de 1px faz o navegador baixar a menor versão.
           <Image
             src={article.image}
@@ -315,7 +339,17 @@ function ArticleStory({ article, index, count, onMove, eager, copy }: ArticleSto
 }
 
 // No desktop cada item leva o story até ele; abaixo de 1024 px, sem story, o item é o link do artigo.
-function ArticleList({ tab, current, onPick }: { tab: HomeStoreTab; current: number; onPick: (index: number) => void }) {
+function ArticleList({
+  tab,
+  current,
+  onPick,
+  showImages,
+}: {
+  tab: HomeStoreTab;
+  current: number;
+  onPick: (index: number) => void;
+  showImages: boolean;
+}) {
   return (
     <div className="w-full self-start overflow-hidden rounded-[14px] border-2 border-marinho bg-white lg:w-auto lg:flex-[1_1_340px]">
       <h3 className="bg-marinho px-4 py-3.5 font-condensada text-2xl leading-none font-black text-amarelo-cupom font-stretch-extra-condensed lg:text-[28px]">
@@ -336,7 +370,7 @@ function ArticleList({ tab, current, onPick }: { tab: HomeStoreTab; current: num
                   index === current ? 'bg-creme' : 'bg-white hover:bg-creme/60'
                 } ${FOCUS_INSET}`}
               >
-                <ArticleThumb article={article} className="h-[52px] w-16" />
+                <ArticleThumb article={article} showImage={showImages} className="h-[52px] w-16" />
                 <ArticleText article={article} />
               </button>
               <TrackedHomeLink
@@ -345,7 +379,7 @@ function ArticleList({ tab, current, onPick }: { tab: HomeStoreTab; current: num
                 linkLabel={article.title}
                 className={`flex items-center gap-3 px-4 py-3 text-marinho lg:hidden ${FOCUS_INSET}`}
               >
-                <ArticleThumb article={article} className="h-14 w-[72px]" />
+                <ArticleThumb article={article} showImage={showImages} className="h-14 w-[72px]" />
                 <ArticleText article={article} />
               </TrackedHomeLink>
             </li>
@@ -368,11 +402,11 @@ function ArticleList({ tab, current, onPick }: { tab: HomeStoreTab; current: num
   );
 }
 
-function ArticleThumb({ article, className }: { article: HomeStoreArticle; className: string }) {
+function ArticleThumb({ article, showImage, className }: { article: HomeStoreArticle; showImage: boolean; className: string }) {
   const look = cardImageLook(article.imageFit, article.imagePosition, 'p-1');
   return (
     <span className={`relative shrink-0 overflow-hidden rounded-md bg-creme ${className}`}>
-      {article.image ? (
+      {article.image && showImage ? (
         <Image src={article.image} alt="" fill sizes="72px" className={look.className} style={look.style} />
       ) : null}
     </span>
