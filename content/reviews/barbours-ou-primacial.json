@@ -1,0 +1,346 @@
+{
+  "id": 1641,
+  "slug": "barbours-ou-primacial",
+  "locale": "pt",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "3 de dezembro de 2026",
+  "publishedAtISO": "2026-12-03",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "CECILIALINHARES",
+  "affiliate": "barbours",
+  "type": "Comparativo",
+  "title": "Barbour's ou Primacial: qual body splash masculino escolher?",
+  "seoTitle": "Barbour's ou Primacial: qual body splash masculino?",
+  "description": "Body splash masculino da Barbour's e da Primacial lado a lado: os pares de Sauvage e MYSLF, as notas de cada um e quanto sai levar um, dois, três ou seis frascos.",
+  "metaDescription": "O CECILIALINHARES dá 10% OFF na Barbour's Beauty. Compare o body splash masculino dela e o da Primacial pelas notas, pela referência e pelo preço do kit.",
+  "image": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+  "imageAlt": "Frascos dos body splashes Bold Homme e Urban Homme, da Barbour’s Beauty, sobre fundo branco. A capa pergunta «Barbour’s ou Primacial?».",
+  "cta": {
+    "text": "Abra o site pelo botão, monte o carrinho e clique em Finalizar a compra. No checkout, abra Inserir cupom de desconto, digite CECILIALINHARES no campo Cupom (opcional) e clique em Adicionar. Confira a linha Descontos antes de pagar.",
+    "label": "Ir para a Barbour's",
+    "url": "https://barbours.gogroup.com.br/emcasacomcecilia",
+    "sponsored": true
+  },
+  "editorialNote": "Comissão pelo cupom da Barbour's; a Primacial não é parceira. Não usamos os produtos.",
+  "relatedArticles": [
+    {
+      "slug": "barbours-body-splash-masculino"
+    },
+    {
+      "slug": "barbours-ou-wepink"
+    },
+    {
+      "slug": "barbours-body-splash-inspiracoes"
+    },
+    {
+      "slug": "cupom-barbours-como-usar"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Barbour's: quer as seis fragrâncias Homme num kit só, com o CECILIALINHARES.",
+      "Barbour's: procura as referências Acqua di Giò Elixir ou Imagination, no Ocean Homme e no Signature Homme.",
+      "Primacial: quer Sauvage e MYSLF juntos, num duo que já vem pronto."
+    ],
+    "skipIf": [
+      "Barbour's: vai levar só um frasco e decide pelo menor preço.",
+      "Nas duas: espera cheiro igual ao do perfume citado, que nenhuma das lojas promete."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Depende de quantos frascos você leva. Com o CECILIALINHARES, que dá 10% OFF na Barbour's, o kit das seis fragrâncias Homme sai por R$ 224,91, abaixo dos R$ 229,90 do kit de seis da Primacial, antes do frete. Em um frasco e no trio, a Primacial custa menos; no duo, a diferença é de um centavo."
+      ]
+    },
+    {
+      "heading": "Quais fragrâncias têm par nas duas marcas",
+      "paragraphs": [
+        "Só duas referências aparecem nas duas marcas: Sauvage, da Dior, e MYSLF, da Yves Saint Laurent. As duas lojas vendem body splash masculino de 200 ml (na Primacial, a linha se chama Body Man) e, na maior parte das fragrâncias, dizem em qual perfume cada uma se inspira. As notas abaixo são as que cada loja publica."
+      ],
+      "comparisonTable": {
+        "caption": "Referência e notas como cada loja publica. Na Barbour's, as notas estão nas imagens da página; na Primacial, na pirâmide olfativa da ficha.",
+        "headers": [
+          "Sauvage e MYSLF",
+          "Barbour's",
+          "Primacial"
+        ],
+        "rows": [
+          [
+            "Sauvage: frasco",
+            "[Bold Homme](https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml), “Sauvage - Dior”, sem dizer a versão",
+            "Barbarius, “Sauvage EDT (2015)”"
+          ],
+          [
+            "Sauvage: saída",
+            "maçã, toranja e bergamota",
+            "bergamota, mandarina e sálvia"
+          ],
+          [
+            "Sauvage: corpo",
+            "elemi, cedro, vetiver, lavanda e pimenta-rosa",
+            "lavanda, folhas de violeta e cedro"
+          ],
+          [
+            "Sauvage: fundo",
+            "musk, patchouli, labdanum e musgo de carvalho",
+            "vetiver, sândalo, âmbar e musk"
+          ],
+          [
+            "MYSLF: frasco",
+            "[Urban Homme](https://www.thebarboursbeauty.com.br/products/body-splash-urban-homme-desodorante-colonia-200ml)",
+            "Enigma, “MYSLF”"
+          ],
+          [
+            "MYSLF: saída",
+            "bergamota e maçã",
+            "bergamota"
+          ],
+          [
+            "MYSLF: corpo",
+            "lavanda, flor de laranjeira e gerânio",
+            "flor de laranjeira"
+          ],
+          [
+            "MYSLF: fundo",
+            "fava tonka, âmbar, patchouli, musk e baunilha",
+            "âmbar cinzento e patchouli"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "No par do Sauvage, bergamota, lavanda, cedro, vetiver e musk aparecem nas duas listas. Entre as notas que só uma publica estão maçã, toranja e pimenta-rosa na Barbour's, e mandarina, sálvia e folhas de violeta na Primacial. No par do MYSLF, a lista da Barbour's é mais longa, e bergamota, flor de laranjeira e patchouli estão nas duas.",
+        "As notas publicadas não dizem qual frasco se parece mais com o perfume citado nem quanto cada um dura na pele, e este guia também não diz. As notas de toda a linha da Barbour's estão no [guia do body splash masculino](/reviews/barbours-body-splash-masculino)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/barbours/barbours-body-splash-inspiracoes-bold-homme.webp",
+          "alt": "Frasco do body splash Bold Homme, de 200 ml, da Barbour’s Beauty, em foto oficial sobre fundo branco.",
+          "caption": "Body Splash Bold Homme, 200 ml, o par do Sauvage na Barbour's. Foto: Barbour's Beauty.",
+          "objectFit": "contain",
+          "aspectRatio": 1,
+          "href": "https://www.thebarboursbeauty.com.br/products/body-splash-bold-homme-desodorante-colonia-200ml"
+        }
+      ]
+    },
+    {
+      "heading": "Bleu e 212: por que não formam par",
+      "paragraphs": [
+        "Seduction e Blunn têm notas em comum, mas a Primacial não identifica o perfume que inspirou o Blunn. Já Midnight e Midtown citam versões diferentes da linha 212.",
+        "O [Seduction Homme](https://www.thebarboursbeauty.com.br/products/body-splash-seduction-homme-desodorante-colonia-200ml) da Barbour's cita “Bleu - Chanel”. O Blunn da Primacial diz só “Inspirado no Importado”, sem o nome do perfume. As listas de notas se parecem: toranja, gengibre, noz-moscada, jasmim, cedro e sândalo aparecem nas duas. Como a Primacial não nomeia a referência, dá para dizer só que as notas se parecem.",
+        "O [Midnight Homme](https://www.thebarboursbeauty.com.br/products/body-splash-midnight-homme-desodorante-colonia-200ml) e o Midtown não são par. A Barbour's cita o “212 Vip Black”. A Primacial cita “212 Men” na ficha do Midtown e “212 VIP Men” na página do kit. São versões diferentes da linha 212. As duas listas dividem bergamota, lavanda, musk, fava tonka e baunilha. A diferença publicada está em maçã, anis e agulhas de pinho no Midnight, e em manjericão, gardênia e cardamomo no Midtown.",
+        "O Ocean Homme (Acqua di Giò Elixir) e o Signature Homme (Imagination) ficam sem par: a linha Body Man, da Primacial, não traz essas duas referências."
+      ]
+    },
+    {
+      "heading": "Quanto custa levar 1, 2, 3 ou 6 frascos",
+      "paragraphs": [
+        "A resposta muda com a quantidade de frascos. O [cupom Barbour's](/cupons/barbours) entra no checkout e já está na quarta coluna; a Primacial não tem código nosso."
+      ],
+      "comparisonTable": {
+        "caption": "Preço de venda nos sites oficiais em 2 de dezembro de 2026 (na Barbour's, durante a campanha de Natal), frascos de 200 ml, antes do frete. O CECILIALINHARES foi testado no checkout da Barbour's com um frasco, um duo, um trio e o kit de seis; o valor dos dois frascos avulsos é conta de 10%.",
+        "headers": [
+          "O que leva",
+          "Primacial",
+          "Barbour's",
+          "Barbour's com o código",
+          "Quem custa menos"
+        ],
+        "rows": [
+          [
+            "1 frasco",
+            "R$ 45,90",
+            "R$ 59,90",
+            "R$ 53,91",
+            "Primacial, por R$ 8,01"
+          ],
+          [
+            "2 frascos em kit",
+            "R$ 89,90",
+            "R$ 99,90",
+            "R$ 89,91",
+            "Diferença de R$ 0,01"
+          ],
+          [
+            "Sauvage + MYSLF",
+            "R$ 89,90 (duo)",
+            "R$ 119,80 (2 avulsos)",
+            "R$ 107,82",
+            "Primacial, por R$ 17,92"
+          ],
+          [
+            "3 frascos em kit",
+            "R$ 109,90",
+            "R$ 139,90",
+            "R$ 125,91",
+            "Primacial, por R$ 16,01"
+          ],
+          [
+            "6 frascos em kit",
+            "R$ 229,90",
+            "R$ 249,90",
+            "R$ 224,91",
+            "Barbour's, por R$ 4,99"
+          ]
+        ]
+      },
+      "simulator": {
+        "title": "Simulador: o carrinho da Barbour's com o código, por quantidade",
+        "scenarios": [
+          {
+            "label": "1 frasco",
+            "lines": [
+              {
+                "label": "Frasco avulso de 200 ml",
+                "value": "R$ 59,90"
+              },
+              {
+                "label": "CECILIALINHARES (10%)",
+                "value": "− R$ 5,99",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total na Barbour's",
+            "totalValue": "R$ 53,91",
+            "note": "Na Primacial, o frasco avulso custava R$ 45,90, ou R$ 8,01 a menos."
+          },
+          {
+            "label": "2 frascos",
+            "lines": [
+              {
+                "label": "Duo Bold Homme + Seduction Homme",
+                "value": "R$ 99,90"
+              },
+              {
+                "label": "CECILIALINHARES (10%)",
+                "value": "− R$ 9,99",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total na Barbour's",
+            "totalValue": "R$ 89,91",
+            "note": "Na Primacial, o duo custava R$ 89,90. A diferença é de um centavo."
+          },
+          {
+            "label": "3 frascos",
+            "lines": [
+              {
+                "label": "Kit Clássicos Masculinos",
+                "value": "R$ 139,90"
+              },
+              {
+                "label": "CECILIALINHARES (10%)",
+                "value": "− R$ 13,99",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total na Barbour's",
+            "totalValue": "R$ 125,91",
+            "note": "Na Primacial, o trio custava R$ 109,90, ou R$ 16,01 a menos antes do frete."
+          },
+          {
+            "label": "6 frascos",
+            "lines": [
+              {
+                "label": "Kit com as seis fragrâncias Homme",
+                "value": "R$ 249,90"
+              },
+              {
+                "label": "CECILIALINHARES (10%)",
+                "value": "− R$ 24,99",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total na Barbour's",
+            "totalValue": "R$ 224,91",
+            "note": "Na Primacial, o kit de seis custava R$ 229,90. A Barbour's sai R$ 4,99 abaixo."
+          }
+        ]
+      },
+      "postParagraphs": [
+        "Por frasco, o trio sai a R$ 36,63 na Primacial e a R$ 41,97 na Barbour's com o código. No kit de seis, R$ 38,32 na Primacial e R$ 37,49 na Barbour's.",
+        "Os kits não trazem as mesmas fragrâncias. O trio de R$ 109,90 da Primacial leva Barbarius, Midtown e Enigma. O [Kit Clássicos Masculinos](https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme) da Barbour's leva Bold, Seduction e Ocean, e só coincide com o trio da Primacial no Sauvage; o outro trio da Barbour's (Signature, Midnight e Urban) só coincide no MYSLF. No [kit de seis da Barbour's](https://www.thebarboursbeauty.com.br/products/kit-6-body-splash-desodorante-colonia-200ml-signature-homme-midnight-homme-urban-homme-ocean-homme-seduction-homme-e-bold-homme) vêm as seis fragrâncias Homme. A página do kit de seis da Primacial lista Barbarius, Midtown, Infalível, Enigma, Banker e Adventus.",
+        "Se você procura um body splash inspirado em Sauvage e outro em MYSLF, a Primacial vende os dois no mesmo kit, o duo Barbarius + Enigma. Na Barbour's, nenhum dos seis duos masculinos junta Bold e Urban, então o par pede dois frascos avulsos. O passo a passo do código está em [como usar o cupom da Barbour's](/reviews/cupom-barbours-como-usar)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp",
+          "alt": "Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja.",
+          "caption": "Kit Clássicos Masculinos, o trio da Barbour's usado na comparação. Foto: Barbour's Beauty.",
+          "objectFit": "square",
+          "href": "https://www.thebarboursbeauty.com.br/products/kit-classicos-masculinos-bold-homme-seduction-homme-e-ocean-homme"
+        }
+      ]
+    },
+    {
+      "heading": "Frete e devolução",
+      "paragraphs": [
+        "O frete mexe mais na conta do trio e do kit de seis. A política da Barbour's publica o frete grátis por região: acima de R$ 119 em São Paulo, R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte. O trio com o código, a R$ 125,91, supera o mínimo de São Paulo. O kit de seis, a R$ 224,91, supera todos os mínimos, menos o do Norte, e o duo com o código fica abaixo de todos. A barra do topo do site e as fichas dos kits mostram outros avisos, de R$ 149 e de R$ 99, então confira o total para o seu CEP no checkout antes de pagar.",
+        "Na Primacial, o topo do site e as perguntas frequentes dizem frete grátis a partir de R$ 199, e as páginas de produto e o carrinho dizem R$ 299. O trio de R$ 109,90 fica abaixo dos dois. Na simulação da página do trio para um CEP da Avenida Paulista, em São Paulo, o frete saiu a R$ 12,66, com entrega em 7 dias úteis, e o trio ficou em R$ 122,56. Se a Barbour's liberar o frete grátis nesse endereço, como a política publica, o trio dela fica em R$ 125,91 com o código, R$ 3,35 a mais. Em outro CEP, o trio da Barbour's só sai mais barato se o frete dela custar pelo menos R$ 16,02 a menos que o da Primacial.",
+        "No kit de seis, os R$ 229,90 da Primacial passam do mínimo de R$ 199 e ficam abaixo do de R$ 299, então confira no carrinho dela se o frete entra."
+      ],
+      "comparisonTable": {
+        "caption": "Regras publicadas pelas duas lojas nas páginas de troca, devolução e garantia.",
+        "headers": [
+          "Situação",
+          "Barbour's",
+          "Primacial"
+        ],
+        "rows": [
+          [
+            "Desistência da compra",
+            "Até 7 dias corridos do recebimento, com a caixa fechada",
+            "Até 7 dias, sem abrir nem usar a fragrância"
+          ],
+          [
+            "Frasco aberto",
+            "A política só prevê a desistência com a caixa fechada",
+            "A garantia de 15 dias é anunciada para perfumes, em compras no site oficial. A página da garantia não esclarece se o Body Man está incluído"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "A página da garantia da Primacial e as perguntas frequentes falam só em perfumes e não citam o body splash. A página de trocas fala em “produtos da marca (exceto algumas exceções)”. Antes de abrir um frasco contando com os 15 dias, pergunte à loja se o Body Man entra. Em kit em promoção, a Primacial não aceita devolução parcial: a garantia troca os produtos ou devolve o pedido inteiro. Na troca pela Primacial, o vale que a loja emite não cobre o frete do novo envio."
+      ]
+    },
+    {
+      "heading": "Qual escolher",
+      "paragraphs": [
+        "A escolha sai da quantidade de frascos e da referência que você procura:"
+      ],
+      "bullets": [
+        "**Um frasco:** Primacial, mesmo contra o avulso da Barbour's com o código.",
+        "**Sauvage e MYSLF juntos:** Primacial, no duo Barbarius + Enigma. Na Barbour's, o par pede dois frascos avulsos.",
+        "**Dois frascos, sem exigir esse par:** tanto faz pelo preço antes do frete. O duo da Barbour's com o código fica a um centavo do da Primacial, mas não alcança nenhum mínimo de frete grátis da política dela. Decida pelas fragrâncias e pelo frete no seu CEP.",
+        "**Três frascos:** Primacial. No CEP consultado na Avenida Paulista, o trio dela com frete ficou abaixo do trio da Barbour's, mesmo se o frete da Barbour's for grátis.",
+        "**Seis frascos:** Barbour's com o CECILIALINHARES, com as seis fragrâncias Homme. Com o código, o kit supera o mínimo publicado para frete grátis nas regiões fora do Norte.",
+        "**Acqua di Giò Elixir ou Imagination:** Barbour's, com o Ocean Homme e o Signature Homme."
+      ],
+      "emphasis": "A Barbour's passa à frente no preço quando a compra é o kit de seis com o CECILIALINHARES: R$ 224,91 contra R$ 229,90. Para um frasco, para três ou para o par Sauvage e MYSLF, a Primacial custa menos."
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Qual é o cupom da Barbour's Beauty? O CECILIALINHARES dá 10% OFF no site oficial, para cliente novo e antigo. Ele entra no checkout, no campo Cupom (opcional). Para a Primacial não temos cupom.",
+        "Barbour's ou Primacial: qual é melhor? Depende de quantos frascos. Pelos preços da tabela, a Primacial custa menos em um frasco e no trio, e a Barbour's com o CECILIALINHARES custa menos no kit de seis. O guia compara referência, notas e preço, não o cheiro.",
+        "O Barbarius é inspirado em qual perfume? A Primacial liga o Barbarius ao Sauvage EDT, de 2015. Na Barbour's, o frasco com essa referência é o Bold Homme, que a loja liga a “Sauvage - Dior”.",
+        "Midtown e Midnight Homme são iguais? Não. O Midtown é da Primacial e o Midnight Homme é da Barbour's, e as lojas citam versões diferentes da linha 212: “212 Men” e “212 VIP Men” no Midtown, “212 Vip Black” no Midnight.",
+        "Quanto tempo dura o body splash masculino? A Primacial declara fixação média de 3 a 4 horas nas páginas do Body Man. A Barbour's não informa a duração."
+      ]
+    }
+  ]
+}
