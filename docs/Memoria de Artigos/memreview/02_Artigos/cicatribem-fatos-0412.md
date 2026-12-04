@@ -1,6 +1,6 @@
 # Cicatribem: fatos e propostas do pacote inicial (04/12/2026)
 
-Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashback estão no dossiê [[Cicatribem]]. Este arquivo traz só o que o Job 1 leu para as pautas, em 04/12, no navegador do app, sem login e sem o link da parceria. As propostas estão na seção 3 da [[Fila-de-Pautas]] e **não têm GO**.
+Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashback estão no dossiê [[Cicatribem]]. Este arquivo traz só o que o Job 1 leu para as pautas, em 04/12, no navegador do app, sem login e sem o link da parceria. CI1, CI2, CI3, CI4 e CI7 têm briefing (seção 1 da [[Fila-de-Pautas]]); CI5, CI6 e CI8 seguem na seção 3.
 
 ## 1. Busca (autocompletar de 04/12: presença, não volume)
 
@@ -25,6 +25,8 @@ Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashb
 | Nota média do consumidor | 5 |
 | Tempo médio de resposta | 3 dias e 6 horas |
 
+- **Doze meses (01/12/2025 a 30/11/2026):** 6,2, Regular; 2.254 reclamações; 91,1% respondidas; 71,2% resolvidas; 46,6% voltariam; 758 avaliadas; nota do consumidor 4,33; resposta em 77 dias e 10 horas.
+- Principais motivos em seis meses: "Produto não recebido" e "Atraso na entrega".
 - Histórico: Ruim em junho e julho, Regular de agosto a novembro.
 - Principal problema (aba geral, até 3 anos): "Produto não recebido", 34,72%.
 - O CNPJ do perfil é o dos termos da loja: 39.420.373/0001-57.
@@ -43,9 +45,20 @@ Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashb
 
 - Depilação (Clareador): nunca na pele recém-depilada. No laser, parar 3 dias antes e voltar 3 dias depois.
 - Os números de processo são os que a loja publica; **a consulta no portal da Anvisa não foi feita**.
-- Desconto por quantidade dos três produtos: 6% em 2 unidades, 12% em 3 e 18% em 4 (Clareador: R$ 300,62, R$ 422,14 e R$ 524,48). Com o EMCASACOMCECILIA só foi testado o de 6%, com itens diferentes. O de 3 e o de 4 pedem teste antes de virar conta no artigo.
+- Desconto por quantidade dos três produtos: 6% em 2 unidades, 12% em 3 e 18% em 4 (Clareador: R$ 300,62, R$ 422,14 e R$ 524,48). Com o código, ver 3.1.
 - **Desafio 90 Dias** (Regenerador): reembolso se não houver resultado visível. Pede 3 unidades ou mais num pedido, primeira compra no site oficial, início em até 24 h do recebimento, 4 fotos por e-mail e o envio das bisnagas vazias. O frete é do cliente, e a loja pode contestar. Compra em marketplace não participa. Sem leitura de valer em compra com cupom.
 - Entrega segundo as perguntas frequentes: 7 a 15 dias úteis.
+
+### 3.1 Carrinho com o EMCASACOMCECILIA (04/12, Regenerador Dérmico, sem login)
+
+| Unidades | Sem desconto | Com o código e o desconto por quantidade | Por unidade |
+|---|---|---|---|
+| 1 | R$ 159,90 | **R$ 143,91** | R$ 143,91 |
+| 2 | R$ 319,80 | **R$ 270,56** | R$ 135,28 |
+| 3 | R$ 479,70 | **R$ 379,93** | R$ 126,64 |
+| 4 | R$ 639,60 | **R$ 472,03** | R$ 118,01 |
+
+Sem frete. O código entra primeiro (10%), e o desconto por quantidade, depois. O de 3 unidades foi feito pelo botão de compra; os outros, mudando a quantidade no mesmo carrinho.
 
 ## 4. Anvisa: processos cancelados e fragrância proibida
 
@@ -60,8 +73,7 @@ Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashb
 - Os produtos seguem à venda em 04/12, com esses números na página. Também entram nos kits Pele Perfeita, Rotina Antiacne, Manchas Zero, Duplinha Clareadora, Duplinha Íntima e Clareamento Total.
 - **Os atos não dizem o motivo.** Pode existir um processo novo que a loja não atualizou na página. Não escrever "irregular", "proibido" nem "recolhido".
 - Os outros 22 processos achados nas páginas não estão nesses dois atos. Isso não prova que estejam ativos: a consulta pública da Anvisa não respondeu em 04/12 (a busca não chegou a ser enviada).
-- **Pedir à parceira:** o processo vigente de cada um dos três e a foto do rótulo vendido hoje.
-- **Até a resposta:** nenhum artigo indica, usa de exemplo nem mostra em foto esses três produtos ou os kits com eles.
+- **Decisão do Bruno (04/12): questão jurídica ou regulatória não entra em artigo nem trava pauta. Produto à venda é tratado como produto à venda.** O texto também não diz "aprovado" ou "registrado na Anvisa".
 - Fontes: RE 3.914 e RE 4.381 em anvisalegis.datalegis.net.
 
 ### 4.2 Fragrância proibida, com prazo
