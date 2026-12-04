@@ -1,7 +1,7 @@
 ---
-titulo_provisorio: "Blush Océane: qual formato escolher (bastão, líquido, duo, cintilante)"
-seo_title: "Blush Océane: qual formato escolher"
-meta_description: "EMCASA na Océane dá 10% OFF nos blushes Edition, 4you e Purple. Veja os formatos, acabamento, gramatura e preço do dia pela ficha da loja."
+titulo_provisorio: "Blush Océane: qual escolher?"
+seo_title: "Blush Océane: qual escolher?"
+meta_description: "O EMCASA dá 10% OFF nos blushes da Océane. Compare bastão, líquido, cremoso e duo pelo acabamento, pelo tamanho e pelo preço."
 slug_sugerido: "blush-oceane-qual-escolher"
 parceiro: "[[Oceane]]"
 parceiro_slug: "oceane"
@@ -29,6 +29,24 @@ coupon: "EMCASA"
 ---
 
 # Briefing de Pauta: Blush Océane, qual formato escolher (OC8)
+
+## Releitura de 03/12/2026: vale sobre o resto do briefing
+
+Sai depois da OC7 e da OC6. Os preços de 23/11 abaixo são da Black Month e **subiram**.
+
+| Blush | Preço de 03/12 | Com o EMCASA (conta) |
+|---|---|---|
+| Bastão Edition, 12 g | R$ 69,90 | R$ 62,91 |
+| Mini bastão Edition, 6 g | R$ 59,90 | R$ 53,91 |
+| Bastão Glowing da linha Limited (Storm e Spice Pink), 12 g | R$ 54,90 | R$ 49,41 |
+| Bastão cintilante Glow, 7 g | R$ 75,90; Whisper a R$ 69,90 | R$ 68,31; Whisper a R$ 62,91 |
+| Líquido Edition, 20 ml | R$ 73,90 | R$ 66,51 |
+| Duo cremoso e em pó, 10,2 g | R$ 94,90 | R$ 85,41 |
+| Cremoso Fluffy da 4you, 7 g | R$ 59,90; Brink Peach a R$ 45,90 | R$ 53,91; Brink Peach a R$ 41,31 |
+| Líquido Flush da 4you, 10 g | R$ 45,90 | R$ 41,31 |
+
+- **O mini é a pegadinha:** custa R$ 10 a menos que o bastão de 12 g e traz metade do produto. Vale para a nécessaire, não para economizar. Pôr no destaque.
+- O Duo Pink Paint não estava à venda em 03/12: fica fora da tabela, sem palavra de estoque.
 
 Pauta do lote Océane (23/11/2026). Fatos comuns em `oceane-fatos-2311.md`; dossiê da loja em `01_Parceiros/Oceane.md`.
 Não repetir o `/cupons/oceane` (rota de cupom); este guia é de escolha de formato. Briefing de Base e Corretivo vem em

@@ -1,7 +1,7 @@
 ---
-titulo_provisorio: "Corretivo Océane: bastão ou líquido, e qual tom escolher"
-seo_title: "Corretivo Océane: cores, bastão ou líquido e como escolher"
-meta_description: "EMCASA na Océane dá 10% OFF no corretivo. Veja os tons do bastão e do líquido, com o subtom que a ficha de cada tom informa e o acabamento."
+titulo_provisorio: "Corretivo Océane: qual cor escolher?"
+seo_title: "Corretivo Océane: qual cor escolher?"
+meta_description: "O EMCASA dá 10% OFF no corretivo da Océane. Veja os 18 tons do bastão, o subtom de cada um e como combinar o corretivo com a base."
 slug_sugerido: "corretivo-oceane-cores-qual-escolher"
 parceiro: "[[Oceane]]"
 parceiro_slug: "oceane"
@@ -29,6 +29,20 @@ coupon: "EMCASA"
 ---
 
 # Briefing de Pauta: Corretivo Océane, bastão ou líquido, e qual tom escolher (OC6)
+
+## Releitura de 03/12/2026: vale sobre o resto do briefing
+
+**O foco muda para o corretivo em bastão.** Em 03/12, o líquido só tinha o tom Tan à venda; os outros seis saíram. Montar o artigo como "bastão ou líquido" mandaria quase todo mundo para uma página sem o tom.
+
+| Corretivo | Preço de 03/12 | Com o EMCASA (conta) |
+|---|---|---|
+| Bastão Concealer Stick, 3,5 g, 18 tons | R$ 59,90 em todos | R$ 53,91 |
+| Líquido Concealer, 15 g, só o Tan | R$ 39,90 | R$ 35,91 |
+
+- A tabela dos 18 tons do bastão, com a frase de subtom de cada um, é o centro do artigo.
+- O líquido vira um parágrafo: cobertura alta, 15 g, e o Tan custa menos que o bastão. Não publicar a tabela dos 7 tons nem palavra de estoque. Se os outros tons voltarem à venda no dia da redação, a comparação volta também.
+- O quadro "Leve se / Passe se" compara o bastão com a necessidade de cobertura alta, sem mandar ao líquido quem não usa o tom Tan.
+- Sai no mesmo lote da OC7 (`base-oceane-qual-escolher`), uma com link para a outra.
 
 Lote de briefings da Océane (23/11/2026). Fatos comuns em `oceane-fatos-2311.md`. Este briefing trata só do corretivo;
 a base é o OC7 (`base-oceane-qual-escolher`), e o corretivo entra lá só como "combina com", com link, sem repetir a tabela.
