@@ -5231,7 +5231,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom EMCASA soma com o cashback da Rituária?',
         answer:
-          'Não. O cashback de 10% da Rituária chega como cupom para a compra seguinte, e os termos da loja dizem que descontos e cashback não são cumulativos: vale um benefício por compra.',
+          'Não. O cashback de 10% da Rituária chega como cupom para a compra seguinte, e os termos da loja dizem que descontos e cashback não são cumulativos: vale um benefício por compra. No nosso teste de 04/12/2026, o checkout seguiu mostrando o aviso de 10% de cashback com o EMCASA aplicado, mas o que vale é a regra dos termos.',
       },
       {
         question: 'O cupom EMCASA está funcionando hoje?',
