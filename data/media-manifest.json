@@ -14883,6 +14883,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 82228,
+      "sha256": "39d295c64f7d78a3c49c149a0cf750bffc3a1801b1721ec1aa4c9d652d2e084a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "storage_filename": "adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/adaptogen-ou-max-titanium.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/adaptogen-ou-max-titanium.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/39d295c64f7d78a3c49c149a0cf750bffc3a1801b1721ec1aa4c9d652d2e084a/adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/39d295c64f7d78a3c49c149a0cf750bffc3a1801b1721ec1aa4c9d652d2e084a/adaptogen-ou-max-titanium-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.981Z",
+      "verification_etag_or_digest": "39d295c64f7d78a3c49c149a0cf750bffc3a1801b1721ec1aa4c9d652d2e084a",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
       "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
       "media_kind": "image",
@@ -17121,6 +17159,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T02:55:46.457Z",
       "verification_etag_or_digest": "432d244d008d9e02f66682f0f27d24bccb4214ef3910e55f1abe3bac5877c660",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 74508,
+      "sha256": "145e13db7d66dd37950c370d86bb6e63662b82ccbf64fc93f56aca4899a6f377",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "storage_filename": "arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-ou-donna-carioca.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-ou-donna-carioca.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/145e13db7d66dd37950c370d86bb6e63662b82ccbf64fc93f56aca4899a6f377/arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/145e13db7d66dd37950c370d86bb6e63662b82ccbf64fc93f56aca4899a6f377/arm-fitness-ou-donna-carioca-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "145e13db7d66dd37950c370d86bb6e63662b82ccbf64fc93f56aca4899a6f377",
       "verification_status": "verified"
     },
     {
@@ -24707,6 +24783,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-03T03:29:55.274Z",
       "verification_etag_or_digest": "0d1cedde8b25920d99d1aaadf3d6918af1a25f1e5a23be8d7e46ae7747e54b8a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/barbours/barbours-ou-primacial-hero-pt-v3.webp",
+      "local_url": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v3.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 55212,
+      "sha256": "d6a252ad172e122a737002fa791937869d855111015967e0395a466c8453d1bf",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barbours-ou-primacial-hero-pt-v3.webp",
+      "storage_filename": "barbours-ou-primacial-hero-pt-v3.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barbours-ou-primacial.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barbours-ou-primacial.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v3.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/d6a252ad172e122a737002fa791937869d855111015967e0395a466c8453d1bf/barbours-ou-primacial-hero-pt-v3.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d6a252ad172e122a737002fa791937869d855111015967e0395a466c8453d1bf/barbours-ou-primacial-hero-pt-v3.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "d6a252ad172e122a737002fa791937869d855111015967e0395a466c8453d1bf",
       "verification_status": "verified"
     },
     {
@@ -32481,6 +32595,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/belive/pao-sem-gluten-belive-hero-pt-v2.webp",
+      "local_url": "/images/reviews/belive/pao-sem-gluten-belive-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 134454,
+      "sha256": "b4b1ea6cfefe9d28e772df19c0b4a664b539947a867610a834b5eb04568afaf7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pao-sem-gluten-belive-hero-pt-v2.webp",
+      "storage_filename": "pao-sem-gluten-belive-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pao-sem-gluten-belive.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pao-sem-gluten-belive.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/b4b1ea6cfefe9d28e772df19c0b4a664b539947a867610a834b5eb04568afaf7/pao-sem-gluten-belive-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b4b1ea6cfefe9d28e772df19c0b4a664b539947a867610a834b5eb04568afaf7/pao-sem-gluten-belive-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "b4b1ea6cfefe9d28e772df19c0b4a664b539947a867610a834b5eb04568afaf7",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
       "local_url": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
       "media_kind": "image",
@@ -33529,6 +33681,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "local_url": "/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 93926,
+      "sha256": "7a3948aa7ebeada2aecc3ac9be4974b59a071c3242d8a04a9d9d9191c92b6e61",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "storage_filename": "bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bbs-biobio-blush-batom-sombra-fps-63.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bbs-biobio-blush-batom-sombra-fps-63.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/7a3948aa7ebeada2aecc3ac9be4974b59a071c3242d8a04a9d9d9191c92b6e61/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7a3948aa7ebeada2aecc3ac9be4974b59a071c3242d8a04a9d9d9191c92b6e61/bbs-biobio-blush-batom-sombra-fps-63-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "7a3948aa7ebeada2aecc3ac9be4974b59a071c3242d8a04a9d9d9191c92b6e61",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-roma-modelo.webp",
       "local_url": "/images/reviews/biobio/bbs-biobio-blush-batom-sombra-fps-63-roma-modelo.webp",
       "media_kind": "image",
@@ -33958,6 +34148,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-28T04:17:02.542Z",
       "verification_etag_or_digest": "86b8903c118361dd3efe5d57c3aa686200cf6d618c45e81c0cf740b69452151d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/biobio/biobio-ou-ollie-hero-pt-v2.webp",
+      "local_url": "/images/reviews/biobio/biobio-ou-ollie-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54980,
+      "sha256": "cafb7cc3c322ef09cf49092a2bb9db68cf1838faf16eefda3e9b38abb8b325cd",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "biobio-ou-ollie-hero-pt-v2.webp",
+      "storage_filename": "biobio-ou-ollie-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/biobio-ou-ollie.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/biobio-ou-ollie.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/biobio/biobio-ou-ollie-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/cafb7cc3c322ef09cf49092a2bb9db68cf1838faf16eefda3e9b38abb8b325cd/biobio-ou-ollie-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cafb7cc3c322ef09cf49092a2bb9db68cf1838faf16eefda3e9b38abb8b325cd/biobio-ou-ollie-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "cafb7cc3c322ef09cf49092a2bb9db68cf1838faf16eefda3e9b38abb8b325cd",
       "verification_status": "verified"
     },
     {
@@ -35284,6 +35512,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T00:34:36.828Z",
       "verification_etag_or_digest": "b6c9730083fc201821a20cbff07d0e01d30cb83298c960a4f6b101cb3e9e1ece",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "local_url": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 71418,
+      "sha256": "863b7ef92b57a88c084cf9a05127a830b91ce5001919929469e7c7a4ba7c426e",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "storage_filename": "barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-black-skull-whey-bar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/863b7ef92b57a88c084cf9a05127a830b91ce5001919929469e7c7a4ba7c426e/barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/863b7ef92b57a88c084cf9a05127a830b91ce5001919929469e7c7a4ba7c426e/barra-de-proteina-black-skull-whey-bar-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "863b7ef92b57a88c084cf9a05127a830b91ce5001919929469e7c7a4ba7c426e",
       "verification_status": "verified"
     },
     {
@@ -41712,6 +41978,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/bold/barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "local_url": "/images/reviews/bold/barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 127134,
+      "sha256": "16d099fc1fc1498f8a5ca70cc701e800297ddf529ef0e28a3a355afff59db63c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "storage_filename": "barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-bold-bendu-ou-mais-mu.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-bold-bendu-ou-mais-mu.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/bold/barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/16d099fc1fc1498f8a5ca70cc701e800297ddf529ef0e28a3a355afff59db63c/barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/16d099fc1fc1498f8a5ca70cc701e800297ddf529ef0e28a3a355afff59db63c/barra-bold-bendu-ou-mais-mu-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "16d099fc1fc1498f8a5ca70cc701e800297ddf529ef0e28a3a355afff59db63c",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/bold/barra-bold-bendu-ou-mais-mu-hero.webp",
       "local_url": "/images/reviews/bold/barra-bold-bendu-ou-mais-mu-hero.webp",
       "media_kind": "image",
@@ -41886,6 +42190,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-18T21:47:26.002Z",
       "verification_etag_or_digest": "7a8aac57afba735806aa06ea4b7eef9bb50f1244930906d1be79b6a9a912469e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/bold/barra-bold-ou-yopro-hero-pt-v2.webp",
+      "local_url": "/images/reviews/bold/barra-bold-ou-yopro-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 90446,
+      "sha256": "90487b72d5058062f24e2a8bbf8acfae506d20c4574aeefa6af3b9ed10e83a2a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-bold-ou-yopro-hero-pt-v2.webp",
+      "storage_filename": "barra-bold-ou-yopro-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-bold-ou-yopro.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-bold-ou-yopro.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/bold/barra-bold-ou-yopro-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/90487b72d5058062f24e2a8bbf8acfae506d20c4574aeefa6af3b9ed10e83a2a/barra-bold-ou-yopro-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/90487b72d5058062f24e2a8bbf8acfae506d20c4574aeefa6af3b9ed10e83a2a/barra-bold-ou-yopro-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "90487b72d5058062f24e2a8bbf8acfae506d20c4574aeefa6af3b9ed10e83a2a",
       "verification_status": "verified"
     },
     {
@@ -66707,6 +67049,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/denavita/laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "local_url": "/images/reviews/denavita/laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 118920,
+      "sha256": "3335362d2c4ee1a2d64f85f4b2f810db04b27f389334d79f84f5b8fa5ac41f43",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "storage_filename": "laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/laranja-moro-denavita-ou-desincha.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/laranja-moro-denavita-ou-desincha.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/denavita/laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/3335362d2c4ee1a2d64f85f4b2f810db04b27f389334d79f84f5b8fa5ac41f43/laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3335362d2c4ee1a2d64f85f4b2f810db04b27f389334d79f84f5b8fa5ac41f43/laranja-moro-denavita-ou-desincha-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "3335362d2c4ee1a2d64f85f4b2f810db04b27f389334d79f84f5b8fa5ac41f43",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/denavita/laranja-moro-denavita-ou-desincha-hero.webp",
       "local_url": "/images/reviews/denavita/laranja-moro-denavita-ou-desincha-hero.webp",
       "media_kind": "image",
@@ -66836,6 +67216,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-19T23:41:19.978Z",
       "verification_etag_or_digest": "7518505fffdbdd005658cd95c08c7c85f9b0f4708d49860c01a27068a007d2bf",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/denavita/trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "local_url": "/images/reviews/denavita/trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 73562,
+      "sha256": "c74c86648b1025b46b1bdc39edc12809b8b5e95d3ca251203a050785ee244816",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "storage_filename": "trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/trio-magnesio-ou-bio-magnesio-denavita.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/trio-magnesio-ou-bio-magnesio-denavita.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/denavita/trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c74c86648b1025b46b1bdc39edc12809b8b5e95d3ca251203a050785ee244816/trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c74c86648b1025b46b1bdc39edc12809b8b5e95d3ca251203a050785ee244816/trio-magnesio-ou-bio-magnesio-denavita-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "c74c86648b1025b46b1bdc39edc12809b8b5e95d3ca251203a050785ee244816",
       "verification_status": "verified"
     },
     {
@@ -68639,6 +69057,44 @@
       "verification_etag_or_digest": "579b7da49ce5ae5a61d91b41aff7bfd592b483d3bae5ed3e491effdcc21b1ccb",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/dolcegusto/cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "local_url": "/images/reviews/dolcegusto/cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64388,
+      "sha256": "cd8bac7ab645ef32f673842c61a9de4e1baabc7674baf602459cf62607a0b033",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "storage_filename": "cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cafeteira-para-airbnb-pousada.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cafeteira-para-airbnb-pousada.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/dolcegusto/cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/cd8bac7ab645ef32f673842c61a9de4e1baabc7674baf602459cf62607a0b033/cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cd8bac7ab645ef32f673842c61a9de4e1baabc7674baf602459cf62607a0b033/cafeteira-para-airbnb-pousada-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "cd8bac7ab645ef32f673842c61a9de4e1baabc7674baf602459cf62607a0b033",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/dolcegusto/caramelo-salgado-dolce-gusto-capa-v2.webp",
@@ -77875,6 +78331,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-growth-hero-pt-v2.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-growth-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 111140,
+      "sha256": "efe2356abc9449b5840b09cbe5e0961224b7e809d7860a5975ca837f05a294dc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-growth-hero-pt-v2.webp",
+      "storage_filename": "dr-peanut-ou-growth-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-growth.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-growth.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/efe2356abc9449b5840b09cbe5e0961224b7e809d7860a5975ca837f05a294dc/dr-peanut-ou-growth-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/efe2356abc9449b5840b09cbe5e0961224b7e809d7860a5975ca837f05a294dc/dr-peanut-ou-growth-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "efe2356abc9449b5840b09cbe5e0961224b7e809d7860a5975ca837f05a294dc",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
       "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
       "media_kind": "image",
@@ -78470,6 +78964,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T00:34:36.828Z",
       "verification_etag_or_digest": "62940011bcf50b253d67e1a3611bfab006e83f3bb72ce9e11cafad67551db013",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 93412,
+      "sha256": "d95224b4b95134521e03a8885fbc39179c4dbb6e2fe8a1d28e83055de357434b",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "storage_filename": "dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-power-one.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-power-one.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/d95224b4b95134521e03a8885fbc39179c4dbb6e2fe8a1d28e83055de357434b/dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d95224b4b95134521e03a8885fbc39179c4dbb6e2fe8a1d28e83055de357434b/dr-peanut-ou-power-one-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "d95224b4b95134521e03a8885fbc39179c4dbb6e2fe8a1d28e83055de357434b",
       "verification_status": "verified"
     },
     {
@@ -111751,6 +112283,44 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/insider/calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50844,
+      "sha256": "5cb7750f708355d4ec9fae58458accc82f97e23b8322fd8837d52ffe2490c997",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "storage_filename": "calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/calca-para-viagem-de-aviao.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/calca-para-viagem-de-aviao.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/calca-para-viagem-de-aviao-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/5cb7750f708355d4ec9fae58458accc82f97e23b8322fd8837d52ffe2490c997/calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5cb7750f708355d4ec9fae58458accc82f97e23b8322fd8837d52ffe2490c997/calca-para-viagem-de-aviao-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "5cb7750f708355d4ec9fae58458accc82f97e23b8322fd8837d52ffe2490c997",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/insider/calcinha-insider-qual-escolher-brief-laser.webp",
       "local_url": "/images/reviews/insider/calcinha-insider-qual-escolher-brief-laser.webp",
       "media_kind": "image",
@@ -114783,6 +115353,44 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/insider/camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 67704,
+      "sha256": "137d1408a452c21024b275c198d61600bd9349dea48d87458d199b4e4c68434d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "storage_filename": "camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/camiseta-que-nao-amassa.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/camiseta-que-nao-amassa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/camiseta-que-nao-amassa-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/137d1408a452c21024b275c198d61600bd9349dea48d87458d199b4e4c68434d/camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/137d1408a452c21024b275c198d61600bd9349dea48d87458d199b4e4c68434d/camiseta-que-nao-amassa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "137d1408a452c21024b275c198d61600bd9349dea48d87458d199b4e4c68434d",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/insider/como-evitar-mancha-de-suor-na-camisa-social-capa-v2.webp",
       "local_url": "/images/reviews/insider/como-evitar-mancha-de-suor-na-camisa-social-capa-v2.webp",
       "media_kind": "image",
@@ -115269,6 +115877,44 @@
       "verification_etag_or_digest": "333a1fc4a0119896316c784c205b87677c9d1673b3d7fdf0caaaadbe5a6b200d",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46012,
+      "sha256": "fd1f05e851676ac88c4000b1d2b9f8b978f5587e13d59410d3458eceb06e6ce5",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "storage_filename": "cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cueca-insider-ou-lupo.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cueca-insider-ou-lupo.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/cueca-insider-ou-lupo-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/fd1f05e851676ac88c4000b1d2b9f8b978f5587e13d59410d3458eceb06e6ce5/cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fd1f05e851676ac88c4000b1d2b9f8b978f5587e13d59410d3458eceb06e6ce5/cueca-insider-ou-lupo-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "fd1f05e851676ac88c4000b1d2b9f8b978f5587e13d59410d3458eceb06e6ce5",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/insider/cueca-para-academia-capa-v2.webp",
@@ -117102,6 +117748,44 @@
       "verification_etag_or_digest": "c9ccf30c8ca539276bf91557b82d922bf08932c9d85cb81bc25f9344b85b2430",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/insider-ou-mirante-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/insider-ou-mirante-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63502,
+      "sha256": "0a55975e3e0f47128dc36a3f0e3e4d1f5429b47c225f89d7481fbf9d7b2444dc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "insider-ou-mirante-hero-pt-v2.webp",
+      "storage_filename": "insider-ou-mirante-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/insider-ou-mirante.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/insider-ou-mirante.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/insider-ou-mirante-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0a55975e3e0f47128dc36a3f0e3e4d1f5429b47c225f89d7481fbf9d7b2444dc/insider-ou-mirante-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0a55975e3e0f47128dc36a3f0e3e4d1f5429b47c225f89d7481fbf9d7b2444dc/insider-ou-mirante-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "0a55975e3e0f47128dc36a3f0e3e4d1f5429b47c225f89d7481fbf9d7b2444dc",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/insider/insider-passo-2-checkout.webp",
@@ -131387,6 +132071,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 102746,
+      "sha256": "0b5faa9d29da51089607c60f3b7be70b99c3747d9004d46eafc0dc353f0b6b7a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "storage_filename": "doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0b5faa9d29da51089607c60f3b7be70b99c3747d9004d46eafc0dc353f0b6b7a/doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0b5faa9d29da51089607c60f3b7be70b99c3747d9004d46eafc0dc353f0b6b7a/doce-de-leite-zero-la-ganexa-e-bom-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "0b5faa9d29da51089607c60f3b7be70b99c3747d9004d46eafc0dc353f0b6b7a",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
       "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
       "media_kind": "image",
@@ -131600,6 +132322,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T13:10:54.562Z",
       "verification_etag_or_digest": "666f4b1ab87b3e13783b9a575367723c2ef3155b3b7f07d0807dd1f0f48d2dcb",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/laganexa/kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/laganexa/kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 122812,
+      "sha256": "c71893ee2b472465713a834565ea23bc64353ff26445b3cd3e500c5c26f84a36",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "storage_filename": "kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/kit-degustacao-la-ganexa.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/kit-degustacao-la-ganexa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/laganexa/kit-degustacao-la-ganexa-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c71893ee2b472465713a834565ea23bc64353ff26445b3cd3e500c5c26f84a36/kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c71893ee2b472465713a834565ea23bc64353ff26445b3cd3e500c5c26f84a36/kit-degustacao-la-ganexa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.982Z",
+      "verification_etag_or_digest": "c71893ee2b472465713a834565ea23bc64353ff26445b3cd3e500c5c26f84a36",
       "verification_status": "verified"
     },
     {
@@ -148953,6 +149713,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T00:34:36.829Z",
       "verification_etag_or_digest": "440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 98336,
+      "sha256": "e9d8574842b1ea27f676752469f2d1eaab853cc346fe4b452fb8670e5d0b971f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/e9d8574842b1ea27f676752469f2d1eaab853cc346fe4b452fb8670e5d0b971f/barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e9d8574842b1ea27f676752469f2d1eaab853cc346fe4b452fb8670e5d0b971f/barra-de-proteina-max-titanium-power-protein-bar-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.983Z",
+      "verification_etag_or_digest": "e9d8574842b1ea27f676752469f2d1eaab853cc346fe4b452fb8670e5d0b971f",
       "verification_status": "verified"
     },
     {
@@ -174266,6 +175064,44 @@
       "verification_etag_or_digest": "9c33503eaa249936eafc7247721b7a9ba7903c75778623902b8666b1b136eb37",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "local_url": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 125470,
+      "sha256": "fee603fbd9190cedf7aa70e932c36f10a008ea6ec3ae9e2b817a651a2670d30c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "storage_filename": "hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/fee603fbd9190cedf7aa70e932c36f10a008ea6ec3ae9e2b817a651a2670d30c/hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fee603fbd9190cedf7aa70e932c36f10a008ea6ec3ae9e2b817a651a2670d30c/hipercalorico-probiotica-massa-nitro-ou-mass-monster-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.983Z",
+      "verification_etag_or_digest": "fee603fbd9190cedf7aa70e932c36f10a008ea6ec3ae9e2b817a651a2670d30c",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/probiotica/monodose-probiotica-sache-ou-pote-capa-v2.webp",
@@ -226685,6 +227521,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "local_url": "/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 95960,
+      "sha256": "81ef1180a4e45ec7a21fa4bd4e4923c728e119698d9412985820680870d7ed2f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "storage_filename": "creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/creamy-simple-organic-ou-lamazonie.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/creamy-simple-organic-ou-lamazonie.json",
+          "line": 25,
+          "column": 13,
+          "literal": "/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/81ef1180a4e45ec7a21fa4bd4e4923c728e119698d9412985820680870d7ed2f/creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/81ef1180a4e45ec7a21fa4bd4e4923c728e119698d9412985820680870d7ed2f/creamy-simple-organic-ou-lamazonie-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.983Z",
+      "verification_etag_or_digest": "81ef1180a4e45ec7a21fa4bd4e4923c728e119698d9412985820680870d7ed2f",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero.webp",
       "local_url": "/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero.webp",
       "media_kind": "image",
@@ -253833,6 +254707,44 @@
       "verification_etag_or_digest": "fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 81400,
+      "sha256": "6129f5bc654dde503b230f75d377c275297a5e3cb398829e2b8ed0becddaf8d6",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/6129f5bc654dde503b230f75d377c275297a5e3cb398829e2b8ed0becddaf8d6/sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6129f5bc654dde503b230f75d377c275297a5e3cb398829e2b8ed0becddaf8d6/sutia-sem-costura-toda-up-ou-lupo-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T23:18:04.983Z",
+      "verification_etag_or_digest": "6129f5bc654dde503b230f75d377c275297a5e3cb398829e2b8ed0becddaf8d6",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
