@@ -6730,9 +6730,9 @@ const STORE_COUPONS: Coupon[] = [
     brandWatermark: '/images/logos/watermarks/oceane.webp',
     brandColor: '#383935',
     cartPrint: {
-      src: '/images/reviews/oceane/cupom-oceane-sacola-app-com-cupom.webp',
-      alt: 'Sacola do aplicativo da Océane com o cupom EMCASA aplicado: subtotal de R$ 201,70, desconto de R$ 20,17 e total de R$ 181,53',
-      aspectRatio: 0.5,
+      src: '/images/reviews/oceane/cupom-oceane-sacola-site-cupom-14718-0312.webp',
+      alt: 'Sacola do site da Océane com a Esponja Flat Blend, o Kit Presente Minis Edition e o Batom Glossy, o cupom EMCASA aplicado, subtotal de R$ 181,70, a linha Descontos de menos R$ 34,52, que junta o desconto progressivo e o cupom, e o total de R$ 147,18',
+      aspectRatio: 1.6,
     },
     code: 'EMCASA',
     codeFieldLabel: 'Cupom de desconto',
@@ -6761,7 +6761,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-12-03',
     testedAt: '2026-12-03',
     testNote:
-      'Na sacola do site, três itens do desconto progressivo de Natal (Esponja Flat Blend Rosa Claro, de R$ 41,90, Kit Presente Minis Edition Blush + Iluminador 6 g, de R$ 79,90, e Batom Glossy Rosé Pink 3,2 g, de R$ 59,90) somavam R$ 181,70 e caíram para R$ 163,53 com os 10% automáticos da promoção. Com o EMCASA, o total dos produtos ficou em R$ 147,18: R$ 34,52 a menos que a vitrine, cerca de 19%.',
+      'Na sacola do site, três itens do desconto progressivo de Natal (Esponja Flat Blend Rosa Claro, a R$ 41,90, Kit Presente Minis Edition Blush + Iluminador 6 g, a R$ 79,90, e Batom Glossy Rosé Pink 3,2 g, a R$ 59,90) somavam R$ 181,70 e caíram para R$ 163,53 com os 10% automáticos da promoção. Com o EMCASA, o total dos produtos ficou em R$ 147,18: R$ 34,52 a menos que a vitrine, cerca de 19%.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Océane pelo botão indicado, adicione os produtos à sacola e siga para a sacola de compras.',
