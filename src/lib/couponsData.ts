@@ -4503,7 +4503,7 @@ const STORE_COUPONS: Coupon[] = [
       'Soma com as promoções vigentes do site e vale com todas as formas de pagamento; não junta com o cupom de cashback da loja',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: num teste com a Select One em promoção, o carrinho caiu de R$ 279,70 para R$ 260,13' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Vale no Pix e no cartão; nos nossos testes de checkout, não apareceu desconto extra no Pix além do código' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O código vale pagando no Pix, com o mesmo desconto do cartão; nos nossos testes de checkout, o Pix não teve desconto próprio da loja para somar' },
       { benefit: 'cashback', stacks: 'nao', condition: 'O cashback da loja chega como cupom para a compra seguinte e não junta com outro cupom' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste; o mínimo conta depois do cupom' },
     ],
