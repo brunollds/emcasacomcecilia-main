@@ -272950,7 +272950,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "O desconto sai do total dos produtos, já com o preço promocional exibido em cada ficha.",
-          "Se você viu por aí anúncios de cupom Rituária de 15% ou de 20% (em 01/12 chegou a ocorrer uma variação pontual de 15% no checkout, já encerrada), a regra vigente do EMCASA é de 10% OFF. A porcentagem que vale na sua compra é sempre a da linha Descontos do resumo do checkout: confira o valor abatido antes de pagar."
+          "Se você viu por aí anúncios de cupom Rituária de 15% ou de 20%, a regra vigente do EMCASA é de 10% OFF. A porcentagem que vale na sua compra é sempre a da linha Descontos do resumo do checkout: confira o valor abatido antes de pagar."
         ]
       },
       {
@@ -273095,7 +273095,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black November 2026 da Rituária terminou: embora a página da coleção Leve 3, Pague 2 seguisse aberta em 04/12, o desconto automático do terceiro frasco já não entrou no checkout. O que continua ativo é o [cupom Rituária](/cupons/rituaria) EMCASA, com 10% OFF sobre preços promocionais e kits, ao lado de pisos menores de frete grátis (a partir de R$ 159,90 no Sudeste)."
+          "A Black November da Rituária acabou, e o Leve 3, Pague 2 já não entra no checkout. Para quem vai comprar agora, o menor preço por dose está nos potes de 90 dias e nos kits 2x e 3x, e o [cupom Rituária](/cupons/rituaria) EMCASA tira mais 10% deles. O frete grátis também ficou mais baixo: a partir de R$ 159,90 no Sudeste."
         ]
       },
       {
@@ -331771,7 +331771,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Os títulos dos kits falam em “60 cápsulas” no 2x e “90 cápsulas” no 3x, mas as fotos mostram dois e três frascos de 60 cápsulas. A conta por dia usa as fotos: 120 cápsulas no 2x e 180 no 3x. Na tabela atual, tanto o 2x quanto o 3x reduzem o custo por dia frente ao pote avulso.",
           "O Kit Performance Masculina reúne dois produtos distintos: um frasco de Nutri Men (60 cápsulas de 500 mg) e um frasco de Brain+ (60 cápsulas de 550 mg). Como o preço cobre os dois suplementos juntos, não dividimos o total apenas pelos dias do Brain+.",
-          "Sem cupom, o frasco avulso sai por cerca de R$ 2,66 por dia. Durante a campanha de novembro, o Brain+ chegou a participar do Leve 3, Pague 2 (três frascos saíram por R$ 125,82 com o código), mas após o encerramento da Black November o produto saiu da lista e a promoção automática deixou de entrar no checkout — hoje a economia por volume está no kit 3x (R$ 159,90, ou R$ 143,91 com o EMCASA)."
+          "Sem cupom, o frasco avulso sai por cerca de R$ 2,66 por dia. Durante a campanha de novembro, o Brain+ chegou a participar do Leve 3, Pague 2 (três frascos saíram por R$ 125,82 com o código), mas após o encerramento da Black November o produto saiu da lista e a promoção automática deixou de entrar no checkout. Hoje a economia por volume está no kit 3x (R$ 159,90, ou R$ 143,91 com o EMCASA)."
         ],
         "images": [
           {
@@ -336218,7 +336218,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por dia, par a par, com o EMCASA",
         "paragraphs": [
-          "Os potes têm cápsulas e porções diferentes, então a comparação começa pelo frasco avulso de 30 dias na porção informada por cada loja — e depois olha os pacotes maiores."
+          "Os potes têm cápsulas e porções diferentes, então a comparação começa pelo frasco avulso de 30 dias na porção informada por cada loja e depois olha os pacotes maiores."
         ],
         "comparisonTable": {
           "caption": "Preços avulsos de cada página em 04/12, compra única, sem frete e sem Pix. A coluna do código aplica os 10% sobre o preço da página. No NAC da Denavita, o valor por dia supõe as 2 cápsulas do modo de uso.",
@@ -336296,7 +336296,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, o quadro muda: em dois frascos de NAC (60 dias confirmados nos dois lados), ambas marcam R$ 89,90 e empatam em R$ 1,35 por dia com o código; já no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 109,90 na Rituária (R$ 1,65/dia), e o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita — R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
+          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, o quadro muda: em dois frascos de NAC (60 dias confirmados nos dois lados), ambas marcam R$ 89,90 e empatam em R$ 1,35 por dia com o código; já no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 109,90 na Rituária (R$ 1,65/dia), e o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
           "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
         ]
       },
@@ -336304,7 +336304,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Como cada loja monta a promoção e onde entra o código",
         "paragraphs": [
           "O código é o mesmo nas duas lojas, o EMCASA, com 10% OFF, e cada uma tem o seu carrinho: são dois pedidos. Na Denavita, monte o carrinho, toque em Finalizar compra e digite o código no campo “Tem um cupom?” do checkout seguro; no nosso teste, ele tirou 10% do total dos produtos. Na Rituária, o campo tem o mesmo nome no checkout seguro da loja, e o código também tirou 10% nos testes. As condições estão no [cupom Denavita](/cupons/denavita) e no [cupom Rituária](/cupons/rituaria).",
-          "Na Rituária, durante a Black November funcionou o “Leve 3, Pague 2” no checkout somando com o EMCASA, mas após a campanha o abatimento automático deixou de entrar no teste — hoje o desconto por volume fica nos potes de 90 dias e nos kits 2x e 3x. A loja também mostra 10% de cashback para a próxima compra, que, pelos termos, não se junta com desconto.",
+          "Na Rituária, durante a Black November funcionou o “Leve 3, Pague 2” no checkout somando com o EMCASA, mas após a campanha o abatimento automático deixou de entrar no checkout. Hoje o desconto por volume fica nos potes de 90 dias e nos kits 2x e 3x. A loja também mostra 10% de cashback para a próxima compra, que, pelos termos, não se junta com desconto.",
           "A Denavita usa preço promocional, kits de duas unidades e combos “Compre 2 Leve 3”. O EMCASA entrou sobre preço promocional e kits que testamos; nas opções por quantidade, confira a linha de desconto no resumo antes de pagar. O checkout da Rituária também anuncia 5% de desconto no Pix, cuja combinação final deve ser conferida na tela de pagamento."
         ]
       },
