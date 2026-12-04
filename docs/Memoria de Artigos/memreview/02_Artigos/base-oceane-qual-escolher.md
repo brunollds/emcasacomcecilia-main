@@ -1,7 +1,7 @@
 ---
-titulo_provisorio: "Base Océane: qual escolher entre líquida, bastão, cushion e Skin Tint"
-seo_title: "Base Océane: líquida, bastão, cushion ou Skin Tint"
-meta_description: "EMCASA na Océane dá 10% OFF nas bases. Compare líquida, bastão, cushion e Skin Tint FPS 30, com acabamento, tons e o que a ficha diz de pele oleosa."
+titulo_provisorio: "Base Océane: qual formato e tom escolher?"
+seo_title: "Base Océane: qual formato e tom escolher?"
+meta_description: "O EMCASA dá 10% OFF nas bases da Océane. Compare líquida, bastão, cushion e Skin Tint pelo acabamento, pela cobertura e pelos tons."
 slug_sugerido: "base-oceane-qual-escolher"
 parceiro: "[[Oceane]]"
 parceiro_slug: "oceane"
@@ -29,6 +29,23 @@ coupon: "EMCASA"
 ---
 
 # Briefing de Pauta: Base Océane, qual escolher (OC7)
+
+## Releitura de 03/12/2026: vale sobre o resto do briefing
+
+Leva aprovada pelo Bruno: OC7 e OC6 no mesmo lote, uma com link para a outra. Os preços de 23/11 abaixo são da Black Month e **subiram**.
+
+| Formato | Preço de 03/12 | Com o EMCASA (conta) |
+|---|---|---|
+| Líquida Skin Foundation, 35 ml | R$ 82,90; 440T a R$ 69,90 | R$ 74,61; 440T a R$ 62,91 |
+| Bastão Foundation Stick, 8 g | R$ 89,90 (Ivory, Sand, Beige, Desert, Honey), R$ 69,90 (Almond, Espresso), R$ 49,90 (Cognac) | R$ 80,91, R$ 62,91 e R$ 44,91 |
+| Cushion, 12 g | R$ 69,90 em todos os tons | R$ 62,91 |
+| Skin Tint FPS 30, 30 ml | R$ 79,90; 300M a R$ 94,90 | R$ 71,91; 300M a R$ 85,41 |
+
+- **Não estavam à venda em 03/12:** Skin Tint 110F, 210L e 230L; Skin Foundation 420T, 500D e 550D. Saem das tabelas de preço, sem palavra de estoque. O Job 2 confere no dia.
+- Com isso, pele clara que quer FPS não acha Skin Tint, e pele escura acha mais opção no cushion (60, 70 e 80) e no bastão (Almond, Cognac e Espresso). É a informação mais útil da parte dos tons.
+- O H2 "Preço e estoque do dia" sai do esqueleto. Preço fica numa tabela só.
+- Cobertura do cushion: a ficha do 30 diz "média modulável" no texto e "suave" no resumo. Escrever "leve a média".
+- Links: OC6 no mesmo lote; OC12 (`base-oceane-ou-bruna-tavares`) quando sair.
 
 Lote de briefings da Océane (23/11/2026). Fatos comuns em `oceane-fatos-2311.md`. O corretivo é o OC6
 (`corretivo-oceane-cores-qual-escolher`): a base remete a ele com link e não repete a tabela de tons do corretivo.
