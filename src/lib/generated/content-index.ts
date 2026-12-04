@@ -395541,7 +395541,7 @@ const reviewsChunk3: unknown[] = [
     ]
   },
   {
-    "id": 1647,
+    "id": 1649,
     "slug": "base-oceane-qual-escolher",
     "locale": "pt",
     "title": "Base Océane: qual formato e tom escolher?",
@@ -396323,6 +396323,245 @@ const reviewsChunk3: unknown[] = [
           "O corretivo em bastão serve para pele oleosa? A página do bastão diz que ele serve para todos os tipos de pele, inclusive as oleosas, e fala em acabamento semi-matte.",
           "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele entra na sacola, no campo “Cupom de desconto”."
         ]
+      }
+    ]
+  },
+  {
+    "id": 1647,
+    "slug": "kit-presente-oceane",
+    "locale": "pt",
+    "title": "Kits de presente da Océane para o Natal: o que vem em cada um, por faixa de preço",
+    "seoTitle": "Kit de presente Océane para o Natal: por preço",
+    "type": "Guia de Presente",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Kits de presente da Océane por faixa de preço, com o conteúdo de cada um, a escolha por perfil, onde ver o prazo e o que conferir na sacola com o cupom EMCASA.",
+    "metaDescription": "EMCASA na Océane dá 10% no pedido. Kits de presente por faixa de preço, com o que vem em cada um e a escolha por perfil.",
+    "publishedAt": "3 de dezembro de 2026",
+    "publishedAtISO": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+    "imageAlt": "Três kits de presente da Océane: presilha rosa com mini esponja, Minis Edition de blush e iluminador em bastão e trio de batons em miniatura, ao lado do painel verde com o logo da loja e o cupom EMCASA.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para uma lembrancinha, o kit de presilha com mini esponja fica abaixo de R$ 40. Para quem usa maquiagem, os kits Minis têm opções com blush, batom ou iluminador. O EMCASA dá 10% OFF e, no nosso teste com três itens no site, somou com o desconto progressivo de Natal."
+        ]
+      },
+      {
+        "heading": "Antes de escolher: o que a pessoa usa",
+        "paragraphs": [
+          "Kit faz sentido quando a pessoa já usa maquiagem ou skincare. Se você não conhece os tons de maquiagem ou a rotina de skincare da pessoa, escolha um kit de acessórios, como o de presilha com mini esponja.",
+          "O preço riscado da vitrine não mostra quanto o kit economiza. Esta página só compara o kit com os avulsos quando todos os itens dele são vendidos separados, e soma pelo preço de venda do dia."
+        ]
+      },
+      {
+        "heading": "Até R$ 70",
+        "paragraphs": [
+          "A faixa é pelo preço de vitrine, antes do cupom. Se o combinado inclui entrega, confira se o total com o código e o frete cabe no teto.",
+          "Os dois kits desta faixa são de cuidado e acessório, e não dependem do tom de pele de quem recebe."
+        ],
+        "comparisonTable": {
+          "caption": "Preços de vitrine lidos em 3/12/2026. A conta de 10% é sobre esse preço: confira o valor final na sacola.",
+          "headers": [
+            "Kit",
+            "Preço do dia",
+            "Conta com 10%",
+            "Conteúdo da ficha"
+          ],
+          "rows": [
+            [
+              "[Kit Presilha de Cabelo Rosa + Mini Esponja Océane Edition](https://www.oceane.com.br/kit-acessorios-para-make-presilha-de-cabelo-rosa-mini-esponja-k948/p)",
+              "R$ 39,90",
+              "R$ 35,91",
+              "Presilha de cabelo rosa e mini esponja (2 produtos)"
+            ],
+            [
+              "[Kit Máscaras para Olhos com Ácido Hialurônico](https://www.oceane.com.br/kit-mascaras-para-olhos-com-acido-hialuronico-k662/p)",
+              "R$ 45,90",
+              "R$ 41,31",
+              "Duas máscaras para olhos (2 produtos)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "De R$ 70 a R$ 100",
+        "paragraphs": [
+          "Os três kits vêm com blush. Escolha pelo segundo item que a pessoa mais usa: iluminador, pó translúcido ou batom nude.",
+          "O de Blush + Iluminador em Bastão é o único em que todos os itens também são vendidos avulsos: o Mini Blush Stick e o Mini Iluminador Stick, de 6 g, custam R$ 59,90 cada, ou R$ 119,80 juntos, e o kit sai R$ 39,90 mais barato antes do cupom. Numa sacola de três itens, com o progressivo de Natal e o EMCASA, ele saiu a R$ 64,72."
+        ],
+        "image": {
+          "src": "/images/reviews/oceane/cupom-oceane-primeira-compra-kit-minis-blush-iluminador.webp",
+          "alt": "Kit Presente Minis Edition com um blush em bastão rosa e um iluminador em bastão bronze, na frente da caixa",
+          "caption": "Kit Presente Minis Edition: Blush em Bastão + Iluminador em Bastão. Foto: Océane.",
+          "href": "https://www.oceane.com.br/kit-presente-minis-edition-blush-iluminador-em-bastao-6g-ap2001400cunif/p",
+          "objectFit": "square",
+          "aspectRatio": 1
+        },
+        "comparisonTable": {
+          "caption": "Mesma leitura da tabela anterior.",
+          "headers": [
+            "Kit",
+            "Preço do dia",
+            "Conta com 10%",
+            "Conteúdo da ficha"
+          ],
+          "rows": [
+            [
+              "[Kit Presente Minis Edition: Blush em Bastão + Iluminador em Bastão](https://www.oceane.com.br/kit-presente-minis-edition-blush-iluminador-em-bastao-6g-ap2001400cunif/p)",
+              "R$ 79,90",
+              "R$ 71,91",
+              "Mini Blush em Bastão Rosa e Mini Iluminador em Bastão Bronze (2 produtos)"
+            ],
+            [
+              "[Kit Presente Minis Edition: Blush Cremoso + Pó Solto](https://www.oceane.com.br/kit-presente-minis-edition-blush-cremoso-po-solto-ap2001401cunif/p)",
+              "R$ 89,90",
+              "R$ 80,91",
+              "Mini Blush Cremoso Caramelo e Mini Pó Translúcido Solto 3 g (2 produtos)"
+            ],
+            [
+              "[Kit Presente Minis Edition: Blush Cremoso + Batom Nude](https://www.oceane.com.br/kit-presente-minis-edition-blush-cremoso-batom-nude-ap2001404cunif/p)",
+              "R$ 95,90",
+              "R$ 86,31",
+              "Mini Blush Cremoso Caramelo e Mini Batom Nude Sienna (2 produtos)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Acima de R$ 100",
+        "paragraphs": [
+          "Nesta faixa estão o kit de massageador, que traz a sacola média, os dois trios de minis, de brilhos labiais e de batons, e o kit de maquiagem com nove itens. A ficha na loja lista os itens e as quantidades de cada um.",
+          "Com o EMCASA, o kit de massageador e o trio de brilhos ficam abaixo de R$ 100 antes do frete."
+        ],
+        "comparisonTable": {
+          "caption": "Mesma leitura da tabela anterior.",
+          "headers": [
+            "Kit",
+            "Preço do dia",
+            "Conta com 10%",
+            "Conteúdo da ficha"
+          ],
+          "rows": [
+            [
+              "[Kit Massageador Facial + Máscara Facial Noturna + Máscara para Olhos + Sacola de Presente Média](https://www.oceane.com.br/kit-massageador-facial-mascara-facial-noturna-mascara-para-olhos-sacola-de-presente-media-k1325/p)",
+              "R$ 107,90",
+              "R$ 97,11",
+              "Massageador 3D Facial Roller, máscara facial noturna de melancia de 35 ml, máscara para olhos de melancia com 10 unidades e sacola de presente média (4 produtos)"
+            ],
+            [
+              "[Kit Presente Minis Edition: Trio de Brilho Labiais 1 g](https://www.oceane.com.br/kit-presente-minis-edition-trio-de-brilho-labiais-1g-ap2001402cunif/p)",
+              "R$ 109,90",
+              "R$ 98,91",
+              "Mini Brilho Nude Shimmer Brown, Mini Brilho Transparente Glazed e Mini Brilho Rosa, 1 g cada (3 produtos)"
+            ],
+            [
+              "[Kit Presente Minis Edition: Trio de Batons 2 g](https://www.oceane.com.br/kit-presente-minis-edition-trio-de-batons-2g-ap2001403cunif/p)",
+              "R$ 129,90",
+              "R$ 116,91",
+              "Mini Batom Nude Sienna, Mini Batom Rosa Nude Pink e Mini Batom Vermelho Red Kiss, 2 g cada (3 produtos)"
+            ],
+            [
+              "[Kit Maquiagens Minis Océane Edition](https://www.oceane.com.br/kit-maquiagens-minis-oceane-edition-k1371/p)",
+              "R$ 527,90",
+              "R$ 475,11",
+              "Pó Translúcido Solto 3 g, Blush Cintilante 1,6 g, Brilho Labial Rosa 1 g, Batom Nude 2 g, Paleta Galaxy 4,5 g, Blush em Bastão Coral, Contorno em Bastão Marrom Médio, Iluminador em Bastão Bronze e mini nécessaire nude (9 produtos)"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/oceane/oceane-e-boa-kit-minis-trio-batons.webp",
+          "alt": "Kit Presente Minis Edition com três batons em miniatura, nas cores nude pink, red kiss e sienna, ao lado da caixa",
+          "caption": "Kit Presente Minis Edition: Trio de Batons. Foto: Océane.",
+          "href": "https://www.oceane.com.br/kit-presente-minis-edition-trio-de-batons-2g-ap2001403cunif/p",
+          "objectFit": "square",
+          "aspectRatio": 1
+        }
+      },
+      {
+        "heading": "Sacolas de presente",
+        "paragraphs": [
+          "A sacola de presente Pequena custa R$ 10 e a Média, R$ 12, vendidas avulsas. Na página de kits de Natal, a loja anuncia a sacola de presente no carrinho por R$ 1, numa promoção por tempo limitado: confira o valor na sacola.",
+          "A média também vem dentro do kit de massageador, na faixa acima de cem reais."
+        ]
+      },
+      {
+        "heading": "Como escolher pelo perfil",
+        "bullets": [
+          "Quem gosta de make: os kits Minis de blush, de batons e de brilhos, e o kit de maquiagem com nove itens para quem tem orçamento maior.",
+          "Quem usa skincare: o kit de máscaras para olhos e o massageador facial. Para outros kits de skincare, pergunte a rotina da pessoa antes de escolher.",
+          "Lembrancinha: o kit de presilha com mini esponja e o de máscaras para olhos, os dois abaixo de R$ 50."
+        ]
+      },
+      {
+        "heading": "Entrega, troca e código",
+        "paragraphs": [
+          "O prazo e o frete aparecem na sacola, depois que você informa o CEP. A política da loja conta o prazo em dias úteis a partir da postagem; confira a previsão para o endereço de quem recebe antes de pagar.",
+          "O mínimo do frete grátis e dos brindes conta depois dos descontos. Num teste para São Paulo, a sacola de R$ 307,35 tinha frete grátis; com o EMCASA, os produtos caíram para R$ 276,62 e o frete passou a R$ 14,92, mas o total entregue ainda ficou menor, R$ 291,54.",
+          "O EMCASA na Océane dá 10% no pedido. Coloque o código no campo Cupom de desconto da sacola, antes da identificação. Confira se o subtotal dos produtos diminuiu após aplicar o EMCASA. Depois, veja quanto o pedido fica com o frete. Os passos estão no [cupom Océane](/cupons/oceane).",
+          "No desconto progressivo de Natal, os itens selecionados dão 5% em 2 itens e 10% em 3 ou mais no site, e 15% em 4 ou mais no aplicativo. No site, o EMCASA somou com os 10%: a sacola de R$ 181,70 caiu para R$ 163,53 com o progressivo e para R$ 147,18 com o código. A faixa de 15% do aplicativo não entrou no teste.",
+          "Quem comprou o presente deve pedir a troca por e-mail em até 7 dias corridos após a entrega. A troca sai como vale-troca, no CPF dessa pessoa, e o vale vale por 30 dias após o recebimento. Para defeito, o prazo é de 30 dias."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual kit dar sem conhecer a pessoa? Se você não conhece os tons de maquiagem ou a rotina de skincare da pessoa, escolha um kit de acessórios, como o de presilha com mini esponja. Kit de maquiagem depende do tom e do hábito, e kit de skincare depende da rotina dela.",
+          "O EMCASA vale em kit na Océane? Vale. Numa sacola com um kit e dois avulsos, o código somou com o desconto progressivo de Natal. Confira se o subtotal dos produtos diminuiu após aplicar o EMCASA. Depois, veja quanto o pedido fica com o frete.",
+          "Dá para trocar um presente? Quem comprou o presente deve pedir a troca por e-mail em até 7 dias corridos após a entrega. O vale fica no CPF dessa pessoa e vale por 30 dias após o recebimento do vale.",
+          "Como conferir o prazo de entrega? O prazo aparece na sacola, depois que você informa o CEP da entrega. A política da loja conta o prazo em dias úteis, depois da postagem."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você sabe que a pessoa usa maquiagem e quer um kit de miniaturas dentro de uma faixa de preço.",
+        "Você quer embrulhar o presente e leva a sacola de presente da loja junto."
+      ],
+      "skipIf": [
+        "Você não sabe se a pessoa usa maquiagem ou skincare.",
+        "Você precisa que o presente chegue até uma data e ainda não confirmou o prazo para o CEP dela."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASA",
+    "affiliate": "oceane",
+    "cta": {
+      "text": "Veja o conteúdo de cada kit na loja. Se decidir comprar, aplique EMCASA na sacola e confira o desconto antes de pagar.",
+      "label": "Ir para a Océane com o EMCASA",
+      "url": "https://www.oceane.com.br/?utmi_pc=emcasa",
+      "sponsored": true
+    },
+    "editorialNote": "Ninguém da equipe usou os produtos. Podemos receber comissão pelo cupom e pelos links.",
+    "relatedArticles": [
+      {
+        "slug": "oceane-e-boa"
+      },
+      {
+        "slug": "cupom-oceane-primeira-compra"
+      },
+      {
+        "slug": "cupom-oceane-como-usar"
+      },
+      {
+        "slug": "black-friday-oceane"
+      },
+      {
+        "slug": "oceane-reclame-aqui-nota-reputacao"
       }
     ]
   }

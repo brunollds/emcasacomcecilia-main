@@ -161898,6 +161898,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+      "local_url": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61908,
+      "sha256": "c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "kit-presente-oceane-hero-pt-v1.webp",
+      "storage_filename": "kit-presente-oceane-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/kit-presente-oceane.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/kit-presente-oceane.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395566,
+          "column": 15,
+          "literal": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8/kit-presente-oceane-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8/kit-presente-oceane-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:10:34.655Z",
+      "verification_etag_or_digest": "c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/oceane/oceane-e-boa-batom-the-lipstick-rose-pink.webp",
       "local_url": "/images/reviews/oceane/oceane-e-boa-batom-the-lipstick-rose-pink.webp",
       "media_kind": "image",
