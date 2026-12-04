@@ -15,6 +15,7 @@ export const PARTNER_HOSTS: readonly string[] = [
   'biobio.com.br',
   'blackskullusa.com.br',
   'boldsnacks.com.br',
+  'cicatribem.com.br',
   'cleastore.com.br',
   'damie.com.br',
   // Redirecionamento nosso para o link de afiliado da DAMIE.

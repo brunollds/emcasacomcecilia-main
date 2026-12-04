@@ -46,6 +46,7 @@ public/images/about/partners/black-skull-icon.png -text export-ignore
 public/images/about/partners/black-skull.png -text export-ignore
 public/images/about/partners/bold.png -text export-ignore
 public/images/about/partners/carolina-baby.webp -text export-ignore
+public/images/about/partners/cicatribem.png -text export-ignore
 public/images/about/partners/clea-store-icon.png -text export-ignore
 public/images/about/partners/clea-store.png -text export-ignore
 public/images/about/partners/colaedecora.png -text export-ignore
@@ -117,6 +118,7 @@ public/images/logos/bolinhas/belive.png -text export-ignore
 public/images/logos/bolinhas/biobio.png -text export-ignore
 public/images/logos/bolinhas/black-skull.png -text export-ignore
 public/images/logos/bolinhas/bold.png -text export-ignore
+public/images/logos/bolinhas/cicatribem.png -text export-ignore
 public/images/logos/bolinhas/clea-store.png -text export-ignore
 public/images/logos/bolinhas/colaedecora.png -text export-ignore
 public/images/logos/bolinhas/damie.png -text export-ignore
@@ -163,6 +165,7 @@ public/images/logos/watermarks/belive.webp -text export-ignore
 public/images/logos/watermarks/biobio.webp -text export-ignore
 public/images/logos/watermarks/black-skull.webp -text export-ignore
 public/images/logos/watermarks/bold.webp -text export-ignore
+public/images/logos/watermarks/cicatribem.webp -text export-ignore
 public/images/logos/watermarks/clea-store.webp -text export-ignore
 public/images/logos/watermarks/colaedecora.webp -text export-ignore
 public/images/logos/watermarks/damie.webp -text export-ignore
@@ -771,6 +774,7 @@ public/images/reviews/bold/whey-bold-e-bom-capa-v2.webp -text export-ignore
 public/images/reviews/bold/whey-bold-e-bom-capa.webp -text export-ignore
 public/images/reviews/bold/whey-bold-e-bom-sache.webp -text export-ignore
 public/images/reviews/bold/whey-bold-e-bom-tabela-nutricional.webp -text export-ignore
+public/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp -text export-ignore
 public/images/reviews/clea-store/alfaiataria-verao-clea-store-capa-discover.webp -text export-ignore
 public/images/reviews/clea-store/alfaiataria-verao-clea-store-capa-v2.webp -text export-ignore
 public/images/reviews/clea-store/alfaiataria-verao-clea-store-colete-4221.webp -text export-ignore
