@@ -245,3 +245,14 @@ da Base Cover Up no navegador do app. Os trechos de busca acima ficam substituí
 - Decisões tomadas por Claude pelas regras já escritas (sem pergunta ao Bruno) estão marcadas como "regra".
 - **GO do Bruno em 23/11/2026** para o comparativo com a Mari Maria ("Yes, OC10 goes ahead").
 - Leitura da Mari Maria fechada por Claude em 23/11 (seção "Leitura de Claude"): sem preço por grama, porque a loja não publica a gramatura; Reclame Aqui em uma linha para cada marca.
+
+## Releitura de reforço no navegador (`03/12/2026` — `oceane-reforco-fatos-0312.md`)
+
+Em `03/12/2026`, as páginas individuais da Mari Maria Makeup exibiram as gramaturas/volumes oficiais:
+- `Base Cover Up`: **35 g**, R$ 59,90, 41 tons, FPS 35.
+- `Base e Corretivo Matte Velvet Skin`: **25 g**, R$ 89,90, 11 tons.
+- `Base Hype Up`: **20 ml**, R$ 49,90, 11 tons + 6 cores de mistura.
+- `Corretivo Cover Up`: **6 ml**, R$ 59,90, 13 tons.
+- `Blush Stick Multifuncional Bloom Up`: **6,5 g**, R$ 59,90, 3 tons (Merlot, Blossom, Tangerine).
+- Frete grátis acima de R$ 250 e 5% OFF no Pix anunciados no site da Mari Maria.
+- **Regra estrita de cálculo:** calcular preço por grama ou por ml **somente** quando os dois produtos comparados publicam na **mesma unidade** (ex.: `Blush Stick Edition 12 g` vs `Bloom Up 6,5 g` em `g`; `Skin Foundation 35 ml` / `Skin Tint 30 ml` vs `Hype Up 20 ml` em `ml`; nunca cruzar `g` com `ml`). Reler os preços dos dois lados no dia da redação e atualizar a linha do Reclame Aqui da Océane para a janela vigente (`8,6/10` Ótima em `01/06–30/11/2026`, ver `Oceane.md`).

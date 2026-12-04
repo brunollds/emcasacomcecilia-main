@@ -21,11 +21,11 @@
   "cons": [],
   "coupon": "EMCASA",
   "affiliate": "oceane",
-  "title": "Cupom Océane no app e no site: como usar o EMCASA e o que conferir antes de pagar",
-  "seoTitle": "Cupom Océane no app e no site: como usar o EMCASA",
+  "title": "Como usar o cupom EMCASA no site e no app da Océane",
+  "seoTitle": "Como usar o cupom EMCASA na Océane: site e app",
   "type": "Guia & Cupons",
-  "description": "O EMCASA na Océane vale no site e no app. Veja onde digitar em cada um, o que soma com o preço especial do app, o frete, a troca e o que conferir antes de pagar.",
-  "metaDescription": "EMCASA na Océane dá 10% OFF no pedido, no site e no app. Veja onde digitar, o que soma com o preço especial do app e o que conferir antes de pagar.",
+  "description": "O EMCASA na Océane vale no site e no app. Veja onde digitar, como ele soma com o desconto progressivo e o preço do app, o frete depois do cupom e a troca.",
+  "metaDescription": "EMCASA na Océane dá 10% OFF no pedido, no site e no app, e soma com o progressivo de 10%. Veja onde digitar e o que conferir antes de pagar.",
   "image": "/images/reviews/oceane/cupom-oceane-como-usar-hero-pt-v3.webp",
   "imageAlt": "Dois pincéis de maquiagem da Océane se cruzam entre partículas de pó rosa, em foto do blog da marca. A capa traz «Cupom no app e no site» e o código EMCASA.",
   "cta": {
@@ -48,18 +48,18 @@
   ],
   "decision": {
     "takeIf": [
-      "Seu produto está em preço especial no app: o EMCASA soma com ele.",
+      "Sua sacola reúne três itens selecionados do desconto progressivo no site ou preço especial no app: o EMCASA tirou mais 10% por cima.",
       "Você quer pagar no Pix ou parcelar: o cupom vale em todas as formas de pagamento."
     ],
     "skipIf": [
-      "Sua compra depende de combo ou de brinde: aplique o cupom e confira o total da sacola antes de pagar."
+      "Seu pedido está perto do mínimo de frete grátis ou de um brinde: o valor mínimo conta depois dos descontos, então confira o total entregue na sacola."
     ]
   },
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O [cupom Océane](/cupons/oceane) EMCASA dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, o campo fica na sacola, antes da identificação; no app, o cupom entra na Sacola. O preço especial do app soma com o cupom: veja abaixo o teste e o que conferir."
+        "O [cupom Océane](/cupons/oceane) EMCASA dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, o campo fica na sacola, antes da identificação; no app, o cupom entra na Sacola. Ele somou tanto com o preço especial do app quanto com o desconto progressivo de 10% em três itens selecionados no site."
       ]
     },
     {
@@ -78,10 +78,10 @@
       ]
     },
     {
-      "heading": "O que o app mostra com o cupom",
+      "heading": "O que o site e o app mostram com o cupom",
       "paragraphs": [
-        "Os preços dos itens da Sacola já incluem o desconto. A linha “Desconto” mostra quanto o cupom abateu do subtotal, e o que vale é o total.",
-        "Testamos o cupom nos dois canais. No app, numa Sacola com três itens, dois deles em preço especial do app, o EMCASA tirou 10% do pedido. No site, o mesmo desconto entrou sobre o preço de um creme para a área dos olhos."
+        "No app, os preços dos itens da Sacola já incluem o desconto, e a linha “Desconto” mostra quanto o código abateu. No site, o abatimento entra na linha “Descontos” do resumo da sacola, somado a eventuais promoções automáticas.",
+        "Testamos o cupom nos dois canais. Na sacola do site, três itens da campanha progressiva de Natal ganharam 10% automáticos e mais 10% do EMCASA por cima, chegando a 19% sobre os preços da vitrine. Na Sacola do app, dois dos três itens estavam em preço especial do aplicativo e também receberam os 10%."
       ],
       "images": [
         {
@@ -93,28 +93,28 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Teste do cupom no carrinho, 23/11. Na Sacola do app, a Face Palette e o Mini Retouch estavam em preço especial do app.",
+        "caption": "Testes de sacola na Océane: site com desconto progressivo em 03/12 e app em 23/11.",
         "headers": [
           "Onde",
           "O que estava na sacola",
           "Subtotal",
-          "Desconto do EMCASA",
-          "Total"
+          "Descontos na sacola",
+          "Total dos itens"
         ],
         "rows": [
+          [
+            "Site (progressivo de 3 itens)",
+            "Esponja Flat Blend Rosa Claro (R$ 41,90), Kit Minis Blush + Iluminador 6 g (R$ 79,90) e Batom Glossy Rosé Pink 3,2 g (R$ 59,90)",
+            "R$ 181,70 (R$ 163,53 no progressivo)",
+            "R$ 34,52 (progressivo + EMCASA)",
+            "R$ 147,18"
+          ],
           [
             "App",
             "Face Palette Océane Edition, Mini Retouch My Glam Océane Edition e Repair Eye Cream",
             "R$ 201,70",
-            "R$ 20,17",
+            "R$ 20,17 (EMCASA)",
             "R$ 181,53"
-          ],
-          [
-            "Site",
-            "Repair Eye Cream",
-            "R$ 65,90",
-            "R$ 6,59",
-            "R$ 59,31"
           ]
         ]
       }
@@ -122,7 +122,7 @@
     {
       "heading": "O que soma com o EMCASA e o que não testamos",
       "paragraphs": [
-        "O EMCASA soma com o preço especial do app: na Sacola testada, os dois itens que já estavam em preço especial ganharam os 10% por cima. O que não foi testado não se soma por suposição."
+        "Na sacola de três itens selecionados no site, o EMCASA entrou depois dos 10% do desconto progressivo: os R$ 181,70 baixaram para R$ 163,53 e fecharam em R$ 147,18 (Esponja a R$ 33,94, Kit Minis a R$ 64,72 e Batom a R$ 48,52). No app, a loja anuncia 15% no progressivo em quatro ou mais itens selecionados, faixa que não testamos com o código."
       ],
       "comparisonTable": {
         "headers": [
@@ -131,29 +131,29 @@
         ],
         "rows": [
           [
-            "Preço especial do app",
-            "Testado: soma, 10% sobre o preço especial"
+            "Desconto progressivo de 10% (3+ itens selecionados no site)",
+            "Testado: mais 10% sobre os R$ 163,53 (19% sobre a vitrine)"
           ],
           [
-            "Produtos da Black Month",
-            "Testado: 10% sobre o preço de oferta"
+            "Progressivo de 5% (2 itens) ou de 15% no app (4+ itens)",
+            "Anunciado pela loja em itens selecionados; acúmulo com o cupom não testado nessas faixas"
+          ],
+          [
+            "Preço especial do app e itens remarcados",
+            "Testado: 10% sobre o preço exibido"
           ],
           [
             "Kits de presente Minis Edition",
-            "Testado: 10% no kit"
+            "Testado: 10% no kit avulso e também na sacola progressiva"
           ],
           [
-            "“Leve X por R$ Y”",
-            "Não testado"
-          ],
-          [
-            "Brinde na compra",
-            "Não testado"
+            "Brinde automático da sacola",
+            "Testado: mantém o brinde da faixa líquida contada depois dos descontos"
           ]
         ]
       },
       "postParagraphs": [
-        "A Black Month é a campanha de novembro da loja, com os produtos marcados com “MÊS DA BLACK”. A loja diz que os preços podem variar de acordo com o canal, então vale conferir no carrinho antes de decidir. A campanha tem artigo próprio: [Black Friday na Océane](/reviews/black-friday-oceane).",
+        "Na campanha de Natal (Natal OCN), a Océane anuncia 5% OFF na compra de dois itens selecionados, 10% em três ou mais e 15% no aplicativo para quatro ou mais itens, sem publicar data de encerramento. Na campanha anterior de novembro, o código também havia somado aos preços de oferta: veja o balanço em [Black Friday na Océane](/reviews/black-friday-oceane).",
         "Onde está “não testado”, a regra é a da sacola: aplique o EMCASA, olhe a linha “Descontos” e só pague se o total for o que você esperava."
       ]
     },
@@ -161,15 +161,15 @@
       "heading": "Formas de pagamento",
       "paragraphs": [
         "O EMCASA vale em todas as formas de pagamento. Quem paga no Pix não perde o cupom, e quem parcela também não.",
-        "A loja informa: cartão de crédito Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix gera QR Code no computador e copia e cola no celular. Na Black Month, a loja lista também PicPay, boleto e Ame Digital.",
+        "A loja informa: cartão de crédito Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix gera QR Code no computador e copia e cola no celular. Em páginas de campanha, a loja já listou também PicPay, boleto e Ame Digital; vale o que aparecer na tela de pagamento.",
         "Um detalhe do caminho: para pagar, a loja pede que você se identifique com e-mail e senha depois da sacola. O cupom entra antes disso, então digite o EMCASA primeiro e identifique-se depois."
       ]
     },
     {
       "heading": "Frete: o que a sacola mostra",
       "paragraphs": [
-        "Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões; o valor e as opções aparecem na sacola depois do CEP.",
-        "Por isso, não conte com o frete antes do CEP. Na Black Month, a loja avisa que o prazo de entrega pode mudar pela demanda, e é o carrinho, com o CEP, que mostra o prazo de verdade. Quem está na primeira compra encontra o assunto no artigo do [cupom Océane na primeira compra](/reviews/cupom-oceane-primeira-compra)."
+        "Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que varia por estado e só existe em algumas regiões; tanto esse mínimo quanto o dos brindes automáticos contam depois dos descontos.",
+        "No teste para um CEP de São Paulo, uma sacola de R$ 307,35 (já com o progressivo) tinha frete grátis; ao aplicar o EMCASA, os produtos caíram para R$ 276,62, o brinde mudou de faixa e entrou frete de R$ 14,92, mas o total entregue ainda baixou para R$ 291,54. Quem está no primeiro pedido encontra os cuidados completos em [cupom Océane na primeira compra](/reviews/cupom-oceane-primeira-compra)."
       ]
     },
     {
@@ -177,7 +177,7 @@
       "paragraphs": [
         "Pela página de trocas, a Océane aceita o pedido de devolução em até 7 dias corridos do recebimento e o de produto com defeito em até 30 dias corridos, e pede o produto sem sinais de uso, na embalagem original, com a nota fiscal (DANFE), os lacres, as etiquetas, os acessórios e os manuais. Pelo Código de Defesa do Consumidor, quem compra pela internet pode desistir em até 7 dias do recebimento e receber o dinheiro de volta, e o Procon-SP orienta que a embalagem intacta não pode ser exigida para isso. Para reclamar de defeito, o prazo legal é de 30 dias para produto não durável, como maquiagem, e de 90 para durável, como a mini geladeira.",
         "O pedido é pelo e-mail info@oceane.com.br, com número do pedido, lote, validade, nome e foto do produto e o motivo. A loja responde em até 24 horas úteis. A devolução pelos Correios usa um código de autorização de postagem, com um envio por pedido, e a análise leva até 9 dias úteis depois que a caixa chega ao centro de distribuição.",
-        "A Océane não troca produto por produto: a troca sai como vale-compras. O reembolso, quando é o caso, é pelo valor pago: com o EMCASA, o valor já vem com o desconto. Se a compra tinha brinde e a devolução deixa o total abaixo do valor que dava direito a ele, o brinde volta para a loja."
+        "A Océane não troca produto por produto: a troca sai como vale-troca, com validade de 30 dias após o recebimento e vinculado ao CPF do comprador, segundo a política de pagamento. O reembolso, quando é o caso, é pelo valor pago: com o EMCASA, o valor já vem com o desconto. Se a compra tinha brinde e a devolução deixa o total abaixo do valor que dava direito a ele, o brinde volta para a loja."
       ]
     },
     {
@@ -189,8 +189,8 @@
         "items": [
           "Conferir se o EMCASA aparece em “Descontos”, antes da identificação (site).",
           "No app, conferir a linha “Desconto” e o preço de cada item.",
-          "Ver se o preço especial da vitrine continua no carrinho.",
-          "Ver o frete depois de digitar o CEP, sem contar com o valor da vitrine.",
+          "Em sacola com 3 ou mais itens selecionados, checar se o desconto progressivo somou ao código.",
+          "Ver o frete e o brinde depois de aplicar o cupom e digitar o CEP.",
           "Confirmar que o total da sacola é o mesmo do pagamento, antes do Pix ou do cartão."
         ]
       }
@@ -198,9 +198,9 @@
     {
       "heading": "App ou site: onde usar o EMCASA",
       "paragraphs": [
-        "O EMCASA dá os mesmos 10% no site e no app. O app ganha quando o produto está em preço especial lá, porque o cupom soma. No site, a prova é a linha “Descontos”; no app, a linha “Desconto” e o preço de cada item. Nos dois, o número que vale é o total da sacola."
+        "O EMCASA dá os mesmos 10% no site e no app. No site, ele somou aos 10% do progressivo em três itens selecionados; o app ganha quando o item tem preço especial lá ou quando você quer testar a faixa de quatro itens da campanha. Nos dois canais, o número que decide é o total entregue na sacola."
       ],
-      "emphasis": "Eu fecharia pelo app quando o produto está em preço especial lá: o EMCASA entra por cima, e o total da Sacola mostra a conta inteira antes de pagar.",
+      "emphasis": "Eu compararia a mesma sacola no site e no app quando o pedido passa de três itens ou tem preço especial no aplicativo: o EMCASA entra na sacola antes do pagamento e deixa o total entregue claro com o CEP.",
       "links": [
         {
           "label": "Ir para a Océane com o EMCASA",
@@ -218,11 +218,11 @@
       "bullets": [
         "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento.",
         "O EMCASA funciona no app da Océane? Funciona: no app, o cupom entra na Sacola, o preço de cada item já vem com o desconto e o resumo traz a linha “Desconto”.",
-        "O cupom soma com o preço especial do app? Soma: no nosso teste, os itens que já estavam em preço especial do app ganharam os 10% por cima.",
+        "O cupom soma com o desconto progressivo e com preços do app? Soma com o preço especial do app, com kits Minis Edition e com a faixa de 10% do desconto progressivo em três itens selecionados no site (19% sobre a vitrine). Na faixa de 15% do app em quatro itens, confira na Sacola antes de pagar.",
         "O cupom vale no Pix? Vale. O EMCASA funciona em todas as formas de pagamento, e o Pix pede identificação depois da sacola, onde o cupom já entrou.",
-        "Quantos dias para trocar na Océane? A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-compras. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso, e o prazo para reclamar de defeito é de 30 dias para produto não durável e de 90 para durável."
+        "Quantos dias para trocar na Océane? A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso."
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-03"
 }

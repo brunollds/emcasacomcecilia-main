@@ -333886,11 +333886,11 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "oceane",
-    "title": "Cupom Océane no app e no site: como usar o EMCASA e o que conferir antes de pagar",
-    "seoTitle": "Cupom Océane no app e no site: como usar o EMCASA",
+    "title": "Como usar o cupom EMCASA no site e no app da Océane",
+    "seoTitle": "Como usar o cupom EMCASA na Océane: site e app",
     "type": "Guia & Cupons",
-    "description": "O EMCASA na Océane vale no site e no app. Veja onde digitar em cada um, o que soma com o preço especial do app, o frete, a troca e o que conferir antes de pagar.",
-    "metaDescription": "EMCASA na Océane dá 10% OFF no pedido, no site e no app. Veja onde digitar, o que soma com o preço especial do app e o que conferir antes de pagar.",
+    "description": "O EMCASA na Océane vale no site e no app. Veja onde digitar, como ele soma com o desconto progressivo e o preço do app, o frete depois do cupom e a troca.",
+    "metaDescription": "EMCASA na Océane dá 10% OFF no pedido, no site e no app, e soma com o progressivo de 10%. Veja onde digitar e o que conferir antes de pagar.",
     "image": "/images/reviews/oceane/cupom-oceane-como-usar-hero-pt-v3.webp",
     "imageAlt": "Dois pincéis de maquiagem da Océane se cruzam entre partículas de pó rosa, em foto do blog da marca. A capa traz «Cupom no app e no site» e o código EMCASA.",
     "cta": {
@@ -333913,18 +333913,18 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Seu produto está em preço especial no app: o EMCASA soma com ele.",
+        "Sua sacola reúne três itens selecionados do desconto progressivo no site ou preço especial no app: o EMCASA tirou mais 10% por cima.",
         "Você quer pagar no Pix ou parcelar: o cupom vale em todas as formas de pagamento."
       ],
       "skipIf": [
-        "Sua compra depende de combo ou de brinde: aplique o cupom e confira o total da sacola antes de pagar."
+        "Seu pedido está perto do mínimo de frete grátis ou de um brinde: o valor mínimo conta depois dos descontos, então confira o total entregue na sacola."
       ]
     },
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O [cupom Océane](/cupons/oceane) EMCASA dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, o campo fica na sacola, antes da identificação; no app, o cupom entra na Sacola. O preço especial do app soma com o cupom: veja abaixo o teste e o que conferir."
+          "O [cupom Océane](/cupons/oceane) EMCASA dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, o campo fica na sacola, antes da identificação; no app, o cupom entra na Sacola. Ele somou tanto com o preço especial do app quanto com o desconto progressivo de 10% em três itens selecionados no site."
         ]
       },
       {
@@ -333943,10 +333943,10 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "O que o app mostra com o cupom",
+        "heading": "O que o site e o app mostram com o cupom",
         "paragraphs": [
-          "Os preços dos itens da Sacola já incluem o desconto. A linha “Desconto” mostra quanto o cupom abateu do subtotal, e o que vale é o total.",
-          "Testamos o cupom nos dois canais. No app, numa Sacola com três itens, dois deles em preço especial do app, o EMCASA tirou 10% do pedido. No site, o mesmo desconto entrou sobre o preço de um creme para a área dos olhos."
+          "No app, os preços dos itens da Sacola já incluem o desconto, e a linha “Desconto” mostra quanto o código abateu. No site, o abatimento entra na linha “Descontos” do resumo da sacola, somado a eventuais promoções automáticas.",
+          "Testamos o cupom nos dois canais. Na sacola do site, três itens da campanha progressiva de Natal ganharam 10% automáticos e mais 10% do EMCASA por cima, chegando a 19% sobre os preços da vitrine. Na Sacola do app, dois dos três itens estavam em preço especial do aplicativo e também receberam os 10%."
         ],
         "images": [
           {
@@ -333958,28 +333958,28 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Teste do cupom no carrinho, 23/11. Na Sacola do app, a Face Palette e o Mini Retouch estavam em preço especial do app.",
+          "caption": "Testes de sacola na Océane: site com desconto progressivo em 03/12 e app em 23/11.",
           "headers": [
             "Onde",
             "O que estava na sacola",
             "Subtotal",
-            "Desconto do EMCASA",
-            "Total"
+            "Descontos na sacola",
+            "Total dos itens"
           ],
           "rows": [
+            [
+              "Site (progressivo de 3 itens)",
+              "Esponja Flat Blend Rosa Claro (R$ 41,90), Kit Minis Blush + Iluminador 6 g (R$ 79,90) e Batom Glossy Rosé Pink 3,2 g (R$ 59,90)",
+              "R$ 181,70 (R$ 163,53 no progressivo)",
+              "R$ 34,52 (progressivo + EMCASA)",
+              "R$ 147,18"
+            ],
             [
               "App",
               "Face Palette Océane Edition, Mini Retouch My Glam Océane Edition e Repair Eye Cream",
               "R$ 201,70",
-              "R$ 20,17",
+              "R$ 20,17 (EMCASA)",
               "R$ 181,53"
-            ],
-            [
-              "Site",
-              "Repair Eye Cream",
-              "R$ 65,90",
-              "R$ 6,59",
-              "R$ 59,31"
             ]
           ]
         }
@@ -333987,7 +333987,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que soma com o EMCASA e o que não testamos",
         "paragraphs": [
-          "O EMCASA soma com o preço especial do app: na Sacola testada, os dois itens que já estavam em preço especial ganharam os 10% por cima. O que não foi testado não se soma por suposição."
+          "Na sacola de três itens selecionados no site, o EMCASA entrou depois dos 10% do desconto progressivo: os R$ 181,70 baixaram para R$ 163,53 e fecharam em R$ 147,18 (Esponja a R$ 33,94, Kit Minis a R$ 64,72 e Batom a R$ 48,52). No app, a loja anuncia 15% no progressivo em quatro ou mais itens selecionados, faixa que não testamos com o código."
         ],
         "comparisonTable": {
           "headers": [
@@ -333996,29 +333996,29 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Preço especial do app",
-              "Testado: soma, 10% sobre o preço especial"
+              "Desconto progressivo de 10% (3+ itens selecionados no site)",
+              "Testado: mais 10% sobre os R$ 163,53 (19% sobre a vitrine)"
             ],
             [
-              "Produtos da Black Month",
-              "Testado: 10% sobre o preço de oferta"
+              "Progressivo de 5% (2 itens) ou de 15% no app (4+ itens)",
+              "Anunciado pela loja em itens selecionados; acúmulo com o cupom não testado nessas faixas"
+            ],
+            [
+              "Preço especial do app e itens remarcados",
+              "Testado: 10% sobre o preço exibido"
             ],
             [
               "Kits de presente Minis Edition",
-              "Testado: 10% no kit"
+              "Testado: 10% no kit avulso e também na sacola progressiva"
             ],
             [
-              "“Leve X por R$ Y”",
-              "Não testado"
-            ],
-            [
-              "Brinde na compra",
-              "Não testado"
+              "Brinde automático da sacola",
+              "Testado: mantém o brinde da faixa líquida contada depois dos descontos"
             ]
           ]
         },
         "postParagraphs": [
-          "A Black Month é a campanha de novembro da loja, com os produtos marcados com “MÊS DA BLACK”. A loja diz que os preços podem variar de acordo com o canal, então vale conferir no carrinho antes de decidir. A campanha tem artigo próprio: [Black Friday na Océane](/reviews/black-friday-oceane).",
+          "Na campanha de Natal (Natal OCN), a Océane anuncia 5% OFF na compra de dois itens selecionados, 10% em três ou mais e 15% no aplicativo para quatro ou mais itens, sem publicar data de encerramento. Na campanha anterior de novembro, o código também havia somado aos preços de oferta: veja o balanço em [Black Friday na Océane](/reviews/black-friday-oceane).",
           "Onde está “não testado”, a regra é a da sacola: aplique o EMCASA, olhe a linha “Descontos” e só pague se o total for o que você esperava."
         ]
       },
@@ -334026,15 +334026,15 @@ const reviewsChunk2: unknown[] = [
         "heading": "Formas de pagamento",
         "paragraphs": [
           "O EMCASA vale em todas as formas de pagamento. Quem paga no Pix não perde o cupom, e quem parcela também não.",
-          "A loja informa: cartão de crédito Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix gera QR Code no computador e copia e cola no celular. Na Black Month, a loja lista também PicPay, boleto e Ame Digital.",
+          "A loja informa: cartão de crédito Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix gera QR Code no computador e copia e cola no celular. Em páginas de campanha, a loja já listou também PicPay, boleto e Ame Digital; vale o que aparecer na tela de pagamento.",
           "Um detalhe do caminho: para pagar, a loja pede que você se identifique com e-mail e senha depois da sacola. O cupom entra antes disso, então digite o EMCASA primeiro e identifique-se depois."
         ]
       },
       {
         "heading": "Frete: o que a sacola mostra",
         "paragraphs": [
-          "Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões; o valor e as opções aparecem na sacola depois do CEP.",
-          "Por isso, não conte com o frete antes do CEP. Na Black Month, a loja avisa que o prazo de entrega pode mudar pela demanda, e é o carrinho, com o CEP, que mostra o prazo de verdade. Quem está na primeira compra encontra o assunto no artigo do [cupom Océane na primeira compra](/reviews/cupom-oceane-primeira-compra)."
+          "Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que varia por estado e só existe em algumas regiões; tanto esse mínimo quanto o dos brindes automáticos contam depois dos descontos.",
+          "No teste para um CEP de São Paulo, uma sacola de R$ 307,35 (já com o progressivo) tinha frete grátis; ao aplicar o EMCASA, os produtos caíram para R$ 276,62, o brinde mudou de faixa e entrou frete de R$ 14,92, mas o total entregue ainda baixou para R$ 291,54. Quem está no primeiro pedido encontra os cuidados completos em [cupom Océane na primeira compra](/reviews/cupom-oceane-primeira-compra)."
         ]
       },
       {
@@ -334042,7 +334042,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Pela página de trocas, a Océane aceita o pedido de devolução em até 7 dias corridos do recebimento e o de produto com defeito em até 30 dias corridos, e pede o produto sem sinais de uso, na embalagem original, com a nota fiscal (DANFE), os lacres, as etiquetas, os acessórios e os manuais. Pelo Código de Defesa do Consumidor, quem compra pela internet pode desistir em até 7 dias do recebimento e receber o dinheiro de volta, e o Procon-SP orienta que a embalagem intacta não pode ser exigida para isso. Para reclamar de defeito, o prazo legal é de 30 dias para produto não durável, como maquiagem, e de 90 para durável, como a mini geladeira.",
           "O pedido é pelo e-mail info@oceane.com.br, com número do pedido, lote, validade, nome e foto do produto e o motivo. A loja responde em até 24 horas úteis. A devolução pelos Correios usa um código de autorização de postagem, com um envio por pedido, e a análise leva até 9 dias úteis depois que a caixa chega ao centro de distribuição.",
-          "A Océane não troca produto por produto: a troca sai como vale-compras. O reembolso, quando é o caso, é pelo valor pago: com o EMCASA, o valor já vem com o desconto. Se a compra tinha brinde e a devolução deixa o total abaixo do valor que dava direito a ele, o brinde volta para a loja."
+          "A Océane não troca produto por produto: a troca sai como vale-troca, com validade de 30 dias após o recebimento e vinculado ao CPF do comprador, segundo a política de pagamento. O reembolso, quando é o caso, é pelo valor pago: com o EMCASA, o valor já vem com o desconto. Se a compra tinha brinde e a devolução deixa o total abaixo do valor que dava direito a ele, o brinde volta para a loja."
         ]
       },
       {
@@ -334054,8 +334054,8 @@ const reviewsChunk2: unknown[] = [
           "items": [
             "Conferir se o EMCASA aparece em “Descontos”, antes da identificação (site).",
             "No app, conferir a linha “Desconto” e o preço de cada item.",
-            "Ver se o preço especial da vitrine continua no carrinho.",
-            "Ver o frete depois de digitar o CEP, sem contar com o valor da vitrine.",
+            "Em sacola com 3 ou mais itens selecionados, checar se o desconto progressivo somou ao código.",
+            "Ver o frete e o brinde depois de aplicar o cupom e digitar o CEP.",
             "Confirmar que o total da sacola é o mesmo do pagamento, antes do Pix ou do cartão."
           ]
         }
@@ -334063,9 +334063,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "App ou site: onde usar o EMCASA",
         "paragraphs": [
-          "O EMCASA dá os mesmos 10% no site e no app. O app ganha quando o produto está em preço especial lá, porque o cupom soma. No site, a prova é a linha “Descontos”; no app, a linha “Desconto” e o preço de cada item. Nos dois, o número que vale é o total da sacola."
+          "O EMCASA dá os mesmos 10% no site e no app. No site, ele somou aos 10% do progressivo em três itens selecionados; o app ganha quando o item tem preço especial lá ou quando você quer testar a faixa de quatro itens da campanha. Nos dois canais, o número que decide é o total entregue na sacola."
         ],
-        "emphasis": "Eu fecharia pelo app quando o produto está em preço especial lá: o EMCASA entra por cima, e o total da Sacola mostra a conta inteira antes de pagar.",
+        "emphasis": "Eu compararia a mesma sacola no site e no app quando o pedido passa de três itens ou tem preço especial no aplicativo: o EMCASA entra na sacola antes do pagamento e deixa o total entregue claro com o CEP.",
         "links": [
           {
             "label": "Ir para a Océane com o EMCASA",
@@ -334083,13 +334083,13 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento.",
           "O EMCASA funciona no app da Océane? Funciona: no app, o cupom entra na Sacola, o preço de cada item já vem com o desconto e o resumo traz a linha “Desconto”.",
-          "O cupom soma com o preço especial do app? Soma: no nosso teste, os itens que já estavam em preço especial do app ganharam os 10% por cima.",
+          "O cupom soma com o desconto progressivo e com preços do app? Soma com o preço especial do app, com kits Minis Edition e com a faixa de 10% do desconto progressivo em três itens selecionados no site (19% sobre a vitrine). Na faixa de 15% do app em quatro itens, confira na Sacola antes de pagar.",
           "O cupom vale no Pix? Vale. O EMCASA funciona em todas as formas de pagamento, e o Pix pede identificação depois da sacola, onde o cupom já entrou.",
-          "Quantos dias para trocar na Océane? A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-compras. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso, e o prazo para reclamar de defeito é de 30 dias para produto não durável e de 90 para durável."
+          "Quantos dias para trocar na Océane? A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1286,
@@ -334114,15 +334114,15 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "oceane",
-    "title": "Black Friday Océane 2026: a Black Month de até 70% OFF com o cupom EMCASA",
-    "seoTitle": "Black Friday Océane 2026: Black Month e cupom EMCASA",
+    "title": "Black Friday Océane 2026 acabou: o que ainda vale com o EMCASA?",
+    "seoTitle": "Black Friday Océane 2026: como foi e cupom EMCASA",
     "type": "Guia de Black Friday",
-    "description": "O que a Océane colocou na Black Month de 2026, quanto o cupom EMCASA tira sobre o preço de oferta no site e no app e o que conferir na sacola antes de fechar o pedido.",
-    "metaDescription": "O cupom EMCASA dá 10% OFF na Océane, também sobre os preços da Black Month. Veja o que está em oferta, a conta com o cupom e o que muda no app.",
+    "description": "A Black Month 2026 da Océane terminou e deu lugar às campanhas de Natal. Veja o balanço dos preços de novembro e como o cupom EMCASA soma hoje com o progressivo.",
+    "metaDescription": "EMCASA continua dando 10% OFF na Océane após a Black Month e somou com o progressivo de Natal. Veja o que mudou nos preços e kits.",
     "image": "/images/reviews/oceane/black-friday-oceane-hero-pt-v2.webp",
     "imageAlt": "Paleta Multifuncional Face Palette aberta, da Océane Edition, sobre amostras de maquiagem em pó. A capa traz «Black Friday» e o cupom EMCASA.",
     "cta": {
-      "text": "Veja os preços de oferta na loja. Se decidir comprar, aplique EMCASA na sacola e confira o desconto antes de pagar.",
+      "text": "Confira a vitrine atual da Océane, aplique EMCASA na sacola e veja o total com desconto antes de pagar.",
       "label": "Ir para a Océane com o EMCASA",
       "url": "https://www.oceane.com.br/?utmi_pc=emcasa",
       "sponsored": true
@@ -334147,83 +334147,78 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você já tem um produto da Océane em mente: compare o preço no site e no app e use o cupom na sacola.",
-        "Vai presentear: os Kits Minis Edition aceitaram o cupom na sacola do site."
+        "Você vai levar três itens selecionados da campanha de Natal no site: o EMCASA somou por cima dos 10% progressivos.",
+        "Vai presentear: os kits de Natal e a linha Minis Edition seguem aceitando os 10% do código na sacola."
       ],
       "skipIf": [
-        "A ideia é aproveitar combo ou brinde: confira na sacola se a linha \"Descontos\" entrou antes de pagar, porque o EMCASA com essas promoções não foi testado.",
-        "Prefere esperar: a loja fala em ofertas relâmpago e não publica data de fim."
+        "Seu pedido fica perto da faixa de frete grátis ou de brinde: o mínimo conta depois dos descontos, então confira o total entregue com o CEP.",
+        "Você procura um item esgotado da campanha anterior, como a Face Palette Océane Edition: vale olhar antes as paletas e kits em estoque."
       ]
     },
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Océane está na Black Month, a campanha de novembro que a loja anuncia com mais de 250 produtos em até 70% OFF. Com o [cupom Océane](/cupons/oceane) EMCASA (10% OFF no site e no app), o pedido ganhou mais 10% sobre o preço de oferta nos testes. A loja não publica data de fim: veja abaixo o que está em oferta e como fica a conta."
+          "A Black Month 2026 da Océane terminou na virada para dezembro e deu lugar à campanha Natal OCN, com desconto progressivo de 5% a 15% em itens selecionados e vitrine de kits a partir de R$ 49,90. O [cupom Océane](/cupons/oceane) EMCASA continua dando 10% OFF no site e no app — e, no teste de 03/12, somou com os 10% do progressivo de três itens (19% sobre a vitrine)."
         ]
       },
       {
-        "heading": "O que é a Black Month da Océane e até quando vai",
+        "heading": "O que entrou no lugar da Black Month",
         "paragraphs": [
-          "A Océane anuncia ofertas durante novembro, numa campanha que chama de Black Month. A campanha inclui ofertas relâmpago, com prazos próprios, e a página não publica data de fim.",
-          "A loja informa: são mais de 250 produtos com até 70% OFF no site, e o app traz \"descontos extras\". O \"até 70%\" é o teto da vitrine, não o desconto de cada item: vale o preço que aparece na página do produto. Os itens da campanha levam a etiqueta \"MÊS DA BLACK\", que é como a Océane identifica a oferta, e a página tem o filtro \"Preço de Black\". Há ainda filtros por faixa de preço (até R$ 50, R$ 100, R$ 150 e R$ 200) e o filtro \"Leve\", dos combos.",
-          "Data de fim, a Océane não publica. Como parte das ofertas é relâmpago, quem já tem um produto em mente confere o preço antes de deixar para depois.",
-          "As lojas físicas da Océane também participam, mas com preços diferentes dos do site, e a página da campanha diz que os preços podem variar de acordo com o canal. O cupom EMCASA é para compra no site e no app."
+          "Durante novembro, a Océane concentrou as ofertas na chamada Black Month, marcando mais de 250 produtos com o selo “MÊS DA BLACK” e descontos anunciados de até 70% OFF. Em 03/12, esse selo já havia saído da vitrine, substituído pelas ações de Natal.",
+          "Na página oficial de desconto progressivo da campanha Natal OCN, a marca passou a anunciar três faixas em 276 itens selecionados, sem data de encerramento publicada: 5% OFF na compra de dois itens, 10% OFF em três ou mais e 15% OFF no aplicativo para quatro ou mais itens.",
+          "Ao lado do progressivo, a seção de Kits de Natal reúne 53 opções a partir de R$ 49,90 e divulga, por tempo limitado, sacola de presente no carrinho por R$ 1,00 (avulsas, as sacolas custam R$ 10,00 na pequena e R$ 12,00 na média). O código EMCASA segue exclusivo para compras no site e no app."
         ]
       },
       {
-        "heading": "O que está em oferta na Black Month",
+        "heading": "Como os preços mudaram de novembro para dezembro",
         "paragraphs": [
-          "A categoria mais cheia da Black Month é a de rosto: bases, corretivos e blushes. A coleção da campanha vai de R$ 8,90 a R$ 559,90 no preço do dia, e a maior parte dos itens fica abaixo de R$ 100. Além do rosto, entram boca, olhos, skincare de rosto, máscaras faciais, pincéis, esponjas e kits de maquiagem e de skincare.",
-          "A tabela mostra um exemplo de cada tipo. Os preços variam por tom e por tamanho, então a faixa vale para a linha toda."
+          "Boa parte dos itens avulsos que estavam remarcados na Black Month voltou a faixas mais altas em dezembro, enquanto os kits de miniaturas continuaram abaixo da soma dos produtos separados. A tabela compara exemplos lidos nas duas datas."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia na Black Month, em 23/11, sem o cupom.",
+          "caption": "Comparação entre os preços lidos em 23/11 (Black Month) e em 03/12 (Natal OCN), antes do frete.",
           "headers": [
-            "Tipo",
             "Produto",
-            "Preço do dia"
+            "Na Black Month",
+            "Em dezembro",
+            "Em dezembro com EMCASA"
           ],
           "rows": [
             [
-              "Base em bastão",
-              "Foundation Stick",
-              "R$ 49,90 a R$ 69,90"
+              "Skin Tint FPS 30 30 ml (tom 400m)",
+              "R$ 49,90",
+              "R$ 79,90",
+              "R$ 71,91"
             ],
             [
-              "Base líquida",
-              "Skin Foundation",
-              "R$ 49,90 a R$ 59,90"
+              "Cushion Foundation 12 g (tom 60)",
+              "R$ 59,90",
+              "R$ 69,90",
+              "R$ 62,91"
             ],
             [
-              "Base cushion",
-              "Cushion Foundation",
-              "R$ 59,90"
+              "Pó Solto Cover Me Up 13 g",
+              "R$ 69,90",
+              "R$ 79,90",
+              "R$ 71,91"
             ],
             [
-              "Corretivo",
-              "Corretivos da linha",
-              "R$ 39,90 a R$ 49,90"
+              "Batom Glossy Rosé Pink 3,2 g",
+              "R$ 42,90",
+              "R$ 59,90",
+              "R$ 53,91 (R$ 48,52 no progressivo + código)"
             ],
             [
-              "Blush",
-              "Blush Stick",
-              "a partir de R$ 42,90"
+              "Kit Minis Edition Blush + Iluminador 6 g",
+              "R$ 69,90",
+              "R$ 79,90",
+              "R$ 71,91 (R$ 64,72 no progressivo + código)"
             ],
             [
-              "Skincare",
-              "Facial Gel Cream 50 g",
-              "R$ 65,90"
-            ],
-            [
-              "Pincéis",
-              "Mini Brush Kit",
-              "R$ 89,90"
-            ],
-            [
-              "Presente",
-              "Kits Minis Edition",
-              "R$ 69,90 a R$ 99,90"
+              "Kit Minis Edition Trio de Batons 2 g",
+              "R$ 99,90",
+              "R$ 129,90",
+              "R$ 116,91"
             ]
           ]
         },
@@ -334238,113 +334233,73 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "A vitrine \"+ vendidos da black\" da própria loja dá uma pista do que mais sai: tinha Cushion Foundation, Skin Foundation, o pó Cover Me Up, a Face Palette, o Mini Brush Kit e o Facial Gel Cream, entre outros. Mais vendido é a ordem da loja, não indicação nossa: compare com a sua lista de compras antes de entrar na sacola."
+          "Alguns destaques da vitrine “+ vendidos da black” esgotaram na virada do mês, caso da Paleta Multifuncional Face Palette Océane Edition. As paletas avulsas que seguiam em estoque na releitura iam de R$ 26,90 a R$ 139,90."
         ]
       },
       {
-        "heading": "Quanto fica com o cupom EMCASA",
+        "heading": "Quanto fica hoje com o progressivo e o EMCASA",
         "paragraphs": [
-          "O EMCASA na Océane soma com o preço de Black Month: os 10% entram sobre o preço de oferta, não sobre o preço antigo. Na sacola do site, o EMCASA foi aceito e tirou 10% de cada item nas três sacolas abaixo, todas com produtos da campanha."
+          "Assim como havia somado aos preços de oferta em novembro, o EMCASA acumulou com a faixa de 10% do desconto progressivo no site. Com três itens participantes na sacola, o sistema aplicou primeiro os 10% automáticos e depois mais 10% do cupom sobre o valor já reduzido — 19% de abatimento efetivo sobre a vitrine."
         ],
         "comparisonTable": {
-          "caption": "Valores antes do frete.",
+          "caption": "Teste na sacola do site com três itens do progressivo, antes do frete.",
           "headers": [
-            "Sacola",
-            "Soma dos itens",
-            "Desconto do EMCASA",
-            "Com o cupom"
+            "Etapa na sacola",
+            "Valor dos produtos",
+            "Abatimento acumulado"
           ],
           "rows": [
             [
-              "Foundation Stick Almond",
-              "R$ 49,90",
-              "R$ 4,99",
-              "R$ 44,91"
+              "Soma de vitrine (Esponja Flat Blend R$ 41,90 + Kit Minis Blush/Iluminador R$ 79,90 + Batom Glossy R$ 59,90)",
+              "R$ 181,70",
+              "—"
             ],
             [
-              "Foaming Cleanser 4you e Lip Tint Pink",
-              "R$ 62,80",
-              "R$ 6,28",
-              "R$ 56,52"
+              "Após o progressivo automático de 3 itens (10%)",
+              "R$ 163,53",
+              "R$ 18,17"
             ],
             [
-              "Os três anteriores, mais Shimmer Highlighter Rose e Fluffy Blush Tango Pink",
-              "R$ 192,50",
-              "R$ 19,25",
-              "R$ 173,25"
+              "Após digitar EMCASA no campo Cupom de desconto",
+              "R$ 147,18",
+              "R$ 34,52 (19% sobre a vitrine)"
             ]
           ]
         },
         "postParagraphs": [
-          "Nos outros itens da campanha, o cupom não foi testado item por item: aplique o EMCASA e confira na sacola se a linha “Descontos” entrou antes de pagar.",
-          "Para usar, no site, digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o que foi abatido. No app, o cupom entra na Sacola. O caminho completo até a sacola está em [como usar o cupom Océane](/reviews/cupom-oceane-como-usar)."
+          "Na divisão por item dentro dessa sacola, a Esponja saiu a R$ 33,94, o Kit Minis a R$ 64,72 e o Batom Glossy a R$ 48,52. O passo a passo completo para aplicar no site e no aplicativo está em [como usar o cupom Océane](/reviews/cupom-oceane-como-usar)."
         ]
       },
       {
-        "heading": "App ou site na Black Month",
+        "heading": "App ou site depois da Black Friday",
         "paragraphs": [
-          "Não dá para dizer que um canal sai sempre mais barato que o outro: a loja só diz que o app é \"ainda mais interessante, com descontos extras\", sem apontar quais itens. O que vimos é que o cupom funciona nos dois e soma com o preço especial do app.",
-          "No app, o EMCASA entrou sobre produtos que já estavam com preço especial do app. O preço de cada item da Sacola já vem com o EMCASA aplicado, e o resumo traz a linha \"Desconto\", como no print abaixo."
+          "No aplicativo, a loja reserva a faixa de 15% OFF do progressivo para compras com quatro ou mais itens selecionados e costuma exibir preços especiais em produtos avulsos. Não testamos o acúmulo do EMCASA especificamente na faixa de 15% do app: abra a Sacola e confira a linha “Desconto” antes de fechar.",
+          "No teste anterior pelo aplicativo, o código entrou normalmente sobre itens que já traziam preço especial do app, ajustando o valor unitário de cada linha da Sacola."
         ],
         "images": [
           {
             "src": "/images/reviews/oceane/cupom-oceane-sacola-app-com-cupom.webp",
             "alt": "Sacola do aplicativo da Océane com o cupom EMCASA aplicado: subtotal de R$ 201,70, desconto de R$ 20,17 e total de R$ 181,53",
-            "caption": "A Sacola do app com o EMCASA aplicado, no nosso teste. A linha Desconto mostra quanto saiu.",
+            "caption": "Sacola do app com o EMCASA aplicado: a linha Desconto resume quanto saiu do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.5
           }
-        ],
-        "postParagraphs": [
-          "Regra prática, sem teste nosso, partindo de que a loja pode ter preço diferente por canal: abra o mesmo produto no site e no app e compare o preço antes de aplicar o cupom. O EMCASA tira 10% de onde o preço estiver menor."
         ]
       },
       {
-        "heading": "Kits, combos e brindes",
+        "heading": "Kits de Natal, brindes e frete depois do cupom",
         "paragraphs": [
-          "O cupom também entrou nos kits de presente: na sacola do site, o EMCASA tirou 10% dos Kits Presente Minis Edition, que são pares e trios de minis."
-        ],
-        "comparisonTable": {
-          "headers": [
-            "Kit",
-            "Preço na sacola",
-            "Desconto do EMCASA",
-            "Com o cupom"
-          ],
-          "rows": [
-            [
-              "Trio de Batons",
-              "R$ 99,90",
-              "R$ 9,99",
-              "R$ 89,91"
-            ],
-            [
-              "Blush e Iluminador",
-              "R$ 69,90",
-              "R$ 6,99",
-              "R$ 62,91"
-            ]
-          ]
-        },
-        "postParagraphs": [
-          "Combos de \"leve X por R$ Y\" e brindes são outra história: a loja faz esse tipo de promoção durante o mês, e o EMCASA com elas não foi testado. Antes de pagar, confira na sacola se a linha \"Descontos\" trouxe o cupom e se a promoção continuou valendo.",
-          "O rodapé da página da campanha avisa três regras: brindes não acumulam e são um por pedido; em promoção de produtos selecionados, valem só as cores da página da promoção; e, se houver divergência, vale o preço da sacola."
+          "Para presente, o Kit Minis Edition de Blush + Iluminador em bastão (6 g cada, cores Pink e Bronze) marcava R$ 79,90 avulso, enquanto os dois minis vendidos separados somavam R$ 119,80 (R$ 59,90 cada). Com o EMCASA sozinho ele cai para R$ 71,91; combinado a mais dois itens do progressivo, desceu a R$ 64,72 — quase empatado com os R$ 62,91 que custou na Black Month.",
+          "Atenção ao frete e aos brindes automáticos: na Océane, o valor mínimo para os dois conta depois dos descontos. Num envio para São Paulo, uma sacola de R$ 307,35 tinha frete grátis; ao aplicar o EMCASA, os produtos caíram para R$ 276,62, o brinde mudou de faixa e entrou frete de R$ 14,92, fechando em R$ 291,54 entregue — ainda R$ 15,81 menor que sem o código.",
+          "No cartão, o parcelamento segue em até 6x sem juros com parcela mínima de R$ 30, além do Pix, e o EMCASA vale em qualquer forma de pagamento. Em caso de devolução (até 7 dias corridos do recebimento) ou defeito (até 30 dias), o pedido vai para info@oceane.com.br; quando a opção escolhida é troca, a loja emite vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador."
         ]
       },
       {
-        "heading": "Frete, prazo, pagamento e devolução",
+        "heading": "Vale comprar agora ou esperar outra campanha?",
         "paragraphs": [
-          "O frete só a sacola mostra: ele aparece depois que você informa o CEP, junto com o prazo. A Océane dá frete grátis em campanhas e em alguns produtos que marca, como a mini geladeira de skincare e o kit para gestantes, que estavam na coleção de frete grátis da Black Month. A política de entrega fala em frete grátis acima de um valor mínimo, que pode variar por estado. Aplique o cupom, informe o CEP e confira o total com frete. O prazo é o que a sacola mostra para o seu CEP: a página da campanha fala em possíveis mudanças por causa da demanda, então vale olhar de novo na hora de pagar.",
-          "Na página da Black Friday, a loja lista cartão de crédito, Pix, PicPay, boleto e Ame Digital. No cartão, a política de pagamento fala em até 6x sem juros, com parcela mínima de R$ 30. O EMCASA vale em todas as formas de pagamento.",
-          "Se precisar devolver, a loja aceita o pedido em até 7 dias corridos do recebimento, ou em até 30 dias se o produto tiver defeito, e pede o produto sem sinais de uso e na embalagem original. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso, e o prazo para reclamar de defeito é de 30 dias para produto não durável e de 90 para durável. A loja devolve o valor pago pelo produto, já com o desconto, e a troca sai como vale-compras: a loja não troca produto por produto. O pedido vai por e-mail a info@oceane.com.br, com número do pedido, lote, validade, nome e foto do produto e o motivo. Se a devolução derrubar o total abaixo do valor que deu direito a um brinde, o brinde volta para a loja."
-        ]
-      },
-      {
-        "heading": "O que fazer na Black Month da Océane",
-        "paragraphs": [
-          "Quem chega com uma lista curta sai melhor que quem chega só pelo \"até 70%\". A economia da campanha está no preço de cada produto que você já queria."
+          "Em peça avulsa que subiu na virada do mês, o EMCASA sozinho devolve 10% e nem sempre alcança o menor valor de novembro. Já nos kits Minis Edition e nas compras com três itens do progressivo de Natal, o desconto combinado de 19% aproxima de novo a conta dos preços da Black Month."
         ],
-        "emphasis": "Eu entraria na Black Month da Océane com a lista pronta: preço de oferta no produto que eu já queria e o EMCASA por cima. Oferta relâmpago sem data de fim não me faria encher a sacola.",
+        "emphasis": "Se a compra for de presente ou de reposição com três itens selecionados da campanha de Natal, vale fechar agora somando o progressivo ao EMCASA e conferindo o total entregue com o CEP.",
         "links": [
           {
             "label": "Ver o cupom Océane",
@@ -334355,16 +334310,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento. Ele vale também sobre os preços da Black Month.",
-          "A Océane vai ter Black Friday? Já tem: a loja chama a campanha de Black Month e anuncia mais de 250 produtos em até 70% OFF. O que está em oferta aparece no capítulo \"O que está em oferta na Black Month\".",
-          "Até quando vai a Black Friday da Océane? A loja não publica data de fim. Ela diz que as ofertas acontecem no mês de novembro e que há ofertas relâmpago que podem acabar a qualquer momento.",
-          "O cupom EMCASA soma com o preço de Black Month? Soma. Na sacola do site, o EMCASA tirou 10% do preço de oferta, e no app ele somou com o preço especial. Com combo e brinde, o cupom não foi testado: confira a linha \"Descontos\".",
-          "As lojas físicas da Océane entram na Black Friday? Entram, com preços diferentes dos do site. O cupom EMCASA é para compra no site e no app."
+          "A Black Friday da Océane ainda está ativa? Não. A campanha Black Month de novembro já encerrou e foi substituída pela vitrine Natal OCN, com desconto progressivo de 5% a 15% em itens selecionados e kits de presente.",
+          "Qual é o cupom da Océane hoje? O cupom da nossa parceria continua sendo EMCASA, com 10% OFF no site e no app, em todas as formas de pagamento, para clientes novos e antigos.",
+          "O cupom EMCASA soma com o desconto progressivo de Natal? Na faixa de 10% para três itens selecionados no site, somou: o pedido saiu de R$ 181,70 para R$ 163,53 no progressivo e fechou em R$ 147,18 com o código. Na faixa de 15% do app para quatro itens, confira na Sacola antes de pagar.",
+          "Aplicar o EMCASA pode mudar o frete grátis ou o brinde? Pode, porque o mínimo do frete grátis e dos brindes conta depois dos descontos. Compare sempre o total já com o frete do seu CEP.",
+          "O cupom EMCASA vale nas lojas físicas da Océane? Não. As lojas próprias praticam tabela própria, e o código EMCASA funciona apenas no site oficial e no aplicativo."
         ]
       }
     ],
     "bodyDatesReason": "campanha",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1292,
@@ -334426,7 +334381,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Antes do primeiro pedido, vale saber quem vende: o CNPJ, os canais e a regra de troca estão em [Océane é confiável?](/reviews/oceane-e-confiavel).",
           "Vale nas duas, e é o mesmo código. Quem nunca comprou na Océane digita EMCASA na sacola e leva 10% OFF no pedido. Quem já comprou digita o mesmo EMCASA e leva os mesmos 10%. O segundo pedido usa o mesmo código, sem cadastro novo.",
-          "Vale no site e no aplicativo. No nosso teste no app, os 10% entraram até sobre produtos que já estavam com preço especial. Como o EMCASA também é o código de outras lojas parceiras, guarde o nome completo: EMCASA na Océane."
+          "Vale no site e no aplicativo. No app, os 10% entraram sobre produtos que já estavam com preço especial; no site, somaram até com os 10% do desconto progressivo em três itens selecionados (R$ 181,70 viraram R$ 163,53 no progressivo e fecharam em R$ 147,18 com o código). Como o EMCASA também é o código de outras lojas parceiras, guarde o nome completo: EMCASA na Océane."
         ]
       },
       {
@@ -334449,14 +334404,14 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "No aplicativo, o cupom também entra na Sacola, antes de finalizar a compra. Testamos o cupom no carrinho do site, e a linha “Descontos” apareceu antes de qualquer pedido de identificação. Se a dúvida é app ou site, o [passo a passo do cupom Océane](/reviews/cupom-oceane-como-usar) explica os dois caminhos e traz a conta do teste.",
+          "No aplicativo, o cupom também entra na Sacola, antes de finalizar a compra. Na sacola do site, a linha “Descontos” aparece antes de qualquer pedido de identificação. Se a dúvida é app ou site, o [passo a passo do cupom Océane](/reviews/cupom-oceane-como-usar) explica os dois caminhos e traz a conta completa.",
           "A dica de quem está na primeira compra: aplique o código antes de ir para o pagamento. Quem já passou para o pagamento volta à sacola para digitar o código."
         ]
       },
       {
         "heading": "O que colocar na sacola do primeiro pedido",
         "paragraphs": [
-          "O EMCASA vale sobre o pedido, e não sobre um produto só, então a escolha é sua. Uma opção que a loja vende como presente é o Kit Presente Minis Edition, com blush e iluminador em bastão. Na sacola do site, o EMCASA tirou 10% sobre o kit, como tira sobre os produtos de linha."
+          "O EMCASA vale sobre o pedido, e não sobre um produto só, então a escolha é sua. Uma opção pronta para presente é o Kit Presente Minis Edition, com blush e iluminador em bastão de 6 g (R$ 79,90 avulso, contra R$ 119,80 dos dois minis somados separados). Com o EMCASA sozinho ele sai a R$ 71,91, e numa sacola de três itens selecionados do progressivo chegou a R$ 64,72."
         ],
         "images": [
           {
@@ -334472,8 +334427,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete na primeira compra: o que a Océane diz",
         "paragraphs": [
-          "A política de entrega da Océane não fala em frete grátis para a primeira compra. Ela diz que o frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões. Aplique o cupom, informe o CEP e confira o total com frete.",
-          "O que vale é o número da sua sacola: o frete aparece depois que você informa o CEP, antes de pagar. Leia esse valor junto com a linha “Descontos”. Ele muda de CEP para CEP, então a mesma sacola pode ter um frete aqui e outro na casa da sua mãe."
+          "A política de entrega da Océane não fala em frete grátis exclusivo para a primeira compra. Ela diz que o frete grátis vale acima de um valor mínimo, que varia por estado e só existe em algumas regiões — e esse mínimo, assim como o dos brindes automáticos, conta depois dos descontos.",
+          "Num envio para São Paulo, por exemplo, uma sacola de R$ 307,35 tinha frete grátis; ao aplicar o EMCASA, os produtos caíram para R$ 276,62 e entrou frete de R$ 14,92, mas o total entregue ainda baixou para R$ 291,54. Por isso, aplique o código, informe o CEP e leia o total final antes de pagar."
         ]
       },
       {
@@ -334491,7 +334446,7 @@ const reviewsChunk2: unknown[] = [
           "Três pontos que mudam a compra:"
         ],
         "bullets": [
-          "A Océane não troca produto por produto. Quando a troca é aceita, a loja emite um vale-compras.",
+          "A Océane não troca produto por produto. Quando a troca é aceita, a loja emite um vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador.",
           "O reembolso é do valor pago pelo produto devolvido. Com o EMCASA, o valor pago já tem os 10% descontados, então é esse valor que volta.",
           "Pelo Código de Defesa do Consumidor, quem compra pela internet pode desistir em até 7 dias do recebimento e receber o dinheiro de volta, e o Procon-SP orienta que a embalagem intacta não pode ser exigida para isso. Para reclamar de defeito, o prazo legal é de 30 dias para produto não durável, como maquiagem, e de 90 para durável, como a mini geladeira."
         ],
@@ -334523,12 +334478,12 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o desconto na primeira compra da Océane? O EMCASA dá 10% OFF na primeira compra da Océane, no site e no app, e também vale nas compras seguintes.",
           "O cupom da Océane vale para quem já comprou? Vale. O EMCASA na Océane é o mesmo código para cliente novo e para cliente antigo, com os mesmos 10% OFF no pedido.",
-          "Océane primeira compra tem frete grátis? A política de entrega fala em frete grátis acima de um valor mínimo, que pode variar por estado. Aplique o cupom, informe o CEP e confira o total com frete.",
+          "Océane primeira compra tem frete grátis? A política de entrega fala em frete grátis acima de um valor mínimo, que varia por estado e conta depois dos descontos. Aplique o cupom, informe o CEP e confira o total entregue.",
           "Preciso de cadastro para comprar na Océane? Para pagar, a loja pede identificação com e-mail e senha, depois da sacola. O EMCASA entra antes, no campo “Cupom de desconto”."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1294,
@@ -334557,8 +334512,8 @@ const reviewsChunk2: unknown[] = [
     "title": "Océane no Reclame Aqui: dá para comprar com pressa?",
     "seoTitle": "Océane no Reclame Aqui: nota e queixas",
     "type": "Análise de Reputação",
-    "description": "A Océane tem nota 8,3 e reputação Ótima no Reclame Aqui nos últimos seis meses. Veja os indicadores por período, o que mais gera queixa e o que conferir antes de comprar.",
-    "metaDescription": "EMCASA dá 10% OFF na Océane. No Reclame Aqui, a nota do semestre é 8,3, reputação Ótima, e a entrega é o principal ponto de atenção.",
+    "description": "A Océane tem reputação Ótima no Reclame Aqui nos últimos seis meses. Veja a nota e os indicadores por período, o que mais gera queixa e o que conferir antes de comprar.",
+    "metaDescription": "EMCASA dá 10% OFF na Océane. No Reclame Aqui, a reputação do semestre é Ótima e a entrega é o principal ponto de atenção. Veja cada período.",
     "image": "/images/reviews/oceane/oceane-reclame-aqui-nota-reputacao-hero-pt-v3.webp",
     "imageAlt": "Sacola de presente rosa da Océane ao lado de uma paleta colorida e pincéis, em foto do catálogo. A capa traz «Reclame Aqui: entrega e queixas».",
     "cta": {
@@ -334583,7 +334538,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, dá para comprar na Océane, com a entrega como ponto de atenção: produto não recebido é o problema mais citado no histórico de até três anos. No semestre, o Reclame Aqui dá nota 8,3 e reputação Ótima, com 88,6% de solução entre as reclamações avaliadas. O EMCASA na Océane dá 10% OFF; veja abaixo cada período."
+          "Sim, dá para comprar na Océane, com a entrega como ponto de atenção: produto não recebido é o problema mais citado no histórico de até três anos. Na janela de junho a novembro de 2026, o perfil da Loja Online registra nota 8,6/10, reputação Ótima, selo Empresa verificada e 90,4% de solução entre as reclamações avaliadas. O EMCASA dá 10% OFF; veja abaixo cada período."
         ]
       },
       {
@@ -334592,49 +334547,49 @@ const reviewsChunk2: unknown[] = [
           "items": [
             {
               "label": "Nota",
-              "value": "8,3",
+              "value": "8,6",
               "unit": "/10"
             },
             {
               "label": "Respostas",
-              "value": "92,1%"
+              "value": "92,7%"
             },
             {
               "label": "Índice de solução",
-              "value": "88,6%"
+              "value": "90,4%"
             },
             {
               "label": "Voltariam a fazer negócio",
-              "value": "75,6%"
+              "value": "81,8%"
             },
             {
               "label": "Tempo de resposta",
-              "value": "2 dias e 3 h"
+              "value": "1 dia e 7 h"
             },
             {
               "label": "Nota do consumidor",
-              "value": "7,64",
+              "value": "8,14",
               "unit": "/10"
             }
           ],
           "summary": {
             "badge": "Ótima",
-            "text": "**455** reclamações recebidas de 01/05 a 31/10/2026 · **260** avaliadas pelo consumidor, a base da solução e de quem voltaria"
+            "text": "**331** reclamações recebidas de 01/06 a 30/11/2026 · **208** avaliadas pelo consumidor, a base da solução e de quem voltaria"
           }
         },
         "paragraphs": [
-          "O perfil do Reclame Aqui mostra: nos seis meses do quadro abaixo, a Océane Beauty & Smart - Loja Online tem reputação Ótima e nota 8,3. Índice de solução e \"voltariam a fazer negócio\" valem só para as reclamações finalizadas e avaliadas pelo consumidor, e não para todos os clientes da loja."
+          "O perfil Océane Beauty & Smart - Loja Online (CNPJ 04.484.321/0007-55, separado do cadastro das lojas físicas) exibe o selo Empresa verificada, reputação Ótima e nota 8,6 nos seis meses do quadro. Índice de solução e \"voltariam a fazer negócio\" valem só para as reclamações finalizadas e avaliadas pelo consumidor, e não para todos os clientes da loja."
         ],
         "postParagraphs": [
-          "As 455 reclamações são um número absoluto. Sem o total de pedidos da loja, ele não vira proporção, e o painel não mostra esse total. No mesmo período, o painel mostra 25 reclamações aguardando resposta. Com 260 avaliações, a base dos dois índices é boa para ler."
+          "As 331 reclamações são um número absoluto. Sem o total de pedidos da loja, ele não vira proporção, e o painel não mostra esse total. Na leitura de 03/12/2026, havia 17 reclamações aguardando resposta nessa janela. Com 208 avaliações, a base dos dois índices permite acompanhar o pós-venda."
         ]
       },
       {
         "heading": "O que a nota mede e o que não mede",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa lida com as reclamações na plataforma: se responde, se resolve e o que o consumidor achou do atendimento. Não mede a qualidade do produto, nem o que acontece com quem comprou e não reclamou lá. Um produto pode ser ótimo e a nota ficar baixa por causa de atraso, e o contrário também vale.",
-          "Duas coisas atrapalham a leitura. A primeira é a janela: a nota é calculada sobre um período que anda, então ela muda quando o mês vira. A segunda é a média do consumidor, que está no quadro (7,64). Ela é a nota que quem reclamou deu ao atendimento, outra conta, e não a nota do painel.",
-          "O histórico do semestre mostra o movimento: reputação Regular em maio, Boa de junho a agosto e Ótima em setembro e outubro. Ou seja, a Ótima de agora é recente. Convém conferir o perfil no dia da compra."
+          "Duas coisas atrapalham a leitura. A primeira é a janela: a nota é calculada sobre um período que anda, então ela muda quando o mês vira. A segunda é a média do consumidor, que está no quadro (8,14). Ela é a nota que quem reclamou deu ao atendimento, outra conta, e não a nota do painel.",
+          "O histórico mostra a melhora no semestre: depois de oscilar em Boa no meio do ano, o perfil subiu e manteve reputação Ótima até novembro, baixando o tempo médio de resposta para pouco mais de um dia. Como épocas de presente aumentam o volume de envios, convém olhar o perfil no dia da compra."
         ]
       },
       {
@@ -334643,29 +334598,28 @@ const reviewsChunk2: unknown[] = [
           "O perfil tem mais de um ponto a favor da Océane, e cada um vale com o período dele:"
         ],
         "bullets": [
-          "A Océane está há 8 anos no Reclame Aqui.",
-          "No ranking do Reclame Aqui, ocupa o 22º lugar entre as melhores empresas da categoria Maquiagens.",
-          "No semestre, o painel dá reputação Ótima, a melhor janela de todas as que ele mostra (a comparação está no capítulo seguinte).",
-          "No semestre, o perfil exibe 260 avaliações, 88,6% de solução e 75,6% de consumidores que voltariam a fazer negócio.",
-          "No semestre, o perfil exibe 92,1% das reclamações respondidas, com tempo médio de resposta de 2 dias e 3 horas."
+          "A Loja Online está há 8 anos no Reclame Aqui e traz o selo Empresa verificada.",
+          "No semestre, o painel dá reputação Ótima (8,6/10), a melhor janela entre todas as abas do perfil.",
+          "Entre as 208 avaliações do semestre, o índice de solução chegou a 90,4% e 81,8% voltariam a fazer negócio.",
+          "No semestre, o perfil exibe 92,7% das reclamações respondidas, com tempo médio de resposta de 1 dia e 7 horas."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "O ponto de atenção é a entrega. Na aba Geral do perfil, que reúne reclamações de até três anos e não só as do semestre, a categoria mais citada é Maquiagem (38,47%), o problema mais citado é \"Produto não recebido\" (27,3%) e o produto mais citado é \"Kit de maquiagem\" (18,46%). A tela não separa quantas queixas são de entrega e quantas são do kit em si, então não dá para ligar uma à outra.",
-          "Dois cuidados com esses números: o período de três anos não se mistura com o do quadro do começo, e uma queixa listada aqui pode ter sido resolvida depois.",
+          "O ponto de atenção é a entrega. Na aba Geral do perfil, que reúne reclamações de três anos (3.697 registros até 03/12/2026) e não só as do semestre, a categoria mais citada é Maquiagem (37,15%, 1.374 queixas), o problema líder é \"Produto não recebido\" (26,44%, 978 queixas, seguido de atraso na entrega com 737 e produto com defeito com 520) e o item mais marcado é \"Kit de maquiagem\" (17,57%, 650). A tela não separa quantas queixas do kit vieram da transportadora e quantas do produto em si.",
+          "Dois cuidados com esses números: o acumulado de três anos não se mistura com o do quadro do semestre, e os percentuais andam um pouco a cada mês (na captura abaixo, feita na leitura anterior de novembro, os mesmos três líderes apareciam com 38,47%, 27,3% e 18,46%).",
           "Para saber se a melhora do semestre é recente ou antiga, vale olhar as outras abas de período do mesmo perfil:"
         ],
         "image": {
           "src": "/images/reviews/oceane/oceane-reclame-aqui-problemas-geral.webp",
-          "alt": "Quadro Principais problemas comentados do Reclame Aqui da Océane, aba Geral: categoria Maquiagem 38,47%, problema Produto não recebido 27,3% e produto Kit de maquiagem 18,46%.",
-          "caption": "Quadro de principais problemas do perfil: as reclamações são de até 3 anos, não só as do semestre.",
+          "alt": "Quadro Principais problemas comentados do Reclame Aqui da Océane, aba Geral: categoria Maquiagem, problema Produto não recebido e produto Kit de maquiagem lideram o acumulado de três anos.",
+          "caption": "Quadro de principais problemas na aba Geral: o acumulado soma até três anos de reclamações, não apenas o semestre.",
           "objectFit": "contain",
           "aspectRatio": 1.217
         },
         "comparisonTable": {
-          "caption": "Abas de período do mesmo perfil; a reputação é Boa nas quatro.",
+          "caption": "Abas de período do mesmo perfil da Loja Online; a reputação é Boa nas quatro.",
           "headers": [
             "Período",
             "Nota",
@@ -334679,13 +334633,13 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "12 meses",
-              "7,3",
-              "1.657",
+              "7,4",
+              "1.584",
               "90,3%",
-              "774",
-              "81,4%",
-              "62,6%",
-              "14 dias e 22 horas"
+              "748",
+              "81,3%",
+              "62,9%",
+              "15 dias e 1 hora"
             ],
             [
               "2025",
@@ -334705,22 +334659,22 @@ const reviewsChunk2: unknown[] = [
               "532",
               "78,1%",
               "69,8%",
-              "2 dias e 23 horas"
+              "22 dias e 23 horas"
             ],
             [
               "Geral",
               "7,5",
-              "3.811",
-              "87,7%",
-              "1.902",
-              "81,3%",
-              "66,4%",
-              "9 dias e 2 horas"
+              "3.697",
+              "87,6%",
+              "1.871",
+              "81,2%",
+              "66,8%",
+              "8 dias e 17 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A leitura: o semestre é a melhor janela do painel. Em 12 meses e em 2025, o tempo de resposta ficava perto de duas semanas ou passava disso, e o índice de solução e o de quem voltaria também eram menores. A Ótima é uma melhora real, mas recente."
+          "A leitura: o semestre é a melhor janela do painel. Em 12 meses, em 2025 e em 2024, o tempo médio de resposta passava de duas a três semanas, e os índices de solução e de recompra ficavam abaixo dos atuais. A nota Ótima representa um salto claro de atendimento recente."
         ]
       },
       {
@@ -334729,23 +334683,23 @@ const reviewsChunk2: unknown[] = [
           "Antes de pagar, quatro conferências evitam a maior parte do problema:"
         ],
         "bullets": [
-          "**Confira o perfil certo.** O CNPJ do rodapé do site da Océane é 04.484.321/0007-55; confira o nome do perfil no Reclame Aqui, \"Océane Beauty & Smart - Loja Online\".",
+          "**Confira o perfil certo.** O e-commerce responde em \"Océane Beauty & Smart - Loja Online\" (CNPJ 04.484.321/0007-55); já o perfil \"Océane\" (CNPJ final 0001-60) concentra o atendimento das lojas físicas.",
           "**Compre pelo canal oficial e guarde o pedido.** O número do pedido e a nota fiscal (DANFE) são o que a loja pede em qualquer troca ou devolução.",
-          "**Veja o prazo na sacola.** O prazo que vale é o que a sacola mostra depois do CEP. A loja informa: o prazo de entrega pode mudar pela demanda em época de campanha, e ela manda consultar na sacola.",
-          "**Leia a política de trocas antes de comprar.** A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30 dias corridos, e pede o produto sem sinais de uso, na embalagem original e com a DANFE. O atendimento da loja é por e-mail (info@oceane.com.br): o pedido leva número do pedido, lote, validade, nome e foto do produto e o motivo. A loja não troca produto por produto: a troca sai como vale-compras. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso, e o prazo para reclamar de defeito é de 30 dias para produto não durável e de 90 para durável."
+          "**Veja o prazo de entrega na sacola.** Para quem compra com pressa, o que vale é o prazo em dias úteis contado a partir da postagem para o seu CEP na sacola — e não o tempo de resposta no Reclame Aqui.",
+          "**Leia a política de trocas antes de comprar.** A loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30 dias corridos, pelo e-mail info@oceane.com.br. A loja não troca produto por produto: a troca sai como vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso."
         ],
         "postParagraphs": [
           "Com o cupom, a loja devolve o valor pago pelo produto, já com o desconto. Se o pedido tinha brinde e a devolução derruba o total abaixo do valor que dava direito a ele, o brinde volta para a loja.",
-          "Para quem tem data marcada, como um presente, a conta é de prazo, não de nota. Regra prática, sem teste nosso: peça com folga e conte os dias úteis do prazo da sacola até a data em que precisa do produto. Quem compra sem pressa sente menos um atraso."
+          "Para quem tem data marcada, como um presente de fim de ano, a conta é de prazo de transporte: peça com folga sobre os dias úteis informados na sacola depois do CEP."
         ]
       },
       {
         "heading": "Vale a pena comprar na Océane?",
         "paragraphs": [
-          "Vale, com uma condição: guarde o pedido e confira o prazo na sacola. Pelo perfil do Reclame Aqui, a Océane respondeu 92,1% das reclamações do semestre, o perfil exibe 88,6% de solução entre as avaliadas e está na melhor janela entre as que o perfil mostra. O que o perfil mostra de ruim é a entrega: produto não recebido lidera os problemas, e a Ótima ainda é recente.",
-          "O EMCASA na Océane dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o abatido. No app, o cupom entra na Sacola. Testamos o cupom no carrinho. As regras e o passo a passo estão no [cupom Océane](/cupons/oceane) e em [como usar o EMCASA na Océane](/reviews/cupom-oceane-como-usar)."
+          "Vale, com uma condição: guarde o pedido e confira o prazo de entrega na sacola. Pelo perfil da Loja Online no Reclame Aqui, a Océane respondeu a 92,7% das reclamações do semestre, resolveu 90,4% das avaliadas e sustenta nota 8,6/10 na janela recente, enquanto o histórico longo ainda reflete queixas antigas de entrega.",
+          "O EMCASA na Océane dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. No site, digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o abatido. No app, o cupom entra na Sacola. As regras e o passo a passo estão no [cupom Océane](/cupons/oceane) e em [como usar o EMCASA na Océane](/reviews/cupom-oceane-como-usar)."
         ],
-        "emphasis": "Eu compraria na Océane pelo site ou pelo app, sem data marcada: a reputação do semestre dá segurança para pagar, e a entrega é o que eu conferiria antes, na sacola.",
+        "emphasis": "Eu compraria na Océane pelo site ou pelo app conferindo o prazo de entrega pelo CEP na sacola: a reputação do semestre dá segurança para pagar, mas presente com data marcada pede folga para o transporte.",
         "emphasisAfterParagraph": 1,
         "links": [
           {
@@ -334762,15 +334716,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento. Confira a reputação da loja antes de pagar: os números do perfil estão no começo do artigo.",
-          "Qual a nota da Océane no Reclame Aqui? Nos seis meses do painel, a nota é 8,3 e a reputação é Ótima. As outras abas de período mostram reputação Boa, e a comparação está no capítulo de pontos de atenção.",
-          "Quais as reclamações mais comuns da Océane? Na aba Geral, que reúne até três anos, a categoria mais citada é Maquiagem, o problema mais citado é \"Produto não recebido\" e o produto mais citado é \"Kit de maquiagem\". O capítulo de pontos de atenção traz os percentuais.",
-          "A Océane responde as reclamações no Reclame Aqui? Responde: o painel mostra 92,1% das reclamações do semestre respondidas, com o tempo médio de resposta no quadro do começo.",
-          "Como conferir se o perfil é o da Océane? Pelo CNPJ do rodapé do site e pelo nome do perfil, \"Océane Beauty & Smart - Loja Online\"."
+          "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento.",
+          "Qual a nota da Océane no Reclame Aqui? Nos últimos seis meses lidos na Loja Online, a nota é 8,6/10 e a reputação é Ótima, com 90,4% de solução entre as avaliadas. Nas abas de 12 meses, anos anteriores e Geral, a reputação é Boa.",
+          "Quais as reclamações mais comuns da Océane? Na aba Geral, que soma até três anos, a categoria mais citada é Maquiagem, o problema líder é \"Produto não recebido\" e o item mais marcado é \"Kit de maquiagem\".",
+          "A Océane responde as reclamações no Reclame Aqui? Responde: o painel da Loja Online mostra 92,7% das reclamações do semestre respondidas, em média em 1 dia e 7 horas.",
+          "Como conferir se o perfil é o do site da Océane? Pelo nome \"Océane Beauty & Smart - Loja Online\" e pelo CNPJ 04.484.321/0007-55 do rodapé do site, separado do perfil das lojas físicas."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1295,
@@ -334880,14 +334834,14 @@ const reviewsChunk2: unknown[] = [
           "href": "https://www.oceane.com.br/esponja-de-maquiagem-flat-blend-rosa-claro-oceane-ap2001238c0306/p"
         },
         "postParagraphs": [
-          "Sobre as lojas físicas, o que está confirmado é que a marca tem lojas próprias: a página da Black Month diz que a compra acontece no site e nas lojas próprias e que \"os preços poderão variar de acordo com o canal\". Para ir pessoalmente, o caminho é o link \"Loja física\" do rodapé do site.",
+          "Sobre as lojas físicas, o que está confirmado é que a marca tem lojas próprias: nos regulamentos de campanha, a marca avisa que a compra acontece no site e nas lojas próprias e que \"os preços poderão variar de acordo com o canal\". Para ir pessoalmente, o caminho é o link \"Loja física\" do rodapé do site.",
           "O EMCASA na Océane vale no site e no app. Em qualquer outro lugar que venda produtos da marca, as regras de preço, frete e troca são as de quem vende ali, e não as da página da Océane descritas adiante. O mesmo código existe em outras lojas parceiras do site; aqui, a regra descrita é a do EMCASA na Océane."
         ]
       },
       {
         "heading": "Pagamento e checkout",
         "paragraphs": [
-          "Na política de pagamento, o cartão de crédito vale nas bandeiras Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix sai por QR Code no computador e por copia e cola no celular. Na página da Black Month, a loja lista também PicPay, boleto e Ame Digital; como esse quadro é de campanha, confira na hora de pagar o que a sacola oferece.",
+          "Na política de pagamento, o cartão de crédito vale nas bandeiras Visa, MasterCard, American Express, Diners Club, Elo e Hipercard, em até 6x sem juros no site todo, com parcela mínima de R$ 30. O Pix sai por QR Code no computador e por copia e cola no celular. Em páginas de campanha, a loja já listou também PicPay, boleto e Ame Digital; confira na hora de pagar o que a sacola oferece.",
           "Sobre segurança, a política diz que os dados do cartão são criptografados e enviados à operadora do cartão, e que a loja não guarda registro deles.",
           "Um ponto prático: para pagar, o site pede identificação com e-mail e senha depois do carrinho, então a compra pede cadastro na loja. O cupom entra antes disso. No site, digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o abatido. No app, o cupom entra na Sacola. O EMCASA na Océane dá 10% OFF no pedido, vale em todas as formas de pagamento e para cliente novo e antigo."
         ]
@@ -334907,7 +334861,7 @@ const reviewsChunk2: unknown[] = [
           "**O que a loja não aceita:** embalagem aberta ou avariada, produto só no plástico bolha, sem embalagem, sem identificação do pedido ou sem nota fiscal."
         ],
         "postParagraphs": [
-          "O ponto que mais pesa: a Océane não faz troca de produto por produto. A página diz que, nos casos de troca, será emitido um vale-compras. Quem quer o dinheiro de volta pede a devolução, e o reembolso sai no cartão ou em conta, de acordo com o valor pago pelo produto devolvido. Com o cupom, o valor pago já tem o desconto, e é ele que a loja devolve. Se a devolução derrubar o total abaixo do valor que deu direito a um brinde, o brinde volta para a loja."
+          "O ponto que mais pesa: a Océane não faz troca de produto por produto. A loja informa que, nos casos de troca, emite um vale-troca com validade de 30 dias após o recebimento, vinculado ao CPF do comprador. Quem quer o dinheiro de volta pede a devolução, e o reembolso sai no cartão ou em conta, de acordo com o valor pago pelo produto devolvido. Com o cupom, o valor pago já tem o desconto, e é ele que a loja devolve. Se a devolução derrubar o total abaixo do valor que deu direito a um brinde, o brinde volta para a loja."
         ]
       },
       {
@@ -334918,8 +334872,8 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "quem paga o frete da devolução e o do reenvio;",
           "quanto tempo passa entre a análise aprovada e o estorno;",
-          "o prazo de entrega de uma troca;",
-          "o valor, a validade e o uso do vale-compras;",
+          "o prazo de entrega de um novo pedido feito com o vale-troca;",
+          "se o vale-troca pode ser dividido em mais de uma compra ou somado a promoções;",
           "um telefone ou formulário para pedir a troca: o canal descrito é o e-mail;",
           "o prazo de resposta quando o produto chega errado."
         ],
@@ -334930,8 +334884,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Entrega e frete grátis",
         "paragraphs": [
-          "Na política de entrega, a loja diz que envia pelos Correios e por transportadoras, calcula o frete pelo CEP na sacola, faz até 3 tentativas de entrega e deixa o rastreio em \"Meus pedidos\". O frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões, e a loja o usa em campanhas: a sacola mostra o valor e as opções depois que você coloca o CEP.",
-          "Aplique o cupom, informe o CEP e confira o total com frete. Faça isso antes de decidir entre uma compra grande e duas pequenas."
+          "Na política de entrega, a loja diz que envia pelos Correios e por transportadoras, calcula o frete pelo CEP na sacola, faz até 3 tentativas de entrega e deixa o rastreio em \"Meus pedidos\". O frete grátis vale acima de um valor mínimo, que varia por estado e só existe em algumas regiões, e o prazo em dias úteis conta a partir da postagem.",
+          "Tanto o mínimo do frete grátis quanto o dos brindes automáticos contam depois dos descontos aplicados na sacola. Aplique o cupom, informe o CEP e confira o total entregue antes de decidir entre uma compra grande e duas pequenas."
         ]
       },
       {
@@ -334954,7 +334908,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Dá para confiar na Océane?",
         "paragraphs": [
-          "Pelo que a loja publica, sim: CNPJ e endereço no rodapé, formas de pagamento escritas, política de troca com prazo e e-mail de contato, e reputação recente Ótima no Reclame Aqui: nos seis meses até outubro de 2026, nota 8,3, enquanto os períodos mais longos aparecem como Boa, e o problema mais citado no histórico é produto não recebido. Os indicadores e o que a nota mede estão em [Océane no Reclame Aqui: nota e reputação](/reviews/oceane-reclame-aqui-nota-reputacao). A resposta vem com uma condição: conhecer a regra da troca antes de pagar. A Océane troca por vale-compras e pede embalagem original e lacres. Para quem compra maquiagem e pode se arrepender da cor, esse é o custo a pesar.",
+          "Pelo que a loja publica, sim: CNPJ e endereço no rodapé, formas de pagamento escritas, política de troca com prazo e e-mail de contato, e reputação recente Ótima no Reclame Aqui: de junho a novembro de 2026, o perfil da Loja Online (com selo Empresa verificada) registra nota 8,6/10 e 90,4% de solução entre as reclamações avaliadas, enquanto os períodos mais longos aparecem como Boa e o problema mais citado no histórico é produto não recebido. Os indicadores e o que a nota mede estão em [Océane no Reclame Aqui: nota e reputação](/reviews/oceane-reclame-aqui-nota-reputacao). A resposta vem com uma condição: conhecer a regra da troca antes de pagar, já que ela sai em vale-troca de 30 dias vinculado ao CPF.",
           "Se você decidiu comprar, o EMCASA na Océane dá 10% OFF no pedido, no site e no app, em todas as formas de pagamento, para cliente novo e antigo. O passo a passo da sacola está no [cupom Océane](/cupons/oceane)."
         ],
         "emphasis": "Minha régua para uma loja online é simples: CNPJ visível, regra de troca escrita antes do pagamento e um canal de resposta que não seja só rede social. A Océane tem os três. O que eu faria antes de comprar é ler a regra de troca e guardar a nota.",
@@ -334975,14 +334929,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Océane? O cupom da Océane da nossa parceria é EMCASA, com 10% OFF no pedido, no site e no app, em todas as formas de pagamento. Ele entra na sacola, antes da identificação.",
-          "A Océane é confiável? Pelo que a loja publica, ela mostra CNPJ e endereço no rodapé, as formas de pagamento e a política de troca. O que pesa é a troca em vale-compras, descrita no capítulo sobre trocas.",
+          "A Océane é confiável? Pelo que a loja publica, ela mostra CNPJ e endereço no rodapé, as formas de pagamento e a política de troca, além de reputação Ótima recente na Loja Online do Reclame Aqui. O que pesa é a troca em vale-troca de 30 dias.",
           "A Océane tem loja física? Tem lojas próprias, e o rodapé do site traz o link \"Loja física\". O EMCASA vale no site e no app.",
-          "Como trocar um produto da Océane? Por e-mail, para info@oceane.com.br: a loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-compras. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso, e o prazo para reclamar de defeito é de 30 dias para produto não durável e de 90 para durável.",
+          "Como trocar um produto da Océane? Por e-mail, para info@oceane.com.br: a loja aceita a devolução em até 7 dias corridos do recebimento e o pedido por defeito em até 30, e a troca sai como vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador. Pela lei, a desistência da compra online em até 7 dias dá direito a reembolso.",
           "A Océane aceita Pix? Sim. O Pix vale por QR Code no computador ou por copia e cola no celular, e o EMCASA vale em todas as formas de pagamento da loja."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1285,
@@ -335281,10 +335235,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que aparece primeiro na ordem de mais vendidos da loja",
         "paragraphs": [
-          "Na ordem \"Mais vendidos\" do site, o topo é de itens baratos: nove dos dez custam menos de R$ 50. A lista é da loja, mostrada no site; nós não temos o número de vendas, e a ordem pode mudar."
+          "Na ordem \"Mais vendidos\" do site, o topo mistura acessórios e itens de entrada: sete dos dez produtos listados custam menos de R$ 50. A lista é da loja, mostrada no site; nós não temos o número de vendas, e a ordem pode mudar."
         ],
         "comparisonTable": {
-          "caption": "Ordem \"Mais vendidos\" e preços do site em 23/11.",
+          "caption": "Itens da vitrine \"Mais vendidos\" e preços avulsos do site em 03/12.",
           "headers": [
             "Posição",
             "Produto",
@@ -335295,61 +335249,61 @@ const reviewsChunk2: unknown[] = [
             [
               "1",
               "Esponja Flat Blend Rosa Claro",
-              "R$ 29,90",
+              "R$ 41,90",
               "nenhum"
             ],
             [
               "2",
               "Máscara Facial de Limão e Hortelã 8 g",
-              "R$ 12,90",
+              "R$ 17,90",
               "Vegano e Cruelty Free"
             ],
             [
               "3",
               "Esponja Flat Blend Rosa Escuro",
-              "R$ 29,90",
+              "R$ 41,90",
               "nenhum"
             ],
             [
               "4",
               "Batom Glossy Rosé Pink Edition 3,2 g",
-              "R$ 42,90",
+              "R$ 59,90",
               "Vegano e Cruelty Free"
             ],
             [
               "5",
               "Mini Esponja Powder Puff Rosa",
-              "R$ 19,90",
+              "R$ 23,90",
               "Cruelty Free"
             ],
             [
               "6",
               "Cover Me Up Pó Translúcido 13 g",
-              "R$ 69,90",
+              "R$ 79,90",
               "Vegano e Cruelty Free"
             ],
             [
               "7",
               "Máscara Dead Sea Minerals 8 g",
-              "R$ 12,90",
+              "R$ 17,90",
               "Cruelty Free"
             ],
             [
               "8",
               "Sacola de presente pequena",
-              "R$ 8,00",
+              "R$ 10,00",
               "nenhum"
             ],
             [
               "9",
               "Bronzer Stick Stoked 8 g",
-              "R$ 49,90",
+              "R$ 87,90",
               "Vegano e Cruelty Free"
             ],
             [
               "10",
               "Luva descartável para banho de pet",
-              "R$ 8,90",
+              "R$ 11,90",
               "Vegano e Cruelty Free"
             ]
           ]
@@ -335361,10 +335315,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por categoria, com o EMCASA",
         "paragraphs": [
-          "A faixa muda muito de uma categoria para outra, e o EMCASA tira 10% do pedido em todas. A tabela mostra a faixa de cada uma e a conta do cupom nas duas pontas."
+          "A faixa muda muito de uma categoria para outra, e o EMCASA tira 10% do pedido em todas. A tabela mostra a faixa de avulsos em estoque e a conta do cupom nas duas pontas."
         ],
         "comparisonTable": {
-          "caption": "Preços avulsos do site, no dia da leitura, antes do frete.",
+          "caption": "Preços avulsos em estoque no site em 03/12, antes do frete.",
           "headers": [
             "Categoria",
             "Faixa do dia",
@@ -335378,38 +335332,38 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Corretivo (líquido e bastão)",
-              "R$ 39,90 a R$ 67,90",
-              "R$ 35,91 a R$ 61,11"
+              "R$ 39,90 a R$ 59,90",
+              "R$ 35,91 a R$ 53,91"
             ],
             [
               "Blush",
-              "R$ 39,90 a R$ 84,90",
-              "R$ 35,91 a R$ 76,41"
+              "R$ 45,90 a R$ 94,90",
+              "R$ 41,31 a R$ 85,41"
             ],
             [
               "Rosto (pó, iluminador, bronzer, contorno)",
-              "R$ 39,90 a R$ 109,90",
-              "R$ 35,91 a R$ 98,91"
+              "R$ 42,90 a R$ 99,90",
+              "R$ 38,61 a R$ 89,91"
             ],
             [
               "Boca",
-              "R$ 29,90 a R$ 66,90",
-              "R$ 26,91 a R$ 60,21"
+              "R$ 37,90 a R$ 74,90",
+              "R$ 34,11 a R$ 67,41"
             ],
             [
               "Olhos",
-              "R$ 17,90 a R$ 69,90",
-              "R$ 16,11 a R$ 62,91"
+              "R$ 26,90 a R$ 139,90",
+              "R$ 24,21 a R$ 125,91"
             ],
             [
               "Paleta",
-              "R$ 32,90 a R$ 199,90",
-              "R$ 29,61 a R$ 179,91"
+              "R$ 26,90 a R$ 139,90",
+              "R$ 24,21 a R$ 125,91"
             ],
             [
               "Esponjas",
-              "R$ 19,90 a R$ 34,90",
-              "R$ 17,91 a R$ 31,41"
+              "R$ 23,90 a R$ 41,90",
+              "R$ 21,51 a R$ 37,71"
             ],
             [
               "Séruns de skincare",
@@ -335418,24 +335372,24 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Máscara facial",
-              "R$ 12,90 a R$ 178,90",
-              "R$ 11,61 a R$ 161,01"
+              "R$ 17,90 a R$ 38,90",
+              "R$ 16,11 a R$ 35,01"
             ]
           ]
         },
         "postParagraphs": [
           "Conta nossa, pelo desconto que o EMCASA tirou na sacola: a coluna da direita aplica os 10% às duas pontas de cada faixa.",
-          "O que vimos na sacola: no site, o cupom tirou 10% de um creme para os olhos; no app, tirou 10% de uma sacola que já tinha duas peças com preço especial do app; e, na Black Month da loja, tirou 10% sobre o preço de oferta. Em promoções do tipo \"leve X por R$ Y\" ou com brinde, confira sempre a linha \"Descontos\" na sacola antes de pagar.",
+          "Na sacola do site, o código também somou com itens remarcados, kits de presente e com os 10% do desconto progressivo em três itens selecionados (levando R$ 181,70 para R$ 163,53 no progressivo e R$ 147,18 com o EMCASA). No app, somou aos preços especiais do aplicativo. Em combos fechados ou na faixa de 15% do progressivo no app, confira sempre a linha de desconto antes de pagar.",
           "Para usar, no site digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o quanto saiu. No app, o cupom entra na Sacola. O EMCASA na Océane vale para cliente novo e antigo e em todas as formas de pagamento.",
-          "O frete não entra na conta. Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que pode variar por estado."
+          "O frete não entra na tabela. Segundo a política de entrega, o mínimo para frete grátis varia por estado e — assim como o dos brindes automáticos — conta depois dos descontos. Aplique o cupom, informe o CEP e confira o total entregue."
         ]
       },
       {
         "heading": "Kits e presentes: quando o kit compensa",
         "paragraphs": [
           "Metade do catálogo da Océane é kit, e kit só compensa quando você usaria todas as peças dele. São 508 kits de maquiagem e 167 de skincare, e a loja dá a cada um página, preço e selos próprios.",
-          "O kit de presente mais direto é o Minis Edition, com pares e trios de minis: os preços do dia vão de R$ 69,90 a R$ 99,90, e a sacola de presente sai por R$ 8,00 ou R$ 10,00. Mini serve para quem quer experimentar um tom antes do tamanho cheio, ou para presentear sem gastar muito.",
-          "O par de blush e iluminador em bastão vem em cores fechadas: a página do kit lista o blush Pink e o iluminador Bronze, os dois de 6 g. Confira as cores ali antes de fechar."
+          "O kit de presente mais direto é o Minis Edition, com pares e trios de minis: os preços avulsos vão de R$ 79,90 a R$ 129,90, e a sacola de presente sai por R$ 10,00 (pequena) ou R$ 12,00 (média), além de aparecer por R$ 1,00 no carrinho em promoção de Natal por tempo limitado. Mini serve para quem quer experimentar um tom antes do tamanho cheio, ou para presentear sem gastar muito.",
+          "O par de blush e iluminador em bastão vem em cores fechadas: a página lista o Mini Blush Pink e o Mini Iluminador Bronze, os dois de 6 g. Comprados separados, os dois minis somam R$ 119,80 (R$ 59,90 cada), então o kit já parte R$ 39,90 abaixo dos avulsos antes do código."
         ],
         "images": [
           {
@@ -335448,7 +335402,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Visto na sacola do site: o EMCASA tirou 10% dos dois kits.",
+          "caption": "Preços avulsos na sacola do site com os 10% do EMCASA.",
           "headers": [
             "Kit Minis Edition",
             "Preço do kit",
@@ -335458,15 +335412,15 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Blush + Iluminador em bastão 6 g",
-              "R$ 69,90",
-              "R$ 6,99",
-              "R$ 62,91"
+              "R$ 79,90",
+              "R$ 7,99",
+              "R$ 71,91"
             ],
             [
               "Trio de Batons 2 g",
-              "R$ 99,90",
-              "R$ 9,99",
-              "R$ 89,91"
+              "R$ 129,90",
+              "R$ 12,99",
+              "R$ 116,91"
             ]
           ]
         },
@@ -335498,7 +335452,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1310,
@@ -386541,7 +386495,7 @@ const reviewsChunk3: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preço exibido na leitura; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+          "caption": "Preços exibidos na releitura de 03/12; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
           "headers": [
             "Produto",
             "Loja",
@@ -386552,19 +386506,19 @@ const reviewsChunk3: unknown[] = [
             [
               "Skin Tint FPS 30, 30 ml, tom 400m",
               "Océane",
-              "R$ 49,90",
+              "R$ 79,90",
               "“acabamento natural”; “cobertura leve, mas que também é ótima para construir camadas”"
             ],
             [
               "Cushion Foundation 12 g, semi-matte, tom 60",
               "Océane",
-              "R$ 59,90",
+              "R$ 69,90",
               "“acabamento semi-matte”; “fixação duradoura”"
             ],
             [
               "Protetor Solar Facial FPS 70, Daily Sunscreen, 40 g",
               "Océane",
-              "R$ 48,90",
+              "R$ 57,90",
               "“altamente resistente à água e ao suor”; vegano e incolor"
             ],
             [
@@ -386582,7 +386536,7 @@ const reviewsChunk3: unknown[] = [
             [
               "Pó Compacto Translúcido Retouch My Glam, 8 g",
               "Océane",
-              "R$ 69,90",
+              "R$ 81,90",
               "“matifica e controla a oleosidade”; “maquiagem blindada que dura muito tempo”"
             ],
             [
@@ -386601,7 +386555,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Fixação: o que as fichas prometem",
         "paragraphs": [
-          "Na Océane, o fixador tem a ficha mais direta. O Make Fix, de 50 ml a R$ 99,90, diz que “após a produção, ele fixa a maquiagem no lugar”, e pode ser usado antes da make, no preparo da pele. O primer Glow Skin Medium, a R$ 49,90, fala em “prolongar a durabilidade da maquiagem”: ele vai antes da base; o fixador vai depois.",
+          "Na Océane, o fixador tem a ficha mais direta. O Make Fix, de 50 ml a R$ 99,90, diz que “após a produção, ele fixa a maquiagem no lugar”, e pode ser usado antes da make, no preparo da pele. O primer Glow Skin Medium, a R$ 69,90, fala em “prolongar a durabilidade da maquiagem”: ele vai antes da base; o fixador vai depois.",
           "As fichas falam em “por horas” e em “muito tempo”, sem dizer quantas horas. A Sombra Líquida Cobre Metalizada diz que “a make fica impecável por horas”, e o pó Retouch diz que a maquiagem fica “blindada” por muito tempo. Nenhuma delas promete que a maquiagem dura a noite toda."
         ]
       },
@@ -386621,14 +386575,14 @@ const reviewsChunk3: unknown[] = [
           "rows": [
             [
               "Iluminador em bastão Shine Highlight Stick, Golden Glow, 8 g",
-              "R$ 59,90",
-              "R$ 53,91",
+              "R$ 75,90",
+              "R$ 68,31",
               "“acabamento perolado”; “pode ser aplicado nos lábios, pálpebras e no colo”"
             ],
             [
               "Iluminador em bastão Shine Highlight Stick, Sun Glow, 8 g",
-              "R$ 59,90",
-              "R$ 53,91",
+              "R$ 75,90",
+              "R$ 68,31",
               "“fixação duradoura”; “acabamento perolado suave”"
             ],
             [
@@ -386639,20 +386593,20 @@ const reviewsChunk3: unknown[] = [
             ],
             [
               "Sombra líquida Cobre Metalizada, Liquid Eyeshadow Sheen, 4 g",
-              "R$ 29,90",
-              "R$ 26,91",
+              "R$ 55,90",
+              "R$ 50,31",
               "“a make fica impecável por horas”"
             ],
             [
               "Sombra líquida Rosa Metalizada, Liquid Eyeshadow Sparkle, 4 g",
-              "R$ 29,90",
-              "R$ 26,91",
+              "R$ 55,90",
+              "R$ 50,31",
               "“acabamento metalizado”"
             ],
             [
               "Brilho labial Glossy Me Rosé Pink, 4 g",
-              "R$ 39,90",
-              "R$ 35,91",
+              "R$ 49,90",
+              "R$ 44,91",
               "“um toque de cintilância”"
             ]
           ]
@@ -386684,7 +386638,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Código e conta: uma loja de cada vez",
         "paragraphs": [
           "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
-          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Em combo “leve X” ou pedido com brinde, confira na sacola se o desconto continua aplicado. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos — confira sempre o total entregue na sacola. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
         ],
         "comparisonTable": {
           "headers": [
@@ -386728,12 +386682,13 @@ const reviewsChunk3: unknown[] = [
         "bullets": [
           "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
           "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
-          "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na simulação da sacola; em combo e em pedido com brinde, confira na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
+          "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na sacola e também somou ao progressivo de três itens selecionados; como o mínimo de frete grátis e brindes conta depois dos descontos, confira o total na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
           "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
           "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 1619,
