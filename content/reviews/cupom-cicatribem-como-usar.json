@@ -1,0 +1,208 @@
+{
+  "id": 1656,
+  "slug": "cupom-cicatribem-como-usar",
+  "locale": "pt",
+  "category": "cupons-como-usar",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "4 de dezembro de 2026",
+  "publishedAtISO": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "EMCASACOMCECILIA",
+  "affiliate": "cicatribem",
+  "title": "Como usar o cupom EMCASACOMCECILIA na Cicatribem",
+  "seoTitle": "Como usar o cupom EMCASACOMCECILIA na Cicatribem",
+  "type": "Guia & Cupons",
+  "description": "Onde digitar o cupom da Cicatribem, como ele soma com o desconto por quantidade e quanto fica o pedido com uma, duas, três ou quatro unidades do mesmo creme.",
+  "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cicatribem, para cliente novo e antigo. Veja onde digitar no carrinho e quanto fica levar mais de uma unidade.",
+  "image": "/images/reviews/cicatribem/cupom-cicatribem-como-usar-capa.webp",
+  "imageAlt": "Bisnagas do Creme Clareador e do Regenerador Dérmico da Cicatribem em fotos oficiais, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta Onde digitar o cupom e quanto fica?",
+  "cta": {
+    "text": "Abra a Cicatribem pelo botão, escolha o creme e vá para o carrinho. Digite EMCASACOMCECILIA em “Código de desconto”, clique em Aplicar e confira o total.",
+    "label": "Ir para a Cicatribem",
+    "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+    "sponsored": true
+  },
+  "editorialNote": "Feito com as páginas da loja e um carrinho nosso com o código, sem comprar e sem usar os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+  "relatedArticles": [
+    {
+      "slug": "cupom-cicatribem-primeira-compra"
+    },
+    {
+      "slug": "clareador-cicatribem-como-usar"
+    },
+    {
+      "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "O [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF no site da loja, e o desconto por quantidade ainda entra por cima quando você leva mais de uma unidade. Digite o código em “Código de desconto” no carrinho, clique em Aplicar e confira o total antes de fechar o pedido."
+      ]
+    },
+    {
+      "heading": "Onde digitar o cupom na Cicatribem",
+      "paragraphs": [
+        "O código entra na gaveta “Seu carrinho”, que abre quando você clica em comprar. Vale para cliente novo e para quem já comprou."
+      ],
+      "bullets": [
+        "**1.** Escolha o produto e a quantidade e clique em “Comprar agora”.",
+        "**2.** A loja oferece um item extra. Se não quiser, clique em “Não quero, seguir sem”.",
+        "**3.** Na gaveta do carrinho, digite EMCASACOMCECILIA no campo “Código de desconto”.",
+        "**4.** Clique em “Aplicar” e veja a linha de desconto com o valor abatido.",
+        "**5.** Siga para o checkout e confira o total antes de pagar. O código continua aplicado lá."
+      ],
+      "postParagraphs": [
+        "Se o desconto não aparecer, confira se o código está escrito tudo junto, sem espaço, e se a linha de desconto mostra um valor. Sem valor abatido, o código não entrou."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
+          "alt": "Resumo do checkout da Cicatribem com o código EMCASACOMCECILIA aplicado, o desconto de 6% por 2 unidades e o total de R$ 333,09",
+          "caption": "Pedido de dois kits: de R$ 393,72 para R$ 333,09 com o código e o desconto por quantidade. Print nosso.",
+          "objectFit": "contain",
+          "aspectRatio": 0.883
+        }
+      ]
+    },
+    {
+      "heading": "Quanto fica: uma, duas, três ou quatro unidades",
+      "paragraphs": [
+        "Quase todo mundo compara só o preço de um pote. Na Cicatribem, o pedido muda de figura quando você leva mais de uma unidade do mesmo creme, porque o código de 10% entra primeiro e o desconto por quantidade (6% com duas, 12% com três e 18% com quatro) vem depois, sobre o que sobrou.",
+        "Os carrinhos abaixo são de um mesmo creme, o Regenerador Dérmico para estrias, a R$ 159,90 cada. O Creme Clareador, no mesmo preço, deu os mesmos totais."
+      ],
+      "simulator": {
+        "title": "Simulador: o carrinho da Cicatribem com o código, por quantidade",
+        "scenarios": [
+          {
+            "label": "1 unidade",
+            "lines": [
+              {
+                "label": "Subtotal",
+                "value": "R$ 159,90"
+              },
+              {
+                "label": "EMCASACOMCECILIA (10%)",
+                "value": "− R$ 15,99",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total na Cicatribem",
+            "totalValue": "R$ 143,91",
+            "note": "Visto no carrinho, antes do frete."
+          },
+          {
+            "label": "2 unidades",
+            "lines": [
+              {
+                "label": "Subtotal",
+                "value": "R$ 319,80"
+              },
+              {
+                "label": "EMCASACOMCECILIA (10%)",
+                "value": "− R$ 31,98",
+                "highlight": true
+              },
+              {
+                "label": "6% OFF - 2 UNIDADES",
+                "value": "− R$ 17,26"
+              }
+            ],
+            "totalLabel": "Total na Cicatribem",
+            "totalValue": "R$ 270,56",
+            "note": "Visto no carrinho, antes do frete."
+          },
+          {
+            "label": "3 unidades",
+            "lines": [
+              {
+                "label": "Subtotal",
+                "value": "R$ 479,70"
+              },
+              {
+                "label": "EMCASACOMCECILIA (10%)",
+                "value": "− R$ 47,97",
+                "highlight": true
+              },
+              {
+                "label": "12% OFF - 3 UNIDADES",
+                "value": "− R$ 51,80"
+              }
+            ],
+            "totalLabel": "Total na Cicatribem",
+            "totalValue": "R$ 379,93",
+            "note": "Visto no carrinho, antes do frete."
+          },
+          {
+            "label": "4 unidades",
+            "lines": [
+              {
+                "label": "Subtotal",
+                "value": "R$ 639,60"
+              },
+              {
+                "label": "EMCASACOMCECILIA (10%)",
+                "value": "− R$ 63,96",
+                "highlight": true
+              },
+              {
+                "label": "18% OFF - 4 UNIDADES",
+                "value": "− R$ 103,61"
+              }
+            ],
+            "totalLabel": "Total na Cicatribem",
+            "totalValue": "R$ 472,03",
+            "note": "Visto no carrinho, antes do frete."
+          }
+        ]
+      },
+      "postParagraphs": [
+        "Por unidade, o creme sai a R$ 143,91 com uma, R$ 135,28 com duas, R$ 126,64 com três e R$ 118,01 com quatro."
+      ]
+    },
+    {
+      "heading": "O que soma com o código e o que não soma",
+      "paragraphs": [
+        "O EMCASACOMCECILIA soma com o desconto por quantidade, como na conta acima, e com os kits em promoção. Nos kits Duplinha, que juntam o esfoliante corporal ao creme clareador ou ao creme para estrias, o código tirou R$ 23,38 dos R$ 233,82 do kit e o pedido fechou em R$ 210,44. No Kit Manchas Zero, com o creme clareador e o protetor solar mineral, foram R$ 25,18 de R$ 251,82, e o total ficou em R$ 226,64. O preço de kit muda com a campanha da loja, então vale o que o carrinho mostrar no seu dia.",
+        "O que não soma é o cupom que vem do cashback da loja. Pelo regulamento do cashback, o resgate não é cumulativo com outros cupons, salvo indicação em contrário. Na compra com o EMCASACOMCECILIA, conte com um benefício só."
+      ]
+    },
+    {
+      "heading": "O frete depois do cupom",
+      "paragraphs": [
+        "As condições de frete da Cicatribem não têm frete grátis fixo: cobram R$ 4,90 no Sul, no Sudeste e no Centro-Oeste, para pedidos acima de R$ 124,90, e R$ 9,90 no Norte e no Nordeste, acima de R$ 199. Abaixo desses valores, o frete é cotado. Em campanha, a loja às vezes anuncia frete grátis nas páginas; o que vale é o frete que o checkout mostra.",
+        "O valor que conta é o total depois dos descontos. Um pedido que passa de R$ 124,90 sem o cupom e fica abaixo com ele pode perder o frete reduzido, e o frete só aparece quando você informa o endereço no checkout. Olhe o total entregue antes de pagar."
+      ]
+    },
+    {
+      "heading": "Quantas unidades levar",
+      "emphasis": "Vai usar pela primeira vez? Comece com uma unidade. O preço por pote cai com mais unidades, mas só compensa para quem vai usar todas.",
+      "paragraphs": [
+        "A conta favorece quem leva quatro, mas o desconto só vale a pena para o creme que você vai de fato terminar. Para a primeira compra, o que muda entre um creme, um kit e três unidades está no guia da [primeira compra com o código](/reviews/cupom-cicatribem-primeira-compra)."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Onde coloco o cupom da Cicatribem? Na gaveta “Seu carrinho”, no campo “Código de desconto”: digite EMCASACOMCECILIA e clique em Aplicar. A linha de desconto mostra quanto saiu do pedido, e o código continua aplicado no checkout.",
+        "O EMCASACOMCECILIA soma com kit em promoção? Soma. No Kit Duplinha, de creme e esfoliante, os R$ 233,82 do kit caíram para R$ 210,44 com o código. O preço do kit pode mudar, então confira o total no carrinho.",
+        "O cupom vale para quem já é cliente? Vale. O EMCASACOMCECILIA na Cicatribem serve para cliente novo e para quem já comprou.",
+        "A Cicatribem tem frete grátis? Não de forma fixa, só em campanha. Pelas condições de frete, ele é de R$ 4,90 no Sul, no Sudeste e no Centro-Oeste acima de R$ 124,90, e de R$ 9,90 no Norte e no Nordeste acima de R$ 199. Abaixo disso, a loja cota o frete, e o valor conta depois do desconto."
+      ]
+    }
+  ]
+}

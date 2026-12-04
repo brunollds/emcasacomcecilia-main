@@ -105,3 +105,14 @@ Sem frete. O código entra primeiro (10%), e o desconto por quantidade, depois. 
 
 - Loja oficial no Mercado Livre, na Shopee e no TikTok, e venda em farmácia (CI3).
 - Rosa Selvagem: fichas e preços (CI8).
+
+## 8. Releitura da tarde (sessão de artigos, 04/12)
+
+- **Preços:** iguais aos da manhã (creme clareador, sérum e regenerador a R$ 159,90; Kit Manchas Zero R$ 251,82; as duas Duplinhas R$ 233,82). O site estava com a faixa "Ressaca da Black: ofertas estendidas" e, nos kits, contagem regressiva.
+- **Carrinho com o código:** 1 a 4 unidades do regenerador e do clareador iguais à seção 3.1; Kit Manchas Zero R$ 226,64; Duplinha Clareadora R$ 210,44.
+- **Frete:** a página do clareador mostrava "Frete grátis para todo o Brasil" e esfoliante de brinde acima de R$ 249, marcados "Só hoje". As condições de frete seguem sem frete grátis fixo; o texto trata frete grátis como campanha.
+- **Composição do creme:** a lista publicada confirma os ácidos glicólico, kójico e fítico, a nicotinamida, o extrato de picão-preto e perfume; "Lumin White" e "Revinage" são os nomes comerciais que a página destaca.
+- **Esfoliante na mesma noite:** a regra não foi achada nas páginas, e a loja vende o creme com o esfoliante no mesmo kit. Saiu do FAQ da CI6.
+- **Reclame Aqui:** igual à seção 2.
+- **Mercado Livre:** há anúncios com o selo "Loja oficial" vendidos como "CICATRIBEM por SARKY", além de vendedores sem selo e internacionais. Shopee e TikTok não lidos.
+

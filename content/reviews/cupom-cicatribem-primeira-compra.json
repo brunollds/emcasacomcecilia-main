@@ -1,0 +1,137 @@
+{
+  "id": 1660,
+  "slug": "cupom-cicatribem-primeira-compra",
+  "locale": "pt",
+  "category": "cupons-como-usar",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "4 de dezembro de 2026",
+  "publishedAtISO": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "EMCASACOMCECILIA",
+  "affiliate": "cicatribem",
+  "title": "Cupom Cicatribem na primeira compra: quanto fica?",
+  "seoTitle": "Cupom Cicatribem na primeira compra: quanto fica?",
+  "type": "Guia & Cupons",
+  "description": "Quanto fica a primeira compra na Cicatribem com um creme, com um kit ou com três unidades, e por que a escolha do primeiro pedido pode dar direito a reembolso.",
+  "metaDescription": "EMCASACOMCECILIA dá 10% OFF na primeira compra da Cicatribem e nas seguintes. Veja quanto fica começar com um creme, um kit ou três unidades.",
+  "image": "/images/reviews/cicatribem/cupom-cicatribem-primeira-compra-capa.webp",
+  "imageAlt": "Bisnaga do Creme Clareador da Cicatribem em foto oficial, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta Primeira compra: quanto fica?",
+  "cta": {
+    "text": "Abra a Cicatribem pelo botão, escolha o primeiro pedido e vá para o carrinho. Digite EMCASACOMCECILIA em “Código de desconto”, clique em Aplicar e confira o total.",
+    "label": "Ir para a Cicatribem",
+    "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+    "sponsored": true
+  },
+  "editorialNote": "Feito com as páginas da loja e um carrinho nosso com o código, sem comprar e sem usar os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+  "relatedArticles": [
+    {
+      "slug": "cupom-cicatribem-como-usar"
+    },
+    {
+      "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+    },
+    {
+      "slug": "cicatribem-e-confiavel"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Sim, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA vale na primeira compra, com 10% OFF, e continua valendo nas próximas. Para experimentar, comece com uma unidade. Para tratar estrias com direito ao Desafio 90 Dias da loja, o primeiro pedido precisa ter três cremes."
+      ]
+    },
+    {
+      "heading": "Três jeitos de começar",
+      "paragraphs": [
+        "O código dá 10% OFF em qualquer um dos três, e o que muda é o tamanho do primeiro pedido. Os valores abaixo são os do carrinho, com o código aplicado e antes do frete."
+      ],
+      "comparisonTable": {
+        "caption": "Primeiro pedido na Cicatribem com o EMCASACOMCECILIA, lido no carrinho, sem frete",
+        "headers": [
+          "Jeito de começar",
+          "Sem o código",
+          "Com o EMCASACOMCECILIA"
+        ],
+        "rows": [
+          [
+            "Um creme (Regenerador Dérmico ou Creme Clareador)",
+            "R$ 159,90",
+            "R$ 143,91"
+          ],
+          [
+            "Kit Duplinha: creme para estrias + esfoliante corporal",
+            "R$ 233,82",
+            "R$ 210,44"
+          ],
+          [
+            "Três cremes para estrias",
+            "R$ 479,70",
+            "R$ 379,93"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Nos três cremes, o total já leva o desconto por quantidade da loja (12% com três unidades), que entra depois dos 10% do código. O preço do kit muda com a campanha, então vale o que o seu carrinho mostrar."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias de 150 g",
+          "caption": "Regenerador Dérmico, o creme para estrias de 150 g. Foto: Cicatribem.",
+          "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g",
+          "objectFit": "contain",
+          "aspectRatio": 1
+        }
+      ]
+    },
+    {
+      "heading": "Onde digitar o código",
+      "paragraphs": [
+        "O código entra na gaveta “Seu carrinho”, no campo “Código de desconto”, com o botão “Aplicar”. A loja oferece um item extra antes dessa tela, e dá para seguir sem ele em “Não quero, seguir sem”. O passo a passo, com o print do checkout, está em [como usar o cupom EMCASACOMCECILIA na Cicatribem](/reviews/cupom-cicatribem-como-usar)."
+      ]
+    },
+    {
+      "heading": "Por que o primeiro pedido conta mais",
+      "emphasis": "Quem compra um creme para estrias agora e mais dois depois fica de fora do Desafio 90 Dias: a regra olha o primeiro pedido.",
+      "paragraphs": [
+        "O Desafio 90 Dias é um programa da própria Cicatribem para o creme para estrias. Ele pede três unidades ou mais num único pedido, feito na primeira compra no site oficial. Também pede que o uso comece em até 24 horas depois do recebimento, o envio de quatro fotos por e-mail e a devolução das bisnagas vazias. O frete da devolução é do cliente, e a loja pode contestar o pedido. Compra em marketplace não participa.",
+        "Não achamos uma regra que diga se o programa vale em pedido feito com cupom. Se o Desafio pesa na sua decisão, pergunte à loja antes de pagar. As regras completas estão no guia do [Desafio 90 Dias do creme para estrias da Cicatribem](/reviews/creme-para-estrias-cicatribem-desafio-90-dias). É um programa de reembolso da loja, com condições, e não uma promessa de resultado."
+      ]
+    },
+    {
+      "heading": "E na segunda compra?",
+      "paragraphs": [
+        "O mesmo código, com o mesmo 10% OFF. O EMCASACOMCECILIA na Cicatribem serve para cliente novo e para quem já comprou, então não há pressa em usar o código só no primeiro pedido. A pressa, se houver, é do Desafio 90 Dias, que só olha a primeira compra."
+      ]
+    },
+    {
+      "heading": "Se não gostar",
+      "paragraphs": [
+        "A política de reembolso da Cicatribem aceita troca ou desistência em até 7 dias corridos do recebimento, com reembolso em até 10 dias úteis ou troca por outro produto em estoque. Produto com defeito se resolve pelo contato com a equipe da loja."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Tem cupom de primeira compra na Cicatribem? O EMCASACOMCECILIA dá 10% OFF no site da loja já no primeiro pedido e continua valendo nos pedidos seguintes.",
+        "O cupom vale na segunda compra? Vale. O código é o mesmo e o desconto também, para quem já comprou.",
+        "Quanto fica um creme com o cupom? R$ 143,91, no carrinho, com o código aplicado e antes do frete. O preço sem o código é de R$ 159,90.",
+        "Posso desistir da primeira compra? Pode, em até 7 dias corridos do recebimento. A política de reembolso da loja prevê reembolso em até 10 dias úteis ou troca por produto em estoque."
+      ]
+    }
+  ]
+}
