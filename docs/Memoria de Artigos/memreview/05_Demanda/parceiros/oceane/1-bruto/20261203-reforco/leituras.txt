@@ -1,0 +1,51 @@
+# Leituras brutas — Reforço Océane (2026-12-03)
+
+## 1. Loja oficial VTEX (`https://www.oceane.com.br/`, `03/12/2026`, zero bloqueios 429/403)
+- Home (`/`): Black Month encerrada; campanha ativa de dezembro "NATAL OCN" (carrossel com "NATAL OCN desconto progressivo", `/kits-de-natal` "a partir de R$ 49,90" e linha Larissa Manoela). Faixa de topo cita cupom próprio de 1ª compra da marca (não citar).
+- `/promocao-progressiva` (URL antiga do banner anterior `oceane-brindes-progressivos-2026`): página estática desatualizada da campanha anterior.
+- `/desconto-progressivo` ("Promoção Progressiva | Natal OCN", 276 itens selecionados, sem data de fim publicada):
+  - 5% OFF na compra de 2 itens selecionados;
+  - 10% OFF na compra de 3 ou mais itens selecionados;
+  - 15% OFF no aplicativo na compra de 4 ou mais itens selecionados.
+- `/kits-de-natal` (53 kits disponíveis, a partir de R$ 49,90): aviso oficial de sacola de presente no carrinho por R$ 1,00 em promoção por tempo limitado (avulsas: Pequena R$ 10,00, Média R$ 12,00).
+- `/politica-de-entrega`: envio via Correios e transportadoras; até 3 tentativas; rastreio em "Meus pedidos"; frete grátis acima de valor mínimo variável por estado/região, calculado na sacola após informar o CEP; prazo em dias úteis contado a partir da postagem.
+- `/politica-de-pagamento`: cartões Visa, MasterCard, American Express, Diners Club, Elo e Hipercard em até 6x sem juros (parcela mínima de R$ 30,00) e Pix (QR Code ou copia e cola); vale-troca com validade de 30 dias após o recebimento, vinculado ao CPF do comprador.
+- Paleta Multifuncional Face Palette Océane Edition (`/paleta-multifuncional-face-palette-oceane-edition-ap2001179cunif/p`): indisponível em 03/12/2026.
+
+## 2. Testes de sacola VTEX (`/checkout/#/cart`, código `EMCASA`, `03/12/2026`)
+- Teste 1 (acúmulo com progressivo de 10% em 3 itens no site = 19% efetivos sobre vitrine):
+  - Itens: 1x Esponja Flat Blend Rosa Claro (R$ 41,90) + 1x Kit Presente Minis Edition Blush + Iluminador em Bastão 6 g (R$ 79,90) + 1x Batom Glossy Rosé Pink 3,2 g (R$ 59,90) = Subtotal R$ 181,70.
+  - Com progressivo automático de 3 itens (-10% = -R$ 18,17): R$ 163,53.
+  - Com `EMCASA` aplicado no campo "Cupom de desconto": Descontos totais = -R$ 34,52; total dos produtos = R$ 147,18 (Esponja R$ 33,94, Kit R$ 64,72, Batom R$ 48,52 — 10% compostos sobre os 10% progressivos, inclusive em kit e item remarcado).
+- Teste 2 (mínimo de frete grátis e brindes contado DEPOIS dos descontos, CEP SP `01001-000`):
+  - Sacola ampliada (3x Kit Minis Blush + Iluminador + Esponja + Batom): Subtotal R$ 341,50; com progressivo (-R$ 34,15) = R$ 307,35, frete Grátis em SP (`01001-000`, além de BH, DF e Salvador) e brinde Paleta Larissa Manoela Glam Party.
+  - Aplicando `EMCASA`: Descontos totais = -R$ 64,88; produtos caem a R$ 276,62, o pedido passa a cobrar R$ 14,92 de frete em SP e troca o brinde para Chaveiro Pocket Puppy Bege; total entregue = R$ 291,54 (ainda R$ 15,81 menor que os R$ 307,35 sem o cupom).
+
+## 3. Releitura de preços de catálogo (`03/12/2026`)
+- `maquiagem-natal-reveillon-oceane-biobio` (12 itens Océane): Skin Tint FPS 30 30 ml tom 400m R$ 79,90; Cushion Foundation 12 g tom 60 R$ 69,90; Protetor Solar Facial FPS 70 Daily Sunscreen 40 g R$ 57,90; Pó Compacto Translúcido Retouch My Glam 8 g R$ 81,90; Fixador Make Fix 50 ml R$ 99,90; Primer Glow Skin Medium R$ 69,90; Shine Highlight Stick Golden Glow 8 g R$ 75,90; Shine Highlight Stick Sun Glow 8 g R$ 75,90; Liquid Highlight Spotlight 20 ml R$ 73,90; Liquid Eyeshadow Sheen 4 g R$ 55,90; Liquid Eyeshadow Sparkle 4 g R$ 55,90; Brilho labial Glossy Me Rosé Pink 4 g R$ 49,90.
+- `oceane-e-boa` (10 itens da lista de mais vendidos + 10 faixas de avulsos + kits Minis Edition):
+  - Itens: Esponja Flat Blend Rosa Claro R$ 41,90; Máscara Limão e Hortelã 8 g R$ 17,90; Esponja Flat Blend Rosa Escuro R$ 41,90; Batom Glossy Rosé Pink 3,2 g R$ 59,90; Mini Esponja Powder Puff Rosa R$ 23,90; Cover Me Up Pó Translúcido 13 g R$ 79,90; Máscara Dead Sea Minerals 8 g R$ 17,90; Sacola pequena R$ 10,00; Bronzer Stick Stoked 8 g R$ 87,90; Luva descartável banho pet R$ 11,90.
+  - Faixas de avulsos em estoque: Base R$ 49,90–94,90; Corretivo R$ 39,90–59,90; Blush R$ 45,90–94,90; Rosto R$ 42,90–99,90; Boca R$ 37,90–74,90; Olhos R$ 26,90–139,90; Paleta R$ 26,90–139,90; Esponjas R$ 23,90–41,90; Séruns de skincare R$ 55,90–99,90; Máscara facial R$ 17,90–38,90.
+  - Kits Minis Edition: R$ 79,90 (Blush + Iluminador 6 g; avulsos Mini Blush Pink 6 g R$ 59,90 + Mini Iluminador Bronze 6 g R$ 59,90 = R$ 119,80) a R$ 129,90 (Trio de Batons 2 g).
+- `OC9` (`feat/natal-nt3-nt4-oc9`, releitura para handoff): Kit Máscaras Olhos Ácido Hialurônico R$ 32,90; Kit Presilha Rosa + Mini Esponja R$ 34,90; Kit Minis Blush + Iluminador 6 g R$ 79,90; Kit Minis Blush Cremoso 6 g + Pó Solto 3 g R$ 89,90; Kit Massageador + Máscara Noturna + Máscara Olhos + Sacola Média R$ 94,90; Kit Minis Blush Cremoso 2 g + Batom Nude 2 g R$ 95,90; Kit Minis Trio Brilho Labiais 1 g R$ 109,90; Kit Minis Trio Batons 2 g R$ 129,90; Kit Maquiagens Minis Océane Edition (9 prod.) R$ 349,90.
+
+## 4. Reclame Aqui (`03/12/2026`)
+- `Océane Beauty & Smart - Loja Online` (`/empresa/oceane-beauty-e-smart-loja-online/`, CNPJ `04.484.321/0007-55`, 8 anos, selo `Empresa verificada`):
+  - 6 meses (`01/06–30/11/2026`): Ótima — 8,6/10, 331 recebidas, 92,7% respondidas (17 aguardando), 208 avaliadas, 90,4% resolvidas, 81,8% voltariam, nota consumidor 8,14, tempo médio 1 dia e 7 horas.
+  - 12 meses (`01/12/2025–30/11/2026`): Boa — 7,4/10, 1.584 rec., 90,3% resp. (70 aguardando), 748 aval., 81,3% sol., 62,9% volt., nota consumidor 6,21, 15 dias e 1 hora.
+  - 2025: Boa — 7,3/10, 1.182 rec., 83,7% resp., 605 aval., 79,7% sol., 65,8% volt., 17 dias e 5 horas.
+  - 2024: Boa — 7,4/10, 951 rec., 82,1% resp., 532 aval., 78,1% sol., 69,8% volt., 22 dias e 23 horas.
+  - Geral (`04/12/2023–03/12/2026`): Boa — 7,5/10, 3.697 rec., 87,6% resp. (270 aguardando), 1.871 aval., 81,2% sol., 66,8% volt., 8 dias e 17 horas. Problemas comentados (Geral): Maquiagem 37,15% (1.374), Produto não recebido 26,44% (978; Atraso na entrega 737; Produto com defeito 520), Kit de maquiagem 17,57% (650).
+- `Océane` lojas físicas (`/empresa/oceane-femme/`, CNPJ `04.484.321/0001-60`): RA1000 — 9,3/10 em 6 meses (45 rec., 100% resp., 96,4% sol.).
+
+## 5. GSC, Bing, Trends, Meta Ads e Concorrente Mari Maria (`03/12/2026`)
+- GSC (28d `04/11–01/12/2026`, `Página: +oceane`): 8 URLs com impressões, 7 cliques, ~628 impressões (`black-friday-oceane` 3 cliques / 241 imp.; `/cupons/oceane` 2 cliques / 159 imp.; `cupom-oceane-primeira-compra` 1 clique / 120 imp.; `cupom-oceane-como-usar` 1 clique / 53 imp.). Todas indexadas na inspeção de URL.
+- Bing Webmaster Tools (`02/09–01/12/2026`): 12 citações em respostas de IA (`cupom-oceane-primeira-compra` 9, `oceane-e-confiavel` 2, `black-friday-oceane` 1).
+- Meta Ads Library (`Océane`, BR): ~140 anúncios ativos em `03/12` focados em Natal OCN, kits presenteáveis e linha Océane Edition.
+- Mari Maria Makeup (`marimariamakeup.com`, PDPs lidas no navegador em `03/12/2026` para `OC10`):
+  - Base Cover Up: **35 g**, R$ 59,90, 41 tons, FPS 35, cobertura média a alta.
+  - Base e Corretivo Matte Velvet Skin: **25 g**, R$ 89,90, 11 tons.
+  - Base Hype Up: **20 ml**, R$ 49,90, 11 tons + 6 cores de mistura.
+  - Corretivo Cover Up: **6 ml**, R$ 59,90, 13 tons.
+  - Blush Stick Multifuncional Bloom Up: **6,5 g**, R$ 59,90, 3 tons (Merlot, Blossom, Tangerine).
+  - Frete grátis acima de R$ 250 + 5% OFF no Pix anunciados no site.
