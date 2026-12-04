@@ -112,3 +112,20 @@ rótulo).
 | EMCASA no Capilar Nutri | Teste nosso: | carrinho de 17/11 (dossiê) | verificado |
 | Queda, crescimento, efeito de nutriente | - | - | **não escrever** |
 | Anvisa registrado ou aprovado | - | - | **não escrever** |
+
+## Leitura completa dos rótulos e kits no navegador (`04/12/2026` — destrava redação)
+
+Capturas em `05_Demanda/parceiros/rituaria/1-bruto/20261204-reforco/` (`rituaria-rotulo-capilar-nutri-0412.webp` e `rituaria-rotulo-formula-fabulosa-0412.webp`):
+
+1. **`Capilar Nutri` (`/products/capilar-nutri`):**
+   - **Preços em `04/12/2026`:** avulso **R$ 49,90** (`R$ 1,66`/dia; `R$ 44,91` / `R$ 1,50`/dia com `EMCASA`) | `2x` **R$ 89,90** (`R$ 80,91` / `R$ 1,35`/dia) | `3x` **R$ 119,90** (`R$ 107,91` / `R$ 1,20`/dia) | `+ Óleo Semente de Abóbora` **R$ 88,90** | `+ 4Mag` **R$ 99,90** | `+ Prebiótica` **R$ 119,90**.
+   - **Apresentação:** `30 cápsulas de 600 mg` · `30 porções` · porção de `0,6 g (1 cápsula ao dia)`.
+   - **Tabela nutricional (1 cápsula | `%VD`):** L-cisteína `100 mg` (—), Vitamina C `100 mg` (100%), Vitamina E `15 mg` (100%), Vitamina B1 `1,2 mg` (100%), Vitamina B2 `1,3 mg` (108%), Vitamina B3 `16 mg` (107%), Vitamina B5 `5 mg` (100%), Vitamina B6 `1,3 mg` (100%), Biotina B7 `45 mcg` (150%), Vitamina B12 `9,94 mcg` (414%), Cobre `900 mcg` (100%), Ferro `14 mg` (100%), Selênio `136 mcg` (227%), Zinco `14 mg` (127%), Silício `0,4 mg` (—).
+   - **Ingredientes e vegano:** **NÃO é vegano** — leva **colágeno hidrolisado** na fórmula e cápsula de **gelatina** (com óxidos de ferro vermelho e amarelo). Não contém glúten.
+
+2. **`Fórmula Fabulosa (Pele + Unha + Cabelo)` (`/products/formula-fabulosa`):**
+   - **Preços em `04/12/2026`:** avulso **R$ 69,90** (`R$ 2,33`/dia; **R$ 62,91** testado no checkout com `EMCASA` em `04/12` dentro de carrinho triplo / `R$ 2,10`/dia) | `2x` **R$ 119,90** (`R$ 107,91` / `R$ 1,80`/dia) | `3x` **R$ 159,90** (`R$ 143,91` / `R$ 1,60`/dia; caiu de R$ 164,90).
+   - **Apresentação:** `30 cápsulas de 600 mg` · `30 porções` · porção de `0,6 g (1 cápsula ao dia)`.
+   - **Tabela nutricional (1 cápsula | `%VD`):** **Ácido hialurônico `100 mg`** (—), L-cisteína `100 mg` (—), Silício `0,75 mg` (—), Vitamina C `50 mg` (50%), Vitamina E `15 mg` (100%), Vitamina B1 `1,2 mg` (100%), Vitamina B2 `1,3 mg` (108%), Vitamina B3 `16 mg` (107%), Vitamina B5 `5 mg` (100%), Vitamina B6 `1,3 mg` (100%), Biotina B7 `45 mcg` (150%), Vitamina B12 `9,9 mcg` (414%), Cobre `900 mcg` (100%), Ferro `14 mg` (100%), Selênio `136 mcg` (227%), Zinco `7 mg` (64%). *(Nota: o accordion textual de ingredientes omite tiamina e riboflavina embora B1 e B2 constem na imagem da tabela nutricional).*
+   - **Ingredientes e vegano:** **100% vegana** (hialuronato de sódio por fermentação + cápsula vegetal HPMC com clorofila), sem glúten. Indicado para `>= 19 anos`; advertência de rótulo: `"Este produto não deve ser consumido por gestantes, lactantes e crianças"`.
+   - **`Leve 3, Pague 2` em `04/12/2026`:** **desativado** no checkout `seguro.rituaria.com.br` (testado com `Fórmula Fabulosa` + `Mov Nutri` + `Greens`: não abateu frasco grátis, aplicou apenas os 10% do `EMCASA`). Atualizar `relatedArticles` tirando destaque presente da BF e usando os pisos de frete novos (`R$ 159,90 / R$ 169,90 / R$ 189,90`).

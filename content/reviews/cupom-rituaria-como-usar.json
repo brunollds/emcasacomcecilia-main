@@ -16,15 +16,15 @@
   "decision": {
     "takeIf": [
       "Você já vai comprar na Rituária e quer saber onde digitar o EMCASA e quanto ele tira do pedido.",
-      "Seu carrinho tem produto em promoção ou três itens da coleção Leve 3, Pague 2, e você quer saber se o código soma."
+      "Seu carrinho tem produto em promoção ou kit do site e você quer conferir os 10% do código no resumo antes de pagar."
     ],
     "skipIf": [
       "Você conta com o cashback de 10% na mesma compra: desconto e cashback não somam, e vale um benefício por compra.",
-      "Você pretende comprar em anúncio de marketplace: o EMCASA é do site oficial da Rituária.",
+      "Você pretende comprar em anúncio de marketplace: o EMCASA é exclusivo do site oficial da Rituária.",
       "Você ainda não simulou o seu CEP, e o frete pode mudar o total entregue."
     ]
   },
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -36,7 +36,7 @@
   "title": "Como usar o cupom EMCASA na Rituária: onde aplicar e com o que acumula",
   "seoTitle": "Como usar o cupom EMCASA na Rituária, 10% OFF",
   "type": "Guia & Cupons",
-  "description": "O EMCASA entra no checkout próprio da Rituária, não no carrinho. Veja onde digitar, a conta dos nossos testes com o Leve 3, Pague 2 e por que o Pix e o cashback ficam fora dela.",
+  "description": "O EMCASA entra no checkout próprio da Rituária, não no carrinho. Veja onde digitar, os testes em itens promocionais, as faixas de frete grátis e o que vale no Pix e no cashback.",
   "metaDescription": "O cupom EMCASA dá 10% OFF na Rituária, para cliente novo e antigo. Digite o código no checkout, no campo Tem um cupom?, e confira a linha Descontos.",
   "image": "/images/reviews/rituaria/cupom-rituaria-como-usar-capa-v2.webp",
   "imageAlt": "Frasco da Fórmula 4Mag da Rituária em montagem ilustrativa sobre uma bancada azul. A capa traz o logo Rituária, a chamada “Como usar o cupom” e o cupom EMCASA.",
@@ -62,7 +62,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF, para cliente novo e antigo. Digite o código no campo Tem um cupom? do checkout, clique em Adicionar e confira a linha Descontos. Nos nossos testes, ele somou com o preço promocional e com o Leve 3, Pague 2."
+        "O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF no site oficial, para cliente novo e antigo, sobre preços cheios e promocionais. Digite o código no campo Tem um cupom? do checkout, clique em Adicionar e confira a linha Descontos antes de pagar."
       ]
     },
     {
@@ -92,10 +92,10 @@
     {
       "heading": "Quanto o cupom tira: a conta dos testes",
       "paragraphs": [
-        "Nos dois carrinhos de teste, o EMCASA tirou 10% do total dos produtos. Conta nossa, com os preços de vitrine no momento do teste:"
+        "Nos carrinhos testados no resumo do checkout, o EMCASA tirou 10% do total dos produtos, inclusive sobre fórmulas que já estavam em preço promocional:"
       ],
       "comparisonTable": {
-        "caption": "Carrinhos de teste, sem frete",
+        "caption": "Carrinhos testados em seguro.rituaria.com.br, sem frete",
         "headers": [
           "Carrinho",
           "Produtos",
@@ -104,47 +104,52 @@
         ],
         "rows": [
           [
+            "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+            "R$ 79,90",
+            "- R$ 7,99",
+            "R$ 71,91"
+          ],
+          [
+            "[Fórmula Greens Maçã Verde](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde) + [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri) + [Fórmula Fabulosa 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+            "R$ 199,70",
+            "- R$ 19,97",
+            "R$ 179,73"
+          ],
+          [
             "[Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) + [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri)",
             "R$ 119,80",
             "- R$ 11,98",
             "R$ 107,82"
-          ],
-          [
-            "[Fórmula 4Mag 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio) + [Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) + [Fórmula Complexo B 60 dias](https://www.rituaria.com.br/products/formula-complexo-b)",
-            "R$ 154,70",
-            "- R$ 15,47",
-            "R$ 139,23"
           ]
         ]
       },
       "postParagraphs": [
-        "O desconto sai do total dos produtos, já com o preço promocional de cada um: nos dois carrinhos havia item em promoção, e os 10% entraram também sobre eles.",
-        "Se você viu por aí um cupom Rituária de 15% ou de 20%, o nosso é o EMCASA, de 10%. A porcentagem que vale na sua compra é a da linha Descontos do resumo do checkout, e não a de um anúncio: confira o valor abatido antes de pagar."
+        "O desconto sai do total dos produtos, já com o preço promocional exibido em cada ficha.",
+        "Se você viu por aí anúncios de cupom Rituária de 15% ou de 20% (em 01/12 chegou a ocorrer uma variação pontual de 15% no checkout, já encerrada), a regra vigente do EMCASA é de 10% OFF. A porcentagem que vale na sua compra é sempre a da linha Descontos do resumo do checkout: confira o valor abatido antes de pagar."
       ]
     },
     {
-      "heading": "Soma com promoção e com o Leve 3, Pague 2",
+      "heading": "Soma com promoções e como ficou o Leve 3, Pague 2",
       "paragraphs": [
-        "Sim, somou nos nossos testes: com o preço promocional da vitrine e com a promoção [Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2).",
-        "A promoção aparece no checkout, não no carrinho. No teste de 22/11, o carrinho tinha três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), a R$ 69,90 cada: R$ 209,70 em produtos. A promoção (“L3P2 SUPLEMENTOS”) tirou R$ 69,90, e o total foi para R$ 139,80. O EMCASA tirou mais R$ 13,98, que são os 10% sobre os R$ 139,80, e o total ficou em R$ 125,82. Os termos da loja dizem que, se os três produtos forem iguais, um deles sai de graça.",
-        "No carrinho de três itens do quadro acima, o Capilar Nutri não está na promoção, e nenhum item saiu de graça. A página da promoção não diz até quando ela vale. Confira o resumo antes de pagar, e veja o guia da [Black Friday da Rituária](/reviews/black-friday-rituaria) para o que muda na campanha."
+        "O EMCASA soma com os preços remarcados da vitrine e com kits da loja. Durante a campanha de novembro, ele também somou por cima do Leve 3, Pague 2 (com três unidades do Brain+, os R$ 209,70 caíram para R$ 139,80 no desconto automático e fecharam em R$ 125,82 com o código).",
+        "No teste de 04/12, embora a [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2) continuasse acessível, o desconto automático da promoção não disparou no checkout para três suplementos da lista (Greens, Mov Nutri e Fórmula Fabulosa somaram R$ 199,70 cheios antes dos R$ 19,97 do EMCASA). O histórico da campanha está em [Black Friday da Rituária](/reviews/black-friday-rituaria)."
       ]
     },
     {
       "heading": "Pix e cashback",
       "paragraphs": [
-        "O checkout anuncia 5% de desconto no Pix, e o EMCASA vale com todas as formas de pagamento: o desconto do Pix soma com o cupom. Não calculamos um total com Pix e cupom juntos, porque o nosso teste parou antes da etapa de pagamento. Compare o valor exibido antes de gerar o código de pagamento.",
-        "Cashback: a loja informa 10% para a próxima compra. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. O checkout mostra o aviso do cashback mesmo com o cupom aplicado, mas isso não quer dizer que os dois valem juntos: na compra com o cupom, não conte com o cashback."
+        "O checkout anuncia 5% de desconto no Pix, e o EMCASA vale com todas as formas de pagamento. Não calculamos um total combinado de Pix e cupom porque o nosso teste parou antes da identificação pessoal e da etapa de pagamento: compare o valor exibido antes de gerar o código Pix.",
+        "Cashback: a loja informa 10% para a próxima compra. Pelos termos de serviço, o resgate do cashback não acumula com outro desconto (vale um benefício por compra). O checkout mostra o aviso do cashback mesmo com o cupom aplicado, então na compra com o EMCASA não conte com os dois juntos."
       ]
     },
     {
       "heading": "Frete: olhe o total entregue",
-      "emphasis": "Para quem já ia comprar na Rituária, vale digitar o EMCASA, que soma com a promoção e com o Leve 3, Pague 2; o que fecha a decisão é o total entregue no seu CEP, com a linha Descontos conferida no resumo.",
+      "emphasis": "Para quem já ia comprar na Rituária, vale digitar o EMCASA sobre o preço promocional ou kit escolhido; o que fecha a decisão é o total entregue no seu CEP, com a linha Descontos conferida no resumo.",
       "paragraphs": [
-        "O frete grátis depende do estado, e o mínimo vai de R$ 199 a R$ 349. A loja publica estas faixas para envio pelos Correios (PAC e SEDEX):"
+        "O frete grátis depende do estado, e a Central de Ajuda da Rituária publica faixas entre R$ 159,90 e R$ 189,90 para envio pelos Correios (PAC e SEDEX):"
       ],
       "comparisonTable": {
-        "caption": "Frete grátis por região, pelos Correios (PAC e SEDEX)",
+        "caption": "Frete grátis por região segundo a Central de Ajuda da Rituária (Correios PAC e SEDEX)",
         "headers": [
           "Região",
           "Frete grátis acima de"
@@ -152,24 +157,24 @@
         "rows": [
           [
             "SP, ES, RJ e MG",
-            "R$ 199"
+            "R$ 159,90"
           ],
           [
             "PR, SC, RS, DF, GO, MS e MT",
-            "R$ 229"
+            "R$ 169,90"
           ],
           [
             "AL, BA, CE, MA, PB, PI, SE, RN e PE",
-            "R$ 279"
+            "R$ 189,90"
           ],
           [
             "AC, AP, AM, PA, RO, RR e TO",
-            "R$ 349"
+            "R$ 189,90"
           ]
         ]
       },
       "postParagraphs": [
-        "Antes de fechar, simule o seu CEP e compare o total entregue com e sem o código. Se o pedido ficar abaixo da faixa da sua região, o frete entra na conta."
+        "A política não informa se o valor mínimo conta antes ou depois do cupom, e a etapa de entrega pede identificação antes de exibir o frete. Confira o total entregue no checkout antes de pagar."
       ]
     },
     {
@@ -191,9 +196,9 @@
       "bullets": [
         "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
         "Onde coloco o cupom na Rituária? No checkout, em seguro.rituaria.com.br, no campo Tem um cupom? do resumo. Clique em Adicionar e confira a linha Descontos.",
-        "O cupom EMCASA soma com o Leve 3, Pague 2? Sim, no teste com três Brain+ iguais: a promoção tirou um dos frascos, e o EMCASA tirou 10% do que sobrou, para um total de R$ 125,82. Confira o resumo antes de pagar.",
+        "O cupom EMCASA soma com promoções do site? Soma com preços promocionais da vitrine e kits. Na campanha de novembro, ele também somou com o Leve 3, Pague 2, mas no checkout testado depois da campanha o desconto automático de três por dois já não apareceu: confira sempre a linha Descontos antes de pagar.",
         "O cupom vale para quem já é cliente? Vale. O EMCASA serve para cliente novo e antigo. Para a primeira compra, veja o [guia da primeira compra na Rituária](/reviews/cupom-rituaria-primeira-compra).",
-        "O cupom vale no Mercado Livre? O EMCASA é do site oficial da Rituária, e é no checkout dele que o código entra. No Mercado Livre há anúncios com o nome Rituária, mas não conferimos quem vende cada um.",
+        "O cupom vale no Mercado Livre? Não. A Rituária mantém Loja Oficial no Mercado Livre ao lado de outros anúncios, mas o cupom EMCASA funciona apenas no checkout do site oficial rituaria.com.br.",
         "O cupom soma com o cashback? Pelos termos da loja, desconto e cashback não são cumulativos: é um benefício por compra. Na compra com o cupom, não conte com o cashback."
       ]
     }

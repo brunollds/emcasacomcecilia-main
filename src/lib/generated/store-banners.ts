@@ -435,24 +435,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "rituaria-black-november-2026",
-    "affiliate": "rituaria",
-    "slot": "top",
-    "href": "https://www.rituaria.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black November da Rituária: leve 3 e pague 2 nos suplementos",
-        "text": "Campanha da própria Rituária. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo de rituaria.com.br (\"Começou o Black November, leve 3, pague 2 nos suplementos\") e /collections/leve-3-pague-2, lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
-  },
-  {
     "id": "shein-black-friday-2026",
     "affiliate": "shein",
     "slot": "mid",

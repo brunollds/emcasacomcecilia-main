@@ -16,7 +16,7 @@
   "decision": {
     "takeIf": [
       "Você vai fazer o primeiro pedido na Rituária e quer o desconto do EMCASA já nele, sem esperar a segunda compra.",
-      "Seu carrinho tem produto em promoção ou três suplementos da coleção Leve 3, Pague 2, e você quer saber se o código soma."
+      "Seu carrinho tem produto em promoção ou kit do site e você quer conferir os 10% do código no resumo."
     ],
     "skipIf": [
       "Você espera usar o cashback de 10% na mesma compra: desconto e cashback não somam, e vale um benefício por compra.",
@@ -24,7 +24,7 @@
       "O frete grátis da sua região exige um total que o seu pedido não alcança, e o frete muda a conta."
     ]
   },
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -79,7 +79,7 @@
         "O preço de vitrine pode mudar. O resumo do checkout é o que vale, então confira o seu total nele antes de pagar."
       ],
       "comparisonTable": {
-        "caption": "Os dois carrinhos no checkout da Rituária, com os preços de vitrine do dia do teste e sem frete. O total muda com o CEP.",
+        "caption": "Carrinhos conferidos no checkout da Rituária, com os preços de vitrine de cada teste e sem frete. O total muda com o CEP.",
         "headers": [
           "Produtos do carrinho",
           "Subtotal",
@@ -88,16 +88,22 @@
         ],
         "rows": [
           [
+            "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+            "R$ 79,90",
+            "R$ 7,99",
+            "R$ 71,91"
+          ],
+          [
+            "[Fórmula Greens Maçã Verde](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde), [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri) e [Fórmula Fabulosa 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+            "R$ 199,70",
+            "R$ 19,97",
+            "R$ 179,73"
+          ],
+          [
             "[Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) e [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri)",
             "R$ 119,80",
             "R$ 11,98",
             "R$ 107,82"
-          ],
-          [
-            "[Fórmula 4Mag 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio), [Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) e [Fórmula Complexo B 60 dias](https://www.rituaria.com.br/products/formula-complexo-b)",
-            "R$ 154,70",
-            "R$ 15,47",
-            "R$ 139,23"
           ]
         ]
       }
@@ -130,7 +136,7 @@
       "heading": "O mesmo código vale na segunda compra",
       "paragraphs": [
         "Na segunda compra você digita o mesmo EMCASA, no mesmo campo do checkout: o código vale para quem já é cliente, e a loja não pede que o pedido seja o primeiro. Ele vale em qualquer forma de pagamento e também entra sobre o preço promocional.",
-        "Ele também somou com a promoção [Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2): no teste de 22/11, com três Brain+ iguais, o EMCASA tirou 10% do total que sobrou depois do frasco grátis. Quem volta para comprar de novo pode usar as duas coisas, conferindo o resumo antes de pagar.",
+        "Na campanha de novembro, ele também somou por cima do Leve 3, Pague 2; já na conferência de 04/12, o desconto automático de três por dois não apareceu no checkout e valeram os 10% do código sobre os preços da vitrine. Em qualquer pedido seguinte, confira o resumo antes de pagar.",
         "A loja também anuncia 10% de cashback para a próxima compra. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. Na próxima compra, veja no resumo do pedido qual dos dois entrou."
       ]
     },

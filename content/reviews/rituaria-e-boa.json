@@ -52,7 +52,7 @@
   "decision": {
     "takeIf": [
       "Você quer comparar suplementos, fibras ou skincare pelo rendimento por porção e aproveitar 10% OFF com o cupom EMCASA na Rituária.",
-      "Você aproveita embalagens maiores, como o 4Mag de 90 dias ou o trio da Prebiótica, ou monta trio elegível no Leve 3, Pague 2 para baixar o custo por dose."
+      "Você aproveita embalagens maiores, como o 4Mag de 90 dias, as 3 Prebióticas ou os kits 2x e 3x de NAC, para baixar o custo por dose."
     ],
     "skipIf": [
       "Você pretende comprar um kit de NAC sem antes confirmar com o atendimento qual mineral acompanha o frasco enviado.",
@@ -60,7 +60,7 @@
       "Você toma remédio, está grávida ou amamenta e ainda não conversou com médico ou nutricionista."
     ]
   },
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-04",
   "contentSections": [
     {
       "heading": "Resposta rápida",
@@ -94,7 +94,7 @@
       "bullets": [
         "**Composição por porção:** veja quais substâncias e quantidades a tabela nutricional declara na porção indicada, e não apenas o nome comercial.",
         "**Rendimento do pote:** confirme quantas cápsulas ou dosadores formam uma porção diária e quantas porções a embalagem entrega.",
-        "**Preço com o EMCASA na Rituária:** compare o total após os 10% OFF dentro da mesma fórmula entre avulsos, kits e o Leve 3, Pague 2."
+        "**Preço com o EMCASA na Rituária:** compare o total após os 10% OFF dentro da mesma fórmula entre o pote avulso, os potes maiores e os kits de duas ou três unidades."
       ],
       "postParagraphs": [
         "Abaixo estão as comparações de composição, rendimento e custo por porção com o EMCASA na Rituária nos três suplementos centrais da loja: 4Mag, Prebiótica e NAC."
@@ -104,12 +104,11 @@
       "heading": "O 4Mag: quatro formas de magnésio",
       "paragraphs": [
         "A loja informa: a porção do [4Mag](https://www.rituaria.com.br/products/formula-4-mag-magnesio) é de duas cápsulas por dia, com 60 cápsulas no pote de 30 dias e 180 cápsulas na embalagem de 90 dias.",
-        "A imagem nutricional da loja declara, por duas cápsulas, 99 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6, reunindo malato, bisglicinato, citrato e taurato de magnésio na lista de ingredientes.",
-        "As massas dos compostos listadas na aba de ingredientes não equivalem à quantidade de magnésio da tabela nutricional: para comparar com outra fórmula, use a quantidade declarada do mineral por porção."
+        "A imagem nutricional da loja declara, por duas cápsulas (1,1 g, no frasco de 60 cápsulas de 550 mg), 99 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6, reunindo malato, bisglicinato, citrato e taurato de magnésio na lista de ingredientes.",
+        "As massas dos sais na aba de ingredientes e os valores comentados em respostas do FAQ não equivalem aos 99 mg da tabela nutricional: para comparar com outra fórmula, use a quantidade declarada na tabela do rótulo por porção."
       ],
       "postParagraphs": [
-        "No quadro do 4Mag, a embalagem avulsa de 180 cápsulas tem o menor custo por porção com o cupom EMCASA na Rituária fora das promoções. A conta do Leve 3, Pague 2 mudou no teste de 22/11: com três unidades iguais da [Fórmula Brain+](https://www.rituaria.com.br/products/brain-nootropico) de 30 dias, o carrinho foi de R$ 209,70 para R$ 139,80 com a promoção, e o cupom EMCASA da Rituária tirou mais R$ 13,98, chegando a R$ 125,82.",
-        "Conta nossa, aplicando a regra do Leve 3, Pague 2 ao preço de vitrine do 4Mag de 30 dias: três potes sairiam por cerca de R$ 95,22 com o EMCASA na Rituária, sem frete, perto de R$ 1,06 por porção, abaixo dos R$ 1,20 do pote de 90 dias. É uma simulação pela regra dos termos da loja, e não um teste feito com o 4Mag no carrinho: confira o total no checkout antes de pagar."
+        "No quadro do 4Mag, a embalagem única de 180 cápsulas (90 dias) entrega o menor custo por porção com o cupom EMCASA na Rituária (R$ 1,50 por dose de duas cápsulas), ficando abaixo até do kit com três frascos separados."
       ],
       "images": [
         {
@@ -122,7 +121,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de duas cápsulas. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
+        "caption": "Preços de vitrine em 04/12, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de duas cápsulas.",
         "headers": [
           "Embalagem",
           "Vitrine",
@@ -132,27 +131,27 @@
         "rows": [
           [
             "[4Mag, 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio)",
-            "R$ 52,90",
-            "R$ 47,61",
-            "R$ 1,59"
+            "R$ 79,90",
+            "R$ 71,91",
+            "R$ 2,40"
           ],
           [
             "[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)",
-            "R$ 89,90",
-            "R$ 80,91",
-            "R$ 1,35"
+            "R$ 109,90",
+            "R$ 98,91",
+            "R$ 1,65"
           ],
           [
             "[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
-            "R$ 119,90",
-            "R$ 107,91",
-            "R$ 1,20"
+            "R$ 149,90",
+            "R$ 134,91",
+            "R$ 1,50"
           ],
           [
-            "[3x Fórmulas 4Mag (90 dias)](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias) — rendimento estimado",
-            "R$ 169,90",
-            "R$ 152,91",
-            "R$ 1,70"
+            "[3x Fórmulas 4Mag (90 dias)](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)",
+            "R$ 159,90",
+            "R$ 143,91",
+            "R$ 1,60"
           ]
         ]
       }
@@ -160,8 +159,8 @@
     {
       "heading": "A Prebiótica: cinco fibras num pó de 200 g",
       "paragraphs": [
-        "A [Prebiótica](https://www.rituaria.com.br/products/formula-prebiotica) entrega 5,8 g de fibras por porção de 6,6 g no pote de 200 g, combinando inulina, goma acácia, psyllium, ágar e FOS, sem informar a quantidade individual de cada fibra.",
-        "A imagem nutricional declara 30 porções de 6,6 g, enquanto a imagem de modo de uso da própria página fala em 1 dosador (6 g) ou 2 (12 g). Confirme a medida do dosador e a orientação da embalagem antes de usar essa conta como duração do pote."
+        "Na versão neutra, a [Prebiótica](https://www.rituaria.com.br/products/formula-prebiotica) declara 5,8 g de fibras por porção de 6,6 g no pote de 200 g (30 porções), combinando inulina, goma acácia, psyllium, ágar e FOS, sem informar a quantidade individual de cada fibra. Já os três sabores adicionados ao catálogo (Pink Lemonade, Picolé de Morango e Frutas Tropicais) declaram 25 porções de 8 g no mesmo pote de 200 g, o que altera o custo por dose.",
+        "Na versão neutra, a imagem nutricional declara 30 porções de 6,6 g, enquanto a imagem de modo de uso fala em 1 dosador (6 g) ou 2 (12 g). Confirme a medida do dosador e a orientação da embalagem antes de usar essa conta como duração do pote."
       ],
       "postParagraphs": [
         "Se forem utilizadas duas porções de 6,6 g por dia, as 30 porções duram 15 dias e o custo diário dobra; considere esse consumo ao decidir entre o pote avulso e o kit de três unidades."
@@ -170,14 +169,14 @@
         {
           "src": "/images/reviews/rituaria/rituaria-e-boa-prebiotica.webp",
           "alt": "Imagem oficial da Prebiótica da Rituária com o pote e a tabela nutricional",
-          "caption": "A tabela nutricional da Prebiótica, em imagem da própria loja.",
+          "caption": "A tabela nutricional da Prebiótica neutra, em imagem da própria loja.",
           "objectFit": "contain",
           "aspectRatio": 1,
           "href": "https://www.rituaria.com.br/products/formula-prebiotica"
         }
       ],
       "comparisonTable": {
-        "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de 6,6 g.",
+        "caption": "Preços de vitrine da versão neutra na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de 6,6 g.",
         "headers": [
           "Embalagem",
           "Vitrine",
@@ -187,21 +186,21 @@
         "rows": [
           [
             "[Prebiótica, 200 g (30 porções)](https://www.rituaria.com.br/products/formula-prebiotica)",
-            "R$ 64,90",
-            "R$ 58,41",
-            "R$ 1,95"
+            "R$ 99,90",
+            "R$ 89,91",
+            "R$ 3,00"
           ],
           [
             "[2 Prebióticas (60 porções)](https://www.rituaria.com.br/products/2-formula-prebiotica)",
-            "R$ 124,90",
-            "R$ 112,41",
-            "R$ 1,87"
+            "R$ 149,90",
+            "R$ 134,91",
+            "R$ 2,25"
           ],
           [
             "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
-            "R$ 169,90",
-            "R$ 152,91",
-            "R$ 1,70"
+            "R$ 199,90",
+            "R$ 179,91",
+            "R$ 2,00"
           ]
         ]
       }
@@ -224,7 +223,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
+        "caption": "Preços de vitrine na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
         "headers": [
           "Embalagem",
           "Vitrine",
@@ -234,21 +233,21 @@
         "rows": [
           [
             "[NAC, 30 dias](https://www.rituaria.com.br/products/nac)",
-            "R$ 54,90",
-            "R$ 49,41",
-            "R$ 1,65"
+            "R$ 79,90",
+            "R$ 71,91",
+            "R$ 2,40"
           ],
           [
             "[2x NAC, 60 dias](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
-            "R$ 129,90",
-            "R$ 116,91",
-            "R$ 1,95"
+            "R$ 89,90",
+            "R$ 80,91",
+            "R$ 1,35"
           ],
           [
             "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias) — rendimento estimado",
-            "R$ 169,90",
-            "R$ 152,91",
-            "R$ 1,70"
+            "R$ 119,90",
+            "R$ 107,91",
+            "R$ 1,20"
           ]
         ]
       }
@@ -264,10 +263,10 @@
     {
       "heading": "Quanto custa com o cupom EMCASA na Rituária: kits, frete e checkout",
       "paragraphs": [
-        "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária está no 4Mag de 90 dias, nas 3 Prebióticas e no pote avulso de NAC; nos kits 3x de 4Mag e de NAC (estimados pelos 90 dias do nome), confirme quantas cápsulas vêm no pacote antes de fechar.",
-        "Na campanha Leve 3, Pague 2 com suplementos elegíveis da coleção, três unidades iguais fazem uma sair grátis no checkout e o cupom EMCASA na Rituária soma os 10% sobre o total restante, como confirmamos no teste com três Brain+ iguais. A conta detalhada está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
+        "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 2,00) e nos kits 2x e 3x de NAC (R$ 1,35 e R$ 1,20, conferindo antes quantas cápsulas vêm no pacote de 3x).",
+        "Durante a Black November, a marca operou o Leve 3, Pague 2 em suplementos selecionados; após o fim da campanha, o desconto automático deixou de entrar no checkout e os kits passaram a concentrar o menor preço por dose. O balanço está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
         "Para usar o EMCASA na Rituária, monte o carrinho no site oficial (o carrinho da vitrine não mostra descontos) e avance para o checkout próprio em seguro.rituaria.com.br; no resumo, digite EMCASA no campo “Tem um cupom?”, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
-        "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas a soma do Pix com o EMCASA não foi testada na simulação (as tabelas não incluem Pix nem frete). Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios começa acima de R$ 199 (SP, ES, RJ e MG), R$ 229 (PR, SC, RS, DF, GO, MS e MT), R$ 279 (Nordeste) e R$ 349 (Norte); o passo a passo completo está em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
+        "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas o total combinado não foi medido porque paramos antes do cadastro pessoal. Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios vale acima de R$ 159,90 (SP, ES, RJ e MG), R$ 169,90 (PR, SC, RS, DF, GO, MS e MT) e R$ 189,90 (Nordeste e Norte); veja o passo a passo em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
       ]
     },
     {
@@ -290,7 +289,7 @@
     {
       "heading": "Quando a Rituária compensa na conta por porção",
       "paragraphs": [
-        "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, o trio da Prebiótica ou trios elegíveis do Leve 3, Pague 2 com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces não conta com o código (exclusivo do site oficial), e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
+        "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, as 3 Prebióticas ou os kits 2x e 3x de NAC com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces (incluindo a Loja Oficial da marca no Mercado Livre) não conta com o código, exclusivo do site oficial, e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
         "Ao receber o pedido, confira lacre e rótulo antes de abrir: a loja aceita desistência em até 7 dias corridos após o recebimento (produto completo e sem sinais de uso, com devolução gratuita e reembolso integral) e até 30 dias para defeito, avaria ou item errado. Leve dúvidas sobre dosagem, gravidez, amamentação ou uso de medicamentos ao médico ou nutricionista."
       ],
       "emphasis": "Compensa, sim, escolher a Rituária para comparar rendimento por porção em suplementos, superfoods e skincare: confira o rótulo em kits com divergência e aplique o cupom EMCASA na Rituária no checkout para garantir 10% OFF em todas as formas de pagamento.",
@@ -306,7 +305,7 @@
       "bullets": [
         "A Rituária é boa? Compensa, sim, para quem busca suplementos, superfoods e skincare com informações de porção e rendimento, comparando embalagens e aplicando o cupom EMCASA na Rituária para ganhar 10% OFF no checkout oficial.",
         "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF na Rituária pelo site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
-        "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou em trios elegíveis do Leve 3, Pague 2) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
+        "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou nos kits 2x e 3x de NAC) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
         "O que conferir no 4Mag e na NAC antes de comprar? No 4Mag, compare o magnésio declarado por porção de duas cápsulas; na NAC, peça ao atendimento a confirmação do ativo e de qual mineral (molibdênio ou zinco) acompanha o kit escolhido.",
         "A Rituária emagrece? Suplementos alimentares não podem ser anunciados com alegação de emagrecimento; consulte médico ou nutricionista para avaliar objetivos de saúde e uso.",
         "Quem toma remédio pode usar suplementos da Rituária? A compatibilidade depende do medicamento, da composição e de cada pessoa; converse com médico ou nutricionista antes de usar qualquer fórmula."
