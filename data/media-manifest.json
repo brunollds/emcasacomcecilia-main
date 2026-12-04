@@ -160974,6 +160974,302 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/oceane/base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56716,
+      "sha256": "5190c14862c74cb8835175e734291054255d3aa46ca7f74cbbfdee5dbb56996f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "storage_filename": "base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-ou-bruna-tavares.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-ou-bruna-tavares.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/oceane/base-oceane-ou-bruna-tavares-capa-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/5190c14862c74cb8835175e734291054255d3aa46ca7f74cbbfdee5dbb56996f/base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5190c14862c74cb8835175e734291054255d3aa46ca7f74cbbfdee5dbb56996f/base-oceane-ou-bruna-tavares-capa-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T03:49:28.875Z",
+      "verification_etag_or_digest": "5190c14862c74cb8835175e734291054255d3aa46ca7f74cbbfdee5dbb56996f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-ou-bruna-tavares-capa.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-ou-bruna-tavares-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52994,
+      "sha256": "944fc71ec0ab9faad06eb85a166a0d718905b38ba3d1f5e04b0ad4d3e65be541",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-ou-bruna-tavares-capa.webp",
+      "storage_filename": "base-oceane-ou-bruna-tavares-capa.webp",
+      "status": "candidate",
+      "reference_status": "unknown",
+      "draft_owners": [],
+      "owners": [],
+      "references": [],
+      "remote_key": "v1/image/944fc71ec0ab9faad06eb85a166a0d718905b38ba3d1f5e04b0ad4d3e65be541/base-oceane-ou-bruna-tavares-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/944fc71ec0ab9faad06eb85a166a0d718905b38ba3d1f5e04b0ad4d3e65be541/base-oceane-ou-bruna-tavares-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:58:52.827Z",
+      "verification_etag_or_digest": "944fc71ec0ab9faad06eb85a166a0d718905b38ba3d1f5e04b0ad4d3e65be541",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54116,
+      "sha256": "25cd2003e15f49af0d9ecac766f1a9140a4c7c0c81a79ca25c51eaba0c832a13",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-qual-escolher-capa.webp",
+      "storage_filename": "base-oceane-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-qual-escolher.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395565,
+          "column": 15,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/25cd2003e15f49af0d9ecac766f1a9140a4c7c0c81a79ca25c51eaba0c832a13/base-oceane-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/25cd2003e15f49af0d9ecac766f1a9140a4c7c0c81a79ca25c51eaba0c832a13/base-oceane-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.730Z",
+      "verification_etag_or_digest": "25cd2003e15f49af0d9ecac766f1a9140a4c7c0c81a79ca25c51eaba0c832a13",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-qual-escolher-cushion-30.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-qual-escolher-cushion-30.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 81054,
+      "sha256": "f141e5628d6e5f98d13f3db5e483acd27cf15957ccd1a81ca254de4b930d7736",
+      "width": 779,
+      "height": 905,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-qual-escolher-cushion-30.webp",
+      "storage_filename": "base-oceane-qual-escolher-cushion-30.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-qual-escolher.json",
+          "line": 164,
+          "column": 19,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-cushion-30.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395706,
+          "column": 21,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-cushion-30.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f141e5628d6e5f98d13f3db5e483acd27cf15957ccd1a81ca254de4b930d7736/base-oceane-qual-escolher-cushion-30.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f141e5628d6e5f98d13f3db5e483acd27cf15957ccd1a81ca254de4b930d7736/base-oceane-qual-escolher-cushion-30.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "f141e5628d6e5f98d13f3db5e483acd27cf15957ccd1a81ca254de4b930d7736",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 10368,
+      "sha256": "b79daff8b966e54ba3e7801e70293ae5af50010a6f6cbf8ce38686a67d3bbe62",
+      "width": 454,
+      "height": 738,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "storage_filename": "base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-qual-escolher.json",
+          "line": 147,
+          "column": 19,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395689,
+          "column": 21,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b79daff8b966e54ba3e7801e70293ae5af50010a6f6cbf8ce38686a67d3bbe62/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b79daff8b966e54ba3e7801e70293ae5af50010a6f6cbf8ce38686a67d3bbe62/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "b79daff8b966e54ba3e7801e70293ae5af50010a6f6cbf8ce38686a67d3bbe62",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 12670,
+      "sha256": "a83e0e4d07b6a9416e205c925be8e62251021f4473968df2aa5032d98190fb99",
+      "width": 518,
+      "height": 737,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "storage_filename": "base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-qual-escolher.json",
+          "line": 139,
+          "column": 19,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-skin-foundation-315m.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395681,
+          "column": 21,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-skin-foundation-315m.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a83e0e4d07b6a9416e205c925be8e62251021f4473968df2aa5032d98190fb99/base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a83e0e4d07b6a9416e205c925be8e62251021f4473968df2aa5032d98190fb99/base-oceane-qual-escolher-skin-foundation-315m.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "a83e0e4d07b6a9416e205c925be8e62251021f4473968df2aa5032d98190fb99",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/base-oceane-qual-escolher-skin-tint-315m.webp",
+      "local_url": "/images/reviews/oceane/base-oceane-qual-escolher-skin-tint-315m.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20618,
+      "sha256": "69a3e7bb4323ad83e5c133144daea145305c2add2ed0c3cfcbd91fb785079e6c",
+      "width": 501,
+      "height": 603,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "base-oceane-qual-escolher-skin-tint-315m.webp",
+      "storage_filename": "base-oceane-qual-escolher-skin-tint-315m.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/base-oceane-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/base-oceane-qual-escolher.json",
+          "line": 181,
+          "column": 19,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-skin-tint-315m.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395723,
+          "column": 21,
+          "literal": "/images/reviews/oceane/base-oceane-qual-escolher-skin-tint-315m.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/69a3e7bb4323ad83e5c133144daea145305c2add2ed0c3cfcbd91fb785079e6c/base-oceane-qual-escolher-skin-tint-315m.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/69a3e7bb4323ad83e5c133144daea145305c2add2ed0c3cfcbd91fb785079e6c/base-oceane-qual-escolher-skin-tint-315m.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "69a3e7bb4323ad83e5c133144daea145305c2add2ed0c3cfcbd91fb785079e6c",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/oceane/black-friday-oceane-capa.webp",
       "local_url": "/images/reviews/oceane/black-friday-oceane-capa.webp",
       "media_kind": "image",
@@ -161141,6 +161437,258 @@
       "uploaded_at": null,
       "verified_at": "2026-11-23T05:15:44.051Z",
       "verification_etag_or_digest": "a96a41dd5b6b9be09f6e0b03a0a700809679e7367657c59547a43363e1e9e073",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/blush-oceane-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/oceane/blush-oceane-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63082,
+      "sha256": "4ebe78f1e909dbf87520cc3745c514face9ffc859342b5fb044041bc58ec6e7f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "blush-oceane-qual-escolher-capa.webp",
+      "storage_filename": "blush-oceane-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/blush-oceane-qual-escolher.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/blush-oceane-qual-escolher.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/oceane/blush-oceane-qual-escolher-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/4ebe78f1e909dbf87520cc3745c514face9ffc859342b5fb044041bc58ec6e7f/blush-oceane-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4ebe78f1e909dbf87520cc3745c514face9ffc859342b5fb044041bc58ec6e7f/blush-oceane-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:45:39.433Z",
+      "verification_etag_or_digest": "4ebe78f1e909dbf87520cc3745c514face9ffc859342b5fb044041bc58ec6e7f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "local_url": "/images/reviews/oceane/blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 205178,
+      "sha256": "7726ed380a051d59c06dc389108f62da150758dff954e8166ebf377912d2b36f",
+      "width": 2038,
+      "height": 2518,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "storage_filename": "blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/blush-oceane-qual-escolher.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/blush-oceane-qual-escolher.json",
+          "line": 315,
+          "column": 19,
+          "literal": "/images/reviews/oceane/blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/7726ed380a051d59c06dc389108f62da150758dff954e8166ebf377912d2b36f/blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7726ed380a051d59c06dc389108f62da150758dff954e8166ebf377912d2b36f/blush-oceane-qual-escolher-duo-blush-coral-paint.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:45:39.434Z",
+      "verification_etag_or_digest": "7726ed380a051d59c06dc389108f62da150758dff954e8166ebf377912d2b36f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "local_url": "/images/reviews/oceane/blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20992,
+      "sha256": "2c92bca71aa9690ad75813102b67891950f5f734cf13df67f8490d25c71747be",
+      "width": 398,
+      "height": 727,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "storage_filename": "blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/blush-oceane-qual-escolher.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/blush-oceane-qual-escolher.json",
+          "line": 85,
+          "column": 19,
+          "literal": "/images/reviews/oceane/blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/2c92bca71aa9690ad75813102b67891950f5f734cf13df67f8490d25c71747be/blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2c92bca71aa9690ad75813102b67891950f5f734cf13df67f8490d25c71747be/blush-oceane-qual-escolher-glow-blush-stick-flirt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:45:39.434Z",
+      "verification_etag_or_digest": "2c92bca71aa9690ad75813102b67891950f5f734cf13df67f8490d25c71747be",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "local_url": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 10274,
+      "sha256": "1e15664f47bc4a02ed2a04d7cd742c4593aad621eda53a61063fc249351b60e4",
+      "width": 451,
+      "height": 653,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "storage_filename": "corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+          "line": 271,
+          "column": 19,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 396214,
+          "column": 21,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1e15664f47bc4a02ed2a04d7cd742c4593aad621eda53a61063fc249351b60e4/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1e15664f47bc4a02ed2a04d7cd742c4593aad621eda53a61063fc249351b60e4/corretivo-oceane-cores-qual-escolher-bastao-1-1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "1e15664f47bc4a02ed2a04d7cd742c4593aad621eda53a61063fc249351b60e4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 67088,
+      "sha256": "4c35cd4d093b8670d043b80a7585ce92d3f7b7d3e9c79b7a8503a8edf3739f59",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "corretivo-oceane-cores-qual-escolher-capa.webp",
+      "storage_filename": "corretivo-oceane-cores-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395966,
+          "column": 15,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4c35cd4d093b8670d043b80a7585ce92d3f7b7d3e9c79b7a8503a8edf3739f59/corretivo-oceane-cores-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4c35cd4d093b8670d043b80a7585ce92d3f7b7d3e9c79b7a8503a8edf3739f59/corretivo-oceane-cores-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "4c35cd4d093b8670d043b80a7585ce92d3f7b7d3e9c79b7a8503a8edf3739f59",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "local_url": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 75762,
+      "sha256": "de2a24cd62168826e6a6b4ae1b32aa25ab8db0a40c94497069c1ab475594b9af",
+      "width": 1000,
+      "height": 922,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "storage_filename": "corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/corretivo-oceane-cores-qual-escolher.json",
+          "line": 152,
+          "column": 19,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 396095,
+          "column": 21,
+          "literal": "/images/reviews/oceane/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/de2a24cd62168826e6a6b4ae1b32aa25ab8db0a40c94497069c1ab475594b9af/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/de2a24cd62168826e6a6b4ae1b32aa25ab8db0a40c94497069c1ab475594b9af/corretivo-oceane-cores-qual-escolher-tabela-de-tons.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:15:04.731Z",
+      "verification_etag_or_digest": "de2a24cd62168826e6a6b4ae1b32aa25ab8db0a40c94497069c1ab475594b9af",
       "verification_status": "verified"
     },
     {
@@ -161556,6 +162104,52 @@
       "uploaded_at": null,
       "verified_at": "2026-12-04T02:13:08.132Z",
       "verification_etag_or_digest": "10f43f352bbb17e1d97ce7ceeb384b518854bd60989e81691537553251cb7fd5",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+      "local_url": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61908,
+      "sha256": "c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "kit-presente-oceane-hero-pt-v1.webp",
+      "storage_filename": "kit-presente-oceane-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/kit-presente-oceane.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/kit-presente-oceane.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395566,
+          "column": 15,
+          "literal": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8/kit-presente-oceane-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8/kit-presente-oceane-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:10:34.655Z",
+      "verification_etag_or_digest": "c305c529f8e3839c83564aeff8af1faa87fe79dea2781a1d022258bfb2c263e8",
       "verification_status": "verified"
     },
     {
@@ -161988,6 +162582,72 @@
       "uploaded_at": null,
       "verified_at": "2026-11-24T20:36:08.864Z",
       "verification_etag_or_digest": "c02ef703a2e7548fff5fa1c714249e8811330ae15df478956c321c31a9607d57",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/oceane-ou-mari-maria-capa-v2.webp",
+      "local_url": "/images/reviews/oceane/oceane-ou-mari-maria-capa-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46156,
+      "sha256": "858c427c3a9a04751823e7533304b7adb8149e0c772d49aad2379fdf65ae9021",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "oceane-ou-mari-maria-capa-v2.webp",
+      "storage_filename": "oceane-ou-mari-maria-capa-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/oceane-ou-mari-maria.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/oceane-ou-mari-maria.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/oceane/oceane-ou-mari-maria-capa-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/858c427c3a9a04751823e7533304b7adb8149e0c772d49aad2379fdf65ae9021/oceane-ou-mari-maria-capa-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/858c427c3a9a04751823e7533304b7adb8149e0c772d49aad2379fdf65ae9021/oceane-ou-mari-maria-capa-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T03:49:28.876Z",
+      "verification_etag_or_digest": "858c427c3a9a04751823e7533304b7adb8149e0c772d49aad2379fdf65ae9021",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/oceane/oceane-ou-mari-maria-capa.webp",
+      "local_url": "/images/reviews/oceane/oceane-ou-mari-maria-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 45074,
+      "sha256": "8ab5b4dae11522332c1e684d77069484adb950beecaf175c3663cec6eadf9dd9",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "oceane-ou-mari-maria-capa.webp",
+      "storage_filename": "oceane-ou-mari-maria-capa.webp",
+      "status": "candidate",
+      "reference_status": "unknown",
+      "draft_owners": [],
+      "owners": [],
+      "references": [],
+      "remote_key": "v1/image/8ab5b4dae11522332c1e684d77069484adb950beecaf175c3663cec6eadf9dd9/oceane-ou-mari-maria-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8ab5b4dae11522332c1e684d77069484adb950beecaf175c3663cec6eadf9dd9/oceane-ou-mari-maria-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T02:58:52.827Z",
+      "verification_etag_or_digest": "8ab5b4dae11522332c1e684d77069484adb950beecaf175c3663cec6eadf9dd9",
       "verification_status": "verified"
     },
     {

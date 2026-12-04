@@ -58,7 +58,7 @@
       "paragraphs": [
         "Antes do primeiro pedido, vale saber quem vende: o CNPJ, os canais e a regra de troca estão em [Océane é confiável?](/reviews/oceane-e-confiavel).",
         "Vale nas duas, e é o mesmo código. Quem nunca comprou na Océane digita EMCASA na sacola e leva 10% OFF no pedido. Quem já comprou digita o mesmo EMCASA e leva os mesmos 10%. O segundo pedido usa o mesmo código, sem cadastro novo.",
-        "Vale no site e no aplicativo. No nosso teste no app, os 10% entraram até sobre produtos que já estavam com preço especial. Como o EMCASA também é o código de outras lojas parceiras, guarde o nome completo: EMCASA na Océane."
+        "Vale no site e no aplicativo. No app, os 10% entraram sobre produtos que já estavam com preço especial; no site, somaram até com os 10% do desconto progressivo em três itens selecionados (R$ 181,70 viraram R$ 163,53 no progressivo e fecharam em R$ 147,18 com o código). Como o EMCASA também é o código de outras lojas parceiras, guarde o nome completo: EMCASA na Océane."
       ]
     },
     {
@@ -81,14 +81,14 @@
         }
       ],
       "postParagraphs": [
-        "No aplicativo, o cupom também entra na Sacola, antes de finalizar a compra. Testamos o cupom no carrinho do site, e a linha “Descontos” apareceu antes de qualquer pedido de identificação. Se a dúvida é app ou site, o [passo a passo do cupom Océane](/reviews/cupom-oceane-como-usar) explica os dois caminhos e traz a conta do teste.",
+        "No aplicativo, o cupom também entra na Sacola, antes de finalizar a compra. Na sacola do site, a linha “Descontos” aparece antes de qualquer pedido de identificação. Se a dúvida é app ou site, o [passo a passo do cupom Océane](/reviews/cupom-oceane-como-usar) explica os dois caminhos e traz a conta completa.",
         "A dica de quem está na primeira compra: aplique o código antes de ir para o pagamento. Quem já passou para o pagamento volta à sacola para digitar o código."
       ]
     },
     {
       "heading": "O que colocar na sacola do primeiro pedido",
       "paragraphs": [
-        "O EMCASA vale sobre o pedido, e não sobre um produto só, então a escolha é sua. Uma opção que a loja vende como presente é o Kit Presente Minis Edition, com blush e iluminador em bastão. Na sacola do site, o EMCASA tirou 10% sobre o kit, como tira sobre os produtos de linha."
+        "O EMCASA vale sobre o pedido, e não sobre um produto só, então a escolha é sua. Uma opção pronta para presente é o Kit Presente Minis Edition, com blush e iluminador em bastão de 6 g (R$ 79,90 avulso, contra R$ 119,80 dos dois minis somados separados). Com o EMCASA sozinho ele sai a R$ 71,91, e numa sacola de três itens selecionados do progressivo chegou a R$ 64,72."
       ],
       "images": [
         {
@@ -104,8 +104,8 @@
     {
       "heading": "Frete na primeira compra: o que a Océane diz",
       "paragraphs": [
-        "A política de entrega da Océane não fala em frete grátis para a primeira compra. Ela diz que o frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões. Aplique o cupom, informe o CEP e confira o total com frete.",
-        "O que vale é o número da sua sacola: o frete aparece depois que você informa o CEP, antes de pagar. Leia esse valor junto com a linha “Descontos”. Ele muda de CEP para CEP, então a mesma sacola pode ter um frete aqui e outro na casa da sua mãe."
+        "A política de entrega da Océane não fala em frete grátis exclusivo para a primeira compra. Ela diz que o frete grátis vale acima de um valor mínimo, que varia por estado e só existe em algumas regiões — e esse mínimo, assim como o dos brindes automáticos, conta depois dos descontos.",
+        "Num envio para São Paulo, por exemplo, uma sacola de R$ 307,35 tinha frete grátis; ao aplicar o EMCASA, os produtos caíram para R$ 276,62 e entrou frete de R$ 14,92, mas o total entregue ainda baixou para R$ 291,54. Por isso, aplique o código, informe o CEP e leia o total final antes de pagar."
       ]
     },
     {
@@ -123,7 +123,7 @@
         "Três pontos que mudam a compra:"
       ],
       "bullets": [
-        "A Océane não troca produto por produto. Quando a troca é aceita, a loja emite um vale-compras.",
+        "A Océane não troca produto por produto. Quando a troca é aceita, a loja emite um vale-troca válido por 30 dias após o recebimento, vinculado ao CPF do comprador.",
         "O reembolso é do valor pago pelo produto devolvido. Com o EMCASA, o valor pago já tem os 10% descontados, então é esse valor que volta.",
         "Pelo Código de Defesa do Consumidor, quem compra pela internet pode desistir em até 7 dias do recebimento e receber o dinheiro de volta, e o Procon-SP orienta que a embalagem intacta não pode ser exigida para isso. Para reclamar de defeito, o prazo legal é de 30 dias para produto não durável, como maquiagem, e de 90 para durável, como a mini geladeira."
       ],
@@ -155,10 +155,10 @@
       "bullets": [
         "Qual é o desconto na primeira compra da Océane? O EMCASA dá 10% OFF na primeira compra da Océane, no site e no app, e também vale nas compras seguintes.",
         "O cupom da Océane vale para quem já comprou? Vale. O EMCASA na Océane é o mesmo código para cliente novo e para cliente antigo, com os mesmos 10% OFF no pedido.",
-        "Océane primeira compra tem frete grátis? A política de entrega fala em frete grátis acima de um valor mínimo, que pode variar por estado. Aplique o cupom, informe o CEP e confira o total com frete.",
+        "Océane primeira compra tem frete grátis? A política de entrega fala em frete grátis acima de um valor mínimo, que varia por estado e conta depois dos descontos. Aplique o cupom, informe o CEP e confira o total entregue.",
         "Preciso de cadastro para comprar na Océane? Para pagar, a loja pede identificação com e-mail e senha, depois da sacola. O EMCASA entra antes, no campo “Cupom de desconto”."
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-03"
 }

@@ -295,10 +295,10 @@
     {
       "heading": "O que aparece primeiro na ordem de mais vendidos da loja",
       "paragraphs": [
-        "Na ordem \"Mais vendidos\" do site, o topo é de itens baratos: nove dos dez custam menos de R$ 50. A lista é da loja, mostrada no site; nós não temos o número de vendas, e a ordem pode mudar."
+        "Na ordem \"Mais vendidos\" do site, o topo mistura acessórios e itens de entrada: sete dos dez produtos listados custam menos de R$ 50. A lista é da loja, mostrada no site; nós não temos o número de vendas, e a ordem pode mudar."
       ],
       "comparisonTable": {
-        "caption": "Ordem \"Mais vendidos\" e preços do site em 23/11.",
+        "caption": "Itens da vitrine \"Mais vendidos\" e preços avulsos do site em 03/12.",
         "headers": [
           "Posição",
           "Produto",
@@ -309,61 +309,61 @@
           [
             "1",
             "Esponja Flat Blend Rosa Claro",
-            "R$ 29,90",
+            "R$ 41,90",
             "nenhum"
           ],
           [
             "2",
             "Máscara Facial de Limão e Hortelã 8 g",
-            "R$ 12,90",
+            "R$ 17,90",
             "Vegano e Cruelty Free"
           ],
           [
             "3",
             "Esponja Flat Blend Rosa Escuro",
-            "R$ 29,90",
+            "R$ 41,90",
             "nenhum"
           ],
           [
             "4",
             "Batom Glossy Rosé Pink Edition 3,2 g",
-            "R$ 42,90",
+            "R$ 59,90",
             "Vegano e Cruelty Free"
           ],
           [
             "5",
             "Mini Esponja Powder Puff Rosa",
-            "R$ 19,90",
+            "R$ 23,90",
             "Cruelty Free"
           ],
           [
             "6",
             "Cover Me Up Pó Translúcido 13 g",
-            "R$ 69,90",
+            "R$ 79,90",
             "Vegano e Cruelty Free"
           ],
           [
             "7",
             "Máscara Dead Sea Minerals 8 g",
-            "R$ 12,90",
+            "R$ 17,90",
             "Cruelty Free"
           ],
           [
             "8",
             "Sacola de presente pequena",
-            "R$ 8,00",
+            "R$ 10,00",
             "nenhum"
           ],
           [
             "9",
             "Bronzer Stick Stoked 8 g",
-            "R$ 49,90",
+            "R$ 87,90",
             "Vegano e Cruelty Free"
           ],
           [
             "10",
             "Luva descartável para banho de pet",
-            "R$ 8,90",
+            "R$ 11,90",
             "Vegano e Cruelty Free"
           ]
         ]
@@ -375,10 +375,10 @@
     {
       "heading": "Quanto custa por categoria, com o EMCASA",
       "paragraphs": [
-        "A faixa muda muito de uma categoria para outra, e o EMCASA tira 10% do pedido em todas. A tabela mostra a faixa de cada uma e a conta do cupom nas duas pontas."
+        "A faixa muda muito de uma categoria para outra, e o EMCASA tira 10% do pedido em todas. A tabela mostra a faixa de avulsos em estoque e a conta do cupom nas duas pontas."
       ],
       "comparisonTable": {
-        "caption": "Preços avulsos do site, no dia da leitura, antes do frete.",
+        "caption": "Preços avulsos em estoque no site em 03/12, antes do frete.",
         "headers": [
           "Categoria",
           "Faixa do dia",
@@ -392,38 +392,38 @@
           ],
           [
             "Corretivo (líquido e bastão)",
-            "R$ 39,90 a R$ 67,90",
-            "R$ 35,91 a R$ 61,11"
+            "R$ 39,90 a R$ 59,90",
+            "R$ 35,91 a R$ 53,91"
           ],
           [
             "Blush",
-            "R$ 39,90 a R$ 84,90",
-            "R$ 35,91 a R$ 76,41"
+            "R$ 45,90 a R$ 94,90",
+            "R$ 41,31 a R$ 85,41"
           ],
           [
             "Rosto (pó, iluminador, bronzer, contorno)",
-            "R$ 39,90 a R$ 109,90",
-            "R$ 35,91 a R$ 98,91"
+            "R$ 42,90 a R$ 99,90",
+            "R$ 38,61 a R$ 89,91"
           ],
           [
             "Boca",
-            "R$ 29,90 a R$ 66,90",
-            "R$ 26,91 a R$ 60,21"
+            "R$ 37,90 a R$ 74,90",
+            "R$ 34,11 a R$ 67,41"
           ],
           [
             "Olhos",
-            "R$ 17,90 a R$ 69,90",
-            "R$ 16,11 a R$ 62,91"
+            "R$ 26,90 a R$ 139,90",
+            "R$ 24,21 a R$ 125,91"
           ],
           [
             "Paleta",
-            "R$ 32,90 a R$ 199,90",
-            "R$ 29,61 a R$ 179,91"
+            "R$ 26,90 a R$ 139,90",
+            "R$ 24,21 a R$ 125,91"
           ],
           [
             "Esponjas",
-            "R$ 19,90 a R$ 34,90",
-            "R$ 17,91 a R$ 31,41"
+            "R$ 23,90 a R$ 41,90",
+            "R$ 21,51 a R$ 37,71"
           ],
           [
             "Séruns de skincare",
@@ -432,24 +432,24 @@
           ],
           [
             "Máscara facial",
-            "R$ 12,90 a R$ 178,90",
-            "R$ 11,61 a R$ 161,01"
+            "R$ 17,90 a R$ 38,90",
+            "R$ 16,11 a R$ 35,01"
           ]
         ]
       },
       "postParagraphs": [
         "Conta nossa, pelo desconto que o EMCASA tirou na sacola: a coluna da direita aplica os 10% às duas pontas de cada faixa.",
-        "O que vimos na sacola: no site, o cupom tirou 10% de um creme para os olhos; no app, tirou 10% de uma sacola que já tinha duas peças com preço especial do app; e, na Black Month da loja, tirou 10% sobre o preço de oferta. Em promoções do tipo \"leve X por R$ Y\" ou com brinde, confira sempre a linha \"Descontos\" na sacola antes de pagar.",
+        "Na sacola do site, o código também somou com itens remarcados, kits de presente e com os 10% do desconto progressivo em três itens selecionados (levando R$ 181,70 para R$ 163,53 no progressivo e R$ 147,18 com o EMCASA). No app, somou aos preços especiais do aplicativo. Em combos fechados ou na faixa de 15% do progressivo no app, confira sempre a linha de desconto antes de pagar.",
         "Para usar, no site digite EMCASA no campo \"Cupom de desconto\" da sacola e clique em \"Adicionar\", antes da identificação; a linha \"Descontos\" mostra o quanto saiu. No app, o cupom entra na Sacola. O EMCASA na Océane vale para cliente novo e antigo e em todas as formas de pagamento.",
-        "O frete não entra na conta. Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega, o frete grátis vale acima de um valor mínimo, que pode variar por estado."
+        "O frete não entra na tabela. Segundo a política de entrega, o mínimo para frete grátis varia por estado e — assim como o dos brindes automáticos — conta depois dos descontos. Aplique o cupom, informe o CEP e confira o total entregue."
       ]
     },
     {
       "heading": "Kits e presentes: quando o kit compensa",
       "paragraphs": [
         "Metade do catálogo da Océane é kit, e kit só compensa quando você usaria todas as peças dele. São 508 kits de maquiagem e 167 de skincare, e a loja dá a cada um página, preço e selos próprios.",
-        "O kit de presente mais direto é o Minis Edition, com pares e trios de minis: os preços do dia vão de R$ 69,90 a R$ 99,90, e a sacola de presente sai por R$ 8,00 ou R$ 10,00. Mini serve para quem quer experimentar um tom antes do tamanho cheio, ou para presentear sem gastar muito.",
-        "O par de blush e iluminador em bastão vem em cores fechadas: a página do kit lista o blush Pink e o iluminador Bronze, os dois de 6 g. Confira as cores ali antes de fechar."
+        "O kit de presente mais direto é o Minis Edition, com pares e trios de minis: os preços avulsos vão de R$ 79,90 a R$ 129,90, e a sacola de presente sai por R$ 10,00 (pequena) ou R$ 12,00 (média), além de aparecer por R$ 1,00 no carrinho em promoção de Natal por tempo limitado. Mini serve para quem quer experimentar um tom antes do tamanho cheio, ou para presentear sem gastar muito.",
+        "O par de blush e iluminador em bastão vem em cores fechadas: a página lista o Mini Blush Pink e o Mini Iluminador Bronze, os dois de 6 g. Comprados separados, os dois minis somam R$ 119,80 (R$ 59,90 cada), então o kit já parte R$ 39,90 abaixo dos avulsos antes do código."
       ],
       "images": [
         {
@@ -462,7 +462,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Visto na sacola do site: o EMCASA tirou 10% dos dois kits.",
+        "caption": "Preços avulsos na sacola do site com os 10% do EMCASA.",
         "headers": [
           "Kit Minis Edition",
           "Preço do kit",
@@ -472,15 +472,15 @@
         "rows": [
           [
             "Blush + Iluminador em bastão 6 g",
-            "R$ 69,90",
-            "R$ 6,99",
-            "R$ 62,91"
+            "R$ 79,90",
+            "R$ 7,99",
+            "R$ 71,91"
           ],
           [
             "Trio de Batons 2 g",
-            "R$ 99,90",
-            "R$ 9,99",
-            "R$ 89,91"
+            "R$ 129,90",
+            "R$ 12,99",
+            "R$ 116,91"
           ]
         ]
       },
@@ -512,5 +512,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-03"
 }

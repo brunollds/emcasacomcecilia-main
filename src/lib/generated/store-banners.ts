@@ -395,22 +395,24 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "oceane-brindes-progressivos-2026",
+    "id": "oceane-desconto-progressivo-natal-2026",
     "affiliate": "oceane",
     "slot": "mid",
     "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
     "art": {
-      "kind": "bag"
+      "kind": "tag",
+      "value": "15%"
     },
     "copy": {
       "pt": {
-        "headline": "Brindes progressivos na Black Friday da Océane: até 3 brindes a partir de R$ 149",
-        "text": "Campanha da própria Océane: um brinde acima de R$ 149, outro acima de R$ 249 e um terceiro acima de R$ 349, uma vez por pedido. As condições aparecem no site da loja.",
+        "tag": "até",
+        "headline": "Natal Océane com desconto progressivo: de 5% a 15% OFF em itens selecionados",
+        "text": "Campanha da própria Océane em itens selecionados: 5% OFF na compra de 2 itens, 10% OFF em 3 ou mais e 15% OFF no aplicativo para 4 ou mais itens.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Carrossel da home de oceane.com.br (\"Black Friday, brindes progressivos\") e /promocao-progressiva (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349, uma vez por pedido), lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Carrossel da home de oceane.com.br (\"NATAL OCN desconto progressivo\") e /desconto-progressivo (5% OFF na compra de 2 itens selecionados, 10% OFF em 3 ou mais e 15% OFF no aplicativo para 4 ou mais itens, por tempo limitado e sem data de fim publicada), lido no navegador em 03/12/2026",
+    "verifiedAt": "2026-12-03"
   },
   {
     "id": "prohall-black-friday-2026",
