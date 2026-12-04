@@ -1,21 +1,21 @@
 ---
-titulo_provisorio: "A Prohall tem formol? O que cada produto declara e como conferir no rótulo e na Anvisa"
-seo_title: "A Prohall tem formol? O que declara e como conferir"
-meta_description: "A Prohall tem formol? O que cada linha declara, o que nenhuma página publica e como conferir o rótulo e a Anvisa antes de comprar."
-description: "O que a Prohall declara sobre formol em cada linha, o que nenhuma página publica e como conferir o rótulo e a consulta da Anvisa antes de comprar ou aplicar, sem afirmação nossa."
+titulo_provisorio: "Progressiva Prohall tem formol?"
+seo_title: "Progressiva Prohall tem formol?"
+meta_description: "O CECILIAMC dá até 10% OFF na Prohall. Veja quais produtos a marca diz que não têm formol e como conferir os ativos no rótulo do frasco."
+description: "O que a Prohall diz sobre formol na Select One, na Burix One e no BTX, quais páginas não respondem e como conferir os ativos no rótulo antes da aplicação."
 slug_sugerido: "prohall-tem-formol"
 pauta_id: "PH9"
 parceiro: "[[Prohall]]"
 parceiro_slug: "prohall"
 affiliate: "prohall"
-coupon: null
+coupon: "CECILIAMC"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia Prático"
 anexo_tipo: "Anexo-Beleza"
-status: "briefing"
+status: "pauta-aprovada"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "redacao"
 bloqueado_por: null
 score_autoridade: 55
 score_conversao: 30
@@ -34,7 +34,7 @@ status_i18n: "nao-aplicavel"
 > **Recorte de 04/12/2026 (vale sobre o resto do briefing).** O Bruno decidiu que questão regulatória não entra em artigo. Saem os capítulos e dados de Anvisa: resoluções, processos, registros e CNPJ da fabricante. Ficam três coisas: o que a marca declara em cada produto, o que a página não responde e como ler os ativos no rótulo do frasco.
 > - **Título:** "Progressiva Prohall tem formol?"
 > - **Resposta rápida, ponto de partida:** "A Prohall diz que a Select One não tem formol, e a página da Burix One de 300 ml também traz 'sem formol'. Nas outras, a página não responde: confira os ativos no rótulo ou pergunte à loja antes de aplicar."
-> - **Falta o Bruno decidir:** com ou sem o cupom CECILIAMC. Sugestão do Job 1: com o cupom, como nos outros artigos da Prohall.
+> - **Cupom:** sai com o CECILIAMC, "até 10% OFF", e link para `/cupons/prohall` (Bruno, 04/12). As seções abaixo que mandam tirar o código não valem mais.
 
 GO do Bruno em 20/11/2026 (pauta 3 da rodada). Fatos em `prohall-fatos-2011.md` (§5). Leitura de 20/11/2026: FAQ e modo de uso das páginas pelo Chrome e o catálogo completo (`products.json`, 299 itens) pesquisado por "formol", "formald", "anvisa", "registro", "nocivo" e "hipoalerg".
 
