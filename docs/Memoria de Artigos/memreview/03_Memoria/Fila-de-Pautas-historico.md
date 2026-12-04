@@ -498,3 +498,7 @@ Conferidos contra `content/reviews/` na main (sem `draft`) e contra o site no ar
 - **Denavita:** DV1 ([[cupom-denavita-como-usar]]), DV6 ([[black-friday-denavita]]), DV5 ([[laranja-moro-denavita]]), DV7 ([[denavita-e-boa]]), DV3 ([[denavita-e-confiavel]]), DV2 ([[denavita-reclame-aqui-nota-reputacao]]), DV4 ([[cupom-denavita-primeira-compra]]).
 - **Hostinger:** H11 ([[hostinger-e-boa]]), PC-H ([[cupom-hostinger-primeira-compra]]).
 - **Primeira compra (YesStyle e SHEIN):** PC-Y ([[codigo-yesstyle-primeira-compra-cecilia010]]), PC-S ([[cupom-shein-primeira-compra]]).
+
+## Conferência de 04/12/2026: Skelt (publicados e absorvidos que saíram da Fila na Fase 2)
+
+- **Skelt:** SF2 ([[skelt-ou-episol-gold]], no ar desde 19/11), SF1 ([[skelt-ou-panvel-glow]], no ar desde 21/11), SF6 ([[protetor-solar-skelt-instant-bronzer]], no ar desde 21/11 e perenizado em 03/12), SF7 ([[kit-skelt-autobronzeador-qual-escolher]], fechada sem URL própria e absorvida pelo capítulo de kits de `autobronzeador-skelt-qual-escolher`, atualizado em 04/12) e SF3 ([[skelt-ou-australian-gold]], no ar em 03/12, com malha interna conectada na Fase 2 de 04/12).

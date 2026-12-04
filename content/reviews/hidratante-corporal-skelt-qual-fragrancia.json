@@ -14,7 +14,7 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Os seis hidratantes corporais da Skelt por perfil de fragrância, com o preço por 100 g no avulso, no kit de três e nos duos com body splash ou creme para mãos, em 29/10/2026.",
+  "description": "Os seis hidratantes corporais da Skelt por perfil de fragrância, com o preço de tabela por 100 g e quando o kit ou o duo baixam a conta frente ao avulso.",
   "metaDescription": "Hidratante corporal Skelt com o SKEMCASACOMCECILIA e 10% OFF: as seis fragrâncias por perfil e quanto sai por 100 g no avulso, no kit e nos duos.",
   "publishedAt": "29 de outubro de 2026",
   "publishedAtISO": "2026-10-29",
@@ -26,11 +26,12 @@
   "imageAspect": "landscape",
   "decision": {
     "takeIf": [
-      "Você quer um hidratante só e escolhe pelo perfil de fragrância.",
-      "Você quer pagar menos por grama e topa três fragrâncias no kit."
+      "Você quer um hidratante só e escolhe pelo perfil de fragrância — na tabela cheia, os seis custam o mesmo.",
+      "Você quer pagar menos por grama em conjunto e confere antes se o Kit Radiante ou o Duo + Creme estão abaixo dos potes avulsos no dia."
     ],
     "skipIf": [
-      "Você quer o perfume para cabelos junto esperando desconto, porque esses conjuntos não baixam o preço do hidratante."
+      "Você quer o perfume para cabelos junto esperando desconto, porque esses conjuntos não baixam o preço do hidratante.",
+      "Você vai levar duo de fragrância cujo pote avulso esteja com promoção maior que a do conjunto na vitrine."
     ]
   },
   "pros": [],
@@ -59,81 +60,75 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Os seis hidratantes corporais da Skelt custam o mesmo, então a fragrância se escolhe pelo perfil: cítrico, floral, frutado ou doce. O avulso de 200 g é a conta mais cara por 100 g; o kit de três e os duos com body splash baixam essa conta. O SKEMCASACOMCECILIA dá 10% em todo o site da Skelt."
+        "Pelos preços de tabela, os seis hidratantes corporais da Skelt custam o mesmo, então a fragrância se escolhe pelo perfil: cítrico, floral, frutado ou doce. Na lista cheia os conjuntos baixam poucos reais, e em campanha o resultado muda conforme o desconto de cada pote: some sempre os avulsos antes de fechar o kit. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
       ]
     },
     {
       "heading": "Quanto sai por 100 g, avulso e em conjunto",
       "paragraphs": [
-        "A conta parte do preço no cartão publicado no site oficial, sem cupom nem Pix. Nos conjuntos com body splash, creme para mãos ou perfume para cabelos, o outro item entra pelo preço avulso dele, e o que sobra é a parte do hidratante. O capítulo dos conjuntos explica a conta."
+        "A tabela compara o preço de tabela (R$ 99,90 nos hidratantes e body splash, R$ 32,90 no creme para mãos e R$ 79,90 no perfume capilar) com a leitura promocional de 04/12/2026, sem cupom nem Pix. Nos conjuntos mistos, os outros itens entram pelo valor avulso do mesmo cenário, e o que sobra é atribuído aos 200 g do hidratante."
       ],
       "comparisonTable": {
         "headers": [
           "Produto",
           "Conteúdo",
-          "Preço no cartão",
-          "Hidratante por 100 g (atribuído)"
+          "Tabela (por 100 g)",
+          "Em 04/12 (por 100 g atribuído)"
         ],
         "rows": [
           [
-            "Hidratante avulso: [Amalfi Sunset](https://www.skelt.com.br/hidratante-desodorante-corporal-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden Flowers](https://www.skelt.com.br/body-cream-hidde-flowers-1/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Mystic Bloom](https://www.skelt.com.br/body-cream-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Urban Beat](https://www.skelt.com.br/hidratante-desodorante-corporal-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Unexpected Day](https://www.skelt.com.br/hidratante-desodorante-corporal-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "Avulsos: [Amalfi Sunset](https://www.skelt.com.br/hidratante-desodorante-corporal-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden Flowers](https://www.skelt.com.br/body-cream-hidde-flowers-1/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Urban Beat](https://www.skelt.com.br/hidratante-desodorante-corporal-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Unexpected Day](https://www.skelt.com.br/hidratante-desodorante-corporal-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "200 g",
-            "R$ 99,90",
-            "R$ 49,95"
+            "R$ 99,90 (R$ 49,95)",
+            "R$ 84,92 (R$ 42,46)"
           ],
           [
-            "Hidratante avulso: [Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "A ficha avulsa não informa o peso",
-            "R$ 99,90",
-            "Sem conta"
+            "Avulsos com oferta maior: [Mystic Bloom](https://www.skelt.com.br/body-cream-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (200 g) e [Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (peso informado nos duos)",
+            "200 g",
+            "R$ 99,90 (R$ 49,95 no Mystic)",
+            "R$ 69,93 (R$ 34,97 no Mystic)"
           ],
           [
-            "[Kit Hidratação Corporal Radiante & Perfumada](https://www.skelt.com.br/kit-radiante-perfumada/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (Amalfi Sunset, Urban Beat e Unexpected Day)",
+            "[Kit Hidratação Corporal Radiante & Perfumada](https://www.skelt.com.br/kit-radiante-perfumada/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (Amalfi, Urban e Unexpected)",
             "3 hidratantes de 200 g",
-            "R$ 252,20",
-            "R$ 42,03"
+            "R$ 296,70 (R$ 49,45)",
+            "R$ 237,36 (R$ 39,56)"
           ],
           [
-            "Duo hidratante + creme para mãos: [Amalfi Sunset](https://www.skelt.com.br/duoamalfisunset-bodycrem-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden Flowers](https://www.skelt.com.br/duohiddenflowers-bodycream-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Velvet Milano](https://www.skelt.com.br/duovelvetmilano-bodycream-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "Duo hidratante + creme para mãos: [Amalfi Sunset](https://www.skelt.com.br/duoamalfisunset-bodycrem-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Hidden Flowers](https://www.skelt.com.br/duohiddenflowers-bodycream-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (à parte: [Velvet Milano](https://www.skelt.com.br/duovelvetmilano-bodycream-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz))",
             "Hidratante 200 g + creme 75 g",
-            "R$ 117,33",
-            "R$ 42,22"
+            "R$ 130,37 (R$ 48,74)",
+            "R$ 110,81 (R$ 41,43; Velvet sai R$ 12,92 mais caro que avulsos)"
           ],
           [
-            "Duo body splash + hidratante: [Amalfi Sunset](https://www.skelt.com.br/duo-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden Flowers](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Mystic Bloom](https://www.skelt.com.br/duo-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Urban Beat](https://www.skelt.com.br/duo-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Unexpected Day](https://www.skelt.com.br/duo-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Velvet Milano](https://www.skelt.com.br/duo-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "Duo body splash + hidratante: [Amalfi](https://www.skelt.com.br/duo-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Urban](https://www.skelt.com.br/duo-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Unexpected](https://www.skelt.com.br/duo-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (à parte: [Mystic](https://www.skelt.com.br/duo-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Velvet](https://www.skelt.com.br/duo-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz))",
             "Splash 100 ml + hidratante 200 g",
-            "R$ 178,11",
-            "R$ 39,11"
+            "R$ 197,90 (R$ 49,00)",
+            "R$ 168,22 (R$ 41,65; Mystic e Velvet saem R$ 13,37 mais caros)"
           ],
           [
-            "Duo + Creme para Mãos: [Amalfi Sunset](https://www.skelt.com.br/duo-creme-para-maos-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), [Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Velvet Milano](https://www.skelt.com.br/duo-creme-para-maos-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "Duo + Creme para Mãos: [Amalfi Sunset](https://www.skelt.com.br/duo-creme-para-maos-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) e [Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (à parte: [Velvet Milano](https://www.skelt.com.br/duo-creme-para-maos-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz))",
             "Splash 100 ml + hidratante 200 g + creme 75 g",
-            "R$ 194,96",
-            "R$ 31,08"
-          ],
-          [
-            "[Duo Body Splash Solar Muse + Body Cream Hidden Flowers](https://www.skelt.com.br/duo-bodysplash-solarmuse-bodycream-hiddenflowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "Splash 100 ml + hidratante 200 g",
-            "R$ 197,90",
-            "R$ 49,00"
+            "R$ 229,37 (R$ 48,29)",
+            "R$ 183,50 (R$ 35,31; Velvet sai R$ 0,69 acima)"
           ],
           [
             "[Linha Completa Amalfi Sunset](https://www.skelt.com.br/linhacompleta-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "Splash 100 ml + hidratante 200 g + perfume para cabelos 140 ml + creme 75 g",
-            "R$ 312,60",
-            "R$ 49,95"
+            "Splash 100 ml + hidratante 200 g + perfume capilar 140 ml + creme 75 g",
+            "R$ 312,60 (R$ 49,95)",
+            "R$ 312,60 (+R$ 46,88 sobre avulsos)"
           ],
           [
-            "Perfume para cabelos + body splash + hidratante Amalfi Sunset: [com splash Solar Muse](https://www.skelt.com.br/perfume-para-cabelo-body-cream-body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [com splash Amalfi Sunset](https://www.skelt.com.br/perfume-para-cabelos-body-splash-body-cream-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "Perfume capilar + splash + hidratante Amalfi: [com Solar Muse](https://www.skelt.com.br/perfume-para-cabelo-body-cream-body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [com Amalfi](https://www.skelt.com.br/perfume-para-cabelos-body-splash-body-cream-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Perfume 140 ml + splash 100 ml + hidratante 200 g",
-            "R$ 282,10",
-            "R$ 51,15"
+            "R$ 282,10 (R$ 51,15)",
+            "R$ 282,10 (+R$ 44,34 sobre avulsos)"
           ]
         ],
-        "caption": "Preços de outubro de 2026, sem cupom e sem Pix. O hidratante por 100 g de cada conjunto é uma atribuição, explicada abaixo."
+        "caption": "Preços no site oficial da Skelt, sem cupom e sem Pix."
       },
       "postParagraphs": [
-        "O Kit Radiante estava em promoção, de R$ 296,70 por R$ 252,20. Os duos com creme para mãos estavam de R$ 130,37 por R$ 117,33, os duos com body splash de R$ 197,90 por R$ 178,11 e os Duo + Creme para Mãos de R$ 229,37 por R$ 194,96. Os avulsos, a Linha Completa e os kits com perfume para cabelos estavam sem promoção.",
+        "Na leitura promocional acima, Mystic Bloom e Velvet Milano estavam com 30% de desconto no pote avulso (R$ 69,93), o que deixou todos os duos dessas duas fragrâncias mais caros que comprar separado; além disso, pedidos acima de R$ 249 líquidos após cupom e Pix recebiam um Body Cream Velvet Milano de brinde na sacola.",
         "A ficha avulsa do Velvet Milano não traz o peso. Nos duos da mesma fragrância, a Skelt informa hidratante de 200 g."
       ],
       "images": [
@@ -227,32 +222,32 @@
     {
       "heading": "Conjuntos: como a conta do hidratante foi feita",
       "paragraphs": [
-        "No Kit Radiante só há hidratante, então a conta é direta: R$ 252,20 por 600 g dá R$ 42,03 por 100 g, e o kit custa 15,8% menos que os três avulsos somados (R$ 299,70).",
-        "Nos outros conjuntos, o guia tira do preço o valor avulso dos itens que não são hidratante: R$ 99,90 do body splash, R$ 32,90 do creme para mãos de 75 g e R$ 79,90 do perfume para cabelos de 140 ml. O que sobra é dividido pelos 200 g do hidratante: é uma atribuição para comparação, não o preço cobrado separadamente no conjunto. No duo com body splash, R$ 178,11 menos R$ 99,90 dá R$ 78,21 para o hidratante, ou R$ 39,11 por 100 g.",
-        "O resultado muda com o desconto do conjunto. No Duo + Creme para Mãos, o desconto sobre os avulsos é de 16,2%, e todo ele cai na conta do hidratante: R$ 31,08 por 100 g, a menor da tabela. Já a Linha Completa custa exatamente a soma dos avulsos (R$ 312,60), e os kits com perfume para cabelos de R$ 282,10 custam R$ 2,40 a mais que os itens separados. Nesses, o hidratante não fica mais barato que no avulso."
+        "Na tabela cheia, os descontos dos conjuntos são modestos: o Kit Radiante economiza R$ 3,00 frente aos três potes avulsos (R$ 296,70 contra R$ 299,70), os duos com splash economizam R$ 1,90 e os Duo + Creme economizam R$ 3,33.",
+        "É nas promoções de kits que a distância cresce — ou vira ao contrário. Na consulta acima, o Kit Radiante (20% OFF) baixou para R$ 39,56 por 100 g e o Duo + Creme de Amalfi e Hidden Flowers economizou R$ 14,30 frente aos avulsos; já em Velvet Milano e Mystic Bloom, o desconto maior no pote avulso fez a compra separada ganhar dos duos.",
+        "A Linha Completa empata na tabela cheia (R$ 312,60) e os combos com perfume para cabelos custam mais que os itens separados tanto na lista quanto na promoção: neles, o hidratante nunca sai mais barato que no avulso."
       ],
       "postParagraphs": [
-        "Ficaram fora da tabela os conjuntos em que a ficha não informa os gramas do hidratante: o Kit Hidratantes Secret Garden Collection (dois potes, Hidden Flowers e Mystic Bloom, R$ 178,02), o Kit Body Splash Solar Muse + Body Cream Amalfi Sunset (R$ 178,11) e o Kit Secret Garden Collection (perfume mist e hidratante de cada fragrância, R$ 336,43). Os kits com autobronzeador também ficaram fora.",
+        "Também existem o Kit Hidratantes Secret Garden Collection (Hidden Flowers e Mystic Bloom: R$ 197,80 de lista; R$ 168,13 na oferta lida, acima dos dois avulsos somados por R$ 154,85), o Kit Body Splash Solar Muse + Body Cream Amalfi Sunset (R$ 197,90 de lista; R$ 168,22 na oferta) e o Kit Secret Garden Collection completo (R$ 395,80 de lista; R$ 316,64 na oferta, R$ 8,05 abaixo dos quatro avulsos).",
         "Para comparar os body splash da mesma fragrância e os kits para presente, veja o [guia dos body splash Skelt](/reviews/body-splash-skelt-qual-escolher)."
       ]
     },
     {
       "heading": "Cupom e Pix",
       "paragraphs": [
-        "O cupom SKEMCASACOMCECILIA dá 10% OFF em todos os produtos do site oficial, inclusive kits e combos, entrando também sobre itens em promoção e somando com o desconto adicional do Pix anunciado pela loja.",
-        "Na leitura de outubro (com Pix de 5% na época), o avulso de 200 g saía a R$ 42,71 por 100 g e o Kit Radiante a R$ 35,94. Confira o desconto vigente no resumo antes de fechar."
+        "O cupom SKEMCASACOMCECILIA dá 10% OFF em todos os produtos do site oficial, inclusive kits, combos e itens remarcados, somando com o desconto adicional do Pix anunciado pela loja no checkout.",
+        "Sobre o preço de tabela de R$ 99,90, os 10% do código deixam o pote de 200 g em R$ 89,91 (R$ 44,96 por 100 g); na oferta lida, os avulsos cairiam para R$ 76,43 e R$ 62,94 com o código. Lembre que tanto o cupom quanto o Pix reduzem o total final considerado para os pisos de R$ 180 (frete grátis) e de brinde."
       ]
     },
     {
       "heading": "Qual escolher",
-      "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis avulsos custam o mesmo. Para pagar menos por grama, eu iria no Kit Radiante: três fragrâncias a R$ 42,03 por 100 g.",
+      "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis têm a mesma tabela. Para pagar menos por grama em conjunto, eu olharia o Kit Radiante ou o Duo + Creme de Amalfi e Hidden Flowers — sempre conferindo antes se o pote avulso não está com desconto maior no dia.",
       "paragraphs": [
         "O preço não decide entre as fragrâncias: decide o perfil. O que muda o custo é o formato."
       ],
       "bullets": [
         "Quer um hidratante só: cítrico, [Amalfi Sunset](https://www.skelt.com.br/hidratante-desodorante-corporal-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Unexpected Day](https://www.skelt.com.br/hidratante-desodorante-corporal-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz); floral, [Hidden Flowers](https://www.skelt.com.br/body-cream-hidde-flowers-1/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Mystic Bloom](https://www.skelt.com.br/body-cream-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz); frutado, [Urban Beat](https://www.skelt.com.br/hidratante-desodorante-corporal-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz); doce, [Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
-        "Quer pagar menos por grama e topa três fragrâncias: o [Kit Hidratação Corporal Radiante & Perfumada](https://www.skelt.com.br/kit-radiante-perfumada/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), com Amalfi Sunset, Urban Beat e Unexpected Day, a R$ 42,03 por 100 g.",
-        "Quer o body splash da mesma fragrância: o [duo com body splash](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) corresponde a R$ 39,11 por 100 g na conta atribuída ao hidratante, e o [Duo + Creme para Mãos](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) corresponde a R$ 31,08 por 100 g, se você também for usar o splash e o creme.",
+        "Quer pagar menos por grama levando três fragrâncias: o [Kit Hidratação Corporal Radiante & Perfumada](https://www.skelt.com.br/kit-radiante-perfumada/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), com Amalfi Sunset, Urban Beat e Unexpected Day (R$ 49,45 por 100 g na tabela; R$ 39,56 na oferta lida).",
+        "Quer o body splash e o creme para mãos junto: em Amalfi Sunset e Hidden Flowers, o [Duo + Creme para Mãos](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) deu o menor custo atribuído ao hidratante na oferta lida; já em Mystic Bloom e Velvet Milano, some os avulsos antes de fechar o duo.",
         "Quer o perfume para cabelos junto: a Linha Completa e os kits com perfume não baixam o preço do hidratante. Compre o conjunto só se quiser os itens juntos."
       ],
       "links": [
@@ -271,14 +266,14 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Vale nos hidratantes avulsos, nos kits e nos duos; confira o desconto no resumo da sacola antes de pagar.",
-        "Qual hidratante corporal Skelt escolher? Pelo perfil da fragrância: Amalfi Sunset e Unexpected Day são os cítricos, Hidden Flowers e Mystic Bloom os florais, Urban Beat o frutado e Velvet Milano o doce. O preço é o mesmo nos seis avulsos; confira os valores atuais na loja.",
-        "Quanto custa o hidratante corporal Skelt? Os seis avulsos custam o mesmo, e a conta por 100 g está na tabela. A ficha avulsa do Velvet Milano não informa o peso.",
-        "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Entre os conjuntos só de hidratante com peso informado, o Kit Radiante, com três potes de 200 g. Contando o body splash e o creme pelo preço avulso, o Duo + Creme para Mãos dá ao hidratante o menor custo por 100 g da tabela.",
-        "Compensa o duo de hidratante com body splash? Se você vai usar o splash, sim pela conta: o duo sai 10,9% abaixo dos dois avulsos, e a conta atribui ao hidratante um custo por 100 g menor que o do avulso.",
+        "Qual hidratante corporal Skelt escolher? Pelo perfil da fragrância: Amalfi Sunset e Unexpected Day são os cítricos, Hidden Flowers e Mystic Bloom os florais, Urban Beat o frutado e Velvet Milano o doce. Na tabela cheia os seis custam o mesmo; confira se há promoção específica na loja.",
+        "Quanto custa o hidratante corporal Skelt? Na tabela cheia os seis avulsos têm o mesmo valor, e a conta por 100 g está no quadro acima. A ficha avulsa do Velvet Milano não informa o peso.",
+        "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Só com hidratantes, o Kit Radiante com três potes de 200 g. Somando splash e creme de mãos em Amalfi ou Hidden Flowers, o Duo + Creme costuma atribuir menor custo ao pote — a menos que uma fragrância esteja com desconto avulso maior na vitrine.",
+        "Compensa o duo de hidratante com body splash? Na tabela cheia, a economia é pequena (R$ 1,90), e em promoção o duo pode até sair mais caro se o pote avulso tiver desconto maior. Some os dois itens na sacola antes de decidir.",
         "O kit com perfume para cabelos barateia o hidratante? Não. A Linha Completa custava a soma dos avulsos e os kits com perfume para cabelos custavam um pouco mais que os itens separados.",
         "Qual o peso do hidratante Velvet Milano? A ficha avulsa não informa. Nos duos Velvet Milano, a Skelt diz que o hidratante tem 200 g."
       ]
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

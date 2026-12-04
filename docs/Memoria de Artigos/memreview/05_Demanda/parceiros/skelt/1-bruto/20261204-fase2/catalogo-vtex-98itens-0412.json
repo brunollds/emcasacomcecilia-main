@@ -1,0 +1,1551 @@
+{
+  "capturedAt": "2026-12-04",
+  "count": 98,
+  "items": [
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "520",
+      "l": "body-splash-hidden-flowers",
+      "lp": 99.9,
+      "n": "Body Splash Hidden Flowers",
+      "p": 84.92,
+      "q": 99999,
+      "r": 1,
+      "sc": 1,
+      "sid": "1983713350"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "475",
+      "l": "hidratante-corporal-velvet-milano",
+      "lp": 99.9,
+      "n": "Body Cream Velvet Milano",
+      "p": 69.93,
+      "q": 99999,
+      "r": 2,
+      "sc": 1,
+      "sid": "1983713311"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "462",
+      "l": "body-splash-amalfi-sunset",
+      "lp": 99.9,
+      "n": "Body Splash Amalfi Sunset",
+      "p": 84.92,
+      "q": 99999,
+      "r": 3,
+      "sc": 1,
+      "sid": "1983713298"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "444",
+      "l": "hidratante-desodorante-corporal-amalfi-sunset",
+      "lp": 99.9,
+      "n": "Body Cream Amalfi Sunset",
+      "p": 84.92,
+      "q": 99999,
+      "r": 4,
+      "sc": 1,
+      "sid": "1983713281"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "17",
+      "l": "autobronzeador-dark",
+      "lp": 129.9,
+      "n": "Mousse Autobronzeador Dark",
+      "p": 51.96,
+      "q": 99999,
+      "r": 5,
+      "sc": 1,
+      "sid": "17"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "571",
+      "l": "body-splash-solar-muse",
+      "lp": 99.9,
+      "n": "Body Splash Solar Muse",
+      "p": 84.92,
+      "q": 99999,
+      "r": 6,
+      "sc": 1,
+      "sid": "1983713384"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "551",
+      "l": "perfume-para-cabelos-amalfi-sunset",
+      "lp": 79.9,
+      "n": "Perfume para Cabelos - Amalfi Sunset",
+      "p": 67.92,
+      "q": 99999,
+      "r": 7,
+      "sc": 1,
+      "sid": "1983713397"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "499",
+      "l": "body-splash-pink-sands",
+      "lp": 99.9,
+      "n": "Body Splash Pink Sands",
+      "p": 59.94,
+      "q": 99999,
+      "r": 8,
+      "sc": 1,
+      "sid": "1983713337"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "498",
+      "l": "body-splash-grand-bahama",
+      "lp": 99.9,
+      "n": "Body Splash Grand Bahama",
+      "p": 59.94,
+      "q": 100,
+      "r": 9,
+      "sc": 1,
+      "sid": "1983713336"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "465",
+      "kit": [
+        "1983713281x1",
+        "1983713298x1"
+      ],
+      "l": "duo-amalfi-sunset",
+      "lp": 197.9,
+      "n": "Duo Amalfi Sunset",
+      "p": 168.22,
+      "q": 99999,
+      "r": 10,
+      "sc": 1,
+      "sid": "1983713301"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "28",
+      "l": "agua-autobronzeadora-dark",
+      "lp": 129.9,
+      "n": "Água Autobronzeadora Dark",
+      "p": 51.96,
+      "q": 99999,
+      "r": 11,
+      "sc": 1,
+      "sid": "28"
+    },
+    {
+      "av": true,
+      "c": "maquiagens corporais",
+      "id": "5",
+      "l": "luva-aplicadora-skelt-tanning-mitt",
+      "lp": 34.9,
+      "n": "Luva aplicadora de autobronzeador",
+      "p": 34.9,
+      "q": 99999,
+      "r": 12,
+      "sc": 1,
+      "sid": "5"
+    },
+    {
+      "av": true,
+      "c": "maquiagens corporais",
+      "id": "4",
+      "l": "iluminador-corporal-red-carpet-glow",
+      "lp": 99.9,
+      "n": "Iluminador Corporal",
+      "p": 99.9,
+      "q": 99999,
+      "r": 13,
+      "sc": 1,
+      "sid": "4"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "578",
+      "l": "creme-para-maos-amalfi-sunset",
+      "lp": 32.9,
+      "n": "Creme para Mãos - Amalfi Sunset",
+      "p": 27.96,
+      "q": 99999,
+      "r": 14,
+      "sc": 1,
+      "sid": "1983713393"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "564",
+      "l": "kit-miniaturas-sellers-set",
+      "lp": 99.9,
+      "n": "Kit Miniaturas Sellers Set",
+      "p": 84.92,
+      "q": 99999,
+      "r": 15,
+      "sc": 1,
+      "sid": "1983713377"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "539",
+      "l": "autobronzeador-bifasico",
+      "lp": 119.9,
+      "n": "Autobronzeador Bifásico",
+      "p": 119.9,
+      "q": 99999,
+      "r": 16,
+      "sc": 1,
+      "sid": "1983713363"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "525",
+      "kit": [
+        "1983713352x1",
+        "1983713350x1"
+      ],
+      "l": "duo-hidden-flowers",
+      "lp": 197.9,
+      "n": "Duo Hidden Flowers",
+      "p": 168.22,
+      "q": 99999,
+      "r": 17,
+      "sc": 1,
+      "sid": "1983713355"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "521",
+      "l": "body-splash-mystic-bloom",
+      "lp": 99.9,
+      "n": "Body Splash Mystic Bloom",
+      "p": 84.92,
+      "q": 99999,
+      "r": 18,
+      "sc": 1,
+      "sid": "1983713349"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "519",
+      "l": "body-cream-mystic-bloom",
+      "lp": 99.9,
+      "n": "Body Cream Mystic Bloom",
+      "p": 69.93,
+      "q": 99999,
+      "r": 19,
+      "sc": 1,
+      "sid": "1983713351"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "518",
+      "l": "body-cream-hidde-flowers-1",
+      "lp": 99.9,
+      "n": "Body Cream Hidden Flowers",
+      "p": 84.92,
+      "q": 99999,
+      "r": 20,
+      "sc": 1,
+      "sid": "1983713352"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "497",
+      "l": "body-splash-milos-breeze",
+      "lp": 99.9,
+      "n": "Body Splash Milos Breeze",
+      "p": 59.94,
+      "q": 99999,
+      "r": 21,
+      "sc": 1,
+      "sid": "1983713335"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "476",
+      "l": "body-splash-velvet-milano",
+      "lp": 99.9,
+      "n": "Body Splash Velvet Milano",
+      "p": 84.92,
+      "q": 99999,
+      "r": 22,
+      "sc": 1,
+      "sid": "1983713312"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "464",
+      "l": "body-splash-urban-beat",
+      "lp": 99.9,
+      "n": "Body Splash Urban Beat",
+      "p": 84.92,
+      "q": 99999,
+      "r": 23,
+      "sc": 1,
+      "sid": "1983713300"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "463",
+      "l": "body-splash-unexpected-day",
+      "lp": 99.9,
+      "n": "Body Splash Unexpected Day",
+      "p": 84.92,
+      "q": 99999,
+      "r": 24,
+      "sc": 1,
+      "sid": "1983713299"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "445",
+      "l": "hidratante-desodorante-corporal-unexpected-day",
+      "lp": 99.9,
+      "n": "Body Cream Unexpected Day",
+      "p": 84.92,
+      "q": 99999,
+      "r": 25,
+      "sc": 1,
+      "sid": "1983713282"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "443",
+      "l": "hidratante-desodorante-corporal-urban-beat",
+      "lp": 99.9,
+      "n": "Body Cream Urban Beat",
+      "p": 84.92,
+      "q": 99999,
+      "r": 26,
+      "sc": 1,
+      "sid": "1983713280"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "1",
+      "l": "autobronzeador-em-mousse",
+      "lp": 119.9,
+      "n": "Mousse Autobronzeador",
+      "p": 119.9,
+      "q": 99999,
+      "r": 27,
+      "sc": 1,
+      "sid": "1"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "580",
+      "l": "creme-para-maos-velvet-milano",
+      "lp": 32.9,
+      "n": "Creme para Mãos - Velvet Milano",
+      "p": 27.96,
+      "q": 99999,
+      "r": 28,
+      "sc": 1,
+      "sid": "1983713391"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "579",
+      "l": "creme-para-maos-hidden-flowers",
+      "lp": 32.9,
+      "n": "Creme para Mãos - Hidden Flowers",
+      "p": 27.96,
+      "q": 99999,
+      "r": 29,
+      "sc": 1,
+      "sid": "1983713392"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "562",
+      "l": "kit-miniaturas-trends-set",
+      "lp": 99.9,
+      "n": "Kit Miniaturas Trends Set",
+      "p": 84.92,
+      "q": 99999,
+      "r": 30,
+      "sc": 1,
+      "sid": "1983713375"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "541",
+      "kit": [
+        "5x1",
+        "1983713363x1"
+      ],
+      "l": "kit-expert-bifasico",
+      "lp": 131.9,
+      "n": "Kit Expert Bifásico",
+      "p": 105.52,
+      "q": 99999,
+      "r": 31,
+      "sc": 1,
+      "sid": "1983713364"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "466",
+      "kit": [
+        "1983713280x1",
+        "1983713300x1"
+      ],
+      "l": "duo-urban-beat",
+      "lp": 197.9,
+      "n": "Duo Urban Beat",
+      "p": 168.22,
+      "q": 99999,
+      "r": 32,
+      "sc": 1,
+      "sid": "1983713302"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "430",
+      "kit": [
+        "5x1",
+        "1x1"
+      ],
+      "l": "kitiniciante",
+      "lp": 130.9,
+      "n": "KIT INICIANTE",
+      "p": 104.72,
+      "q": 99999,
+      "r": 33,
+      "sc": 1,
+      "sid": "1983713267"
+    },
+    {
+      "av": true,
+      "c": "maquiagens corporais",
+      "id": "3",
+      "l": "bronzeado-instantaneo",
+      "lp": 99.9,
+      "n": "BRONZEADO INSTANTÂNEO",
+      "p": 99.9,
+      "q": 99999,
+      "r": 34,
+      "sc": 1,
+      "sid": "3"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "595",
+      "kit": [
+        "1983713393x1",
+        "1983713298x1",
+        "1983713281x1"
+      ],
+      "l": "duo-creme-para-maos-amalfi-sunset",
+      "lp": 229.37,
+      "n": "Duo + Creme para Mãos Amalfi Sunset",
+      "p": 183.5,
+      "q": 99999,
+      "r": 35,
+      "sc": 1,
+      "sid": "1983713409"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "537",
+      "kit": [
+        "1983713311x1",
+        "1983713312x1"
+      ],
+      "l": "duo-velvet-milano",
+      "lp": 197.9,
+      "n": "Duo Velvet Milano",
+      "p": 168.22,
+      "q": 99999,
+      "r": 36,
+      "sc": 1,
+      "sid": "1983713361"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "524",
+      "kit": [
+        "1983713349x1",
+        "1983713351x1"
+      ],
+      "l": "duo-mystic-bloom",
+      "lp": 197.9,
+      "n": "Duo Mystic Bloom",
+      "p": 168.22,
+      "q": 99999,
+      "r": 37,
+      "sc": 1,
+      "sid": "1983713354"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "467",
+      "kit": [
+        "1983713299x1",
+        "1983713282x1"
+      ],
+      "l": "duo-unexpected-day",
+      "lp": 197.9,
+      "n": "Duo Unexpected Day",
+      "p": 168.22,
+      "q": 99999,
+      "r": 38,
+      "sc": 1,
+      "sid": "1983713303"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "16",
+      "l": "mini-autobronzeador-em-mousse-",
+      "lp": 58.9,
+      "n": "Mini Mousse Autobronzeador",
+      "p": 23.56,
+      "q": 100,
+      "r": 39,
+      "sc": 1,
+      "sid": "16"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "12",
+      "kit": [
+        "5x1",
+        "3x1",
+        "4x1"
+      ],
+      "l": "kitglowmakescorporais",
+      "lp": 216.62,
+      "n": "Kit Glow Makes Corporais",
+      "p": 173.3,
+      "q": 99999,
+      "r": 40,
+      "sc": 1,
+      "sid": "12"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "613",
+      "kit": [
+        "1983713281x1",
+        "1983713298x1",
+        "1983713397x1"
+      ],
+      "l": "perfume-para-cabelos-body-splash-body-cream-amalfi-sunset",
+      "lp": 282.1,
+      "n": "Perfume para Cabelos + Body Splash + Body Cream Amalfi Sunset",
+      "p": 282.1,
+      "q": 99999,
+      "r": 41,
+      "sc": 1,
+      "sid": "1983713428"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "608",
+      "kit": [
+        "1983713397x1",
+        "1983713393x1",
+        "1983713281x1",
+        "1983713298x1"
+      ],
+      "l": "linhacompleta-amalfi-sunset",
+      "lp": 312.6,
+      "n": "Linha Completa Amalfi Sunset",
+      "p": 312.6,
+      "q": 99999,
+      "r": 42,
+      "sc": 1,
+      "sid": "1983713422"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "597",
+      "kit": [
+        "1983713392x1",
+        "1983713350x1",
+        "1983713352x1"
+      ],
+      "l": "duo-creme-para-maos-hidden--flowers",
+      "lp": 229.37,
+      "n": "Duo + Creme para Mãos Hidden Flowers",
+      "p": 183.5,
+      "q": 99999,
+      "r": 43,
+      "sc": 1,
+      "sid": "1983713411"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "594",
+      "kit": [
+        "1983713392x1",
+        "1983713393x1",
+        "1983713391x1"
+      ],
+      "l": "kit-cremes-para-maos",
+      "lp": 98.7,
+      "n": "Kit Cremes para Mãos",
+      "p": 98.7,
+      "q": 99999,
+      "r": 44,
+      "sc": 1,
+      "sid": "1983713408"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "448",
+      "kit": [
+        "1983713280x1",
+        "1983713281x1",
+        "1983713282x1"
+      ],
+      "l": "kit-radiante-perfumada",
+      "lp": 296.7,
+      "n": "Kit Hidratação Corporal Radiante & Perfumada",
+      "p": 237.36,
+      "q": 99999,
+      "r": 45,
+      "sc": 1,
+      "sid": "1983713285"
+    },
+    {
+      "av": true,
+      "c": "autobronzeadores",
+      "id": "10",
+      "l": "agua-bronzeadora",
+      "lp": 119.9,
+      "n": "Água Autobronzeadora",
+      "p": 119.9,
+      "q": 99999,
+      "r": 46,
+      "sc": 1,
+      "sid": "10"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "611",
+      "kit": [
+        "1983713397x1",
+        "1983713298x1"
+      ],
+      "l": "perfume-para-cabelo-body-splash-amalfi-sunset",
+      "lp": 183.2,
+      "n": "Perfume para Cabelos + Body Splash Amalfi Sunset",
+      "p": 183.2,
+      "q": 99999,
+      "r": 47,
+      "sc": 1,
+      "sid": "1983713426"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "602",
+      "kit": [
+        "1983713393x1",
+        "1983713281x1"
+      ],
+      "l": "duoamalfisunset-bodycrem-cremeparamaos",
+      "lp": 130.37,
+      "n": "Duo Amalfi Sunset: Body Cream + Creme para Mãos",
+      "p": 110.81,
+      "q": 99999,
+      "r": 48,
+      "sc": 1,
+      "sid": "1983713416"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "600",
+      "kit": [
+        "1983713392x1",
+        "1983713350x1"
+      ],
+      "l": "duohiddenflowers-bodysplash-cremeparamaos",
+      "lp": 130.47,
+      "n": "Duo Hidden Flowers: Body Splash + Creme para Mãos",
+      "p": 110.9,
+      "q": 99999,
+      "r": 49,
+      "sc": 1,
+      "sid": "1983713414"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "599",
+      "kit": [
+        "1983713393x1",
+        "1983713298x1"
+      ],
+      "l": "duoamalfisunset-bodysplash-cremeparamaos",
+      "lp": 130.47,
+      "n": "Duo Amalfi Sunset: Body Splash + Creme para Mãos",
+      "p": 110.9,
+      "q": 99999,
+      "r": 50,
+      "sc": 1,
+      "sid": "1983713413"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "596",
+      "kit": [
+        "1983713391x1",
+        "1983713312x1",
+        "1983713311x1"
+      ],
+      "l": "duo-creme-para-maos-velvet-milano",
+      "lp": 229.37,
+      "n": "Duo + Creme para Mãos Velvet Milano",
+      "p": 183.5,
+      "q": 99999,
+      "r": 51,
+      "sc": 1,
+      "sid": "1983713410"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "574",
+      "kit": [
+        "1983713281x1",
+        "1983713384x1"
+      ],
+      "l": "bodysplash-solarmuse-bodycream-amallfi",
+      "lp": 197.9,
+      "n": "Kit Body Splash Solar Muse + Body Cream Amalfi Sunset",
+      "p": 168.22,
+      "q": 99999,
+      "r": 52,
+      "sc": 1,
+      "sid": "1983713387"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "573",
+      "kit": [
+        "1983713384x1",
+        "1983713298x1"
+      ],
+      "l": "kitflagrancias-solarmuse-amalfisunset",
+      "lp": 198,
+      "n": "Kit Fragrâncias Solar Muse e Amalfi Sunset",
+      "p": 168.3,
+      "q": 99999,
+      "r": 53,
+      "sc": 1,
+      "sid": "1983713386"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "523",
+      "kit": [
+        "1983713352x1",
+        "1983713351x1",
+        "1983713349x1",
+        "1983713350x1"
+      ],
+      "l": "kit-secret-garden-collection",
+      "lp": 395.8,
+      "n": "Kit Secret Garden Collection",
+      "p": 316.64,
+      "q": 99999,
+      "r": 54,
+      "sc": 1,
+      "sid": "1983713353"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "469",
+      "kit": [
+        "1983713281x1",
+        "1983713298x1",
+        "4x1"
+      ],
+      "l": "trio-glow-amalfi-sunset",
+      "lp": 287.8,
+      "n": "Trio Glow Amalfi Sunset",
+      "p": 230.24,
+      "q": 99999,
+      "r": 55,
+      "sc": 1,
+      "sid": "1983713305"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "19",
+      "kit": [
+        "5x1",
+        "1x1",
+        "4x1"
+      ],
+      "l": "kitbronzeeglowmousse",
+      "lp": 254.7,
+      "n": "KIT BRONZE & GLOW MOUSSE",
+      "p": 203.76,
+      "q": 99999,
+      "r": 56,
+      "sc": 1,
+      "sid": "19"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "609",
+      "kit": [
+        "1983713393x1",
+        "1983713397x1"
+      ],
+      "l": "duo-perfume-para-cabelos-creme-para-maos-amalfi-sunset",
+      "lp": 115.67,
+      "n": "Perfume para Cabelos + Creme para Mãos Amalfi Sunset",
+      "p": 115.67,
+      "q": 99999,
+      "r": 57,
+      "sc": 1,
+      "sid": "1983713424"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "607",
+      "kit": [
+        "1983713384x1",
+        "1983713298x1",
+        "1983713350x1"
+      ],
+      "l": "kit-solarmuse-hiddenflowers-splashamalfi",
+      "lp": 297,
+      "n": "Kit Fragrâncias: Body Splash Solar Muse + Body Splash Hidden Flowers + Body Splash Amalfi Sunset",
+      "p": 297,
+      "q": 99999,
+      "r": 58,
+      "sc": 1,
+      "sid": "1983713421"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "601",
+      "kit": [
+        "1983713392x1",
+        "1983713352x1"
+      ],
+      "l": "duohiddenflowers-bodycream-cremeparamaos",
+      "lp": 130.37,
+      "n": "Duo Hidden Flowers: Body Cream + Creme para Mãos",
+      "p": 110.81,
+      "q": 99999,
+      "r": 59,
+      "sc": 1,
+      "sid": "1983713415"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "598",
+      "kit": [
+        "1983713391x1",
+        "1983713312x1"
+      ],
+      "l": "duovelvetmilano-bodysplash-cremeparamaos",
+      "lp": 130.47,
+      "n": "Duo Velvet Milano: Body Splash + Creme para Mãos",
+      "p": 110.9,
+      "q": 99999,
+      "r": 60,
+      "sc": 1,
+      "sid": "1983713412"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "560",
+      "kit": [
+        "5x1",
+        "1983713363x1",
+        "1983713298x1",
+        "1983713281x1"
+      ],
+      "l": "kit-best-sellers-2025",
+      "lp": 329.8,
+      "n": "Kit Best Sellers 2025",
+      "p": 263.84,
+      "q": 99999,
+      "r": 61,
+      "sc": 1,
+      "sid": "1983713372"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "530",
+      "kit": [
+        "1983713349x1",
+        "1983713350x1"
+      ],
+      "l": "kit-fragrancias-secret-garden-collection",
+      "lp": 198.9,
+      "n": "Kit Fragrâncias Secret Garden Collection",
+      "p": 169.06,
+      "q": 99999,
+      "r": 62,
+      "sc": 1,
+      "sid": "1983713357"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "428",
+      "kit": [
+        "5x1",
+        "17x1"
+      ],
+      "l": "kitiniciantedark",
+      "lp": 161.9,
+      "n": "KIT INICIANTE DARK",
+      "p": 129.52,
+      "q": 99999,
+      "r": 63,
+      "sc": 1,
+      "sid": "1983713265"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "20",
+      "kit": [
+        "5x1",
+        "17x1",
+        "4x1"
+      ],
+      "l": "kitbronzeeglowmoussedark",
+      "lp": 261.8,
+      "n": "KIT BRONZE & GLOW MOUSSE DARK",
+      "p": 209.44,
+      "q": 99999,
+      "r": 64,
+      "sc": 1,
+      "sid": "20"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "9",
+      "kit": [
+        "5x1",
+        "28x1"
+      ],
+      "l": "kitexpertdark",
+      "lp": 161.9,
+      "n": "Kit Expert Água Dark + Luva",
+      "p": 129.52,
+      "q": 99999,
+      "r": 65,
+      "sc": 1,
+      "sid": "9"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "8",
+      "kit": [
+        "5x1",
+        "10x1"
+      ],
+      "l": "kitexpert",
+      "lp": 154.8,
+      "n": "KIT EXPERT",
+      "p": 123.84,
+      "q": 99999,
+      "r": 66,
+      "sc": 1,
+      "sid": "8"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "612",
+      "kit": [
+        "1983713298x1",
+        "1983713384x1",
+        "1983713397x1"
+      ],
+      "l": "perfume-para-cabelo-body-splash-amalfi-body-splash-solar-muse",
+      "lp": 282.2,
+      "n": "Perfume para Cabelos + Body Splash Amalfi Sunset + Body Splash Solar Muse",
+      "p": 282.2,
+      "q": 99999,
+      "r": 67,
+      "sc": 1,
+      "sid": "1983713427"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "610",
+      "kit": [
+        "1983713281x1",
+        "1983713384x1",
+        "1983713397x1"
+      ],
+      "l": "perfume-para-cabelo-body-cream-body-splash-amalfi-sunset",
+      "lp": 282.1,
+      "n": "Perfume para cabelo + Body Cream Amalfi + Body Splash Solar Muse",
+      "p": 282.1,
+      "q": 99999,
+      "r": 68,
+      "sc": 1,
+      "sid": "1983713425"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "604",
+      "kit": [
+        "1983713384x1",
+        "1983713350x1"
+      ],
+      "l": "duosolarmuse-e-splash-hidden",
+      "lp": 198,
+      "n": "Duo Fragrâncias: Solar Muse + Hidden Flowers",
+      "p": 198,
+      "q": 99999,
+      "r": 69,
+      "sc": 1,
+      "sid": "1983713418"
+    },
+    {
+      "av": true,
+      "c": "Hidratação Corporal",
+      "id": "603",
+      "kit": [
+        "1983713391x1",
+        "1983713311x1"
+      ],
+      "l": "duovelvetmilano-bodycream-cremeparamaos",
+      "lp": 130.37,
+      "n": "Duo Velvet Milano: Body Cream + Creme para Mãos",
+      "p": 110.81,
+      "q": 99999,
+      "r": 70,
+      "sc": 1,
+      "sid": "1983713417"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "575",
+      "kit": [
+        "1983713384x1",
+        "1983713298x1",
+        "1983713281x1"
+      ],
+      "l": "kit-solarmuse-duoamalfi",
+      "lp": 296.9,
+      "n": "Kit Solar Muse + Duo Amalfi Sunset",
+      "p": 296.9,
+      "q": 99999,
+      "r": 71,
+      "sc": 1,
+      "sid": "1983713388"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "529",
+      "kit": [
+        "1983713351x1",
+        "1983713352x1"
+      ],
+      "l": "kit-hidratantes-secret-garden-collection",
+      "lp": 197.8,
+      "n": "Kit Hidratantes Secret Garden Collection",
+      "p": 168.13,
+      "q": 99999,
+      "r": 72,
+      "sc": 1,
+      "sid": "1983713356"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "14",
+      "kit": [
+        "5x1",
+        "28x1",
+        "4x1"
+      ],
+      "l": "kitbronzeeglowaguadark",
+      "lp": 256.62,
+      "n": "KIT BRONZE & GLOW ÁGUA DARK",
+      "p": 205.3,
+      "q": 99999,
+      "r": 73,
+      "sc": 1,
+      "sid": "14"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "13",
+      "kit": [
+        "5x1",
+        "10x1",
+        "4x1"
+      ],
+      "l": "kitbronzeeglowagua",
+      "lp": 225.62,
+      "n": "KIT BRONZE & GLOW ÁGUA",
+      "p": 180.5,
+      "q": 99999,
+      "r": 74,
+      "sc": 1,
+      "sid": "13"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "606",
+      "kit": [
+        "1983713384x1",
+        "1983713352x1"
+      ],
+      "l": "duo-bodysplash-solarmuse-bodycream-hiddenflowers",
+      "lp": 197.9,
+      "n": "Duo Body Splash Solar Muse + Body Cream Hidden Flowers",
+      "p": 197.9,
+      "q": 99999,
+      "r": 75,
+      "sc": 1,
+      "sid": "1983713420"
+    },
+    {
+      "av": true,
+      "c": "Body Splash",
+      "id": "500",
+      "kit": [
+        "1983713337x1",
+        "1983713336x1",
+        "1983713335x1"
+      ],
+      "l": "trio-body-splash-exotic-trip",
+      "lp": 297.7,
+      "n": "Trio Body Splash Exotic Trip Collection",
+      "p": 297.7,
+      "q": 100,
+      "r": 76,
+      "sc": 1,
+      "sid": "1983713338"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "495",
+      "kit": [
+        "5x1",
+        "1983713281x1",
+        "1x1"
+      ],
+      "l": "body-cream-amalfi-sunset-kit-iniciante",
+      "lp": 230.7,
+      "n": "Body Cream Amalfi Sunset + Kit Iniciante",
+      "p": 184.56,
+      "q": 99999,
+      "r": 77,
+      "sc": 1,
+      "sid": "1983713333"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "472",
+      "kit": [
+        "1983713282x1",
+        "1983713299x1",
+        "4x1"
+      ],
+      "l": "trio-glow-unexpected-day",
+      "lp": 299.7,
+      "n": "Trio Glow Unexpected Day",
+      "p": 239.76,
+      "q": 99999,
+      "r": 78,
+      "sc": 1,
+      "sid": "1983713308"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "471",
+      "kit": [
+        "1983713280x1",
+        "1983713300x1",
+        "4x1"
+      ],
+      "l": "trio-glow-urban-beat",
+      "lp": 299.7,
+      "n": "Trio Glow Urban Beat",
+      "p": 239.76,
+      "q": 99999,
+      "r": 79,
+      "sc": 1,
+      "sid": "1983713307"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "470",
+      "kit": [
+        "1983713280x1",
+        "4x1"
+      ],
+      "l": "duo-glow-urban-beat",
+      "lp": 188.8,
+      "n": "Duo Glow Urban Beat",
+      "p": 160.48,
+      "q": 99999,
+      "r": 80,
+      "sc": 1,
+      "sid": "1983713306"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "576",
+      "kit": [
+        "1983713298x1",
+        "1983713350x1"
+      ],
+      "l": "amalfisunset-hiddenflowers",
+      "lp": 198,
+      "n": "Kit Fragrâncias Amalfi Sunset e Hidden Flowers",
+      "p": 198,
+      "q": 99999,
+      "r": 81,
+      "sc": 1,
+      "sid": "1983713389"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "559",
+      "kit": [
+        "1983713311x1",
+        "1983713312x1",
+        "4x1"
+      ],
+      "l": "trio-glow-velvet-milano",
+      "lp": 299.7,
+      "n": "Trio Glow Velvet Milano",
+      "p": 239.76,
+      "q": 99999,
+      "r": 82,
+      "sc": 1,
+      "sid": "1983713371"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "473",
+      "kit": [
+        "1983713282x1",
+        "4x1"
+      ],
+      "l": "duo-glow-unexpected-day",
+      "lp": 299.7,
+      "n": "Duo Glow Unexpected Day",
+      "p": 254.74,
+      "q": 99999,
+      "r": 83,
+      "sc": 1,
+      "sid": "1983713309"
+    },
+    {
+      "av": true,
+      "c": "combos",
+      "id": "577",
+      "kit": [
+        "1983713311x1",
+        "1983713312x1",
+        "1983713350x1"
+      ],
+      "l": "hiddenflowers-duovelvet",
+      "lp": 296.9,
+      "n": "Kit Fragrâncias Hidden Flowers + Duo Velvet Milano",
+      "p": 296.9,
+      "q": 99999,
+      "r": 84,
+      "sc": 1,
+      "sid": "1983713390"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "494",
+      "kit": [
+        "5x1",
+        "1983713281x1",
+        "28x1"
+      ],
+      "l": "body-cream-amalfi-sunset-kit-expert-dark",
+      "lp": 246.8,
+      "n": "Body Cream Amalfi Sunset + Kit Expert Dark",
+      "p": 197.44,
+      "q": 99999,
+      "r": 85,
+      "sc": 1,
+      "sid": "1983713332"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "568",
+      "kit": [
+        "5x1",
+        "1983713312x1"
+      ],
+      "l": "kit-carnaval-glow-velvet-milano",
+      "lp": 220.9,
+      "n": "Kit Carnaval Glow + Velvet Milano",
+      "p": 220.9,
+      "q": 99999,
+      "r": 86,
+      "sc": 1,
+      "sid": "1983713381"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "567",
+      "kit": [
+        "5x1",
+        "1983713298x1"
+      ],
+      "l": "kit-carnaval-glow-amalfi-sunset",
+      "lp": 220.9,
+      "n": "Kit Carnaval Glow + Amalfi Sunset",
+      "p": 220.9,
+      "q": 99999,
+      "r": 87,
+      "sc": 1,
+      "sid": "1983713380"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "566",
+      "kit": [
+        "1983713281x1",
+        "5x1"
+      ],
+      "l": "kit-carnaval-bronzeado-amalfi-sunset",
+      "lp": 220.8,
+      "n": "Kit Carnaval Bronzeado + Amalfi Sunset",
+      "p": 220.8,
+      "q": 99999,
+      "r": 88,
+      "sc": 1,
+      "sid": "1983713379"
+    },
+    {
+      "av": true,
+      "c": "kits",
+      "id": "565",
+      "kit": [
+        "5x1",
+        "1983713282x1"
+      ],
+      "l": "kit-carnaval-glow-unexpected",
+      "lp": 220.8,
+      "n": "Kit Carnaval Glow + Unexpected",
+      "p": 220.8,
+      "q": 99999,
+      "r": 89,
+      "sc": 1,
+      "sid": "1983713378"
+    },
+    {
+      "av": false,
+      "c": "Body Splash",
+      "id": "563",
+      "l": "kit-miniaturas-exotic-set",
+      "lp": 99.9,
+      "n": "Kit Miniaturas Exotic Set",
+      "p": 99.9,
+      "q": 0,
+      "r": 90,
+      "sc": 1,
+      "sid": "1983713376"
+    },
+    {
+      "av": false,
+      "c": "autobronzeadores",
+      "id": "453",
+      "l": "gel-autobronzeador-hidratante",
+      "lp": 98.9,
+      "n": "Gel Autobronzeador Hidratante",
+      "p": 98.9,
+      "q": 0,
+      "r": 91,
+      "sc": 1,
+      "sid": "1983713290"
+    },
+    {
+      "av": false,
+      "c": "maquiagens corporais",
+      "id": "474",
+      "l": "iluminador-glow-stick-fps-65-17g",
+      "lp": 89.9,
+      "n": "ILUMINADOR GLOW STICK FPS 65",
+      "p": 89.9,
+      "q": 0,
+      "r": 92,
+      "sc": 1,
+      "sid": "1983713310"
+    },
+    {
+      "av": false,
+      "c": "autobronzeadores",
+      "id": "18",
+      "l": "removedor-autobronzeador",
+      "lp": 69.9,
+      "n": "Removedor de autobronzeador",
+      "p": 69.9,
+      "q": 0,
+      "r": 93,
+      "sc": 1,
+      "sid": "18"
+    },
+    {
+      "av": false,
+      "c": "combos",
+      "id": "570",
+      "kit": [
+        "1983713377x1",
+        "1983713376x1",
+        "1983713375x1"
+      ],
+      "l": "combo-kit-miniaturas-travel-size",
+      "lp": 259.74,
+      "n": "Combo Kit Miniaturas (3 kits - 9 fragrâncias)",
+      "p": 259.74,
+      "q": 0,
+      "r": 94,
+      "sc": 1,
+      "sid": "1983713383"
+    },
+    {
+      "av": false,
+      "c": "protetor solar",
+      "id": "477",
+      "l": "protetor-solar-com-instant-bronzer",
+      "lp": 89.9,
+      "n": "Protetor Solar com Instant Bronzer",
+      "p": 89.9,
+      "q": 0,
+      "r": 95,
+      "sc": 1,
+      "sid": "1983713314"
+    },
+    {
+      "av": false,
+      "c": "kits",
+      "id": "33",
+      "kit": [
+        "16x1",
+        "11x1",
+        "5x1"
+      ],
+      "l": "body-and-face",
+      "lp": 170.8,
+      "n": "Kit Bronze Body & Face",
+      "p": 170.8,
+      "q": 0,
+      "r": 96,
+      "sc": 1,
+      "sid": "33"
+    },
+    {
+      "av": false,
+      "c": "autobronzeadores",
+      "id": "11",
+      "l": "autobronzeador-facial-anti-idade",
+      "lp": 79.9,
+      "n": "Autobronzeador Facial",
+      "p": 79.9,
+      "q": 0,
+      "r": 97,
+      "sc": 1,
+      "sid": "11"
+    },
+    {
+      "av": false,
+      "c": "autobronzeadores",
+      "id": "2",
+      "l": "spray-autobronzeador-gradual-anticelulite",
+      "lp": 80.9,
+      "n": "Spray Autobronzeador Gradual Anticelulite",
+      "p": 80.9,
+      "q": 0,
+      "r": 98,
+      "sc": 1,
+      "sid": "2"
+    }
+  ]
+}
