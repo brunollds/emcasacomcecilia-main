@@ -47,14 +47,31 @@ Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashb
 - **Desafio 90 Dias** (Regenerador): reembolso se não houver resultado visível. Pede 3 unidades ou mais num pedido, primeira compra no site oficial, início em até 24 h do recebimento, 4 fotos por e-mail e o envio das bisnagas vazias. O frete é do cliente, e a loja pode contestar. Compra em marketplace não participa. Sem leitura de valer em compra com cupom.
 - Entrega segundo as perguntas frequentes: 7 a 15 dias úteis.
 
-## 4. Alerta: fragrância que a Anvisa proibiu
+## 4. Anvisa: processos cancelados e fragrância proibida
+
+### 4.1 Três processos cancelados (atos lidos em 04/12)
+
+| Produto | Processo que a loja publica | Ato que cancelou |
+|---|---|---|
+| Creme Clareador 60 g | 25351.120749/2024-07 | RE 3.914, de 02/10/2026 |
+| Sérum Clareador Íntimo | 25351.119958/2026-61 | RE 4.381, de 05/11/2026 |
+| Sérum Firmador Íntimo | 25351.126486/2025-12 | RE 4.381, de 05/11/2026 |
+
+- Os produtos seguem à venda em 04/12, com esses números na página. Também entram nos kits Pele Perfeita, Rotina Antiacne, Manchas Zero, Duplinha Clareadora, Duplinha Íntima e Clareamento Total.
+- **Os atos não dizem o motivo.** Pode existir um processo novo que a loja não atualizou na página. Não escrever "irregular", "proibido" nem "recolhido".
+- Os outros 22 processos achados nas páginas não estão nesses dois atos. Isso não prova que estejam ativos: a consulta pública da Anvisa não respondeu em 04/12 (a busca não chegou a ser enviada).
+- **Pedir à parceira:** o processo vigente de cada um dos três e a foto do rótulo vendido hoje.
+- **Até a resposta:** nenhum artigo indica, usa de exemplo nem mostra em foto esses três produtos ou os kits com eles.
+- Fontes: RE 3.914 e RE 4.381 em anvisalegis.datalegis.net.
+
+### 4.2 Fragrância proibida, com prazo
 
 - **O que é:** Butylphenyl Methylpropional, conhecido como Lilial. A RDC 1.030/2026, publicada em 15/06/2026, pôs o ingrediente na lista de proibidos em cosméticos.
 - **Prazo:** 18 meses para as marcas se adequarem, o que dá dezembro de 2027 (conta nossa). Até lá, a presença na fórmula não torna o produto irregular.
 - **Motivo, segundo o resumo da busca do voto da Anvisa:** classificação CMR 1B na União Europeia (categoria que inclui risco à reprodução).
-- **Onde aparece na Cicatribem:** Creme Clareador, Sérum Clareador Íntimo, Sérum PDRN e Sérum GHK-Cu.
+- **Onde aparece na Cicatribem:** Creme Clareador, Sérum Clareador Íntimo, Sérum Firmador Íntimo, Sérum PDRN, Sérum GHK-Cu e Sérum Hialurônico.
 - **Onde não aparece:** Regenerador Dérmico, Esfoliante Corporal de 150 g e Gel Redutor.
-- **Fontes:** https://www.ul.com/news/brazils-cosmetic-ingredient-regulations-updated (número, data e prazo) e https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-listas-de-substancias-para-uso-em-cosmeticos (existência da RDC). **O texto da RDC não foi lido: ler antes do briefing da CI6.**
+- **Fontes:** https://www.ul.com/news/brazils-cosmetic-ingredient-regulations-updated (número, data e prazo) e https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-listas-de-substancias-para-uso-em-cosmeticos (existência da RDC). **Texto da RDC lido em 04/12:** o art. 5º dá 18 meses aos produtos já regularizados.
 - **Regra para todos os artigos:** nunca repetir que o Sérum Clareador Íntimo pode ser usado na gestação. A resposta é "fale com o seu médico antes".
 
 ## 5. Travas
@@ -65,7 +82,14 @@ Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashb
 - Nenhum cupom da loja, nem de outra criadora.
 - EMCASACOMCECILIA também é o código de outras parceiras: sempre "na Cicatribem".
 
-## 6. Falta ler
+## 6. Natal: sem artigo em 2026
+
+- **Busca:** "cicatribem natal", "cicatribem presente" e "kit cicatribem presente" sem sugestão.
+- **Prazo:** a loja informa de 7 a 15 dias úteis. Num pedido de 10/12, os 15 dias passam do Natal.
+- **Entrega é a principal queixa** no Reclame Aqui (34,72%, "Produto não recebido").
+- **O que serviria de presente:** Kit Duplinha Sensation (hidratante 50 g e body splash 100 ml, quatro fragrâncias), R$ 80,82. Fica para o Dia das Mães.
+
+## 7. Falta ler
 
 - Loja oficial no Mercado Livre, na Shopee e no TikTok, e venda em farmácia (CI3).
 - Rosa Selvagem: fichas e preços (CI8).
