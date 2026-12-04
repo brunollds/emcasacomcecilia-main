@@ -116,3 +116,10 @@ Sem frete. O código entra primeiro (10%), e o desconto por quantidade, depois. 
 - **Reclame Aqui:** igual à seção 2.
 - **Mercado Livre:** há anúncios com o selo "Loja oficial" vendidos como "CICATRIBEM por SARKY", além de vendedores sem selo e internacionais. Shopee e TikTok não lidos.
 
+## 9. Revisão externa (ChatGPT e Gemini, 04/12) e correção do #1766
+
+- **Manifesto:** o #1766 entrou sem os seis slugs em `content/reviews/_manifest.json`, então os artigos ficaram fora do índice e dos gates. O PR de correção os inclui.
+- **Desafio 90 Dias (regulamento relido):** fotos dos dias 0, 30, 60 e 90 enviadas para o mesmo e-mail; uma área só; uma participação por CPF, a partir dos 18 anos; análise em até 7 dias úteis, com direito de contestar; depois da aprovação, no mínimo 3 bisnagas vazias e as lacradas que sobrarem; o reembolso é do valor dos produtos, sem frete.
+- **Creme clareador:** nas olheiras, uma vez por semana, só ao redor dos olhos, sem tocar as pálpebras. **Sérum:** de manhã, protetor nas áreas expostas ao sol.
+- **Print do checkout:** é um Kit Duplinha Regenerador e Esfoliante e um Creme Clareador avulso, não dois kits.
+

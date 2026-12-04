@@ -63,7 +63,7 @@
         "**1.** Escolha o produto e a quantidade e clique em “Comprar agora”.",
         "**2.** A loja oferece um item extra. Se não quiser, clique em “Não quero, seguir sem”.",
         "**3.** Na gaveta do carrinho, digite EMCASACOMCECILIA no campo “Código de desconto”.",
-        "**4.** Clique em “Aplicar” e veja a linha de desconto com o valor abatido.",
+        "**4.** Clique em “Aplicar” e confira se o valor dos produtos baixou. Com mais de uma unidade, a linha de desconto pode já estar lá por causa do desconto por quantidade.",
         "**5.** Siga para o checkout e confira o total antes de pagar. O código continua aplicado lá."
       ],
       "postParagraphs": [
@@ -73,7 +73,7 @@
         {
           "src": "/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
           "alt": "Resumo do checkout da Cicatribem com o código EMCASACOMCECILIA aplicado, o desconto de 6% por 2 unidades e o total de R$ 333,09",
-          "caption": "Pedido de dois kits: de R$ 393,72 para R$ 333,09 com o código e o desconto por quantidade. Print nosso.",
+          "caption": "Pedido com um kit e um creme avulso: de R$ 393,72 para R$ 333,09 com o código e o desconto por quantidade. Print nosso.",
           "objectFit": "contain",
           "aspectRatio": 0.883
         }
@@ -82,7 +82,7 @@
     {
       "heading": "Quanto fica: uma, duas, três ou quatro unidades",
       "paragraphs": [
-        "Quase todo mundo compara só o preço de um pote. Na Cicatribem, o pedido muda de figura quando você leva mais de uma unidade do mesmo creme, porque o código de 10% entra primeiro e o desconto por quantidade (6% com duas, 12% com três e 18% com quatro) vem depois, sobre o que sobrou.",
+        "No nosso carrinho, o EMCASACOMCECILIA somou com o desconto por quantidade quando colocamos mais de uma unidade do mesmo creme: o código de 10% entra primeiro e o desconto por quantidade (6% com duas, 12% com três e 18% com quatro) vem depois, sobre o que sobrou.",
         "Os carrinhos abaixo são de um mesmo creme, o Regenerador Dérmico para estrias, a R$ 159,90 cada. O Creme Clareador, no mesmo preço, deu os mesmos totais."
       ],
       "simulator": {

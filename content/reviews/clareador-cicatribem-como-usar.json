@@ -62,7 +62,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Escolha o creme se quer um produto só para o rosto, a axila e a virilha. O sérum é para a virilha, a axila e a parte externa da área íntima. Use os dois à noite, lave a pele de manhã e passe protetor solar."
+        "Escolha o creme se quer um produto só para o rosto, a axila e a virilha. O sérum é para a virilha, a axila e a parte externa da área íntima. Os dois são de uso noturno: escolha pela área onde você quer aplicar e, de manhã, lave a pele e passe protetor solar."
       ]
     },
     {
@@ -85,7 +85,7 @@
           ],
           [
             "Como aplicar",
-            "À noite; na primeira semana, em dias alternados, depois todo dia",
+            "À noite; na primeira semana, em dias alternados, depois todo dia (nas olheiras, uma vez por semana)",
             "3 a 4 gotas na pele limpa e seca, à noite"
           ],
           [
@@ -102,20 +102,20 @@
       },
       "images": [
         {
-          "src": "/images/reviews/cicatribem/clareador-cicatribem-creme-frasco.webp",
+          "src": "/images/reviews/cicatribem/clareador-cicatribem-creme-quadrada.webp",
           "alt": "Bisnaga do Creme Clareador da Cicatribem, em foto oficial do produto",
           "caption": "O Creme Clareador, de 60 g. Foto: Cicatribem.",
           "objectFit": "contain",
           "aspectRatio": 1,
-          "href": "https://cicatribem.com.br/products/clareador-dermico-cicatribem-60g"
+          "href": "https://cicatribem.com.br/products/clareador-dermico-cicatribem-60g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
         },
         {
-          "src": "/images/reviews/cicatribem/clareador-cicatribem-serum-frasco.webp",
+          "src": "/images/reviews/cicatribem/clareador-cicatribem-serum-quadrada.webp",
           "alt": "Frasco do Sérum Clareador Íntimo da Cicatribem, em foto oficial do produto",
           "caption": "O Sérum Clareador Íntimo, de 30 ml. Foto: Cicatribem.",
           "objectFit": "contain",
           "aspectRatio": 1,
-          "href": "https://cicatribem.com.br/products/serum-clareador-intimo-cicatribem-30ml"
+          "href": "https://cicatribem.com.br/products/serum-clareador-intimo-cicatribem-30ml?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
         }
       ]
     },
@@ -123,14 +123,14 @@
       "heading": "Como começar sem irritar a pele",
       "paragraphs": [
         "O que mais se esquece é o protetor solar: a loja o chama de obrigatório durante o tratamento, e ele faz parte do modo de uso. Todo dia, de manhã, depois de lavar a pele.",
-        "No creme, a loja pede dias alternados na primeira semana, e depois todos os dias. No sérum, são 3 a 4 gotas na pele limpa e seca, à noite.",
+        "No creme, a loja pede dias alternados na primeira semana, e depois todos os dias; nas olheiras, só uma vez por semana. No sérum, são 3 a 4 gotas na pele limpa e seca, à noite.",
         "Os dois têm perfume na fórmula. Quem tem pele sensível faz um teste numa área pequena antes de passar na região toda."
       ]
     },
     {
       "heading": "No rosto, na axila e na virilha",
-      "paragraphs": [
-        "**Rosto:** só o creme, à noite, e protetor solar no dia seguinte.",
+      "bullets": [
+        "**Rosto:** só o creme, à noite, e protetor solar no dia seguinte. Nas olheiras, a loja pede uma vez por semana, só na pele ao redor dos olhos, sem tocar as pálpebras.",
         "**Axila e virilha:** nunca na pele recém-depilada. Quem faz depilação a laser suspende 3 dias antes e volta 3 dias depois, como a loja pede.",
         "**Área íntima:** só na pele externa e seca. Nenhum dos dois vai em mucosa."
       ]
@@ -158,7 +158,7 @@
     {
       "heading": "Quanto fica com o cupom",
       "paragraphs": [
-        "Um creme sai por R$ 143,91 com o EMCASACOMCECILIA, que dá 10% OFF e entra no campo “Código de desconto” do carrinho. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. O mesmo vale para o sérum, que custa o mesmo na página.",
+        "Um creme sai por R$ 143,91 com o EMCASACOMCECILIA, que dá 10% OFF na Cicatribem e entra no campo “Código de desconto” do carrinho. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. O mesmo vale para o sérum, que custa o mesmo na página.",
         "Os kits entram na conta com o código por cima do preço da loja. Valores do carrinho, antes do frete:"
       ],
       "comparisonTable": {
@@ -184,12 +184,12 @@
       "emphasis": "Ainda não tem protetor solar para o rosto? O kit com o protetor faz mais sentido que levar dois cremes. Se já tem, comece com uma unidade e veja como a pele reage.",
       "images": [
         {
-          "src": "/images/reviews/cicatribem/clareador-cicatribem-kit-protetor.webp",
+          "src": "/images/reviews/cicatribem/clareador-cicatribem-kit-protetor-quadrada.webp",
           "alt": "Kit Manchas Zero da Cicatribem, com o creme clareador e o Protetor Solar Mineral FPS 50, em foto oficial",
           "caption": "O kit com o creme clareador e o protetor FPS 50. Foto: Cicatribem.",
           "objectFit": "contain",
           "aspectRatio": 1,
-          "href": "https://cicatribem.com.br/products/kit-manchas-zero-protetor-solar-mineral-clareador-de-manchas"
+          "href": "https://cicatribem.com.br/products/kit-manchas-zero-protetor-solar-mineral-clareador-de-manchas?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
         }
       ],
       "postParagraphs": [
@@ -201,7 +201,7 @@
       "bullets": [
         "O clareador da Cicatribem tem hidroquinona? A hidroquinona não aparece na lista de ingredientes que a loja publica, nem no creme nem no sérum.",
         "Grávida pode usar o clareador Cicatribem? A loja diz que o creme não é indicado na gestação e na amamentação. Com o sérum, converse com o seu médico antes.",
-        "Posso usar o clareador todo dia? No creme, a loja pede dias alternados na primeira semana, depois todos os dias. No sérum, a aplicação é à noite, com 3 a 4 gotas, e sempre com protetor solar de manhã.",
+        "Posso usar o clareador todo dia? No creme, a loja pede dias alternados na primeira semana, depois todos os dias. Nas olheiras, só uma vez por semana. No sérum, a aplicação é à noite, com 3 a 4 gotas, e de manhã vai protetor solar nas áreas expostas ao sol.",
         "Posso usar o clareador depois de depilar? Não na pele recém-depilada. Quem faz laser suspende 3 dias antes e volta 3 dias depois.",
         "Qual é melhor, o creme ou o sérum clareador? Depende da área: o creme vai no rosto, na axila, na virilha, no joelho e no cotovelo; o sérum é para a virilha, a axila e a pele externa da área íntima. Os dois custam o mesmo."
       ]
