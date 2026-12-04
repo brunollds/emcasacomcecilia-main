@@ -5101,7 +5101,7 @@ const STORE_COUPONS: Coupon[] = [
   {
     offerMode: 'discount-code',
     slug: 'rituaria',
-    cartPrint: { article: 'cupom-rituaria-como-usar', src: '/images/reviews/rituaria/cupom-rituaria-checkout-com-cupom.webp', alt: 'Resumo do checkout da Rituária com o cupom EMCASA no campo Tem um cupom?, o aviso Desconto (- R$ 11,98), a linha Descontos e o total de R$ 107,82', aspectRatio: 0.894 },
+    cartPrint: { src: '/images/reviews/rituaria/cupom-rituaria-checkout-brain-7191-0412.webp', alt: 'Resumo do checkout da Rituária com a Fórmula Brain+ 30 dias, o cupom EMCASA no campo Tem um cupom?, o aviso Desconto (- R$ 7,99), produtos de R$ 79,90 e o total de R$ 71,91', aspectRatio: 0.67 },
     brand: 'Rituária',
     officialUrl: 'https://www.rituaria.com.br/',
     // A parceria não tem link próprio (Bruno, 17/11/2026): o botão leva ao site oficial.
