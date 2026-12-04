@@ -273190,8 +273190,8 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias)",
-              "R$ 119,90",
-              "R$ 107,91"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
@@ -273865,15 +273865,15 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[2x NAC, 60 dias](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
-              "R$ 129,90",
-              "R$ 116,91",
-              "R$ 1,95"
+              "R$ 109,90",
+              "R$ 98,91",
+              "R$ 1,65"
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias) — rendimento estimado",
-              "R$ 119,90",
-              "R$ 107,91",
-              "R$ 1,20"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 1,40"
             ]
           ]
         }
@@ -273889,7 +273889,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom EMCASA na Rituária: kits, frete e checkout",
         "paragraphs": [
-          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no kit 3x de NAC (R$ 1,20, conferindo antes quantas cápsulas vêm no pacote).",
+          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no kit 3x de NAC (R$ 1,40, conferindo antes quantas cápsulas vêm no pacote).",
           "Durante a Black November, a marca operou o Leve 3, Pague 2 em suplementos selecionados; após o fim da campanha, o desconto automático deixou de entrar no checkout e os kits passaram a concentrar o menor preço por dose. O balanço está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
           "Para usar o EMCASA na Rituária, monte o carrinho no site oficial (o carrinho da vitrine não mostra descontos) e avance para o checkout próprio em seguro.rituaria.com.br; no resumo, digite EMCASA no campo “Tem um cupom?”, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
           "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas o total combinado não foi medido porque paramos antes do cadastro pessoal. Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios vale acima de R$ 159,90 (SP, ES, RJ e MG), R$ 169,90 (PR, SC, RS, DF, GO, MS e MT) e R$ 189,90 (Nordeste e Norte); veja o passo a passo em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
@@ -336296,7 +336296,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 129,90 (R$ 1,95); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
+          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 109,90 (R$ 1,65); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
           "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
         ]
       },
