@@ -54,6 +54,7 @@ usar `affiliate: "rituaria"`, `coupon: "EMCASA"` (o código) e link relativo par
 | `/images/logos/bolinhas/rituaria.png` | O mesmo nome em branco, 512 × 512 transparente, sobre o `background` #8E7396 (o lilás do botão Atacado do site) | Bolinha da vitrine e de /reviews | Idem |
 | `/images/logos/watermarks/rituaria.webp` | O mesmo logo em preto, 480 px de largura | Marca-d'água da página e dos cards | Idem |
 | `/images/reviews/rituaria/cupom-rituaria-checkout-com-cupom.webp` | Print do resumo do checkout no teste 1 de 17/11, sem dado pessoal | `cartPrint` em "Como usar" | Próprio |
+| `/images/reviews/rituaria/rituaria-cabelo-*.webp` (capa, frascos e tabelas do Capilar Nutri e da Fórmula Fabulosa) | Fotos das páginas de produto no CDN da loja, baixadas em 2026-12-04 com o OK do Bruno; capa no painel verde, aprovada no mesmo dia (`docs/auditoria-capas/lote-20261204-rituaria-rt7`) | RT7, `rituaria-cabelo-capilar-nutri-ou-formula-fabulosa` | Imagens oficiais da marca parceira, para divulgação |
 
 Os arquivos estão no CDN e no mapa de entrega. Para trocar um logo, criar arquivo com nome novo, conforme
 `docs/GUIA-MIDIA-EDITORIAL.md`.
