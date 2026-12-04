@@ -30,7 +30,7 @@
     "takeIf": [
       "Quer pagar menos pelo frasco: a líquida da Océane, com o EMCASA.",
       "Quer base em bastão, em cushion ou com FPS: a Océane tem os três formatos.",
-      "Já usa um tom da Océane e quer trocar de formato sem errar a cor."
+      "Já usa um tom da Océane e quer usá-lo como referência para escolher outro formato da marca."
     ],
     "skipIf": [
       "Precisa escolher pelo subtom: a BT Skin informa o subtom dos 30 tons, e a Océane não.",
@@ -77,11 +77,11 @@
     {
       "heading": "O que muda na pele",
       "paragraphs": [
-        "Quem compara duas bases líquidas olha a cobertura e esquece o acabamento e o subtom. Na cobertura, as duas ficam perto, segundo as marcas: média na Océane, de leve a média na BT Skin. O acabamento separa mais: semi-matte de um lado, aveludado de efeito natural do outro.",
+        "Quem compara duas bases líquidas olha a cobertura e esquece o acabamento e o subtom. Na cobertura, as duas ficam perto, na descrição das marcas: média na Océane, de leve a média na BT Skin. O acabamento separa mais: semi-matte de um lado, aveludado de efeito natural do outro.",
         "A diferença maior está no tom: a BT Skin tem 30 e diz o subtom de cada um, neutro, rosado, amarelado ou oliva. A Skin Foundation tem 11 e não informa o subtom."
       ],
       "comparisonTable": {
-        "caption": "Pelas páginas das duas marcas. Volume da BT Skin conforme a Pague Menos.",
+        "caption": "Pelas páginas das duas marcas. O volume de 40 ml da BT Skin é o informado na Pague Menos.",
         "headers": [
           "",
           "Skin Foundation (Océane)",
@@ -111,7 +111,7 @@
           [
             "Água",
             "A marca não declara",
-            "Resistente, segundo a marca"
+            "Declarada resistente pela marca"
           ],
           [
             "Frasco",
@@ -147,15 +147,15 @@
     {
       "heading": "Qual das duas tem o seu tom",
       "paragraphs": [
-        "Quem troca de marca olha a letra do tom e esquece que ela não vale de uma marca para a outra. As duas usam F, L, M, T e D, como 110F e F10 ou 315M e M30, mas nenhuma publica tabela de equivalência com a outra: é preciso escolher de novo, pela página.",
+        "As duas marcas usam F, L, M, T e D nos nomes dos tons, como 110F e F10 ou 315M e M30, mas a letra não cruza de uma para a outra: nenhuma publica tabela de equivalência com a outra: é preciso escolher de novo, pela página.",
         "Se você sabe o seu subtom, a BT Skin facilita a escolha, porque a página diz o de cada tom. Se você já usa a Skin Foundation, a Océane facilita a troca de formato: a Skin Tint usa o mesmo número de tom, e a marca publica uma tabela que leva o tom da líquida ao cushion e ao bastão.",
-        "Nenhuma das duas tinha a cartela inteira à venda. Na BT Skin, estavam os seis tons D e do T30 ao T60; dos claros e médios, só F10, F20, L50, M50 e M60. Na líquida da Océane, não estavam à venda o 420T, o 500D e o 550D; quem precisa dos dois mais escuros acha a cor no cushion 70 e 80, nos bastões Cognac e Espresso e na Skin Tint, que tinha esses números. Antes de decidir pela marca, veja se o seu tom está à venda."
+        "Nenhuma das duas tinha a cartela inteira à venda. Na BT Skin, estavam os seis tons D, mas faltava a maior parte dos claros e médios. Na líquida da Océane, não estavam à venda o 420T, o 500D e o 550D; quem precisa dos dois mais escuros acha a cor no cushion 70 e 80, nos bastões Cognac e Espresso e na Skin Tint, que tinha esses números. Antes de decidir pela marca, veja se o seu tom está à venda."
       ]
     },
     {
       "heading": "Bastão, cushion ou Skin Tint",
       "paragraphs": [
-        "Quem compara as duas marcas olha só a base líquida e esquece que a Océane tem outros três formatos. A comparação com a Bruna Tavares é de líquida com líquida; bastão, cushion e base com FPS estão na Océane.",
+        "A comparação com a Bruna Tavares é de líquida com líquida; fora ela, a Océane tem outros três formatos: bastão, cushion e base com FPS.",
         "O bastão, de 8 g, tem cobertura média e vai na bolsa para retocar.",
         "O cushion, de 12 g, vem com esponja e espelho no estojo, e a marca indica o tom 30 principalmente para pele mista e oleosa.",
         "A Skin Tint, de 30 ml, tem cobertura leve e FPS 30, e a própria Océane diz que ela não substitui o protetor solar.",
@@ -191,7 +191,7 @@
     {
       "heading": "Quanto sai cada uma",
       "paragraphs": [
-        "Quem compara preço olha o valor do frasco e esquece que os frascos têm tamanhos diferentes: 35 ml na Océane, 40 ml na BT Skin. O frasco da Océane custa menos. Por ml, a Océane com o EMCASA e a BT Skin em promoção empatam; quando a BT Skin volta ao preço normal, a Océane com o código fica mais barata também por ml."
+        "Com o EMCASA, a Skin Foundation custa menos por frasco, e os frascos têm volumes diferentes: 35 ml na Océane, 40 ml na BT Skin. Por ml, ela fica praticamente no mesmo preço da BT Skin em promoção, paga no Pix. Quando a BT Skin volta ao preço normal, a Océane também sai mais barata por ml."
       ],
       "comparisonTable": {
         "caption": "Preços em 3 de dezembro de 2026, antes do frete. Na Océane, com o EMCASA; na Bruna Tavares, com os 5% de desconto no Pix que a loja anuncia.",
@@ -273,7 +273,7 @@
             ],
             "totalLabel": "Total antes do frete",
             "totalValue": "R$ 122,09",
-            "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja."
+            "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja; sem ele, a mesma dupla sai a R$ 128,52 com o EMCASA."
           }
         ]
       },
@@ -284,7 +284,7 @@
     {
       "heading": "BT Air Skin: base e corretivo no mesmo frasco",
       "paragraphs": [
-        "Quem olha o preço da BT Air Skin esquece que ela é base e corretivo no mesmo frasco: acabamento matte aveludado, 30 ml e 30 tons, por R$ 152,90. Ela custa cerca de R$ 50 a mais que a BT Skin no preço normal e vem com 10 ml a menos, então só compensa para quem quer um produto no lugar de dois."
+        "Além da BT Skin, a Bruna Tavares vende a BT Air Skin, base e corretivo no mesmo frasco: acabamento matte aveludado, 30 ml e 30 tons, por R$ 152,90. Ela custa R$ 53 a mais que a BT Skin no preço normal e vem com 10 ml a menos, então só compensa para quem quer um produto no lugar de dois."
       ]
     },
     {
@@ -305,7 +305,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual cobre mais, a base da Océane ou a BT Skin? Ficam perto, pelas marcas: a Skin Foundation tem cobertura média, e a BT Skin vai de leve a média, ou seja, começa mais leve.",
-        "Qual é melhor para pele oleosa? Nenhuma das duas marcas compara. A BT Skin é livre de óleos e não comedogênica, segundo a Bruna Tavares; a Océane indica a Skin Foundation para todos os tipos de pele. O capítulo 'O que muda na pele' traz o resto.",
+        "Qual é melhor para pele oleosa? Nenhuma das duas marcas compara. A BT Skin é livre de óleos e não comedogênica, diz a Bruna Tavares; a Océane indica a Skin Foundation para todos os tipos de pele.",
         "Qual tem mais tons? A BT Skin, com 30. A Skin Foundation tem 11. Nem todos estavam à venda nas duas lojas; confira o seu na página.",
         "O tom da Océane equivale ao da Bruna Tavares? Não. As marcas não publicam equivalência entre si, e 315M não é o mesmo que M30: escolha de novo pela página da base.",
         "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Bruna Tavares."

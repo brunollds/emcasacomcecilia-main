@@ -14,7 +14,7 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "A Mari Maria tem mais tons de base e o menor preço por grama; a Océane, corretivo em 18 tons e mais formatos de blush. Veja os números de cada uma, lado a lado.",
+  "description": "A Mari Maria tem mais tons e a base mais barata por grama; a Océane, corretivo em 18 tons e mais formatos de blush. Veja os números de cada uma, lado a lado.",
   "metaDescription": "O EMCASA dá 10% OFF na Océane. Compare base, corretivo e blush da Océane e da Mari Maria pelos tons, pelo tamanho e pelo preço por grama.",
   "publishedAt": "3 de dezembro de 2026",
   "publishedAtISO": "2026-12-03",
@@ -28,13 +28,14 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Quer base e corretivo separados, com 18 tons de corretivo em bastão: a Océane.",
-      "Quer blush em vários formatos, do bastão ao duo: a Océane.",
-      "Quer muitos tons de base ou base e corretivo num produto só: a Mari Maria."
+      "Quer corretivo em bastão em 18 tons, com a tabela da marca que liga cada base ao corretivo: a Océane.",
+      "Quer base em bastão ou em cushion: a Océane.",
+      "Quer blush em vários formatos ou o menor preço por grama no blush em bastão: a Océane."
     ],
     "skipIf": [
-      "Procura o menor preço por grama de base: a Cover Up da Mari Maria custa bem menos por grama que as bases da Océane em grama.",
-      "Quer a líquida semi-matte no 420T, no 500D ou no 550D: ela não estava à venda nesses tons; a Skin Tint, o cushion e o bastão estavam."
+      "Precisa de uma faixa larga de tons de base: a Cover Up da Mari Maria tem 41.",
+      "Quer base e corretivo num produto só: o Velvet Skin, da Mari Maria.",
+      "Procura a base mais barata por grama: a Cover Up da Mari Maria."
     ]
   },
   "cta": {
@@ -70,14 +71,14 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Océane serve a quem quer base e corretivo separados, com 18 tons de corretivo em bastão, e blush em vários formatos; o EMCASA dá 10% OFF nela. A Mari Maria serve a quem quer muitos tons de base, 41 na Cover Up, ou base e corretivo num produto só, o Velvet Skin."
+        "A Océane tem corretivo em bastão em 18 tons, com a tabela que liga cada base ao corretivo, e blush em vários formatos; o EMCASA dá 10% OFF nela. A Mari Maria tem 41 tons na base Cover Up e o Velvet Skin, para quem quer base e corretivo no mesmo produto."
       ]
     },
     {
       "heading": "Base: quantos tons e quanto produto vem",
       "paragraphs": [
         "Quem compara base entre marcas olha o preço da embalagem e esquece quanto produto vem dentro e em que unidade. A Mari Maria vende a Cover Up com 35 g por menos que a líquida da Océane, de 35 ml, e as duas marcas usam grama numa base e mililitro em outra. Por isso a conta por unidade só vale entre bases que usam a mesma medida.",
-        "Em tons, a Mari Maria vai mais longe: a Cover Up tem quase quatro vezes os tons da líquida da Océane. A líquida não estava à venda no 420T, no 500D e no 550D; nesses tons, a Océane tinha a Skin Tint, o cushion e o bastão. A Océane responde com formatos que a Mari Maria não tem, como o bastão e o cushion, e com a tabela que leva o mesmo tom de um formato para outro, explicada no [guia da base Océane](/reviews/base-oceane-qual-escolher)."
+        "Em tons, a Mari Maria vai mais longe: a Cover Up tem quase quatro vezes os tons da líquida da Océane. A líquida não estava à venda no 420T, no 500D e no 550D; nesses tons, a Océane tinha a Skin Tint, o cushion e o bastão. Na Océane, você também pode escolher base em bastão ou cushion, e a marca indica quais tons de um formato mais se aproximam dos de outro, como mostra o [guia da base Océane](/reviews/base-oceane-qual-escolher)."
       ],
       "comparisonTable": {
         "caption": "Pelas páginas das duas marcas; preços em 3 de dezembro de 2026, antes do frete. Na Océane, com o EMCASA, pela conta dos 10%; a Mari Maria não tem código aqui.",
@@ -165,11 +166,11 @@
     {
       "heading": "Corretivo: bastão de 18 tons ou líquido de 13",
       "paragraphs": [
-        "No corretivo, a pergunta que costuma ficar de fora é se você quer um produto separado da base. A Océane vende o corretivo à parte, em bastão, com 18 tons e uma tabela da marca que liga cada base a dois ou três deles. A Mari Maria tem o Corretivo Cover Up, líquido, com 13 tons, e o Velvet Skin, que a marca vende como base e corretivo num produto só.",
+        "No corretivo, as duas vendem um produto separado da base, e a diferença está no formato e nos tons. A Océane tem o bastão, com 18 tons e uma tabela da marca que liga cada base a dois ou três deles. A Mari Maria tem o Corretivo Cover Up, líquido, com 13 tons, e o Velvet Skin, que a marca vende como base e corretivo num produto só.",
         "As unidades não se cruzam: o bastão da Océane vem em grama e o Cover Up da Mari Maria em mililitro, então não dá para comparar o preço por unidade. Pela página, o Cover Up tem alta cobertura e acabamento natural; o bastão da Océane tem cobertura média e acabamento semi-matte. O [guia do corretivo Océane](/reviews/corretivo-oceane-cores-qual-escolher) traz o subtom de cada um dos 18 tons."
       ],
       "comparisonTable": {
-        "caption": "Pelas páginas das duas marcas; preços em 3 de dezembro de 2026.",
+        "caption": "Pelas páginas das duas marcas, na mesma leitura da tabela de base.",
         "headers": [
           "Corretivo",
           "Embalagem",
@@ -215,7 +216,7 @@
     {
       "heading": "Blush: a Océane tem mais formatos",
       "paragraphs": [
-        "Quem compara blush olha a cor e esquece o formato e o tamanho. A Mari Maria tem duas opções e a Océane, mais de dez linhas, do bastão ao duo cremoso e em pó. Quem procura um blush que vá também na boca acha nas duas: o Flush Up da Mari Maria, em mousse, é indicado para olhos, bochechas e lábios, e a Océane indica para a boca o Glow e alguns dos bastões.",
+        "No blush, a diferença está no formato e no tamanho. A Mari Maria tem duas opções e a Océane, mais de dez linhas, do bastão ao duo cremoso e em pó. Quem procura um blush que vá também na boca acha nas duas: o Flush Up da Mari Maria, em mousse, é indicado para olhos, bochechas e lábios, e a Océane indica para a boca o Glow e alguns dos bastões.",
         "O bastão da Océane e o Bloom Up da Mari Maria vêm em grama, então a conta vale: o Blush Stick Edition de 12 g sai a R$ 5,24 o grama com o código, e o Bloom Up, de 6,5 g, a R$ 9,22. O Flush Up custa R$ 79,90 e a página não informa o peso. Os formatos da Océane estão no [guia do blush Océane](/reviews/blush-oceane-qual-escolher)."
       ],
       "images": [
@@ -284,16 +285,16 @@
     {
       "heading": "O que o Reclame Aqui mostra",
       "paragraphs": [
-        "Nos últimos seis meses, a loja online da Océane tem reputação Ótima no Reclame Aqui, com nota 8,6 e 90,4% das reclamações resolvidas. A Mari Maria Makeup tem reputação Regular, com nota 6,6 e 75,4% das reclamações resolvidas. A leitura completa da Océane está no [Reclame Aqui da Océane](/reviews/oceane-reclame-aqui-nota-reputacao)."
+        "De junho a novembro de 2026, a loja online da Océane teve reputação Ótima no Reclame Aqui, com nota 8,6 e 90,4% das reclamações resolvidas. A Mari Maria Makeup teve reputação Regular, com nota 6,6 e 75,4% das reclamações resolvidas. O índice de solução conta só as reclamações finalizadas e avaliadas pelo consumidor. A leitura completa da Océane está no [Reclame Aqui da Océane](/reviews/oceane-reclame-aqui-nota-reputacao)."
       ]
     },
     {
       "heading": "Onde cada uma ganha",
       "paragraphs": [
-        "Cada marca leva um pedaço: a Océane, nos formatos e no corretivo separado; a Mari Maria, nos tons de base e no preço por grama."
+        "Cada marca leva um pedaço: a Océane, nos formatos e na tabela que liga a base ao corretivo; a Mari Maria, nos tons de base e na base mais barata por grama."
       ],
       "bullets": [
-        "Corretivo separado da base, com tabela para achar o tom: a Océane.",
+        "Corretivo com tabela que liga cada base ao tom: a Océane.",
         "Base em bastão ou cushion e blush em vários formatos: a Océane.",
         "Faixa larga de tons de base: a Mari Maria, na Cover Up.",
         "Base e corretivo num produto só: o Velvet Skin, da Mari Maria.",
@@ -311,5 +312,6 @@
         "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Mari Maria."
       ]
     }
-  ]
+  ],
+  "bodyDatesReason": "reclame-aqui"
 }
