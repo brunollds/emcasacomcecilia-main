@@ -28,12 +28,12 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Você tem um cabeleireiro que aplica antifrizz térmico e quer comparar tamanho e preço por ml antes de comprar.",
-      "Você já sabe qual das duas o seu profissional usa e quer o frasco que sai mais barato por ml."
+      "Você já tem um cabeleireiro habilitado que trabalha com uma das duas linhas e quer conferir o tamanho indicado por ele antes de comprar.",
+      "Você quer comparar o que a Prohall declara em cada ficha e o preço por ml de cada frasco no dia."
     ],
     "skipIf": [
-      "Você quer saber qual das duas alisa mais: a loja não compara as duas.",
-      "Você não tem quem aplique: as duas são de uso profissional, e a aplicação é do cabeleireiro."
+      "Você procura resposta pronta sobre qual alisa mais: a loja não compara o desempenho das duas.",
+      "Você pensa em aplicar sem cabeleireiro: ambas trazem indicação de uso profissional e exigem teste de mecha."
     ]
   },
   "cta": {
@@ -63,7 +63,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Select One e a Burix One são de uso profissional. O preço empata no frasco de 120 ml. No de 300 ml, a Select One sai mais barata. No de 1 L, a diferença é menor. As fichas da Prohall descrevem o uso de cada produto e deixam o resultado da comparação em aberto. No site da Prohall, o cupom CECILIAMC dá até 10% OFF."
+        "A Select One e a Burix One são de uso profissional, e quem define qual usar no seu fio é o cabeleireiro que vai aplicar — as páginas da Prohall não comparam o resultado das duas. Na consulta da Cyber Week, os preços empataram nos frascos de 120 ml e de 1 L, com a Burix One um pouco abaixo em 300 ml; como os valores oscilam por campanha, o preço não deve substituir a indicação técnica. No site oficial, o cupom CECILIAMC dá até 10% OFF."
       ]
     },
     {
@@ -140,7 +140,7 @@
         "Conta nossa: o preço de venda do dia dividido pelo volume da embalagem, arredondado para o centavo. Os valores da loja mudam, então confira na página antes de decidir."
       ],
       "comparisonTable": {
-        "caption": "Preço de venda na loja em 22 de novembro de 2026, sem o cupom. Preço por ml = preço dividido pelo volume.",
+        "caption": "Preço de venda na Prohall em 4 de dezembro de 2026, durante a Cyber Week, sem o cupom. Preço por ml = preço dividido pelo volume.",
         "headers": [
           "Tamanho",
           "Select One",
@@ -149,52 +149,52 @@
         "rows": [
           [
             "120 ml",
-            "[R$ 46,90](https://lojaprohall.com.br/products/select-one-um-so-passo-120ml) (R$ 0,39 por ml)",
-            "[R$ 46,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-120ml) (R$ 0,39 por ml)"
+            "[R$ 54,90](https://lojaprohall.com.br/products/select-one-um-so-passo-120ml) (R$ 0,46 por ml)",
+            "[R$ 54,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-120ml) (R$ 0,46 por ml)"
           ],
           [
             "300 ml",
-            "[R$ 79,90](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) (R$ 0,27 por ml)",
+            "[R$ 109,90](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) (R$ 0,37 por ml)",
             "[R$ 99,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) (R$ 0,33 por ml)"
           ],
           [
             "1 L",
-            "[R$ 219,90](https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850) (R$ 0,22 por ml)",
-            "[R$ 229,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-1l) (R$ 0,23 por ml)"
+            "[R$ 269,90](https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850) (R$ 0,27 por ml)",
+            "[R$ 269,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-1l) (R$ 0,27 por ml)"
           ]
         ]
       },
       "postParagraphs": [
-        "O 120 ml custa o mesmo nas duas. A diferença aparece no 300 ml, em que a Select One sai R$ 20 mais barata, e quase some no 1 L, em que são R$ 10 de diferença em um litro. Nas duas, quanto maior o frasco, menor o preço por ml."
+        "Nessa leitura da Cyber Week, o frasco de 120 ml e o de 1 L custavam o mesmo nas duas linhas, e no de 300 ml a Burix One estava R$ 10 abaixo da Select One (invertendo a ordem vista em novembro). Como as promoções da loja mudam em poucos dias, refaça a conta na hora da compra e não escolha a química pela diferença de preço."
       ]
     },
     {
       "heading": "O que sai no carrinho com o CECILIAMC?",
       "paragraphs": [
         "O CECILIAMC é o código da Cecília na Prohall: até 10% OFF, em todas as formas de pagamento. As condições do [cupom Prohall](/cupons/prohall) estão na página da loja no nosso site, e o passo a passo de onde digitar, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar).",
-        "No teste, um frasco de 300 ml de cada linha somou R$ 179,80. O CECILIAMC tirou R$ 12,58 (7%) e deixou o pedido em R$ 167,22 antes do frete. Dividindo o desconto proporcionalmente, são R$ 74,31 pela Select One e R$ 92,91 pela Burix One."
+        "No teste de 4 de dezembro de 2026, juntamos um frasco de 300 ml de cada linha com o kit Force Hair: o subtotal de R$ 309,70 caiu para R$ 288,03 com o CECILIAMC (menos R$ 21,67, ou 7% antes do frete). Aplicando esse mesmo percentual, a Select One de 300 ml sai por cerca de R$ 102,21 e a Burix One de 300 ml, por R$ 92,91."
       ]
     },
     {
       "heading": "Uso profissional: o que isso quer dizer para você?",
       "paragraphs": [
         "As precauções das duas páginas trazem a indicação de uso profissional. Para a Select One, a loja é direta: não é para uso em casa, e a aplicação deve ser feita por cabeleireiro habilitado, que faz o teste de alergia e o de mecha antes.",
-        "Por isso o preço do 1 L, que parece o melhor por ml, só faz sentido para quem aplica em vários clientes. Na gestação e na amamentação, as duas páginas mandam procurar orientação antes: médica, na da Select One, e de um especialista, na da Burix One. Química recente no cabelo é conversa com o profissional que vai aplicar."
+        "Por isso o preço do 1 L, menor por mililitro, faz sentido para o profissional que atende vários clientes. Na gestação e na amamentação, as páginas mandam buscar orientação médica antes; na chegada do frasco, confira também os ativos declarados, as advertências e o número de processo da Anvisa no rótulo."
       ]
     },
     {
       "heading": "Vale o kit com as duas de 300 ml?",
       "paragraphs": [
-        "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml) por R$ 174,90 no dia da consulta. Comprando separado, as duas saem R$ 4,90 mais caras. É a conta de quem já decidiu usar as duas; para quem ainda compara, o kit não responde qual escolher."
+        "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml), listado a R$ 219,90 na consulta da Cyber Week. Na mesma data, os dois frascos avulsos somavam R$ 209,80 — R$ 10,10 a menos que o kit. Some os avulsos antes de fechar, e lembre que o combo só serve a um salão que trabalhe com as duas linhas."
       ]
     },
     {
       "heading": "Quem leva qual?",
       "paragraphs": [
-        "Se o cabeleireiro já trabalha com uma das duas, pergunte qual cabe no seu caso antes de comprar. Para outras linhas, veja [Prohall é boa?](/reviews/prohall-e-boa).",
-        "No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo."
+        "A decisão entre Select One e Burix One pertence ao cabeleireiro habilitado que vai avaliar a curvatura, o histórico químico do fio e o teste de mecha. Para conhecer as linhas de manutenção e lavagem da marca, veja [Prohall é boa?](/reviews/prohall-e-boa).",
+        "Quando o profissional já tiver indicado qual produto e tamanho comprar, digite CECILIAMC no campo “Código de desconto” no checkout do site oficial ou do aplicativo e confira a linha “Desconto no pedido”."
       ],
-      "emphasis": "Se o seu cabeleireiro já trabalha com uma das duas, eu seguiria a escolha dele; sem preferência, eu levaria a Select One de 300 ml, que sai R$ 20 mais barata que a Burix One no mesmo tamanho.",
+      "emphasis": "Eu não escolheria entre Select One e Burix One pelo preço do frasco: são produtos de uso profissional, então vale seguir a linha que o seu cabeleireiro domina e conferir o rótulo antes da sessão.",
       "links": [
         {
           "label": "Ir para a Prohall com o CECILIAMC",
@@ -212,11 +212,11 @@
       "bullets": [
         "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale nos frascos da Select One e da Burix One.",
         "Qual alisa mais, Select One ou Burix One? A Prohall não compara as duas. A página da Select One diz que o resultado depende da curvatura, do diagnóstico do profissional e do calor.",
-        "Qual a melhor, Select One ou Burix One? Pelo preço, a Select One sai mais barata no 300 ml e as duas ficam quase iguais no 1 L. Pelo resultado, não há dado: quem decide é o cabeleireiro que aplica.",
+        "Qual a melhor, Select One ou Burix One? A loja não publica comparação de resultado entre as duas, e os preços mudam conforme a campanha. Quem define qual usar é o cabeleireiro que avalia o seu fio e faz o teste de mecha.",
         "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. A página da Burix One de 300 ml também traz a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar.",
         "Select One e Burix One são para usar em casa? As páginas trazem a indicação de uso profissional, e a da Select One diz que a aplicação deve ser feita por cabeleireiro habilitado."
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

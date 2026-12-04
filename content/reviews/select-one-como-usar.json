@@ -80,7 +80,7 @@
         {
           "src": "/images/reviews/prohall/select-one-como-usar-equalize-mask-300g.webp",
           "alt": "Pote bordô da Equalize Mask de 300 g da Prohall, em fundo branco, em foto oficial da loja",
-          "caption": "Equalize Mask 300 g, a máscara que a página manda aplicar no fim. Foto: Prohall.",
+          "caption": "Equalize Mask, a máscara que a página manda aplicar no fim (a foto exibe o pote de 300 g; no link atual a loja anuncia 250 g). Foto: Prohall.",
           "objectFit": "contain",
           "aspectRatio": 1,
           "href": "https://lojaprohall.com.br/products/mascara-reconstrutora-neutralizante-equalize-mask-300g"
@@ -134,7 +134,7 @@
     },
     {
       "heading": "Vai comprar o frasco que o cabeleireiro indicou?",
-      "emphasis": "Se o cabeleireiro já indicou a Select One, eu levaria o frasco do tamanho que ele pedir, e não o que sai mais barato por ml, e conferiria o rótulo antes de pagar.",
+      "emphasis": "Se o cabeleireiro já indicou a Select One, eu levaria o frasco do tamanho que ele pedir, e não o maior só pelo preço por ml, conferindo o rótulo e o registro na Anvisa antes da sessão.",
       "paragraphs": [
         "Se o seu cabeleireiro pediu que você compre o frasco, o site oficial é a [Prohall](https://lojaprohall.com.br/). O CECILIAMC dá até 10% OFF, em todas as formas de pagamento. No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo."
       ],
@@ -160,5 +160,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

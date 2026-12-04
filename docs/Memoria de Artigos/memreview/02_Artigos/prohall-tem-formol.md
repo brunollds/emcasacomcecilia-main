@@ -167,15 +167,27 @@ GO do Bruno em 20/11/2026 (pauta 3 da rodada). Fatos em `prohall-fatos-2011.md` 
 
 ---
 
-## Dados do navegador (20/11/2026)
-- FAQ e descrição das páginas Select One, Burix One, Select Blond e BTX: Chrome, sem login, 20/11 (`prohall-faq-chrome-2011.md`).
-- Catálogo completo (299 itens): `products.json`, 20/11. Busca por "formol", "formald", "anvisa", "registro", "nocivo" e "hipoalerg": o formol aparece só no kit Select One 1 L + Extreme Repair, e no título do kit Select Care.
-- Composição (INCI): não aparece em nenhuma página lida. Número de registro ou notificação na Anvisa: não aparece em nenhuma página lida.
+## Dados do navegador (20/11/2026 e atualização Anvisa de 04/12/2026)
+- FAQ e descrição das páginas Select One, Burix One, Select Blond e BTX: Chrome, sem login, 20/11 (`prohall-faq-chrome-2011.md`) + conferência de consistência em 04/12: **atenção na `Burix One`**, pois `select-one-ou-burix-one` registra que a página da `Burix One 300 ml` traz `"sem formol"` (conferir tamanho a tamanho na redação para não contradizer o comparativo no ar).
+- Catálogo completo (299 itens): `products.json`, 20/11 e 04/12. Composição completa (INCI) e número de processo Anvisa (`25351...`) continuam ausentes das páginas de produto da loja.
+- **Norma vigente confirmada em `04/12/2026` (`anvisalegis.datalegis.net`, captura `anvisa-rdc-906-2024-art9-art24-0412.webp`):**
+  - **RDC nº 906, de 19/09/2024** (DOU 23/09/2024, vigente): o **art. 24 revogou expressamente a RDC nº 409/2020** e a RDC nº 765/2022 (não citar a RDC 409/2020 como norma vigente!).
+  - **Art. 9º da RDC nº 906/2024:** exige no rótulo de alisantes `"ATIVO(S):_______"` (em INCI, negrito e caixa alta), quadro `"ATENÇÃO! ... NÃO USAR EM CRIANÇAS, GRÁVIDAS E LACTANTES"`, descrição do teste de mecha (§ 1º), temperatura máxima da prancha (§ 2º), intervalo mínimo entre aplicações (§ 3º) e incompatibilidades (§ 4º).
+  - Página de orientação da Anvisa (`gov.br/anvisa/.../cosmeticos/alisantes`): alisantes exigem **registro Grau 2** (produto apenas *notificado* está irregular, mesmo exibindo processo `25351...`); formol e glutaral são proibidos como alisantes.
+- **Medida de fiscalização e registros Grau 2 consultados em `04/12/2026` (`anvisalegis.datalegis.net` e `consultas.anvisa.gov.br`, base `03/12/2026 23:00` — detalhes em [[prohall-reforco-fatos-0412]]):**
+  1. **Por que o CNPJ da loja (`24.815.160/0001-57`, `PH GROUP`) retorna `0` na Anvisa:** quem detém os registros fabris é a fabricante **`STOA INDUSTRIA COSMETICA LTDA` (`CNPJ 37.088.088/0001-55`, AFE `4.02426-9`, Macatuba/SP)**.
+  2. **`RE nº 579, de 13/02/2025`** (DOU 14/02/2025; rep. 28/05/2025; ret. 02/09/2025, Anexo Item 5 — `STOA`): determinou proibição e recolhimento de **5 processos antigos (2021–2023)** por terem sido **indevidamente notificados** (Grau 1/isento) sendo produtos Grau 2 (`BTX BLEND REPAIR PROHALL COSMETIC` `25351.296487/2021-08`, `BTX BLEND REPAIR BLOND PROHALL` `25351.488146/2022-30`, `PROTEIN BRAZILLIAN BURIX ONE` `25351.591868/2023-51`, `BRAZILLIAN PROTEIN PRO HALL BURIX ONE` `25351.591804/2023-51` e `COLLAGEN PROTEIN MÁSCARA SELECT ONE` `25351.591977/2023-79`).
+  3. **Quatro registros Grau 2 `ATIVO` em `#/cosmeticos/registrados/` (`STOA 37.088.088/0001-55`):**
+     - `SELECT ONE MASCARA CAPILAR ANTIFRIZZ` — proc. `25351.419181/2024-71` — reg. `424260021` — `ALISANTE PARA CABELOS - GRAU 2` — **`ATIVO`** (venc. `26/01/2034`).
+     - `BURIX ONE – MÁSCARA CAPILAR ANTIFRIZZ` — proc. `25351.273177/2024-50` — reg. `424260018` — `ALISANTE PARA CABELOS - GRAU 2` — **`ATIVO`** (venc. `16/09/2034`).
+     - `SELECT BLOND MASCARA CAPILAR ANTIFRIZZ` — proc. `25351.419179/2024-00` — reg. `424260020` — `ALISANTE PARA CABELOS - GRAU 2` — **`ATIVO`** (venc. `26/01/2034`).
+     - `BTX BLEND REPAIR` — proc. `25351.419176/2024-68` — reg. `424260022` — `ALISANTE PARA CABELOS - GRAU 2` — **`ATIVO`** (venc. `24/03/2035`). *(Em `#/cosmeticos/regularizados/`, há também três notificações `ATIVO` em nome de `BLEND REPAIR - PROHALL` / `PROHALL COSMETIC`: `25351.403113/2024-90`, `25351.453759/2024-18` e `25351.012609/2026-10`.)*
+  4. **Limitação que mantém a checagem do rótulo indispensável:** a consulta pública da Anvisa retorna `componenteFormula: null` (não mostra INCI nem qual ativo ácido consta na fórmula registrada), e o site da loja não informa qual processo `25351...` vem impresso em cada lote/embalagem. Por isso, o leitor precisa conferir no frasco recebido o campo `ATIVO(S):` e se o número `25351...` bate com o registro Grau 2 `ATIVO` em `consultas.anvisa.gov.br/#/cosmeticos/registrados/`.
+- **Nota técnica de template (`ReviewSidebar.tsx`):** `coupon: null` oculta o código no cabeçalho/texto, mas manter `affiliate: "prohall"` ainda renderiza o bloco lateral com link para `/cupons/prohall`. Se o Bruno quiser a página 100% sem chamada comercial, omitir `affiliate` (ou validar na página renderizada antes do merge).
 
-## Pendências de navegador
-- [PENDENTE: navegador] Consulta pública da Anvisa de produtos regularizados, para cada linha (Select One, Burix One, Select Blond, BTX), com o nome e o CNPJ 24.815.160/0001-57. Não acessível daqui.
-- [PENDENTE: navegador] Regra vigente da Anvisa sobre formol em alisantes e o que ela exige do rótulo. A redação lê em fonte oficial.
-- [PENDENTE: navegador] Se a loja publica o INCI em alguma página que não foi lida (ficha técnica em PDF, por exemplo). Não visto em 20/11.
+## Pendências restantes antes da redação
+- Decisão do Bruno após ver o resultado da Anvisa de 04/12 (abaixo).
+- Embalagem física (opcional, se o Bruno quiser foto autoral do rótulo traseiro com `ATIVO(S):` e processo `25351...`; sem embalagem, o artigo sai sem foto de composição e ensina a conferência com os números de registro oficiais lidos em 04/12).
 
 ---
 

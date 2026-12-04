@@ -112,14 +112,14 @@
     {
       "heading": "Pagamento e atendimento",
       "paragraphs": [
-        "No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20. O boleto é só à vista. O Pix também é aceito; no checkout que abrimos, o total com ele foi o mesmo do cartão, sem desconto a mais.",
+        "No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20. O boleto é só à vista. O Pix também é aceito; nos testes de checkout, não apareceu desconto extra no Pix além do cupom.",
         "A loja publica quatro canais: WhatsApp (14) 99905-2648, telefone (14) 3436-1028, e-mail contato@prohall.com.br e a central de ajuda, em central.prohall.com.br. O horário é de segunda a sexta, das 9h às 12h e das 14h às 17h."
       ]
     },
     {
       "heading": "O que dizem os clientes",
       "paragraphs": [
-        "No Reclame Aqui, o perfil Prohall Professional tem reputação Boa e nota 7,2 nos últimos seis meses, e Ótima, com nota 8,1, em doze, com todas as reclamações respondidas. O atraso na entrega é o problema mais citado. Os números por período e o que fazer para evitar cada queixa estão em [Prohall no Reclame Aqui](/reviews/prohall-reclame-aqui-nota-reputacao)."
+        "No Reclame Aqui, na consulta de 4 de dezembro de 2026, o perfil Prohall Professional tinha reputação Boa tanto nos últimos seis meses (nota 7,4, com 76,8% de solução) quanto em doze meses (nota 7,8), além do selo RA1000 nas abas de 2024, 2025 e Geral, com todas as queixas respondidas nos períodos recentes. O atraso na entrega é o problema mais citado, seguido por danos aos cabelos. Os números completos estão em [Prohall no Reclame Aqui](/reviews/prohall-reclame-aqui-nota-reputacao)."
       ]
     },
     {
@@ -153,5 +153,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

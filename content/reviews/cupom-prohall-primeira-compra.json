@@ -18,7 +18,7 @@
   "metaDescription": "Para a primeira compra na Prohall, use CECILIAMC: até 10% OFF no site e no app, somando com promoções. O mesmo código vale para quem já comprou.",
   "publishedAt": "12 de novembro de 2026",
   "publishedAtISO": "2026-11-12",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/prohall/cupom-prohall-primeira-compra-capa-v2.webp",
@@ -79,7 +79,7 @@
       ],
       "bullets": [
         "**Site e app.** O código vale no site oficial e no app da Prohall.",
-        "**Pagamento.** Vale em todas as formas de pagamento. No checkout, o total com o Pix foi o mesmo, sem desconto a mais. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
+        "**Pagamento.** Vale em todas as formas de pagamento. Nos testes de checkout, não apareceu desconto extra no Pix. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
         "**Promoção.** Soma com as promoções do site: o desconto entra sobre o preço promocional.",
         "**Frete grátis.** A partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste. O mínimo conta depois do cupom."
       ],
@@ -90,9 +90,9 @@
     {
       "heading": "Quanto fica, na primeira e na segunda compra?",
       "paragraphs": [
-        "No teste de 12 de novembro de 2026, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 com o CECILIAMC: R$ 26,64 a menos, ou 7%. Parte dos produtos já estava em promoção.",
-        "No reteste de 22 de novembro de 2026, o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) somaram R$ 279,70 e foram a R$ 260,13: de novo 7%. O valor do seu pedido aparece na linha “Desconto no pedido” do resumo, antes do pagamento.",
-        "Na segunda compra, o CECILIAMC vale de novo: ele serve para quem já comprou e pode ser usado em mais de uma compra, segundo a parceria, com a mesma conta."
+        "Nos testes anteriores no checkout, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 com o CECILIAMC (R$ 26,64 a menos), e outro de R$ 279,70 foi a R$ 260,13 (R$ 19,57 a menos): 7% em ambos, sobre produtos já em promoção.",
+        "Na verificação de 4 de dezembro de 2026, o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) somaram R$ 309,70 e caíram para R$ 288,03 (menos R$ 21,67, 7%). Na mesma data, a sacola com Biomask de 300 g e Shampoo Power passou de R$ 104,80 para R$ 97,47, mostrando na barra de Ubá (MG) que faltavam R$ 1,53 para o envio rápido grátis.",
+        "Na segunda compra, o CECILIAMC vale de novo: ele serve para quem já comprou e pode ser usado em mais de uma compra, segundo a parceria."
       ]
     },
     {

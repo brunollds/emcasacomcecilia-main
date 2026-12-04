@@ -28,12 +28,12 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Você vai aplicar com um cabeleireiro ou já tirou com a loja a dúvida sobre o uso em casa.",
-      "Você usa com frequência e vai gastar o pote de 1 kg inteiro, que sai mais barato por grama."
+      "Você conta com um cabeleireiro habilitado para aplicar ou já confirmou com a Prohall a orientação para o pote de 300 g.",
+      "Você quer comparar o rendimento declarado e o volume entre 300 g e 1 kg antes da compra."
     ],
     "skipIf": [
-      "Você quer aplicar em casa sem dúvida: a página do 300 g fala em casa e em cabeleireiro habilitado ao mesmo tempo.",
-      "Você precisa da composição completa: a lista de ingredientes só está no rótulo do pote, não no site."
+      "Você pretende aplicar sozinha sem tirar a dúvida antes: a página do 300 g fala em casa no título e em uso profissional mais abaixo.",
+      "Você exige a composição completa publicada no site: a lista de ingredientes e o processo na Anvisa ficam no rótulo do pote."
     ]
   },
   "cta": {
@@ -108,50 +108,50 @@
     {
       "heading": "O que conferir no rótulo antes de aplicar",
       "paragraphs": [
-        "A lista completa de ingredientes só está no rótulo do pote: a Prohall não a publica no site. Intervalo entre aplicações, teste de mecha e validade depois de aberto também não aparecem na página. A prancha só surge em respostas a clientes, fora do passo a passo.",
+        "A lista completa de ingredientes e o número de processo na Anvisa ficam no rótulo do pote: a Prohall não os publica na página do produto. Intervalo entre aplicações, teste de mecha e validade depois de aberto também não aparecem no anúncio. A prancha só surge em respostas a clientes, fora do passo a passo.",
         "Em dúvida de saúde do couro cabeludo ou do fio, a orientação é a do dermatologista."
       ],
       "checklist": {
         "title": "Conferir no rótulo antes de aplicar",
         "items": [
-          "Lista completa de ingredientes, se você tem alergia ou sensibilidade.",
-          "Intervalo recomendado entre as aplicações.",
-          "Prazo de validade depois de aberto.",
-          "Se há orientação de teste de mecha."
+          "Ativos declarados e lista completa de ingredientes, se você tem alergia ou sensibilidade.",
+          "Número de processo e registro na Anvisa impressos na embalagem.",
+          "Intervalo recomendado entre aplicações e prazo de validade depois de aberto.",
+          "Procedimento completo do teste de mecha e limite de temperatura."
         ]
       }
     },
     {
       "heading": "Qual tamanho escolher: 300 g ou 1 kg",
       "paragraphs": [
-        "O 1 kg custa menos por grama, e o 300 g custa menos para quem quer só começar."
+        "O pote de 1 kg sai um pouco abaixo por grama, enquanto o de 300 g exige desembolso menor para quem não precisa de um quilo de produto."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site da Prohall, 23/11.",
+        "caption": "Preço na Prohall em 4 de dezembro de 2026, durante a Cyber Week.",
         "headers": [
           "Tamanho",
           "Preço no site",
           "Preço por g",
-          "Com o CECILIAMC"
+          "Estimativa com 7% dos testes"
         ],
         "rows": [
           [
             "[BTX Blend Repair 300 g](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
-            "R$ 62,90",
-            "R$ 0,21 por g",
-            "R$ 58,50 (testado no carrinho)"
+            "R$ 59,90",
+            "R$ 0,20 por g",
+            "R$ 55,71"
           ],
           [
             "[BTX Blend Repair 1 kg](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
-            "R$ 149,90",
-            "R$ 0,15 por g",
-            "não testado"
+            "R$ 179,90",
+            "R$ 0,18 por g",
+            "R$ 167,31"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa: a diferença é de cerca de R$ 0,06 por grama a favor do 1 kg. Ela só vale se você usar o pote inteiro, e a validade depois de aberto não está na página. Segundo a loja, a tabela comparativa da página do 300 g fala em até 5 aplicações completas.",
-        "Quem aplica com profissional ou com frequência leva o 1 kg; quem vai testar leva o 300 g. A loja vende ainda kits com o BTX, como o de 300 g com a máscara Biomask; o preço e o conteúdo de cada um ficam na página do kit."
+        "Conta nossa, pelos preços da Cyber Week: a diferença caiu para cerca de R$ 0,02 por grama entre os dois potes, e os valores podem mudar quando a campanha acabar. A economia do pote grande só existe se o conteúdo inteiro for usado dentro da validade pós-abertura; na página do 300 g, a loja estima até 5 aplicações completas.",
+        "O pote de 1 kg é voltado à rotina de salão; para uso individual com cabeleireiro, o de 300 g evita sobra. Confira também se os kits com o BTX compensam no dia, somando os avulsos antes de fechar."
       ],
       "emphasis": "Eu só pediria depois de perguntar à loja se o uso em casa vale: a página diz as duas coisas, e essa resposta pesa mais na escolha do que a diferença por grama."
     },
@@ -184,5 +184,6 @@
         "Onde comprar o BTX Blend Repair? No site oficial da Prohall, com o código CECILIAMC no campo “Código de desconto”, no checkout."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-04"
 }

@@ -28,12 +28,12 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Você quer o BTX de 300 g da Prohall, o pote pequeno, tem cabeleireiro para aplicar e vai usar o CECILIAMC.",
-      "Você quer comparar tamanho e preço por grama antes de escolher onde comprar."
+      "Você conta com um cabeleireiro habilitado para avaliar o fio e aplicar o BTX da Prohall usando o código CECILIAMC no site oficial.",
+      "Você quer comparar o que cada página publica de ingredientes, precauções e tamanhos antes de conversar com o profissional."
     ],
     "skipIf": [
       "Seu cabelo é descolorido ou tem alisante: as precauções da página da Forever Liss proíbem o uso nesse caso.",
-      "Você pretende aplicar sem profissional: as duas lojas indicam uso profissional."
+      "Você pretende aplicar qualquer um dos dois sem profissional: ambas as lojas trazem indicação de uso profissional."
     ]
   },
   "cta": {
@@ -155,11 +155,11 @@
         "Conta nossa: o preço do dia no cartão dividido pelo peso do pote, arredondado para o centavo, a partir dos preços lidos nas páginas dos produtos."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site, 23/11, no cartão, sem Pix e sem frete. A coluna do CECILIAMC vale só na Prohall. Preço por grama é o preço do cartão dividido pelos gramas do pote.",
+        "caption": "Preço consultado em 4 de dezembro de 2026 (durante a Cyber Week na Prohall), no cartão, sem Pix e sem frete. A estimativa com CECILIAMC usa os 7% dos nossos testes.",
         "headers": [
           "Produto",
           "Pote",
-          "Com CECILIAMC",
+          "Com CECILIAMC (7% dos testes)",
           "Preço no cartão",
           "Preço por grama"
         ],
@@ -167,9 +167,9 @@
           [
             "Prohall BTX Blend Repair",
             "300 g",
-            "R$ 58,50 (R$ 0,20/g), testado no carrinho",
-            "[R$ 62,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
-            "R$ 0,21"
+            "R$ 55,71 (R$ 0,19/g, estimativa)",
+            "[R$ 59,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
+            "R$ 0,20"
           ],
           [
             "Forever Liss Máscara Volume Zero",
@@ -181,9 +181,9 @@
           [
             "Prohall BTX Blend Repair",
             "1 kg",
-            "Não testado",
-            "[R$ 149,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
-            "R$ 0,15"
+            "R$ 167,31 (R$ 0,17/g, estimativa)",
+            "[R$ 179,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
+            "R$ 0,18"
           ],
           [
             "Forever Liss Máscara Volume Zero",
@@ -195,8 +195,8 @@
         ]
       },
       "postParagraphs": [
-        "No pote pequeno, a Prohall leva 50 g a mais por R$ 3 a mais, e o grama sai R$ 0,03 mais barato. No pote grande, a Forever Liss sai R$ 20 mais barata e o grama custa R$ 0,02 a menos. Quem olha só o preço do pote vê a Forever Liss mais barata nos dois tamanhos e perde a ordem por grama no menor.",
-        "Os preços da tabela estão abaixo do preço cheio nas duas lojas. Pelo preço cheio que cada página mostra, a ordem por grama é a mesma da tabela: a Prohall sai mais barata no pote pequeno, e o pote de 1000 g da Forever Liss sai a R$ 0,21, abaixo dos R$ 0,22 do 1 kg da Prohall."
+        "Nessa leitura, os dois potes menores empatavam em R$ 59,90 no cartão, mas o da Prohall traz 50 g a mais (R$ 0,20 contra R$ 0,24 por grama). Já no pote de 1 kg, a Forever Liss saía R$ 50 abaixo e custava R$ 0,05 a menos por grama.",
+        "Como os valores da Prohall são da Cyber Week e os dois sites trabalham com promoções rotativas, confira os preços no dia da compra; pelo preço cheio exibido nas páginas, a ordem por grama se mantinha (Prohall menor no pote pequeno e Forever Liss menor no de 1 kg)."
       ],
       "images": [
         {
@@ -224,7 +224,7 @@
         "rows": [
           [
             "Parcelamento",
-            "BTX de 300 g em 3x de R$ 20,97 e BTX de 1 kg em 7x de R$ 21,41, sem juros",
+            "Até 10x sem juros com parcela mínima de R$ 20 (BTX 300 g em até 2x de R$ 29,95; 1 kg em até 8x de R$ 22,49 na leitura)",
             "Máscara de 250 g em 6x de R$ 9,98 e máscara de 1000 g em 10x de R$ 12,99, sem juros"
           ],
           [
@@ -235,21 +235,21 @@
         ]
       },
       "postParagraphs": [
-        "A Forever Liss informa 5% de desconto no Pix, que leva a máscara de 250 g a R$ 56,91 e a de 1000 g a R$ 123,41. Na Prohall, o total com Pix selecionado foi o mesmo do cartão. Esse desconto não entra na conta por grama."
+        "A Forever Liss informa 5% de desconto no Pix, levando a máscara de 250 g a R$ 56,91 e a de 1000 g a R$ 123,41. Na Prohall, nossos testes de checkout não mostraram desconto extra no Pix além do cupom."
       ]
     },
     {
       "heading": "O CECILIAMC na Prohall",
       "paragraphs": [
         "O CECILIAMC é o código da Cecília na Prohall, com até 10% OFF no site e no aplicativo, em todas as formas de pagamento, e só vale lá. As condições estão na página do [cupom Prohall](/cupons/prohall), e o passo a passo de onde digitar, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar). No checkout do site oficial, digite CECILIAMC em “Código de desconto” e toque em “Aplicar”.",
-        "No teste de checkout com o BTX de 300 g, o código tirou R$ 4,40 (7%) e o pedido passou de R$ 62,90 para R$ 58,50. Com isso, o grama fica em cerca de R$ 0,20, abaixo dos R$ 0,24 da máscara de 250 g no cartão. Só o BTX de 300 g passou pelo teste; no de 1 kg, o desconto pode ser diferente."
+        "Nos nossos testes de checkout na Prohall, o código aplicou 7% sobre produtos em promoção (como no carrinho de R$ 309,70 que caiu para R$ 288,03). Na estimativa com 7%, o BTX de 300 g de R$ 59,90 sairia por cerca de R$ 55,71 antes do frete; confira o valor exato no resumo do seu pedido."
       ]
     },
     {
       "heading": "Qual escolher por tamanho",
       "paragraphs": [
-        "A ordem do preço por grama muda entre o pote pequeno e o grande, e a tabela mostra a conta. O preço é dado de referência; quem decide é o uso. Quem tem cabeleireiro para aplicar e quer um pote só olha o BTX de 300 g da Prohall, e quem usa muito produto faz a conta do pote grande em cada loja, com as precauções da página ao lado.",
-        "Como as duas páginas indicam uso profissional, a pergunta que vem antes do preço é quem vai aplicar. Quem precisa da lista completa de ingredientes antes de comprar encontra hoje só a da Forever Liss; no BTX, ela está no rótulo do pote. Para o modo de uso do BTX, veja [como usar o BTX Blend Repair](/reviews/btx-blend-repair-prohall-como-usar); para as outras linhas da marca, [Prohall é boa?](/reviews/prohall-e-boa)."
+        "Como as duas páginas indicam uso profissional e divergem nos ativos e nas restrições, a escolha não deve ser feita pelo preço do pote: quem avalia compatibilidade com o seu fio é o cabeleireiro, especialmente se houver descoloração ou alisante prévio (proibidos nas precauções da Forever Liss).",
+        "Quem exige ler a lista completa de ingredientes antes de comprar encontra o texto publicado na página da Forever Liss; no BTX da Prohall, os ingredientes completos e o processo na Anvisa são conferidos no rótulo físico. Veja também [como usar o BTX Blend Repair](/reviews/btx-blend-repair-prohall-como-usar) e [Prohall é boa?](/reviews/prohall-e-boa)."
       ],
       "emphasis": "Antes do preço por grama, leia as precauções da página e decida quem vai aplicar: as duas lojas indicam uso profissional, e a página da Forever Liss proíbe o uso em cabelo descolorido ou com alisante.",
       "links": [
@@ -275,5 +275,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-04"
 }

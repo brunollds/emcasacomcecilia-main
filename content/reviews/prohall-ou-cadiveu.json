@@ -70,10 +70,10 @@
     {
       "heading": "Os dois produtos lado a lado",
       "paragraphs": [
-        "O BTX custa menos por frasco com o CECILIAMC e vem em pote maior; a Bye Bye Frizz tem a lista de ingredientes na página. A tabela põe lado a lado o que cada loja declara."
+        "Os dois produtos cumprem etapas diferentes e vêm em medidas distintas (gramas na Prohall e mililitros na Cadiveu), enquanto a Cadiveu publica a lista completa de ingredientes na página. Veja lado a lado o que cada loja informa:"
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site de cada loja, 23/11. A linha do cupom é o teste no carrinho. O volume é o declarado na página.",
+        "caption": "Preços consultados nos sites oficiais em 4 de dezembro de 2026 (durante a Cyber Week na Prohall). A linha do cupom usa os 7% verificados nos nossos testes.",
         "headers": [
           "O que a página diz",
           "Prohall: BTX Blend Repair 300 g",
@@ -81,13 +81,13 @@
         ],
         "rows": [
           [
-            "Preço do dia",
-            "R$ 62,90",
+            "Preço consultado",
+            "R$ 59,90",
             "R$ 63,90"
           ],
           [
-            "Com o CECILIAMC (teste no carrinho)",
-            "R$ 58,50",
+            "Com o CECILIAMC (7% dos testes)",
+            "R$ 55,71 (estimativa)",
             "Não se aplica"
           ],
           [
@@ -146,18 +146,18 @@
     {
       "heading": "Preço do frasco, com o volume ao lado",
       "paragraphs": [
-        "Compare o frasco pelo volume escrito, e não por grama ou por ml: o BTX vem em gramas e a Bye Bye Frizz, em mililitros. Dentro da Prohall a conta existe: o pote de 300 g, a R$ 62,90, sai a cerca de R$ 0,21 por grama, e o de 1 kg, a R$ 149,90, a cerca de R$ 0,15.",
-        "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF no site oficial. No nosso teste de checkout com o BTX de 300 g, o preço foi de R$ 62,90 para R$ 58,50, antes do frete: 7%. O código é só da Prohall.",
-        "O preço do BTX é o da campanha de novembro e pode subir quando ela acabar; o da Bye Bye Frizz não estava em promoção. Confira os dois antes de comprar."
+        "Compare o frasco pelo volume escrito, e não por grama ou por ml: o BTX vem em gramas e a Bye Bye Frizz, em mililitros. Dentro da Prohall, na mesma consulta da Cyber Week, o pote de 300 g (R$ 59,90) saía a cerca de R$ 0,20 por grama, e o de 1 kg (R$ 179,90), a R$ 0,18.",
+        "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF no site oficial e no app; nos nossos testes de checkout, o desconto aplicado foi de 7% (o que deixaria o pote de 300 g em cerca de R$ 55,71 antes do frete). O código vale só na Prohall.",
+        "Os valores da Prohall foram lidos durante a Cyber Week e podem mudar ao fim da campanha; confira preço e disponibilidade nos dois sites no dia da compra."
       ]
     },
     {
       "heading": "Os kits do BTX",
       "paragraphs": [
-        "O kit do BTX compensa pouco: a economia sobre os itens avulsos é de R$ 2,90 a R$ 9,90. A tabela mostra o que a página de cada kit informa."
+        "Na leitura da Cyber Week, os kits do BTX não traziam vantagem sobre comprar separado: um saía mais caro que os avulsos e o outro ficava praticamente no mesmo preço."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site da Prohall, 23/11, sem cupom.",
+        "caption": "Mesma leitura de preços na Prohall (Cyber Week), sem cupom.",
         "headers": [
           "Kit",
           "Preço do dia",
@@ -166,24 +166,24 @@
         "rows": [
           [
             "[Kit BTX 300 g e Biomask 300 g](https://lojaprohall.com.br/products/kit-btx-organico-blend-repair-mascara-biomask-2x300g)",
-            "R$ 119,90",
+            "R$ 148,90",
             "BTX Blend Repair e máscara Biomask, de 300 g cada"
           ],
           [
             "[Kit BTX 1 kg e Âmbar Oil 60 ml](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg-oleo-finalizador-ambar-oil)",
-            "R$ 209,90",
+            "R$ 259,90",
             "BTX Blend Repair e óleo finalizador"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa, pelos preços do dia: o kit do BTX de 300 g com a Biomask sai R$ 2,90 abaixo dos dois avulsos (R$ 62,90 mais R$ 59,90, ou R$ 122,80), e o kit do BTX de 1 kg com o Âmbar Oil, R$ 9,90 abaixo (R$ 149,90 mais R$ 69,90, ou R$ 219,80)."
+        "Conta nossa, pelos preços da mesma data: os avulsos do primeiro kit somavam R$ 129,80 (R$ 59,90 do BTX de 300 g mais R$ 69,90 da Biomask de 300 g), R$ 19,10 abaixo do kit. Já no kit de 1 kg com o Âmbar Oil (R$ 179,90 mais R$ 79,90 = R$ 259,80), o kit e os dois avulsos tinham praticamente o mesmo preço."
       ]
     },
     {
       "heading": "Secar sem Frizz e Liso Mágico: o shampoo do dia a dia",
       "paragraphs": [
-        "Se a dúvida é a linha do dia a dia e não a selagem, o shampoo é o item que dá para comparar direto: o [shampoo da Secar sem Frizz](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave), da Prohall, custa R$ 59,90 em 250 ml, e o do Liso Mágico, da Cadiveu, R$ 45,90 em 250 ml. Os outros itens da linha da Prohall estão em [Secar sem Frizz da Prohall](/reviews/secar-sem-frizz-prohall)."
+        "Se a dúvida é a lavagem do dia a dia e não a selagem, dá para olhar o shampoo de 250 ml de cada marca: na leitura da Cyber Week, o [shampoo da Secar sem Frizz](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave), da Prohall, estava a R$ 69,90, contra R$ 45,90 listados no shampoo de 250 ml da Cadiveu. Os demais itens da linha estão em [Secar sem Frizz da Prohall](/reviews/secar-sem-frizz-prohall)."
       ]
     },
     {
@@ -233,9 +233,9 @@
     {
       "heading": "Qual levar, por perfil",
       "paragraphs": [
-        "Se você tem um cabeleireiro para aplicar, ou já confirmou com a Prohall o uso em casa, o BTX sai por R$ 58,50 com o CECILIAMC, em pote de 300 g, contra R$ 63,90 da Bye Bye Frizz em 200 ml. Se você só compra com a lista completa de ingredientes na página, a Cadiveu publica a da Bye Bye Frizz, e a Prohall deixa a do BTX no rótulo. Quem quer um pote maior encontra o BTX também em 1 kg."
+        "A escolha depende da etapa que você procura, e não da diferença de centavos ou reais do dia: a Bye Bye Frizz é descrita pela Cadiveu como finalizador sem enxágue e traz a lista completa de ingredientes na página; o BTX da Prohall é tratamento de pausa de 40 a 60 minutos e enxágue, com indicação de uso profissional no rótulo e composição impressa na embalagem."
       ],
-      "emphasis": "Eu não compraria o BTX para aplicar sozinha sem antes perguntar à Prohall se o pote de 300 g é para casa. Com a resposta, a conta fica simples: frasco, volume e o código.",
+      "emphasis": "Eu decidiria pela função do produto e por quem vai aplicar: finalizador diário sem enxágue é o papel da Bye Bye Frizz; para o BTX de pausa e escova, eu confirmaria antes com o cabeleireiro e leria o rótulo.",
       "links": [
         {
           "label": "Ir para a Prohall com o CECILIAMC",
@@ -254,10 +254,11 @@
         "O BTX da Prohall é igual à selagem da Cadiveu? As duas lojas usam o nome selagem, mas, segundo as páginas, são etapas diferentes: a Prohall fala em pausa, enxágue e escova, e a Cadiveu, em finalização sem enxágue, com o calor para potencializar.",
         "O BTX Blend Repair é para casa ou para salão? A página do pote de 300 g se contradiz: o título diz “Antifrizz em Casa”, e o bloco institucional e o rótulo dizem uso profissional. Confirme com a Prohall e leia o rótulo antes de aplicar.",
         "A Cadiveu tem progressiva? Na loja oficial não encontramos a progressiva à venda. Isso não quer dizer que a marca não a fabrique: confirme com a Cadiveu.",
-        "Qual é o cupom da Prohall? O CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No nosso teste com o BTX de 300 g, o desconto foi de 7%.",
+        "Qual é o cupom da Prohall? O CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Nos nossos testes de checkout, o desconto aplicado foi de 7%.",
         "Dá para comparar o preço da Prohall e da Cadiveu por grama ou por ml? Não entre o BTX e a Bye Bye Frizz, porque um vem em gramas e o outro em mililitros. Compare o preço do frasco com o volume ao lado.",
         "Onde comprar a Prohall e a Cadiveu? Na loja oficial de cada marca. O CECILIAMC vale no site e no aplicativo da Prohall."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-04"
 }

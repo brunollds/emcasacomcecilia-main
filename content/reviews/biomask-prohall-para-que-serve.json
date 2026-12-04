@@ -15,7 +15,7 @@
     "url": "/sobre"
   },
   "description": "A linha Biomask da Prohall: o que a loja indica para a máscara, o shampoo, o condicionador e a ampola, o modo de uso de cada uma e o preço por grama de cada tamanho.",
-  "metaDescription": "CECILIAMC dá até 10% na Prohall. Veja como usar a máscara Biomask e a ampola e compare o preço do pote de 500 g, do de 300 g e do sachê.",
+  "metaDescription": "CECILIAMC dá até 10% na Prohall. Veja como usar a máscara Biomask e a ampola e compare o preço do pote de 450 g, do de 300 g e do sachê.",
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
   "draft": false,
@@ -32,7 +32,7 @@
       "Você quer seguir o passo a passo que a própria loja publica, com shampoo, máscara e ampola."
     ],
     "skipIf": [
-      "Você quer só experimentar: o pote de 500 g só compensa para quem usa toda semana.",
+      "Você quer só experimentar: o pote de 450 g só compensa para quem usa a máscara com frequência.",
       "Você precisa da composição completa: as páginas não trazem a lista inteira de ingredientes."
     ]
   },
@@ -63,17 +63,17 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Prohall indica a máscara Biomask para cabelo seco e danificado. A indicação dos potes é deixar agir por cinco minutos. O sachê tem outra orientação de tempo, e a ampola precisa ser diluída. Se você já usa a máscara com frequência, o pote de 500 g tem o menor preço por grama. No site oficial, o cupom CECILIAMC dá até 10% OFF."
+        "A Prohall indica a máscara Biomask para cabelo seco e danificado, com pausa de cinco minutos nos potes, outra faixa de tempo no sachê e diluição em água na ampola. Para quem já usa toda semana, o pote de 450 g costuma ter o menor custo por grama. No site oficial, o cupom CECILIAMC dá até 10% OFF."
       ]
     },
     {
       "heading": "O que é a Biomask e quanto custa cada tamanho",
       "paragraphs": [
         "A loja vende a máscara como hidratação para cabelo seco e danificado e a indica para todos os tipos de cabelo, com química ou em transição. Os ativos que ela lista são proteína de trigo e manteiga de karité, sem quantidade.",
-        "Em volta da máscara, a linha tem shampoo e condicionador de 300 ml, com óleo de coco e ácido lático como ativos listados, e a ampola de 15 ml. A máscara vem em pote de 300 g e de 500 g e em sachê de 50 g. Existe ainda uma mini máscara de 50 g, fora da tabela."
+        "Em volta da máscara, a linha tem shampoo e condicionador de 300 ml, com óleo de coco e ácido lático como ativos listados, e a ampola de 15 ml. A máscara sai em pote de 300 g, em pote de 450 g (endereço para o qual a loja redirecionou o antigo anúncio de 500 g, embora ainda exiba fotos da embalagem anterior) e em sachê de 50 g."
       ],
       "comparisonTable": {
-        "caption": "Preços na Prohall em 20 de novembro de 2026, antes de aplicar o cupom.",
+        "caption": "Preços na Prohall em 4 de dezembro de 2026, durante a Cyber Week, antes de aplicar o cupom.",
         "headers": [
           "Máscara",
           "Tamanho",
@@ -84,20 +84,20 @@
           [
             "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-explosao-de-brilho-300g)",
             "300 g",
-            "R$ 59,90",
-            "R$ 0,20 por g"
+            "R$ 69,90",
+            "R$ 0,23 por g"
           ],
           [
-            "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-500g)",
-            "500 g",
-            "R$ 74,90",
-            "R$ 0,15 por g"
+            "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-450g)",
+            "450 g",
+            "R$ 89,90",
+            "R$ 0,20 por g"
           ],
           [
             "[Sachê Biomask](https://lojaprohall.com.br/products/sache-mascara-de-hidratacao-biomask)",
             "50 g",
-            "R$ 11,90",
-            "R$ 0,24 por g"
+            "R$ 19,90",
+            "R$ 0,40 por g"
           ]
         ]
       },
@@ -105,10 +105,10 @@
         {
           "src": "/images/reviews/prohall/biomask-prohall-para-que-serve-mascara-500g.webp",
           "alt": "Pote cinza-esverdeado da máscara Biomask de 500 g da Prohall, com tampa da mesma cor, em foto oficial da loja",
-          "caption": "Máscara Biomask 500 g, o maior pote da linha. Foto: Prohall.",
+          "caption": "Máscara Biomask no pote maior da linha (o link atual anuncia 450 g, mantendo a foto da embalagem anterior de 500 g). Foto: Prohall.",
           "objectFit": "contain",
           "aspectRatio": 1,
-          "href": "https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-500g"
+          "href": "https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-450g"
         }
       ]
     },
@@ -125,12 +125,12 @@
           [
             "[Shampoo Biomask](https://lojaprohall.com.br/products/shampoo-home-care-biomask-300ml)",
             "300 ml",
-            "R$ 44,90"
+            "R$ 54,90"
           ],
           [
             "[Condicionador Biomask](https://lojaprohall.com.br/products/condicionador-home-care-biomask-300ml)",
             "300 ml",
-            "R$ 44,90"
+            "R$ 54,90"
           ],
           [
             "[Ampola Biomask](https://lojaprohall.com.br/products/ampola-hidratacao-intensa-biomask-15ml)",
@@ -175,8 +175,8 @@
     {
       "heading": "Sachê ou pote: a diferença por grama",
       "paragraphs": [
-        "O pote de 500 g é o mais barato por grama, e o sachê, o mais caro: entre os dois, a diferença é de R$ 0,09 por grama.",
-        "O sachê serve a quem quer só conhecer o produto ou levar na mala. Pela página, ele é usado do comprimento às pontas, evitando a raiz, de 5 a 10 minutos. Já o pote de 500 g só compensa se você for usar a máscara de 1 a 2 vezes por semana, como a loja indica, até o fim.",
+        "Na leitura da Cyber Week, o pote de 450 g tinha o menor valor por grama (R$ 0,20), perto dos R$ 0,23 do pote de 300 g e metade dos R$ 0,40 do sachê. Como os valores mudam conforme a promoção vigente, vale conferir na loja no dia.",
+        "O sachê serve a quem quer só conhecer o produto ou levar na mala. Pela página, ele é usado do comprimento às pontas, evitando a raiz, de 5 a 10 minutos. Já o pote de 450 g faz sentido se você for usar a máscara de 1 a 2 vezes por semana até o fim.",
         "No shampoo, a loja diz que o frasco de 300 ml rende cerca de 2 meses de uso diário. É a estimativa da loja."
       ]
     },
@@ -190,10 +190,10 @@
     {
       "heading": "Qual tamanho levar e quanto sai com o código",
       "paragraphs": [
-        "O pote de 500 g custa menos por grama. O sachê tem o menor preço para experimentar e leva a orientação de uso na própria embalagem.",
-        "O CECILIAMC vale até 10% na Prohall, e nos nossos testes o carrinho mostrou 7%. Conta nossa: com os 7% dos testes, o pote de 500 g, de R$ 74,90, ficaria em cerca de R$ 69,66. É estimativa; o valor certo aparece no resumo do pedido. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. As condições estão na página do [cupom Prohall](/cupons/prohall), e o passo a passo, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
+        "A escolha do tamanho depende da frequência de uso: quem já inclui hidratação toda semana aproveita o pote maior, e quem quer testar sem abrir uma embalagem grande começa pelo sachê.",
+        "O CECILIAMC vale até 10% na Prohall, e nos nossos testes o carrinho mostrou 7%. Conta nossa: com os 7% dos testes sobre o preço da Cyber Week, o pote de 450 g (R$ 89,90) ficaria em cerca de R$ 83,61, e no teste real da sacola o pote de 300 g entrou na combinação de R$ 104,80 por R$ 97,47. Digite CECILIAMC em “Código de desconto” no site ou no app. Mais detalhes no [cupom Prohall](/cupons/prohall) e em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
       ],
-      "emphasis": "Para quem já usa máscara toda semana, eu levaria o pote de 500 g, o mais barato por grama. Para só conhecer a textura, eu começaria pelo sachê de 50 g.",
+      "emphasis": "Para quem já usa máscara toda semana, eu escolheria o pote de 450 g pela durabilidade na rotina. Para só conhecer a textura sem risco de sobrar produto aberto, eu começaria pelo sachê de 50 g.",
       "links": [
         {
           "label": "Ir para a Prohall com o CECILIAMC",
@@ -214,9 +214,9 @@
         "Biomask Prohall: como usar a máscara? Depois do shampoo Biomask, com os fios úmidos, aplique mecha por mecha, penteie até uniformizar, deixe 5 minutos e enxágue. A loja indica de 1 a 2 vezes por semana.",
         "Ampola Biomask: como usar? A Prohall orienta misturar partes iguais de água e de ampola em um recipiente não metálico. Aplique nos fios limpos e úmidos, deixe cinco minutos e enxágue.",
         "Qual a composição da Biomask? As páginas listam só alguns ativos: proteína de trigo e manteiga de karité na máscara, óleo de coco e ácido lático no shampoo e no condicionador. A lista completa está no rótulo.",
-        "Quanto custa a máscara Biomask? Depende do tamanho: há pote de 300 g, pote de 500 g e sachê de 50 g, com os preços na tabela do início. O pote de 500 g é o mais barato por grama."
+        "Quanto custa a máscara Biomask? Depende do tamanho (sachê de 50 g, pote de 300 g ou pote de 450 g) e da promoção vigente no site; veja os valores consultados e a conta por grama na tabela do início."
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

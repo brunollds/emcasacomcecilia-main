@@ -28,12 +28,12 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "Leve os itens avulsos se você quer montar o protocolo: nos preços desta semana de promoção, os cinco do kit saem mais em conta separados.",
+      "Leve os itens avulsos se você quer montar o protocolo pagando menos do que no Kit Completo nos preços promocionais consultados.",
       "Leve só o leave-in se você quer entrar na linha pelo item mais barato, em spray e sem enxágue.",
       "Leve o Kit Completo se você quer tudo numa compra só e a ordem de uso já definida pela loja, e aceita pagar a mais por isso."
     ],
     "skipIf": [
-      "Passe no Kit Completo se a razão é economizar nos preços desta semana de promoção, ou se você conta com o leave-in dentro dele: ele não vem.",
+      "Passe no Kit Completo se a ideia é economizar sem somar antes os avulsos, ou se você conta com o leave-in dentro dele: ele não vem.",
       "Passe na linha se o que você procura é secar o cabelo mais rápido: o que a loja descreve é controle de frizz.",
       "Passe no pré-shampoo se o couro cabeludo é sensível ou irritado: a loja o descreve como esfoliante, e a dúvida é do dermatologista."
     ]
@@ -65,7 +65,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Secar sem Frizz é a linha da Prohall para quem deixa o cabelo secar sem secador e quer menos frizz: seis itens, do pré-shampoo ao óleo. O Kit Completo leva cinco deles, sem o leave-in. Nos preços desta semana, montar os cinco avulsos sai mais em conta que o kit; a conta está abaixo, e o cupom CECILIAMC dá até 10% OFF no site."
+        "A Secar sem Frizz é a linha da Prohall para quem deixa o cabelo secar sem secador e quer menos frizz: seis itens, do pré-shampoo ao óleo. O Kit Completo leva cinco deles, sem o leave-in. Na consulta da Cyber Week, somar os cinco avulsos saía mais em conta que o kit; veja a conta abaixo e use o cupom CECILIAMC para até 10% OFF."
       ]
     },
     {
@@ -82,7 +82,7 @@
         "A loja informa: a tabela junta o que a descrição de cada item diz e o preço. Para as outras linhas da marca, veja [Prohall é boa?](/reviews/prohall-e-boa)."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site, 23/11, sem cupom.",
+        "caption": "Preço na Prohall em 4 de dezembro de 2026, durante a Cyber Week, sem cupom.",
         "headers": [
           "Item",
           "O que a loja diz",
@@ -92,27 +92,27 @@
           [
             "[Pré-Shampoo 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-pre-shampoo)",
             "Esfoliante de couro cabeludo; lista niacinamida, pantenol, ácido lático e melaleuca",
-            "R$ 59,90"
+            "R$ 69,90"
           ],
           [
             "[Shampoo de Limpeza Suave 250 ml](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave)",
             "Limpeza suave antifrizz; é o segundo passo da sequência do kit",
-            "R$ 59,90"
+            "R$ 69,90"
           ],
           [
             "[Máscara de Blindagem Antifrizz 250 g](https://lojaprohall.com.br/products/secar-sem-frizz-mascara-antifrizz)",
             "“Seca Alinhado Sem Calor”; lista óleo de coco, pantenol, ácido hialurônico e proteína de trigo",
-            "R$ 69,90"
+            "R$ 79,90"
           ],
           [
             "[Sérum de Vitrificação 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-serum-vitrificacao)",
             "Para fios úmidos, antes de escova, secador ou chapinha, ou para fios secos",
-            "R$ 49,90"
+            "R$ 59,90"
           ],
           [
             "[Óleo de Blindagem 60 ml](https://lojaprohall.com.br/products/secar-sem-frizz-oleo-de-blindagem)",
             "“Passo final do protocolo”; blend de silicones, óleo de camelina e vitamina E; “efeito Glass Finish”",
-            "R$ 34,90"
+            "R$ 39,90"
           ],
           [
             "[Leave-In 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-controle-de-frizz-e-protecao-sem-uso-de-secador-200ml)",
@@ -155,7 +155,7 @@
         "O Kit Completo leva cinco itens, e o leave-in não é um deles. Conta nossa, pelos preços das páginas, sem cupom: os mesmos cinco itens comprados separados saem mais baratos que o kit, e com o leave-in a mais a compra ainda fica abaixo do preço do kit."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site, 23/11, antes do frete.",
+        "caption": "Mesma leitura de preços no site (Cyber Week), antes do frete e do cupom.",
         "headers": [
           "Compra",
           "O que leva",
@@ -165,28 +165,28 @@
           [
             "[Kit Completo](https://lojaprohall.com.br/products/kit-completo-secar-sem-frizz)",
             "Pré-shampoo, shampoo, máscara, sérum e óleo",
-            "R$ 319,90"
+            "R$ 369,90"
           ],
           [
             "Os mesmos cinco, avulsos",
             "Pré-shampoo, shampoo, máscara, sérum e óleo",
-            "R$ 274,50"
+            "R$ 319,50"
           ],
           [
             "Os cinco avulsos e o leave-in",
             "Os seis itens da linha",
-            "R$ 304,40"
+            "R$ 349,40"
           ],
           [
             "Diferença",
             "Kit menos os cinco avulsos",
-            "R$ 45,40"
+            "R$ 50,40"
           ]
         ]
       },
       "postParagraphs": [
-        "Os avulsos estão em promoção mais funda que o kit. Quando a promoção acabar, refaça a soma: a conta pode virar.",
-        "A Prohall tem ainda dois kits que juntam um item da linha com produtos de outras: o [Leave-In + Absolut One](https://lojaprohall.com.br/products/kit-leave-in-secar-sem-frizz-mascara-absolut-one), a R$ 119,90, com a Absolut One no passo 1 e o leave-in no passo 2, e o [Trio Finalizador](https://lojaprohall.com.br/products/trio-finalizador-para-nutricao-blindagem-e-brilho-espelhado-ambar-oil-oleo-de-blindagem-secar-sem-frizz-absolut-oil), a R$ 139,90, com Absolut Oil, Âmbar Oil e Óleo de Blindagem, nessa ordem."
+        "Esses valores são da Cyber Week e mudam quando a campanha acaba: refaça a soma no dia da compra para ver se os avulsos continuam abaixo do kit.",
+        "A Prohall vende ainda dois combos que cruzam itens de outras linhas: na mesma consulta, o [Leave-In + Absolut One](https://lojaprohall.com.br/products/kit-leave-in-secar-sem-frizz-mascara-absolut-one) saía a R$ 149,90 (acima dos dois comprados separados), e o [Trio Finalizador](https://lojaprohall.com.br/products/trio-finalizador-para-nutricao-blindagem-e-brilho-espelhado-ambar-oil-oleo-de-blindagem-secar-sem-frizz-absolut-oil), com Absolut Oil, Âmbar Oil e Óleo de Blindagem, estava a R$ 99,90."
       ],
       "images": [
         {
@@ -217,11 +217,11 @@
     {
       "heading": "Qual comprar: um item, o protocolo ou o kit",
       "paragraphs": [
-        "Quem quer um item só começa pelo leave-in, o mais barato da linha, em spray e sem enxágue. Quem prefere finalizar compra o óleo, que a loja põe no fim da rotina.",
-        "Quem quer o protocolo inteiro monta os cinco passos avulsos e decide à parte se leva o leave-in. Quem já tem shampoo compra só os itens que faltam.",
-        "O pré-shampoo é o item que a loja descreve como esfoliante de couro cabeludo. Couro cabeludo sensível, irritado ou com ferida é assunto do dermatologista, antes de qualquer esfoliante."
+        "Quem quer testar um único item sem enxágue começa pelo leave-in em spray, ou pelo óleo de blindagem se busca apenas finalização de pontas.",
+        "Para levar o protocolo completo, a leitura da Cyber Week mostrou o Kit Completo R$ 50,40 acima da soma dos mesmos cinco itens avulsos (e sem incluir o leave-in); como os preços promocionais mudam, vale refazer a conta no carrinho antes de pagar.",
+        "O pré-shampoo é descrito pela loja como esfoliante de couro cabeludo: se houver sensibilidade, irritação ou ferida, consulte o dermatologista antes de usar."
       ],
-      "emphasis": "Nos preços desta semana de promoção, some os avulsos antes de pagar o kit: a conta fecha a favor de quem monta o próprio protocolo, e o leave-in é o item mais barato da linha.",
+      "emphasis": "Antes de fechar o Kit Completo, eu somaria os cinco avulsos na sacola e conferiria se o leave-in ficou de fora: na campanha consultada, montar separado custava menos até levando os seis itens.",
       "links": [
         {
           "label": "Ir para a Prohall com o CECILIAMC",
@@ -244,5 +244,6 @@
         "Onde comprar a Secar sem Frizz da Prohall? No site oficial da Prohall, com o CECILIAMC no campo Código de desconto do checkout."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-04"
 }

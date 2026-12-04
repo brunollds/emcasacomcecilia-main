@@ -80,9 +80,9 @@
     {
       "heading": "Quanto o cupom tira: até 10% ou 7%?",
       "paragraphs": [
-        "O CECILIAMC é um cupom de até 10%, e o percentual varia por produto. Num teste em 12 de novembro de 2026, num carrinho de quatro itens, o código tirou R$ 26,64 de R$ 380,70 e o total caiu para R$ 354,06: 7%.",
-        "Num reteste em 22 de novembro de 2026, com o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml), o subtotal foi de R$ 279,70, o desconto de R$ 19,57 e o total de R$ 260,13: de novo 7%, sobre preços que já estavam em promoção.",
-        "Aplicamos o código em outros carrinhos, com produtos a preço cheio e em promoção, e o desconto também foi de 7%. Os testes não cobrem o catálogo inteiro, por isso não dá para dizer quais produtos chegam aos 10%.",
+        "O CECILIAMC é um cupom de até 10%, e o percentual varia por produto. Nos testes anteriores da parceria, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 (menos R$ 26,64), e outro com três itens em promoção passou de R$ 279,70 para R$ 260,13 (menos R$ 19,57): 7% nos dois casos.",
+        "Em 4 de dezembro de 2026, repetimos o teste com o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml): o subtotal de R$ 309,70 recebeu R$ 21,67 de desconto e fechou em R$ 288,03, de novo 7%.",
+        "Testamos o código também em outros itens do catálogo e o percentual seguiu em 7%. Como a verificação não cobre todos os produtos da loja, não dá para afirmar quais chegam aos 10%.",
         "O valor exato do seu pedido aparece na linha “Desconto no pedido” do resumo, antes do pagamento."
       ],
       "images": [
@@ -106,12 +106,12 @@
       "heading": "O cupom soma com promoção, Pix, frete e cashback?",
       "bullets": [
         "**Promoção do site.** Soma. O desconto entra sobre o preço promocional: no carrinho do teste, o kit Shampoo + Condicionador Absolut One estava de R$ 149,90 por R$ 89,90, e o código entrou em cima.",
-        "**Forma de pagamento.** O cupom vale em todas as formas de pagamento. Com o Pix selecionado no checkout, o total foi o mesmo: não apareceu desconto a mais. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
+        "**Forma de pagamento.** O cupom vale em todas as formas de pagamento. Nos testes de checkout, não apareceu desconto extra no Pix além do código. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
         "**Frete grátis.** Depende da região: a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste. O mínimo conta depois do cupom.",
         "**Cashback da loja.** O cupom de cashback da Prohall não junta com outros cupons, segundo a loja: ele não entra no mesmo pedido que o CECILIAMC."
       ],
       "postParagraphs": [
-        "Um exemplo de conta para o frete: um carrinho de R$ 104 passa do mínimo do Sudeste, mas com 7% de desconto cai para R$ 96,72 e fica abaixo dele. Perto do mínimo, aplique o código, informe o CEP e veja o frete antes de pagar."
+        "Na prática, em 4 de dezembro de 2026, juntamos a Biomask de 300 g (R$ 69,90) e o Shampoo Power (R$ 34,90) na sacola: os R$ 104,80 caíram para R$ 97,47 com o CECILIAMC (menos R$ 7,33), e para Ubá (MG) a barra passou a mostrar que faltavam R$ 1,53 para o envio rápido grátis, com o frete do pedido ainda a calcular no checkout."
       ]
     },
     {
@@ -156,7 +156,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-04",
   "decision": {
     "takeIf": [
       "Você já escolheu os produtos e quer aplicar o código no checkout, antes de pagar.",

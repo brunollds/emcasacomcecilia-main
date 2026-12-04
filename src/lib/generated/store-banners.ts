@@ -415,26 +415,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-03"
   },
   {
-    "id": "prohall-black-friday-2026",
-    "affiliate": "prohall",
-    "slot": "top",
-    "href": "https://lojaprohall.com.br/collections/black-friday-prohall-ofertas-imperdiveis",
-    "art": {
-      "kind": "tag",
-      "value": "80%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Prohall: até 80% OFF em produtos selecionados",
-        "text": "Campanha da própria Prohall, com o desconto em produtos da coleção da Black. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Home (\"Black até 80% OFF\") e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br, lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
-  },
-  {
     "id": "shein-black-friday-2026",
     "affiliate": "shein",
     "slot": "mid",
