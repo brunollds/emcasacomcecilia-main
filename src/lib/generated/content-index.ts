@@ -273189,9 +273189,9 @@ const reviewsChunk2: unknown[] = [
               "R$ 134,91"
             ],
             [
-              "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias)",
-              "R$ 139,90",
-              "R$ 125,91"
+              "[Fórmula NAC, 90 dias (pote único)](https://www.rituaria.com.br/products/formula-nac-90-dias)",
+              "R$ 129,90",
+              "R$ 116,91"
             ],
             [
               "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
@@ -273673,12 +273673,18 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-rituaria-como-usar"
+      },
+      {
+        "slug": "4mag-rituaria-para-que-serve-como-tomar"
+      },
+      {
+        "slug": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa"
       }
     ],
     "decision": {
       "takeIf": [
         "Você quer comparar suplementos, fibras ou skincare pelo rendimento por porção e aproveitar 10% OFF com o cupom EMCASA na Rituária.",
-        "Você aproveita embalagens maiores, como o 4Mag de 90 dias, as 3 Prebióticas ou o kit 3x de NAC, para baixar o custo por dose."
+        "Você aproveita embalagens maiores, como o 4Mag de 90 dias, as 3 Prebióticas ou o pote de 90 dias de NAC, para baixar o custo por dose."
       ],
       "skipIf": [
         "Você pretende comprar um kit de NAC sem antes confirmar com o atendimento qual mineral acompanha o frasco enviado.",
@@ -273799,7 +273805,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
+          "caption": "Preços de vitrine na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome.",
           "headers": [
             "Embalagem",
             "Vitrine",
@@ -273818,6 +273824,12 @@ const reviewsChunk2: unknown[] = [
               "R$ 109,90",
               "R$ 98,91",
               "R$ 1,65"
+            ],
+            [
+              "[NAC, 90 dias (pote único)](https://www.rituaria.com.br/products/formula-nac-90-dias)",
+              "R$ 129,90",
+              "R$ 116,91",
+              "R$ 1,30"
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias) — rendimento estimado",
@@ -273839,7 +273851,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom EMCASA na Rituária: kits, frete e checkout",
         "paragraphs": [
-          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no kit 3x de NAC (R$ 1,40, conferindo antes quantas cápsulas vêm no pacote).",
+          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no pote único de NAC de 90 dias (R$ 1,30), que sai mais barato que o kit com três frascos.",
           "Durante a Black November, a marca operou o Leve 3, Pague 2 em suplementos selecionados; após o fim da campanha, o desconto automático deixou de entrar no checkout e os kits passaram a concentrar o menor preço por dose. O balanço está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
           "Para usar o EMCASA na Rituária, monte o carrinho no site oficial (o carrinho da vitrine não mostra descontos) e avance para o checkout próprio em seguro.rituaria.com.br; no resumo, digite EMCASA no campo “Tem um cupom?”, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
           "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas o total combinado não foi medido porque paramos antes do cadastro pessoal. Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios vale acima de R$ 159,90 (SP, ES, RJ e MG), R$ 169,90 (PR, SC, RS, DF, GO, MS e MT) e R$ 189,90 (Nordeste e Norte); veja o passo a passo em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
@@ -273865,7 +273877,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quando a Rituária compensa na conta por porção",
         "paragraphs": [
-          "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, as 3 Prebióticas ou o kit 3x de NAC com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces (incluindo a Loja Oficial da marca no Mercado Livre) não conta com o código, exclusivo do site oficial, e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
+          "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, as 3 Prebióticas ou o pote de 90 dias de NAC com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces (incluindo a Loja Oficial da marca no Mercado Livre) não conta com o código, exclusivo do site oficial, e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
           "Ao receber o pedido, confira lacre e rótulo antes de abrir: a loja aceita desistência em até 7 dias corridos após o recebimento (produto completo e sem sinais de uso, com devolução gratuita e reembolso integral) e até 30 dias para defeito, avaria ou item errado. Leve dúvidas sobre dosagem, gravidez, amamentação ou uso de medicamentos ao médico ou nutricionista."
         ],
         "emphasis": "Compensa, sim, escolher a Rituária para comparar rendimento por porção em suplementos, superfoods e skincare: confira o rótulo em kits com divergência e aplique o cupom EMCASA na Rituária no checkout para garantir 10% OFF em todas as formas de pagamento.",
@@ -273881,7 +273893,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "A Rituária é boa? Compensa, sim, para quem busca suplementos, superfoods e skincare com informações de porção e rendimento, comparando embalagens e aplicando o cupom EMCASA na Rituária para ganhar 10% OFF no checkout oficial.",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF na Rituária pelo site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
-          "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou no kit 3x de NAC) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
+          "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou no pote de 90 dias de NAC) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
           "O que conferir no 4Mag e na NAC antes de comprar? No 4Mag, vale o pote que chegar: o frasco atual traz 152 mg de magnésio em duas cápsulas; na NAC, peça ao atendimento a confirmação do ativo e de qual mineral (molibdênio ou zinco) acompanha o kit escolhido.",
           "A Rituária emagrece? Suplementos alimentares não podem ser anunciados com alegação de emagrecimento; consulte médico ou nutricionista para avaliar objetivos de saúde e uso.",
           "Quem toma remédio pode usar suplementos da Rituária? A compatibilidade depende do medicamento, da composição e de cada pessoa; converse com médico ou nutricionista antes de usar qualquer fórmula."
@@ -336028,7 +336040,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Não há vencedora geral: a escolha muda conforme o produto e o tamanho da compra. O EMCASA dá 10% OFF nas duas lojas, em pedidos separados. Nos potes avulsos de 30 dias, a Denavita custa menos em magnésio, NAC e ômega 3, e segue mais barata nos kits de 2 frascos de magnésio e de NAC; no pote de 90 dias o magnésio da Rituária baixa mais o custo diário e, na coenzima Q10, os potes empatam no preço mas a Rituária entrega mais miligramas por real."
+          "O EMCASA dá 10% OFF nas duas lojas, em pedidos separados. A Denavita sai mais barata nos potes avulsos de magnésio, NAC e ômega 3 e nos kits de dois de magnésio e de NAC. Se você já compra magnésio para três meses, o 4Mag de 90 dias da Rituária tem o menor custo por dia entre as opções comparadas."
         ]
       },
       {
@@ -336052,7 +336064,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Cápsulas e porção",
               "60 cápsulas de 500 mg; 2 cápsulas ao dia (porção de 1 g)",
-              "60 cápsulas de 600 mg; 2 cápsulas ao dia"
+              "60 cápsulas; 2 cápsulas ao dia"
             ],
             [
               "Composição",
@@ -397566,7 +397578,7 @@ const reviewsChunk3: unknown[] = [
         "slug": "cupom-rituaria-como-usar"
       },
       {
-        "slug": "rituaria-brain-para-que-serve"
+        "slug": "rituaria-ou-always-fit"
       }
     ],
     "decision": {
@@ -397660,7 +397672,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "O que vem em cada cápsula",
         "paragraphs": [
-          "Tirando quatro linhas, as duas tabelas são iguais: mesma biotina, mesmo ferro, mesmo selênio, mesmo cobre e o mesmo complexo B. O que muda é a vitamina C e o zinco, que no Capilar Nutri vêm em dobro, e o silício e o ácido hialurônico, que só pesam a favor da Fabulosa."
+          "Tirando quatro linhas, as duas tabelas são iguais: mesma biotina, mesmo ferro, mesmo selênio, mesmo cobre e o mesmo complexo B. O que muda: o Capilar Nutri tem o dobro de vitamina C e de zinco por cápsula, e a Fabulosa tem mais silício e inclui ácido hialurônico."
         ],
         "comparisonTable": {
           "caption": "Quantidade por cápsula (porção de 0,6 g) e % do valor diário, como cada rótulo publica.",
@@ -397823,14 +397835,14 @@ const reviewsChunk3: unknown[] = [
         "heading": "Qual escolher",
         "emphasis": "Na dúvida, o Capilar Nutri: custa menos por dia em todo kit e traz mais vitamina C e zinco por cápsula. A Fabulosa vale para quem não consome nada de origem animal ou quer o ácido hialurônico junto, pagando uns R$ 0,40 a mais por dia no kit de 3.",
         "paragraphs": [
-          "Para quem já vai tomar por três meses, o 3x do Capilar Nutri é a opção que sai mais barata no dia entre as duas linhas. Para experimentar a Fabulosa, o kit de 2 rende quase o mesmo que o de 3 e pede menos dinheiro de uma vez."
+          "Para quem já vai tomar por três meses, o 3x do Capilar Nutri é a opção que sai mais barata no dia entre as duas linhas. Para a Fabulosa, o kit de dois dura 60 dias e sai a R$ 1,65 por dia com o EMCASA; o de três dura 90 dias e sai a R$ 1,60, quase o mesmo, com mais dinheiro de uma vez."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "Rituária é boa para cabelo? Vale, sim, para quem quer uma cápsula por dia com biotina, zinco, ferro e complexo B e escolhe pelo rótulo e pelo preço. As frases sobre cabelo e pele são da loja; a comparação das duas fórmulas está nas tabelas acima.",
-          "Capilar Nutri ou Fórmula Fabulosa, qual escolher? Na dúvida, o Capilar Nutri, que sai mais barato e traz mais vitamina C e zinco; a Fabulosa é para quem quer cápsula vegana ou o ácido hialurônico.",
+          "Capilar Nutri ou Fórmula Fabulosa, qual escolher? O Capilar Nutri sai mais barato e traz mais vitamina C e zinco; a Fabulosa fica para quem quer cápsula vegana ou o ácido hialurônico.",
           "Rituária ajuda na queda de cabelo? Nenhuma das duas fórmulas promete tratar queda. Queda forte ou repentina pede o dermatologista antes de qualquer suplemento.",
           "Como tomar o Capilar Nutri? Uma cápsula por dia, junto a uma refeição. A Fabulosa também é uma por dia, depois do jantar.",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial em todas as formas de pagamento; as condições estão na página do [cupom Rituária](/cupons/rituaria)."
@@ -397902,7 +397914,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O 4Mag é o magnésio em cápsula da Rituária, para quem quer completar o mineral do dia. São duas cápsulas por dia, com uma refeição, e o frasco atual traz 152 mg de magnésio nelas. Para três meses, o pote de 90 dias sai mais barato por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF."
+          "O 4Mag é o magnésio em cápsula da Rituária, para quem quer completar o mineral do dia. São duas cápsulas por dia, com uma refeição, e pela tabela nutricional elas fornecem 152 mg de magnésio. Para três meses, o pote de 90 dias sai mais barato por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF."
         ]
       },
       {
@@ -397929,7 +397941,7 @@ const reviewsChunk3: unknown[] = [
           "O que entra na conta é o magnésio da tabela nutricional: 152 mg em duas cápsulas. A lista de quatro tipos de magnésio que a loja mostra é o peso de cada composto, não do mineral, então não some esses números nem compare com os 152 mg."
         ],
         "comparisonTable": {
-          "caption": "Porção de 2 cápsulas, como a tabela nutricional do frasco atual, de cápsulas de 600 mg, publica.",
+          "caption": "Porção de 2 cápsulas, como a tabela nutricional do frasco atual publica.",
           "headers": [
             "Em duas cápsulas",
             "Quantidade",
@@ -398108,12 +398120,12 @@ const reviewsChunk3: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Rituária: você vai comprar para três meses, quer o suplemento de cabelo ou prefere magnésio em cápsula vegetal.",
-        "Rituária: você quer o cupom EMCASA, que vale só no site dela."
+        "Vai comprar magnésio, NAC ou suplemento de cabelo para três meses: com o EMCASA, a Rituária cobra menos nos três pelo preço aberto a todo mundo.",
+        "Procura o suplemento de cabelo já no primeiro pote, ou prefere magnésio em cápsula vegetal e sem óxido."
       ],
       "skipIf": [
-        "Rituária: você quer só um pote de magnésio ou de NAC para experimentar; aí a Always Fit custa menos.",
-        "Rituária: você quer mais miligramas de magnésio por dose; o magnésio da Always Fit declara mais."
+        "Quer só um pote de magnésio ou de NAC para experimentar: a Always Fit custa menos no avulso.",
+        "Quer mais miligramas de magnésio por dose, ou é membro do clube da Always Fit e compra pelo aplicativo."
       ]
     },
     "contentSections": [
@@ -398124,10 +398136,10 @@ const reviewsChunk3: unknown[] = [
         ]
       },
       {
-        "heading": "NAC e cabelo: a mesma tabela nas duas marcas",
+        "heading": "O que os rótulos de NAC e de cabelo mostram",
         "paragraphs": [
           "Quem compara as duas lojas olha o pote e a propaganda, e esquece a tabela nutricional. No NAC e no suplemento de cabelo, ela decide rápido: as duas marcas declaram os mesmos valores por cápsula, então a escolha vai para o preço.",
-          "No NAC, as duas trazem 600 mg por cápsula, com 68 mcg de selênio e 45 mcg de molibdênio, numa cápsula vegetal por dia. No cabelo, o Capilar Nutri da Rituária e o Fit Hair da Always Fit declaram os mesmos números, como biotina de 45 mcg, zinco de 14 mg, ferro de 14 mg e vitamina C de 100 mg, e os dois vêm em cápsula de gelatina. A vitamina B12 aparece como 9,94 mcg num rótulo e 9,9 mcg no outro: é arredondamento.",
+          "No NAC, as duas trazem 68 mcg de selênio e 45 mcg de molibdênio, numa cápsula vegetal por dia, e falam em 600 mg de N-acetil L-cisteína; na Rituária, a arte da tabela escreve “L-cisteína”, então vale conferir o rótulo antes de comparar o ativo. No cabelo, o Capilar Nutri da Rituária e o Fit Hair da Always Fit declaram os mesmos números, como biotina de 45 mcg, zinco de 14 mg, ferro de 14 mg e vitamina C de 100 mg, e os dois vêm em cápsula de gelatina. A vitamina B12 aparece como 9,94 mcg num rótulo e 9,9 mcg no outro: é arredondamento.",
           "Tabela igual não quer dizer produto idêntico nem o mesmo fabricante. Quer dizer que, pelo rótulo, você leva a mesma quantidade em cada cápsula."
         ],
         "images": [
@@ -398209,7 +398221,7 @@ const reviewsChunk3: unknown[] = [
           "Num mês só, a Always Fit cobra menos no magnésio e no NAC. Em três meses, a Rituária com o EMCASA passa na frente nos três produtos, e no cabelo ela já ganha no primeiro pote."
         ],
         "comparisonTable": {
-          "caption": "Preços dos dois sites em 04/12, sem frete e sem Pix. Na Rituária, conta nossa de 10% do EMCASA sobre o preço da página; o código vale só no site da Rituária. A Always Fit anuncia preço menor para membros do clube no aplicativo (três frascos de magnésio por R$ 114,91); a tabela usa o preço aberto a todo mundo.",
+          "caption": "Preços dos dois sites em 04/12, sem frete e sem Pix. Na Rituária, conta nossa de 10% do EMCASA sobre o preço da página; o código vale só no site da Rituária. A Always Fit anuncia preço menor para membros do clube no aplicativo (três frascos de magnésio por R$ 114,91); a tabela usa o preço aberto a todo mundo. Nos três meses de magnésio e de NAC, a Rituária entra com o pote único de 90 dias.",
           "headers": [
             "O que leva",
             "Rituária com o EMCASA",
@@ -398237,7 +398249,7 @@ const reviewsChunk3: unknown[] = [
             ],
             [
               "NAC, 3 meses",
-              "R$ 107,91 (3 frascos)",
+              "R$ 116,91 (pote de 90 dias)",
               "R$ 136,08 (kit com 3)",
               "Rituária"
             ],
@@ -398256,13 +398268,13 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No magnésio de três meses a diferença é pequena, de R$ 8,73, e some se você for membro do clube da Always Fit. No NAC e no cabelo de três meses, a Rituária fica R$ 28,17 abaixo.",
+          "No magnésio de três meses a diferença é pequena, de R$ 8,73, e some se você for membro do clube da Always Fit. No NAC, a Rituária fica R$ 19,17 abaixo pelo preço aberto, e o clube também pode virar essa conta. No cabelo de três meses, a Rituária fica R$ 28,17 abaixo.",
           "Os dois lados cobram frete à parte, e num pote só ele pode virar a conta. Na Rituária, o frete grátis começa em R$ 159,90 no Sudeste e vai até R$ 189,90 no Norte e no Nordeste; as regras do código estão na página do [cupom Rituária](/cupons/rituaria)."
         ]
       },
       {
         "heading": "Qual escolher",
-        "emphasis": "Depende de quanto tempo você vai tomar. Para testar o NAC por um mês, o pote da Always Fit custa menos; se ele já faz parte da sua rotina, o kit de três da Rituária sai mais barato por dia.",
+        "emphasis": "Depende de quanto tempo você vai tomar. Para testar o NAC por um mês, o pote da Always Fit custa menos; se ele já faz parte da sua rotina, o pote de 90 dias da Rituária sai mais barato por dia.",
         "paragraphs": [
           "No cabelo, a conta é direta: a tabela é a mesma, e a Rituária com o EMCASA cobra menos no pote e no kit. No magnésio, a escolha é pela fórmula antes do preço: mais miligramas na Always Fit, cápsula vegetal e sem óxido na Rituária.",
           "Na reputação, as duas vão bem no Reclame Aqui de junho a novembro de 2026: a Rituária com o selo RA1000 e nota 8,7, a Always Fit com reputação Ótima e nota 8,1."
@@ -398272,9 +398284,9 @@ const reviewsChunk3: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual magnésio tem mais miligramas, o da Rituária ou o da Always Fit? O Pro3 da Always Fit declara mais magnésio em duas cápsulas; o 4Mag da Rituária vem em cápsula vegetal e sem óxido.",
-          "O NAC da Rituária é o mesmo da Always Fit? As duas marcas declaram os mesmos valores por cápsula, mas isso não quer dizer o mesmo fabricante; a diferença está no preço.",
+          "O NAC da Rituária é o mesmo da Always Fit? As duas informam as mesmas quantidades de selênio e molibdênio e falam em 600 mg de N-acetil L-cisteína; na Rituária, a arte da tabela diz “L-cisteína”, então confira o rótulo antes de comparar a fórmula.",
           "Qual é melhor para cabelo, Rituária ou Always Fit? A tabela do Capilar Nutri e a do Fit Hair são iguais, então compare o preço: a Rituária com o EMCASA sai mais barata no pote e no kit.",
-          "Qual das duas é vegana? Depende do produto: o NAC vem em cápsula vegetal nas duas, o magnésio só na Rituária, e o suplemento de cabelo vem em gelatina nas duas.",
+          "Qual das duas é vegana? Depende do produto: o NAC vem em cápsula vegetal nas duas, o magnésio só na Rituária, e os dois suplementos de cabelo comparados (Capilar Nutri e Fit Hair) vêm em gelatina; na Rituária, a opção vegana para cabelo é a [Fórmula Fabulosa](/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa).",
           "O cupom EMCASA vale na Always Fit? Não: o EMCASA é o cupom da Rituária, com 10% OFF só no site oficial dela; as condições estão na página do [cupom Rituária](/cupons/rituaria)."
         ]
       }

@@ -37,9 +37,15 @@
   },
   "editorialNote": "Feito com as páginas e os rótulos do site oficial; não tomamos o 4Mag. Somos parceiros da Rituária e podemos receber comissão pelo cupom.",
   "relatedArticles": [
-    { "slug": "rituaria-e-boa" },
-    { "slug": "denavita-ou-rituaria" },
-    { "slug": "cupom-rituaria-como-usar" }
+    {
+      "slug": "rituaria-e-boa"
+    },
+    {
+      "slug": "denavita-ou-rituaria"
+    },
+    {
+      "slug": "cupom-rituaria-como-usar"
+    }
   ],
   "decision": {
     "takeIf": [
@@ -56,7 +62,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O 4Mag é o magnésio em cápsula da Rituária, para quem quer completar o mineral do dia. São duas cápsulas por dia, com uma refeição, e o frasco atual traz 152 mg de magnésio nelas. Para três meses, o pote de 90 dias sai mais barato por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF."
+        "O 4Mag é o magnésio em cápsula da Rituária, para quem quer completar o mineral do dia. São duas cápsulas por dia, com uma refeição, e pela tabela nutricional elas fornecem 152 mg de magnésio. Para três meses, o pote de 90 dias sai mais barato por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF."
       ]
     },
     {
@@ -83,12 +89,28 @@
         "O que entra na conta é o magnésio da tabela nutricional: 152 mg em duas cápsulas. A lista de quatro tipos de magnésio que a loja mostra é o peso de cada composto, não do mineral, então não some esses números nem compare com os 152 mg."
       ],
       "comparisonTable": {
-        "caption": "Porção de 2 cápsulas, como a tabela nutricional do frasco atual, de cápsulas de 600 mg, publica.",
-        "headers": ["Em duas cápsulas", "Quantidade", "% do valor diário"],
+        "caption": "Porção de 2 cápsulas, como a tabela nutricional do frasco atual publica.",
+        "headers": [
+          "Em duas cápsulas",
+          "Quantidade",
+          "% do valor diário"
+        ],
         "rows": [
-          ["Magnésio", "152 mg", "36%"],
-          ["L-treonina", "150 mg", "—"],
-          ["Vitamina B6", "2 mg", "154%"]
+          [
+            "Magnésio",
+            "152 mg",
+            "36%"
+          ],
+          [
+            "L-treonina",
+            "150 mg",
+            "—"
+          ],
+          [
+            "Vitamina B6",
+            "2 mg",
+            "154%"
+          ]
         ]
       },
       "postParagraphs": [
@@ -136,12 +158,37 @@
       ],
       "comparisonTable": {
         "caption": "Preços do site em 04/12, sem frete. Com o EMCASA é conta nossa de 10% sobre o preço da página; o código já entrou com 10% num carrinho com o 4Mag. Por dia = duas cápsulas.",
-        "headers": ["Pote", "Preço na página", "Com o EMCASA", "Por dia"],
+        "headers": [
+          "Pote",
+          "Preço na página",
+          "Com o EMCASA",
+          "Por dia"
+        ],
         "rows": [
-          ["[4Mag, 30 dias (60 cápsulas)](https://www.rituaria.com.br/products/formula-4-mag-magnesio)", "R$ 79,90", "R$ 71,91", "R$ 2,40"],
-          ["[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)", "R$ 119,90", "R$ 107,91", "R$ 1,80"],
-          ["[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)", "R$ 149,90", "R$ 134,91", "R$ 1,50"],
-          ["[3x 4Mag, 90 dias](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)", "R$ 159,90", "R$ 143,91", "R$ 1,60"]
+          [
+            "[4Mag, 30 dias (60 cápsulas)](https://www.rituaria.com.br/products/formula-4-mag-magnesio)",
+            "R$ 79,90",
+            "R$ 71,91",
+            "R$ 2,40"
+          ],
+          [
+            "[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)",
+            "R$ 119,90",
+            "R$ 107,91",
+            "R$ 1,80"
+          ],
+          [
+            "[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
+            "R$ 149,90",
+            "R$ 134,91",
+            "R$ 1,50"
+          ],
+          [
+            "[3x 4Mag, 90 dias](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)",
+            "R$ 159,90",
+            "R$ 143,91",
+            "R$ 1,60"
+          ]
         ]
       },
       "postParagraphs": [

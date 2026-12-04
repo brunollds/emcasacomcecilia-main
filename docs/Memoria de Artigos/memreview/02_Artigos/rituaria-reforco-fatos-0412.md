@@ -40,3 +40,14 @@ Coleta bruta e capturas SHA-256 em `05_Demanda/parceiros/rituaria/1-bruto/202612
 1. **`RT7` (`rituaria-cabelo-capilar-nutri-ou-formula-fabulosa` — redação imediata):** tabelas nutricionais completas e kits de `04/12` adicionados ao briefing `02_Artigos/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.md` e capturas em `rituaria-rotulo-capilar-nutri-0412.webp` / `rituaria-rotulo-formula-fabulosa-0412.webp`.
 2. **`RT9` (`4mag-rituaria-para-que-serve-como-tomar` — briefing + redação):** cobrir composição do rótulo (`99 mg` magnésio [38% VD] + `150 mg` L-treonina + `2 mg` B6 em 2 cápsulas de `550 mg` = `1,1 g`, registrando a divergência com `600 mg` / `152 mg` do texto/FAQ da loja), os 4 sais, cápsula vegana HPMC e custo por dose em `30d / 60d / 90d` (ao publicar, resumir o capítulo correspondente em `rituaria-e-boa` apontando para a `RT9`).
 3. **`RT11` (`rituaria-ou-always-fit` — briefing Job 1):** duelo direto focado nos produtos com busca e ficha comparável (`Magnésio`: `4Mag` 99 mg na tabela, cápsula vegana HPMC sem óxido, R$ 79,90 avulso / R$ 149,90 no pote 90d vs `Pro3 Magnésio` Always Fit `200 mg` elementar [48% VD] com bisglicinato + malato + óxido + `150 mg` L-treonina em cápsula de gelatina a R$ 49,90 avulso, mais `NAC` / linha capilar conforme fichas lidas no dia da redação), mostrando com justiça onde a Always Fit ganha (preço avulso e mg totais declarados com óxido) e onde a Rituária compensa (cápsula vegana sem óxido, pote de 90 dias com `EMCASA` e selo `RA1000`).
+
+## 5. Releituras da tarde de `04/12/2026` (valem sobre as seções 2 e 4)
+
+A loja mudou preços às 11h e de novo perto das 12h30. Os números das seções 2 e 4 são da manhã; os artigos seguem estes:
+
+- **`4Mag`:** `30d` R$ 79,90 | `2x` **R$ 119,90** | `90d` R$ 149,90 | `3x` R$ 159,90. Magnésio do frasco atual: **152 mg (36% VD)** em 2 cápsulas; a tabela de 99 mg é antiga (briefing da RT9).
+- **`NAC`:** `30d` R$ 79,90 | `2x` **R$ 109,90** | `3x` **R$ 139,90** | **pote único de 90 dias R$ 129,90** (R$ 116,91 com o EMCASA, R$ 1,30/dia), hoje mais barato que o kit `3x`.
+- **`Prebiótica`:** **R$ 89,90 | 2 por R$ 134,90 | 3 por R$ 179,90**.
+- **Cabelo:** `Capilar Nutri` R$ 49,90 / R$ 89,90 / R$ 119,90; `Fórmula Fabulosa` R$ 69,90 / **R$ 109,90** / R$ 159,90.
+- **Always Fit (RT11):** Pro3, NAC e Fit Hair a R$ 49,90; kit de 3 NAC (Kit 28) e de 3 Fit Hair R$ 136,08; 3 Pro3 + melatonina R$ 143,64. A página do kit de NAC mostra cashback no app, sem preço de clube.
+- Denavita sem mudança.

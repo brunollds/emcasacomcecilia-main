@@ -37,9 +37,15 @@
   },
   "editorialNote": "Feito com as páginas e os rótulos do site oficial; não tomamos as fórmulas. Somos parceiros da Rituária e podemos receber comissão pelo cupom.",
   "relatedArticles": [
-    { "slug": "rituaria-e-boa" },
-    { "slug": "cupom-rituaria-como-usar" },
-    { "slug": "rituaria-brain-para-que-serve" }
+    {
+      "slug": "rituaria-e-boa"
+    },
+    {
+      "slug": "cupom-rituaria-como-usar"
+    },
+    {
+      "slug": "rituaria-ou-always-fit"
+    }
   ],
   "decision": {
     "takeIf": [
@@ -67,15 +73,47 @@
       ],
       "comparisonTable": {
         "caption": "Dados das páginas de produto e dos rótulos publicados pela Rituária.",
-        "headers": ["", "Capilar Nutri", "Fórmula Fabulosa"],
+        "headers": [
+          "",
+          "Capilar Nutri",
+          "Fórmula Fabulosa"
+        ],
         "rows": [
-          ["Para que a loja vende", "Cabelo e pele", "Pele, unha e cabelo"],
-          ["Frasco", "30 cápsulas de 600 mg", "30 cápsulas de 600 mg"],
-          ["Como tomar", "1 cápsula ao dia, junto a uma refeição", "1 cápsula ao dia, depois do jantar"],
-          ["Só ela tem", "Colágeno hidrolisado (sem quantidade na tabela)", "Ácido hialurônico, 100 mg"],
-          ["Cápsula", "Gelatina, com óxidos de ferro", "Vegetal (HPMC), com clorofila"],
-          ["Vegana", "Não", "Sim"],
-          ["Glúten", "Não contém", "Não contém"]
+          [
+            "Para que a loja vende",
+            "Cabelo e pele",
+            "Pele, unha e cabelo"
+          ],
+          [
+            "Frasco",
+            "30 cápsulas de 600 mg",
+            "30 cápsulas de 600 mg"
+          ],
+          [
+            "Como tomar",
+            "1 cápsula ao dia, junto a uma refeição",
+            "1 cápsula ao dia, depois do jantar"
+          ],
+          [
+            "Só ela tem",
+            "Colágeno hidrolisado (sem quantidade na tabela)",
+            "Ácido hialurônico, 100 mg"
+          ],
+          [
+            "Cápsula",
+            "Gelatina, com óxidos de ferro",
+            "Vegetal (HPMC), com clorofila"
+          ],
+          [
+            "Vegana",
+            "Não",
+            "Sim"
+          ],
+          [
+            "Glúten",
+            "Não contém",
+            "Não contém"
+          ]
         ]
       },
       "images": [
@@ -100,24 +138,76 @@
     {
       "heading": "O que vem em cada cápsula",
       "paragraphs": [
-        "Tirando quatro linhas, as duas tabelas são iguais: mesma biotina, mesmo ferro, mesmo selênio, mesmo cobre e o mesmo complexo B. O que muda é a vitamina C e o zinco, que no Capilar Nutri vêm em dobro, e o silício e o ácido hialurônico, que só pesam a favor da Fabulosa."
+        "Tirando quatro linhas, as duas tabelas são iguais: mesma biotina, mesmo ferro, mesmo selênio, mesmo cobre e o mesmo complexo B. O que muda: o Capilar Nutri tem o dobro de vitamina C e de zinco por cápsula, e a Fabulosa tem mais silício e inclui ácido hialurônico."
       ],
       "comparisonTable": {
         "caption": "Quantidade por cápsula (porção de 0,6 g) e % do valor diário, como cada rótulo publica.",
-        "headers": ["Na cápsula", "Capilar Nutri", "Fórmula Fabulosa"],
+        "headers": [
+          "Na cápsula",
+          "Capilar Nutri",
+          "Fórmula Fabulosa"
+        ],
         "rows": [
-          ["Vitamina C", "100 mg (100%)", "50 mg (50%)"],
-          ["Zinco", "14 mg (127%)", "7 mg (64%)"],
-          ["Silício", "0,4 mg", "0,75 mg"],
-          ["Ácido hialurônico", "Não tem", "100 mg"],
-          ["L-cisteína", "100 mg", "100 mg"],
-          ["Biotina (B7)", "45 mcg (150%)", "45 mcg (150%)"],
-          ["Vitamina B12", "9,94 mcg (414%)", "9,9 mcg (414%)"],
-          ["Vitaminas B1, B2, B3, B5 e B6", "De 100% a 108%", "De 100% a 108%"],
-          ["Vitamina E", "15 mg (100%)", "15 mg (100%)"],
-          ["Ferro", "14 mg (100%)", "14 mg (100%)"],
-          ["Selênio", "136 mcg (227%)", "136 mcg (227%)"],
-          ["Cobre", "900 mcg (100%)", "900 mcg (100%)"]
+          [
+            "Vitamina C",
+            "100 mg (100%)",
+            "50 mg (50%)"
+          ],
+          [
+            "Zinco",
+            "14 mg (127%)",
+            "7 mg (64%)"
+          ],
+          [
+            "Silício",
+            "0,4 mg",
+            "0,75 mg"
+          ],
+          [
+            "Ácido hialurônico",
+            "Não tem",
+            "100 mg"
+          ],
+          [
+            "L-cisteína",
+            "100 mg",
+            "100 mg"
+          ],
+          [
+            "Biotina (B7)",
+            "45 mcg (150%)",
+            "45 mcg (150%)"
+          ],
+          [
+            "Vitamina B12",
+            "9,94 mcg (414%)",
+            "9,9 mcg (414%)"
+          ],
+          [
+            "Vitaminas B1, B2, B3, B5 e B6",
+            "De 100% a 108%",
+            "De 100% a 108%"
+          ],
+          [
+            "Vitamina E",
+            "15 mg (100%)",
+            "15 mg (100%)"
+          ],
+          [
+            "Ferro",
+            "14 mg (100%)",
+            "14 mg (100%)"
+          ],
+          [
+            "Selênio",
+            "136 mcg (227%)",
+            "136 mcg (227%)"
+          ],
+          [
+            "Cobre",
+            "900 mcg (100%)",
+            "900 mcg (100%)"
+          ]
         ]
       },
       "postParagraphs": [
@@ -149,14 +239,49 @@
       ],
       "comparisonTable": {
         "caption": "Preços do site em 04/12, sem frete. Com o EMCASA é conta nossa de 10% sobre o preço da página; o código já entrou com 10% em carrinhos com cada uma das duas.",
-        "headers": ["Opção", "Preço na página", "Com o EMCASA", "Por dia"],
+        "headers": [
+          "Opção",
+          "Preço na página",
+          "Com o EMCASA",
+          "Por dia"
+        ],
         "rows": [
-          ["[Capilar Nutri, 30 dias](https://www.rituaria.com.br/products/capilar-nutri)", "R$ 49,90", "R$ 44,91", "R$ 1,50"],
-          ["[2x Capilar Nutri, 60 dias](https://www.rituaria.com.br/products/kit-2x-capilar-nutri)", "R$ 89,90", "R$ 80,91", "R$ 1,35"],
-          ["[3x Capilar Nutri, 90 dias](https://www.rituaria.com.br/products/kit-3x-capilar-nutri)", "R$ 119,90", "R$ 107,91", "R$ 1,20"],
-          ["[Fórmula Fabulosa, 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)", "R$ 69,90", "R$ 62,91", "R$ 2,10"],
-          ["[2 Fórmulas Fabulosas, 60 dias](https://www.rituaria.com.br/products/2-formulas-fabulosas-para-cabelo-pele-e-unha)", "R$ 109,90", "R$ 98,91", "R$ 1,65"],
-          ["[3 Fórmulas Fabulosas, 90 dias](https://www.rituaria.com.br/products/3-formulas-fabulosas)", "R$ 159,90", "R$ 143,91", "R$ 1,60"]
+          [
+            "[Capilar Nutri, 30 dias](https://www.rituaria.com.br/products/capilar-nutri)",
+            "R$ 49,90",
+            "R$ 44,91",
+            "R$ 1,50"
+          ],
+          [
+            "[2x Capilar Nutri, 60 dias](https://www.rituaria.com.br/products/kit-2x-capilar-nutri)",
+            "R$ 89,90",
+            "R$ 80,91",
+            "R$ 1,35"
+          ],
+          [
+            "[3x Capilar Nutri, 90 dias](https://www.rituaria.com.br/products/kit-3x-capilar-nutri)",
+            "R$ 119,90",
+            "R$ 107,91",
+            "R$ 1,20"
+          ],
+          [
+            "[Fórmula Fabulosa, 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+            "R$ 69,90",
+            "R$ 62,91",
+            "R$ 2,10"
+          ],
+          [
+            "[2 Fórmulas Fabulosas, 60 dias](https://www.rituaria.com.br/products/2-formulas-fabulosas-para-cabelo-pele-e-unha)",
+            "R$ 109,90",
+            "R$ 98,91",
+            "R$ 1,65"
+          ],
+          [
+            "[3 Fórmulas Fabulosas, 90 dias](https://www.rituaria.com.br/products/3-formulas-fabulosas)",
+            "R$ 159,90",
+            "R$ 143,91",
+            "R$ 1,60"
+          ]
         ]
       },
       "postParagraphs": [
@@ -176,14 +301,14 @@
       "heading": "Qual escolher",
       "emphasis": "Na dúvida, o Capilar Nutri: custa menos por dia em todo kit e traz mais vitamina C e zinco por cápsula. A Fabulosa vale para quem não consome nada de origem animal ou quer o ácido hialurônico junto, pagando uns R$ 0,40 a mais por dia no kit de 3.",
       "paragraphs": [
-        "Para quem já vai tomar por três meses, o 3x do Capilar Nutri é a opção que sai mais barata no dia entre as duas linhas. Para experimentar a Fabulosa, o kit de 2 rende quase o mesmo que o de 3 e pede menos dinheiro de uma vez."
+        "Para quem já vai tomar por três meses, o 3x do Capilar Nutri é a opção que sai mais barata no dia entre as duas linhas. Para a Fabulosa, o kit de dois dura 60 dias e sai a R$ 1,65 por dia com o EMCASA; o de três dura 90 dias e sai a R$ 1,60, quase o mesmo, com mais dinheiro de uma vez."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
         "Rituária é boa para cabelo? Vale, sim, para quem quer uma cápsula por dia com biotina, zinco, ferro e complexo B e escolhe pelo rótulo e pelo preço. As frases sobre cabelo e pele são da loja; a comparação das duas fórmulas está nas tabelas acima.",
-        "Capilar Nutri ou Fórmula Fabulosa, qual escolher? Na dúvida, o Capilar Nutri, que sai mais barato e traz mais vitamina C e zinco; a Fabulosa é para quem quer cápsula vegana ou o ácido hialurônico.",
+        "Capilar Nutri ou Fórmula Fabulosa, qual escolher? O Capilar Nutri sai mais barato e traz mais vitamina C e zinco; a Fabulosa fica para quem quer cápsula vegana ou o ácido hialurônico.",
         "Rituária ajuda na queda de cabelo? Nenhuma das duas fórmulas promete tratar queda. Queda forte ou repentina pede o dermatologista antes de qualquer suplemento.",
         "Como tomar o Capilar Nutri? Uma cápsula por dia, junto a uma refeição. A Fabulosa também é uma por dia, depois do jantar.",
         "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial em todas as formas de pagamento; as condições estão na página do [cupom Rituária](/cupons/rituaria)."

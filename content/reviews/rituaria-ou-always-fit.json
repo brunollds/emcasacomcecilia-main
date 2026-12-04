@@ -37,18 +37,24 @@
   },
   "editorialNote": "Feito com as páginas e os rótulos dos dois sites; não tomamos os suplementos. Somos parceiros da Rituária e podemos receber comissão pelo cupom.",
   "relatedArticles": [
-    { "slug": "4mag-rituaria-para-que-serve-como-tomar" },
-    { "slug": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa" },
-    { "slug": "denavita-ou-rituaria" }
+    {
+      "slug": "4mag-rituaria-para-que-serve-como-tomar"
+    },
+    {
+      "slug": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa"
+    },
+    {
+      "slug": "denavita-ou-rituaria"
+    }
   ],
   "decision": {
     "takeIf": [
-      "Rituária: você vai comprar para três meses, quer o suplemento de cabelo ou prefere magnésio em cápsula vegetal.",
-      "Rituária: você quer o cupom EMCASA, que vale só no site dela."
+      "Vai comprar magnésio, NAC ou suplemento de cabelo para três meses: com o EMCASA, a Rituária cobra menos nos três pelo preço aberto a todo mundo.",
+      "Procura o suplemento de cabelo já no primeiro pote, ou prefere magnésio em cápsula vegetal e sem óxido."
     ],
     "skipIf": [
-      "Rituária: você quer só um pote de magnésio ou de NAC para experimentar; aí a Always Fit custa menos.",
-      "Rituária: você quer mais miligramas de magnésio por dose; o magnésio da Always Fit declara mais."
+      "Quer só um pote de magnésio ou de NAC para experimentar: a Always Fit custa menos no avulso.",
+      "Quer mais miligramas de magnésio por dose, ou é membro do clube da Always Fit e compra pelo aplicativo."
     ]
   },
   "contentSections": [
@@ -59,10 +65,10 @@
       ]
     },
     {
-      "heading": "NAC e cabelo: a mesma tabela nas duas marcas",
+      "heading": "O que os rótulos de NAC e de cabelo mostram",
       "paragraphs": [
         "Quem compara as duas lojas olha o pote e a propaganda, e esquece a tabela nutricional. No NAC e no suplemento de cabelo, ela decide rápido: as duas marcas declaram os mesmos valores por cápsula, então a escolha vai para o preço.",
-        "No NAC, as duas trazem 600 mg por cápsula, com 68 mcg de selênio e 45 mcg de molibdênio, numa cápsula vegetal por dia. No cabelo, o Capilar Nutri da Rituária e o Fit Hair da Always Fit declaram os mesmos números, como biotina de 45 mcg, zinco de 14 mg, ferro de 14 mg e vitamina C de 100 mg, e os dois vêm em cápsula de gelatina. A vitamina B12 aparece como 9,94 mcg num rótulo e 9,9 mcg no outro: é arredondamento.",
+        "No NAC, as duas trazem 68 mcg de selênio e 45 mcg de molibdênio, numa cápsula vegetal por dia, e falam em 600 mg de N-acetil L-cisteína; na Rituária, a arte da tabela escreve “L-cisteína”, então vale conferir o rótulo antes de comparar o ativo. No cabelo, o Capilar Nutri da Rituária e o Fit Hair da Always Fit declaram os mesmos números, como biotina de 45 mcg, zinco de 14 mg, ferro de 14 mg e vitamina C de 100 mg, e os dois vêm em cápsula de gelatina. A vitamina B12 aparece como 9,94 mcg num rótulo e 9,9 mcg no outro: é arredondamento.",
         "Tabela igual não quer dizer produto idêntico nem o mesmo fabricante. Quer dizer que, pelo rótulo, você leva a mesma quantidade em cada cápsula."
       ],
       "images": [
@@ -91,13 +97,37 @@
       ],
       "comparisonTable": {
         "caption": "Porção de 2 cápsulas, como a tabela nutricional de cada marca publica.",
-        "headers": ["Em duas cápsulas", "Rituária (4Mag)", "Always Fit (Pro3)"],
+        "headers": [
+          "Em duas cápsulas",
+          "Rituária (4Mag)",
+          "Always Fit (Pro3)"
+        ],
         "rows": [
-          ["Magnésio", "152 mg", "200 mg"],
-          ["L-treonina", "150 mg", "150 mg"],
-          ["Vitamina B6", "2 mg", "Não tem"],
-          ["Compostos de magnésio", "Quatro (malato, bisglicinato, citrato e taurato), sem óxido", "Três, um deles o óxido de magnésio"],
-          ["Cápsula", "Vegetal", "Gelatina"]
+          [
+            "Magnésio",
+            "152 mg",
+            "200 mg"
+          ],
+          [
+            "L-treonina",
+            "150 mg",
+            "150 mg"
+          ],
+          [
+            "Vitamina B6",
+            "2 mg",
+            "Não tem"
+          ],
+          [
+            "Compostos de magnésio",
+            "Quatro (malato, bisglicinato, citrato e taurato), sem óxido",
+            "Três, um deles o óxido de magnésio"
+          ],
+          [
+            "Cápsula",
+            "Vegetal",
+            "Gelatina"
+          ]
         ]
       },
       "postParagraphs": [
@@ -120,25 +150,60 @@
         "Num mês só, a Always Fit cobra menos no magnésio e no NAC. Em três meses, a Rituária com o EMCASA passa na frente nos três produtos, e no cabelo ela já ganha no primeiro pote."
       ],
       "comparisonTable": {
-        "caption": "Preços dos dois sites em 04/12, sem frete e sem Pix. Na Rituária, conta nossa de 10% do EMCASA sobre o preço da página; o código vale só no site da Rituária. A Always Fit anuncia preço menor para membros do clube no aplicativo (três frascos de magnésio por R$ 114,91); a tabela usa o preço aberto a todo mundo.",
-        "headers": ["O que leva", "Rituária com o EMCASA", "Always Fit", "Paga menos"],
+        "caption": "Preços dos dois sites em 04/12, sem frete e sem Pix. Na Rituária, conta nossa de 10% do EMCASA sobre o preço da página; o código vale só no site da Rituária. A Always Fit anuncia preço menor para membros do clube no aplicativo (três frascos de magnésio por R$ 114,91); a tabela usa o preço aberto a todo mundo. Nos três meses de magnésio e de NAC, a Rituária entra com o pote único de 90 dias.",
+        "headers": [
+          "O que leva",
+          "Rituária com o EMCASA",
+          "Always Fit",
+          "Paga menos"
+        ],
         "rows": [
-          ["Magnésio, 1 mês", "R$ 71,91", "R$ 49,90", "Always Fit"],
-          ["Magnésio, 3 meses", "R$ 134,91 (pote de 180 cápsulas)", "R$ 143,64 (3 frascos, com uma melatonina)", "Rituária"],
-          ["NAC, 1 mês", "R$ 71,91", "R$ 49,90", "Always Fit"],
-          ["NAC, 3 meses", "R$ 107,91 (3 frascos)", "R$ 136,08 (kit com 3)", "Rituária"],
-          ["Cabelo, 1 mês", "R$ 44,91", "R$ 49,90", "Rituária"],
-          ["Cabelo, 3 meses", "R$ 107,91 (3 frascos)", "R$ 136,08 (kit com 3)", "Rituária"]
+          [
+            "Magnésio, 1 mês",
+            "R$ 71,91",
+            "R$ 49,90",
+            "Always Fit"
+          ],
+          [
+            "Magnésio, 3 meses",
+            "R$ 134,91 (pote de 180 cápsulas)",
+            "R$ 143,64 (3 frascos, com uma melatonina)",
+            "Rituária"
+          ],
+          [
+            "NAC, 1 mês",
+            "R$ 71,91",
+            "R$ 49,90",
+            "Always Fit"
+          ],
+          [
+            "NAC, 3 meses",
+            "R$ 116,91 (pote de 90 dias)",
+            "R$ 136,08 (kit com 3)",
+            "Rituária"
+          ],
+          [
+            "Cabelo, 1 mês",
+            "R$ 44,91",
+            "R$ 49,90",
+            "Rituária"
+          ],
+          [
+            "Cabelo, 3 meses",
+            "R$ 107,91 (3 frascos)",
+            "R$ 136,08 (kit com 3)",
+            "Rituária"
+          ]
         ]
       },
       "postParagraphs": [
-        "No magnésio de três meses a diferença é pequena, de R$ 8,73, e some se você for membro do clube da Always Fit. No NAC e no cabelo de três meses, a Rituária fica R$ 28,17 abaixo.",
+        "No magnésio de três meses a diferença é pequena, de R$ 8,73, e some se você for membro do clube da Always Fit. No NAC, a Rituária fica R$ 19,17 abaixo pelo preço aberto, e o clube também pode virar essa conta. No cabelo de três meses, a Rituária fica R$ 28,17 abaixo.",
         "Os dois lados cobram frete à parte, e num pote só ele pode virar a conta. Na Rituária, o frete grátis começa em R$ 159,90 no Sudeste e vai até R$ 189,90 no Norte e no Nordeste; as regras do código estão na página do [cupom Rituária](/cupons/rituaria)."
       ]
     },
     {
       "heading": "Qual escolher",
-      "emphasis": "Depende de quanto tempo você vai tomar. Para testar o NAC por um mês, o pote da Always Fit custa menos; se ele já faz parte da sua rotina, o kit de três da Rituária sai mais barato por dia.",
+      "emphasis": "Depende de quanto tempo você vai tomar. Para testar o NAC por um mês, o pote da Always Fit custa menos; se ele já faz parte da sua rotina, o pote de 90 dias da Rituária sai mais barato por dia.",
       "paragraphs": [
         "No cabelo, a conta é direta: a tabela é a mesma, e a Rituária com o EMCASA cobra menos no pote e no kit. No magnésio, a escolha é pela fórmula antes do preço: mais miligramas na Always Fit, cápsula vegetal e sem óxido na Rituária.",
         "Na reputação, as duas vão bem no Reclame Aqui de junho a novembro de 2026: a Rituária com o selo RA1000 e nota 8,7, a Always Fit com reputação Ótima e nota 8,1."
@@ -148,9 +213,9 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual magnésio tem mais miligramas, o da Rituária ou o da Always Fit? O Pro3 da Always Fit declara mais magnésio em duas cápsulas; o 4Mag da Rituária vem em cápsula vegetal e sem óxido.",
-        "O NAC da Rituária é o mesmo da Always Fit? As duas marcas declaram os mesmos valores por cápsula, mas isso não quer dizer o mesmo fabricante; a diferença está no preço.",
+        "O NAC da Rituária é o mesmo da Always Fit? As duas informam as mesmas quantidades de selênio e molibdênio e falam em 600 mg de N-acetil L-cisteína; na Rituária, a arte da tabela diz “L-cisteína”, então confira o rótulo antes de comparar a fórmula.",
         "Qual é melhor para cabelo, Rituária ou Always Fit? A tabela do Capilar Nutri e a do Fit Hair são iguais, então compare o preço: a Rituária com o EMCASA sai mais barata no pote e no kit.",
-        "Qual das duas é vegana? Depende do produto: o NAC vem em cápsula vegetal nas duas, o magnésio só na Rituária, e o suplemento de cabelo vem em gelatina nas duas.",
+        "Qual das duas é vegana? Depende do produto: o NAC vem em cápsula vegetal nas duas, o magnésio só na Rituária, e os dois suplementos de cabelo comparados (Capilar Nutri e Fit Hair) vêm em gelatina; na Rituária, a opção vegana para cabelo é a [Fórmula Fabulosa](/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa).",
         "O cupom EMCASA vale na Always Fit? Não: o EMCASA é o cupom da Rituária, com 10% OFF só no site oficial dela; as condições estão na página do [cupom Rituária](/cupons/rituaria)."
       ]
     }
