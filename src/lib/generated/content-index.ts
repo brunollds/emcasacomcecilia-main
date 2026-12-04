@@ -273691,7 +273691,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Compensa, sim, para quem busca suplementos, superfoods ou skincare e escolhe pelo rendimento por porção, atento às notas de fórmula do 4Mag e da NAC. Na Rituária, o cupom EMCASA dá 10% OFF para clientes novos e antigos, em todas as formas de pagamento. Confira linhas, tabelas de custo e como aproveitar o código abaixo."
+          "Compensa, sim, para quem busca suplementos, superfoods ou skincare e escolhe pelo rendimento por porção, atento às notas de fórmula da NAC. Na Rituária, o cupom EMCASA dá 10% OFF para clientes novos e antigos, em todas as formas de pagamento. Confira linhas, tabelas de custo e como aproveitar o código abaixo."
         ]
       },
       {
@@ -273727,60 +273727,10 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "O 4Mag: quatro formas de magnésio",
+        "heading": "O 4Mag: o pote de 90 dias sai mais barato",
         "paragraphs": [
-          "A loja informa: a porção do [4Mag](https://www.rituaria.com.br/products/formula-4-mag-magnesio) é de duas cápsulas por dia, com 60 cápsulas no pote de 30 dias e 180 cápsulas na embalagem de 90 dias.",
-          "A imagem nutricional da loja declara, por duas cápsulas (1,1 g, no frasco de 60 cápsulas de 550 mg), 99 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6, reunindo malato, bisglicinato, citrato e taurato de magnésio na lista de ingredientes.",
-          "As massas dos sais na aba de ingredientes e os valores comentados em respostas do FAQ não equivalem aos 99 mg da tabela nutricional: para comparar com outra fórmula, use a quantidade declarada na tabela do rótulo por porção."
-        ],
-        "postParagraphs": [
-          "No quadro do 4Mag, a embalagem única de 180 cápsulas (90 dias) entrega o menor custo por porção com o cupom EMCASA na Rituária (R$ 1,50 por dose de duas cápsulas), ficando abaixo até do kit com três frascos separados."
-        ],
-        "images": [
-          {
-            "src": "/images/reviews/rituaria/rituaria-e-boa-4mag.webp",
-            "alt": "Imagem oficial da 4Mag da Rituária com o pote e a tabela nutricional",
-            "caption": "Imagem nutricional publicada pela loja: duas cápsulas de 4Mag correspondem à porção que declara 99 mg de magnésio.",
-            "objectFit": "contain",
-            "aspectRatio": 1,
-            "href": "https://www.rituaria.com.br/products/formula-4-mag-magnesio"
-          }
-        ],
-        "comparisonTable": {
-          "caption": "Preços de vitrine em 04/12, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de duas cápsulas.",
-          "headers": [
-            "Embalagem",
-            "Vitrine",
-            "Com EMCASA",
-            "Por porção com EMCASA"
-          ],
-          "rows": [
-            [
-              "[4Mag, 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio)",
-              "R$ 79,90",
-              "R$ 71,91",
-              "R$ 2,40"
-            ],
-            [
-              "[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)",
-              "R$ 119,90",
-              "R$ 107,91",
-              "R$ 1,80"
-            ],
-            [
-              "[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
-              "R$ 149,90",
-              "R$ 134,91",
-              "R$ 1,50"
-            ],
-            [
-              "[3x Fórmulas 4Mag (90 dias)](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)",
-              "R$ 159,90",
-              "R$ 143,91",
-              "R$ 1,60"
-            ]
-          ]
-        }
+          "O [4Mag](https://www.rituaria.com.br/products/formula-4-mag-magnesio) é o magnésio da loja: duas cápsulas por dia, com 152 mg de magnésio no frasco atual. Com o cupom EMCASA na Rituária, o pote único de 90 dias (180 cápsulas) sai a R$ 1,50 por dia, abaixo do kit de três potes (R$ 1,60) e do pote de 30 dias (R$ 2,40). Composição, como tomar e quem não deve usar estão no [guia do 4Mag](/reviews/4mag-rituaria-para-que-serve-como-tomar)."
+        ]
       },
       {
         "heading": "A Prebiótica: cinco fibras num pó de 200 g",
@@ -273932,7 +273882,7 @@ const reviewsChunk2: unknown[] = [
           "A Rituária é boa? Compensa, sim, para quem busca suplementos, superfoods e skincare com informações de porção e rendimento, comparando embalagens e aplicando o cupom EMCASA na Rituária para ganhar 10% OFF no checkout oficial.",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF na Rituária pelo site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
           "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou no kit 3x de NAC) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
-          "O que conferir no 4Mag e na NAC antes de comprar? No 4Mag, compare o magnésio declarado por porção de duas cápsulas; na NAC, peça ao atendimento a confirmação do ativo e de qual mineral (molibdênio ou zinco) acompanha o kit escolhido.",
+          "O que conferir no 4Mag e na NAC antes de comprar? No 4Mag, vale o pote que chegar: o frasco atual traz 152 mg de magnésio em duas cápsulas; na NAC, peça ao atendimento a confirmação do ativo e de qual mineral (molibdênio ou zinco) acompanha o kit escolhido.",
           "A Rituária emagrece? Suplementos alimentares não podem ser anunciados com alegação de emagrecimento; consulte médico ou nutricionista para avaliar objetivos de saúde e uso.",
           "Quem toma remédio pode usar suplementos da Rituária? A compatibilidade depende do medicamento, da composição e de cada pessoa; converse com médico ou nutricionista antes de usar qualquer fórmula."
         ]
@@ -336102,12 +336052,12 @@ const reviewsChunk2: unknown[] = [
             [
               "Cápsulas e porção",
               "60 cápsulas de 500 mg; 2 cápsulas ao dia (porção de 1 g)",
-              "60 cápsulas de 550 mg na imagem do frasco (600 mg no texto da página); 2 cápsulas ao dia (1,1 g)"
+              "60 cápsulas de 600 mg; 2 cápsulas ao dia"
             ],
             [
               "Composição",
               "Bisglicinato de magnésio, taurato de magnésio e malato de dimagnésio; a tabela traz 210 mg de magnésio (50% do VD) por porção",
-              "A imagem nutricional traz 99 mg de magnésio (38% do VD), 150 mg de L-treonina e 2 mg de vitamina B6 (malato, bisglicinato, citrato e taurato na lista de ingredientes; o FAQ da página cita 152 mg)"
+              "A tabela nutricional do frasco atual traz 152 mg de magnésio (36% do VD), 150 mg de L-treonina e 2 mg de vitamina B6 (malato, bisglicinato, citrato e taurato na lista de ingredientes)"
             ],
             [
               "Cápsula e avisos",
@@ -336137,7 +336087,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No magnésio, a Denavita publica 210 mg na tabela nutricional em cápsula de gelatina, enquanto a Rituária publica 99 mg na arte da tabela nutricional (com divergência para 152 mg na resposta textual do FAQ), em cápsula vegetal com L-treonina e B6. Vale confirmar o rótulo do lote antes de comparar apenas miligramas.",
+          "No magnésio, a Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina; a Rituária, 152 mg no frasco atual, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
           "No NAC, as fórmulas não são equivalentes: a da Denavita é um polivitamínico com NAC; a da Rituária, NAC com dois minerais. A ficha da Denavita imprime “150 mg” de iodo, mas a unidade deve ser conferida no rótulo. A página também traz valores diferentes de NAC: 600 mg por cápsula no texto e 300 mg de L-cisteína na fórmula."
         ],
         "images": [
@@ -397566,6 +397516,225 @@ const reviewsChunk3: unknown[] = [
           "Qual tem mais tons? A BT Skin, com 30. A Skin Foundation tem 11. Nem todos estavam à venda nas duas lojas; confira o seu na página.",
           "O tom da Océane equivale ao da Bruna Tavares? Não. As marcas não publicam equivalência entre si, e 315M não é o mesmo que M30: escolha de novo pela página da base.",
           "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Bruna Tavares."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1654,
+    "slug": "4mag-rituaria-para-que-serve-como-tomar",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASA",
+    "affiliate": "rituaria",
+    "type": "Guia de Produto",
+    "title": "4Mag da Rituária: para que serve e como tomar",
+    "seoTitle": "4Mag da Rituária: para que serve e como tomar",
+    "description": "O que o magnésio 4Mag da Rituária tem em duas cápsulas, para que serve, como tomar, quem não deve usar e qual pote sai mais barato por dia com o cupom.",
+    "metaDescription": "EMCASA dá 10% OFF no 4Mag da Rituária. Para que serve, quanto magnésio tem, como tomar, quem não deve usar e qual pote compensa.",
+    "image": "/images/reviews/rituaria/4mag-rituaria-para-que-serve-como-tomar-capa.webp",
+    "imageAlt": "Frasco de 60 cápsulas e pote de 180 cápsulas do 4Mag da Rituária, de rótulo azul-claro, em fotos oficiais, com o logo da loja e o cupom EMCASA no painel verde, e a pergunta Para que serve e como tomar?",
+    "cta": {
+      "text": "Veja o rótulo e os potes do 4Mag no site da Rituária. No checkout oficial, digite EMCASA em “Tem um cupom?” para aplicar 10% OFF.",
+      "label": "Ir para a Rituária",
+      "url": "https://www.rituaria.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas e os rótulos do site oficial; não tomamos o 4Mag. Somos parceiros da Rituária e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "rituaria-e-boa"
+      },
+      {
+        "slug": "denavita-ou-rituaria"
+      },
+      {
+        "slug": "cupom-rituaria-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você já toma magnésio todo dia e quer pagar menos por dia: o pote de 90 dias é a opção mais em conta.",
+        "Você quer magnésio em cápsula vegetal, sem óxido de magnésio, em duas cápsulas por dia."
+      ],
+      "skipIf": [
+        "Você está grávida, amamentando ou tem menos de 19 anos: o rótulo e a loja não indicam o 4Mag nessa fase.",
+        "Você já toma outro magnésio ou usa remédio e ainda não falou com o médico ou nutricionista.",
+        "Você procura emagrecer: a própria loja diz que o 4Mag não tem essa proposta."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O 4Mag é o magnésio em cápsula da Rituária, para quem quer completar o mineral do dia. São duas cápsulas por dia, com uma refeição, e o frasco atual traz 152 mg de magnésio nelas. Para três meses, o pote de 90 dias sai mais barato por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF."
+        ]
+      },
+      {
+        "heading": "Para que serve o 4Mag",
+        "paragraphs": [
+          "Muita gente chega ao 4Mag querendo dormir melhor ou emagrecer. O rótulo não promete nenhum dos dois, e a própria loja responde que o 4Mag não tem proposta de emagrecimento.",
+          "A loja informa: o magnésio auxilia na formação de ossos e dentes, no metabolismo de proteínas, carboidratos e gorduras, no equilíbrio dos eletrólitos e no funcionamento muscular e neuromuscular. É isso que o rótulo pode dizer, e é isso que vale na hora de decidir.",
+          "Na prática, o 4Mag serve para quem quer completar o magnésio da alimentação em duas cápsulas por dia e prefere cápsula vegetal. É suplemento alimentar: não trata doença nem substitui a comida."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/rituaria/4mag-rituaria-frasco-30-dias.webp",
+            "alt": "Frasco do 4Mag da Rituária, de rótulo azul-claro, com 60 cápsulas",
+            "caption": "O 4Mag de 30 dias: 60 cápsulas, duas por dia. Foto: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-4-mag-magnesio"
+          }
+        ]
+      },
+      {
+        "heading": "O que tem em duas cápsulas",
+        "paragraphs": [
+          "O que entra na conta é o magnésio da tabela nutricional: 152 mg em duas cápsulas. A lista de quatro tipos de magnésio que a loja mostra é o peso de cada composto, não do mineral, então não some esses números nem compare com os 152 mg."
+        ],
+        "comparisonTable": {
+          "caption": "Porção de 2 cápsulas, como a tabela nutricional do frasco atual, de cápsulas de 600 mg, publica.",
+          "headers": [
+            "Em duas cápsulas",
+            "Quantidade",
+            "% do valor diário"
+          ],
+          "rows": [
+            [
+              "Magnésio",
+              "152 mg",
+              "36%"
+            ],
+            [
+              "L-treonina",
+              "150 mg",
+              "—"
+            ],
+            [
+              "Vitamina B6",
+              "2 mg",
+              "154%"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Os quatro tipos são malato (330 mg), bisglicinato (250 mg), citrato (150 mg) e taurato de magnésio (20 mg). A cápsula é vegetal, sem glúten, sem amido e sem óxido de magnésio.",
+          "O frasco atual traz 152 mg. A loja ainda mostra uma tabela antiga, com 99 mg, na página de um kit; vale o que está escrito no pote que você recebeu."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/rituaria/4mag-rituaria-tabela-nutricional.webp",
+            "alt": "Tabela nutricional do 4Mag da Rituária ao lado do pote: porção de 2 cápsulas com 152 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6",
+            "caption": "A tabela do frasco atual: 152 mg de magnésio em duas cápsulas. Imagem: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias"
+          },
+          {
+            "src": "/images/reviews/rituaria/4mag-rituaria-quatro-tipos.webp",
+            "alt": "Pote do 4Mag da Rituária com os quatro tipos de magnésio e o peso de cada composto: bisglicinato 250 mg, malato 330 mg, citrato 150 mg e taurato 20 mg, mais treonina e vitamina B6",
+            "caption": "Os quatro tipos de magnésio, pelo peso de cada composto. Imagem: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias"
+          }
+        ]
+      },
+      {
+        "heading": "Como tomar e que horas",
+        "paragraphs": [
+          "São duas cápsulas por dia, de preferência com uma refeição. A loja não fixa horário: vale o que for mais fácil de lembrar, no café da manhã ou no jantar.",
+          "Na dúvida, junte as duas cápsulas à mesma refeição todo dia."
+        ]
+      },
+      {
+        "heading": "Quem não deve tomar",
+        "paragraphs": [
+          "A embalagem diz que gestantes, lactantes e crianças não devem consumir o 4Mag, e a loja recomenda o produto a partir dos 19 anos.",
+          "Quem já toma outro magnésio precisa somar as doses antes. A própria loja avisa que o 4Mag junto com o Magnésio Inositol dela passa do limite diário de magnésio em suplemento para adultos. Quem tem problema nos rins ou usa remédio leva o rótulo ao médico ou nutricionista antes de começar."
+        ]
+      },
+      {
+        "heading": "Qual pote compensa",
+        "emphasis": "Nunca tomou? Comece pelo pote de 30 dias. Se o 4Mag já faz parte da rotina, o pote de 90 dias custa menos por dia e evita três compras.",
+        "paragraphs": [
+          "O pote único de 90 dias sai mais barato que levar três potes de 30 dias no kit: com o EMCASA, a diferença é de R$ 9 em três meses."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site em 04/12, sem frete. Com o EMCASA é conta nossa de 10% sobre o preço da página; o código já entrou com 10% num carrinho com o 4Mag. Por dia = duas cápsulas.",
+          "headers": [
+            "Pote",
+            "Preço na página",
+            "Com o EMCASA",
+            "Por dia"
+          ],
+          "rows": [
+            [
+              "[4Mag, 30 dias (60 cápsulas)](https://www.rituaria.com.br/products/formula-4-mag-magnesio)",
+              "R$ 79,90",
+              "R$ 71,91",
+              "R$ 2,40"
+            ],
+            [
+              "[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)",
+              "R$ 119,90",
+              "R$ 107,91",
+              "R$ 1,80"
+            ],
+            [
+              "[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
+              "R$ 149,90",
+              "R$ 134,91",
+              "R$ 1,50"
+            ],
+            [
+              "[3x 4Mag, 90 dias](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)",
+              "R$ 159,90",
+              "R$ 143,91",
+              "R$ 1,60"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Repare no frete: sozinho, o pote de 90 dias fica abaixo do mínimo do frete grátis em todas as regiões (de R$ 159,90 a R$ 189,90, pela região do CEP). Se o frete entrar, a vantagem dele pode sumir; confira no carrinho ou some outro item que você já ia comprar. As regras do código estão na página do [cupom Rituária](/cupons/rituaria)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/rituaria/4mag-rituaria-pote-90-dias.webp",
+            "alt": "Pote do 4Mag da Rituária de 90 dias, com 180 cápsulas",
+            "caption": "O pote de 90 dias: 180 cápsulas num frasco só. Foto: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Que horas tomar o 4Mag? No horário que for mais fácil de lembrar, de preferência com uma refeição; a loja não fixa hora.",
+          "O 4Mag emagrece? Não: a própria loja responde que o 4Mag não tem proposta de emagrecimento.",
+          "O 4Mag tem contraindicação? A embalagem diz que gestantes, lactantes e crianças não devem consumir, e a loja indica a partir dos 19 anos; quem usa remédio fala com o médico antes.",
+          "Posso tomar o 4Mag com outro magnésio? Só com orientação: somadas, as doses podem passar do limite diário, como a loja avisa no caso do Magnésio Inositol.",
+          "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial em todas as formas de pagamento, inclusive no 4Mag; as condições estão na página do [cupom Rituária](/cupons/rituaria)."
         ]
       }
     ]
