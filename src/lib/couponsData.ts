@@ -6750,18 +6750,18 @@ const STORE_COUPONS: Coupon[] = [
     eligibleCategories: 'Produtos do site oficial e do aplicativo da Océane, inclusive os que estão com preço especial',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
-    shipping: 'Frete calculado pelo CEP. Segundo a loja, o frete grátis vale acima de um valor mínimo, que pode variar por estado; aplique o cupom, informe o CEP e confira o total com frete',
-    combinable: 'Soma com as promoções testadas: preços especiais do app, itens da Black Month e kits Minis Edition. Em combos “Leve X por R$ Y” ou pedidos com brinde, confira na sacola se o desconto continua aplicado',
+    shipping: 'Frete grátis acima de um valor mínimo que varia por estado e região, segundo a loja, contado depois dos descontos, como os brindes automáticos; aplique o cupom, informe o CEP e confira o total com frete',
+    combinable: 'Soma com as promoções testadas: preços especiais do app, itens remarcados, kits Minis Edition e os 10% do desconto progressivo de Natal, na compra de 3 ou mais itens selecionados no site. Nos 15% que a loja anuncia no app para 4 itens ou mais, que não testamos com o código, confira na Sacola se o desconto continua aplicado antes de pagar',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço especial: no teste no app, a Face Palette e o Mini Retouch já estavam com desconto e ganharam os 10%' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no site, somou com os 10% do progressivo de Natal em 3 itens; no app, com o preço especial de peças da Océane Edition' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix e nas outras formas de pagamento; desconto próprio no Pix é critério da loja' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Frete grátis acima de um valor mínimo, que pode variar por estado, segundo a loja; aplique o cupom, informe o CEP e confira o total com frete' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Mínimo varia por região e conta depois dos descontos: em SP, R$ 307,35 tinham frete grátis; com o cupom, R$ 276,62 + R$ 14,92 de frete = R$ 291,54, ainda menos' },
     ],
     paymentPerks: ['Até 6x sem juros no cartão de crédito, com parcela mínima de R$ 30, segundo a loja'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-03',
+    testedAt: '2026-12-03',
     testNote:
-      'No site, aplicamos o EMCASA numa sacola de R$ 127,60 com seis itens, entre eles o Vitamin C Eye Cream e a Face Palette da Océane Edition: o cupom tirou R$ 12,76, 10% do pedido, e o total caiu para R$ 114,84.',
+      'Na sacola do site, três itens do desconto progressivo de Natal (Esponja Flat Blend Rosa Claro, de R$ 41,90, Kit Presente Minis Edition Blush + Iluminador 6 g, de R$ 79,90, e Batom Glossy Rosé Pink 3,2 g, de R$ 59,90) somavam R$ 181,70 e caíram para R$ 163,53 com os 10% automáticos da promoção. Com o EMCASA, o total dos produtos ficou em R$ 147,18: R$ 34,52 a menos que a vitrine, cerca de 19%.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Océane pelo botão indicado, adicione os produtos à sacola e siga para a sacola de compras.',
@@ -6779,7 +6779,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Océane?',
         answer:
-          '10% OFF no site oficial e no aplicativo. No nosso teste no site, uma sacola de seis itens caiu de R$ 127,60 para R$ 114,84 (-R$ 12,76).',
+          '10% OFF no site oficial e no aplicativo. No nosso teste de 03/12/2026 no site, três itens do desconto progressivo de Natal somavam R$ 181,70, caíram para R$ 163,53 com os 10% automáticos da promoção e para R$ 147,18 com o EMCASA, R$ 34,52 a menos que a vitrine.',
       },
       {
         question: 'O cupom Océane vale na primeira compra?',
@@ -6801,7 +6801,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Océane soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste no app, a Face Palette e o Mini Retouch da Océane Edition já estavam com preço especial, e o cupom tirou os 10% deles também. Nos testes, ele também entrou em itens da Black Month e nos kits Minis Edition. Em combos “Leve X por R$ Y” ou pedidos com brinde, confira na sacola se o desconto continua aplicado.',
+          'Sim. No teste de 03/12/2026 no site, o EMCASA somou com os 10% automáticos do desconto progressivo de Natal, que vale na compra de 3 ou mais itens selecionados, inclusive no kit Minis Edition: os produtos caíram de R$ 181,70 para R$ 147,18. No app, o cupom também entrou em peças da Océane Edition com preço especial. A loja anuncia 15% no aplicativo para 4 itens ou mais; essa faixa não testamos com o código, então confira na Sacola se o EMCASA continua aplicado antes de pagar.',
       },
       {
         question: 'O cupom EMCASA está funcionando hoje?',
@@ -6816,12 +6816,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Océane na Black Friday?',
         answer:
-          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo e, nos nossos testes, entrou também nos itens da Black Month e nos produtos com preço especial do app.',
+          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo o ano todo e, nos nossos testes, entrou também nos itens da Black Month de 2026 e nos produtos com preço especial do app.',
       },
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'Aplique o cupom, informe o CEP e confira o total com frete. Segundo a política de entrega da Océane, o frete grátis vale acima de um valor mínimo, que pode variar por estado e só existe em algumas regiões.',
+          'Segundo a política de entrega da Océane, o frete grátis vale acima de um valor mínimo que varia por estado e região, e esse valor é contado depois dos descontos, assim como os brindes automáticos. No nosso teste de 03/12/2026, para o CEP 01001-000, em São Paulo, uma sacola de R$ 307,35 tinha frete grátis; com o EMCASA, os produtos caíram para R$ 276,62 e o pedido passou a cobrar R$ 14,92 de frete, num total de R$ 291,54, ainda menos que sem o cupom. Aplique o cupom, informe o CEP e confira o total com frete.',
       },
       {
         question: 'Como funciona a troca na Océane?',
