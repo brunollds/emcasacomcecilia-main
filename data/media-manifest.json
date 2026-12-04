@@ -189059,6 +189059,236 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-frasco.webp",
+      "local_url": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52276,
+      "sha256": "bb574b60c772a8d293a2b6544983e87cb1e8efc557f220c43f0bb3cd7cdb8d13",
+      "width": 667,
+      "height": 762,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "rituaria-cabelo-capilar-nutri-frasco.webp",
+      "storage_filename": "rituaria-cabelo-capilar-nutri-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+          "line": 83,
+          "column": 19,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 397693,
+          "column": 21,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-frasco.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/bb574b60c772a8d293a2b6544983e87cb1e8efc557f220c43f0bb3cd7cdb8d13/rituaria-cabelo-capilar-nutri-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/bb574b60c772a8d293a2b6544983e87cb1e8efc557f220c43f0bb3cd7cdb8d13/rituaria-cabelo-capilar-nutri-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T15:21:58.231Z",
+      "verification_etag_or_digest": "bb574b60c772a8d293a2b6544983e87cb1e8efc557f220c43f0bb3cd7cdb8d13",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "local_url": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 102806,
+      "sha256": "789e6456ef7e08e0167596a0ecf0fb9c04041d6036d24c72eeec9e001923ddde",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "storage_filename": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 397602,
+          "column": 15,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/789e6456ef7e08e0167596a0ecf0fb9c04041d6036d24c72eeec9e001923ddde/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/789e6456ef7e08e0167596a0ecf0fb9c04041d6036d24c72eeec9e001923ddde/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T15:21:58.232Z",
+      "verification_etag_or_digest": "789e6456ef7e08e0167596a0ecf0fb9c04041d6036d24c72eeec9e001923ddde",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-tabela.webp",
+      "local_url": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-tabela.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 112826,
+      "sha256": "1612888ac153e82f002a12894a2a39165512282e5f1a0da97d3f0eaa590049a6",
+      "width": 898,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "rituaria-cabelo-capilar-nutri-tabela.webp",
+      "storage_filename": "rituaria-cabelo-capilar-nutri-tabela.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+          "line": 128,
+          "column": 19,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 397790,
+          "column": 21,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-tabela.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1612888ac153e82f002a12894a2a39165512282e5f1a0da97d3f0eaa590049a6/rituaria-cabelo-capilar-nutri-tabela.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1612888ac153e82f002a12894a2a39165512282e5f1a0da97d3f0eaa590049a6/rituaria-cabelo-capilar-nutri-tabela.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T15:21:58.232Z",
+      "verification_etag_or_digest": "1612888ac153e82f002a12894a2a39165512282e5f1a0da97d3f0eaa590049a6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "local_url": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 49072,
+      "sha256": "80db907be20411ca9188789e425c1aff44debf5a818eb0838155b41e9932caba",
+      "width": 667,
+      "height": 765,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "storage_filename": "rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+          "line": 91,
+          "column": 19,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 397701,
+          "column": 21,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-frasco.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/80db907be20411ca9188789e425c1aff44debf5a818eb0838155b41e9932caba/rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/80db907be20411ca9188789e425c1aff44debf5a818eb0838155b41e9932caba/rituaria-cabelo-formula-fabulosa-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T15:21:58.232Z",
+      "verification_etag_or_digest": "80db907be20411ca9188789e425c1aff44debf5a818eb0838155b41e9932caba",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "local_url": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 106886,
+      "sha256": "ef850380e6ba00ef3f093dc7e311df852f21f063a6c1dee546d87be4cc01acc1",
+      "width": 827,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "storage_filename": "rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa.json",
+          "line": 136,
+          "column": 19,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 397798,
+          "column": 21,
+          "literal": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-tabela.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ef850380e6ba00ef3f093dc7e311df852f21f063a6c1dee546d87be4cc01acc1/rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ef850380e6ba00ef3f093dc7e311df852f21f063a6c1dee546d87be4cc01acc1/rituaria-cabelo-formula-fabulosa-tabela.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T15:21:58.232Z",
+      "verification_etag_or_digest": "ef850380e6ba00ef3f093dc7e311df852f21f063a6c1dee546d87be4cc01acc1",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/rituaria/rituaria-checkout-3-brain-leve-3-pague-2-emcasa.webp",
       "local_url": "/images/reviews/rituaria/rituaria-checkout-3-brain-leve-3-pague-2-emcasa.webp",
       "media_kind": "image",

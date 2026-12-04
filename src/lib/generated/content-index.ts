@@ -273190,8 +273190,8 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias)",
-              "R$ 119,90",
-              "R$ 107,91"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
@@ -273815,15 +273815,15 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[2x NAC, 60 dias](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
-              "R$ 129,90",
-              "R$ 116,91",
-              "R$ 1,95"
+              "R$ 109,90",
+              "R$ 98,91",
+              "R$ 1,65"
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias) — rendimento estimado",
-              "R$ 119,90",
-              "R$ 107,91",
-              "R$ 1,20"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 1,40"
             ]
           ]
         }
@@ -273839,7 +273839,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom EMCASA na Rituária: kits, frete e checkout",
         "paragraphs": [
-          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no kit 3x de NAC (R$ 1,20, conferindo antes quantas cápsulas vêm no pacote).",
+          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 1,80) e no kit 3x de NAC (R$ 1,40, conferindo antes quantas cápsulas vêm no pacote).",
           "Durante a Black November, a marca operou o Leve 3, Pague 2 em suplementos selecionados; após o fim da campanha, o desconto automático deixou de entrar no checkout e os kits passaram a concentrar o menor preço por dose. O balanço está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
           "Para usar o EMCASA na Rituária, monte o carrinho no site oficial (o carrinho da vitrine não mostra descontos) e avance para o checkout próprio em seguro.rituaria.com.br; no resumo, digite EMCASA no campo “Tem um cupom?”, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
           "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas o total combinado não foi medido porque paramos antes do cadastro pessoal. Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios vale acima de R$ 159,90 (SP, ES, RJ e MG), R$ 169,90 (PR, SC, RS, DF, GO, MS e MT) e R$ 189,90 (Nordeste e Norte); veja o passo a passo em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
@@ -336246,7 +336246,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 129,90 (R$ 1,95); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
+          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 109,90 (R$ 1,65); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
           "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
         ]
       },
@@ -397516,6 +397516,324 @@ const reviewsChunk3: unknown[] = [
           "Qual tem mais tons? A BT Skin, com 30. A Skin Foundation tem 11. Nem todos estavam à venda nas duas lojas; confira o seu na página.",
           "O tom da Océane equivale ao da Bruna Tavares? Não. As marcas não publicam equivalência entre si, e 315M não é o mesmo que M30: escolha de novo pela página da base.",
           "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Bruna Tavares."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1653,
+    "slug": "rituaria-cabelo-capilar-nutri-ou-formula-fabulosa",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASA",
+    "affiliate": "rituaria",
+    "type": "Guia de Escolha",
+    "title": "Rituária para cabelo: Capilar Nutri ou Fórmula Fabulosa?",
+    "seoTitle": "Rituária para cabelo: Capilar Nutri ou Fórmula Fabulosa?",
+    "description": "As duas cápsulas da Rituária para cabelo lado a lado: o que muda no rótulo, qual é a vegana, quanto sai o dia no frasco e nos kits e para quem vale cada uma.",
+    "metaDescription": "EMCASA dá 10% OFF na Rituária. Capilar Nutri ou Fórmula Fabulosa: o que muda no rótulo, qual é vegana e quanto sai o dia em cada kit.",
+    "image": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-ou-formula-fabulosa-capa.webp",
+    "imageAlt": "Frascos do Capilar Nutri, de rótulo dourado, e da Fórmula Fabulosa, de rótulo lilás, em fotos oficiais da Rituária, com o logo da loja e o cupom EMCASA no painel verde, e a pergunta Capilar Nutri ou Fórmula Fabulosa?",
+    "cta": {
+      "text": "Veja o rótulo e os kits das duas fórmulas no site da Rituária. No checkout oficial, digite EMCASA em “Tem um cupom?” para aplicar 10% OFF.",
+      "label": "Ir para a Rituária",
+      "url": "https://www.rituaria.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas e os rótulos do site oficial; não tomamos as fórmulas. Somos parceiros da Rituária e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "rituaria-e-boa"
+      },
+      {
+        "slug": "cupom-rituaria-como-usar"
+      },
+      {
+        "slug": "rituaria-brain-para-que-serve"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer o menor gasto por dia e não se importa com cápsula de gelatina: o Capilar Nutri sai mais barato em todo tamanho de kit.",
+        "Você não consome nada de origem animal ou quer o ácido hialurônico na mesma cápsula: a Fórmula Fabulosa é a vegana das duas."
+      ],
+      "skipIf": [
+        "A queixa é queda forte ou repentina: o dermatologista vem antes de qualquer cápsula.",
+        "Você está grávida ou amamentando: a embalagem da Fabulosa diz que ela não deve ser consumida nessa fase, e o Capilar Nutri também pede conversa com o médico antes.",
+        "Você usa remédio ou já toma outro suplemento e o médico ainda não viu o rótulo."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na dúvida entre as duas, a conta decide: o Capilar Nutri custa R$ 20 a menos no frasco e traz o dobro de vitamina C e de zinco por cápsula. A Fórmula Fabulosa acrescenta ácido hialurônico e é a única vegana. As duas são uma cápsula por dia, e o [cupom Rituária](/cupons/rituaria) EMCASA tira 10%."
+        ]
+      },
+      {
+        "heading": "As duas lado a lado",
+        "paragraphs": [
+          "Quem não come nada de origem animal já tem a resposta: só a Fabulosa é vegana. O Capilar Nutri leva colágeno hidrolisado na fórmula e vem em cápsula de gelatina. No resto, as duas se parecem muito: frasco de 30 cápsulas de 600 mg, uma por dia, sem glúten.",
+          "A loja informa: o Capilar Nutri “contribui para a manutenção do cabelo e da pele” e “auxilia na formação do colágeno”; a Fabulosa é vendida para pele, unha e cabelo, com frases parecidas. As promessas são da página, e as duas são suplemento alimentar."
+        ],
+        "comparisonTable": {
+          "caption": "Dados das páginas de produto e dos rótulos publicados pela Rituária.",
+          "headers": [
+            "",
+            "Capilar Nutri",
+            "Fórmula Fabulosa"
+          ],
+          "rows": [
+            [
+              "Para que a loja vende",
+              "Cabelo e pele",
+              "Pele, unha e cabelo"
+            ],
+            [
+              "Frasco",
+              "30 cápsulas de 600 mg",
+              "30 cápsulas de 600 mg"
+            ],
+            [
+              "Como tomar",
+              "1 cápsula ao dia, junto a uma refeição",
+              "1 cápsula ao dia, depois do jantar"
+            ],
+            [
+              "Só ela tem",
+              "Colágeno hidrolisado (sem quantidade na tabela)",
+              "Ácido hialurônico, 100 mg"
+            ],
+            [
+              "Cápsula",
+              "Gelatina, com óxidos de ferro",
+              "Vegetal (HPMC), com clorofila"
+            ],
+            [
+              "Vegana",
+              "Não",
+              "Sim"
+            ],
+            [
+              "Glúten",
+              "Não contém",
+              "Não contém"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-frasco.webp",
+            "alt": "Frasco do Capilar Nutri da Rituária, suplemento em cápsulas para cabelo e pele",
+            "caption": "Capilar Nutri: 30 cápsulas, uma por dia. Foto: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/capilar-nutri"
+          },
+          {
+            "src": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-frasco.webp",
+            "alt": "Frasco da Fórmula Fabulosa da Rituária, suplemento vegano em cápsulas para pele, unha e cabelo",
+            "caption": "Fórmula Fabulosa: 30 cápsulas veganas, uma por dia. Foto: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-fabulosa"
+          }
+        ]
+      },
+      {
+        "heading": "O que vem em cada cápsula",
+        "paragraphs": [
+          "Tirando quatro linhas, as duas tabelas são iguais: mesma biotina, mesmo ferro, mesmo selênio, mesmo cobre e o mesmo complexo B. O que muda é a vitamina C e o zinco, que no Capilar Nutri vêm em dobro, e o silício e o ácido hialurônico, que só pesam a favor da Fabulosa."
+        ],
+        "comparisonTable": {
+          "caption": "Quantidade por cápsula (porção de 0,6 g) e % do valor diário, como cada rótulo publica.",
+          "headers": [
+            "Na cápsula",
+            "Capilar Nutri",
+            "Fórmula Fabulosa"
+          ],
+          "rows": [
+            [
+              "Vitamina C",
+              "100 mg (100%)",
+              "50 mg (50%)"
+            ],
+            [
+              "Zinco",
+              "14 mg (127%)",
+              "7 mg (64%)"
+            ],
+            [
+              "Silício",
+              "0,4 mg",
+              "0,75 mg"
+            ],
+            [
+              "Ácido hialurônico",
+              "Não tem",
+              "100 mg"
+            ],
+            [
+              "L-cisteína",
+              "100 mg",
+              "100 mg"
+            ],
+            [
+              "Biotina (B7)",
+              "45 mcg (150%)",
+              "45 mcg (150%)"
+            ],
+            [
+              "Vitamina B12",
+              "9,94 mcg (414%)",
+              "9,9 mcg (414%)"
+            ],
+            [
+              "Vitaminas B1, B2, B3, B5 e B6",
+              "De 100% a 108%",
+              "De 100% a 108%"
+            ],
+            [
+              "Vitamina E",
+              "15 mg (100%)",
+              "15 mg (100%)"
+            ],
+            [
+              "Ferro",
+              "14 mg (100%)",
+              "14 mg (100%)"
+            ],
+            [
+              "Selênio",
+              "136 mcg (227%)",
+              "136 mcg (227%)"
+            ],
+            [
+              "Cobre",
+              "900 mcg (100%)",
+              "900 mcg (100%)"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na Fabulosa, a lista de ingredientes em texto da página não cita as vitaminas B1 e B2, que aparecem na tabela nutricional. Confira a embalagem que chegar."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/rituaria/rituaria-cabelo-capilar-nutri-tabela.webp",
+            "alt": "Tabela nutricional do Capilar Nutri da Rituária: 30 porções de 1 cápsula, com vitamina C, zinco, biotina, ferro, selênio e complexo B",
+            "caption": "A tabela do Capilar Nutri. Imagem: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/capilar-nutri"
+          },
+          {
+            "src": "/images/reviews/rituaria/rituaria-cabelo-formula-fabulosa-tabela.webp",
+            "alt": "Tabela nutricional da Fórmula Fabulosa da Rituária: 30 porções de 1 cápsula, com ácido hialurônico, L-cisteína, silício, biotina e complexo B",
+            "caption": "A tabela da Fórmula Fabulosa. Imagem: Rituária.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.rituaria.com.br/products/formula-fabulosa"
+          }
+        ]
+      },
+      {
+        "heading": "Quanto sai o dia em cada kit",
+        "paragraphs": [
+          "Em todo tamanho de kit, o Capilar Nutri sai mais barato por dia. A diferença vai de R$ 0,30 a R$ 0,60 por dia, e no kit de 3 fica em R$ 0,40: em 90 dias, são R$ 36 a mais pela Fabulosa."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site em 04/12, sem frete. Com o EMCASA é conta nossa de 10% sobre o preço da página; o código já entrou com 10% em carrinhos com cada uma das duas.",
+          "headers": [
+            "Opção",
+            "Preço na página",
+            "Com o EMCASA",
+            "Por dia"
+          ],
+          "rows": [
+            [
+              "[Capilar Nutri, 30 dias](https://www.rituaria.com.br/products/capilar-nutri)",
+              "R$ 49,90",
+              "R$ 44,91",
+              "R$ 1,50"
+            ],
+            [
+              "[2x Capilar Nutri, 60 dias](https://www.rituaria.com.br/products/kit-2x-capilar-nutri)",
+              "R$ 89,90",
+              "R$ 80,91",
+              "R$ 1,35"
+            ],
+            [
+              "[3x Capilar Nutri, 90 dias](https://www.rituaria.com.br/products/kit-3x-capilar-nutri)",
+              "R$ 119,90",
+              "R$ 107,91",
+              "R$ 1,20"
+            ],
+            [
+              "[Fórmula Fabulosa, 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+              "R$ 69,90",
+              "R$ 62,91",
+              "R$ 2,10"
+            ],
+            [
+              "[2 Fórmulas Fabulosas, 60 dias](https://www.rituaria.com.br/products/2-formulas-fabulosas-para-cabelo-pele-e-unha)",
+              "R$ 109,90",
+              "R$ 98,91",
+              "R$ 1,65"
+            ],
+            [
+              "[3 Fórmulas Fabulosas, 90 dias](https://www.rituaria.com.br/products/3-formulas-fabulosas)",
+              "R$ 159,90",
+              "R$ 143,91",
+              "R$ 1,60"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Repare na Fabulosa: o kit de 2 já sai quase pelo mesmo preço por dia que o de 3. Quem ainda não sabe se vai continuar pode ficar no de 2 sem perder quase nada. No Capilar Nutri, cada frasco a mais baixa o dia de forma mais clara.",
+          "A loja também vende o Capilar Nutri em dupla com outro produto: com o Óleo de Semente de Abóbora (R$ 88,90), com o 4Mag (R$ 99,90) e com a Prebiótica (R$ 119,90). São dois produtos no mesmo preço, então a conta por dia da tabela não vale para eles.",
+          "O Leve 3, Pague 2 da Black November já não entra no checkout. O frete grátis começa em R$ 159,90 no Sudeste, R$ 169,90 no Sul e no Centro-Oeste e R$ 189,90 no Norte e no Nordeste, e a loja não diz se o mínimo conta antes ou depois do cupom. O kit de 3 da Fabulosa custa exatamente o mínimo do Sudeste no preço da página; com os 10%, fica abaixo dele. O passo a passo do código está no [guia do cupom EMCASA](/reviews/cupom-rituaria-como-usar)."
+        ]
+      },
+      {
+        "heading": "Antes de começar",
+        "paragraphs": [
+          "A embalagem da Fabulosa diz que ela não deve ser consumida por gestantes, lactantes e crianças, e a página indica o produto a partir dos 19 anos. Para o Capilar Nutri na gestação, a própria loja manda procurar o médico.",
+          "Nenhuma das duas promete tratar queda de cabelo. Queda forte, repentina ou em falhas é assunto do dermatologista, antes de qualquer cápsula. Quem usa remédio ou tem alguma doença leva o rótulo à consulta antes de começar."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "emphasis": "Na dúvida, o Capilar Nutri: custa menos por dia em todo kit e traz mais vitamina C e zinco por cápsula. A Fabulosa vale para quem não consome nada de origem animal ou quer o ácido hialurônico junto, pagando uns R$ 0,40 a mais por dia no kit de 3.",
+        "paragraphs": [
+          "Para quem já vai tomar por três meses, o 3x do Capilar Nutri é a opção que sai mais barata no dia entre as duas linhas. Para experimentar a Fabulosa, o kit de 2 rende quase o mesmo que o de 3 e pede menos dinheiro de uma vez."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Rituária é boa para cabelo? Vale, sim, para quem quer uma cápsula por dia com biotina, zinco, ferro e complexo B e escolhe pelo rótulo e pelo preço. As frases sobre cabelo e pele são da loja; a comparação das duas fórmulas está nas tabelas acima.",
+          "Capilar Nutri ou Fórmula Fabulosa, qual escolher? Na dúvida, o Capilar Nutri, que sai mais barato e traz mais vitamina C e zinco; a Fabulosa é para quem quer cápsula vegana ou o ácido hialurônico.",
+          "Rituária ajuda na queda de cabelo? Nenhuma das duas fórmulas promete tratar queda. Queda forte ou repentina pede o dermatologista antes de qualquer suplemento.",
+          "Como tomar o Capilar Nutri? Uma cápsula por dia, junto a uma refeição. A Fabulosa também é uma por dia, depois do jantar.",
+          "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial em todas as formas de pagamento; as condições estão na página do [cupom Rituária](/cupons/rituaria)."
         ]
       }
     ]
