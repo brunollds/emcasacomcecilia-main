@@ -152,44 +152,44 @@
         "Os preços no site são de cada embalagem. A estimativa com CECILIAMC usa os 7% observados nos carrinhos testados. Confira quanto o código tira no seu pedido."
       ],
       "comparisonTable": {
-        "caption": "Preço de venda na Prohall em 20 de novembro de 2026 e estimativa com o cupom.",
+        "caption": "Preço de venda na Prohall em 4 de dezembro de 2026, durante a Cyber Week, e valor com os 7% dos nossos testes.",
         "headers": [
           "Item",
           "Preço no site",
-          "Estimativa com 7%"
+          "Com 7% dos testes"
         ],
         "rows": [
           [
             "[Tônico Force Hair 120 ml](https://lojaprohall.com.br/products/tonico-force-hair-crescimento-capilar-acelerado-120ml)",
             "R$ 24,90",
-            "R$ 23,16"
+            "R$ 23,16 (estimativa)"
           ],
           [
             "[Shampoo Force Hair 500 ml](https://lojaprohall.com.br/products/shampoo-de-crescimento-fortificante-force-hair-500ml)",
-            "R$ 49,90",
-            "R$ 46,41"
+            "R$ 59,90",
+            "R$ 55,71 (estimativa)"
           ],
           [
             "[Máscara Force Hair 500 ml](https://lojaprohall.com.br/products/mascara-de-crescimento-fortificante-force-hair-500ml)",
-            "R$ 79,90",
-            "R$ 74,31"
+            "R$ 94,90",
+            "R$ 88,26 (estimativa)"
           ],
           [
             "[Kit com shampoo, máscara e tônico](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x)",
             "R$ 99,90",
-            "R$ 92,91"
+            "R$ 92,91 (testado no checkout)"
           ]
         ]
       },
       "postParagraphs": [
-        "O kit custa R$ 99,90. Os três anúncios avulsos somam R$ 154,70. Antes de usar essa diferença para decidir, confirme com a Prohall se o tônico do kit, descrito como 120 g, é o mesmo que o avulso de 120 ml.",
+        "Não calculamos economia direta do kit sobre os avulsos porque a página do kit descreve o tônico como 120 g, enquanto o anúncio individual traz 120 ml; além disso, os valores acima são da Cyber Week e mudam quando a ação termina. Confirme com a loja a embalagem do tônico antes de comparar.",
         "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10%; nos nossos testes, o carrinho mostrou 7%. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
       ]
     },
     {
       "heading": "Qual item da Force Hair levar?",
       "paragraphs": [
-        "Quem quer a linha inteira paga menos no kit do que nos três avulsos, desde que o tônico do kit seja o mesmo do avulso. Quem só quer experimentar o item de menor preço começa pelo tônico."
+        "A escolha depende de quantos passos você quer incluir na rotina: o kit reúne lavagem, máscara e tônico de uma vez (confirmando antes o tamanho do tônico com a loja), enquanto comprar separado permite testar apenas o tônico diário no couro cabeludo."
       ],
       "emphasis": "Para quem já decidiu pela linha, eu levaria o kit com shampoo, máscara e tônico, depois de confirmar o tamanho do tônico com a loja. Para começar com pouco, eu escolheria só o tônico.",
       "links": [
@@ -215,5 +215,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

@@ -1,0 +1,46 @@
+# Leituras consolidadas — Prohall (#28) — 04/12/2026 (America/Sao_Paulo)
+
+## 1. Loja oficial (`https://lojaprohall.com.br/` e `checkout.prohall.com.br`)
+- Campanha vigente na home em 04/12/2026: "CYBER week — ÚLTIMA CHAMA / POR TEMPO LIMITADO — Site todo com até 60% off" (`/collections/cyber-prohall`, 22 produtos, sem data de término publicada). A URL `/collections/black-friday-prohall-ofertas-imperdiveis` segue acessível com 45 produtos, sem banner na home.
+- Teste 1 de checkout (`CECILIAMC`, sem finalizar): `Select One 300 ml` (R$ 109,90) + `Burix One 300 ml` (R$ 99,90) + `Kit Force Hair` (R$ 99,90) = `R$ 309,70` -> desconto `- R$ 21,67` (`7,00%` exatos) -> total `R$ 288,03` antes do frete; sem desconto extra no Pix exibido no resumo.
+- Teste 2 de sacola/checkout (piso de frete grátis pós-cupom, referência Ubá/MG — Sudeste R$ 99): `Biomask 300 g` (R$ 69,90) + `Shampoo Power 400 ml` (R$ 34,90) = `R$ 104,80` antes do cupom; com `CECILIAMC` (`- R$ 7,33`, `7%`), total caiu para `R$ 97,47` e a barra da sacola exibiu `"Faltam R$ 1,53 para Envio Rápido Grátis"` (envio ainda `a calcular` antes da etapa de dados pessoais/CEP).
+- Políticas verificadas em 04/12/2026: frete grátis a partir de `R$ 99` Sudeste, `R$ 149` Sul, `R$ 179` Centro-Oeste e `R$ 199` Norte/Nordeste (contado após o cupom); até 10x sem juros (parcela mínima R$ 20); cashback de 10% em pedidos a partir de R$ 100 (cupom por WhatsApp válido por 30 dias, não cumulativo com outros cupons); arrependimento 7 dias (pedido inteiro, lacre intacto) e vícios/avarias até 30 dias.
+
+## 2. Preços e handles do catálogo em 04/12/2026 (`products.json`, 299 itens — campanha Cyber Week)
+- Select One: `120 ml` R$ 54,90 (de R$ 94,90) | `300 ml` R$ 109,90 (de R$ 159,90) | `1 L` R$ 269,90 (de R$ 309,90).
+- Burix One: `120 ml` R$ 54,90 (de R$ 94,90) | `300 ml` R$ 99,90 (de R$ 159,90) | `1 L` R$ 269,90 (de R$ 319,90).
+- Kit Burix One 300 ml + Select One 300 ml: R$ 219,90 (de R$ 227,90; soma avulsa R$ 209,80).
+- Select Blond 120 ml: R$ 54,90 (de R$ 94,90).
+- Equalize Mask (`/products/mascara-reconstrutora-neutralizante-equalize-mask-300g`): título atual na loja `Equalize Mask 250g`, R$ 69,90 (existe também `mascara-neutralizadora-de-ph-equalize-mask-450g` a R$ 64,90).
+- BTX Blend Repair: `300 g` R$ 59,90 (de R$ 109,90) | `1 kg` R$ 179,90 (de R$ 219,90) | `Kit BTX 300 g + Biomask 300 g` R$ 148,90 (avulsos R$ 129,80) | `Kit BTX 1 kg + Âmbar Oil 60 ml` R$ 259,90 (avulsos R$ 259,80; Ambar Oil 60 ml R$ 79,90).
+- Biomask: `300 g` R$ 69,90 | `450 g` (`/products/mascara-ultra-hidratante-biomask-professional-450g`, redirecionamento da antiga `-500g`, embora fotos da página ainda mostrem 500 g) R$ 89,90 | `Sachê 50 g` R$ 19,90 (`compare_at_price` invertido 17,90 ignorado) | `Shampoo 300 ml` R$ 54,90 | `Condicionador 300 ml` R$ 54,90 | `Ampola 15 ml` R$ 22,90.
+- Force Hair: `Kit (Sh + Másc + Tônico)` R$ 99,90 | `Shampoo 500 ml` R$ 59,90 | `Máscara 500 ml` R$ 94,90 | `Tônico 120 ml` R$ 24,90.
+- Encorpax: `Kit Completo (4 itens)` R$ 149,90 | `Shampoo 300 ml` R$ 54,90 | `Máscara 300 g` R$ 72,90 | `Leave-in 120 ml` R$ 39,90 | `Sérum 200 ml` R$ 29,90 (soma avulsa R$ 197,60).
+- Selve Power & Overgrow: `Combo Power` R$ 64,90 | `Shampoo Power 400 ml` R$ 34,90 | `Condicionador Power 200 ml` R$ 29,90 (soma avulsa R$ 64,80) | `Óleo Overgrow 30 ml` R$ 69,90 | `Sérum Overgrow 30 ml` R$ 19,90.
+- Secar sem Frizz: `Kit Completo (5 itens, sem leave-in)` R$ 369,90 | `Pré-Shampoo 200 ml` R$ 69,90 | `Shampoo 250 ml` R$ 69,90 | `Máscara 250 g` R$ 79,90 | `Sérum Vitrificação 200 ml` R$ 59,90 | `Óleo de Blindagem 60 ml` R$ 39,90 | `Leave-In 200 ml` R$ 29,90 (5 avulsos = R$ 319,50; 6 avulsos = R$ 349,40) | `Kit Leave-In + Absolut One` R$ 149,90 | `Trio Finalizador` R$ 99,90.
+- Absolut One & Cronograma: `Spray 12 em 1 (200 ml)` R$ 39,90 | `Shampoo 250 ml` R$ 44,90 | `Condicionador 250 ml` R$ 44,90 | `Máscara 250 ml` R$ 49,90 | `Sérum Noturno` R$ 29,90 | `Absolut Oil 60 ml` R$ 79,90 (`7 ml` R$ 6,99) | `Sh + Cond` R$ 89,90 | `Kit Diário (Sh + Cond + Másc)` R$ 99,90 | `Kit 5 itens` R$ 159,90 | `Kit Completo 6 itens` R$ 349,90 | `Cronograma Capilar Premium` R$ 191,90.
+- Concorrentes em 04/12/2026: Forever Liss `Máscara Volume Zero` `250 g` R$ 59,90 (Pix R$ 56,91, 6x s/j) e `1000 g` R$ 129,90 (Pix R$ 123,41, 10x s/j); Cadiveu (`store.cadiveu.com`) `Bye Bye Frizz Selagem Gradativa 200 ml` R$ 63,90, `Leave-in 120 ml` R$ 57,90 e `Shampoo 250 ml` R$ 45,90; Borabella (`borabella.com.br` -> `dotcosmeticos.com.br`) `Não Chore Mais Passo 2 1 L` R$ 153,81, `350 ml` R$ 56,18, `Kit 2x1 L` R$ 199,07.
+
+## 3. Reclame Aqui (`https://www.reclameaqui.com.br/empresa/prohall-cosmetic/`, 04/12/2026)
+- 6 meses (`01/06/2026–30/11/2026`): Boa — `7,4/10` | 202 rec. | 100% resp. (0 aguard.) | 91 aval. | 76,8% resolvidas | 59,8% voltariam | nota consumidor 6,49 | 1 dia e 12 horas.
+- 12 meses (`01/12/2025–30/11/2026`): Boa — `7,8/10` | 402 rec. | 100% resp. | 206 aval. | 81,4% resolvidas | 64,9% voltariam | nota consumidor 6,98 | 1 dia e 17 horas.
+- 2025: RA1000 — `9,0/10` | 494 rec. | 100% resp. | 342 aval. | 93,1% resolvidas | 83,7% voltariam | 8,55 | 17 horas.
+- 2024: RA1000 — `9,6/10` | 272 rec. | 100% resp. | 231 aval. | 99,6% resolvidas | 90,4% voltariam | 9,33 | 14 horas.
+- Geral (`05/12/2023–04/12/2026`): RA1000 — `8,9/10` | 1.146 rec. | 99,7% resp. (3 aguard.) | 755 aval. | 92,4% resolvidas | 81,2% voltariam | 8,45 | 1 dia. Principais problemas: Atraso 239 (20,84%), Danos aos cabelos 195, Produto não recebido 101; Categoria Cabelos 221 (19,27%); Produto Cabeleireiro 134 (11,68%).
+
+## 4. Anvisa (`anvisalegis.datalegis.net` e `consultas.anvisa.gov.br`, base 03/12/2026 23:00)
+- `RDC nº 906, de 19/09/2024` (DOU 23/09/2024, vigente): Art. 9º exige no rótulo `ATIVO(S):_______` (INCI, negrito e caixa alta), quadro `ATENÇÃO! ... NÃO USAR EM CRIANÇAS, GRÁVIDAS E LACTANTES`, teste de mecha descrito (§ 1º), temperatura máxima de prancha (§ 2º), intervalo mínimo (§ 3º) e incompatibilidades (§ 4º). Art. 24 revogou expressamente a RDC nº 409/2020 e a RDC nº 765/2022.
+- `RE nº 579, de 13/02/2025` (DOU 14/02/2025; rep. 28/05/2025; ret. 02/09/2025), Anexo Item 5 (`STOA INDUSTRIA COSMETICA LTDA`, CNPJ `37.088.088/0001-55`): proibição e recolhimento, por notificação indevida de produtos Grau 2, dos processos antigos `25351.296487/2021-08` (`BTX BLEND REPAIR PROHALL COSMETIC`), `25351.488146/2022-30` (`BTX BLEND REPAIR BLOND PROHALL`), `25351.591868/2023-51` (`PROTEIN BRAZILLIAN BURIX ONE`), `25351.591804/2023-51` (`BRAZILLIAN PROTEIN PRO HALL BURIX ONE`) e `25351.591977/2023-79` (`COLLAGEN PROTEIN MÁSCARA SELECT ONE`).
+- Registros Grau 2 ATIVOS em `#/cosmeticos/registrados/` (`STOA INDUSTRIA COSMETICA LTDA`, CNPJ `37.088.088/0001-55`; o CNPJ do e-commerce `24.815.160/0001-57` não detém registros):
+  1. `SELECT ONE MASCARA CAPILAR ANTIFRIZZ` — proc. `25351.419181/2024-71` — reg. `424260021` — `ALISANTE PARA CABELOS - GRAU 2` — `ATIVO` (pub 26/01/2025, venc 26/01/2034).
+  2. `BURIX ONE – MÁSCARA CAPILAR ANTIFRIZZ` — proc. `25351.273177/2024-50` — reg. `424260018` — `ALISANTE PARA CABELOS - GRAU 2` — `ATIVO` (pub 16/09/2024, venc 16/09/2034).
+  3. `SELECT BLOND MASCARA CAPILAR ANTIFRIZZ` — proc. `25351.419179/2024-00` — reg. `424260020` — `ALISANTE PARA CABELOS - GRAU 2` — `ATIVO` (pub 26/01/2025, venc 26/01/2034).
+  4. `BTX BLEND REPAIR` — proc. `25351.419176/2024-68` — reg. `424260022` — `ALISANTE PARA CABELOS - GRAU 2` — `ATIVO` (pub 24/03/2025, venc 24/03/2035). (Há também em `/regularizados/` três notificações `ATIVO` em nome de `BLEND REPAIR - PROHALL` / `PROHALL COSMETIC`: `25351.403113/2024-90`, `25351.453759/2024-18` e `25351.012609/2026-10`.)
+- Registro Grau 2 ATIVO da Borabella (`MARELI INDUSTRIA E COMERCIO DE COSMETICOS LTDA`, CNPJ `05.653.110/0001-76`): `ALISANTE ULTRA PROFISSIONAL NÃO CHORE MAIS - BÓRABELLA` — proc. `25351.348268/2024-56` — reg. `297290001` — `ATIVO` (pub 14/10/2024, venc 14/10/2034).
+- Limitação verificada: a consulta pública da Anvisa retorna `componenteFormula: null` (não exibe INCI), e as páginas de produto da loja não informam o número de processo `25351...`, de modo que a conferência do processo impresso e do campo `ATIVO(S):` depende do rótulo físico de cada embalagem.
+
+## 5. GSC, Bing, Trends, Autocomplete e Meta Ads (04/12/2026)
+- GSC 28d (`05/11–02/12/2026`, regex `prohall|select-one|queda-de-cabelo`): 10 cliques, 3.084 impressões, CTR 0,3%, pos 7,9 (21 páginas, 106 consultas; 995 imp marca vs 75 não-marca). 7d (`26/11–02/12`): 4 cliques, 1.589 impressões, pos 7,9.
+- Bing 30d: 0 impressões orgânicas; Copilot AI 3M: 7 citações em `queda-de-cabelo-wegovy` e 7 em `btx-blend-repair-prohall-como-usar`.
+- Google Trends (`BR`): Grupos A (12m: `prohall` 78, `select one prohall` 17, `burix one` 3) e B (90d: `prohall` 59) completos; Grupo C interrompido no primeiro HTTP 429 sem novas tentativas.
+- Google Autocomplete (`pt-BR`, 20/20 sementes) e Meta Ads Library (`@ProhallOficial`, ~150 anúncios ativos em BR, 0 de Natal/Verão).

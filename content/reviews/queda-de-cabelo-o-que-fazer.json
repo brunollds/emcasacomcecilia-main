@@ -103,7 +103,7 @@
         "A tabela mostra para que cada linha é indicada, segundo a Prohall. São produtos de cuidado do fio e não substituem a consulta. Para escolher entre as três com mais calma, veja [qual linha da Prohall para cabelo fino e fraco](/reviews/cabelo-fino-e-fraco-qual-linha-prohall)."
       ],
       "comparisonTable": {
-        "caption": "O que a Prohall indica para cada linha e o preço de venda no site em 20 de novembro de 2026.",
+        "caption": "O que a Prohall indica para cada linha e o preço no site em 4 de dezembro de 2026 (durante a Cyber Week).",
         "headers": [
           "Linha",
           "A Prohall indica para",
@@ -118,17 +118,17 @@
           [
             "[Encorpax](https://lojaprohall.com.br/products/encorpax-molecular-restore-kit-completo) (kit com shampoo, máscara, sérum e leave-in)",
             "Fios finos, sem massa e quebradiços, fragilizados por química",
-            "R$ 139,90"
+            "R$ 149,90"
           ],
           [
             "[Selve Power](https://lojaprohall.com.br/products/combo-power) (shampoo e condicionador)",
             "Fios afinados, sem volume",
-            "R$ 49,90"
+            "R$ 64,90"
           ]
         ]
       },
       "postParagraphs": [
-        "Cada linha também se compra por item, e os preços avulsos estão nas páginas dos produtos."
+        "Cada linha também se compra por item, e os preços da campanha mudam ao fim da promoção: confira os valores atuais nas páginas dos produtos."
       ],
       "images": [
         {
@@ -182,5 +182,5 @@
       "Passe nos kits se só o calor é o problema: o spray de proteção térmica basta."
     ]
   },
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-04"
 }

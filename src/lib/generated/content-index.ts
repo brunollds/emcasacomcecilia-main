@@ -246127,9 +246127,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto o cupom tira: até 10% ou 7%?",
         "paragraphs": [
-          "O CECILIAMC é um cupom de até 10%, e o percentual varia por produto. Num teste em 12 de novembro de 2026, num carrinho de quatro itens, o código tirou R$ 26,64 de R$ 380,70 e o total caiu para R$ 354,06: 7%.",
-          "Num reteste em 22 de novembro de 2026, com o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml), o subtotal foi de R$ 279,70, o desconto de R$ 19,57 e o total de R$ 260,13: de novo 7%, sobre preços que já estavam em promoção.",
-          "Aplicamos o código em outros carrinhos, com produtos a preço cheio e em promoção, e o desconto também foi de 7%. Os testes não cobrem o catálogo inteiro, por isso não dá para dizer quais produtos chegam aos 10%.",
+          "O CECILIAMC é um cupom de até 10%, e o percentual varia por produto. Nos testes anteriores da parceria, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 (menos R$ 26,64), e outro com três itens em promoção passou de R$ 279,70 para R$ 260,13 (menos R$ 19,57): 7% nos dois casos.",
+          "Em 4 de dezembro de 2026, repetimos o teste com o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml): o subtotal de R$ 309,70 recebeu R$ 21,67 de desconto e fechou em R$ 288,03, de novo 7%.",
+          "Testamos o código também em outros itens do catálogo e o percentual seguiu em 7%. Como a verificação não cobre todos os produtos da loja, não dá para afirmar quais chegam aos 10%.",
           "O valor exato do seu pedido aparece na linha “Desconto no pedido” do resumo, antes do pagamento."
         ],
         "images": [
@@ -246153,12 +246153,12 @@ const reviewsChunk1: unknown[] = [
         "heading": "O cupom soma com promoção, Pix, frete e cashback?",
         "bullets": [
           "**Promoção do site.** Soma. O desconto entra sobre o preço promocional: no carrinho do teste, o kit Shampoo + Condicionador Absolut One estava de R$ 149,90 por R$ 89,90, e o código entrou em cima.",
-          "**Forma de pagamento.** O cupom vale em todas as formas de pagamento. Com o Pix selecionado no checkout, o total foi o mesmo: não apareceu desconto a mais. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
+          "**Forma de pagamento.** O cupom vale em todas as formas de pagamento. Nos testes de checkout, não apareceu desconto extra no Pix além do código. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
           "**Frete grátis.** Depende da região: a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste. O mínimo conta depois do cupom.",
           "**Cashback da loja.** O cupom de cashback da Prohall não junta com outros cupons, segundo a loja: ele não entra no mesmo pedido que o CECILIAMC."
         ],
         "postParagraphs": [
-          "Um exemplo de conta para o frete: um carrinho de R$ 104 passa do mínimo do Sudeste, mas com 7% de desconto cai para R$ 96,72 e fica abaixo dele. Perto do mínimo, aplique o código, informe o CEP e veja o frete antes de pagar."
+          "Na prática, em 4 de dezembro de 2026, juntamos a Biomask de 300 g (R$ 69,90) e o Shampoo Power (R$ 34,90) na sacola: os R$ 104,80 caíram para R$ 97,47 com o CECILIAMC (menos R$ 7,33), e para Ubá (MG) a barra passou a mostrar que faltavam R$ 1,53 para o envio rápido grátis, com o frete do pedido ainda a calcular no checkout."
         ]
       },
       {
@@ -246203,7 +246203,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-04",
     "decision": {
       "takeIf": [
         "Você já escolheu os produtos e quer aplicar o código no checkout, antes de pagar.",
@@ -246219,8 +246219,8 @@ const reviewsChunk1: unknown[] = [
     "id": 932,
     "slug": "black-friday-prohall",
     "locale": "pt",
-    "title": "Black Friday Prohall 2026: o que está em oferta e como o cupom entra",
-    "seoTitle": "Black Friday Prohall 2026: ofertas e cupom CECILIAMC",
+    "title": "Black Friday Prohall 2026 acabou: o que mudou nos preços?",
+    "seoTitle": "Black Friday Prohall 2026: o que valeu com CECILIAMC",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -246241,22 +246241,22 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "CECILIAMC",
     "affiliate": "prohall",
-    "description": "A campanha já está no site da Prohall, sem data de fim publicada. Veja o que está em oferta e como o CECILIAMC entra em cima do preço promocional.",
-    "metaDescription": "CECILIAMC dá até 10% OFF na Prohall e soma com a Black Friday 2026 sobre itens já em promoção. Veja o que está em oferta e como aplicar.",
+    "description": "A Black Friday 2026 da Prohall saiu da home e deu lugar à Cyber Week. Veja o que mudou nos preços de seis itens e como o cupom CECILIAMC entra no pedido.",
+    "metaDescription": "CECILIAMC dá até 10% OFF na Prohall. A Black Friday 2026 acabou: veja o que mudou nos preços da loja e como aplicar o código nas promoções vigentes.",
     "image": "/images/reviews/prohall/black-friday-prohall-capa-v2.webp",
     "imageAlt": "Frasco Select One da Prohall em cenário oficial com cocos e suportes brancos, com logo da marca, “Black Friday Prohall” e cupom CECILIAMC.",
     "decision": {
       "takeIf": [
-        "O produto que você já usa está na coleção da campanha.",
-        "O carrinho passa do mínimo do frete grátis da sua região já com o cupom."
+        "O produto que você já usa segue com desconto na campanha vigente da loja.",
+        "O carrinho alcança o mínimo do frete grátis da sua região já depois de aplicar o cupom."
       ],
       "skipIf": [
-        "A compra é só pelo percentual do selo, sem saber se o produto serve ao seu cabelo.",
-        "Você conta com 10% cheios de cupom: nos nossos testes, o código tirou 7%."
+        "A compra seria apenas pelo selo promocional, sem confirmar se o produto serve ao seu cabelo ou exige cabeleireiro.",
+        "Você conta com 10% fixos no código: nos nossos testes, o desconto aplicado foi de 7%."
       ]
     },
     "cta": {
-      "text": "Abra o site oficial da Prohall pelo botão e digite CECILIAMC em “Código de desconto”, no checkout. O desconto entra em cima do preço da campanha.",
+      "text": "Abra o site oficial da Prohall pelo botão e digite CECILIAMC em “Código de desconto”, no checkout. O código entra também sobre itens em promoção.",
       "label": "Ir para a Prohall",
       "url": "https://lojaprohall.com.br/",
       "sponsored": true
@@ -246277,78 +246277,78 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Prohall já está no site, com ofertas “até 80% OFF” e sem data de fim publicada. O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF em todas as formas de pagamento e soma com o preço da campanha."
+          "A Black Friday 2026 da Prohall saiu da página inicial, que passou a exibir a Cyber Week com ofertas de até 60% OFF em última chamada. Entre os seis itens acompanhados na campanha, dois ficaram mais baratos na leitura seguinte, um manteve o preço e três subiram. O [cupom Prohall](/cupons/prohall) CECILIAMC continua dando até 10% OFF no site e no app, inclusive sobre preços promocionais."
         ]
       },
       {
-        "heading": "A Black Friday da Prohall já começou?",
+        "heading": "A Black Friday da Prohall já acabou?",
         "paragraphs": [
-          "Já. A loja tem no ar a coleção Black Prohall 2026, com a chamada “até 80% OFF” e “condições exclusivas por tempo limitado”. Os produtos da coleção levam o selo “Black Friday até 80%”.",
-          "A Prohall não publica regulamento nem datas de início e de fim, e a página da Black hoje não mostra brindes por faixa de valor: o que está à vista são os preços promocionais. Como a campanha pode mudar sem aviso, o preço que vale é o da página no dia da compra."
+          "Na vitrine principal, sim. Em 4 de dezembro de 2026, a home de lojaprohall.com.br deixou de exibir os banners de até 80% OFF da Black Prohall e entrou na Cyber Week, com chamada de até 60% OFF por tempo limitado e aviso de última chamada.",
+          "Embora o endereço antigo da coleção de Black Friday continuasse acessível sem destaque na capa, a loja não publica calendário fixo de encerramento para cada ação. Vale sempre conferir o valor exibido na página do produto antes de fechar a sacola."
         ]
       },
       {
-        "heading": "O cupom soma com a Black Friday?",
+        "heading": "O que valeu com o cupom CECILIAMC?",
         "paragraphs": [
-          "Soma. O CECILIAMC dá até 10% OFF e entra em cima do preço da campanha. Em 12 de novembro de 2026, abrimos o checkout de seis produtos da coleção com o código, e o desconto foi de 7% em todos.",
-          "No teste da página do cupom Prohall, feito no mesmo dia, um carrinho de quatro itens com produtos em promoção caiu de R$ 380,70 para R$ 354,06. No reteste mais recente, o kit Force Hair, o Burix One de 300 ml e o Select One de 300 ml foram de R$ 279,70 para R$ 260,13: de novo 7%, sobre preço já promocional. O percentual varia por produto: confira a linha “Desconto no pedido” no resumo do seu pedido."
+          "O CECILIAMC dá até 10% OFF e somou com os preços remarcados durante toda a campanha. Nos testes de novembro de 2026, o código aplicou 7% em todos os carrinhos avaliados: quatro itens caíram de R$ 380,70 para R$ 354,06, e o trio com kit Force Hair, Burix One de 300 ml e Select One de 300 ml passou de R$ 279,70 para R$ 260,13.",
+          "No reteste de 4 de dezembro de 2026, já na Cyber Week, o mesmo trio somou R$ 309,70 (por causa do reajuste da Select One de 300 ml) e caiu para R$ 288,03 com o código: menos R$ 21,67, mantendo os mesmos 7% sobre produtos em oferta."
         ]
       },
       {
-        "heading": "O que está em oferta na Prohall?",
+        "heading": "O que mudou nos preços depois da Black Friday?",
         "paragraphs": [
-          "Seis produtos da coleção, com o preço da campanha, o preço “de” que a loja mostra e o total que o checkout deu com o código:"
+          "A tabela compara os seis produtos lidos durante a Black Prohall, o total obtido no teste da época com o CECILIAMC e o preço encontrado na Cyber Week:"
         ],
         "comparisonTable": {
-          "caption": "Preços lidos no site da Prohall em 22 de novembro de 2026, com a campanha no ar. A última coluna é o total que o checkout deu com o CECILIAMC no nosso teste, sem frete e sem finalizar a compra.",
+          "caption": "Comparação entre os preços lidos em 22 de novembro de 2026 (Black Prohall, com o teste do CECILIAMC) e os preços de 4 de dezembro de 2026 (Cyber Week), sem frete.",
           "headers": [
             "Produto",
-            "Preço “de”",
-            "Preço na campanha",
-            "Com o CECILIAMC"
+            "Na Black Prohall",
+            "Com CECILIAMC (teste da Black)",
+            "Na Cyber Week"
           ],
           "rows": [
             [
               "[Select One Um Só Passo 1 L](https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850)",
-              "R$ 309,90",
               "R$ 219,90",
-              "R$ 204,51"
+              "R$ 204,51",
+              "R$ 269,90"
             ],
             [
               "[Burix One 1 L](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-1l)",
-              "R$ 319,90",
               "R$ 229,90",
-              "R$ 213,81"
+              "R$ 213,81",
+              "R$ 269,90"
             ],
             [
               "[Cronograma Capilar Premium](https://lojaprohall.com.br/products/kit-cronograma-capilar-profissional-premium)",
-              "R$ 299,90",
               "R$ 189,90",
-              "R$ 176,61"
+              "R$ 176,61",
+              "R$ 191,90"
             ],
             [
               "[Btx Capilar Orgânico Blend Repair 300 g](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
-              "R$ 109,90",
               "R$ 62,90",
-              "R$ 58,50"
+              "R$ 58,50",
+              "R$ 59,90"
             ],
             [
               "[Kit Cuidado Capilar Diário Absolut One](https://lojaprohall.com.br/products/shampoo-condicionador-mascara-absolut-one-prohall-limpeza-hidratacao-e-reconstrucao-para-fios-macios-e-brilhantes)",
-              "R$ 223,90",
               "R$ 139,90",
-              "R$ 130,11"
+              "R$ 130,11",
+              "R$ 99,90"
             ],
             [
               "[Kit Force Hair (shampoo, máscara e tônico)](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x)",
-              "R$ 289,90",
               "R$ 99,90",
-              "R$ 92,91"
+              "R$ 92,91",
+              "R$ 99,90"
             ]
           ]
         },
         "postParagraphs": [
-          "Parte da coleção é de uso profissional, como indica o rótulo do Select One. Para esses produtos, vale o modo de uso do fabricante, que está na página de cada um.",
-          "Os preços mudam durante a campanha. Antes de comprar, compare o da página com o da tabela."
+          "Os litros de Select One e Burix One tiveram a maior alta pós-Black Friday, enquanto o kit diário da Absolut One e o pote de 300 g do BTX ficaram abaixo do valor anterior. Como os preços mais recentes ainda pertencem à Cyber Week, eles devem mudar de novo quando a campanha sair do ar.",
+          "Select One, Burix One e BTX trazem indicação de uso profissional no rótulo: siga a orientação de um cabeleireiro habilitado e confira o rótulo antes da aplicação."
         ],
         "images": [
           {
@@ -246361,7 +246361,7 @@ const reviewsChunk1: unknown[] = [
           {
             "src": "/images/reviews/prohall/black-friday-prohall-btx-blend-repair-300g.webp",
             "alt": "Pote branco de 300 gramas do Btx Blend Repair da Prohall, com rótulo verde, em foto oficial da loja",
-            "caption": "Btx Capilar Orgânico Blend Repair 300 g, o item de menor preço da tabela. Foto: Prohall.",
+            "caption": "Btx Capilar Orgânico Blend Repair 300 g. Foto: Prohall.",
             "objectFit": "square",
             "href": "https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g"
           },
@@ -246375,45 +246375,33 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Esgotado no site: e o app?",
+        "heading": "Como ficam frete, pagamento e cashback?",
         "paragraphs": [
-          "Alguns produtos aparecem com o aviso “Esgotado no site | Baixar o app para comprar”. O CECILIAMC vale também no app da Prohall, segundo a parceria; nosso teste foi no site. No app, confira a linha “Desconto no pedido” no resumo antes de pagar."
+          "O frete grátis segue por região: a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste, sempre contado depois do cupom. No teste da sacola com Biomask de 300 g e Shampoo Power, os R$ 104,80 caíram para R$ 97,47 com o CECILIAMC, e para Ubá (MG) a barra passou a indicar que faltavam R$ 1,53 para o envio rápido grátis, com o frete do pedido ainda a calcular no checkout.",
+          "No cartão, o parcelamento vai até 10 vezes sem juros, com parcela mínima de R$ 20, e nos testes de checkout não apareceu desconto extra no Pix. Já o cupom de cashback de 10% da loja (para compras a partir de R$ 100) vale só na compra seguinte e não acumula com o CECILIAMC."
         ]
       },
       {
-        "heading": "Como ficam frete e pagamento na campanha?",
+        "heading": "Como funciona a troca na Prohall?",
         "paragraphs": [
-          "O frete grátis depende da região: a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste. O mínimo conta depois do cupom, então quem está perto do valor confere o frete com o código já aplicado.",
-          "No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20. O cupom vale em todas as formas de pagamento: com o Pix selecionado no checkout, o total foi o mesmo do cartão, sem desconto a mais."
-        ]
-      },
-      {
-        "heading": "O cashback da loja soma com o cupom?",
-        "paragraphs": [
-          "A Prohall dá cashback na forma de cupom para a compra seguinte. Segundo a loja, esse cupom não junta com outros cupons: ele não entra no mesmo pedido que o CECILIAMC."
-        ]
-      },
-      {
-        "heading": "Como funciona a troca de uma compra da campanha?",
-        "paragraphs": [
-          "A loja não publica regra de troca própria da campanha. Vale a política geral do site:"
+          "Vale a política geral do site oficial:"
         ],
         "bullets": [
-          "Troca: pedido em até 30 dias corridos.",
-          "Desistência da compra: 7 dias.",
-          "O produto volta na embalagem original, com o lacre intacto e sem uso.",
-          "A loja não aceita devolução parcial: o pedido é devolvido por completo.",
-          "Na troca, a postagem fica por conta do cliente."
+          "Troca: solicitação em até 30 dias corridos.",
+          "Desistência da compra: até 7 dias corridos do recebimento.",
+          "O produto precisa voltar na embalagem original, com o lacre intacto e sem uso.",
+          "A loja não aceita devolução parcial: o pedido retorna por completo.",
+          "Na troca comum, a política informa postagem por conta do cliente."
         ],
         "postParagraphs": [
-          "Confira o pacote na entrega e guarde o número do pedido."
+          "Confira a caixa na entrega e guarde o número do pedido."
         ]
       },
       {
-        "heading": "Vale a pena comprar na Black Friday da Prohall?",
-        "emphasis": "Eu compraria na Black da Prohall só o produto que já uso ou que sei que serve ao meu cabelo, conferindo o preço da página no dia: a campanha muda sem aviso, e produto aberto não troca.",
+        "heading": "Ainda vale comprar depois da Black Friday?",
+        "emphasis": "Mesmo fora da Black Friday, eu compraria apenas o item que já faz sentido para a minha rotina, conferindo o total pós-cupom perto do piso de frete grátis: produto aberto não entra em troca.",
         "paragraphs": [
-          "No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
+          "No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
         ],
         "links": [
           {
@@ -246430,15 +246418,16 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale também sobre o preço da Black Friday.",
-          "O cupom CECILIAMC vale na Black Friday? Vale. O cupom Prohall CECILIAMC dá até 10% OFF em cima do preço da campanha; nos nossos testes, tirou 7% de produtos já em promoção.",
-          "Quando acaba a Black Friday da Prohall? A loja diz que as ofertas são por tempo limitado e não publica data de fim.",
+          "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, inclusive em promoções.",
+          "A Black Friday 2026 da Prohall já acabou? Os banners da Black Prohall saíram da página inicial, que entrou na Cyber Week de até 60% OFF por tempo limitado.",
+          "Quanto o CECILIAMC descontou na Black Friday e depois dela? Nos testes de novembro e do início de dezembro, o código tirou 7% sobre produtos já em promoção.",
           "O cupom vale no app da Prohall? Sim. O CECILIAMC vale no site oficial e no app.",
-          "Tem frete grátis na Black Friday da Prohall? Tem, a partir de um valor mínimo que muda por região e conta depois do cupom."
+          "Como funciona o frete grátis com o cupom? O mínimo muda por região (a partir de R$ 99 no Sudeste) e é calculado sobre o valor do carrinho já com o desconto aplicado."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 933,
@@ -246460,7 +246449,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Para a primeira compra na Prohall, use CECILIAMC: até 10% OFF no site e no app, somando com promoções. O mesmo código vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/prohall/cupom-prohall-primeira-compra-capa-v2.webp",
@@ -246521,7 +246510,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Site e app.** O código vale no site oficial e no app da Prohall.",
-          "**Pagamento.** Vale em todas as formas de pagamento. No checkout, o total com o Pix foi o mesmo, sem desconto a mais. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
+          "**Pagamento.** Vale em todas as formas de pagamento. Nos testes de checkout, não apareceu desconto extra no Pix. No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20.",
           "**Promoção.** Soma com as promoções do site: o desconto entra sobre o preço promocional.",
           "**Frete grátis.** A partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste. O mínimo conta depois do cupom."
         ],
@@ -246532,9 +246521,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto fica, na primeira e na segunda compra?",
         "paragraphs": [
-          "No teste de 12 de novembro de 2026, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 com o CECILIAMC: R$ 26,64 a menos, ou 7%. Parte dos produtos já estava em promoção.",
-          "No reteste de 22 de novembro de 2026, o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) somaram R$ 279,70 e foram a R$ 260,13: de novo 7%. O valor do seu pedido aparece na linha “Desconto no pedido” do resumo, antes do pagamento.",
-          "Na segunda compra, o CECILIAMC vale de novo: ele serve para quem já comprou e pode ser usado em mais de uma compra, segundo a parceria, com a mesma conta."
+          "Nos testes anteriores no checkout, um carrinho de quatro itens caiu de R$ 380,70 para R$ 354,06 com o CECILIAMC (R$ 26,64 a menos), e outro de R$ 279,70 foi a R$ 260,13 (R$ 19,57 a menos): 7% em ambos, sobre produtos já em promoção.",
+          "Na verificação de 4 de dezembro de 2026, o [kit Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x), o [Burix One de 300 ml](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) e o [Select One de 300 ml](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) somaram R$ 309,70 e caíram para R$ 288,03 (menos R$ 21,67, 7%). Na mesma data, a sacola com Biomask de 300 g e Shampoo Power passou de R$ 104,80 para R$ 97,47, mostrando na barra de Ubá (MG) que faltavam R$ 1,53 para o envio rápido grátis.",
+          "Na segunda compra, o CECILIAMC vale de novo: ele serve para quem já comprou e pode ser usado em mais de uma compra, segundo a parceria."
         ]
       },
       {
@@ -246647,86 +246636,96 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Prohall tem reputação Boa no Reclame Aqui nos últimos seis meses (nota 7,2) e Ótima em doze (8,1), com 100% das reclamações respondidas. O ponto de atenção é o atraso na entrega. O perfil certo é o “Prohall Professional”, de mesmo CNPJ da loja. Com o CECILIAMC, a compra sai com até 10% OFF."
+          "A Prohall tem reputação Boa no Reclame Aqui nos últimos seis meses (nota 7,4) e em doze meses (7,8), com 100% das reclamações respondidas nas duas janelas na leitura consultada. O atraso na entrega é o problema mais citado, seguido por danos aos cabelos. O perfil certo é o “Prohall Professional”, de mesmo CNPJ da loja, e o cupom CECILIAMC dá até 10% OFF."
         ]
       },
       {
         "heading": "Os números da Prohall no Reclame Aqui",
         "paragraphs": [
-          "O perfil “Prohall Professional” tem o selo de Empresa Verificada e mostra os indicadores por período. Estas são as quatro janelas, lidas em novembro de 2026:"
+          "O perfil “Prohall Professional” tem o selo de Empresa Verificada e separa o desempenho em cinco abas. Estes são os números da captura feita em 4 de dezembro de 2026 (com o semestre de 01/06 a 30/11/2026):"
         ],
         "comparisonTable": {
-          "caption": "Perfil “Prohall Professional” no Reclame Aqui. As janelas se sobrepõem, e a aba Geral reúne até três anos de registros.",
+          "caption": "Perfil “Prohall Professional” no Reclame Aqui em 04/12/2026. As janelas se sobrepõem, e a aba Geral reúne os últimos três anos.",
           "headers": [
             "Indicador",
             "6 meses",
             "12 meses",
             "2025",
+            "2024",
             "Geral"
           ],
           "rows": [
             [
               "Reputação",
               "Boa",
-              "Ótima",
+              "Boa",
+              "RA1000",
               "RA1000",
               "RA1000"
             ],
             [
               "Nota",
-              "7,2",
-              "8,1",
+              "7,4",
+              "7,8",
               "9,0",
-              "9,0"
+              "9,6",
+              "8,9"
             ],
             [
               "Reclamações recebidas",
-              "126",
-              "347",
+              "202",
+              "402",
               "494",
-              "1.112"
+              "272",
+              "1.146"
             ],
             [
               "Respondidas",
               "100%",
               "100%",
               "100%",
-              "98,9%"
+              "100%",
+              "99,7%"
             ],
             [
               "Resolvidas",
-              "73,2%",
-              "84,2%",
+              "76,8%",
+              "81,4%",
               "93,1%",
-              "93%"
+              "99,6%",
+              "92,4%"
             ],
             [
               "Voltariam a fazer negócio",
-              "55,4%",
-              "67,8%",
+              "59,8%",
+              "64,9%",
               "83,7%",
-              "82,6%"
+              "90,4%",
+              "81,2%"
             ],
             [
               "Avaliadas",
-              "68",
-              "201",
+              "91",
+              "206",
               "342",
-              "754"
+              "231",
+              "755"
             ],
             [
               "Nota média do consumidor",
-              "6,27",
-              "7,36",
+              "6,49",
+              "6,98",
               "8,55",
-              "8,54"
+              "9,33",
+              "8,45"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 19 horas",
-              "1 dia e 16 horas",
+              "1 dia e 12 horas",
+              "1 dia e 17 horas",
               "17 horas",
-              "23 horas"
+              "14 horas",
+              "1 dia"
             ]
           ]
         },
@@ -246737,7 +246736,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
-          "A nota do Reclame Aqui mede como a empresa atende as reclamações registradas na plataforma. Ela não mede a qualidade do produto e muda com o tempo: o perfil é Boa em seis meses e RA1000, o selo máximo, em 2025 e no acumulado.",
+          "A nota do Reclame Aqui mede como a empresa atende as reclamações registradas na plataforma, e não o desempenho cosmético em cada fio. No perfil da marca, a reputação é Boa nas abas de 6 meses e de 12 meses, e o selo RA1000 aparece nas abas de 2024, de 2025 e no acumulado Geral.",
           "O índice de solução e o de “voltariam a fazer negócio” valem só para as reclamações finalizadas e avaliadas pelo consumidor, não para todos os clientes. A nota média do consumidor é outra conta, dada por quem avaliou o atendimento."
         ]
       },
@@ -246747,16 +246746,16 @@ const reviewsChunk1: unknown[] = [
           "O que o perfil mostra de bom:"
         ],
         "bullets": [
-          "**Empresa Verificada:** o perfil tem o selo, e a aba Geral e o ano de 2025 chegam ao RA1000, com nota 9,0.",
-          "**Resposta:** 100% das reclamações respondidas em seis meses e em doze, com tempo médio abaixo de dois dias (1 dia e 19 horas no semestre).",
-          "**Solução em doze meses:** 84,2% das reclamações avaliadas foram resolvidas, e 67,8% dos consumidores voltariam a fazer negócio."
+          "**Empresa Verificada e histórico longo:** o perfil é verificado e registra o selo RA1000 em 2024 (9,6), em 2025 (9,0) e na aba Geral (8,9).",
+          "**Resposta rápida:** na captura consultada, 100% das reclamações de 6 e de 12 meses estavam respondidas, com tempo médio de 1 dia e 12 horas no semestre.",
+          "**Índice de solução:** 76,8% das reclamações avaliadas no semestre e 81,4% em doze meses foram dadas como resolvidas."
         ]
       },
       {
         "heading": "O que mais gera reclamação",
         "paragraphs": [
-          "Atraso na entrega. Na aba Geral, o Reclame Aqui aponta o atraso como o problema mais citado (21,47%). Cabelos é a categoria mais citada (20,04%), e Cabeleireiro, o tipo de produto mais citado (13,3%). São classificações das reclamações publicadas, não percentuais de todos os pedidos.",
-          "Os números absolutos também não viram taxa: 126 reclamações em seis meses não dizem quanto isso pesa no total de pedidos, que a Prohall não informa. E 68 avaliadas é uma base moderada, então os índices de solução do semestre variam mais."
+          "Atraso na entrega lidera no acumulado Geral (20,84%, com 239 registros), seguido por danos aos cabelos (195) e produto não recebido (101). Cabelos é a categoria mais marcada (19,27%, 221), e Cabeleireiro, o tipo de produto ou serviço mais citado (11,68%, 134). São recortes das queixas abertas, não percentuais sobre o total de vendas.",
+          "As 202 reclamações registradas em seis meses (com 91 avaliadas) não informam a taxa de problemas por pedido, já que o volume total de vendas não é público. Em itens de ação térmica e uso profissional, seguir a avaliação do cabeleireiro e o teste de mecha ajuda a reduzir incidentes."
         ],
         "images": [
           {
@@ -246784,7 +246783,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Vale a pena comprar na Prohall?",
         "emphasis": "Pelos números do perfil, eu compraria na Prohall sabendo que ela responde todas as reclamações, mas conferindo o CEP e o prazo antes de pagar, porque o atraso é o motivo mais citado.",
         "paragraphs": [
-          "A Prohall responde todas as reclamações, em menos de dois dias, e resolveu 84,2% das avaliadas em doze meses. O risco mais citado é o prazo, e a regra que mais pesa é a do lacre: produto aberto não entra em troca. No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo."
+          "A Prohall responde às queixas em cerca de um dia e meio no semestre, com 76,8% de solução em seis meses e 81,4% em doze. Os cuidados principais são conferir o prazo para o seu CEP e lembrar da regra do lacre: produto aberto não entra em troca comum. No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o código vale também no aplicativo."
         ],
         "links": [
           {
@@ -246802,14 +246801,14 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento.",
-          "A Prohall é confiável no Reclame Aqui? O perfil Prohall Professional tem reputação Boa nos últimos seis meses e Ótima em doze, com todas as reclamações respondidas, e RA1000 em 2025 e no acumulado.",
-          "A Prohall responde as reclamações? Sim. O perfil mostra 100% de respostas nos dois períodos recentes, com tempo médio abaixo de dois dias.",
+          "A Prohall é confiável no Reclame Aqui? O perfil Prohall Professional tem reputação Boa nos últimos seis meses (7,4) e em doze meses (7,8), além do selo RA1000 nas abas de 2024, 2025 e Geral.",
+          "A Prohall responde as reclamações? Sim. Na captura consultada do perfil, 100% das reclamações de seis e de doze meses estavam respondidas, com tempo médio abaixo de dois dias.",
           "O que fazer se o pedido da Prohall não chegou? Fale primeiro com a loja, pelo WhatsApp ou pelo e-mail, com o número do pedido. Se não resolver, registre a queixa no Reclame Aqui.",
           "Dá para devolver um produto aberto? Pela política da loja, não. Troca e devolução exigem o lacre intacto e o produto sem sinais de uso; defeito e avaria têm análise própria, com foto para o SAC."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 935,
@@ -246925,14 +246924,14 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Pagamento e atendimento",
         "paragraphs": [
-          "No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20. O boleto é só à vista. O Pix também é aceito; no checkout que abrimos, o total com ele foi o mesmo do cartão, sem desconto a mais.",
+          "No cartão, a loja parcela em até 10 vezes sem juros, com parcela mínima de R$ 20. O boleto é só à vista. O Pix também é aceito; nos testes de checkout, não apareceu desconto extra no Pix além do cupom.",
           "A loja publica quatro canais: WhatsApp (14) 99905-2648, telefone (14) 3436-1028, e-mail contato@prohall.com.br e a central de ajuda, em central.prohall.com.br. O horário é de segunda a sexta, das 9h às 12h e das 14h às 17h."
         ]
       },
       {
         "heading": "O que dizem os clientes",
         "paragraphs": [
-          "No Reclame Aqui, o perfil Prohall Professional tem reputação Boa e nota 7,2 nos últimos seis meses, e Ótima, com nota 8,1, em doze, com todas as reclamações respondidas. O atraso na entrega é o problema mais citado. Os números por período e o que fazer para evitar cada queixa estão em [Prohall no Reclame Aqui](/reviews/prohall-reclame-aqui-nota-reputacao)."
+          "No Reclame Aqui, na consulta de 4 de dezembro de 2026, o perfil Prohall Professional tinha reputação Boa tanto nos últimos seis meses (nota 7,4, com 76,8% de solução) quanto em doze meses (nota 7,8), além do selo RA1000 nas abas de 2024, 2025 e Geral, com todas as queixas respondidas nos períodos recentes. O atraso na entrega é o problema mais citado, seguido por danos aos cabelos. Os números completos estão em [Prohall no Reclame Aqui](/reviews/prohall-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -246966,7 +246965,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 936,
@@ -247108,7 +247107,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "Select One, Burix One e Btx Blend Repair são os produtos mais buscados da marca e os que mais pedem atenção ao modo de uso porque os rótulos trazem a indicação de uso profissional. Select One e Burix One são descritos pela Prohall como tratamentos antifrizz ativados por calor; o Btx Blend Repair, como selagem com enxágue.",
           "A política da loja informa que produtos de uso profissional devem ser aplicados conforme as instruções do fabricante, e o FAQ da marca recomenda o teste de mecha antes de aplicar sobre outra química.",
-          "Para dúvida de composição ou de saúde capilar, valem o rótulo e a orientação de um profissional. A comparação entre o Select One e o Burix One, com o preço por ml, está em [Select One ou Burix One](/reviews/select-one-ou-burix-one)."
+          "Para dúvida de composição ou de saúde capilar, valem o rótulo do frasco (com a declaração de ativos e o número de processo na Anvisa) e a orientação de um profissional habilitado. A comparação entre o Select One e o Burix One está em [Select One ou Burix One](/reviews/select-one-ou-burix-one)."
         ],
         "images": [
           {
@@ -247130,8 +247129,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa com o cupom CECILIAMC, cashback e frete",
         "paragraphs": [
-          "Nos testes de novembro de 2026 no checkout oficial, o cupom CECILIAMC aplicou 7% de desconto (dentro da faixa de até 10% OFF informada pela parceria) tanto em preços cheios quanto sobre produtos em promoção.",
-          "Com o código aplicado nos carrinhos testados, o Kit Completo Absolut One foi de R$ 349,90 para R$ 325,41, um carrinho da linha Force Hair caiu de R$ 264,90 para R$ 246,36 e a combinação de kit Force Hair com Burix One e Select One de 300 ml passou de R$ 279,70 para R$ 260,13.",
+          "Nos testes no checkout oficial, inclusive na leitura de 4 de dezembro de 2026, o cupom CECILIAMC aplicou 7% de desconto (dentro da faixa de até 10% OFF informada pela parceria) tanto em preços cheios quanto sobre produtos em promoção.",
+          "Na verificação mais recente, um carrinho com Select One de 300 ml, Burix One de 300 ml e kit Force Hair passou de R$ 309,70 para R$ 288,03 (menos R$ 21,67), e outro com Biomask de 300 g e Shampoo Power caiu de R$ 104,80 para R$ 97,47.",
           "No checkout do site oficial ou no aplicativo, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”, conferindo a linha “Desconto no pedido” antes de pagar; o código vale em todas as formas de pagamento, mas não se soma ao cupom de cashback da loja. O frete grátis começa em R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste, com o mínimo contado depois do desconto. As regras completas estão na página do [cupom Prohall](/cupons/prohall)."
         ]
       },
@@ -247160,7 +247159,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 937,
@@ -312370,12 +312369,12 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você tem um cabeleireiro que aplica antifrizz térmico e quer comparar tamanho e preço por ml antes de comprar.",
-        "Você já sabe qual das duas o seu profissional usa e quer o frasco que sai mais barato por ml."
+        "Você já tem um cabeleireiro habilitado que trabalha com uma das duas linhas e quer conferir o tamanho indicado por ele antes de comprar.",
+        "Você quer comparar o que a Prohall declara em cada ficha e o preço por ml de cada frasco no dia."
       ],
       "skipIf": [
-        "Você quer saber qual das duas alisa mais: a loja não compara as duas.",
-        "Você não tem quem aplique: as duas são de uso profissional, e a aplicação é do cabeleireiro."
+        "Você procura resposta pronta sobre qual alisa mais: a loja não compara o desempenho das duas.",
+        "Você pensa em aplicar sem cabeleireiro: ambas trazem indicação de uso profissional e exigem teste de mecha."
       ]
     },
     "cta": {
@@ -312405,7 +312404,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Select One e a Burix One são de uso profissional. O preço empata no frasco de 120 ml. No de 300 ml, a Select One sai mais barata. No de 1 L, a diferença é menor. As fichas da Prohall descrevem o uso de cada produto e deixam o resultado da comparação em aberto. No site da Prohall, o cupom CECILIAMC dá até 10% OFF."
+          "A Select One e a Burix One são de uso profissional, e quem define qual usar no seu fio é o cabeleireiro que vai aplicar, e as páginas da Prohall não comparam o resultado das duas. Na consulta da Cyber Week, os preços empataram nos frascos de 120 ml e de 1 L, com a Burix One um pouco abaixo em 300 ml; como os valores oscilam por campanha, o preço não deve substituir a indicação técnica. No site oficial, o cupom CECILIAMC dá até 10% OFF."
         ]
       },
       {
@@ -312482,7 +312481,7 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: o preço de venda do dia dividido pelo volume da embalagem, arredondado para o centavo. Os valores da loja mudam, então confira na página antes de decidir."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na loja em 22 de novembro de 2026, sem o cupom. Preço por ml = preço dividido pelo volume.",
+          "caption": "Preço de venda na Prohall em 4 de dezembro de 2026, durante a Cyber Week, sem o cupom. Preço por ml = preço dividido pelo volume.",
           "headers": [
             "Tamanho",
             "Select One",
@@ -312491,52 +312490,52 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "120 ml",
-              "[R$ 46,90](https://lojaprohall.com.br/products/select-one-um-so-passo-120ml) (R$ 0,39 por ml)",
-              "[R$ 46,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-120ml) (R$ 0,39 por ml)"
+              "[R$ 54,90](https://lojaprohall.com.br/products/select-one-um-so-passo-120ml) (R$ 0,46 por ml)",
+              "[R$ 54,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-120ml) (R$ 0,46 por ml)"
             ],
             [
               "300 ml",
-              "[R$ 79,90](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) (R$ 0,27 por ml)",
+              "[R$ 109,90](https://lojaprohall.com.br/products/select-one-um-so-passo-300ml) (R$ 0,37 por ml)",
               "[R$ 99,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-300ml) (R$ 0,33 por ml)"
             ],
             [
               "1 L",
-              "[R$ 219,90](https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850) (R$ 0,22 por ml)",
-              "[R$ 229,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-1l) (R$ 0,23 por ml)"
+              "[R$ 269,90](https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850) (R$ 0,27 por ml)",
+              "[R$ 269,90](https://lojaprohall.com.br/products/reestruturacao-molecular-tanino-organica-burix-one-1l) (R$ 0,27 por ml)"
             ]
           ]
         },
         "postParagraphs": [
-          "O 120 ml custa o mesmo nas duas. A diferença aparece no 300 ml, em que a Select One sai R$ 20 mais barata, e quase some no 1 L, em que são R$ 10 de diferença em um litro. Nas duas, quanto maior o frasco, menor o preço por ml."
+          "Nessa leitura da Cyber Week, o frasco de 120 ml e o de 1 L custavam o mesmo nas duas linhas, e no de 300 ml a Burix One estava R$ 10 abaixo da Select One (invertendo a ordem vista em novembro). Como as promoções da loja mudam em poucos dias, refaça a conta na hora da compra e não escolha a química pela diferença de preço."
         ]
       },
       {
         "heading": "O que sai no carrinho com o CECILIAMC?",
         "paragraphs": [
           "O CECILIAMC é o código da Cecília na Prohall: até 10% OFF, em todas as formas de pagamento. As condições do [cupom Prohall](/cupons/prohall) estão na página da loja no nosso site, e o passo a passo de onde digitar, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar).",
-          "No teste, um frasco de 300 ml de cada linha somou R$ 179,80. O CECILIAMC tirou R$ 12,58 (7%) e deixou o pedido em R$ 167,22 antes do frete. Dividindo o desconto proporcionalmente, são R$ 74,31 pela Select One e R$ 92,91 pela Burix One."
+          "No teste de 4 de dezembro de 2026, juntamos um frasco de 300 ml de cada linha com o kit Force Hair: o subtotal de R$ 309,70 caiu para R$ 288,03 com o CECILIAMC (menos R$ 21,67, ou 7% antes do frete). Aplicando esse mesmo percentual, a Select One de 300 ml sai por cerca de R$ 102,21 e a Burix One de 300 ml, por R$ 92,91."
         ]
       },
       {
         "heading": "Uso profissional: o que isso quer dizer para você?",
         "paragraphs": [
           "As precauções das duas páginas trazem a indicação de uso profissional. Para a Select One, a loja é direta: não é para uso em casa, e a aplicação deve ser feita por cabeleireiro habilitado, que faz o teste de alergia e o de mecha antes.",
-          "Por isso o preço do 1 L, que parece o melhor por ml, só faz sentido para quem aplica em vários clientes. Na gestação e na amamentação, as duas páginas mandam procurar orientação antes: médica, na da Select One, e de um especialista, na da Burix One. Química recente no cabelo é conversa com o profissional que vai aplicar."
+          "Por isso o preço do 1 L, menor por mililitro, faz sentido para o profissional que atende vários clientes. Na gestação e na amamentação, as páginas mandam buscar orientação médica antes; na chegada do frasco, confira também os ativos declarados, as advertências e o número de processo da Anvisa no rótulo."
         ]
       },
       {
         "heading": "Vale o kit com as duas de 300 ml?",
         "paragraphs": [
-          "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml) por R$ 174,90 no dia da consulta. Comprando separado, as duas saem R$ 4,90 mais caras. É a conta de quem já decidiu usar as duas; para quem ainda compara, o kit não responde qual escolher."
+          "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml), listado a R$ 219,90 na consulta da Cyber Week. Na mesma data, os dois frascos avulsos somavam R$ 209,80, R$ 10,10 a menos que o kit. Some os avulsos antes de fechar, e lembre que o combo só serve a um salão que trabalhe com as duas linhas."
         ]
       },
       {
         "heading": "Quem leva qual?",
         "paragraphs": [
-          "Se o cabeleireiro já trabalha com uma das duas, pergunte qual cabe no seu caso antes de comprar. Para outras linhas, veja [Prohall é boa?](/reviews/prohall-e-boa).",
-          "No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo."
+          "A decisão entre Select One e Burix One pertence ao cabeleireiro habilitado que vai avaliar a curvatura, o histórico químico do fio e o teste de mecha. Para conhecer as linhas de manutenção e lavagem da marca, veja [Prohall é boa?](/reviews/prohall-e-boa).",
+          "Quando o profissional já tiver indicado qual produto e tamanho comprar, digite CECILIAMC no campo “Código de desconto” no checkout do site oficial ou do aplicativo e confira a linha “Desconto no pedido”."
         ],
-        "emphasis": "Se o seu cabeleireiro já trabalha com uma das duas, eu seguiria a escolha dele; sem preferência, eu levaria a Select One de 300 ml, que sai R$ 20 mais barata que a Burix One no mesmo tamanho.",
+        "emphasis": "Eu não escolheria entre Select One e Burix One pelo preço do frasco: são produtos de uso profissional, então vale seguir a linha que o seu cabeleireiro domina e conferir o rótulo antes da sessão.",
         "links": [
           {
             "label": "Ir para a Prohall com o CECILIAMC",
@@ -312554,13 +312553,13 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale nos frascos da Select One e da Burix One.",
           "Qual alisa mais, Select One ou Burix One? A Prohall não compara as duas. A página da Select One diz que o resultado depende da curvatura, do diagnóstico do profissional e do calor.",
-          "Qual a melhor, Select One ou Burix One? Pelo preço, a Select One sai mais barata no 300 ml e as duas ficam quase iguais no 1 L. Pelo resultado, não há dado: quem decide é o cabeleireiro que aplica.",
+          "Qual a melhor, Select One ou Burix One? A loja não publica comparação de resultado entre as duas, e os preços mudam conforme a campanha. Quem define qual usar é o cabeleireiro que avalia o seu fio e faz o teste de mecha.",
           "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. A página da Burix One de 300 ml também traz a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar.",
           "Select One e Burix One são para usar em casa? As páginas trazem a indicação de uso profissional, e a da Select One diz que a aplicação deve ser feita por cabeleireiro habilitado."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1200,
@@ -312644,7 +312643,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/prohall/select-one-como-usar-equalize-mask-300g.webp",
             "alt": "Pote bordô da Equalize Mask de 300 g da Prohall, em fundo branco, em foto oficial da loja",
-            "caption": "Equalize Mask 300 g, a máscara que a página manda aplicar no fim. Foto: Prohall.",
+            "caption": "Equalize Mask, a máscara que a página manda aplicar no fim (a foto exibe o pote de 300 g; no link atual a loja anuncia 250 g). Foto: Prohall.",
             "objectFit": "contain",
             "aspectRatio": 1,
             "href": "https://lojaprohall.com.br/products/mascara-reconstrutora-neutralizante-equalize-mask-300g"
@@ -312698,7 +312697,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "heading": "Vai comprar o frasco que o cabeleireiro indicou?",
-        "emphasis": "Se o cabeleireiro já indicou a Select One, eu levaria o frasco do tamanho que ele pedir, e não o que sai mais barato por ml, e conferiria o rótulo antes de pagar.",
+        "emphasis": "Se o cabeleireiro já indicou a Select One, eu levaria o frasco do tamanho que ele pedir, e não o maior só pelo preço por ml, conferindo o rótulo e o registro na Anvisa antes da sessão.",
         "paragraphs": [
           "Se o seu cabeleireiro pediu que você compre o frasco, o site oficial é a [Prohall](https://lojaprohall.com.br/). O CECILIAMC dá até 10% OFF, em todas as formas de pagamento. No checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra “Desconto no pedido” com o código. O cupom vale também no aplicativo."
         ],
@@ -312724,7 +312723,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1201,
@@ -312743,7 +312742,7 @@ const reviewsChunk2: unknown[] = [
       "url": "/sobre"
     },
     "description": "A linha Biomask da Prohall: o que a loja indica para a máscara, o shampoo, o condicionador e a ampola, o modo de uso de cada uma e o preço por grama de cada tamanho.",
-    "metaDescription": "CECILIAMC dá até 10% na Prohall. Veja como usar a máscara Biomask e a ampola e compare o preço do pote de 500 g, do de 300 g e do sachê.",
+    "metaDescription": "CECILIAMC dá até 10% na Prohall. Veja como usar a máscara Biomask e a ampola e compare o preço do pote de 450 g, do de 300 g e do sachê.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
     "draft": false,
@@ -312760,7 +312759,7 @@ const reviewsChunk2: unknown[] = [
         "Você quer seguir o passo a passo que a própria loja publica, com shampoo, máscara e ampola."
       ],
       "skipIf": [
-        "Você quer só experimentar: o pote de 500 g só compensa para quem usa toda semana.",
+        "Você quer só experimentar: o pote de 450 g só compensa para quem usa a máscara com frequência.",
         "Você precisa da composição completa: as páginas não trazem a lista inteira de ingredientes."
       ]
     },
@@ -312791,17 +312790,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Prohall indica a máscara Biomask para cabelo seco e danificado. A indicação dos potes é deixar agir por cinco minutos. O sachê tem outra orientação de tempo, e a ampola precisa ser diluída. Se você já usa a máscara com frequência, o pote de 500 g tem o menor preço por grama. No site oficial, o cupom CECILIAMC dá até 10% OFF."
+          "A Prohall indica a máscara Biomask para cabelo seco e danificado, com pausa de cinco minutos nos potes, outra faixa de tempo no sachê e diluição em água na ampola. Para quem já usa toda semana, o pote de 450 g costuma ter o menor custo por grama. No site oficial, o cupom CECILIAMC dá até 10% OFF."
         ]
       },
       {
         "heading": "O que é a Biomask e quanto custa cada tamanho",
         "paragraphs": [
           "A loja vende a máscara como hidratação para cabelo seco e danificado e a indica para todos os tipos de cabelo, com química ou em transição. Os ativos que ela lista são proteína de trigo e manteiga de karité, sem quantidade.",
-          "Em volta da máscara, a linha tem shampoo e condicionador de 300 ml, com óleo de coco e ácido lático como ativos listados, e a ampola de 15 ml. A máscara vem em pote de 300 g e de 500 g e em sachê de 50 g. Existe ainda uma mini máscara de 50 g, fora da tabela."
+          "Em volta da máscara, a linha tem shampoo e condicionador de 300 ml, com óleo de coco e ácido lático como ativos listados, e a ampola de 15 ml. A máscara sai em pote de 300 g, em pote de 450 g (endereço para o qual a loja redirecionou o antigo anúncio de 500 g, embora ainda exiba fotos da embalagem anterior) e em sachê de 50 g."
         ],
         "comparisonTable": {
-          "caption": "Preços na Prohall em 20 de novembro de 2026, antes de aplicar o cupom.",
+          "caption": "Preços na Prohall em 4 de dezembro de 2026, durante a Cyber Week, antes de aplicar o cupom.",
           "headers": [
             "Máscara",
             "Tamanho",
@@ -312812,20 +312811,20 @@ const reviewsChunk2: unknown[] = [
             [
               "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-explosao-de-brilho-300g)",
               "300 g",
-              "R$ 59,90",
-              "R$ 0,20 por g"
+              "R$ 69,90",
+              "R$ 0,23 por g"
             ],
             [
-              "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-500g)",
-              "500 g",
-              "R$ 74,90",
-              "R$ 0,15 por g"
+              "[Máscara Biomask](https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-450g)",
+              "450 g",
+              "R$ 89,90",
+              "R$ 0,20 por g"
             ],
             [
               "[Sachê Biomask](https://lojaprohall.com.br/products/sache-mascara-de-hidratacao-biomask)",
               "50 g",
-              "R$ 11,90",
-              "R$ 0,24 por g"
+              "R$ 19,90",
+              "R$ 0,40 por g"
             ]
           ]
         },
@@ -312833,10 +312832,10 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/prohall/biomask-prohall-para-que-serve-mascara-500g.webp",
             "alt": "Pote cinza-esverdeado da máscara Biomask de 500 g da Prohall, com tampa da mesma cor, em foto oficial da loja",
-            "caption": "Máscara Biomask 500 g, o maior pote da linha. Foto: Prohall.",
+            "caption": "Máscara Biomask no pote maior da linha (o link atual anuncia 450 g, mantendo a foto da embalagem anterior de 500 g). Foto: Prohall.",
             "objectFit": "contain",
             "aspectRatio": 1,
-            "href": "https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-500g"
+            "href": "https://lojaprohall.com.br/products/mascara-ultra-hidratante-biomask-professional-450g"
           }
         ]
       },
@@ -312853,12 +312852,12 @@ const reviewsChunk2: unknown[] = [
             [
               "[Shampoo Biomask](https://lojaprohall.com.br/products/shampoo-home-care-biomask-300ml)",
               "300 ml",
-              "R$ 44,90"
+              "R$ 54,90"
             ],
             [
               "[Condicionador Biomask](https://lojaprohall.com.br/products/condicionador-home-care-biomask-300ml)",
               "300 ml",
-              "R$ 44,90"
+              "R$ 54,90"
             ],
             [
               "[Ampola Biomask](https://lojaprohall.com.br/products/ampola-hidratacao-intensa-biomask-15ml)",
@@ -312903,8 +312902,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Sachê ou pote: a diferença por grama",
         "paragraphs": [
-          "O pote de 500 g é o mais barato por grama, e o sachê, o mais caro: entre os dois, a diferença é de R$ 0,09 por grama.",
-          "O sachê serve a quem quer só conhecer o produto ou levar na mala. Pela página, ele é usado do comprimento às pontas, evitando a raiz, de 5 a 10 minutos. Já o pote de 500 g só compensa se você for usar a máscara de 1 a 2 vezes por semana, como a loja indica, até o fim.",
+          "Na leitura da Cyber Week, o pote de 450 g tinha o menor valor por grama (R$ 0,20), perto dos R$ 0,23 do pote de 300 g e metade dos R$ 0,40 do sachê. Como os valores mudam conforme a promoção vigente, vale conferir na loja no dia.",
+          "O sachê serve a quem quer só conhecer o produto ou levar na mala. Pela página, ele é usado do comprimento às pontas, evitando a raiz, de 5 a 10 minutos. Já o pote de 450 g faz sentido se você for usar a máscara de 1 a 2 vezes por semana até o fim.",
           "No shampoo, a loja diz que o frasco de 300 ml rende cerca de 2 meses de uso diário. É a estimativa da loja."
         ]
       },
@@ -312918,10 +312917,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual tamanho levar e quanto sai com o código",
         "paragraphs": [
-          "O pote de 500 g custa menos por grama. O sachê tem o menor preço para experimentar e leva a orientação de uso na própria embalagem.",
-          "O CECILIAMC vale até 10% na Prohall, e nos nossos testes o carrinho mostrou 7%. Conta nossa: com os 7% dos testes, o pote de 500 g, de R$ 74,90, ficaria em cerca de R$ 69,66. É estimativa; o valor certo aparece no resumo do pedido. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. As condições estão na página do [cupom Prohall](/cupons/prohall), e o passo a passo, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
+          "A escolha do tamanho depende da frequência de uso: quem já inclui hidratação toda semana aproveita o pote maior, e quem quer testar sem abrir uma embalagem grande começa pelo sachê.",
+          "O CECILIAMC vale até 10% na Prohall, e nos nossos testes o carrinho mostrou 7%. Conta nossa: com os 7% dos testes sobre o preço da Cyber Week, o pote de 450 g (R$ 89,90) ficaria em cerca de R$ 83,61, e no teste real da sacola o pote de 300 g entrou na combinação de R$ 104,80 por R$ 97,47. Digite CECILIAMC em “Código de desconto” no site ou no app. Mais detalhes no [cupom Prohall](/cupons/prohall) e em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
         ],
-        "emphasis": "Para quem já usa máscara toda semana, eu levaria o pote de 500 g, o mais barato por grama. Para só conhecer a textura, eu começaria pelo sachê de 50 g.",
+        "emphasis": "Para quem já usa máscara toda semana, eu escolheria o pote de 450 g pela durabilidade na rotina. Para só conhecer a textura sem risco de sobrar produto aberto, eu começaria pelo sachê de 50 g.",
         "links": [
           {
             "label": "Ir para a Prohall com o CECILIAMC",
@@ -312942,11 +312941,11 @@ const reviewsChunk2: unknown[] = [
           "Biomask Prohall: como usar a máscara? Depois do shampoo Biomask, com os fios úmidos, aplique mecha por mecha, penteie até uniformizar, deixe 5 minutos e enxágue. A loja indica de 1 a 2 vezes por semana.",
           "Ampola Biomask: como usar? A Prohall orienta misturar partes iguais de água e de ampola em um recipiente não metálico. Aplique nos fios limpos e úmidos, deixe cinco minutos e enxágue.",
           "Qual a composição da Biomask? As páginas listam só alguns ativos: proteína de trigo e manteiga de karité na máscara, óleo de coco e ácido lático no shampoo e no condicionador. A lista completa está no rótulo.",
-          "Quanto custa a máscara Biomask? Depende do tamanho: há pote de 300 g, pote de 500 g e sachê de 50 g, com os preços na tabela do início. O pote de 500 g é o mais barato por grama."
+          "Quanto custa a máscara Biomask? Depende do tamanho (sachê de 50 g, pote de 300 g ou pote de 450 g) e da promoção vigente no site; veja os valores consultados e a conta por grama na tabela do início."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1202,
@@ -313102,44 +313101,44 @@ const reviewsChunk2: unknown[] = [
           "Os preços no site são de cada embalagem. A estimativa com CECILIAMC usa os 7% observados nos carrinhos testados. Confira quanto o código tira no seu pedido."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na Prohall em 20 de novembro de 2026 e estimativa com o cupom.",
+          "caption": "Preço de venda na Prohall em 4 de dezembro de 2026, durante a Cyber Week, e valor com os 7% dos nossos testes.",
           "headers": [
             "Item",
             "Preço no site",
-            "Estimativa com 7%"
+            "Com 7% dos testes"
           ],
           "rows": [
             [
               "[Tônico Force Hair 120 ml](https://lojaprohall.com.br/products/tonico-force-hair-crescimento-capilar-acelerado-120ml)",
               "R$ 24,90",
-              "R$ 23,16"
+              "R$ 23,16 (estimativa)"
             ],
             [
               "[Shampoo Force Hair 500 ml](https://lojaprohall.com.br/products/shampoo-de-crescimento-fortificante-force-hair-500ml)",
-              "R$ 49,90",
-              "R$ 46,41"
+              "R$ 59,90",
+              "R$ 55,71 (estimativa)"
             ],
             [
               "[Máscara Force Hair 500 ml](https://lojaprohall.com.br/products/mascara-de-crescimento-fortificante-force-hair-500ml)",
-              "R$ 79,90",
-              "R$ 74,31"
+              "R$ 94,90",
+              "R$ 88,26 (estimativa)"
             ],
             [
               "[Kit com shampoo, máscara e tônico](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x)",
               "R$ 99,90",
-              "R$ 92,91"
+              "R$ 92,91 (testado no checkout)"
             ]
           ]
         },
         "postParagraphs": [
-          "O kit custa R$ 99,90. Os três anúncios avulsos somam R$ 154,70. Antes de usar essa diferença para decidir, confirme com a Prohall se o tônico do kit, descrito como 120 g, é o mesmo que o avulso de 120 ml.",
+          "Não calculamos economia direta do kit sobre os avulsos porque a página do kit descreve o tônico como 120 g, enquanto o anúncio individual traz 120 ml; além disso, os valores acima são da Cyber Week e mudam quando a ação termina. Confirme com a loja a embalagem do tônico antes de comparar.",
           "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10%; nos nossos testes, o carrinho mostrou 7%. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
         ]
       },
       {
         "heading": "Qual item da Force Hair levar?",
         "paragraphs": [
-          "Quem quer a linha inteira paga menos no kit do que nos três avulsos, desde que o tônico do kit seja o mesmo do avulso. Quem só quer experimentar o item de menor preço começa pelo tônico."
+          "A escolha depende de quantos passos você quer incluir na rotina: o kit reúne lavagem, máscara e tônico de uma vez (confirmando antes o tamanho do tônico com a loja), enquanto comprar separado permite testar apenas o tônico diário no couro cabeludo."
         ],
         "emphasis": "Para quem já decidiu pela linha, eu levaria o kit com shampoo, máscara e tônico, depois de confirmar o tamanho do tônico com a loja. Para começar com pouco, eu escolheria só o tônico.",
         "links": [
@@ -313165,7 +313164,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1203,
@@ -314926,7 +314925,7 @@ const reviewsChunk2: unknown[] = [
           "A Prohall reuniu uma coleção para quem usa as canetas e sente o cabelo mais frágil. Os produtos são de cuidado do fio: a loja os indica para fios mais fortes, menos quebradiços e com mais corpo. A comparação entre as três linhas está em [cabelo fino e fraco: qual linha da Prohall escolher](/reviews/cabelo-fino-e-fraco-qual-linha-prohall), e a Force Hair tem guia próprio, nos artigos relacionados."
         ],
         "comparisonTable": {
-          "caption": "O que a página de cada produto indica no site oficial e o preço de venda na Prohall em 20 de novembro de 2026.",
+          "caption": "O que a página de cada produto indica no site oficial e o preço na Prohall em 4 de dezembro de 2026 (durante a Cyber Week).",
           "headers": [
             "Produto",
             "A Prohall indica para",
@@ -314944,25 +314943,25 @@ const reviewsChunk2: unknown[] = [
               "[Kit Encorpax Molecular Restore](https://lojaprohall.com.br/products/encorpax-molecular-restore-kit-completo)",
               "Fios finos, sem massa e fragilizados por química",
               "Quatro etapas: shampoo, máscara por 15 minutos, sérum e leave-in",
-              "R$ 139,90"
+              "R$ 149,90"
             ],
             [
               "[Combo Selve Power](https://lojaprohall.com.br/products/combo-power)",
               "Fios afinados, para dar densidade e encorpamento sem pesar",
               "Shampoo e condicionador",
-              "R$ 49,90"
+              "R$ 64,90"
             ],
             [
               "[Óleo Overgrow](https://lojaprohall.com.br/products/oleo-capilar-crescimento-overgrow-prohall)",
               "Nutrição do couro cabeludo",
               "Gotas na raiz, 10 minutos antes do enxágue",
-              "R$ 59,90"
+              "R$ 69,90"
             ],
             [
               "[Spray Absolut One](https://lojaprohall.com.br/products/mascara-em-spray-absolut-one-12-beneficios-em-1-200ml)",
               "Proteção térmica do comprimento e das pontas",
               "Borrifar no comprimento e nas pontas",
-              "R$ 29,90"
+              "R$ 39,90"
             ]
           ]
         },
@@ -314985,7 +314984,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "O Force Hair traz os três passos, do shampoo ao tônico. O Encorpax é o mais completo, com quatro etapas. O Selve Power é o mais simples e o mais barato, só shampoo e condicionador. O Overgrow e o Absolut One entram ao lado de qualquer um dos três, um para o couro cabeludo e outro para o calor."
+          "O Force Hair traz três passos, do shampoo ao tônico. O Encorpax tem quatro etapas. O Selve Power é o mais simples na rotina, só shampoo e condicionador. O Overgrow e o Absolut One entram ao lado de qualquer um dos três, um para o couro cabeludo e outro para o calor; como os preços acima são de campanha, confira os valores no dia."
         ]
       },
       {
@@ -315027,7 +315026,7 @@ const reviewsChunk2: unknown[] = [
         "Passe no Overgrow se o seu problema é o calor: o spray Absolut One protege o comprimento e as pontas."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1210,
@@ -315115,7 +315114,7 @@ const reviewsChunk2: unknown[] = [
           "A Prohall reuniu o Encorpax, o Selve Power e o Force Hair na coleção GLP-1 da loja. A tabela traz para que a loja indica cada um e o preço; os dois primeiros são os que ela descreve para fios finos e afinados. Para a escolha entre as três linhas, veja [qual linha da Prohall para cabelo fino e fraco](/reviews/cabelo-fino-e-fraco-qual-linha-prohall)."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na Prohall em 20 de novembro de 2026 e o que a página de cada linha indica.",
+          "caption": "O que a página de cada linha indica e o preço na Prohall em 4 de dezembro de 2026 (durante a Cyber Week).",
           "headers": [
             "Linha",
             "A loja indica para",
@@ -315127,13 +315126,13 @@ const reviewsChunk2: unknown[] = [
               "[Encorpax Molecular Restore, kit com 4 itens](https://lojaprohall.com.br/products/encorpax-molecular-restore-kit-completo)",
               "Fios finos, sem massa, quebradiços e fragilizados por química",
               "Shampoo, máscara por 15 minutos, sérum e leave-in",
-              "R$ 139,90"
+              "R$ 149,90"
             ],
             [
               "[Selve Power, shampoo e condicionador](https://lojaprohall.com.br/products/combo-power)",
               "Cabelos afinados, para dar densidade e corpo sem pesar",
               "Shampoo e condicionador",
-              "R$ 49,90"
+              "R$ 64,90"
             ],
             [
               "[Force Hair, kit com shampoo, máscara e tônico](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x)",
@@ -315144,7 +315143,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A Encorpax também se compra por item: shampoo, máscara, sérum e leave-in. Para o calor do secador e da chapinha, a Prohall indica o [spray Absolut One](https://lojaprohall.com.br/products/mascara-em-spray-absolut-one-12-beneficios-em-1-200ml) como protetor térmico."
+          "A Encorpax também se compra por item (shampoo, máscara, sérum e leave-in), e os preços mudam quando a campanha acaba. Para o calor do secador e da chapinha, a Prohall indica o [spray Absolut One](https://lojaprohall.com.br/products/mascara-em-spray-absolut-one-12-beneficios-em-1-200ml) como protetor térmico."
         ],
         "images": [
           {
@@ -315204,7 +315203,7 @@ const reviewsChunk2: unknown[] = [
         "Passe no Encorpax se a rotina de quatro etapas não cabe no seu dia: o Selve Power tem duas."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1211,
@@ -315314,7 +315313,7 @@ const reviewsChunk2: unknown[] = [
           "A Prohall reuniu a coleção [Kits especiais GLP-1](https://lojaprohall.com.br/collections/kits-especiais-glp-1) com as linhas indicadas para fios fragilizados nessa fase. Duas delas servem a este caso. Para escolher entre as linhas da marca, veja também [qual linha Prohall para cabelo fino e fraco](/reviews/cabelo-fino-e-fraco-qual-linha-prohall)."
         ],
         "comparisonTable": {
-          "caption": "O que a Prohall indica em cada linha e o preço de venda no site em 20 de novembro de 2026.",
+          "caption": "O que a Prohall indica em cada linha e o preço no site em 4 de dezembro de 2026 (durante a Cyber Week).",
           "headers": [
             "Linha",
             "Para quem a Prohall indica",
@@ -315332,12 +315331,12 @@ const reviewsChunk2: unknown[] = [
               "[Combo Selve Power](https://lojaprohall.com.br/products/combo-power)",
               "Cabelos afinados, para dar densidade e encorpamento sem pesar",
               "Shampoo 400 ml e condicionador 200 ml",
-              "R$ 49,90"
+              "R$ 64,90"
             ]
           ]
         },
         "postParagraphs": [
-          "Se o seu cabelo está fino e sem volume, a Selve Power é a linha que a loja descreve para isso; se está enfraquecido, a Force Hair."
+          "Se o seu cabelo está fino e sem volume, a Selve Power é a linha que a loja descreve para isso; se está enfraquecido, a Force Hair. Como os preços acima são promocionais, confira o valor vigente na página antes de fechar."
         ],
         "images": [
           {
@@ -315389,7 +315388,7 @@ const reviewsChunk2: unknown[] = [
         "Passe no Selve Power se você quer máscara e tônico na rotina: ele traz só shampoo e condicionador."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1212,
@@ -315496,7 +315495,7 @@ const reviewsChunk2: unknown[] = [
           "A tabela mostra para que cada linha é indicada, segundo a Prohall. São produtos de cuidado do fio e não substituem a consulta. Para escolher entre as três com mais calma, veja [qual linha da Prohall para cabelo fino e fraco](/reviews/cabelo-fino-e-fraco-qual-linha-prohall)."
         ],
         "comparisonTable": {
-          "caption": "O que a Prohall indica para cada linha e o preço de venda no site em 20 de novembro de 2026.",
+          "caption": "O que a Prohall indica para cada linha e o preço no site em 4 de dezembro de 2026 (durante a Cyber Week).",
           "headers": [
             "Linha",
             "A Prohall indica para",
@@ -315511,17 +315510,17 @@ const reviewsChunk2: unknown[] = [
             [
               "[Encorpax](https://lojaprohall.com.br/products/encorpax-molecular-restore-kit-completo) (kit com shampoo, máscara, sérum e leave-in)",
               "Fios finos, sem massa e quebradiços, fragilizados por química",
-              "R$ 139,90"
+              "R$ 149,90"
             ],
             [
               "[Selve Power](https://lojaprohall.com.br/products/combo-power) (shampoo e condicionador)",
               "Fios afinados, sem volume",
-              "R$ 49,90"
+              "R$ 64,90"
             ]
           ]
         },
         "postParagraphs": [
-          "Cada linha também se compra por item, e os preços avulsos estão nas páginas dos produtos."
+          "Cada linha também se compra por item, e os preços da campanha mudam ao fim da promoção: confira os valores atuais nas páginas dos produtos."
         ],
         "images": [
           {
@@ -315575,7 +315574,7 @@ const reviewsChunk2: unknown[] = [
         "Passe nos kits se só o calor é o problema: o spray de proteção térmica basta."
       ]
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1213,
@@ -315649,7 +315648,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Prohall indica o Encorpax para fios finos e fragilizados por química, o Selve Power para fios afinados e sem corpo no dia a dia e o Force Hair para fios enfraquecidos. O Selve Power é o mais barato para começar. O CECILIAMC dá até 10% OFF na loja."
+          "A Prohall indica o Encorpax para fios finos e fragilizados por química, o Selve Power para fios afinados e sem corpo no dia a dia e o Force Hair para fios enfraquecidos. O Selve Power é a rotina mais curta para começar, só com shampoo e condicionador. O CECILIAMC dá até 10% OFF na loja."
         ]
       },
       {
@@ -315732,10 +315731,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa cada linha",
         "paragraphs": [
-          "Os preços abaixo são os de venda no site. Conta nossa, pelos preços da tabela: no Encorpax, os quatro avulsos dão R$ 169,60, contra R$ 139,90 do kit; no Selve Power, os dois dão R$ 59,80, contra R$ 49,90 do combo."
+          "Os preços abaixo foram lidos durante a Cyber Week e mudam ao fim da ação. Conta nossa, pelos valores da tabela: no Encorpax, os quatro avulsos somam R$ 197,60 contra R$ 149,90 do kit; no Selve Power, o combo (R$ 64,90) e os dois avulsos somados (R$ 64,80) têm praticamente o mesmo preço."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda na Prohall em 20 de novembro de 2026, sem cupom.",
+          "caption": "Preço de venda na Prohall em 4 de dezembro de 2026, durante a Cyber Week, sem cupom.",
           "headers": [
             "Linha",
             "Kit",
@@ -315744,28 +315743,28 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[Encorpax](https://lojaprohall.com.br/products/encorpax-molecular-restore-kit-completo)",
-              "R$ 139,90",
-              "[Shampoo](https://lojaprohall.com.br/products/encorpax-molecular-restore-shampoo) R$ 44,90; [máscara](https://lojaprohall.com.br/products/encorpax-molecular-restore-mask) R$ 59,90; [sérum](https://lojaprohall.com.br/products/encorpax-molecular-restore-serum) R$ 34,90; [leave-in](https://lojaprohall.com.br/products/encorpax-molecular-restore-leave-in) R$ 29,90"
+              "R$ 149,90",
+              "[Shampoo](https://lojaprohall.com.br/products/encorpax-molecular-restore-shampoo) R$ 54,90; [máscara](https://lojaprohall.com.br/products/encorpax-molecular-restore-mask) R$ 72,90; [sérum](https://lojaprohall.com.br/products/encorpax-molecular-restore-serum) R$ 29,90; [leave-in](https://lojaprohall.com.br/products/encorpax-molecular-restore-leave-in) R$ 39,90"
             ],
             [
               "[Selve Power](https://lojaprohall.com.br/products/combo-power)",
-              "R$ 49,90",
-              "[Shampoo](https://lojaprohall.com.br/products/shampoo-power) R$ 29,90; [condicionador](https://lojaprohall.com.br/products/condicionador-power) R$ 29,90"
+              "R$ 64,90",
+              "[Shampoo](https://lojaprohall.com.br/products/shampoo-power) R$ 34,90; [condicionador](https://lojaprohall.com.br/products/condicionador-power) R$ 29,90"
             ],
             [
               "[Force Hair](https://lojaprohall.com.br/products/kit-crescimento-capilar-force-hair-shampoo-mascara-tonico-8x)",
               "R$ 99,90",
-              "[Shampoo](https://lojaprohall.com.br/products/shampoo-de-crescimento-fortificante-force-hair-500ml) R$ 49,90; [máscara](https://lojaprohall.com.br/products/mascara-de-crescimento-fortificante-force-hair-500ml) R$ 79,90; [tônico](https://lojaprohall.com.br/products/tonico-force-hair-crescimento-capilar-acelerado-120ml) R$ 24,90"
+              "[Shampoo](https://lojaprohall.com.br/products/shampoo-de-crescimento-fortificante-force-hair-500ml) R$ 59,90; [máscara](https://lojaprohall.com.br/products/mascara-de-crescimento-fortificante-force-hair-500ml) R$ 94,90; [tônico](https://lojaprohall.com.br/products/tonico-force-hair-crescimento-capilar-acelerado-120ml) R$ 24,90"
             ],
             [
               "[Overgrow](https://lojaprohall.com.br/products/serum-capilar-over-glow-prohall)",
               "Sem kit",
-              "[Sérum](https://lojaprohall.com.br/products/serum-capilar-over-glow-prohall) R$ 24,90; [óleo](https://lojaprohall.com.br/products/oleo-capilar-crescimento-overgrow-prohall) R$ 59,90"
+              "[Sérum](https://lojaprohall.com.br/products/serum-capilar-over-glow-prohall) R$ 19,90; [óleo](https://lojaprohall.com.br/products/oleo-capilar-crescimento-overgrow-prohall) R$ 69,90"
             ]
           ]
         },
         "postParagraphs": [
-          "Por ml, o shampoo do Selve Power (400 ml) sai a cerca de R$ 0,07 e o do Encorpax (300 ml), a cerca de R$ 0,15. São fórmulas diferentes.",
+          "Na Force Hair, não publicamos conta de economia do kit porque a página do combo descreve o tônico como 120 g e o anúncio avulso traz 120 ml. Por ml, na consulta da Cyber Week, o shampoo do Selve Power (400 ml) saía a cerca de R$ 0,09 e o do Encorpax (300 ml), a R$ 0,18, em propostas diferentes.",
           "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
         ]
       },
@@ -315778,7 +315777,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual linha levar para cabelo fino e fraco?",
         "paragraphs": [
-          "O Selve Power é a entrada mais simples e a mais barata. O Encorpax serve ao fio que passou por química e aceita quatro etapas, e o Force Hair, a quem quer um tônico junto."
+          "A escolha passa pelo número de etapas que você mantém na semana: o Selve Power resolve a lavagem diária em dois passos, o Encorpax atende o fio fragilizado por química em quatro etapas e o Force Hair inclui tônico diário no couro cabeludo."
         ],
         "emphasis": "Para quem começa, eu levaria o Selve Power, que é shampoo e condicionador de uso diário. Se o fio está fragilizado por química e a rotina de quatro etapas cabe no seu dia, eu escolheria o Encorpax.",
         "links": [
@@ -315797,14 +315796,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale no Encorpax, no Selve Power, no Force Hair e no Overgrow.",
-          "Qual shampoo da Prohall para cabelo fino? A Prohall tem o shampoo do Encorpax, indicado para fios finos e fragilizados por química, e o do Selve Power, para fios afinados e sem corpo. O do Selve Power é o mais em conta e vem em combo com o condicionador.",
+          "Qual shampoo da Prohall para cabelo fino? A Prohall tem o shampoo do Encorpax, indicado para fios finos e fragilizados por química, e o do Selve Power, voltado ao uso diário de fios afinados e sem corpo.",
           "Encorpax ou Selve Power? O Encorpax tem quatro etapas e é para o fio que passou por química frequente; o Selve Power tem duas e serve de rotina diária. Se você quer começar simples, o Selve Power. Se o fio está fragilizado por química, o Encorpax.",
           "Como usar o kit Encorpax? Shampoo no cabelo molhado e enxágue; máscara no comprimento e nas pontas por 15 minutos; sérum no cabelo úmido, com enxágue; leave-in sem enxágue. É o que a página do kit manda fazer.",
           "Selve Power engrossa o cabelo? A Prohall descreve encorpamento do comprimento e das pontas, sem pesar. Fio novo ela não promete."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1214,
@@ -339045,12 +339044,12 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você vai aplicar com um cabeleireiro ou já tirou com a loja a dúvida sobre o uso em casa.",
-        "Você usa com frequência e vai gastar o pote de 1 kg inteiro, que sai mais barato por grama."
+        "Você conta com um cabeleireiro habilitado para aplicar ou já confirmou com a Prohall a orientação para o pote de 300 g.",
+        "Você quer comparar o rendimento declarado e o volume entre 300 g e 1 kg antes da compra."
       ],
       "skipIf": [
-        "Você quer aplicar em casa sem dúvida: a página do 300 g fala em casa e em cabeleireiro habilitado ao mesmo tempo.",
-        "Você precisa da composição completa: a lista de ingredientes só está no rótulo do pote, não no site."
+        "Você pretende aplicar sozinha sem tirar a dúvida antes: a página do 300 g fala em casa no título e em uso profissional mais abaixo.",
+        "Você exige a composição completa publicada no site: a lista de ingredientes e o processo na Anvisa ficam no rótulo do pote."
       ]
     },
     "cta": {
@@ -339125,50 +339124,50 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que conferir no rótulo antes de aplicar",
         "paragraphs": [
-          "A lista completa de ingredientes só está no rótulo do pote: a Prohall não a publica no site. Intervalo entre aplicações, teste de mecha e validade depois de aberto também não aparecem na página. A prancha só surge em respostas a clientes, fora do passo a passo.",
+          "A lista completa de ingredientes e o número de processo na Anvisa ficam no rótulo do pote: a Prohall não os publica na página do produto. Intervalo entre aplicações, teste de mecha e validade depois de aberto também não aparecem no anúncio. A prancha só surge em respostas a clientes, fora do passo a passo.",
           "Em dúvida de saúde do couro cabeludo ou do fio, a orientação é a do dermatologista."
         ],
         "checklist": {
           "title": "Conferir no rótulo antes de aplicar",
           "items": [
-            "Lista completa de ingredientes, se você tem alergia ou sensibilidade.",
-            "Intervalo recomendado entre as aplicações.",
-            "Prazo de validade depois de aberto.",
-            "Se há orientação de teste de mecha."
+            "Ativos declarados e lista completa de ingredientes, se você tem alergia ou sensibilidade.",
+            "Número de processo e registro na Anvisa impressos na embalagem.",
+            "Intervalo recomendado entre aplicações e prazo de validade depois de aberto.",
+            "Procedimento completo do teste de mecha e limite de temperatura."
           ]
         }
       },
       {
         "heading": "Qual tamanho escolher: 300 g ou 1 kg",
         "paragraphs": [
-          "O 1 kg custa menos por grama, e o 300 g custa menos para quem quer só começar."
+          "O pote de 1 kg sai um pouco abaixo por grama, enquanto o de 300 g exige desembolso menor para quem não precisa de um quilo de produto."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site da Prohall, 23/11.",
+          "caption": "Preço na Prohall em 4 de dezembro de 2026, durante a Cyber Week.",
           "headers": [
             "Tamanho",
             "Preço no site",
             "Preço por g",
-            "Com o CECILIAMC"
+            "Estimativa com 7% dos testes"
           ],
           "rows": [
             [
               "[BTX Blend Repair 300 g](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
-              "R$ 62,90",
-              "R$ 0,21 por g",
-              "R$ 58,50 (testado no carrinho)"
+              "R$ 59,90",
+              "R$ 0,20 por g",
+              "R$ 55,71"
             ],
             [
               "[BTX Blend Repair 1 kg](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
-              "R$ 149,90",
-              "R$ 0,15 por g",
-              "não testado"
+              "R$ 179,90",
+              "R$ 0,18 por g",
+              "R$ 167,31"
             ]
           ]
         },
         "postParagraphs": [
-          "Conta nossa: a diferença é de cerca de R$ 0,06 por grama a favor do 1 kg. Ela só vale se você usar o pote inteiro, e a validade depois de aberto não está na página. Segundo a loja, a tabela comparativa da página do 300 g fala em até 5 aplicações completas.",
-          "Quem aplica com profissional ou com frequência leva o 1 kg; quem vai testar leva o 300 g. A loja vende ainda kits com o BTX, como o de 300 g com a máscara Biomask; o preço e o conteúdo de cada um ficam na página do kit."
+          "Conta nossa, pelos preços da Cyber Week: a diferença caiu para cerca de R$ 0,02 por grama entre os dois potes, e os valores podem mudar quando a campanha acabar. A economia do pote grande só existe se o conteúdo inteiro for usado dentro da validade pós-abertura; na página do 300 g, a loja estima até 5 aplicações completas.",
+          "O pote de 1 kg é voltado à rotina de salão; para uso individual com cabeleireiro, o de 300 g evita sobra. Confira também se os kits com o BTX compensam no dia, somando os avulsos antes de fechar."
         ],
         "emphasis": "Eu só pediria depois de perguntar à loja se o uso em casa vale: a página diz as duas coisas, e essa resposta pesa mais na escolha do que a diferença por grama."
       },
@@ -339201,7 +339200,8 @@ const reviewsChunk2: unknown[] = [
           "Onde comprar o BTX Blend Repair? No site oficial da Prohall, com o código CECILIAMC no campo “Código de desconto”, no checkout."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1406,
@@ -339275,10 +339275,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os dois produtos lado a lado",
         "paragraphs": [
-          "O BTX custa menos por frasco com o CECILIAMC e vem em pote maior; a Bye Bye Frizz tem a lista de ingredientes na página. A tabela põe lado a lado o que cada loja declara."
+          "Os dois produtos cumprem etapas diferentes e vêm em medidas distintas (gramas na Prohall e mililitros na Cadiveu), enquanto a Cadiveu publica a lista completa de ingredientes na página. Veja lado a lado o que cada loja informa:"
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site de cada loja, 23/11. A linha do cupom é o teste no carrinho. O volume é o declarado na página.",
+          "caption": "Preços consultados nos sites oficiais em 4 de dezembro de 2026 (durante a Cyber Week na Prohall). A linha do cupom usa os 7% verificados nos nossos testes.",
           "headers": [
             "O que a página diz",
             "Prohall: BTX Blend Repair 300 g",
@@ -339286,13 +339286,13 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Preço do dia",
-              "R$ 62,90",
+              "Preço consultado",
+              "R$ 59,90",
               "R$ 63,90"
             ],
             [
-              "Com o CECILIAMC (teste no carrinho)",
-              "R$ 58,50",
+              "Com o CECILIAMC (7% dos testes)",
+              "R$ 55,71 (estimativa)",
               "Não se aplica"
             ],
             [
@@ -339351,18 +339351,18 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço do frasco, com o volume ao lado",
         "paragraphs": [
-          "Compare o frasco pelo volume escrito, e não por grama ou por ml: o BTX vem em gramas e a Bye Bye Frizz, em mililitros. Dentro da Prohall a conta existe: o pote de 300 g, a R$ 62,90, sai a cerca de R$ 0,21 por grama, e o de 1 kg, a R$ 149,90, a cerca de R$ 0,15.",
-          "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF no site oficial. No nosso teste de checkout com o BTX de 300 g, o preço foi de R$ 62,90 para R$ 58,50, antes do frete: 7%. O código é só da Prohall.",
-          "O preço do BTX é o da campanha de novembro e pode subir quando ela acabar; o da Bye Bye Frizz não estava em promoção. Confira os dois antes de comprar."
+          "Compare o frasco pelo volume escrito, e não por grama ou por ml: o BTX vem em gramas e a Bye Bye Frizz, em mililitros. Dentro da Prohall, na mesma consulta da Cyber Week, o pote de 300 g (R$ 59,90) saía a cerca de R$ 0,20 por grama, e o de 1 kg (R$ 179,90), a R$ 0,18.",
+          "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF no site oficial e no app; nos nossos testes de checkout, o desconto aplicado foi de 7% (o que deixaria o pote de 300 g em cerca de R$ 55,71 antes do frete). O código vale só na Prohall.",
+          "Os valores da Prohall foram lidos durante a Cyber Week e podem mudar ao fim da campanha; confira preço e disponibilidade nos dois sites no dia da compra."
         ]
       },
       {
         "heading": "Os kits do BTX",
         "paragraphs": [
-          "O kit do BTX compensa pouco: a economia sobre os itens avulsos é de R$ 2,90 a R$ 9,90. A tabela mostra o que a página de cada kit informa."
+          "Na leitura da Cyber Week, os kits do BTX não traziam vantagem sobre comprar separado: um saía mais caro que os avulsos e o outro ficava praticamente no mesmo preço."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site da Prohall, 23/11, sem cupom.",
+          "caption": "Mesma leitura de preços na Prohall (Cyber Week), sem cupom.",
           "headers": [
             "Kit",
             "Preço do dia",
@@ -339371,24 +339371,24 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[Kit BTX 300 g e Biomask 300 g](https://lojaprohall.com.br/products/kit-btx-organico-blend-repair-mascara-biomask-2x300g)",
-              "R$ 119,90",
+              "R$ 148,90",
               "BTX Blend Repair e máscara Biomask, de 300 g cada"
             ],
             [
               "[Kit BTX 1 kg e Âmbar Oil 60 ml](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg-oleo-finalizador-ambar-oil)",
-              "R$ 209,90",
+              "R$ 259,90",
               "BTX Blend Repair e óleo finalizador"
             ]
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços do dia: o kit do BTX de 300 g com a Biomask sai R$ 2,90 abaixo dos dois avulsos (R$ 62,90 mais R$ 59,90, ou R$ 122,80), e o kit do BTX de 1 kg com o Âmbar Oil, R$ 9,90 abaixo (R$ 149,90 mais R$ 69,90, ou R$ 219,80)."
+          "Conta nossa, pelos preços da mesma data: os avulsos do primeiro kit somavam R$ 129,80 (R$ 59,90 do BTX de 300 g mais R$ 69,90 da Biomask de 300 g), R$ 19,10 abaixo do kit. Já no kit de 1 kg com o Âmbar Oil (R$ 179,90 mais R$ 79,90 = R$ 259,80), o kit e os dois avulsos tinham praticamente o mesmo preço."
         ]
       },
       {
         "heading": "Secar sem Frizz e Liso Mágico: o shampoo do dia a dia",
         "paragraphs": [
-          "Se a dúvida é a linha do dia a dia e não a selagem, o shampoo é o item que dá para comparar direto: o [shampoo da Secar sem Frizz](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave), da Prohall, custa R$ 59,90 em 250 ml, e o do Liso Mágico, da Cadiveu, R$ 45,90 em 250 ml. Os outros itens da linha da Prohall estão em [Secar sem Frizz da Prohall](/reviews/secar-sem-frizz-prohall)."
+          "Se a dúvida é a lavagem do dia a dia e não a selagem, dá para olhar o shampoo de 250 ml de cada marca: na leitura da Cyber Week, o [shampoo da Secar sem Frizz](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave), da Prohall, estava a R$ 69,90, contra R$ 45,90 listados no shampoo de 250 ml da Cadiveu. Os demais itens da linha estão em [Secar sem Frizz da Prohall](/reviews/secar-sem-frizz-prohall)."
         ]
       },
       {
@@ -339438,9 +339438,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual levar, por perfil",
         "paragraphs": [
-          "Se você tem um cabeleireiro para aplicar, ou já confirmou com a Prohall o uso em casa, o BTX sai por R$ 58,50 com o CECILIAMC, em pote de 300 g, contra R$ 63,90 da Bye Bye Frizz em 200 ml. Se você só compra com a lista completa de ingredientes na página, a Cadiveu publica a da Bye Bye Frizz, e a Prohall deixa a do BTX no rótulo. Quem quer um pote maior encontra o BTX também em 1 kg."
+          "A escolha depende da etapa que você procura, e não da diferença de centavos ou reais do dia: a Bye Bye Frizz é descrita pela Cadiveu como finalizador sem enxágue e traz a lista completa de ingredientes na página; o BTX da Prohall é tratamento de pausa de 40 a 60 minutos e enxágue, com indicação de uso profissional no rótulo e composição impressa na embalagem."
         ],
-        "emphasis": "Eu não compraria o BTX para aplicar sozinha sem antes perguntar à Prohall se o pote de 300 g é para casa. Com a resposta, a conta fica simples: frasco, volume e o código.",
+        "emphasis": "Eu decidiria pela função do produto e por quem vai aplicar: finalizador diário sem enxágue é o papel da Bye Bye Frizz; para o BTX de pausa e escova, eu confirmaria antes com o cabeleireiro e leria o rótulo.",
         "links": [
           {
             "label": "Ir para a Prohall com o CECILIAMC",
@@ -339459,12 +339459,13 @@ const reviewsChunk2: unknown[] = [
           "O BTX da Prohall é igual à selagem da Cadiveu? As duas lojas usam o nome selagem, mas, segundo as páginas, são etapas diferentes: a Prohall fala em pausa, enxágue e escova, e a Cadiveu, em finalização sem enxágue, com o calor para potencializar.",
           "O BTX Blend Repair é para casa ou para salão? A página do pote de 300 g se contradiz: o título diz “Antifrizz em Casa”, e o bloco institucional e o rótulo dizem uso profissional. Confirme com a Prohall e leia o rótulo antes de aplicar.",
           "A Cadiveu tem progressiva? Na loja oficial não encontramos a progressiva à venda. Isso não quer dizer que a marca não a fabrique: confirme com a Cadiveu.",
-          "Qual é o cupom da Prohall? O CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No nosso teste com o BTX de 300 g, o desconto foi de 7%.",
+          "Qual é o cupom da Prohall? O CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Nos nossos testes de checkout, o desconto aplicado foi de 7%.",
           "Dá para comparar o preço da Prohall e da Cadiveu por grama ou por ml? Não entre o BTX e a Bye Bye Frizz, porque um vem em gramas e o outro em mililitros. Compare o preço do frasco com o volume ao lado.",
           "Onde comprar a Prohall e a Cadiveu? Na loja oficial de cada marca. O CECILIAMC vale no site e no aplicativo da Prohall."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1407,
@@ -339496,12 +339497,12 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você quer o BTX de 300 g da Prohall, o pote pequeno, tem cabeleireiro para aplicar e vai usar o CECILIAMC.",
-        "Você quer comparar tamanho e preço por grama antes de escolher onde comprar."
+        "Você conta com um cabeleireiro habilitado para avaliar o fio e aplicar o BTX da Prohall usando o código CECILIAMC no site oficial.",
+        "Você quer comparar o que cada página publica de ingredientes, precauções e tamanhos antes de conversar com o profissional."
       ],
       "skipIf": [
         "Seu cabelo é descolorido ou tem alisante: as precauções da página da Forever Liss proíbem o uso nesse caso.",
-        "Você pretende aplicar sem profissional: as duas lojas indicam uso profissional."
+        "Você pretende aplicar qualquer um dos dois sem profissional: ambas as lojas trazem indicação de uso profissional."
       ]
     },
     "cta": {
@@ -339623,11 +339624,11 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: o preço do dia no cartão dividido pelo peso do pote, arredondado para o centavo, a partir dos preços lidos nas páginas dos produtos."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site, 23/11, no cartão, sem Pix e sem frete. A coluna do CECILIAMC vale só na Prohall. Preço por grama é o preço do cartão dividido pelos gramas do pote.",
+          "caption": "Preço consultado em 4 de dezembro de 2026 (durante a Cyber Week na Prohall), no cartão, sem Pix e sem frete. A estimativa com CECILIAMC usa os 7% dos nossos testes.",
           "headers": [
             "Produto",
             "Pote",
-            "Com CECILIAMC",
+            "Com CECILIAMC (7% dos testes)",
             "Preço no cartão",
             "Preço por grama"
           ],
@@ -339635,9 +339636,9 @@ const reviewsChunk2: unknown[] = [
             [
               "Prohall BTX Blend Repair",
               "300 g",
-              "R$ 58,50 (R$ 0,20/g), testado no carrinho",
-              "[R$ 62,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
-              "R$ 0,21"
+              "R$ 55,71 (R$ 0,19/g, estimativa)",
+              "[R$ 59,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g)",
+              "R$ 0,20"
             ],
             [
               "Forever Liss Máscara Volume Zero",
@@ -339649,9 +339650,9 @@ const reviewsChunk2: unknown[] = [
             [
               "Prohall BTX Blend Repair",
               "1 kg",
-              "Não testado",
-              "[R$ 149,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
-              "R$ 0,15"
+              "R$ 167,31 (R$ 0,17/g, estimativa)",
+              "[R$ 179,90](https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-1kg)",
+              "R$ 0,18"
             ],
             [
               "Forever Liss Máscara Volume Zero",
@@ -339663,8 +339664,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No pote pequeno, a Prohall leva 50 g a mais por R$ 3 a mais, e o grama sai R$ 0,03 mais barato. No pote grande, a Forever Liss sai R$ 20 mais barata e o grama custa R$ 0,02 a menos. Quem olha só o preço do pote vê a Forever Liss mais barata nos dois tamanhos e perde a ordem por grama no menor.",
-          "Os preços da tabela estão abaixo do preço cheio nas duas lojas. Pelo preço cheio que cada página mostra, a ordem por grama é a mesma da tabela: a Prohall sai mais barata no pote pequeno, e o pote de 1000 g da Forever Liss sai a R$ 0,21, abaixo dos R$ 0,22 do 1 kg da Prohall."
+          "Nessa leitura, os dois potes menores empatavam em R$ 59,90 no cartão, mas o da Prohall traz 50 g a mais (R$ 0,20 contra R$ 0,24 por grama). Já no pote de 1 kg, a Forever Liss saía R$ 50 abaixo e custava R$ 0,05 a menos por grama.",
+          "Como os valores da Prohall são da Cyber Week e os dois sites trabalham com promoções rotativas, confira os preços no dia da compra; pelo preço cheio exibido nas páginas, a ordem por grama se mantinha (Prohall menor no pote pequeno e Forever Liss menor no de 1 kg)."
         ],
         "images": [
           {
@@ -339692,7 +339693,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Parcelamento",
-              "BTX de 300 g em 3x de R$ 20,97 e BTX de 1 kg em 7x de R$ 21,41, sem juros",
+              "Até 10x sem juros com parcela mínima de R$ 20 (BTX 300 g em até 2x de R$ 29,95; 1 kg em até 8x de R$ 22,49 na leitura)",
               "Máscara de 250 g em 6x de R$ 9,98 e máscara de 1000 g em 10x de R$ 12,99, sem juros"
             ],
             [
@@ -339703,21 +339704,21 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A Forever Liss informa 5% de desconto no Pix, que leva a máscara de 250 g a R$ 56,91 e a de 1000 g a R$ 123,41. Na Prohall, o total com Pix selecionado foi o mesmo do cartão. Esse desconto não entra na conta por grama."
+          "A Forever Liss informa 5% de desconto no Pix, levando a máscara de 250 g a R$ 56,91 e a de 1000 g a R$ 123,41. Na Prohall, nossos testes de checkout não mostraram desconto extra no Pix além do cupom."
         ]
       },
       {
         "heading": "O CECILIAMC na Prohall",
         "paragraphs": [
           "O CECILIAMC é o código da Cecília na Prohall, com até 10% OFF no site e no aplicativo, em todas as formas de pagamento, e só vale lá. As condições estão na página do [cupom Prohall](/cupons/prohall), e o passo a passo de onde digitar, em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar). No checkout do site oficial, digite CECILIAMC em “Código de desconto” e toque em “Aplicar”.",
-          "No teste de checkout com o BTX de 300 g, o código tirou R$ 4,40 (7%) e o pedido passou de R$ 62,90 para R$ 58,50. Com isso, o grama fica em cerca de R$ 0,20, abaixo dos R$ 0,24 da máscara de 250 g no cartão. Só o BTX de 300 g passou pelo teste; no de 1 kg, o desconto pode ser diferente."
+          "Nos nossos testes de checkout na Prohall, o código aplicou 7% sobre produtos em promoção (como no carrinho de R$ 309,70 que caiu para R$ 288,03). Na estimativa com 7%, o BTX de 300 g de R$ 59,90 sairia por cerca de R$ 55,71 antes do frete; confira o valor exato no resumo do seu pedido."
         ]
       },
       {
         "heading": "Qual escolher por tamanho",
         "paragraphs": [
-          "A ordem do preço por grama muda entre o pote pequeno e o grande, e a tabela mostra a conta. O preço é dado de referência; quem decide é o uso. Quem tem cabeleireiro para aplicar e quer um pote só olha o BTX de 300 g da Prohall, e quem usa muito produto faz a conta do pote grande em cada loja, com as precauções da página ao lado.",
-          "Como as duas páginas indicam uso profissional, a pergunta que vem antes do preço é quem vai aplicar. Quem precisa da lista completa de ingredientes antes de comprar encontra hoje só a da Forever Liss; no BTX, ela está no rótulo do pote. Para o modo de uso do BTX, veja [como usar o BTX Blend Repair](/reviews/btx-blend-repair-prohall-como-usar); para as outras linhas da marca, [Prohall é boa?](/reviews/prohall-e-boa)."
+          "Como as duas páginas indicam uso profissional e divergem nos ativos e nas restrições, a escolha não deve ser feita pelo preço do pote: quem avalia compatibilidade com o seu fio é o cabeleireiro, especialmente se houver descoloração ou alisante prévio (proibidos nas precauções da Forever Liss).",
+          "Quem exige ler a lista completa de ingredientes antes de comprar encontra o texto publicado na página da Forever Liss; no BTX da Prohall, os ingredientes completos e o processo na Anvisa são conferidos no rótulo físico. Veja também [como usar o BTX Blend Repair](/reviews/btx-blend-repair-prohall-como-usar) e [Prohall é boa?](/reviews/prohall-e-boa)."
         ],
         "emphasis": "Antes do preço por grama, leia as precauções da página e decida quem vai aplicar: as duas lojas indicam uso profissional, e a página da Forever Liss proíbe o uso em cabelo descolorido ou com alisante.",
         "links": [
@@ -339743,7 +339744,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1408,
@@ -339775,12 +339776,12 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Leve os itens avulsos se você quer montar o protocolo: nos preços desta semana de promoção, os cinco do kit saem mais em conta separados.",
+        "Leve os itens avulsos se você quer montar o protocolo pagando menos do que no Kit Completo nos preços promocionais consultados.",
         "Leve só o leave-in se você quer entrar na linha pelo item mais barato, em spray e sem enxágue.",
         "Leve o Kit Completo se você quer tudo numa compra só e a ordem de uso já definida pela loja, e aceita pagar a mais por isso."
       ],
       "skipIf": [
-        "Passe no Kit Completo se a razão é economizar nos preços desta semana de promoção, ou se você conta com o leave-in dentro dele: ele não vem.",
+        "Passe no Kit Completo se a ideia é economizar sem somar antes os avulsos, ou se você conta com o leave-in dentro dele: ele não vem.",
         "Passe na linha se o que você procura é secar o cabelo mais rápido: o que a loja descreve é controle de frizz.",
         "Passe no pré-shampoo se o couro cabeludo é sensível ou irritado: a loja o descreve como esfoliante, e a dúvida é do dermatologista."
       ]
@@ -339812,7 +339813,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Secar sem Frizz é a linha da Prohall para quem deixa o cabelo secar sem secador e quer menos frizz: seis itens, do pré-shampoo ao óleo. O Kit Completo leva cinco deles, sem o leave-in. Nos preços desta semana, montar os cinco avulsos sai mais em conta que o kit; a conta está abaixo, e o cupom CECILIAMC dá até 10% OFF no site."
+          "A Secar sem Frizz é a linha da Prohall para quem deixa o cabelo secar sem secador e quer menos frizz: seis itens, do pré-shampoo ao óleo. O Kit Completo leva cinco deles, sem o leave-in. Na consulta da Cyber Week, somar os cinco avulsos saía mais em conta que o kit; veja a conta abaixo e use o cupom CECILIAMC para até 10% OFF."
         ]
       },
       {
@@ -339829,7 +339830,7 @@ const reviewsChunk2: unknown[] = [
           "A loja informa: a tabela junta o que a descrição de cada item diz e o preço. Para as outras linhas da marca, veja [Prohall é boa?](/reviews/prohall-e-boa)."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site, 23/11, sem cupom.",
+          "caption": "Preço na Prohall em 4 de dezembro de 2026, durante a Cyber Week, sem cupom.",
           "headers": [
             "Item",
             "O que a loja diz",
@@ -339839,27 +339840,27 @@ const reviewsChunk2: unknown[] = [
             [
               "[Pré-Shampoo 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-pre-shampoo)",
               "Esfoliante de couro cabeludo; lista niacinamida, pantenol, ácido lático e melaleuca",
-              "R$ 59,90"
+              "R$ 69,90"
             ],
             [
               "[Shampoo de Limpeza Suave 250 ml](https://lojaprohall.com.br/products/secar-sem-frizz-shampoo-limpeza-suave)",
               "Limpeza suave antifrizz; é o segundo passo da sequência do kit",
-              "R$ 59,90"
+              "R$ 69,90"
             ],
             [
               "[Máscara de Blindagem Antifrizz 250 g](https://lojaprohall.com.br/products/secar-sem-frizz-mascara-antifrizz)",
               "“Seca Alinhado Sem Calor”; lista óleo de coco, pantenol, ácido hialurônico e proteína de trigo",
-              "R$ 69,90"
+              "R$ 79,90"
             ],
             [
               "[Sérum de Vitrificação 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-serum-vitrificacao)",
               "Para fios úmidos, antes de escova, secador ou chapinha, ou para fios secos",
-              "R$ 49,90"
+              "R$ 59,90"
             ],
             [
               "[Óleo de Blindagem 60 ml](https://lojaprohall.com.br/products/secar-sem-frizz-oleo-de-blindagem)",
               "“Passo final do protocolo”; blend de silicones, óleo de camelina e vitamina E; “efeito Glass Finish”",
-              "R$ 34,90"
+              "R$ 39,90"
             ],
             [
               "[Leave-In 200 ml](https://lojaprohall.com.br/products/secar-sem-frizz-controle-de-frizz-e-protecao-sem-uso-de-secador-200ml)",
@@ -339902,7 +339903,7 @@ const reviewsChunk2: unknown[] = [
           "O Kit Completo leva cinco itens, e o leave-in não é um deles. Conta nossa, pelos preços das páginas, sem cupom: os mesmos cinco itens comprados separados saem mais baratos que o kit, e com o leave-in a mais a compra ainda fica abaixo do preço do kit."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site, 23/11, antes do frete.",
+          "caption": "Mesma leitura de preços no site (Cyber Week), antes do frete e do cupom.",
           "headers": [
             "Compra",
             "O que leva",
@@ -339912,28 +339913,28 @@ const reviewsChunk2: unknown[] = [
             [
               "[Kit Completo](https://lojaprohall.com.br/products/kit-completo-secar-sem-frizz)",
               "Pré-shampoo, shampoo, máscara, sérum e óleo",
-              "R$ 319,90"
+              "R$ 369,90"
             ],
             [
               "Os mesmos cinco, avulsos",
               "Pré-shampoo, shampoo, máscara, sérum e óleo",
-              "R$ 274,50"
+              "R$ 319,50"
             ],
             [
               "Os cinco avulsos e o leave-in",
               "Os seis itens da linha",
-              "R$ 304,40"
+              "R$ 349,40"
             ],
             [
               "Diferença",
               "Kit menos os cinco avulsos",
-              "R$ 45,40"
+              "R$ 50,40"
             ]
           ]
         },
         "postParagraphs": [
-          "Os avulsos estão em promoção mais funda que o kit. Quando a promoção acabar, refaça a soma: a conta pode virar.",
-          "A Prohall tem ainda dois kits que juntam um item da linha com produtos de outras: o [Leave-In + Absolut One](https://lojaprohall.com.br/products/kit-leave-in-secar-sem-frizz-mascara-absolut-one), a R$ 119,90, com a Absolut One no passo 1 e o leave-in no passo 2, e o [Trio Finalizador](https://lojaprohall.com.br/products/trio-finalizador-para-nutricao-blindagem-e-brilho-espelhado-ambar-oil-oleo-de-blindagem-secar-sem-frizz-absolut-oil), a R$ 139,90, com Absolut Oil, Âmbar Oil e Óleo de Blindagem, nessa ordem."
+          "Esses valores são da Cyber Week e mudam quando a campanha acaba: refaça a soma no dia da compra para ver se os avulsos continuam abaixo do kit.",
+          "A Prohall vende ainda dois combos que cruzam itens de outras linhas: na mesma consulta, o [Leave-In + Absolut One](https://lojaprohall.com.br/products/kit-leave-in-secar-sem-frizz-mascara-absolut-one) saía a R$ 149,90 (acima dos dois comprados separados), e o [Trio Finalizador](https://lojaprohall.com.br/products/trio-finalizador-para-nutricao-blindagem-e-brilho-espelhado-ambar-oil-oleo-de-blindagem-secar-sem-frizz-absolut-oil), com Absolut Oil, Âmbar Oil e Óleo de Blindagem, estava a R$ 99,90."
         ],
         "images": [
           {
@@ -339964,11 +339965,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual comprar: um item, o protocolo ou o kit",
         "paragraphs": [
-          "Quem quer um item só começa pelo leave-in, o mais barato da linha, em spray e sem enxágue. Quem prefere finalizar compra o óleo, que a loja põe no fim da rotina.",
-          "Quem quer o protocolo inteiro monta os cinco passos avulsos e decide à parte se leva o leave-in. Quem já tem shampoo compra só os itens que faltam.",
-          "O pré-shampoo é o item que a loja descreve como esfoliante de couro cabeludo. Couro cabeludo sensível, irritado ou com ferida é assunto do dermatologista, antes de qualquer esfoliante."
+          "Quem quer testar um único item sem enxágue começa pelo leave-in em spray, ou pelo óleo de blindagem se busca apenas finalização de pontas.",
+          "Para levar o protocolo completo, a leitura da Cyber Week mostrou o Kit Completo R$ 50,40 acima da soma dos mesmos cinco itens avulsos (e sem incluir o leave-in); como os preços promocionais mudam, vale refazer a conta no carrinho antes de pagar.",
+          "O pré-shampoo é descrito pela loja como esfoliante de couro cabeludo: se houver sensibilidade, irritação ou ferida, consulte o dermatologista antes de usar."
         ],
-        "emphasis": "Nos preços desta semana de promoção, some os avulsos antes de pagar o kit: a conta fecha a favor de quem monta o próprio protocolo, e o leave-in é o item mais barato da linha.",
+        "emphasis": "Antes de fechar o Kit Completo, eu somaria os cinco avulsos na sacola e conferiria se o leave-in ficou de fora: na campanha consultada, montar separado custava menos até levando os seis itens.",
         "links": [
           {
             "label": "Ir para a Prohall com o CECILIAMC",
@@ -339991,7 +339992,8 @@ const reviewsChunk2: unknown[] = [
           "Onde comprar a Secar sem Frizz da Prohall? No site oficial da Prohall, com o CECILIAMC no campo Código de desconto do checkout."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1409,
