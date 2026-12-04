@@ -395565,6 +395565,12 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "base-oceane-ou-bruna-tavares"
+      },
+      {
+        "slug": "oceane-ou-mari-maria"
+      },
+      {
+        "slug": "blush-oceane-qual-escolher"
       }
     ],
     "contentSections": [
@@ -395968,6 +395974,12 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "cupom-oceane-primeira-compra"
+      },
+      {
+        "slug": "oceane-ou-mari-maria"
+      },
+      {
+        "slug": "blush-oceane-qual-escolher"
       }
     ],
     "contentSections": [
@@ -396593,6 +396605,9 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "cupom-oceane-primeira-compra"
+      },
+      {
+        "slug": "oceane-ou-mari-maria"
       }
     ],
     "contentSections": [
@@ -396629,7 +396644,7 @@ const reviewsChunk3: unknown[] = [
           "headers": [
             "Blush",
             "Textura",
-            "Acabamento, segundo a página",
+            "Acabamento na página",
             "Onde a marca indica",
             "Peso",
             "Preço",
@@ -396844,7 +396859,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "O mini não é o mais econômico",
         "paragraphs": [
-          "Quem quer gastar menos tende a pegar o mini, e esquece o peso. O Mini Blush Stick tem 6 g e custa R$ 10 a menos que o bastão de 12 g, que traz o dobro. Com o código, o grande sai a cerca de R$ 5,24 o grama e o mini, a R$ 8,99. O mini compensa pelo tamanho, para ficar na bolsa, e não pelo preço."
+          "O mini parece a opção mais barata, mas traz metade do produto. O Mini Blush Stick tem 6 g e custa R$ 10 a menos que o bastão de 12 g, que traz o dobro. Com o código, o grande sai a cerca de R$ 5,24 o grama e o mini, a R$ 8,99. O mini compensa pelo tamanho, para ficar na bolsa, e não pelo preço."
         ],
         "simulator": {
           "title": "Simulador: o carrinho da Océane com o EMCASA",
@@ -396902,7 +396917,7 @@ const reviewsChunk3: unknown[] = [
               ],
               "totalLabel": "Total antes do frete",
               "totalValue": "R$ 124,65",
-              "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja."
+              "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja; sem ele, a dupla sai a R$ 131,22 com o EMCASA."
             }
           ]
         },
@@ -396914,7 +396929,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Na boca e nos olhos, só onde a página diz",
         "paragraphs": [
-          "Quem compra blush em bastão costuma imaginar que todos vão na boca, e a Océane não diz isso de todos. A página indica lábios e pálpebras no Glow, no Berry Kiss e no Blush Stick 4you, e lábios no Glowing Blush Stick. Do Blush Stick Edition, o acetinado de 12 g, a página fala só das bochechas. A exceção é o Mini Pink, que a página indica também como batom ou sombra.",
+          "Nem todo blush em bastão vai na boca, e a Océane não indica isso para todos. A página indica lábios e pálpebras no Glow, no Berry Kiss e no Blush Stick 4you, e lábios no Glowing Blush Stick. Do Blush Stick Edition, o acetinado de 12 g, a página fala só das bochechas. A exceção é o Mini Pink, que a página indica também como batom ou sombra.",
           "Entre os líquidos, a página indica o Liquid Blush Edition para bochechas, lábios e pálpebras, e o Glossy Rose Pink líquido para rosto, olhos e lábios. O Flush Blush and Eyeshadow, da 4you, tem sombra no nome, e a página indica pincéis próprios para usá-lo nos olhos. As páginas do Fluffy, do Cream, do Duo e dos blushes em pó falam só das bochechas."
         ]
       },
@@ -396928,7 +396943,7 @@ const reviewsChunk3: unknown[] = [
           "Um produto para bochecha e boca, matte: o Blush Stick 4you.",
           "Acetinado para o dia a dia, só na bochecha: o Blush Stick Edition de 12 g.",
           "Espalhar com os dedos, com cor que a marca diz construir em camadas: o Liquid Blush.",
-          "Dosar a intensidade: o Duo, usando o cremoso sozinho ou o cremoso por cima do pó.",
+          "Dosar a intensidade: o Duo, usando o cremoso sozinho ou o cremoso por cima do pó, como a marca sugere.",
           "Pó com brilho: o Glossy Blush ou o Blush Me."
         ],
         "emphasis": "Vai depender de onde o blush vai ficar. Se ele mora na penteadeira e você passa todo dia de manhã, o bastão de 12 g traz o dobro de produto por pouco mais. Se ele vai na bolsa para retocar depois do trabalho, aí o mini de 6 g faz sentido, pelo tamanho. E se você quer o mesmo tom na bochecha e na boca, escolha entre os que a página indica para os lábios."
@@ -396961,7 +396976,7 @@ const reviewsChunk3: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Mari Maria tem mais tons de base e o menor preço por grama; a Océane, corretivo em 18 tons e mais formatos de blush. Veja os números de cada uma, lado a lado.",
+    "description": "A Mari Maria tem mais tons e a base mais barata por grama; a Océane, corretivo em 18 tons e mais formatos de blush. Veja os números de cada uma, lado a lado.",
     "metaDescription": "O EMCASA dá 10% OFF na Océane. Compare base, corretivo e blush da Océane e da Mari Maria pelos tons, pelo tamanho e pelo preço por grama.",
     "publishedAt": "3 de dezembro de 2026",
     "publishedAtISO": "2026-12-03",
@@ -396975,13 +396990,14 @@ const reviewsChunk3: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Quer base e corretivo separados, com 18 tons de corretivo em bastão: a Océane.",
-        "Quer blush em vários formatos, do bastão ao duo: a Océane.",
-        "Quer muitos tons de base ou base e corretivo num produto só: a Mari Maria."
+        "Quer corretivo em bastão em 18 tons, com a tabela da marca que liga cada base ao corretivo: a Océane.",
+        "Quer base em bastão ou em cushion: a Océane.",
+        "Quer blush em vários formatos ou o menor preço por grama no blush em bastão: a Océane."
       ],
       "skipIf": [
-        "Procura o menor preço por grama de base: a Cover Up da Mari Maria custa bem menos por grama que as bases da Océane em grama.",
-        "Quer a líquida semi-matte no 420T, no 500D ou no 550D: ela não estava à venda nesses tons; a Skin Tint, o cushion e o bastão estavam."
+        "Precisa de uma faixa larga de tons de base: a Cover Up da Mari Maria tem 41.",
+        "Quer base e corretivo num produto só: o Velvet Skin, da Mari Maria.",
+        "Procura a base mais barata por grama: a Cover Up da Mari Maria."
       ]
     },
     "cta": {
@@ -397017,14 +397033,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Océane serve a quem quer base e corretivo separados, com 18 tons de corretivo em bastão, e blush em vários formatos; o EMCASA dá 10% OFF nela. A Mari Maria serve a quem quer muitos tons de base, 41 na Cover Up, ou base e corretivo num produto só, o Velvet Skin."
+          "A Océane tem corretivo em bastão em 18 tons, com a tabela que liga cada base ao corretivo, e blush em vários formatos; o EMCASA dá 10% OFF nela. A Mari Maria tem 41 tons na base Cover Up e o Velvet Skin, para quem quer base e corretivo no mesmo produto."
         ]
       },
       {
         "heading": "Base: quantos tons e quanto produto vem",
         "paragraphs": [
           "Quem compara base entre marcas olha o preço da embalagem e esquece quanto produto vem dentro e em que unidade. A Mari Maria vende a Cover Up com 35 g por menos que a líquida da Océane, de 35 ml, e as duas marcas usam grama numa base e mililitro em outra. Por isso a conta por unidade só vale entre bases que usam a mesma medida.",
-          "Em tons, a Mari Maria vai mais longe: a Cover Up tem quase quatro vezes os tons da líquida da Océane. A líquida não estava à venda no 420T, no 500D e no 550D; nesses tons, a Océane tinha a Skin Tint, o cushion e o bastão. A Océane responde com formatos que a Mari Maria não tem, como o bastão e o cushion, e com a tabela que leva o mesmo tom de um formato para outro, explicada no [guia da base Océane](/reviews/base-oceane-qual-escolher)."
+          "Em tons, a Mari Maria vai mais longe: a Cover Up tem quase quatro vezes os tons da líquida da Océane. A líquida não estava à venda no 420T, no 500D e no 550D; nesses tons, a Océane tinha a Skin Tint, o cushion e o bastão. Na Océane, você também pode escolher base em bastão ou cushion, e a marca indica quais tons de um formato mais se aproximam dos de outro, como mostra o [guia da base Océane](/reviews/base-oceane-qual-escolher)."
         ],
         "comparisonTable": {
           "caption": "Pelas páginas das duas marcas; preços em 3 de dezembro de 2026, antes do frete. Na Océane, com o EMCASA, pela conta dos 10%; a Mari Maria não tem código aqui.",
@@ -397112,11 +397128,11 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Corretivo: bastão de 18 tons ou líquido de 13",
         "paragraphs": [
-          "No corretivo, a pergunta que costuma ficar de fora é se você quer um produto separado da base. A Océane vende o corretivo à parte, em bastão, com 18 tons e uma tabela da marca que liga cada base a dois ou três deles. A Mari Maria tem o Corretivo Cover Up, líquido, com 13 tons, e o Velvet Skin, que a marca vende como base e corretivo num produto só.",
+          "No corretivo, as duas vendem um produto separado da base, e a diferença está no formato e nos tons. A Océane tem o bastão, com 18 tons e uma tabela da marca que liga cada base a dois ou três deles. A Mari Maria tem o Corretivo Cover Up, líquido, com 13 tons, e o Velvet Skin, que a marca vende como base e corretivo num produto só.",
           "As unidades não se cruzam: o bastão da Océane vem em grama e o Cover Up da Mari Maria em mililitro, então não dá para comparar o preço por unidade. Pela página, o Cover Up tem alta cobertura e acabamento natural; o bastão da Océane tem cobertura média e acabamento semi-matte. O [guia do corretivo Océane](/reviews/corretivo-oceane-cores-qual-escolher) traz o subtom de cada um dos 18 tons."
         ],
         "comparisonTable": {
-          "caption": "Pelas páginas das duas marcas; preços em 3 de dezembro de 2026.",
+          "caption": "Pelas páginas das duas marcas, na mesma leitura da tabela de base.",
           "headers": [
             "Corretivo",
             "Embalagem",
@@ -397162,7 +397178,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Blush: a Océane tem mais formatos",
         "paragraphs": [
-          "Quem compara blush olha a cor e esquece o formato e o tamanho. A Mari Maria tem duas opções e a Océane, mais de dez linhas, do bastão ao duo cremoso e em pó. Quem procura um blush que vá também na boca acha nas duas: o Flush Up da Mari Maria, em mousse, é indicado para olhos, bochechas e lábios, e a Océane indica para a boca o Glow e alguns dos bastões.",
+          "No blush, a diferença está no formato e no tamanho. A Mari Maria tem duas opções e a Océane, mais de dez linhas, do bastão ao duo cremoso e em pó. Quem procura um blush que vá também na boca acha nas duas: o Flush Up da Mari Maria, em mousse, é indicado para olhos, bochechas e lábios, e a Océane indica para a boca o Glow e alguns dos bastões.",
           "O bastão da Océane e o Bloom Up da Mari Maria vêm em grama, então a conta vale: o Blush Stick Edition de 12 g sai a R$ 5,24 o grama com o código, e o Bloom Up, de 6,5 g, a R$ 9,22. O Flush Up custa R$ 79,90 e a página não informa o peso. Os formatos da Océane estão no [guia do blush Océane](/reviews/blush-oceane-qual-escolher)."
         ],
         "images": [
@@ -397231,16 +397247,16 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "Nos últimos seis meses, a loja online da Océane tem reputação Ótima no Reclame Aqui, com nota 8,6 e 90,4% das reclamações resolvidas. A Mari Maria Makeup tem reputação Regular, com nota 6,6 e 75,4% das reclamações resolvidas. A leitura completa da Océane está no [Reclame Aqui da Océane](/reviews/oceane-reclame-aqui-nota-reputacao)."
+          "De junho a novembro de 2026, a loja online da Océane teve reputação Ótima no Reclame Aqui, com nota 8,6 e 90,4% das reclamações resolvidas. A Mari Maria Makeup teve reputação Regular, com nota 6,6 e 75,4% das reclamações resolvidas. O índice de solução conta só as reclamações finalizadas e avaliadas pelo consumidor. A leitura completa da Océane está no [Reclame Aqui da Océane](/reviews/oceane-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Onde cada uma ganha",
         "paragraphs": [
-          "Cada marca leva um pedaço: a Océane, nos formatos e no corretivo separado; a Mari Maria, nos tons de base e no preço por grama."
+          "Cada marca leva um pedaço: a Océane, nos formatos e na tabela que liga a base ao corretivo; a Mari Maria, nos tons de base e na base mais barata por grama."
         ],
         "bullets": [
-          "Corretivo separado da base, com tabela para achar o tom: a Océane.",
+          "Corretivo com tabela que liga cada base ao tom: a Océane.",
           "Base em bastão ou cushion e blush em vários formatos: a Océane.",
           "Faixa larga de tons de base: a Mari Maria, na Cover Up.",
           "Base e corretivo num produto só: o Velvet Skin, da Mari Maria.",
@@ -397258,7 +397274,8 @@ const reviewsChunk3: unknown[] = [
           "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Mari Maria."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "reclame-aqui"
   },
   {
     "id": 1652,
@@ -397292,7 +397309,7 @@ const reviewsChunk3: unknown[] = [
       "takeIf": [
         "Quer pagar menos pelo frasco: a líquida da Océane, com o EMCASA.",
         "Quer base em bastão, em cushion ou com FPS: a Océane tem os três formatos.",
-        "Já usa um tom da Océane e quer trocar de formato sem errar a cor."
+        "Já usa um tom da Océane e quer usá-lo como referência para escolher outro formato da marca."
       ],
       "skipIf": [
         "Precisa escolher pelo subtom: a BT Skin informa o subtom dos 30 tons, e a Océane não.",
@@ -397339,11 +397356,11 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "O que muda na pele",
         "paragraphs": [
-          "Quem compara duas bases líquidas olha a cobertura e esquece o acabamento e o subtom. Na cobertura, as duas ficam perto, segundo as marcas: média na Océane, de leve a média na BT Skin. O acabamento separa mais: semi-matte de um lado, aveludado de efeito natural do outro.",
+          "Quem compara duas bases líquidas olha a cobertura e esquece o acabamento e o subtom. Na cobertura, as duas ficam perto, na descrição das marcas: média na Océane, de leve a média na BT Skin. O acabamento separa mais: semi-matte de um lado, aveludado de efeito natural do outro.",
           "A diferença maior está no tom: a BT Skin tem 30 e diz o subtom de cada um, neutro, rosado, amarelado ou oliva. A Skin Foundation tem 11 e não informa o subtom."
         ],
         "comparisonTable": {
-          "caption": "Pelas páginas das duas marcas. Volume da BT Skin conforme a Pague Menos.",
+          "caption": "Pelas páginas das duas marcas. O volume de 40 ml da BT Skin é o informado na Pague Menos.",
           "headers": [
             "",
             "Skin Foundation (Océane)",
@@ -397373,7 +397390,7 @@ const reviewsChunk3: unknown[] = [
             [
               "Água",
               "A marca não declara",
-              "Resistente, segundo a marca"
+              "Declarada resistente pela marca"
             ],
             [
               "Frasco",
@@ -397409,15 +397426,15 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Qual das duas tem o seu tom",
         "paragraphs": [
-          "Quem troca de marca olha a letra do tom e esquece que ela não vale de uma marca para a outra. As duas usam F, L, M, T e D, como 110F e F10 ou 315M e M30, mas nenhuma publica tabela de equivalência com a outra: é preciso escolher de novo, pela página.",
+          "As duas marcas usam F, L, M, T e D nos nomes dos tons, como 110F e F10 ou 315M e M30, mas a letra não cruza de uma para a outra: nenhuma publica tabela de equivalência com a outra: é preciso escolher de novo, pela página.",
           "Se você sabe o seu subtom, a BT Skin facilita a escolha, porque a página diz o de cada tom. Se você já usa a Skin Foundation, a Océane facilita a troca de formato: a Skin Tint usa o mesmo número de tom, e a marca publica uma tabela que leva o tom da líquida ao cushion e ao bastão.",
-          "Nenhuma das duas tinha a cartela inteira à venda. Na BT Skin, estavam os seis tons D e do T30 ao T60; dos claros e médios, só F10, F20, L50, M50 e M60. Na líquida da Océane, não estavam à venda o 420T, o 500D e o 550D; quem precisa dos dois mais escuros acha a cor no cushion 70 e 80, nos bastões Cognac e Espresso e na Skin Tint, que tinha esses números. Antes de decidir pela marca, veja se o seu tom está à venda."
+          "Nenhuma das duas tinha a cartela inteira à venda. Na BT Skin, estavam os seis tons D, mas faltava a maior parte dos claros e médios. Na líquida da Océane, não estavam à venda o 420T, o 500D e o 550D; quem precisa dos dois mais escuros acha a cor no cushion 70 e 80, nos bastões Cognac e Espresso e na Skin Tint, que tinha esses números. Antes de decidir pela marca, veja se o seu tom está à venda."
         ]
       },
       {
         "heading": "Bastão, cushion ou Skin Tint",
         "paragraphs": [
-          "Quem compara as duas marcas olha só a base líquida e esquece que a Océane tem outros três formatos. A comparação com a Bruna Tavares é de líquida com líquida; bastão, cushion e base com FPS estão na Océane.",
+          "A comparação com a Bruna Tavares é de líquida com líquida; fora ela, a Océane tem outros três formatos: bastão, cushion e base com FPS.",
           "O bastão, de 8 g, tem cobertura média e vai na bolsa para retocar.",
           "O cushion, de 12 g, vem com esponja e espelho no estojo, e a marca indica o tom 30 principalmente para pele mista e oleosa.",
           "A Skin Tint, de 30 ml, tem cobertura leve e FPS 30, e a própria Océane diz que ela não substitui o protetor solar.",
@@ -397453,7 +397470,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quanto sai cada uma",
         "paragraphs": [
-          "Quem compara preço olha o valor do frasco e esquece que os frascos têm tamanhos diferentes: 35 ml na Océane, 40 ml na BT Skin. O frasco da Océane custa menos. Por ml, a Océane com o EMCASA e a BT Skin em promoção empatam; quando a BT Skin volta ao preço normal, a Océane com o código fica mais barata também por ml."
+          "Com o EMCASA, a Skin Foundation custa menos por frasco, e os frascos têm volumes diferentes: 35 ml na Océane, 40 ml na BT Skin. Por ml, ela fica praticamente no mesmo preço da BT Skin em promoção, paga no Pix. Quando a BT Skin volta ao preço normal, a Océane também sai mais barata por ml."
         ],
         "comparisonTable": {
           "caption": "Preços em 3 de dezembro de 2026, antes do frete. Na Océane, com o EMCASA; na Bruna Tavares, com os 5% de desconto no Pix que a loja anuncia.",
@@ -397535,7 +397552,7 @@ const reviewsChunk3: unknown[] = [
               ],
               "totalLabel": "Total antes do frete",
               "totalValue": "R$ 122,09",
-              "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja."
+              "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja; sem ele, a mesma dupla sai a R$ 128,52 com o EMCASA."
             }
           ]
         },
@@ -397546,7 +397563,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "BT Air Skin: base e corretivo no mesmo frasco",
         "paragraphs": [
-          "Quem olha o preço da BT Air Skin esquece que ela é base e corretivo no mesmo frasco: acabamento matte aveludado, 30 ml e 30 tons, por R$ 152,90. Ela custa cerca de R$ 50 a mais que a BT Skin no preço normal e vem com 10 ml a menos, então só compensa para quem quer um produto no lugar de dois."
+          "Além da BT Skin, a Bruna Tavares vende a BT Air Skin, base e corretivo no mesmo frasco: acabamento matte aveludado, 30 ml e 30 tons, por R$ 152,90. Ela custa R$ 53 a mais que a BT Skin no preço normal e vem com 10 ml a menos, então só compensa para quem quer um produto no lugar de dois."
         ]
       },
       {
@@ -397567,7 +397584,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual cobre mais, a base da Océane ou a BT Skin? Ficam perto, pelas marcas: a Skin Foundation tem cobertura média, e a BT Skin vai de leve a média, ou seja, começa mais leve.",
-          "Qual é melhor para pele oleosa? Nenhuma das duas marcas compara. A BT Skin é livre de óleos e não comedogênica, segundo a Bruna Tavares; a Océane indica a Skin Foundation para todos os tipos de pele. O capítulo 'O que muda na pele' traz o resto.",
+          "Qual é melhor para pele oleosa? Nenhuma das duas marcas compara. A BT Skin é livre de óleos e não comedogênica, diz a Bruna Tavares; a Océane indica a Skin Foundation para todos os tipos de pele.",
           "Qual tem mais tons? A BT Skin, com 30. A Skin Foundation tem 11. Nem todos estavam à venda nas duas lojas; confira o seu na página.",
           "O tom da Océane equivale ao da Bruna Tavares? Não. As marcas não publicam equivalência entre si, e 315M não é o mesmo que M30: escolha de novo pela página da base.",
           "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele não vale na Bruna Tavares."

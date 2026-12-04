@@ -65,6 +65,9 @@
     },
     {
       "slug": "cupom-oceane-primeira-compra"
+    },
+    {
+      "slug": "oceane-ou-mari-maria"
     }
   ],
   "contentSections": [
@@ -101,7 +104,7 @@
         "headers": [
           "Blush",
           "Textura",
-          "Acabamento, segundo a página",
+          "Acabamento na página",
           "Onde a marca indica",
           "Peso",
           "Preço",
@@ -316,7 +319,7 @@
     {
       "heading": "O mini não é o mais econômico",
       "paragraphs": [
-        "Quem quer gastar menos tende a pegar o mini, e esquece o peso. O Mini Blush Stick tem 6 g e custa R$ 10 a menos que o bastão de 12 g, que traz o dobro. Com o código, o grande sai a cerca de R$ 5,24 o grama e o mini, a R$ 8,99. O mini compensa pelo tamanho, para ficar na bolsa, e não pelo preço."
+        "O mini parece a opção mais barata, mas traz metade do produto. O Mini Blush Stick tem 6 g e custa R$ 10 a menos que o bastão de 12 g, que traz o dobro. Com o código, o grande sai a cerca de R$ 5,24 o grama e o mini, a R$ 8,99. O mini compensa pelo tamanho, para ficar na bolsa, e não pelo preço."
       ],
       "simulator": {
         "title": "Simulador: o carrinho da Océane com o EMCASA",
@@ -374,7 +377,7 @@
             ],
             "totalLabel": "Total antes do frete",
             "totalValue": "R$ 124,65",
-            "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja."
+            "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja; sem ele, a dupla sai a R$ 131,22 com o EMCASA."
           }
         ]
       },
@@ -386,7 +389,7 @@
     {
       "heading": "Na boca e nos olhos, só onde a página diz",
       "paragraphs": [
-        "Quem compra blush em bastão costuma imaginar que todos vão na boca, e a Océane não diz isso de todos. A página indica lábios e pálpebras no Glow, no Berry Kiss e no Blush Stick 4you, e lábios no Glowing Blush Stick. Do Blush Stick Edition, o acetinado de 12 g, a página fala só das bochechas. A exceção é o Mini Pink, que a página indica também como batom ou sombra.",
+        "Nem todo blush em bastão vai na boca, e a Océane não indica isso para todos. A página indica lábios e pálpebras no Glow, no Berry Kiss e no Blush Stick 4you, e lábios no Glowing Blush Stick. Do Blush Stick Edition, o acetinado de 12 g, a página fala só das bochechas. A exceção é o Mini Pink, que a página indica também como batom ou sombra.",
         "Entre os líquidos, a página indica o Liquid Blush Edition para bochechas, lábios e pálpebras, e o Glossy Rose Pink líquido para rosto, olhos e lábios. O Flush Blush and Eyeshadow, da 4you, tem sombra no nome, e a página indica pincéis próprios para usá-lo nos olhos. As páginas do Fluffy, do Cream, do Duo e dos blushes em pó falam só das bochechas."
       ]
     },
@@ -400,7 +403,7 @@
         "Um produto para bochecha e boca, matte: o Blush Stick 4you.",
         "Acetinado para o dia a dia, só na bochecha: o Blush Stick Edition de 12 g.",
         "Espalhar com os dedos, com cor que a marca diz construir em camadas: o Liquid Blush.",
-        "Dosar a intensidade: o Duo, usando o cremoso sozinho ou o cremoso por cima do pó.",
+        "Dosar a intensidade: o Duo, usando o cremoso sozinho ou o cremoso por cima do pó, como a marca sugere.",
         "Pó com brilho: o Glossy Blush ou o Blush Me."
       ],
       "emphasis": "Vai depender de onde o blush vai ficar. Se ele mora na penteadeira e você passa todo dia de manhã, o bastão de 12 g traz o dobro de produto por pouco mais. Se ele vai na bolsa para retocar depois do trabalho, aí o mini de 6 g faz sentido, pelo tamanho. E se você quer o mesmo tom na bochecha e na boca, escolha entre os que a página indica para os lábios."
