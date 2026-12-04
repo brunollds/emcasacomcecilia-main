@@ -272841,15 +272841,15 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você já vai comprar na Rituária e quer saber onde digitar o EMCASA e quanto ele tira do pedido.",
-        "Seu carrinho tem produto em promoção ou três itens da coleção Leve 3, Pague 2, e você quer saber se o código soma."
+        "Seu carrinho tem produto em promoção ou kit do site e você quer conferir os 10% do código no resumo antes de pagar."
       ],
       "skipIf": [
         "Você conta com o cashback de 10% na mesma compra: desconto e cashback não somam, e vale um benefício por compra.",
-        "Você pretende comprar em anúncio de marketplace: o EMCASA é do site oficial da Rituária.",
+        "Você pretende comprar em anúncio de marketplace: o EMCASA é exclusivo do site oficial da Rituária.",
         "Você ainda não simulou o seu CEP, e o frete pode mudar o total entregue."
       ]
     },
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -272861,7 +272861,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Como usar o cupom EMCASA na Rituária: onde aplicar e com o que acumula",
     "seoTitle": "Como usar o cupom EMCASA na Rituária, 10% OFF",
     "type": "Guia & Cupons",
-    "description": "O EMCASA entra no checkout próprio da Rituária, não no carrinho. Veja onde digitar, a conta dos nossos testes com o Leve 3, Pague 2 e por que o Pix e o cashback ficam fora dela.",
+    "description": "O EMCASA entra no checkout próprio da Rituária, não no carrinho. Veja onde digitar, os testes em itens promocionais, as faixas de frete grátis e o que vale no Pix e no cashback.",
     "metaDescription": "O cupom EMCASA dá 10% OFF na Rituária, para cliente novo e antigo. Digite o código no checkout, no campo Tem um cupom?, e confira a linha Descontos.",
     "image": "/images/reviews/rituaria/cupom-rituaria-como-usar-capa-v2.webp",
     "imageAlt": "Frasco da Fórmula 4Mag da Rituária em montagem ilustrativa sobre uma bancada azul. A capa traz o logo Rituária, a chamada “Como usar o cupom” e o cupom EMCASA.",
@@ -272887,7 +272887,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF, para cliente novo e antigo. Digite o código no campo Tem um cupom? do checkout, clique em Adicionar e confira a linha Descontos. Nos nossos testes, ele somou com o preço promocional e com o Leve 3, Pague 2."
+          "O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF no site oficial, para cliente novo e antigo, sobre preços cheios e promocionais. Digite o código no campo Tem um cupom? do checkout, clique em Adicionar e confira a linha Descontos antes de pagar."
         ]
       },
       {
@@ -272917,10 +272917,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta dos testes",
         "paragraphs": [
-          "Nos dois carrinhos de teste, o EMCASA tirou 10% do total dos produtos. Conta nossa, com os preços de vitrine no momento do teste:"
+          "Nos carrinhos testados no resumo do checkout, o EMCASA tirou 10% do total dos produtos, inclusive sobre fórmulas que já estavam em preço promocional:"
         ],
         "comparisonTable": {
-          "caption": "Carrinhos de teste, sem frete",
+          "caption": "Carrinhos testados em seguro.rituaria.com.br, sem frete",
           "headers": [
             "Carrinho",
             "Produtos",
@@ -272929,47 +272929,52 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
+              "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+              "R$ 79,90",
+              "- R$ 7,99",
+              "R$ 71,91"
+            ],
+            [
+              "[Fórmula Greens Maçã Verde](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde) + [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri) + [Fórmula Fabulosa 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+              "R$ 199,70",
+              "- R$ 19,97",
+              "R$ 179,73"
+            ],
+            [
               "[Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) + [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri)",
               "R$ 119,80",
               "- R$ 11,98",
               "R$ 107,82"
-            ],
-            [
-              "[Fórmula 4Mag 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio) + [Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) + [Fórmula Complexo B 60 dias](https://www.rituaria.com.br/products/formula-complexo-b)",
-              "R$ 154,70",
-              "- R$ 15,47",
-              "R$ 139,23"
             ]
           ]
         },
         "postParagraphs": [
-          "O desconto sai do total dos produtos, já com o preço promocional de cada um: nos dois carrinhos havia item em promoção, e os 10% entraram também sobre eles.",
-          "Se você viu por aí um cupom Rituária de 15% ou de 20%, o nosso é o EMCASA, de 10%. A porcentagem que vale na sua compra é a da linha Descontos do resumo do checkout, e não a de um anúncio: confira o valor abatido antes de pagar."
+          "O desconto sai do total dos produtos, já com o preço promocional exibido em cada ficha.",
+          "Se você viu por aí anúncios de cupom Rituária de 15% ou de 20%, a regra vigente do EMCASA é de 10% OFF. A porcentagem que vale na sua compra é sempre a da linha Descontos do resumo do checkout: confira o valor abatido antes de pagar."
         ]
       },
       {
-        "heading": "Soma com promoção e com o Leve 3, Pague 2",
+        "heading": "Soma com promoções e como ficou o Leve 3, Pague 2",
         "paragraphs": [
-          "Sim, somou nos nossos testes: com o preço promocional da vitrine e com a promoção [Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2).",
-          "A promoção aparece no checkout, não no carrinho. No teste de 22/11, o carrinho tinha três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), a R$ 69,90 cada: R$ 209,70 em produtos. A promoção (“L3P2 SUPLEMENTOS”) tirou R$ 69,90, e o total foi para R$ 139,80. O EMCASA tirou mais R$ 13,98, que são os 10% sobre os R$ 139,80, e o total ficou em R$ 125,82. Os termos da loja dizem que, se os três produtos forem iguais, um deles sai de graça.",
-          "No carrinho de três itens do quadro acima, o Capilar Nutri não está na promoção, e nenhum item saiu de graça. A página da promoção não diz até quando ela vale. Confira o resumo antes de pagar, e veja o guia da [Black Friday da Rituária](/reviews/black-friday-rituaria) para o que muda na campanha."
+          "O EMCASA soma com os preços remarcados da vitrine e com kits da loja. Durante a campanha de novembro, ele também somou por cima do Leve 3, Pague 2 (com três unidades do Brain+, os R$ 209,70 caíram para R$ 139,80 no desconto automático e fecharam em R$ 125,82 com o código).",
+          "No teste de 04/12, embora a [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2) continuasse acessível, o desconto automático da promoção não disparou no checkout para três suplementos da lista (Greens, Mov Nutri e Fórmula Fabulosa somaram R$ 199,70 cheios antes dos R$ 19,97 do EMCASA). O histórico da campanha está em [Black Friday da Rituária](/reviews/black-friday-rituaria)."
         ]
       },
       {
         "heading": "Pix e cashback",
         "paragraphs": [
-          "O checkout anuncia 5% de desconto no Pix, e o EMCASA vale com todas as formas de pagamento: o desconto do Pix soma com o cupom. Não calculamos um total com Pix e cupom juntos, porque o nosso teste parou antes da etapa de pagamento. Compare o valor exibido antes de gerar o código de pagamento.",
-          "Cashback: a loja informa 10% para a próxima compra. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. O checkout mostra o aviso do cashback mesmo com o cupom aplicado, mas isso não quer dizer que os dois valem juntos: na compra com o cupom, não conte com o cashback."
+          "O checkout anuncia 5% de desconto no Pix, e o EMCASA vale com todas as formas de pagamento. Não calculamos um total combinado de Pix e cupom porque o nosso teste parou antes da identificação pessoal e da etapa de pagamento: compare o valor exibido antes de gerar o código Pix.",
+          "Cashback: a loja informa 10% para a próxima compra. Pelos termos de serviço, o resgate do cashback não acumula com outro desconto (vale um benefício por compra). O checkout mostra o aviso do cashback mesmo com o cupom aplicado, então na compra com o EMCASA não conte com os dois juntos."
         ]
       },
       {
         "heading": "Frete: olhe o total entregue",
-        "emphasis": "Para quem já ia comprar na Rituária, vale digitar o EMCASA, que soma com a promoção e com o Leve 3, Pague 2; o que fecha a decisão é o total entregue no seu CEP, com a linha Descontos conferida no resumo.",
+        "emphasis": "Para quem já ia comprar na Rituária, vale digitar o EMCASA sobre o preço promocional ou kit escolhido; o que fecha a decisão é o total entregue no seu CEP, com a linha Descontos conferida no resumo.",
         "paragraphs": [
-          "O frete grátis depende do estado, e o mínimo vai de R$ 199 a R$ 349. A loja publica estas faixas para envio pelos Correios (PAC e SEDEX):"
+          "O frete grátis depende do estado, e a Central de Ajuda da Rituária publica faixas entre R$ 159,90 e R$ 189,90 para envio pelos Correios (PAC e SEDEX):"
         ],
         "comparisonTable": {
-          "caption": "Frete grátis por região, pelos Correios (PAC e SEDEX)",
+          "caption": "Frete grátis por região segundo a Central de Ajuda da Rituária (Correios PAC e SEDEX)",
           "headers": [
             "Região",
             "Frete grátis acima de"
@@ -272977,24 +272982,24 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "SP, ES, RJ e MG",
-              "R$ 199"
+              "R$ 159,90"
             ],
             [
               "PR, SC, RS, DF, GO, MS e MT",
-              "R$ 229"
+              "R$ 169,90"
             ],
             [
               "AL, BA, CE, MA, PB, PI, SE, RN e PE",
-              "R$ 279"
+              "R$ 189,90"
             ],
             [
               "AC, AP, AM, PA, RO, RR e TO",
-              "R$ 349"
+              "R$ 189,90"
             ]
           ]
         },
         "postParagraphs": [
-          "Antes de fechar, simule o seu CEP e compare o total entregue com e sem o código. Se o pedido ficar abaixo da faixa da sua região, o frete entra na conta."
+          "A política não informa se o valor mínimo conta antes ou depois do cupom, e a etapa de entrega pede identificação antes de exibir o frete. Confira o total entregue no checkout antes de pagar."
         ]
       },
       {
@@ -273016,9 +273021,9 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
           "Onde coloco o cupom na Rituária? No checkout, em seguro.rituaria.com.br, no campo Tem um cupom? do resumo. Clique em Adicionar e confira a linha Descontos.",
-          "O cupom EMCASA soma com o Leve 3, Pague 2? Sim, no teste com três Brain+ iguais: a promoção tirou um dos frascos, e o EMCASA tirou 10% do que sobrou, para um total de R$ 125,82. Confira o resumo antes de pagar.",
+          "O cupom EMCASA soma com promoções do site? Soma com preços promocionais da vitrine e kits. Na campanha de novembro, ele também somou com o Leve 3, Pague 2, mas no checkout testado depois da campanha o desconto automático de três por dois já não apareceu: confira sempre a linha Descontos antes de pagar.",
           "O cupom vale para quem já é cliente? Vale. O EMCASA serve para cliente novo e antigo. Para a primeira compra, veja o [guia da primeira compra na Rituária](/reviews/cupom-rituaria-primeira-compra).",
-          "O cupom vale no Mercado Livre? O EMCASA é do site oficial da Rituária, e é no checkout dele que o código entra. No Mercado Livre há anúncios com o nome Rituária, mas não conferimos quem vende cada um.",
+          "O cupom vale no Mercado Livre? Não. A Rituária mantém Loja Oficial no Mercado Livre ao lado de outros anúncios, mas o cupom EMCASA funciona apenas no checkout do site oficial rituaria.com.br.",
           "O cupom soma com o cashback? Pelos termos da loja, desconto e cashback não são cumulativos: é um benefício por compra. Na compra com o cupom, não conte com o cashback."
         ]
       }
@@ -273039,7 +273044,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -273048,15 +273053,15 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASA",
     "affiliate": "rituaria",
-    "title": "Black Friday Rituária 2026: como funciona o Leve 3, Pague 2 e como o cupom entra",
-    "seoTitle": "Black Friday Rituária 2026: Leve 3, Pague 2 e EMCASA",
+    "title": "Black Friday Rituária 2026 acabou: o que ainda vale com o EMCASA?",
+    "seoTitle": "Black Friday Rituária 2026: o que valeu com EMCASA",
     "type": "Guia de Black Friday",
-    "description": "Como a Rituária vende o Leve 3, Pague 2 na Black November, em que etapa o desconto aparece, a conta de um carrinho testado com o EMCASA e o que conferir antes de pagar.",
-    "metaDescription": "EMCASA dá 10% OFF na Rituária. Veja como ele entra no Leve 3, Pague 2 da Black Friday 2026 e o que conferir antes de pagar.",
+    "description": "A Black November da Rituária acabou e o Leve 3, Pague 2 saiu do checkout. Veja o balanço da campanha, as novas faixas de frete grátis e o que vale hoje com o EMCASA.",
+    "metaDescription": "EMCASA segue dando 10% OFF na Rituária após a Black Friday. Veja como funcionou o Leve 3, Pague 2, os kits atuais e o frete grátis.",
     "image": "/images/reviews/rituaria/black-friday-rituaria-capa-v2.webp",
     "imageAlt": "Pote oficial da Fórmula Greens e Superfood da Rituária em uma montagem ilustrativa de cozinha, com fatias de maçã verde na bancada. A capa traz o logo Rituária, a chamada “Black Friday — Leve 3, pague 2” e o cupom EMCASA.",
     "cta": {
-      "text": "Monte o carrinho pelo botão e siga para o checkout. No campo “Tem um cupom?”, digite EMCASA.",
+      "text": "Monte o carrinho pelo botão, confira os kits vigentes e siga para o checkout. No campo “Tem um cupom?”, digite EMCASA.",
       "label": "Ir para a Rituária",
       "url": "https://www.rituaria.com.br/",
       "sponsored": true
@@ -273067,6 +273072,9 @@ const reviewsChunk2: unknown[] = [
         "slug": "cupom-rituaria-como-usar"
       },
       {
+        "slug": "rituaria-e-boa"
+      },
+      {
         "slug": "rituaria-reclame-aqui-nota-reputacao"
       },
       {
@@ -273075,79 +273083,65 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você já ia comprar três suplementos da coleção e quer o cupom EMCASA por cima.",
-        "Você confere o total no checkout, com a linha de descontos, antes de pagar.",
-        "Você compara o total final do checkout com o preço que já viu de cada item."
+        "Você vai levar embalagens maiores ou kits 2x e 3x do site e quer abater mais 10% com o EMCASA no resumo do checkout.",
+        "Seu pedido alcança as novas faixas reduzidas de frete grátis da loja na sua região."
       ],
       "skipIf": [
-        "A compra só faz sentido pelo item grátis.",
-        "Um dos três está fora da coleção, e o item de fora não conta.",
-        "Você ainda não conferiu o carrinho no checkout, onde a promoção aparece."
+        "Você contava com o frasco grátis automático do Leve 3, Pague 2: a regra da campanha não entrou no checkout após novembro.",
+        "Você espera acumular desconto de cupom e resgate de cashback no mesmo pedido, o que os termos da loja vedam."
       ]
     },
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black November da Rituária, com três suplementos da coleção Leve 3, Pague 2 no carrinho, o de menor valor sai de graça no checkout. No nosso teste, o [cupom Rituária](/cupons/rituaria) EMCASA entrou por cima e tirou 10% do que sobrou. A página da promoção não traz data de fim: confira o total no checkout antes de pagar."
+          "A Black November da Rituária acabou, e o Leve 3, Pague 2 já não entra no checkout. Para quem vai comprar agora, o menor preço por dose está nos potes de 90 dias e nos kits 2x e 3x, e o [cupom Rituária](/cupons/rituaria) EMCASA tira mais 10% deles. O frete grátis também ficou mais baixo: a partir de R$ 159,90 no Sudeste."
         ]
       },
       {
-        "heading": "O que a Rituária chama de Black November",
+        "heading": "O que mudou depois da Black November",
         "paragraphs": [
-          "A campanha aparece como Black November na faixa do topo da home e como “Black Rituária” no banner. O benefício anunciado é Leve 3, Pague 2 nos suplementos.",
-          "Não encontramos página de Black Friday na loja. A promoção fica na [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2), com a regra de que o item de menor valor sai de graça ao adicionar três suplementos. Para saber o que entra, confira a coleção: o banner fala em todos os suplementos.",
-          "A página consultada não publicava data de fim. Confira a campanha e o resumo do pedido antes de pagar."
+          "Em novembro, a Rituária concentrou a campanha na faixa “Black November” da home e no banner “Black Rituária”, oferecendo o Leve 3, Pague 2 nos suplementos da coleção: ao levar três unidades elegíveis, a de menor valor saía de graça no resumo do checkout.",
+          "Na leitura de 04/12, os banners de Black November já tinham dado lugar à vitrine regular da marca. A [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2) continuava acessível com 19 itens (já sem 4Mag, Brain+, NAC e Complexo B), mas o abatimento automático “L3P2 SUPLEMENTOS” deixou de entrar no checkout.",
+          "No teste pós-campanha em seguro.rituaria.com.br com três itens da própria coleção (Fórmula Greens Maçã Verde a R$ 59,90, Fórmula Mov Nutri a R$ 69,90 e Fórmula Fabulosa a R$ 69,90), o subtotal permaneceu em R$ 199,70 antes do cupom; ao digitar EMCASA, entraram os 10% do código (− R$ 19,97), fechando em R$ 179,73."
         ],
         "images": [
           {
             "src": "/images/reviews/rituaria/black-friday-rituaria-banner-leve-3-pague-2.webp",
-            "alt": "Banner da home da Rituária: Black Rituária, Leve 3, Pague 2 em todos os suplementos, com os potes da Prebiótica, do Brain+ e do Complexo B",
-            "caption": "O banner anuncia Leve 3, Pague 2 em todos os suplementos; confira quais produtos aparecem na coleção e quais descontos entram no checkout.",
+            "alt": "Banner histórico da home da Rituária na campanha Black Rituária: Leve 3, Pague 2 em todos os suplementos",
+            "caption": "Registro do banner exibido pela loja durante a campanha de novembro.",
             "objectFit": "contain",
             "aspectRatio": 2.6666666666666665
           }
         ]
       },
       {
-        "heading": "Onde a promoção aparece",
+        "heading": "Como funcionou o Leve 3, Pague 2 em novembro",
         "paragraphs": [
-          "No teste, o carrinho mostrou o total cheio, sem desconto. Ele segue direto para o checkout próprio, em seguro.rituaria.com.br, onde a promoção e o cupom apareceram.",
-          "A promoção entra no resumo como “L3P2 SUPLEMENTOS”, e o cupom, no campo “Tem um cupom?”, com o botão “Adicionar”. Depois dos dois, o resumo traz o aviso “Desconto” em verde e a linha Descontos com o valor abatido.",
-          "Os termos da loja dizem que, se os três produtos forem iguais, um deles sai de graça. Se o carrinho mostrar o total cheio, vá ao checkout antes de achar que a promoção falhou, e confira se os três itens estão na coleção da promoção."
-        ]
-      },
-      {
-        "heading": "A conta de um carrinho de teste",
-        "paragraphs": [
-          "No nosso carrinho de teste, com três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), a promoção tirou um dos frascos e o cupom entrou por cima. A tabela mostra cada passo."
+          "Para quem quer comparar os preços atuais com o que a loja praticou na campanha, o teste de 22/11 com três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico) mostra como a promoção operava em conjunto com o EMCASA."
         ],
         "comparisonTable": {
-          "caption": "Teste de 22/11. Preços da vitrine do dia, sem frete e sem o desconto do Pix.",
+          "caption": "Registro histórico do teste de 22/11 na Black November, sem frete e sem Pix.",
           "headers": [
-            "Passo",
+            "Passo no checkout",
             "Valor"
           ],
           "rows": [
             [
-              "3 × [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), R$ 69,90 cada",
+              "3 × Fórmula Brain+ 30 dias, R$ 69,90 cada na época",
               "R$ 209,70"
             ],
             [
-              "Desconto “L3P2 SUPLEMENTOS”: um dos três frascos sai a R$ 0,00",
+              "Desconto automático “L3P2 SUPLEMENTOS” (1 frasco a R$ 0,00)",
               "− R$ 69,90"
             ],
             [
-              "Total só com a promoção",
+              "Subtotal após a promoção",
               "R$ 139,80"
             ],
             [
-              "Cupom EMCASA, 10% sobre o total que sobrou",
+              "Cupom EMCASA (10% sobre o valor restante)",
               "− R$ 13,98"
-            ],
-            [
-              "Linha Descontos do resumo (promoção + cupom)",
-              "− R$ 83,88"
             ],
             [
               "Total com a promoção e o cupom",
@@ -273155,92 +273149,78 @@ const reviewsChunk2: unknown[] = [
             ]
           ]
         },
-        "postParagraphs": [
-          "Conta nossa: com os três iguais no carrinho, a promoção tirou o valor de um deles, e o cupom tirou 10% do que sobrou. A linha Descontos do checkout soma as duas coisas, por isso é maior que o cupom sozinho."
-        ],
         "images": [
           {
             "src": "/images/reviews/rituaria/rituaria-checkout-3-brain-leve-3-pague-2-emcasa.webp",
-            "alt": "Resumo do checkout da Rituária com 3 unidades da Fórmula Brain+ de 30 dias, de R$ 209,70 por R$ 139,80 no Leve 3, Pague 2, o cupom EMCASA com desconto de menos R$ 13,98 e o total de R$ 125,82",
-            "caption": "O resumo do checkout com a promoção e o cupom. A linha Descontos soma os dois; a tabela acima traz a quebra.",
+            "alt": "Resumo do checkout da Rituária em novembro com 3 unidades da Fórmula Brain+ de 30 dias no Leve 3, Pague 2 e o cupom EMCASA aplicado, totalizando R$ 125,82",
+            "caption": "Registro do checkout durante a campanha: a linha Descontos somava o frasco grátis e os 10% do código.",
             "objectFit": "contain",
             "aspectRatio": 1.159
           }
         ]
       },
       {
-        "heading": "Como a regra funciona, e o que ficou sem teste",
+        "heading": "O que compensa hoje com o EMCASA",
+        "emphasis": "Sem o Leve 3, Pague 2 ativo no checkout, o menor custo por dose migrou para os potes de 90 dias e para os kits 2x e 3x da própria loja, todos compatíveis com os 10% do EMCASA.",
         "paragraphs": [
-          "A regra pede três suplementos da coleção, e o grátis é o de menor valor. A página da promoção diz: “Ao adicionar 3 suplementos no seu carrinho, o de menor valor sai de graça”.",
-          "O teste mostrou a regra com três unidades iguais, e um dos frascos ficou a R$ 0,00. Com itens diferentes, a página diz que sai o mais barato dos três. Ficou sem teste o carrinho com quatro ou seis itens: nesse caso, veja no checkout o que saiu de graça antes de pagar.",
-          "Se você já pretendia comprar os três, o item grátis é um bônus. Não acrescente um suplemento de que não precisa só para completar o trio."
+          "Fora da campanha de novembro, vários potes avulsos subiram, enquanto parte dos kits de duas e três unidades ficou mais em conta que a compra avulsa repetida. Veja como ficaram exemplos lidos em 04/12 com os 10% do EMCASA:"
         ],
+        "comparisonTable": {
+          "caption": "Preços lidos em 04/12 no site oficial, antes do frete. No Brain+ avulso o desconto foi conferido no checkout; nos kits é conta nossa de 10%.",
+          "headers": [
+            "Produto ou kit",
+            "Vitrine em dezembro",
+            "Com EMCASA (10%)"
+          ],
+          "rows": [
+            [
+              "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+              "R$ 79,90",
+              "R$ 71,91"
+            ],
+            [
+              "[3x Fórmula Brain+ (90 dias)](https://www.rituaria.com.br/products/3x-formula-brain-90-dias-90-capsulas)",
+              "R$ 159,90",
+              "R$ 143,91"
+            ],
+            [
+              "[Fórmula 4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
+              "R$ 149,90",
+              "R$ 134,91"
+            ],
+            [
+              "[2x Fórmula NAC (60 dias)](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
+              "R$ 89,90",
+              "R$ 80,91"
+            ],
+            [
+              "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
+              "R$ 199,90",
+              "R$ 179,91"
+            ]
+          ]
+        },
         "postParagraphs": [
-          "Num carrinho anterior, com dois suplementos da coleção e um Capilar Nutri, nenhum item saiu de graça. O Capilar Nutri não está na coleção: confira se cada item do carrinho está na coleção antes de pagar."
+          "O caminho para aplicar o código continua o mesmo: monte o carrinho no site, avance para seguro.rituaria.com.br, digite EMCASA em “Tem um cupom?” e confira a linha Descontos antes de pagar. Veja os detalhes em [como usar o cupom EMCASA na Rituária](/reviews/cupom-rituaria-como-usar) e a comparação por dose em [Rituária é boa?](/reviews/rituaria-e-boa)."
         ]
       },
       {
-        "heading": "Como o cupom entra",
-        "emphasis": "Para quem já ia levar três suplementos da coleção, o melhor caminho é montar o trio, deixar a promoção tirar o frasco mais barato e só então digitar o EMCASA, que no teste somou com ela.",
-        "paragraphs": [
-          "No nosso teste, o cupom EMCASA entrou no campo “Tem um cupom?” do checkout, com o botão “Adicionar”. Ele somou com a promoção: os 10% saíram do total que sobrou depois do item grátis, não do total cheio.",
-          "Não sabemos se a loja mantém essa ordem até o fim da campanha, nem se a regra muda na semana da Black Friday. O que vale no dia da compra é o que o checkout mostrar.",
-          "O passo a passo, campo a campo, está em [como usar o cupom EMCASA na Rituária](/reviews/cupom-rituaria-como-usar)."
-        ]
-      },
-      {
-        "heading": "Pix, cashback e frete",
+        "heading": "Pix, cashback, frete grátis menor e trocas",
         "bullets": [
-          "**Pix.** O checkout anuncia 5% de desconto no pagamento por Pix, e o EMCASA vale com todas as formas de pagamento: o desconto do Pix soma com o cupom. O nosso teste parou antes da etapa de pagamento, então não temos um total com Pix: confira o resumo antes de confirmar.",
-          "**Cashback.** A loja anuncia 10% para a próxima compra, em forma de cupom. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. O aviso aparece no checkout mesmo com o cupom aplicado, mas a regra escrita é essa.",
-          "**Frete grátis, por região.** Acima de R$ 199 em SP, ES, RJ e MG; de R$ 229 em PR, SC, RS, DF, GO, MS e MT; de R$ 279 em AL, BA, CE, MA, PB, PI, SE, RN e PE; de R$ 349 em AC, AP, AM, PA, RO, RR e TO. Não encontramos na política se esse valor conta antes ou depois dos descontos."
-        ]
-      },
-      {
-        "heading": "Antes de pagar e depois de receber",
-        "bullets": [
-          "**Antes de pagar.** Confira a linha de descontos e o total no checkout, e guarde o resumo do pedido.",
-          "**Depois do pedido.** Compare a confirmação da loja com o que chegou, item por item. Tire fotos da caixa ao receber e fale com a loja logo se faltar algo ou vier diferente do pedido.",
-          "**Trocas.** Você pode desistir em até 7 dias corridos depois do recebimento, com o produto completo e sem sinais de uso. Defeito, avaria ou produto errado: recuse na entrega ou fale com a loja em até 30 dias corridos.",
-          "**Atendimento.** WhatsApp (11) 93618-9138 ou e-mail contato@rituaria.com.br. A central de ajuda atende de segunda a sexta-feira, das 08h às 17h, pelo chat do site ou pelo Direct do Instagram."
-        ]
-      },
-      {
-        "heading": "Quais produtos participam do Leve 3, Pague 2",
-        "paragraphs": [
-          "A lista abaixo traz os suplementos que aparecem na coleção da promoção. Confira se os três itens do seu carrinho continuam nela e disponíveis."
-        ],
-        "bullets": [
-          "**Magnésio e minerais:** [Fórmula 4Mag (Magnésio) - 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio).",
-          "**Intestino e greens:** [Fórmula Prebiótica (200 g)](https://www.rituaria.com.br/products/formula-prebiotica), [Fórmula Greens e Superfood (Maçã Verde)](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde) e [Fórmula Greens e Superfood (Mate Limão)](https://www.rituaria.com.br/products/greens-superfood).",
-          "**Vitaminas e multivitamínicos:** [Vitamina D3 2.000 UI com TCM](https://www.rituaria.com.br/products/vitamina-d3-2000-ui), [Fórmula Complexo B - 60 dias](https://www.rituaria.com.br/products/formula-complexo-b), [Fórmula Femme Nutri - 30 dias](https://www.rituaria.com.br/products/formula-femme-nutri) e [Imuno Shot (Fórmula da Imunidade) 150 g](https://www.rituaria.com.br/products/formula-da-imunidade).",
-          "**Antioxidantes e coenzimas:** [Fórmula NAC - 30 dias](https://www.rituaria.com.br/products/nac), [Fórmula Antioxi Nutri (90 cápsulas)](https://www.rituaria.com.br/products/formulas-antioxi-nutri-90-capsulas), [Fórmula Coenzima Q10 - 30 dias](https://www.rituaria.com.br/products/coenzima-q10) e [Fórmula Dermactive - 30 dias](https://www.rituaria.com.br/products/formula-dermactive).",
-          "**Ômegas:** [Fórmula Cardio Ômega 3 (Super EPA) - 60 cápsulas](https://www.rituaria.com.br/products/cardio-omega-3-super-epa) e [Fórmula Neuro Ômega 3 (Super DHA) - 60 cápsulas](https://www.rituaria.com.br/products/neuro-omega3-super-dha).",
-          "**Foco e energia:** [Fórmula Brain+ - 30 dias](https://www.rituaria.com.br/products/brain-nootropico), [Juicy Beat (Melancia com Limão)](https://www.rituaria.com.br/products/juicy-beat-pre-treino-natural) e [Maca Peruana 100% PURA](https://www.rituaria.com.br/products/maca-peruana-100-pura).",
-          "**Beleza e outros:** [Fórmula Fabulosa (Pele + Unha + Cabelo) - 30 dias](https://www.rituaria.com.br/products/formula-fabulosa), [Fórmula Mov Nutri - 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri), [Femme Protein (Abacaxi com Hortelã)](https://www.rituaria.com.br/products/femme-protein) e [Gummy Própolis 50 mg - 30 dias](https://www.rituaria.com.br/products/propolis-gummy)."
-        ],
-        "postParagraphs": [
-          "Na mesma loja, a coleção “Compre 2, leve 3” tem três kits: 3 Prebióticas, 3 Fórmulas Antioxi Nutri e 3 Fórmulas Fabulosas. Ela não traz regra escrita e não é a promoção do nosso teste: os três kits não estão na lista acima.",
-          "Se você toma remédio, está grávida ou amamenta, fale com médico ou nutricionista antes de escolher um suplemento.",
-          "A coleção pode mudar sem aviso, então confira a lista na própria página antes de montar o carrinho."
-        ],
-        "links": [
-          {
-            "label": "Ver os suplementos da coleção Leve 3, Pague 2",
-            "href": "https://www.rituaria.com.br/collections/leve-3-pague-2",
-            "sponsored": true
-          }
+          "**Pix e cartão.** A loja parcela em até 3x sem juros no cartão, e o checkout exibe aviso de 5% de desconto no pagamento por Pix (não testamos o total combinado após a identificação; confira antes de gerar o código). O EMCASA vale em todas as formas de pagamento.",
+          "**Cashback.** A loja anuncia 10% de cashback em forma de cupom para a compra seguinte; pelos termos de serviço, resgate de cashback e desconto não são cumulativos.",
+          "**Frete grátis reduzido.** Pela Central de Ajuda, o piso caiu para compras acima de R$ 159,90 em SP, ES, RJ e MG; R$ 169,90 em PR, SC, RS, DF, GO, MS e MT; e R$ 189,90 no Nordeste e no Norte. A política não explicita se o mínimo conta antes ou depois do cupom.",
+          "**Trocas e atendimento.** Desistência em até 7 dias corridos do recebimento (produto completo e sem sinais de uso, devolução gratuita e reembolso integral) e até 30 dias para defeito, avaria ou item errado, pelo portal de trocas, chat, WhatsApp (11) 93618-9138 ou contato@rituaria.com.br. Quem toma remédio, está grávida ou amamenta deve falar com médico ou nutricionista antes de usar suplementos."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Rituária tem Black Friday? Não encontramos página com esse nome. A campanha aparece como Black November e Black Rituária, com Leve 3, Pague 2 na coleção de suplementos. A página consultada não publicava data de fim.",
-          "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo “Tem um cupom?” do checkout.",
-          "O cupom EMCASA vale no Leve 3, Pague 2? No nosso teste, com três Brain+ iguais, sim: os 10% entraram sobre o total que sobrou depois do item grátis, e o total foi de R$ 125,82. Confira a linha de descontos no checkout antes de pagar.",
-          "Por que o carrinho não mostra o desconto? O carrinho mostra o total cheio e segue direto para o checkout próprio, onde a promoção aparece na linha de descontos.",
-          "Quais produtos entram no Leve 3, Pague 2? Os suplementos listados na coleção da promoção. Num carrinho anterior, com dois itens da coleção e um Capilar Nutri, que não está nela, nenhum saiu de graça.",
-          "O cupom soma com o Pix? Soma: o EMCASA vale com todas as formas de pagamento, e o checkout anuncia 5% de desconto no Pix, à parte do cupom. O nosso teste parou antes do pagamento, então confira o total com Pix no resumo antes de confirmar."
+          "O Leve 3, Pague 2 da Rituária ainda está funcionando? Não entrou no checkout testado após o fim da Black November, mesmo para suplementos que permaneciam listados na página da coleção. Sempre confira a linha Descontos em seguro.rituaria.com.br antes de pagar.",
+          "Qual é o cupom da Rituária hoje? O cupom da nossa parceria continua sendo EMCASA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento.",
+          "Como conseguir menor preço por pote sem a Black Friday? Pelos potes de 90 dias (como o 4Mag de 180 cápsulas) e pelos kits 2x e 3x de NAC, Brain+ e Prebiótica, aplicando o EMCASA por cima no checkout.",
+          "Qual é o valor de frete grátis na Rituária agora? Segundo a Central de Ajuda da marca, acima de R$ 159,90 no Sudeste, de R$ 169,90 no Sul e Centro-Oeste e de R$ 189,90 no Norte e Nordeste.",
+          "O cupom soma com o cashback? Não. Pelos termos da loja, desconto e cashback não acumulam no mesmo pedido."
         ]
       }
     ],
@@ -273271,10 +273251,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "rituaria",
     "title": "Rituária no Reclame Aqui: o selo máximo garante a entrega?",
-    "seoTitle": "Rituária no Reclame Aqui: nota 8,8 e reclamações",
+    "seoTitle": "Rituária no Reclame Aqui: nota 8,7 e reclamações",
     "type": "Análise de Reputação",
     "description": "A nota da Rituária no Reclame Aqui em cinco janelas, o que ela mede, os pontos positivos, o motivo mais citado de reclamação e como falar com a loja.",
-    "metaDescription": "O cupom EMCASA dá 10% OFF na Rituária. Veja a nota 8,8 no Reclame Aqui, o que mais gera reclamação e como falar com a loja.",
+    "metaDescription": "O cupom EMCASA dá 10% OFF na Rituária. Veja a reputação RA1000 no Reclame Aqui, o que mais gera reclamação e como falar com a loja.",
     "image": "/images/reviews/rituaria/rituaria-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Embalagem de Femme Protein sabor Abacaxi com Hortelã da Rituária, em foto oficial montada sobre uma bancada âmbar ilustrativa. A capa traz o logo Rituária e a chamada “Reclame Aqui — Nota e queixas”, com o cupom EMCASA.",
     "cta": {
@@ -273295,18 +273275,18 @@ const reviewsChunk2: unknown[] = [
         "slug": "rituaria-e-boa"
       }
     ],
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No Reclame Aqui, a Rituária tem reputação RA1000, nota 8,8 nos últimos seis meses, selo de Empresa Verificada e 100% das 708 reclamações respondidas. O ponto de atenção é produto não recebido, o motivo mais citado na aba Geral. O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF no site oficial."
+          "No Reclame Aqui, a Rituária tem reputação RA1000, nota 8,7 nos últimos seis meses (junho a novembro de 2026), selo de Empresa Verificada e 100% das 803 reclamações respondidas. O ponto de atenção é produto não recebido, o motivo mais citado na aba Geral. O [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF no site oficial."
         ]
       },
       {
         "heading": "A nota e os indicadores de cada período",
         "paragraphs": [
-          "Consultamos o perfil da Rituária em 22/11 e anotamos as cinco janelas que ele mostra: seis meses, 12 meses, os anos de 2025 e 2024 e a aba Geral, que reúne até três anos. Cada coluna da tabela vem da aba de mesmo nome, e a de seis meses é a mais recente."
+          "Consultamos o perfil oficial da Rituária em 04/12/2026 e anotamos as cinco janelas que ele mostra: seis meses (01/06 a 30/11/2026), 12 meses, os anos de 2025 e 2024 e a aba Geral, que reúne até três anos. Cada coluna da tabela vem da aba de mesmo nome."
         ],
         "comparisonTable": {
           "caption": "Indicadores da Rituária no Reclame Aqui por aba de período. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
@@ -273321,7 +273301,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Reputação",
-              "RA1000, 8,8",
+              "RA1000, 8,7",
               "RA1000, 8,7",
               "RA1000, 8,4",
               "RA1000, 8,5",
@@ -273329,11 +273309,11 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Reclamações recebidas",
-              "708",
-              "1.855",
+              "803",
+              "1.880",
               "920",
               "92",
-              "2.597"
+              "2.679"
             ],
             [
               "Respondidas",
@@ -273341,52 +273321,52 @@ const reviewsChunk2: unknown[] = [
               "100%",
               "100%",
               "100%",
-              "98,7%"
+              "99,6%"
             ],
             [
               "Avaliadas",
-              "419",
-              "1.176",
+              "460",
+              "1.149",
               "614",
               "61",
-              "1.606"
+              "1.674"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "94,2%",
-              "96%",
+              "93,6%",
+              "95,5%",
               "95,2%",
               "96,6%",
-              "95,5%"
+              "95,4%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "78,7%",
-              "77,1%",
+              "77,2%",
+              "76,5%",
               "71,1%",
               "72,4%",
-              "75%"
+              "74,8%"
             ],
             [
               "Nota média do consumidor",
-              "7,89",
-              "7,67",
+              "7,73",
+              "7,59",
               "7,18",
               "7,24",
-              "7,5"
+              "7,49"
             ],
             [
               "Tempo médio de resposta",
-              "4 dias e 12 horas",
-              "3 dias e 9 horas",
+              "4 dias e 15 horas",
+              "3 dias e 17 horas",
               "2 dias e 10 horas",
               "2 dias e 16 horas",
-              "3 dias e 6 horas"
+              "3 dias e 5 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Na aba Geral, 33 reclamações aguardavam resposta, e é por isso que o índice de respondidas aparece como 98,7%. Nas demais abas, nenhuma estava sem resposta."
+          "Na aba Geral, 12 reclamações aguardavam resposta, e é por isso que o índice de respondidas aparece como 99,6%. Nas demais abas, nenhuma estava sem resposta."
         ],
         "images": [
           {
@@ -273402,7 +273382,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que a nota e o selo medem (e não medem)",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade dos suplementos nem dos séruns, e muda conforme novas reclamações entram e são avaliadas. A [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica o cálculo.",
-          "Há duas notas diferentes no perfil. A de 8,8 é a reputação da empresa, calculada pela plataforma com os indicadores da tabela. A de 7,89 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação.",
+          "Há duas notas diferentes no perfil. A de 8,7 é a reputação da empresa nos seis meses, calculada pela plataforma com os indicadores da tabela. A de 7,73 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação.",
           "O RA1000 é a faixa máxima de reputação do Reclame Aqui, e a Rituária aparece com ele em todas as cinco janelas. O selo de Empresa Verificada vem de uma verificação mensal, que o Reclame Aqui diz garantir que a empresa existe. Os dois descrevem o atendimento às reclamações, e não o efeito de qualquer produto."
         ]
       },
@@ -273412,9 +273392,9 @@ const reviewsChunk2: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostrava na consulta:"
         ],
         "bullets": [
-          "**Respostas.** Nos seis meses, 100% das 708 reclamações tiveram resposta, sem nenhuma aguardando. O mesmo vale para as abas de 12 meses, 2025 e 2024.",
-          "**Reputação.** A faixa é RA1000 nas cinco janelas, com nota de 8,4 a 8,8.",
-          "**Solução, nas avaliadas.** Entre as 419 reclamações avaliadas nos seis meses, 94,2% foram consideradas resolvidas, e 78,7% dos autores disseram que voltariam a fazer negócio.",
+          "**Respostas.** Nos seis meses, 100% das 803 reclamações tiveram resposta, sem nenhuma aguardando. O mesmo vale para as abas de 12 meses, 2025 e 2024.",
+          "**Reputação.** A faixa é RA1000 nas cinco janelas, com nota de 8,4 a 8,7.",
+          "**Solução, nas avaliadas.** Entre as 460 reclamações avaliadas nos seis meses, 93,6% foram consideradas resolvidas, e 77,2% dos autores disseram que voltariam a fazer negócio.",
           "**Empresa Verificada e tempo de casa.** O perfil tem o selo de empresa verificada e está no Reclame Aqui há 5 anos.",
           "**Ranking.** A Rituária aparece em 5º lugar em Melhor empresa, na categoria Suplementos Alimentares e Fórmulas.",
           "**Palavra da marca.** A página Sobre nós diz que a Rituária é “uma das marcas mais bem avaliadas do Brasil dentro do Reclame Aqui no segmento de cosméticos e bem-estar”. Essa frase é da loja. O que vale são os números da tabela."
@@ -273435,13 +273415,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Os motivos saem da aba Geral, que reúne até três anos e 2.597 reclamações, e não dos seis meses da tabela. Nela, “Produto não recebido” responde por 32,23% dos principais problemas, seguido de “Produtos”, com 13,13%, e “Ecommerce Local”, com 7,32%. Como a entrega lidera, guarde o número do pedido e acompanhe o rastreio pelo site desde o primeiro dia.",
+          "Os motivos saem da aba Geral, que reúne até três anos e 2.679 reclamações, e não dos seis meses da tabela. Nela, “Produto não recebido” responde por 32,47% dos problemas registrados (870 queixas, seguido de atraso na entrega com 667), enquanto o item “Produtos” concentra 13,7% e a categoria “Ecommerce Local”, 7,58%. Como a entrega lidera, guarde o número do pedido e acompanhe o rastreio desde o primeiro dia.",
           "Alguns cuidados na leitura dos números:"
         ],
         "bullets": [
-          "Sem o total de pedidos da Rituária no mesmo período, as 708 reclamações dos seis meses são um número absoluto: não viram taxa, e não dá para dizer se são muitas ou poucas para o tamanho da operação.",
-          "Solução e “voltariam a fazer negócio” valem para as 419 reclamações avaliadas, não para todos os clientes. Cerca de um em cada cinco autores avaliadores não voltaria a comprar.",
-          "A resposta leva em média 4 dias e 12 horas nos seis meses, mais que os 2 dias e 10 horas de 2025.",
+          "Sem o total de pedidos da Rituária no mesmo período, as 803 reclamações dos seis meses são um número absoluto: não viram taxa, e não dá para dizer se são muitas ou poucas para o tamanho da operação.",
+          "Solução e “voltariam a fazer negócio” valem para as 460 reclamações avaliadas, não para todos os clientes. Pouco mais de um em cada cinco autores avaliadores não voltaria a comprar.",
+          "A resposta leva em média 4 dias e 15 horas nos seis meses, mais que os 2 dias e 10 horas de 2025.",
           "Os motivos da aba Geral, de até três anos, não se misturam com os indicadores dos seis meses."
         ],
         "postParagraphs": [
@@ -273474,18 +273454,18 @@ const reviewsChunk2: unknown[] = [
         "heading": "Vale a pena comprar na Rituária?",
         "emphasis": "Pelo Reclame Aqui, dá para comprar no site oficial da Rituária, com a atenção voltada à entrega: guarde o número do pedido, acompanhe o rastreio e confira o total no checkout.",
         "paragraphs": [
-          "Pelo Reclame Aqui, a loja responde a todas as reclamações, tem RA1000 em todas as janelas consultadas e solução de 94,2% entre as avaliadas nos seis meses. O ponto de atenção é a entrega: produto não recebido é o motivo mais citado na aba Geral, e a resposta leva mais de quatro dias em média. Ao fazer o pedido, acompanhe o rastreio e guarde as provas.",
+          "Pelo Reclame Aqui, a loja respondeu a 100% das reclamações do semestre, mantém RA1000 em todas as janelas consultadas e registra 93,6% de solução entre as avaliadas nos seis meses. O ponto de atenção é a entrega: produto não recebido é o motivo mais citado na aba Geral, e a resposta leva mais de quatro dias em média. Ao fazer o pedido, acompanhe o rastreio e guarde as provas.",
           "Se decidir comprar, o [cupom Rituária](/cupons/rituaria) EMCASA dá 10% OFF no site oficial, para cliente novo e antigo, e o passo a passo do checkout está em [como usar o cupom](/reviews/cupom-rituaria-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Rituária no Reclame Aqui? Na aba de seis meses, a reputação é RA1000, com nota 8,8. Nos 12 meses é RA1000, com 8,7. A média que os consumidores deram ao atendimento nos seis meses é 7,89.",
+          "Qual a nota da Rituária no Reclame Aqui? Na aba de seis meses, a reputação é RA1000, com nota 8,7. Nos 12 meses também é RA1000, com 8,7. A média que os consumidores deram ao atendimento nos seis meses é 7,73.",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo, digitado no campo “Tem um cupom?” do checkout. As condições estão na página do [cupom Rituária](/cupons/rituaria).",
           "A Rituária tem o selo RA1000 ou Empresa Verificada? Tem os dois. O RA1000 é a faixa máxima de reputação e o perfil aparece com ele nas cinco janelas. O de Empresa Verificada vem de uma verificação mensal da plataforma, e o perfil está lá há 5 anos.",
-          "A Rituária responde e resolve as reclamações? Nos seis meses, respondeu 100% das 708 reclamações, em média em 4 dias e 12 horas. Entre as 419 avaliadas, 94,2% foram consideradas resolvidas.",
-          "O que fazer se o pedido da Rituária não chegou? Confira o rastreio e fale com a loja pelo chat, pelo WhatsApp ou pelo e-mail contato@rituaria.com.br, com o número do pedido à mão. Produto não recebido é o motivo mais citado na aba Geral, com 32,23%."
+          "A Rituária responde e resolve as reclamações? Nos seis meses, respondeu a 100% das 803 reclamações, em média em 4 dias e 15 horas. Entre as 460 avaliadas, 93,6% foram consideradas resolvidas.",
+          "O que fazer se o pedido da Rituária não chegou? Confira o rastreio e fale com a loja pelo chat, pelo WhatsApp ou pelo e-mail contato@rituaria.com.br, com o número do pedido à mão. Produto não recebido é o motivo mais citado na aba Geral, com 32,47%."
         ]
       }
     ]
@@ -273539,7 +273519,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "bodyDatesReason": "reclame-aqui",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "contentSections": [
       {
         "heading": "Resposta rápida",
@@ -273569,19 +273549,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "Na consulta de 22/11, a aba de seis meses mostrava a Rituária com reputação máxima (RA1000), nota 8,8, selo de empresa verificada e as 708 reclamações respondidas. Entre as 419 avaliadas, 94,2% constavam como resolvidas.",
-          "O outro lado: a resposta leva, em média, 4 dias e 12 horas, e o problema mais citado na aba Geral, de até três anos, é produto não recebido, com 32,23%.",
+          "Na consulta de 04/12/2026, a aba de seis meses (01/06 a 30/11/2026) mostrava a Rituária com reputação máxima (RA1000), nota 8,7, selo de empresa verificada e 100% das 803 reclamações respondidas. Entre as 460 avaliadas, 93,6% constavam como resolvidas.",
+          "O outro lado: a resposta leva, em média, 4 dias e 15 horas, e o problema mais citado na aba Geral, de até três anos, é produto não recebido, com 32,47%.",
           "Sem o total de pedidos, esses números absolutos não viram taxa de reclamação. A análise completa, com as cinco janelas do perfil, está na [nota da Rituária no Reclame Aqui](/reviews/rituaria-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "A Rituária e a Anvisa",
         "paragraphs": [
-          "A página Sobre Nós tem o título “Registro na Anvisa”, sem número e sem texto embaixo. Um kit de pele diz que as fórmulas são “registradas na ANVISA e dermatologicamente testadas”. Nas descrições de produto do site, só esse kit cita a agência. Sem produto nem número, essa informação não permite conferir a regularização de nenhuma fórmula.",
-          "Conta nossa: nos arquivos de dados abertos da Anvisa sobre alimentos e cosméticos que lemos para este guia, nenhuma linha traz o nome Rituária, o da empresa do rodapé ou o número 60.453.162. Isso não quer dizer que o produto é irregular. As linhas trazem o fabricante, não a marca, e nomes genéricos, então sem o rótulo não dá para ligar um produto a uma linha.",
-          "A regra geral está na [página da Anvisa sobre como saber se um suplemento alimentar é autorizado](https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/como-saber-se-um-suplemento-alimentar-e-autorizado). Segundo ela, as regras estão em transição, e um produto regularizado aparece de três formas: com a frase “Alimento registrado na Anvisa” e o número do registro; com a frase “Alimento notificado na Anvisa” e o número do processo; ou regularizado só na vigilância sanitária local, que não tem banco de dados; nesse caso, a dúvida vai à vigilância da cidade onde o produto foi fabricado. Nos dois primeiros casos, a busca é no portal de consultas da Anvisa, em busca avançada, e “Ativo” quer dizer regularizado.",
-          "Antes de comprar, peça à loja uma foto legível do rótulo, com o nome e o endereço completo do fabricante e a frase de regularização. Não precisa esperar a caixa chegar para perguntar.",
-          "Nossa apuração ainda não ligou nenhum produto da Rituária ao fabricante e à regularização. Por isso, este guia não confirma a regularização de nenhum produto da marca.",
+          "A página Sobre Nós tem o título “Registro na Anvisa”, sem número e sem texto embaixo. Um kit de pele diz que as fórmulas são “registradas na ANVISA e dermatologicamente testadas”. Nas descrições de produto do site, só esse kit cita a agência. Sem produto nem número de processo, essa frase institucional não permite conferir a regularização de nenhuma fórmula.",
+          "Nos arquivos de dados abertos da Anvisa sobre alimentos e cosméticos que lemos para este guia, nenhuma linha traz o nome Rituária, o da empresa do rodapé ou o prefixo 60.453.162. Isso acontece com frequência em marcas que encomendam a produção a indústrias terceirizadas: na base da agência entra o CNPJ do fabricante impresso no rótulo, e não o CNPJ varejista do rodapé da loja.",
+          "A regra geral está na [página da Anvisa sobre como saber se um suplemento alimentar é autorizado](https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/como-saber-se-um-suplemento-alimentar-e-autorizado). Segundo ela, um suplemento regularizado aparece de três formas: com “Alimento registrado na Anvisa” e o número do registro; com “Alimento notificado na Anvisa” e o número do processo; ou comunicado junto à vigilância sanitária local da cidade da fábrica. Nos dois primeiros casos, digite o número do processo ou o CNPJ do fabricante na busca avançada de alimentos e suplementos da Anvisa; situação “Ativo” indica regularização vigente.",
+          "Antes de comprar, peça ao atendimento uma foto legível do rótulo traseiro, com a razão social e o CNPJ do fabricante e a frase de regularização. Não é preciso esperar a caixa chegar para pedir.",
+          "Como as páginas de produto do site mostram a tabela nutricional mas não exibem o quadro do fabricante do lote, este guia não atesta a regularização individual das fórmulas.",
           "Quem toma remédio, está grávida ou amamenta deve falar com médico ou nutricionista antes de usar suplementos."
         ]
       },
@@ -273619,8 +273599,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Mercado Livre, Amazon e farmácia: o que dá para conferir",
         "paragraphs": [
-          "O EMCASA vale no site oficial da Rituária. A presença do nome da marca em um anúncio de marketplace, sozinha, não identifica quem está vendendo.",
-          "Antes de comprar no Mercado Livre ou na Amazon, confira quem vende, quem emite a nota fiscal e se o anúncio mostra loja oficial. Não concluímos essa conferência, nem a de farmácias."
+          "No Mercado Livre, a Rituária mantém uma Loja Oficial verificada (`mercadolivre.com.br/loja/rituaria`), que convive na busca com anúncios independentes. Já na Amazon aparecem ofertas com o nome da marca, mas a vitrine não prova sozinha quem vende cada anúncio: confira sempre o vendedor responsável e a emissão de nota fiscal antes de fechar.",
+          "Em qualquer marketplace, os preços e o frete seguem a regra da plataforma, e o cupom EMCASA não entra: o código funciona apenas no checkout do site oficial rituaria.com.br."
         ]
       },
       {
@@ -273639,7 +273619,7 @@ const reviewsChunk2: unknown[] = [
           "A Rituária é aprovada pela Anvisa? Não confirmamos a regularização dos produtos neste guia. Peça à loja os dados do rótulo, identifique o fabricante e consulte a regularização da fórmula; o texto “Registro na Anvisa” no site não substitui essa consulta.",
           "Qual é o CNPJ da Rituária? O rodapé do site traz 60.453.162/0001-07, da Beauty Hub Varejo Ltda. O perfil no Reclame Aqui traz 60.453.162/0003-79, com a mesma raiz.",
           "A Rituária devolve o dinheiro? Sim, segundo a política da loja: na desistência em até sete dias corridos depois do recebimento, com reembolso integral e frete, desde que o produto esteja completo e sem sinais de uso.",
-          "A Rituária vende no Mercado Livre? A busca mostra anúncios com o nome da marca, e não conferimos quem vende cada um. O cupom EMCASA é do site oficial."
+          "A Rituária vende no Mercado Livre? Sim: a marca mantém Loja Oficial no Mercado Livre, ao lado de outros anúncios na plataforma. Na Amazon, confira quem é o vendedor de cada oferta. O cupom EMCASA vale apenas no site oficial rituaria.com.br."
         ]
       }
     ]
@@ -273698,7 +273678,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você quer comparar suplementos, fibras ou skincare pelo rendimento por porção e aproveitar 10% OFF com o cupom EMCASA na Rituária.",
-        "Você aproveita embalagens maiores, como o 4Mag de 90 dias ou o trio da Prebiótica, ou monta trio elegível no Leve 3, Pague 2 para baixar o custo por dose."
+        "Você aproveita embalagens maiores, como o 4Mag de 90 dias, as 3 Prebióticas ou os kits 2x e 3x de NAC, para baixar o custo por dose."
       ],
       "skipIf": [
         "Você pretende comprar um kit de NAC sem antes confirmar com o atendimento qual mineral acompanha o frasco enviado.",
@@ -273706,7 +273686,7 @@ const reviewsChunk2: unknown[] = [
         "Você toma remédio, está grávida ou amamenta e ainda não conversou com médico ou nutricionista."
       ]
     },
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-04",
     "contentSections": [
       {
         "heading": "Resposta rápida",
@@ -273740,7 +273720,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Composição por porção:** veja quais substâncias e quantidades a tabela nutricional declara na porção indicada, e não apenas o nome comercial.",
           "**Rendimento do pote:** confirme quantas cápsulas ou dosadores formam uma porção diária e quantas porções a embalagem entrega.",
-          "**Preço com o EMCASA na Rituária:** compare o total após os 10% OFF dentro da mesma fórmula entre avulsos, kits e o Leve 3, Pague 2."
+          "**Preço com o EMCASA na Rituária:** compare o total após os 10% OFF dentro da mesma fórmula entre o pote avulso, os potes maiores e os kits de duas ou três unidades."
         ],
         "postParagraphs": [
           "Abaixo estão as comparações de composição, rendimento e custo por porção com o EMCASA na Rituária nos três suplementos centrais da loja: 4Mag, Prebiótica e NAC."
@@ -273750,12 +273730,11 @@ const reviewsChunk2: unknown[] = [
         "heading": "O 4Mag: quatro formas de magnésio",
         "paragraphs": [
           "A loja informa: a porção do [4Mag](https://www.rituaria.com.br/products/formula-4-mag-magnesio) é de duas cápsulas por dia, com 60 cápsulas no pote de 30 dias e 180 cápsulas na embalagem de 90 dias.",
-          "A imagem nutricional da loja declara, por duas cápsulas, 99 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6, reunindo malato, bisglicinato, citrato e taurato de magnésio na lista de ingredientes.",
-          "As massas dos compostos listadas na aba de ingredientes não equivalem à quantidade de magnésio da tabela nutricional: para comparar com outra fórmula, use a quantidade declarada do mineral por porção."
+          "A imagem nutricional da loja declara, por duas cápsulas (1,1 g, no frasco de 60 cápsulas de 550 mg), 99 mg de magnésio, 150 mg de L-treonina e 2 mg de vitamina B6, reunindo malato, bisglicinato, citrato e taurato de magnésio na lista de ingredientes.",
+          "As massas dos sais na aba de ingredientes e os valores comentados em respostas do FAQ não equivalem aos 99 mg da tabela nutricional: para comparar com outra fórmula, use a quantidade declarada na tabela do rótulo por porção."
         ],
         "postParagraphs": [
-          "No quadro do 4Mag, a embalagem avulsa de 180 cápsulas tem o menor custo por porção com o cupom EMCASA na Rituária fora das promoções. A conta do Leve 3, Pague 2 mudou no teste de 22/11: com três unidades iguais da [Fórmula Brain+](https://www.rituaria.com.br/products/brain-nootropico) de 30 dias, o carrinho foi de R$ 209,70 para R$ 139,80 com a promoção, e o cupom EMCASA da Rituária tirou mais R$ 13,98, chegando a R$ 125,82.",
-          "Conta nossa, aplicando a regra do Leve 3, Pague 2 ao preço de vitrine do 4Mag de 30 dias: três potes sairiam por cerca de R$ 95,22 com o EMCASA na Rituária, sem frete, perto de R$ 1,06 por porção, abaixo dos R$ 1,20 do pote de 90 dias. É uma simulação pela regra dos termos da loja, e não um teste feito com o 4Mag no carrinho: confira o total no checkout antes de pagar."
+          "No quadro do 4Mag, a embalagem única de 180 cápsulas (90 dias) entrega o menor custo por porção com o cupom EMCASA na Rituária (R$ 1,50 por dose de duas cápsulas), ficando abaixo até do kit com três frascos separados."
         ],
         "images": [
           {
@@ -273768,7 +273747,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de duas cápsulas. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
+          "caption": "Preços de vitrine em 04/12, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de duas cápsulas.",
           "headers": [
             "Embalagem",
             "Vitrine",
@@ -273778,27 +273757,27 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[4Mag, 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio)",
-              "R$ 52,90",
-              "R$ 47,61",
-              "R$ 1,59"
+              "R$ 79,90",
+              "R$ 71,91",
+              "R$ 2,40"
             ],
             [
               "[2x 4Mag, 60 dias](https://www.rituaria.com.br/products/2x-formulas-4mag-magnesio-60-dias)",
-              "R$ 89,90",
-              "R$ 80,91",
-              "R$ 1,35"
+              "R$ 109,90",
+              "R$ 98,91",
+              "R$ 1,65"
             ],
             [
               "[4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
-              "R$ 119,90",
-              "R$ 107,91",
-              "R$ 1,20"
+              "R$ 149,90",
+              "R$ 134,91",
+              "R$ 1,50"
             ],
             [
-              "[3x Fórmulas 4Mag (90 dias)](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias) — rendimento estimado",
-              "R$ 169,90",
-              "R$ 152,91",
-              "R$ 1,70"
+              "[3x Fórmulas 4Mag (90 dias)](https://www.rituaria.com.br/products/3x-formulas-4mag-transformacao-em-90-dias)",
+              "R$ 159,90",
+              "R$ 143,91",
+              "R$ 1,60"
             ]
           ]
         }
@@ -273806,8 +273785,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A Prebiótica: cinco fibras num pó de 200 g",
         "paragraphs": [
-          "A [Prebiótica](https://www.rituaria.com.br/products/formula-prebiotica) entrega 5,8 g de fibras por porção de 6,6 g no pote de 200 g, combinando inulina, goma acácia, psyllium, ágar e FOS, sem informar a quantidade individual de cada fibra.",
-          "A imagem nutricional declara 30 porções de 6,6 g, enquanto a imagem de modo de uso da própria página fala em 1 dosador (6 g) ou 2 (12 g). Confirme a medida do dosador e a orientação da embalagem antes de usar essa conta como duração do pote."
+          "Na versão neutra, a [Prebiótica](https://www.rituaria.com.br/products/formula-prebiotica) declara 5,8 g de fibras por porção de 6,6 g no pote de 200 g (30 porções), combinando inulina, goma acácia, psyllium, ágar e FOS, sem informar a quantidade individual de cada fibra. Já os três sabores adicionados ao catálogo (Pink Lemonade, Picolé de Morango e Frutas Tropicais) declaram 25 porções de 8 g no mesmo pote de 200 g, o que altera o custo por dose.",
+          "Na versão neutra, a imagem nutricional declara 30 porções de 6,6 g, enquanto a imagem de modo de uso fala em 1 dosador (6 g) ou 2 (12 g). Confirme a medida do dosador e a orientação da embalagem antes de usar essa conta como duração do pote."
         ],
         "postParagraphs": [
           "Se forem utilizadas duas porções de 6,6 g por dia, as 30 porções duram 15 dias e o custo diário dobra; considere esse consumo ao decidir entre o pote avulso e o kit de três unidades."
@@ -273816,14 +273795,14 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/rituaria/rituaria-e-boa-prebiotica.webp",
             "alt": "Imagem oficial da Prebiótica da Rituária com o pote e a tabela nutricional",
-            "caption": "A tabela nutricional da Prebiótica, em imagem da própria loja.",
+            "caption": "A tabela nutricional da Prebiótica neutra, em imagem da própria loja.",
             "objectFit": "contain",
             "aspectRatio": 1,
             "href": "https://www.rituaria.com.br/products/formula-prebiotica"
           }
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de 6,6 g.",
+          "caption": "Preços de vitrine da versão neutra na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de 6,6 g.",
           "headers": [
             "Embalagem",
             "Vitrine",
@@ -273833,21 +273812,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[Prebiótica, 200 g (30 porções)](https://www.rituaria.com.br/products/formula-prebiotica)",
-              "R$ 64,90",
-              "R$ 58,41",
-              "R$ 1,95"
+              "R$ 99,90",
+              "R$ 89,91",
+              "R$ 3,00"
             ],
             [
               "[2 Prebióticas (60 porções)](https://www.rituaria.com.br/products/2-formula-prebiotica)",
-              "R$ 124,90",
-              "R$ 112,41",
-              "R$ 1,87"
+              "R$ 149,90",
+              "R$ 134,91",
+              "R$ 2,25"
             ],
             [
               "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
-              "R$ 169,90",
-              "R$ 152,91",
-              "R$ 1,70"
+              "R$ 199,90",
+              "R$ 179,91",
+              "R$ 2,00"
             ]
           ]
         }
@@ -273870,7 +273849,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine na consulta mais recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete, Pix ou Leve 3, Pague 2. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
+          "caption": "Preços de vitrine na leitura recente, no cartão. Simulação com EMCASA (10% OFF na Rituária); sem frete ou Pix. Custo por porção de uma cápsula. No kit 3x, o rendimento é estimado pelo nome; confirme o conteúdo antes de comprar.",
           "headers": [
             "Embalagem",
             "Vitrine",
@@ -273880,21 +273859,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[NAC, 30 dias](https://www.rituaria.com.br/products/nac)",
-              "R$ 54,90",
-              "R$ 49,41",
-              "R$ 1,65"
+              "R$ 79,90",
+              "R$ 71,91",
+              "R$ 2,40"
             ],
             [
               "[2x NAC, 60 dias](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
-              "R$ 129,90",
-              "R$ 116,91",
-              "R$ 1,95"
+              "R$ 89,90",
+              "R$ 80,91",
+              "R$ 1,35"
             ],
             [
               "[3x Fórmula NAC (90 dias)](https://www.rituaria.com.br/products/3x-formula-nac-60-dias-transformacao-em-90-dias) — rendimento estimado",
-              "R$ 169,90",
-              "R$ 152,91",
-              "R$ 1,70"
+              "R$ 119,90",
+              "R$ 107,91",
+              "R$ 1,20"
             ]
           ]
         }
@@ -273910,10 +273889,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom EMCASA na Rituária: kits, frete e checkout",
         "paragraphs": [
-          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária está no 4Mag de 90 dias, nas 3 Prebióticas e no pote avulso de NAC; nos kits 3x de 4Mag e de NAC (estimados pelos 90 dias do nome), confirme quantas cápsulas vêm no pacote antes de fechar.",
-          "Na campanha Leve 3, Pague 2 com suplementos elegíveis da coleção, três unidades iguais fazem uma sair grátis no checkout e o cupom EMCASA na Rituária soma os 10% sobre o total restante, como confirmamos no teste com três Brain+ iguais. A conta detalhada está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
+          "Pelas tabelas, o menor custo por porção com o cupom EMCASA na Rituária aparece no 4Mag de 90 dias (R$ 1,50), nas 3 Prebióticas (R$ 2,00) e nos kits 2x e 3x de NAC (R$ 1,35 e R$ 1,20, conferindo antes quantas cápsulas vêm no pacote de 3x).",
+          "Durante a Black November, a marca operou o Leve 3, Pague 2 em suplementos selecionados; após o fim da campanha, o desconto automático deixou de entrar no checkout e os kits passaram a concentrar o menor preço por dose. O balanço está no [guia da Black Friday da Rituária](/reviews/black-friday-rituaria).",
           "Para usar o EMCASA na Rituária, monte o carrinho no site oficial (o carrinho da vitrine não mostra descontos) e avance para o checkout próprio em seguro.rituaria.com.br; no resumo, digite EMCASA no campo “Tem um cupom?”, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
-          "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas a soma do Pix com o EMCASA não foi testada na simulação (as tabelas não incluem Pix nem frete). Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios começa acima de R$ 199 (SP, ES, RJ e MG), R$ 229 (PR, SC, RS, DF, GO, MS e MT), R$ 279 (Nordeste) e R$ 349 (Norte); o passo a passo completo está em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
+          "O código vale para cliente novo e antigo, em todas as formas de pagamento. A loja parcela em até 3x sem juros no cartão e o checkout mostra 5% de desconto no Pix na etapa de identificação, mas o total combinado não foi medido porque paramos antes do cadastro pessoal. Já o cashback de 10% para a próxima compra não acumula com desconto pelos termos da loja, e o frete grátis pelos Correios vale acima de R$ 159,90 (SP, ES, RJ e MG), R$ 169,90 (PR, SC, RS, DF, GO, MS e MT) e R$ 189,90 (Nordeste e Norte); veja o passo a passo em [como usar o cupom EMCASA](/reviews/cupom-rituaria-como-usar) e na página do [cupom Rituária](/cupons/rituaria)."
         ]
       },
       {
@@ -273936,7 +273915,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quando a Rituária compensa na conta por porção",
         "paragraphs": [
-          "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, o trio da Prebiótica ou trios elegíveis do Leve 3, Pague 2 com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces não conta com o código (exclusivo do site oficial), e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
+          "A Rituária compensa para quem compara rótulo e custo por porção antes de escolher a embalagem, aproveitando o 4Mag de 90 dias, as 3 Prebióticas ou os kits 2x e 3x de NAC com 10% OFF pelo cupom EMCASA na Rituária. Quem compra em marketplaces (incluindo a Loja Oficial da marca no Mercado Livre) não conta com o código, exclusivo do site oficial, e quem escolhe kits com NAC deve confirmar antes qual mineral acompanha o frasco.",
           "Ao receber o pedido, confira lacre e rótulo antes de abrir: a loja aceita desistência em até 7 dias corridos após o recebimento (produto completo e sem sinais de uso, com devolução gratuita e reembolso integral) e até 30 dias para defeito, avaria ou item errado. Leve dúvidas sobre dosagem, gravidez, amamentação ou uso de medicamentos ao médico ou nutricionista."
         ],
         "emphasis": "Compensa, sim, escolher a Rituária para comparar rendimento por porção em suplementos, superfoods e skincare: confira o rótulo em kits com divergência e aplique o cupom EMCASA na Rituária no checkout para garantir 10% OFF em todas as formas de pagamento.",
@@ -273952,7 +273931,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "A Rituária é boa? Compensa, sim, para quem busca suplementos, superfoods e skincare com informações de porção e rendimento, comparando embalagens e aplicando o cupom EMCASA na Rituária para ganhar 10% OFF no checkout oficial.",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF na Rituária pelo site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
-          "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou em trios elegíveis do Leve 3, Pague 2) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
+          "A Rituária vale a pena? Vale, sim, quando você compara o custo por porção na mesma fórmula (como no 4Mag de 90 dias, nas 3 Prebióticas ou nos kits 2x e 3x de NAC) e aplica o cupom EMCASA na Rituária no resumo do pedido.",
           "O que conferir no 4Mag e na NAC antes de comprar? No 4Mag, compare o magnésio declarado por porção de duas cápsulas; na NAC, peça ao atendimento a confirmação do ativo e de qual mineral (molibdênio ou zinco) acompanha o kit escolhido.",
           "A Rituária emagrece? Suplementos alimentares não podem ser anunciados com alegação de emagrecimento; consulte médico ou nutricionista para avaliar objetivos de saúde e uso.",
           "Quem toma remédio pode usar suplementos da Rituária? A compatibilidade depende do medicamento, da composição e de cada pessoa; converse com médico ou nutricionista antes de usar qualquer fórmula."
@@ -273978,7 +273957,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você vai fazer o primeiro pedido na Rituária e quer o desconto do EMCASA já nele, sem esperar a segunda compra.",
-        "Seu carrinho tem produto em promoção ou três suplementos da coleção Leve 3, Pague 2, e você quer saber se o código soma."
+        "Seu carrinho tem produto em promoção ou kit do site e você quer conferir os 10% do código no resumo."
       ],
       "skipIf": [
         "Você espera usar o cashback de 10% na mesma compra: desconto e cashback não somam, e vale um benefício por compra.",
@@ -273986,7 +273965,7 @@ const reviewsChunk2: unknown[] = [
         "O frete grátis da sua região exige um total que o seu pedido não alcança, e o frete muda a conta."
       ]
     },
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -274041,7 +274020,7 @@ const reviewsChunk2: unknown[] = [
           "O preço de vitrine pode mudar. O resumo do checkout é o que vale, então confira o seu total nele antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Os dois carrinhos no checkout da Rituária, com os preços de vitrine do dia do teste e sem frete. O total muda com o CEP.",
+          "caption": "Carrinhos conferidos no checkout da Rituária, com os preços de vitrine de cada teste e sem frete. O total muda com o CEP.",
           "headers": [
             "Produtos do carrinho",
             "Subtotal",
@@ -274050,16 +274029,22 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
+              "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+              "R$ 79,90",
+              "R$ 7,99",
+              "R$ 71,91"
+            ],
+            [
+              "[Fórmula Greens Maçã Verde](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde), [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri) e [Fórmula Fabulosa 30 dias](https://www.rituaria.com.br/products/formula-fabulosa)",
+              "R$ 199,70",
+              "R$ 19,97",
+              "R$ 179,73"
+            ],
+            [
               "[Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) e [Fórmula Mov Nutri 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri)",
               "R$ 119,80",
               "R$ 11,98",
               "R$ 107,82"
-            ],
-            [
-              "[Fórmula 4Mag 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio), [Capilar Nutri 30 dias](https://www.rituaria.com.br/products/capilar-nutri) e [Fórmula Complexo B 60 dias](https://www.rituaria.com.br/products/formula-complexo-b)",
-              "R$ 154,70",
-              "R$ 15,47",
-              "R$ 139,23"
             ]
           ]
         }
@@ -274092,7 +274077,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O mesmo código vale na segunda compra",
         "paragraphs": [
           "Na segunda compra você digita o mesmo EMCASA, no mesmo campo do checkout: o código vale para quem já é cliente, e a loja não pede que o pedido seja o primeiro. Ele vale em qualquer forma de pagamento e também entra sobre o preço promocional.",
-          "Ele também somou com a promoção [Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2): no teste de 22/11, com três Brain+ iguais, o EMCASA tirou 10% do total que sobrou depois do frasco grátis. Quem volta para comprar de novo pode usar as duas coisas, conferindo o resumo antes de pagar.",
+          "Na campanha de novembro, ele também somou por cima do Leve 3, Pague 2; já na conferência de 04/12, o desconto automático de três por dois não apareceu no checkout e valeram os 10% do código sobre os preços da vitrine. Em qualquer pedido seguinte, confira o resumo antes de pagar.",
           "A loja também anuncia 10% de cashback para a próxima compra. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. Na próxima compra, veja no resumo do pedido qual dos dois entrou."
         ]
       },
@@ -289732,7 +289717,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Denavita vende em denavita.com.br pela empresa Vitalita, com checkout em seguro.denavita.com.br. No Reclame Aqui, a loja tem reputação Ótima, com nota 8,4 de 10 no semestre consultado. Antes de pagar, confira o prazo e o frete para o seu CEP; o cupom EMCASA dá 10% OFF na Denavita."
+          "A Denavita vende em denavita.com.br pela empresa Vitalita, com checkout em seguro.denavita.com.br. No Reclame Aqui, a loja tem reputação Ótima, com nota 8,6 de 10 no semestre consultado. Antes de pagar, confira o prazo e o frete para o seu CEP; o cupom EMCASA dá 10% OFF na Denavita."
         ]
       },
       {
@@ -289753,7 +289738,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "No [perfil da Denavita](https://www.reclameaqui.com.br/empresa/denavita/), o recorte de maio a outubro de 2026 mostrava reputação Ótima, nota 8,4, 90% das reclamações resolvidas e 78,3% de consumidores que voltariam a fazer negócio. Todas as 108 reclamações foram respondidas, em média após 5 dias e 14 horas.",
+          "No [perfil da Denavita](https://www.reclameaqui.com.br/empresa/denavita/), o recorte de junho a novembro de 2026 mostrava reputação Ótima, nota 8,6, 95% das reclamações avaliadas resolvidas e 80% de consumidores que voltariam a fazer negócio. Das 120 reclamações recebidas no semestre, 99,2% foram respondidas, em média após 5 dias e 22 horas.",
           "Na aba geral, que cobre até três anos, atraso na entrega foi o assunto mais citado. Veja [os indicadores completos do perfil](/reviews/denavita-reclame-aqui-nota-reputacao)."
         ]
       },
@@ -289812,7 +289797,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1118,
@@ -289873,16 +289858,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Denavita tem reputação Ótima no Reclame Aqui, com nota 8,4 de 10 e 90% das reclamações resolvidas entre maio e outubro de 2026. Todas as 108 reclamações do semestre foram respondidas, em média após 5 dias e 14 horas. Na aba geral, atraso na entrega é o assunto mais citado."
+          "A Denavita tem reputação Ótima no Reclame Aqui, com nota 8,6 de 10 e 95% das reclamações avaliadas resolvidas entre junho e novembro de 2026. Das 120 reclamações do semestre, 99,2% foram respondidas (uma aguardava resposta na leitura), em média após 5 dias e 22 horas. Na aba geral, atraso na entrega é o assunto mais citado."
         ]
       },
       {
         "heading": "A nota em números",
         "paragraphs": [
-          "A tabela reúne os indicadores observados no perfil da Denavita no Reclame Aqui para o semestre de maio a outubro."
+          "A tabela reúne os indicadores observados no perfil da Denavita no Reclame Aqui em 04/12/2026 para o semestre de junho a novembro."
         ],
         "comparisonTable": {
-          "caption": "Indicadores da Denavita no semestre consultado.",
+          "caption": "Indicadores da Denavita no semestre de 01/06 a 30/11/2026.",
           "headers": [
             "Indicador",
             "Seis meses"
@@ -289894,27 +289879,27 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota de reputação",
-              "8,4"
+              "8,6"
             ],
             [
               "Reclamações recebidas",
-              "108"
+              "120"
             ],
             [
               "Respondidas",
-              "100%"
+              "99,2%"
             ],
             [
               "Aguardando resposta",
-              "0"
+              "1"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "90%"
+              "95%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "78,3%"
+              "80%"
             ],
             [
               "Avaliadas",
@@ -289922,41 +289907,41 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Nota média do consumidor",
-              "7,1"
+              "7,32"
             ],
             [
               "Tempo médio de resposta",
-              "5 dias e 14 horas"
+              "5 dias e 22 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Das 108 reclamações, 60 foram avaliadas. O índice de solução e a intenção de voltar a comprar se referem às avaliadas. A nota 8,4 é a reputação calculada pelo Reclame Aqui. A nota 7,1 é a média dada pelos consumidores que avaliaram."
+          "Das 120 reclamações, 60 foram avaliadas. O índice de solução e a intenção de voltar a comprar se referem às avaliadas. A nota 8,6 é a reputação calculada pelo Reclame Aqui. A nota 7,32 é a média dada pelos consumidores que avaliaram."
         ]
       },
       {
         "heading": "De Boa para Ótima",
         "paragraphs": [
-          "A reputação subiu no período. Em maio, junho e julho, o perfil ficou em Boa, e em agosto, setembro e outubro passou a Ótima.",
-          "Sem o número de pedidos da loja, os 108 registros não mostram a proporção de compras com problema."
+          "A reputação subiu ao longo do segundo semestre: depois de ficar em Boa até julho, o perfil passou a Ótima a partir de agosto e manteve essa faixa até novembro.",
+          "Sem o número de pedidos da loja, os 120 registros não mostram a proporção de compras com problema."
         ]
       },
       {
         "heading": "O que mais gera reclamação",
         "paragraphs": [
-          "Na aba geral, que reúne até três anos, atraso na entrega aparece em 46,18% dos problemas registrados, o assunto mais frequente. Para saber a frequência de atraso por pedido, seria preciso conhecer o número de pedidos e entregas da loja."
+          "Na aba geral, que reúne até três anos, atraso na entrega aparece em 44,92% dos problemas registrados, o assunto mais frequente. Para saber a frequência de atraso por pedido, seria preciso conhecer o número de pedidos e entregas da loja."
         ]
       },
       {
         "heading": "Qual perfil é o da Denavita",
         "paragraphs": [
-          "O perfil tem selo de Empresa Verificada e informa o CNPJ 43.777.011/0001-95. O rodapé da loja exibe outro número. Veja [quem vende e como conferir os CNPJs](/reviews/denavita-e-confiavel)."
+          "O perfil tem selo de Empresa Verificada e informa o CNPJ 43.777.011/0001-95. O rodapé da loja exibe outro número. Veja [quem vende e como conferir os CNPJs](/reviews/denavita-e-confiavel). Na captura abaixo, da leitura anterior do perfil, aparecem os números da janela precedente (nota 8,4 e 108 reclamações)."
         ],
         "images": [
           {
             "src": "/images/reviews/denavita/denavita-reclame-aqui-nota-reputacao-quadro.webp",
-            "alt": "Quadro com os números do perfil da Denavita no Reclame Aqui em seis meses: nota 8,4 de 10, reputação Ótima, 108 reclamações, 100% respondidas, 90% resolvidas, 78,3% voltariam a fazer negócio e tempo de resposta de 5 dias e 14 horas",
-            "caption": "Os números do perfil no Reclame Aqui, nos últimos seis meses.",
+            "alt": "Captura de arquivo do quadro da Denavita no Reclame Aqui com reputação Ótima",
+            "caption": "Registro de arquivo do painel da Denavita no Reclame Aqui; os indicadores mais recentes estão na tabela acima.",
             "objectFit": "contain",
             "aspectRatio": 1.74
           }
@@ -289985,14 +289970,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Como é o atendimento da Denavita no Reclame Aqui? No recorte de seis meses consultado, a reputação era Ótima, com nota 8,4. O índice de solução foi de 90% entre as avaliadas.",
-          "Qual é a nota da Denavita no Reclame Aqui? No semestre consultado, a nota de reputação foi 8,4, e a nota média de quem avaliou o atendimento foi 7,1.",
+          "Como é o atendimento da Denavita no Reclame Aqui? No recorte de seis meses consultado, a reputação é Ótima, com nota 8,6 e índice de solução de 95% entre as reclamações avaliadas.",
+          "Qual é a nota da Denavita no Reclame Aqui? No semestre consultado, a nota de reputação é 8,6, e a nota média de quem avaliou o atendimento é 7,32.",
           "Qual o assunto mais citado nas reclamações da Denavita? Atraso na entrega, na aba geral, que cobre até três anos. Confira o prazo do seu pedido no checkout pelo CEP.",
           "Como falar com a Denavita? Pela central de atendimento e pelo portal de trocas da loja, com o número do pedido em mãos."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1119,
@@ -331646,7 +331631,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -331663,7 +331648,7 @@ const reviewsChunk2: unknown[] = [
     "image": "/images/reviews/rituaria/rituaria-brain-para-que-serve-capa-v2.webp",
     "imageAlt": "Frasco âmbar do Brain+ da Rituária, com rótulo lilás, em cenário ilustrado lilás. A capa pergunta «O que tem no frasco?» e mostra o cupom EMCASA.",
     "cta": {
-      "text": "Veja o rótulo e as opções de embalagem no site da Rituária. No avulso e nos três frascos com o Leve 3, Pague 2, o EMCASA entrou nos testes feitos no checkout.",
+      "text": "Veja o rótulo e as opções de embalagem no site da Rituária. No checkout oficial, digite EMCASA em “Tem um cupom?” para aplicar 10% OFF.",
       "label": "Ir para a Rituária",
       "url": "https://www.rituaria.com.br/",
       "sponsored": true
@@ -331695,7 +331680,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Brain+ é um suplemento alimentar em cápsulas que a Rituária vende para foco, sem cafeína. Cada frasco tem 60 cápsulas e a loja orienta duas ao dia, o que dá 30 dias. O [cupom Rituária](/cupons/rituaria) EMCASA tira 10% no checkout e, no nosso teste, somou com o Leve 3, Pague 2 em três frascos."
+          "O Brain+ é um suplemento alimentar em cápsulas que a Rituária vende para foco, sem cafeína. Cada frasco tem 60 cápsulas e a loja orienta duas ao dia, o que rende 30 dias. O [cupom Rituária](/cupons/rituaria) EMCASA tira 10% no checkout oficial sobre o frasco avulso e os kits."
         ]
       },
       {
@@ -331743,13 +331728,13 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "heading": "Preço, kits e preço por dia",
-        "emphasis": "Com o Leve 3, Pague 2 no ar, três frascos avulsos com o EMCASA têm o menor custo por dia entre as opções da tabela; sem a promoção, o kit 3x é o que baixa esse custo.",
+        "emphasis": "Com o fim do Leve 3, Pague 2 de novembro, o kit 3x Brain+ passou a entregar o menor custo por dia entre as opções da tabela (R$ 1,60 por dose diária já com o EMCASA).",
         "paragraphs": [
-          "No carrinho com um Brain+ avulso, o [cupom Rituária](/cupons/rituaria) EMCASA tirou R$ 6,99 do total de R$ 69,90, e o valor foi para R$ 62,91. Os 10% entram no campo “Tem um cupom?” do checkout; o passo a passo está no [guia do cupom EMCASA](/reviews/cupom-rituaria-como-usar).",
+          "No teste recente com um Brain+ avulso no checkout, o [cupom Rituária](/cupons/rituaria) EMCASA tirou R$ 7,99 do preço promocional de R$ 79,90, fechando em R$ 71,91. Os 10% entram no campo “Tem um cupom?” em seguro.rituaria.com.br; o passo a passo está no [guia do cupom EMCASA](/reviews/cupom-rituaria-como-usar).",
           "O checkout também mostra um aviso da loja de 5% de desconto no Pix, que não entra nas contas deste capítulo."
         ],
         "comparisonTable": {
-          "caption": "Preços da página no teste de 22/11. O avulso e os três frascos foram testados no checkout; nos kits, o valor com EMCASA é conta nossa de 10% sobre o preço da página, com 60 cápsulas por frasco e 2 ao dia.",
+          "caption": "Preços lidos em 04/12. O avulso foi conferido no checkout; nos kits, o valor com EMCASA é conta nossa de 10% sobre o preço da página, com 60 cápsulas por frasco e 2 ao dia.",
           "headers": [
             "Opção",
             "Preço na página",
@@ -331759,40 +331744,34 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "[Brain+ avulso, 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
-              "R$ 69,90",
-              "R$ 62,91",
-              "R$ 2,10"
-            ],
-            [
-              "[3 avulsos no Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2)",
-              "R$ 139,80",
-              "R$ 125,82",
-              "R$ 1,40"
+              "R$ 79,90",
+              "R$ 71,91",
+              "R$ 2,40"
             ],
             [
               "[2x Brain+](https://www.rituaria.com.br/products/2x-formula-brain-60-dias-60-capsulas)",
-              "R$ 139,90",
-              "R$ 125,91",
-              "R$ 2,10"
+              "R$ 129,90",
+              "R$ 116,91",
+              "R$ 1,95"
             ],
             [
               "[3x Brain+](https://www.rituaria.com.br/products/3x-formula-brain-90-dias-90-capsulas)",
-              "R$ 189,90",
-              "R$ 170,91",
-              "R$ 1,90"
+              "R$ 159,90",
+              "R$ 143,91",
+              "R$ 1,60"
             ],
             [
               "[Kit Performance Masculina (Nutri Men + Brain+)](https://www.rituaria.com.br/products/kit-performance-masculina-nutri-men-brain-1)",
-              "R$ 124,90",
-              "R$ 112,41",
+              "R$ 99,90",
+              "R$ 89,91",
               "Dois produtos"
             ]
           ]
         },
         "postParagraphs": [
-          "Os títulos dos kits falam em “60 cápsulas” no 2x e “90 cápsulas” no 3x, mas as fotos mostram dois e três frascos de 60 cápsulas. A conta por dia usa as fotos: 120 cápsulas no 2x e 180 no 3x. O kit 2x custa praticamente o mesmo que dois avulsos; o 3x baixa o custo por dia.",
+          "Os títulos dos kits falam em “60 cápsulas” no 2x e “90 cápsulas” no 3x, mas as fotos mostram dois e três frascos de 60 cápsulas. A conta por dia usa as fotos: 120 cápsulas no 2x e 180 no 3x. Na tabela atual, tanto o 2x quanto o 3x reduzem o custo por dia frente ao pote avulso.",
           "O Kit Performance Masculina reúne dois produtos distintos: um frasco de Nutri Men (60 cápsulas de 500 mg) e um frasco de Brain+ (60 cápsulas de 550 mg). Como o preço cobre os dois suplementos juntos, não dividimos o total apenas pelos dias do Brain+.",
-          "Sem cupom, o avulso dá cerca de R$ 2,33 por dia. Enquanto durar a promoção [Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2) da loja, vale mais levar três avulsos do que o kit 3x: o Brain+ avulso está na coleção, e a regra da página é que, com três suplementos no carrinho, o de menor valor sai de graça. Pela regra da promoção, sem o EMCASA, três frascos saem por R$ 139,80, contra R$ 189,90 do kit. Com o cupom, o teste com três Brain+ iguais fechou em R$ 125,82, contra R$ 170,91 do kit 3x com o EMCASA (conta nossa). Os kits ficam fora da promoção, e a página não informa até quando ela vale."
+          "Sem cupom, o frasco avulso sai por cerca de R$ 2,66 por dia. Durante a campanha de novembro, o Brain+ chegou a participar do Leve 3, Pague 2 (três frascos saíram por R$ 125,82 com o código), mas após o encerramento da Black November o produto saiu da lista e a promoção automática deixou de entrar no checkout. Hoje a economia por volume está no kit 3x (R$ 159,90, ou R$ 143,91 com o EMCASA)."
         ],
         "images": [
           {
@@ -331828,9 +331807,9 @@ const reviewsChunk2: unknown[] = [
           "O Brain+ tem cafeína? A página traz o selo “livre de cafeína” e o título fala em fórmula sem cafeína.",
           "Como tomar o Brain+? A orientação publicada pela Rituária é de 2 cápsulas ao dia com um copo de água, de preferência pela manhã.",
           "Gestante pode tomar o Brain+? Converse com quem acompanha a gestação ou a amamentação antes de usar o suplemento.",
-          "Vale mais o kit 3x ou três frascos avulsos? Com a promoção Leve 3, Pague 2 da loja no ar, três avulsos saem mais baratos que o kit 3x: no teste, o total foi de R$ 125,82 com o EMCASA, contra R$ 170,91 do kit 3x com o cupom (conta nossa). Sem a promoção, o kit 3x tem o menor custo por dia.",
+          "Vale mais o kit 3x ou três frascos avulsos? Sem o Leve 3, Pague 2 ativo no checkout, o kit 3x tem o menor custo por dia (R$ 143,91 com o EMCASA, cerca de R$ 1,60 por dia, conta nossa).",
           "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo Tem um cupom? do checkout, e as condições estão na página do [cupom Rituária](/cupons/rituaria).",
-          "Tem cupom para o Brain+? O EMCASA foi aplicado no carrinho do Brain+ avulso, de R$ 69,90 para R$ 62,91, e no de três frascos com o Leve 3, Pague 2, que fechou em R$ 125,82. Confira a linha do desconto no checkout antes de pagar."
+          "Tem cupom para o Brain+? Sim: no teste recente de checkout, o EMCASA baixou o Brain+ avulso de R$ 79,90 para R$ 71,91. Confira a linha Descontos antes de pagar."
         ]
       }
     ]
@@ -336086,30 +336065,29 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Denavita: você quer ômega 3 pelo menor preço por dia, ou o pote de coenzima Q10 mais barato, com o código.",
-        "Rituária: você quer NAC com 600 mg por cápsula, sem o polivitamínico, coenzima Q10 com mais miligramas por real ou ômega 3 com certificação IFOS, e dá peso à nota maior no Reclame Aqui.",
-        "As duas: você quer magnésio ou NAC e vai decidir pela fórmula, já que o preço por frasco é o mesmo."
+        "Denavita: você quer magnésio, NAC (com polivitamínico) ou ômega 3 pelo menor preço no pote avulso, usando o código no checkout.",
+        "Rituária: você quer magnésio em cápsula vegana ou no pote de 90 dias, NAC de 600 mg sem polivitamínico (que empata por dose no kit de 2 frascos), coenzima Q10 com mais miligramas por real ou ômega 3 com certificação IFOS, além do selo RA1000 no Reclame Aqui."
       ],
       "skipIf": [
-        "Denavita: você quer magnésio ou NAC em cápsula sem gelatina; as da Denavita são de gelatina.",
-        "Rituária: você quer ômega 3 pelo menor preço por dia; nele, a Denavita sai mais barata.",
-        "As duas: você quer uma indicação de uso; a escolha do suplemento é com médico ou nutricionista."
+        "Denavita: você quer magnésio ou NAC em cápsula vegetal; os dois usam cápsula de gelatina.",
+        "Rituária: você quer apenas um pote avulso de 30 dias pelo menor desembolso em magnésio, NAC ou ômega 3; neles, o avulso da Denavita sai mais barato.",
+        "As duas: você procura indicação de uso ou tratamento; a escolha do suplemento é com médico ou nutricionista."
       ]
     },
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Não há vencedora geral: a escolha é por produto. O EMCASA dá 10% OFF nas duas lojas, em pedidos separados. Magnésio e NAC têm o mesmo preço no site; o ômega 3 da Denavita sai mais barato por dia, e a coenzima Q10, por 100 mg, sai mais barata na Rituária. A Rituária tem a nota maior no Reclame Aqui."
+          "Não há vencedora geral: a escolha muda conforme o produto e o tamanho da compra. O EMCASA dá 10% OFF nas duas lojas, em pedidos separados. Nos potes avulsos de 30 dias, a Denavita custa menos em magnésio, NAC e ômega 3; nos kits de 2 frascos o NAC empata por dia, no pote de 90 dias o magnésio da Rituária baixa mais o custo diário e, na coenzima Q10, os potes empatam no preço mas a Rituária entrega mais miligramas por real."
         ]
       },
       {
         "heading": "Magnésio e NAC: o que cada rótulo informa",
         "paragraphs": [
-          "Os dois pares têm o mesmo preço por frasco no site, então a diferença está na fórmula. Os números abaixo são os das páginas de produto de cada loja."
+          "Antes do preço, as duas lojas entregam fórmulas bem diferentes em magnésio e NAC. Os números abaixo vêm das páginas de produto e das imagens nutricionais publicadas por cada marca."
         ],
         "comparisonTable": {
-          "caption": "Fichas das páginas de produto. A Rituária não traz imagem de tabela nutricional na galeria do magnésio, e os valores dela vêm do texto e do FAQ da loja.",
+          "caption": "Fichas e imagens nutricionais das páginas de produto de cada loja.",
           "headers": [
             "Ponto",
             "Denavita",
@@ -336124,12 +336102,12 @@ const reviewsChunk2: unknown[] = [
             [
               "Cápsulas e porção",
               "60 cápsulas de 500 mg; 2 cápsulas ao dia (porção de 1 g)",
-              "60 cápsulas de 600 mg; 2 cápsulas ao dia"
+              "60 cápsulas de 550 mg na imagem do frasco (600 mg no texto da página); 2 cápsulas ao dia (1,1 g)"
             ],
             [
               "Composição",
               "Bisglicinato de magnésio, taurato de magnésio e malato de dimagnésio; a tabela traz 210 mg de magnésio (50% do VD) por porção",
-              "Malato (330 mg), bisglicinato (250 mg), citrato (150 mg) e taurato (20 mg) de magnésio, mais 150 mg de L-treonina e 2 mg de vitamina B6; a resposta da loja fala em 152 mg de magnésio elementar"
+              "A imagem nutricional traz 99 mg de magnésio (38% do VD), 150 mg de L-treonina e 2 mg de vitamina B6 (malato, bisglicinato, citrato e taurato na lista de ingredientes; o FAQ da página cita 152 mg)"
             ],
             [
               "Cápsula e avisos",
@@ -336159,7 +336137,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os números de magnésio não se comparam direto. A Denavita publica 210 mg na tabela; a Rituária lista os sais e fala em 152 mg de magnésio elementar na resposta do FAQ, sem tabela na galeria. Antes de comparar, vale pedir à loja a mesma base, por porção.",
+          "No magnésio, a Denavita publica 210 mg na tabela nutricional em cápsula de gelatina, enquanto a Rituária publica 99 mg na arte da tabela nutricional (com divergência para 152 mg na resposta textual do FAQ), em cápsula vegetal com L-treonina e B6. Vale confirmar o rótulo do lote antes de comparar apenas miligramas.",
           "No NAC, as fórmulas não são equivalentes: a da Denavita é um polivitamínico com NAC; a da Rituária, NAC com dois minerais. A ficha da Denavita imprime “150 mg” de iodo, mas a unidade deve ser conferida no rótulo. A página também traz valores diferentes de NAC: 600 mg por cápsula no texto e 300 mg de L-cisteína na fórmula."
         ],
         "images": [
@@ -336240,10 +336218,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por dia, par a par, com o EMCASA",
         "paragraphs": [
-          "Os potes têm cápsulas e porções diferentes, então a comparação é pelo preço por dia, pela porção que a ficha de cada loja informa."
+          "Os potes têm cápsulas e porções diferentes, então a comparação começa pelo frasco avulso de 30 dias na porção informada por cada loja e depois olha os pacotes maiores."
         ],
         "comparisonTable": {
-          "caption": "Preço de cada página em 23/11, em promoção, compra única, sem frete e sem Pix. A coluna do código é a conta de 10% sobre o preço da página. No NAC da Denavita, o valor por dia supõe as 2 cápsulas do modo de uso; a página cita 1 cápsula em outro trecho.",
+          "caption": "Preços avulsos de cada página em 04/12, compra única, sem frete e sem Pix. A coluna do código aplica os 10% sobre o preço da página. No NAC da Denavita, o valor por dia supõe as 2 cápsulas do modo de uso.",
           "headers": [
             "Par",
             "Loja e pote",
@@ -336255,16 +336233,16 @@ const reviewsChunk2: unknown[] = [
             [
               "Magnésio",
               "[Denavita, Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 60 cápsulas · 30 dias",
-              "R$ 44,90",
-              "R$ 1,50",
-              "R$ 1,35"
+              "R$ 69,90",
+              "R$ 2,33",
+              "R$ 2,10"
             ],
             [
               "Magnésio",
               "[Rituária, Fórmula 4Mag](https://www.rituaria.com.br/products/formula-4-mag-magnesio), 60 cápsulas · 30 dias",
-              "R$ 44,90",
-              "R$ 1,50",
-              "R$ 1,35"
+              "R$ 79,90",
+              "R$ 2,66",
+              "R$ 2,40"
             ],
             [
               "NAC",
@@ -336276,30 +336254,30 @@ const reviewsChunk2: unknown[] = [
             [
               "NAC",
               "[Rituária, Fórmula NAC](https://www.rituaria.com.br/products/nac), 30 cápsulas · 30 dias",
-              "R$ 49,90",
-              "R$ 1,66",
-              "R$ 1,50"
+              "R$ 79,90",
+              "R$ 2,66",
+              "R$ 2,40"
             ],
             [
               "Coenzima Q10",
               "[Denavita, Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 30 cápsulas · 30 dias",
-              "R$ 62,90",
-              "R$ 2,10",
-              "R$ 1,89"
+              "R$ 89,90",
+              "R$ 3,00",
+              "R$ 2,70"
             ],
             [
               "Coenzima Q10",
               "[Rituária, Fórmula Coenzima Q10](https://www.rituaria.com.br/products/coenzima-q10), 30 cápsulas · 30 dias",
-              "R$ 69,90",
-              "R$ 2,33",
-              "R$ 2,10"
+              "R$ 89,90",
+              "R$ 3,00",
+              "R$ 2,70"
             ],
             [
               "Ômega 3",
-              "[Denavita, Ômega 3 com EPA + DHA](https://www.denavita.com.br/products/omega-3-epa-dha-60-caps), 60 cápsulas · 30 dias",
-              "R$ 53,90",
-              "R$ 1,80",
-              "R$ 1,62"
+              "[Denavita, Ômega 3 com EPA + DHA](https://www.denavita.com.br/products/omega-3-com-epa-dha), 60 cápsulas · 30 dias",
+              "R$ 68,90",
+              "R$ 2,30",
+              "R$ 2,07"
             ],
             [
               "Ômega 3",
@@ -336318,22 +336296,22 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa: o preço da página, vezes 0,9, dividido pelos dias que o pote rende na porção da ficha. Magnésio empata por dia e o NAC empata por frasco (o da Denavita, só se forem 2 cápsulas ao dia); em ômega 3 e no pote de coenzima Q10, a Denavita é mais barata com o mesmo número de dias. Por 100 mg de coenzima Q10, a conta inverte: R$ 1,89 por 100 mg na Denavita (100 mg por cápsula) e R$ 1,40 na Rituária (R$ 2,10 ÷ 1,5, com 150 mg por cápsula). Preço igual ou menor por dia não quer dizer produto igual, como os dois capítulos anteriores mostram.",
+          "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, o quadro muda: em dois frascos de NAC (60 dias confirmados nos dois lados), ambas marcam R$ 89,90 e empatam em R$ 1,35 por dia com o código; já no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 109,90 na Rituária (R$ 1,65/dia), e o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
           "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
         ]
       },
       {
         "heading": "Como cada loja monta a promoção e onde entra o código",
         "paragraphs": [
-          "O código é o mesmo nas duas lojas, o EMCASA, com 10% OFF, e cada uma tem o seu carrinho: são dois pedidos. Na Denavita, monte o carrinho, toque em Finalizar compra e digite o código no campo “Tem um cupom?” do checkout seguro; no nosso teste, ele tirou 10% do total dos produtos. Na Rituária, o campo tem o mesmo nome no checkout seguro da loja, e o código tirou 10% do pedido que testamos. As condições estão no [cupom Denavita](/cupons/denavita) e no [cupom Rituária](/cupons/rituaria).",
-          "A Rituária faz o “Leve 3, Pague 2” nos suplementos, numa coleção própria: com 3 suplementos no carrinho, o de menor valor sai de graça, e a promoção só aparece no resumo do checkout. Num carrinho que montamos em 18/11, o EMCASA somou com ela e o total foi de R$ 129,80 para R$ 116,82. A loja também mostra 10% de cashback para a próxima compra, que, pelos termos, não se junta com desconto.",
-          "A Denavita usa preço promocional, kits e o “Compre 2 Leve 3”. O EMCASA entrou sobre preço promocional e kits que testamos; nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar. Os percentuais não se somam: o Pix da Rituária tem desconto próprio de 5%, e ele não vira 15% com o código."
+          "O código é o mesmo nas duas lojas, o EMCASA, com 10% OFF, e cada uma tem o seu carrinho: são dois pedidos. Na Denavita, monte o carrinho, toque em Finalizar compra e digite o código no campo “Tem um cupom?” do checkout seguro; no nosso teste, ele tirou 10% do total dos produtos. Na Rituária, o campo tem o mesmo nome no checkout seguro da loja, e o código também tirou 10% nos testes. As condições estão no [cupom Denavita](/cupons/denavita) e no [cupom Rituária](/cupons/rituaria).",
+          "Na Rituária, durante a Black November funcionou o “Leve 3, Pague 2” no checkout somando com o EMCASA, mas após a campanha o abatimento automático deixou de entrar no checkout. Hoje o desconto por volume fica nos potes de 90 dias e nos kits 2x e 3x. A loja também mostra 10% de cashback para a próxima compra, que, pelos termos, não se junta com desconto.",
+          "A Denavita usa preço promocional, kits de duas unidades e combos “Compre 2 Leve 3”. O EMCASA entrou sobre preço promocional e kits que testamos; nas opções por quantidade, confira a linha de desconto no resumo antes de pagar. O checkout da Rituária também anuncia 5% de desconto no Pix, cuja combinação final deve ser conferida na tela de pagamento."
         ]
       },
       {
         "heading": "Reputação das duas no Reclame Aqui",
         "paragraphs": [
-          "A nota do Reclame Aqui mede como a loja atende as reclamações na plataforma, não a qualidade do produto. Os indicadores abaixo são do semestre de maio a outubro nos dois perfis."
+          "A nota do Reclame Aqui mede como a loja atende as reclamações na plataforma, não a qualidade do produto. Os indicadores abaixo são do semestre de junho a novembro nos dois perfis."
         ],
         "comparisonTable": {
           "caption": "Perfis no Reclame Aqui, janela de 6 meses. As linhas de solução e de “voltariam” valem para as reclamações avaliadas, não para todos os clientes. As contagens são números absolutos: sem o total de pedidos de cada loja, não viram taxa.",
@@ -336345,58 +336323,58 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Reputação e nota",
-              "Ótima, 8,4",
-              "RA1000, 8,8"
+              "Ótima, 8,6",
+              "RA1000, 8,7"
             ],
             [
               "Reclamações recebidas",
-              "108",
-              "708"
+              "120",
+              "803"
             ],
             [
               "Respondidas",
-              "100% (0 aguardando)",
+              "99,2% (1 aguardando)",
               "100% (0 aguardando)"
             ],
             [
               "Tempo médio de resposta",
-              "5 dias e 14 horas",
-              "4 dias e 12 horas"
+              "5 dias e 22 horas",
+              "4 dias e 15 horas"
             ],
             [
               "Reclamações avaliadas pelo consumidor",
               "60",
-              "420"
+              "460"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "90%",
-              "94,3%"
+              "95%",
+              "93,6%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "78,3%",
-              "78,7%"
+              "80%",
+              "77,2%"
             ],
             [
               "Nota média do consumidor, nas avaliadas",
-              "7,1",
-              "7,89"
+              "7,32",
+              "7,73"
             ]
           ]
         },
         "postParagraphs": [
-          "A Rituária recebeu mais reclamações que a Denavita, mas as lojas não têm o mesmo volume de pedidos, então o número não é uma taxa comparável. As duas respondem a todas.",
-          "Na aba geral do perfil, que cobre até três anos, o principal problema da Denavita é atraso na entrega (45,93% das reclamações) e o da Rituária é produto não recebido (32,25%). Nas duas, o que mais pesa é entrega: informe o CEP e confira o prazo antes de pagar. Os perfis completos estão em [Denavita no Reclame Aqui](/reviews/denavita-reclame-aqui-nota-reputacao) e [Rituária no Reclame Aqui](/reviews/rituaria-reclame-aqui-nota-reputacao)."
+          "A Rituária recebeu mais reclamações que a Denavita, mas as lojas não têm o mesmo volume de pedidos, então o número não é uma taxa comparável. No semestre, a Rituária respondeu a 100% das reclamações e a Denavita, a 99,2%.",
+          "Na aba geral do perfil, que cobre até três anos, o principal problema da Denavita é atraso na entrega (44,92% das reclamações) e o da Rituária é produto não recebido (32,47%). Nas duas, o que mais pesa é entrega: informe o CEP e confira o prazo antes de pagar. Os perfis completos estão em [Denavita no Reclame Aqui](/reviews/denavita-reclame-aqui-nota-reputacao) e [Rituária no Reclame Aqui](/reviews/rituaria-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Frete, parcelamento, trocas e Pix",
         "paragraphs": [
-          "O que cada loja informa. A base do frete grátis, antes ou depois do cupom, não foi confirmada em nenhuma das duas: confira no carrinho."
+          "O que cada loja informa. A base do frete grátis, antes ou depois do cupom, não foi confirmada em nenhuma das duas: confira no checkout."
         ],
         "comparisonTable": {
-          "caption": "Condições informadas pelas lojas; confira no carrinho e no portal de trocas.",
+          "caption": "Condições informadas pelas lojas; confira no checkout e no portal de trocas.",
           "headers": [
             "Condição",
             "Denavita",
@@ -336406,7 +336384,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Frete grátis",
               "A partir de R$ 199,90, conforme a faixa da loja",
-              "De R$ 199 a R$ 349, conforme a região do CEP"
+              "De R$ 159,90 a R$ 189,90, conforme a região do CEP"
             ],
             [
               "Parcelamento",
@@ -336451,16 +336429,16 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "heading": "Denavita ou Rituária: qual escolher por produto?",
-        "emphasis": "Em magnésio, o preço por dia empata, e em NAC o preço por frasco empata; nos dois, a escolha passa a ser a fórmula; em ômega 3, a Denavita custa menos por dia, porque o pote dela é mais barato para os mesmos 30 dias; em coenzima Q10, o pote da Denavita é mais barato, mas a Rituária custa menos por 100 mg (conta nossa).",
+        "emphasis": "No frasco avulso de 30 dias, a Denavita custa menos em magnésio, NAC e ômega 3; em dois frascos o NAC empata por dia, no pote de 90 dias o magnésio da Rituária baixa mais o custo diário e, na coenzima Q10, os dois potes têm o mesmo preço mas a Rituária entrega mais miligramas por real (conta nossa).",
         "paragraphs": [
           "Entre os produtos comparados:"
         ],
         "bullets": [
-          "**Quer magnésio:** o preço empata. A Denavita publica 210 mg de magnésio na tabela, em cápsula de gelatina; a Rituária usa cápsula vegana e põe L-treonina e vitamina B6 na fórmula.",
-          "**Quer NAC:** o preço por frasco empata. A Rituária tem 600 mg de NAC por cápsula, com selênio e molibdênio; a Denavita é um polivitamínico com NAC, de 2 cápsulas por dia.",
-          "**Quer coenzima Q10:** a Rituária tem 150 mg de coenzima Q10 por cápsula, contra 100 mg da Denavita, que também leva ômega 3 vegetal; por dia, o pote da Denavita sai mais barato, mas por 100 mg de coenzima Q10 a da Rituária custa menos (conta nossa).",
-          "**Quer ômega 3:** a Denavita custa menos por dia que as duas fórmulas da Rituária. A Rituária tem certificação IFOS e separa a fórmula por foco, e a base dos números da Denavita não está explícita.",
-          "**Pesa a reputação no atendimento:** a Rituária tem nota maior no Reclame Aqui, e as duas respondem a todas as reclamações."
+          "**Quer magnésio:** a Denavita custa menos no pote avulso e publica 210 mg de magnésio na tabela, em cápsula de gelatina; a Rituária usa cápsula vegana com L-treonina e B6 e fica mais em conta por dose nos pacotes de dois potes ou de 90 dias.",
+          "**Quer NAC:** no pote avulso a Denavita custa menos (polivitamínico com NAC, 2 cápsulas por dia), enquanto no kit de dois frascos (60 dias) as duas empatam no preço por dia; a Rituária traz 600 mg de NAC por cápsula com selênio e molibdênio, em cápsula vegetal.",
+          "**Quer coenzima Q10:** os dois potes avulsos empatam em R$ 89,90, mas a Rituária declara 150 mg de coenzima Q10 por cápsula contra 100 mg da Denavita (que adiciona ômega 3 vegetal), custando menos por 100 mg (conta nossa).",
+          "**Quer ômega 3:** a Denavita custa menos por dia que as duas fórmulas da Rituária; a Rituária declara certificação IFOS e separa EPA e DHA por foco.",
+          "**Pesa a reputação no atendimento:** a Rituária tem selo RA1000 (nota 8,7, com 100% de respostas no semestre) e a Denavita tem reputação Ótima (nota 8,6, com 99,2% de respostas e índice de solução de 95% nas avaliadas)."
         ],
         "postParagraphs": [
           "Cada código vale só na loja dele, em pedidos separados. Os preços mudam com as promoções: refaça a conta com o preço do dia antes de comprar."
@@ -336484,15 +336462,15 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Denavita e o da Rituária? O cupom das duas é o EMCASA, com 10% OFF no site oficial de cada loja, para cliente novo ou antigo. Cada loja tem o seu carrinho, então são dois pedidos, e o código vale em cada um.",
-          "Denavita ou Rituária, qual é melhor? Depende do produto: em magnésio o preço por dia empata e em NAC o preço por frasco empata, e a escolha é pela fórmula; no ômega 3, a Denavita sai mais barata por dia; na coenzima Q10, o pote da Denavita é mais barato, mas a Rituária custa menos por 100 mg; no Reclame Aqui, a Rituária tem a nota maior. Os perfis estão no capítulo do veredito.",
-          "Qual sai mais barata por dia? Por pote, a Denavita custa o mesmo ou menos nos quatro pares. Na coenzima Q10, por 100 mg, a Rituária custa menos (conta nossa). O produto não é igual em todos os pares, então vale olhar o rótulo antes do preço.",
-          "O código soma com a promoção? Na Rituária, o EMCASA somou com o “Leve 3, Pague 2” no carrinho que testamos. Na Denavita, ele entrou sobre preço promocional e kits; nas opções por quantidade, confira a linha “Cupom de desconto” no resumo.",
-          "As duas têm Anvisa? Não lemos número de notificação em nenhuma das duas páginas. A Rituária diz, no FAQ do 4Mag, seguir as normas e as especificações da Anvisa, o que é uma declaração da loja, não uma aprovação. Confira o rótulo do pote que chegar.",
-          "Onde comprar? Nos sites oficiais de cada loja, onde o código vale. Não conferimos as duas em marketplaces."
+          "Denavita ou Rituária, qual é melhor? Depende do produto e do tamanho da compra: no pote avulso de 30 dias a Denavita sai mais barata em magnésio, NAC e ômega 3; em dois frascos o NAC empata por dia, no pote de 90 dias o magnésio da Rituária baixa mais o custo diário e, na coenzima Q10, os potes empatam no preço mas a Rituária entrega mais miligramas por real.",
+          "Qual sai mais barata por dia? No pote avulso de 30 dias, a Denavita custa menos em magnésio, NAC e ômega 3 e empata no pote de coenzima Q10. Nos pacotes maiores de magnésio e por 100 mg de coenzima Q10, a Rituária sai mais barata (conta nossa).",
+          "O código soma com promoções? Nas duas lojas, o EMCASA entrou sobre preços promocionais e kits testados no checkout. Na Rituária, o Leve 3, Pague 2 da Black Friday já encerrou no checkout; confira sempre a linha de desconto antes de pagar.",
+          "As duas têm Anvisa? Não lemos número de notificação nas páginas de produto. Confira o CNPJ do fabricante e a frase de regularização impressos no rótulo do pote antes de usar.",
+          "Onde comprar? Nos sites oficiais de cada loja, que são os únicos canais onde o cupom EMCASA funciona (a Rituária também mantém Loja Oficial no Mercado Livre, mas sem aceitar o código lá)."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1313,

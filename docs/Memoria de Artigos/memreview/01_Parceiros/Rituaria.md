@@ -3,13 +3,13 @@ parceiro: "Rituária"
 slug_cupom: "rituaria"
 fonte_dados_comerciais: "src/lib/couponsData.ts"
 status_parceria: "ativo"
-revisao_geral_ate: "2026-12-17"
+revisao_geral_ate: "2027-01-04"
 ---
 
 # Dossiê Factual: Rituária
 
 Loja de código, sem link de afiliado, cadastrada em 17/11/2026 a pedido do Bruno ("Para divulgar · 10% para quem
-comprar", EMCASA, "não tem utm pelo que vi"). Página `/cupons/rituaria`, só em português. Marca brasileira de
+comprar", EMCASA, "não tem utm pelo que vi") e revalidada em 04/12/2026 (`05_Demanda/parceiros/rituaria/1-bruto/20261204-reforco/`). Página `/cupons/rituaria`, só em português. Marca brasileira de
 suplementos, superfoods e dermocosméticos; o site é Shopify, com o checkout próprio em `seguro.rituaria.com.br`.
 
 ---
@@ -18,15 +18,13 @@ suplementos, superfoods e dermocosméticos; o site é Shopify, com o checkout pr
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom EMCASA, 10% OFF, cliente novo e antigo | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `rituaria`) | 2026-11-17 | 2026-12-17 | Sem link próprio: o botão leva a `https://www.rituaria.com.br/` | Alta |
-| Teste 1: Capilar Nutri - 30 dias (R$ 49,90, preço cheio) + Fórmula Mov Nutri - 30 dias (R$ 149,00 por R$ 69,90): R$ 119,80 → − R$ 11,98 → R$ 107,82 | teste_carrinho | Checkout `seguro.rituaria.com.br`, sem login, sem finalizar | 2026-11-17 | 2026-12-01 | Print do resumo guardado para o `cartPrint` | Alta |
-| Teste 2: Fórmula 4Mag (Magnésio) - 30 dias (R$ 99,90 por R$ 59,90) + Capilar Nutri + Fórmula Complexo B - 60 dias (R$ 44,90): R$ 154,70 → − R$ 15,47 → R$ 139,23 | teste_carrinho | Idem | 2026-11-17 | 2026-12-01 | O cupom entra sobre o preço promocional | Alta |
-| Pix: "Você ganhou 5% de desconto pagando com Pix" | condicao_comercial_volatil | Checkout, etapa de identificação | 2026-11-17 | 2026-12-17 | A soma com o cupom no pagamento não foi vista (pede identificação); regra do Bruno: cupom vale em todo pagamento | Média |
-| Cashback de 10% para a próxima compra, em forma de cupom; "Descontos e Cashback não são cumulativos. Você pode escolher apenas um benefício por compra." | condicao_comercial_volatil | `https://www.rituaria.com.br/policies/terms-of-service` e faixa da home | 2026-11-17 | 2026-12-17 | Com o EMCASA aplicado, o checkout seguiu mostrando o aviso de 10% de cashback | Média |
-| Frete grátis: SP, ES, RJ e MG acima de R$ 199; PR, SC, RS, DF, GO, MS e MT acima de R$ 229; Nordeste acima de R$ 279; AC, AP, AM, PA, RO, RR e TO acima de R$ 349 | condicao_comercial_volatil | Central de ajuda, Política de Frete (`app.goconnect360.com.br/hc/rituaria/pt_BR/categories/poltica-de-frete`) | 2026-11-17 | 2026-12-17 | Correios (PAC e SEDEX); frete por peso e volume; não diz se o mínimo conta antes ou depois do cupom | Alta |
-| Parcelamento: 3x sem juros no cartão | condicao_comercial_volatil | Faixa da home | 2026-11-17 | 2026-12-17 | | Média |
-| Black November: "Leve 3, Pague 2 nos suplementos" (`/collections/leve-3-pague-2`, 21 suplementos): com 3 itens da coleção, o de menor valor sai de graça | condicao_comercial_volatil | Banner da home e página da coleção | 2026-11-17 | 2026-12-01 | Sem data de fim nem regulamento. O carrinho de 17/11 não ganhou o desconto porque o Capilar Nutri não está na coleção | Média |
-| Teste 3 (Job 1): Fórmula NAC - 30 dias (R$ 69,90) + Fórmula 4Mag - 30 dias (R$ 59,90) + Fórmula Complexo B - 60 dias (R$ 44,90): R$ 174,70 → "L3P2 SUPLEMENTOS" − R$ 44,90 → R$ 129,80 → EMCASA − R$ 12,98 → R$ 116,82 | teste_carrinho | Checkout `seguro.rituaria.com.br`, sem login, sem finalizar | 2026-11-18 | 2026-12-01 | O EMCASA somou com o Leve 3, Pague 2 (10% sobre o total já com o item grátis). O carrinho da Shopify não mostra a promoção; ela aparece no checkout próprio. Refazer na semana de 27/11 | Alta |
+| Cupom EMCASA, 10% OFF, cliente novo e antigo, sobre preços promocionais e kits | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `rituaria`) e testes em `seguro.rituaria.com.br` | 2026-12-04 | 2027-01-04 | Sem link próprio: o botão leva a `https://www.rituaria.com.br/`. Em 04/12: `Brain+ 30d` R$ 79,90 − R$ 7,99 = **R$ 71,91** (10% exatos; em 01/12 houve variação pontual de 15%, R$ 59,90 → R$ 50,92, já encerrada) | Alta |
+| Teste 04/12 com 3 suplementos da coleção `/collections/leve-3-pague-2`: `Greens Maçã Verde` (R$ 59,90) + `Mov Nutri` (R$ 69,90) + `Fórmula Fabulosa` (R$ 69,90) = R$ 199,70 → `EMCASA` − R$ 19,97 → **R$ 179,73** | teste_carrinho | Checkout `seguro.rituaria.com.br`, sem login, sem finalizar | 2026-12-04 | 2027-01-04 | **Black November / Leve 3, Pague 2 encerrado no checkout:** embora `/collections/leve-3-pague-2` seguisse aberta com 19 itens, `"L3P2 SUPLEMENTOS"` não disparou em 04/12 (testes históricos de 17/11, 18/11 e 22/11 ficam como registro da campanha de novembro) | Alta |
+| Pix: "Você ganhou 5% de desconto pagando com Pix" | condicao_comercial_volatil | Checkout, etapa de identificação | 2026-12-04 | 2027-01-04 | A soma com o cupom no pagamento não foi vista (etapa bloqueada antes da identificação); regra do Bruno: cupom vale em todo pagamento | Média |
+| Cashback de 10% para a próxima compra, em forma de cupom; "Descontos e Cashback não são cumulativos. Você pode escolher apenas um benefício por compra." | condicao_comercial_volatil | `https://www.rituaria.com.br/policies/terms-of-service` e faixa da home | 2026-12-04 | 2027-01-04 | Com o EMCASA aplicado, o checkout segue mostrando o aviso de 10% de cashback, mas os Termos vedam acúmulo | Alta |
+| Frete grátis: SP, ES, RJ e MG acima de **R$ 159,90**; PR, SC, RS, DF, GO, MS e MT acima de **R$ 169,90**; Nordeste e Norte acima de **R$ 189,90** | condicao_comercial_volatil | Faixa da home (`"A PARTIR DE R$159,9*"`) e Central de Ajuda (`app.goconnect360.com.br/hc/rituaria/pt_BR/categories/poltica-de-frete`) | 2026-12-04 | 2027-01-04 | Correios (PAC e SEDEX); não informa se o mínimo conta antes ou depois do cupom (etapa `2 Entrega` exige identificação pessoal) | Alta |
+| Parcelamento: 3x sem juros no cartão | condicao_comercial_volatil | Faixa da home | 2026-12-04 | 2027-01-04 | | Média |
+| Reclame Aqui (`/empresa/rituaria-home/`, CNPJ `60.453.162/0003-79`, 5 anos, `Empresa verificada`, 5º lugar em Suplementos Alimentares e Fórmulas) | reputacao_volatil | Leitura no navegador em 04/12/2026 | 2026-12-04 | 2027-01-04 | 6m (`01/06–30/11/2026`): **RA1000 8,7/10** (803 rec., 100% resp., 0 aguardando, 460 aval., 93,6% sol., 77,2% volt., nota cons. 7,73, 4d 15h). 12m: RA1000 8,7 (1.880 rec., 95,5% sol., 3d 17h). 2025: RA1000 8,4. 2024: RA1000 8,5. Geral: RA1000 8,6 (2.679 rec., 99,6% resp., 12 aguardando; `Produto não recebido` 32,47%) | Alta |
 
 ---
 
@@ -34,8 +32,8 @@ suplementos, superfoods e dermocosméticos; o site é Shopify, com o checkout pr
 
 | Fato / Especificação | Tipo | Fonte | Consultado Em | Rever Até | Notas |
 |---|---|---|---|---|---|
-| Marca criada em 2021, idealizada pela Gabi; suplementos, superfoods e skincare, "de dentro para fora e de fora para dentro" | fato_oficial | `https://www.rituaria.com.br/pages/sobre-nos` | 2026-11-17 | 2027-02-17 | Operação da Beauty Hub Varejo Ltda, CNPJ 60.453.162/0001-07, Serra/ES (rodapé, lido em 18/11); o Reclame Aqui traz 60.453.162/0003-79, mesma raiz; os termos citam a Maga Comércio de Produtos Cosméticos Ltda |
-| Trocas: desistência em 7 dias corridos do recebimento, devolução gratuita e reembolso integral com frete; defeito, avaria ou produto errado em até 30 dias; sem troca por insatisfação depois do uso | fato_oficial | Central de ajuda, Trocas e Cancelamentos | 2026-11-17 | 2027-02-17 | Pedido pelo portal de trocas da loja |
+| Marca criada em 2021, idealizada pela Gabi; suplementos, superfoods e skincare, "de dentro para fora e de fora para dentro"; possui Loja Oficial verificada no Mercado Livre (`mercadolivre.com.br/loja/rituaria`), mas `EMCASA` vale apenas em `rituaria.com.br` | fato_oficial | `https://www.rituaria.com.br/pages/sobre-nos` e SERP/ML lida em 04/12/2026 | 2026-12-04 | 2027-03-04 | Operação da Beauty Hub Varejo Ltda, CNPJ 60.453.162/0001-07, Serra/ES (rodapé); Reclame Aqui traz 60.453.162/0003-79 (mesma raiz); termos citam Maga Comércio Ltda (38.246.589/0001-85). Na Amazon há anúncios com a marca, sem loja oficial confirmada |
+| Trocas: desistência em 7 dias corridos do recebimento, devolução gratuita e reembolso integral com frete; defeito, avaria ou produto errado em até 30 dias; sem troca por insatisfação depois do uso | fato_oficial | Central de ajuda, Trocas e Cancelamentos | 2026-12-04 | 2027-03-04 | Pedido pelo portal de trocas da loja |
 
 ---
 

@@ -13,7 +13,7 @@
   },
   "publishedAt": "18 de novembro de 2026",
   "publishedAtISO": "2026-11-18",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -22,15 +22,15 @@
   "cons": [],
   "coupon": "EMCASA",
   "affiliate": "rituaria",
-  "title": "Black Friday Rituária 2026: como funciona o Leve 3, Pague 2 e como o cupom entra",
-  "seoTitle": "Black Friday Rituária 2026: Leve 3, Pague 2 e EMCASA",
+  "title": "Black Friday Rituária 2026 acabou: o que ainda vale com o EMCASA?",
+  "seoTitle": "Black Friday Rituária 2026: o que valeu com EMCASA",
   "type": "Guia de Black Friday",
-  "description": "Como a Rituária vende o Leve 3, Pague 2 na Black November, em que etapa o desconto aparece, a conta de um carrinho testado com o EMCASA e o que conferir antes de pagar.",
-  "metaDescription": "EMCASA dá 10% OFF na Rituária. Veja como ele entra no Leve 3, Pague 2 da Black Friday 2026 e o que conferir antes de pagar.",
+  "description": "A Black November da Rituária acabou e o Leve 3, Pague 2 saiu do checkout. Veja o balanço da campanha, as novas faixas de frete grátis e o que vale hoje com o EMCASA.",
+  "metaDescription": "EMCASA segue dando 10% OFF na Rituária após a Black Friday. Veja como funcionou o Leve 3, Pague 2, os kits atuais e o frete grátis.",
   "image": "/images/reviews/rituaria/black-friday-rituaria-capa-v2.webp",
   "imageAlt": "Pote oficial da Fórmula Greens e Superfood da Rituária em uma montagem ilustrativa de cozinha, com fatias de maçã verde na bancada. A capa traz o logo Rituária, a chamada “Black Friday — Leve 3, pague 2” e o cupom EMCASA.",
   "cta": {
-    "text": "Monte o carrinho pelo botão e siga para o checkout. No campo “Tem um cupom?”, digite EMCASA.",
+    "text": "Monte o carrinho pelo botão, confira os kits vigentes e siga para o checkout. No campo “Tem um cupom?”, digite EMCASA.",
     "label": "Ir para a Rituária",
     "url": "https://www.rituaria.com.br/",
     "sponsored": true
@@ -41,6 +41,9 @@
       "slug": "cupom-rituaria-como-usar"
     },
     {
+      "slug": "rituaria-e-boa"
+    },
+    {
       "slug": "rituaria-reclame-aqui-nota-reputacao"
     },
     {
@@ -49,79 +52,65 @@
   ],
   "decision": {
     "takeIf": [
-      "Você já ia comprar três suplementos da coleção e quer o cupom EMCASA por cima.",
-      "Você confere o total no checkout, com a linha de descontos, antes de pagar.",
-      "Você compara o total final do checkout com o preço que já viu de cada item."
+      "Você vai levar embalagens maiores ou kits 2x e 3x do site e quer abater mais 10% com o EMCASA no resumo do checkout.",
+      "Seu pedido alcança as novas faixas reduzidas de frete grátis da loja na sua região."
     ],
     "skipIf": [
-      "A compra só faz sentido pelo item grátis.",
-      "Um dos três está fora da coleção, e o item de fora não conta.",
-      "Você ainda não conferiu o carrinho no checkout, onde a promoção aparece."
+      "Você contava com o frasco grátis automático do Leve 3, Pague 2: a regra da campanha não entrou no checkout após novembro.",
+      "Você espera acumular desconto de cupom e resgate de cashback no mesmo pedido, o que os termos da loja vedam."
     ]
   },
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Na Black November da Rituária, com três suplementos da coleção Leve 3, Pague 2 no carrinho, o de menor valor sai de graça no checkout. No nosso teste, o [cupom Rituária](/cupons/rituaria) EMCASA entrou por cima e tirou 10% do que sobrou. A página da promoção não traz data de fim: confira o total no checkout antes de pagar."
+        "A Black November da Rituária acabou, e o Leve 3, Pague 2 já não entra no checkout. Para quem vai comprar agora, o menor preço por dose está nos potes de 90 dias e nos kits 2x e 3x, e o [cupom Rituária](/cupons/rituaria) EMCASA tira mais 10% deles. O frete grátis também ficou mais baixo: a partir de R$ 159,90 no Sudeste."
       ]
     },
     {
-      "heading": "O que a Rituária chama de Black November",
+      "heading": "O que mudou depois da Black November",
       "paragraphs": [
-        "A campanha aparece como Black November na faixa do topo da home e como “Black Rituária” no banner. O benefício anunciado é Leve 3, Pague 2 nos suplementos.",
-        "Não encontramos página de Black Friday na loja. A promoção fica na [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2), com a regra de que o item de menor valor sai de graça ao adicionar três suplementos. Para saber o que entra, confira a coleção: o banner fala em todos os suplementos.",
-        "A página consultada não publicava data de fim. Confira a campanha e o resumo do pedido antes de pagar."
+        "Em novembro, a Rituária concentrou a campanha na faixa “Black November” da home e no banner “Black Rituária”, oferecendo o Leve 3, Pague 2 nos suplementos da coleção: ao levar três unidades elegíveis, a de menor valor saía de graça no resumo do checkout.",
+        "Na leitura de 04/12, os banners de Black November já tinham dado lugar à vitrine regular da marca. A [coleção Leve 3, Pague 2](https://www.rituaria.com.br/collections/leve-3-pague-2) continuava acessível com 19 itens (já sem 4Mag, Brain+, NAC e Complexo B), mas o abatimento automático “L3P2 SUPLEMENTOS” deixou de entrar no checkout.",
+        "No teste pós-campanha em seguro.rituaria.com.br com três itens da própria coleção (Fórmula Greens Maçã Verde a R$ 59,90, Fórmula Mov Nutri a R$ 69,90 e Fórmula Fabulosa a R$ 69,90), o subtotal permaneceu em R$ 199,70 antes do cupom; ao digitar EMCASA, entraram os 10% do código (− R$ 19,97), fechando em R$ 179,73."
       ],
       "images": [
         {
           "src": "/images/reviews/rituaria/black-friday-rituaria-banner-leve-3-pague-2.webp",
-          "alt": "Banner da home da Rituária: Black Rituária, Leve 3, Pague 2 em todos os suplementos, com os potes da Prebiótica, do Brain+ e do Complexo B",
-          "caption": "O banner anuncia Leve 3, Pague 2 em todos os suplementos; confira quais produtos aparecem na coleção e quais descontos entram no checkout.",
+          "alt": "Banner histórico da home da Rituária na campanha Black Rituária: Leve 3, Pague 2 em todos os suplementos",
+          "caption": "Registro do banner exibido pela loja durante a campanha de novembro.",
           "objectFit": "contain",
           "aspectRatio": 2.6666666666666665
         }
       ]
     },
     {
-      "heading": "Onde a promoção aparece",
+      "heading": "Como funcionou o Leve 3, Pague 2 em novembro",
       "paragraphs": [
-        "No teste, o carrinho mostrou o total cheio, sem desconto. Ele segue direto para o checkout próprio, em seguro.rituaria.com.br, onde a promoção e o cupom apareceram.",
-        "A promoção entra no resumo como “L3P2 SUPLEMENTOS”, e o cupom, no campo “Tem um cupom?”, com o botão “Adicionar”. Depois dos dois, o resumo traz o aviso “Desconto” em verde e a linha Descontos com o valor abatido.",
-        "Os termos da loja dizem que, se os três produtos forem iguais, um deles sai de graça. Se o carrinho mostrar o total cheio, vá ao checkout antes de achar que a promoção falhou, e confira se os três itens estão na coleção da promoção."
-      ]
-    },
-    {
-      "heading": "A conta de um carrinho de teste",
-      "paragraphs": [
-        "No nosso carrinho de teste, com três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), a promoção tirou um dos frascos e o cupom entrou por cima. A tabela mostra cada passo."
+        "Para quem quer comparar os preços atuais com o que a loja praticou na campanha, o teste de 22/11 com três unidades iguais da [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico) mostra como a promoção operava em conjunto com o EMCASA."
       ],
       "comparisonTable": {
-        "caption": "Teste de 22/11. Preços da vitrine do dia, sem frete e sem o desconto do Pix.",
+        "caption": "Registro histórico do teste de 22/11 na Black November, sem frete e sem Pix.",
         "headers": [
-          "Passo",
+          "Passo no checkout",
           "Valor"
         ],
         "rows": [
           [
-            "3 × [Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico), R$ 69,90 cada",
+            "3 × Fórmula Brain+ 30 dias, R$ 69,90 cada na época",
             "R$ 209,70"
           ],
           [
-            "Desconto “L3P2 SUPLEMENTOS”: um dos três frascos sai a R$ 0,00",
+            "Desconto automático “L3P2 SUPLEMENTOS” (1 frasco a R$ 0,00)",
             "− R$ 69,90"
           ],
           [
-            "Total só com a promoção",
+            "Subtotal após a promoção",
             "R$ 139,80"
           ],
           [
-            "Cupom EMCASA, 10% sobre o total que sobrou",
+            "Cupom EMCASA (10% sobre o valor restante)",
             "− R$ 13,98"
-          ],
-          [
-            "Linha Descontos do resumo (promoção + cupom)",
-            "− R$ 83,88"
           ],
           [
             "Total com a promoção e o cupom",
@@ -129,92 +118,78 @@
           ]
         ]
       },
-      "postParagraphs": [
-        "Conta nossa: com os três iguais no carrinho, a promoção tirou o valor de um deles, e o cupom tirou 10% do que sobrou. A linha Descontos do checkout soma as duas coisas, por isso é maior que o cupom sozinho."
-      ],
       "images": [
         {
           "src": "/images/reviews/rituaria/rituaria-checkout-3-brain-leve-3-pague-2-emcasa.webp",
-          "alt": "Resumo do checkout da Rituária com 3 unidades da Fórmula Brain+ de 30 dias, de R$ 209,70 por R$ 139,80 no Leve 3, Pague 2, o cupom EMCASA com desconto de menos R$ 13,98 e o total de R$ 125,82",
-          "caption": "O resumo do checkout com a promoção e o cupom. A linha Descontos soma os dois; a tabela acima traz a quebra.",
+          "alt": "Resumo do checkout da Rituária em novembro com 3 unidades da Fórmula Brain+ de 30 dias no Leve 3, Pague 2 e o cupom EMCASA aplicado, totalizando R$ 125,82",
+          "caption": "Registro do checkout durante a campanha: a linha Descontos somava o frasco grátis e os 10% do código.",
           "objectFit": "contain",
           "aspectRatio": 1.159
         }
       ]
     },
     {
-      "heading": "Como a regra funciona, e o que ficou sem teste",
+      "heading": "O que compensa hoje com o EMCASA",
+      "emphasis": "Sem o Leve 3, Pague 2 ativo no checkout, o menor custo por dose migrou para os potes de 90 dias e para os kits 2x e 3x da própria loja, todos compatíveis com os 10% do EMCASA.",
       "paragraphs": [
-        "A regra pede três suplementos da coleção, e o grátis é o de menor valor. A página da promoção diz: “Ao adicionar 3 suplementos no seu carrinho, o de menor valor sai de graça”.",
-        "O teste mostrou a regra com três unidades iguais, e um dos frascos ficou a R$ 0,00. Com itens diferentes, a página diz que sai o mais barato dos três. Ficou sem teste o carrinho com quatro ou seis itens: nesse caso, veja no checkout o que saiu de graça antes de pagar.",
-        "Se você já pretendia comprar os três, o item grátis é um bônus. Não acrescente um suplemento de que não precisa só para completar o trio."
+        "Fora da campanha de novembro, vários potes avulsos subiram, enquanto parte dos kits de duas e três unidades ficou mais em conta que a compra avulsa repetida. Veja como ficaram exemplos lidos em 04/12 com os 10% do EMCASA:"
       ],
+      "comparisonTable": {
+        "caption": "Preços lidos em 04/12 no site oficial, antes do frete. No Brain+ avulso o desconto foi conferido no checkout; nos kits é conta nossa de 10%.",
+        "headers": [
+          "Produto ou kit",
+          "Vitrine em dezembro",
+          "Com EMCASA (10%)"
+        ],
+        "rows": [
+          [
+            "[Fórmula Brain+ 30 dias](https://www.rituaria.com.br/products/brain-nootropico)",
+            "R$ 79,90",
+            "R$ 71,91"
+          ],
+          [
+            "[3x Fórmula Brain+ (90 dias)](https://www.rituaria.com.br/products/3x-formula-brain-90-dias-90-capsulas)",
+            "R$ 159,90",
+            "R$ 143,91"
+          ],
+          [
+            "[Fórmula 4Mag, 90 dias (180 cápsulas)](https://www.rituaria.com.br/products/formula-4mag-magnesio-90-dias)",
+            "R$ 149,90",
+            "R$ 134,91"
+          ],
+          [
+            "[2x Fórmula NAC (60 dias)](https://www.rituaria.com.br/products/2x-formula-nac-60-dias)",
+            "R$ 89,90",
+            "R$ 80,91"
+          ],
+          [
+            "[3 Prebióticas (90 porções)](https://www.rituaria.com.br/products/ritual-intestino-saudavel-prebiotica)",
+            "R$ 199,90",
+            "R$ 179,91"
+          ]
+        ]
+      },
       "postParagraphs": [
-        "Num carrinho anterior, com dois suplementos da coleção e um Capilar Nutri, nenhum item saiu de graça. O Capilar Nutri não está na coleção: confira se cada item do carrinho está na coleção antes de pagar."
+        "O caminho para aplicar o código continua o mesmo: monte o carrinho no site, avance para seguro.rituaria.com.br, digite EMCASA em “Tem um cupom?” e confira a linha Descontos antes de pagar. Veja os detalhes em [como usar o cupom EMCASA na Rituária](/reviews/cupom-rituaria-como-usar) e a comparação por dose em [Rituária é boa?](/reviews/rituaria-e-boa)."
       ]
     },
     {
-      "heading": "Como o cupom entra",
-      "emphasis": "Para quem já ia levar três suplementos da coleção, o melhor caminho é montar o trio, deixar a promoção tirar o frasco mais barato e só então digitar o EMCASA, que no teste somou com ela.",
-      "paragraphs": [
-        "No nosso teste, o cupom EMCASA entrou no campo “Tem um cupom?” do checkout, com o botão “Adicionar”. Ele somou com a promoção: os 10% saíram do total que sobrou depois do item grátis, não do total cheio.",
-        "Não sabemos se a loja mantém essa ordem até o fim da campanha, nem se a regra muda na semana da Black Friday. O que vale no dia da compra é o que o checkout mostrar.",
-        "O passo a passo, campo a campo, está em [como usar o cupom EMCASA na Rituária](/reviews/cupom-rituaria-como-usar)."
-      ]
-    },
-    {
-      "heading": "Pix, cashback e frete",
+      "heading": "Pix, cashback, frete grátis menor e trocas",
       "bullets": [
-        "**Pix.** O checkout anuncia 5% de desconto no pagamento por Pix, e o EMCASA vale com todas as formas de pagamento: o desconto do Pix soma com o cupom. O nosso teste parou antes da etapa de pagamento, então não temos um total com Pix: confira o resumo antes de confirmar.",
-        "**Cashback.** A loja anuncia 10% para a próxima compra, em forma de cupom. Pelos termos, desconto e cashback não são cumulativos, e você escolhe um benefício por compra. O aviso aparece no checkout mesmo com o cupom aplicado, mas a regra escrita é essa.",
-        "**Frete grátis, por região.** Acima de R$ 199 em SP, ES, RJ e MG; de R$ 229 em PR, SC, RS, DF, GO, MS e MT; de R$ 279 em AL, BA, CE, MA, PB, PI, SE, RN e PE; de R$ 349 em AC, AP, AM, PA, RO, RR e TO. Não encontramos na política se esse valor conta antes ou depois dos descontos."
-      ]
-    },
-    {
-      "heading": "Antes de pagar e depois de receber",
-      "bullets": [
-        "**Antes de pagar.** Confira a linha de descontos e o total no checkout, e guarde o resumo do pedido.",
-        "**Depois do pedido.** Compare a confirmação da loja com o que chegou, item por item. Tire fotos da caixa ao receber e fale com a loja logo se faltar algo ou vier diferente do pedido.",
-        "**Trocas.** Você pode desistir em até 7 dias corridos depois do recebimento, com o produto completo e sem sinais de uso. Defeito, avaria ou produto errado: recuse na entrega ou fale com a loja em até 30 dias corridos.",
-        "**Atendimento.** WhatsApp (11) 93618-9138 ou e-mail contato@rituaria.com.br. A central de ajuda atende de segunda a sexta-feira, das 08h às 17h, pelo chat do site ou pelo Direct do Instagram."
-      ]
-    },
-    {
-      "heading": "Quais produtos participam do Leve 3, Pague 2",
-      "paragraphs": [
-        "A lista abaixo traz os suplementos que aparecem na coleção da promoção. Confira se os três itens do seu carrinho continuam nela e disponíveis."
-      ],
-      "bullets": [
-        "**Magnésio e minerais:** [Fórmula 4Mag (Magnésio) - 30 dias](https://www.rituaria.com.br/products/formula-4-mag-magnesio).",
-        "**Intestino e greens:** [Fórmula Prebiótica (200 g)](https://www.rituaria.com.br/products/formula-prebiotica), [Fórmula Greens e Superfood (Maçã Verde)](https://www.rituaria.com.br/products/formula-greens-superfood-maca-verde) e [Fórmula Greens e Superfood (Mate Limão)](https://www.rituaria.com.br/products/greens-superfood).",
-        "**Vitaminas e multivitamínicos:** [Vitamina D3 2.000 UI com TCM](https://www.rituaria.com.br/products/vitamina-d3-2000-ui), [Fórmula Complexo B - 60 dias](https://www.rituaria.com.br/products/formula-complexo-b), [Fórmula Femme Nutri - 30 dias](https://www.rituaria.com.br/products/formula-femme-nutri) e [Imuno Shot (Fórmula da Imunidade) 150 g](https://www.rituaria.com.br/products/formula-da-imunidade).",
-        "**Antioxidantes e coenzimas:** [Fórmula NAC - 30 dias](https://www.rituaria.com.br/products/nac), [Fórmula Antioxi Nutri (90 cápsulas)](https://www.rituaria.com.br/products/formulas-antioxi-nutri-90-capsulas), [Fórmula Coenzima Q10 - 30 dias](https://www.rituaria.com.br/products/coenzima-q10) e [Fórmula Dermactive - 30 dias](https://www.rituaria.com.br/products/formula-dermactive).",
-        "**Ômegas:** [Fórmula Cardio Ômega 3 (Super EPA) - 60 cápsulas](https://www.rituaria.com.br/products/cardio-omega-3-super-epa) e [Fórmula Neuro Ômega 3 (Super DHA) - 60 cápsulas](https://www.rituaria.com.br/products/neuro-omega3-super-dha).",
-        "**Foco e energia:** [Fórmula Brain+ - 30 dias](https://www.rituaria.com.br/products/brain-nootropico), [Juicy Beat (Melancia com Limão)](https://www.rituaria.com.br/products/juicy-beat-pre-treino-natural) e [Maca Peruana 100% PURA](https://www.rituaria.com.br/products/maca-peruana-100-pura).",
-        "**Beleza e outros:** [Fórmula Fabulosa (Pele + Unha + Cabelo) - 30 dias](https://www.rituaria.com.br/products/formula-fabulosa), [Fórmula Mov Nutri - 30 dias](https://www.rituaria.com.br/products/formula-mov-nutri), [Femme Protein (Abacaxi com Hortelã)](https://www.rituaria.com.br/products/femme-protein) e [Gummy Própolis 50 mg - 30 dias](https://www.rituaria.com.br/products/propolis-gummy)."
-      ],
-      "postParagraphs": [
-        "Na mesma loja, a coleção “Compre 2, leve 3” tem três kits: 3 Prebióticas, 3 Fórmulas Antioxi Nutri e 3 Fórmulas Fabulosas. Ela não traz regra escrita e não é a promoção do nosso teste: os três kits não estão na lista acima.",
-        "Se você toma remédio, está grávida ou amamenta, fale com médico ou nutricionista antes de escolher um suplemento.",
-        "A coleção pode mudar sem aviso, então confira a lista na própria página antes de montar o carrinho."
-      ],
-      "links": [
-        {
-          "label": "Ver os suplementos da coleção Leve 3, Pague 2",
-          "href": "https://www.rituaria.com.br/collections/leve-3-pague-2",
-          "sponsored": true
-        }
+        "**Pix e cartão.** A loja parcela em até 3x sem juros no cartão, e o checkout exibe aviso de 5% de desconto no pagamento por Pix (não testamos o total combinado após a identificação; confira antes de gerar o código). O EMCASA vale em todas as formas de pagamento.",
+        "**Cashback.** A loja anuncia 10% de cashback em forma de cupom para a compra seguinte; pelos termos de serviço, resgate de cashback e desconto não são cumulativos.",
+        "**Frete grátis reduzido.** Pela Central de Ajuda, o piso caiu para compras acima de R$ 159,90 em SP, ES, RJ e MG; R$ 169,90 em PR, SC, RS, DF, GO, MS e MT; e R$ 189,90 no Nordeste e no Norte. A política não explicita se o mínimo conta antes ou depois do cupom.",
+        "**Trocas e atendimento.** Desistência em até 7 dias corridos do recebimento (produto completo e sem sinais de uso, devolução gratuita e reembolso integral) e até 30 dias para defeito, avaria ou item errado, pelo portal de trocas, chat, WhatsApp (11) 93618-9138 ou contato@rituaria.com.br. Quem toma remédio, está grávida ou amamenta deve falar com médico ou nutricionista antes de usar suplementos."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Rituária tem Black Friday? Não encontramos página com esse nome. A campanha aparece como Black November e Black Rituária, com Leve 3, Pague 2 na coleção de suplementos. A página consultada não publicava data de fim.",
-        "Qual é o cupom da Rituária? É o EMCASA, com 10% OFF no site oficial, para cliente novo e antigo e em todas as formas de pagamento. Ele entra no campo “Tem um cupom?” do checkout.",
-        "O cupom EMCASA vale no Leve 3, Pague 2? No nosso teste, com três Brain+ iguais, sim: os 10% entraram sobre o total que sobrou depois do item grátis, e o total foi de R$ 125,82. Confira a linha de descontos no checkout antes de pagar.",
-        "Por que o carrinho não mostra o desconto? O carrinho mostra o total cheio e segue direto para o checkout próprio, onde a promoção aparece na linha de descontos.",
-        "Quais produtos entram no Leve 3, Pague 2? Os suplementos listados na coleção da promoção. Num carrinho anterior, com dois itens da coleção e um Capilar Nutri, que não está nela, nenhum saiu de graça.",
-        "O cupom soma com o Pix? Soma: o EMCASA vale com todas as formas de pagamento, e o checkout anuncia 5% de desconto no Pix, à parte do cupom. O nosso teste parou antes do pagamento, então confira o total com Pix no resumo antes de confirmar."
+        "O Leve 3, Pague 2 da Rituária ainda está funcionando? Não entrou no checkout testado após o fim da Black November, mesmo para suplementos que permaneciam listados na página da coleção. Sempre confira a linha Descontos em seguro.rituaria.com.br antes de pagar.",
+        "Qual é o cupom da Rituária hoje? O cupom da nossa parceria continua sendo EMCASA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento.",
+        "Como conseguir menor preço por pote sem a Black Friday? Pelos potes de 90 dias (como o 4Mag de 180 cápsulas) e pelos kits 2x e 3x de NAC, Brain+ e Prebiótica, aplicando o EMCASA por cima no checkout.",
+        "Qual é o valor de frete grátis na Rituária agora? Segundo a Central de Ajuda da marca, acima de R$ 159,90 no Sudeste, de R$ 169,90 no Sul e Centro-Oeste e de R$ 189,90 no Norte e Nordeste.",
+        "O cupom soma com o cashback? Não. Pelos termos da loja, desconto e cashback não acumulam no mesmo pedido."
       ]
     }
   ],
