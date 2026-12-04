@@ -200,20 +200,20 @@ Hostinger, Proton e Starlink têm "christmas sale" no autocompletar em inglês. 
 
 **Black Skull, Frente B (30/11/2026): BK1 a BK3 com GO do Bruno em 30/11, na seção 1.** Ficaram fora (relatório): sem SKU ou esgotados em 30/11, Whey Zero Lactose, Whey Isolado avulso, multivitamínico, colágeno e ômega 3; "Black Skull ou Probiótica" e "Adaptogen ou Black Skull" sem volume no Trends de 12 meses.
 
-**Cicatribem, pacote de entrada (04/12/2026): propostas, esperando o GO do Bruno.** Loja nova (#1762), EMCASACOMCECILIA, 10%. Busca, Reclame Aqui, fichas e travas em [[cicatribem-fatos-0412]]. Na ordem sugerida:
+**Cicatribem, pacote de entrada (04/12/2026): propostas, esperando o GO do Bruno.** Loja nova (#1762), EMCASACOMCECILIA, 10%. Busca, Reclame Aqui, fichas e travas em [[cicatribem-fatos-0412]]. **A Anvisa cancelou os processos que a loja publica para o Creme Clareador, o Sérum Clareador Íntimo e o Sérum Firmador Íntimo:** nenhum artigo usa esses produtos até a parceira responder.
 
-| Código | Pauta | Busca | Nota |
+| Código | Pauta | Situação | Nota |
 |---|---|---|---|
-| CI1 | Como usar o cupom da Cicatribem | "cupom cicatribem", "cicatribem cupom de desconto" | Teste e print de 04/12 prontos no #1762 |
-| CI6 | Clareador Cicatribem: como usar no rosto, na axila e na virilha, e o que tem na fórmula | "clareador composição", "como usar na virilha", "tem hidroquinona", "grávida pode usar", "serum ou creme" | A busca mais forte da marca. **A fórmula tem uma fragrância proibida pela Anvisa, com prazo até dezembro de 2027: o Bruno decide como o texto trata** |
-| CI3 | Cicatribem é confiável? | "site cicatribem é confiável", "original e falso", "da shopee é confiável", "vende em farmácia" | Falta ler os marketplaces |
-| CI2 | Cicatribem no Reclame Aqui | "cicatribem reclame aqui", também por produto | Regular, 6,8 em 04/12 |
-| CI5 | Cicatribem é boa? | "é bom", "funciona", "é uma marca boa" | A marca e qual produto serve para quê; o clareador fica na CI6 e as estrias, na CI7 |
-| CI7 | Creme para estrias da Cicatribem: como usar e como funciona o Desafio 90 Dias | "estrias funciona", "estrias como usar", "estrias composição", "estrias gestante" | Fórmula sem a fragrância proibida |
-| CI4 | Cupom Cicatribem na primeira compra | "cicatribem cupom primeira compra" | Responde com o nosso código |
-| CI8 | Cicatribem ou Rosa Selvagem | "cicatribem ou rosa selvagem qual o melhor" | Reserva: sai depois da CI6, com as fichas da Rosa Selvagem lidas |
+| CI1 | Como usar o cupom da Cicatribem | Pode ter briefing | Pede teste novo: a cesta de 04/12 tem o Creme Clareador |
+| CI2 | Cicatribem no Reclame Aqui | Pode ter briefing | Regular, 6,8 em 04/12; a entrega é a principal queixa |
+| CI4 | Cupom Cicatribem na primeira compra | Pode ter briefing | Exemplos sem os três produtos |
+| CI7 | Desafio 90 Dias da Cicatribem: como funciona o reembolso do creme para estrias | Pode ter briefing | Perguntar à parceira se pedido com cupom participa |
+| CI3 | Cicatribem é confiável? | Espera a parceira | Não dá para responder sem tratar dos cancelamentos |
+| CI6 | Clareador Cicatribem: o que o rótulo diz | Espera a parceira | A busca mais forte da marca; creme e sérum separados |
+| CI5 | Cicatribem é boa? | Espera a parceira | Os produtos mais buscados são os dos processos cancelados |
+| CI8 | Cicatribem ou Rosa Selvagem | Reserva | Depois da CI6 |
 
-Fora: Black Friday (passou e não tem busca), Cicatricure, Eucerin e Bioderma (um par por artigo, depois da CI8).
+Fora: Natal 2026 (sem busca e com prazo de entrega que passa do Natal), Black Friday (passou), Cicatricure, Eucerin e Bioderma (um par por artigo, depois da CI8).
 
 **Arm Fitness, pacote de entrada (01/12/2026): AF1 a AF6 com GO do Bruno em 01/12, na seção 1.** Pacote de entrada mais Natal, sem Black Friday. Dossiê em [[Arm-Fitness]]; autocompletar em [[Pesquisas-de-Pauta]] (Arm Fitness).
 
