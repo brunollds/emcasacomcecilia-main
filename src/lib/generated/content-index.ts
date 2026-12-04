@@ -398293,6 +398293,1102 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1656,
+    "slug": "cupom-cicatribem-como-usar",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "title": "Como usar o cupom EMCASACOMCECILIA na Cicatribem",
+    "seoTitle": "Como usar o cupom EMCASACOMCECILIA na Cicatribem",
+    "type": "Guia & Cupons",
+    "description": "Onde digitar o cupom da Cicatribem, como ele soma com o desconto por quantidade e quanto fica o pedido com uma, duas, três ou quatro unidades do mesmo creme.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cicatribem, para cliente novo e antigo. Veja onde digitar no carrinho e quanto fica levar mais de uma unidade.",
+    "image": "/images/reviews/cicatribem/cupom-cicatribem-como-usar-capa.webp",
+    "imageAlt": "Bisnagas do Creme Clareador e do Regenerador Dérmico da Cicatribem em fotos oficiais, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta Onde digitar o cupom e quanto fica?",
+    "cta": {
+      "text": "Abra a Cicatribem pelo botão, escolha o creme e vá para o carrinho. Digite EMCASACOMCECILIA em “Código de desconto”, clique em Aplicar e confira o total.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas da loja e um carrinho nosso com o código, sem comprar e sem usar os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-cicatribem-primeira-compra"
+      },
+      {
+        "slug": "clareador-cicatribem-como-usar"
+      },
+      {
+        "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF no site da loja, e o desconto por quantidade ainda entra por cima quando você leva mais de uma unidade. Digite o código em “Código de desconto” no carrinho, clique em Aplicar e confira o total antes de fechar o pedido."
+        ]
+      },
+      {
+        "heading": "Onde digitar o cupom na Cicatribem",
+        "paragraphs": [
+          "O código entra na gaveta “Seu carrinho”, que abre quando você clica em comprar. Vale para cliente novo e para quem já comprou."
+        ],
+        "bullets": [
+          "**1.** Escolha o produto e a quantidade e clique em “Comprar agora”.",
+          "**2.** A loja oferece um item extra. Se não quiser, clique em “Não quero, seguir sem”.",
+          "**3.** Na gaveta do carrinho, digite EMCASACOMCECILIA no campo “Código de desconto”.",
+          "**4.** Clique em “Aplicar” e confira se o valor dos produtos baixou. Com mais de uma unidade, a linha de desconto pode já estar lá por causa do desconto por quantidade.",
+          "**5.** Siga para o checkout e confira o total antes de pagar. O código continua aplicado lá."
+        ],
+        "postParagraphs": [
+          "Se o desconto não aparecer, confira se o código está escrito tudo junto, sem espaço, e se a linha de desconto mostra um valor. Sem valor abatido, o código não entrou."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
+            "alt": "Resumo do checkout da Cicatribem com o código EMCASACOMCECILIA aplicado, o desconto de 6% por 2 unidades e o total de R$ 333,09",
+            "caption": "Pedido com um kit e um creme avulso: de R$ 393,72 para R$ 333,09 com o código e o desconto por quantidade. Print nosso.",
+            "objectFit": "contain",
+            "aspectRatio": 0.883
+          }
+        ]
+      },
+      {
+        "heading": "Quanto fica: uma, duas, três ou quatro unidades",
+        "paragraphs": [
+          "No nosso carrinho, o EMCASACOMCECILIA somou com o desconto por quantidade quando colocamos mais de uma unidade do mesmo creme: o código de 10% entra primeiro e o desconto por quantidade (6% com duas, 12% com três e 18% com quatro) vem depois, sobre o que sobrou.",
+          "Os carrinhos abaixo são de um mesmo creme, o Regenerador Dérmico para estrias, a R$ 159,90 cada. O Creme Clareador, no mesmo preço, deu os mesmos totais."
+        ],
+        "simulator": {
+          "title": "Simulador: o carrinho da Cicatribem com o código, por quantidade",
+          "scenarios": [
+            {
+              "label": "1 unidade",
+              "lines": [
+                {
+                  "label": "Subtotal",
+                  "value": "R$ 159,90"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 15,99",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 143,91",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "2 unidades",
+              "lines": [
+                {
+                  "label": "Subtotal",
+                  "value": "R$ 319,80"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 31,98",
+                  "highlight": true
+                },
+                {
+                  "label": "6% OFF - 2 UNIDADES",
+                  "value": "− R$ 17,26"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 270,56",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "3 unidades",
+              "lines": [
+                {
+                  "label": "Subtotal",
+                  "value": "R$ 479,70"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 47,97",
+                  "highlight": true
+                },
+                {
+                  "label": "12% OFF - 3 UNIDADES",
+                  "value": "− R$ 51,80"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 379,93",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "4 unidades",
+              "lines": [
+                {
+                  "label": "Subtotal",
+                  "value": "R$ 639,60"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 63,96",
+                  "highlight": true
+                },
+                {
+                  "label": "18% OFF - 4 UNIDADES",
+                  "value": "− R$ 103,61"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 472,03",
+              "note": "Visto no carrinho, antes do frete."
+            }
+          ]
+        },
+        "postParagraphs": [
+          "Por unidade, o creme sai a R$ 143,91 com uma, R$ 135,28 com duas, R$ 126,64 com três e R$ 118,01 com quatro."
+        ]
+      },
+      {
+        "heading": "O que soma com o código e o que não soma",
+        "paragraphs": [
+          "O EMCASACOMCECILIA soma com o desconto por quantidade, como na conta acima, e com os kits em promoção. Nos kits Duplinha, que juntam o esfoliante corporal ao creme clareador ou ao creme para estrias, o código tirou R$ 23,38 dos R$ 233,82 do kit e o pedido fechou em R$ 210,44. No Kit Manchas Zero, com o creme clareador e o protetor solar mineral, foram R$ 25,18 de R$ 251,82, e o total ficou em R$ 226,64. O preço de kit muda com a campanha da loja, então vale o que o carrinho mostrar no seu dia.",
+          "O que não soma é o cupom que vem do cashback da loja. Pelo regulamento do cashback, o resgate não é cumulativo com outros cupons, salvo indicação em contrário. Na compra com o EMCASACOMCECILIA, conte com um benefício só."
+        ]
+      },
+      {
+        "heading": "O frete depois do cupom",
+        "paragraphs": [
+          "As condições de frete da Cicatribem não têm frete grátis fixo: cobram R$ 4,90 no Sul, no Sudeste e no Centro-Oeste, para pedidos acima de R$ 124,90, e R$ 9,90 no Norte e no Nordeste, acima de R$ 199. Abaixo desses valores, o frete é cotado. Em campanha, a loja às vezes anuncia frete grátis nas páginas; o que vale é o frete que o checkout mostra.",
+          "O valor que conta é o total depois dos descontos. Um pedido que passa de R$ 124,90 sem o cupom e fica abaixo com ele pode perder o frete reduzido, e o frete só aparece quando você informa o endereço no checkout. Olhe o total entregue antes de pagar."
+        ]
+      },
+      {
+        "heading": "Quantas unidades levar",
+        "emphasis": "Vai usar pela primeira vez? Comece com uma unidade. O preço por pote cai com mais unidades, mas só compensa para quem vai usar todas.",
+        "paragraphs": [
+          "A conta favorece quem leva quatro, mas o desconto só vale a pena para o creme que você vai de fato terminar. Para a primeira compra, o que muda entre um creme, um kit e três unidades está no guia da [primeira compra com o código](/reviews/cupom-cicatribem-primeira-compra)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Onde coloco o cupom da Cicatribem? Na gaveta “Seu carrinho”, no campo “Código de desconto”: digite EMCASACOMCECILIA e clique em Aplicar. A linha de desconto mostra quanto saiu do pedido, e o código continua aplicado no checkout.",
+          "O EMCASACOMCECILIA soma com kit em promoção? Soma. No Kit Duplinha, de creme e esfoliante, os R$ 233,82 do kit caíram para R$ 210,44 com o código. O preço do kit pode mudar, então confira o total no carrinho.",
+          "O cupom vale para quem já é cliente? Vale. O EMCASACOMCECILIA na Cicatribem serve para cliente novo e para quem já comprou.",
+          "A Cicatribem tem frete grátis? Não de forma fixa, só em campanha. Pelas condições de frete, ele é de R$ 4,90 no Sul, no Sudeste e no Centro-Oeste acima de R$ 124,90, e de R$ 9,90 no Norte e no Nordeste acima de R$ 199. Abaixo disso, a loja cota o frete, e o valor conta depois do desconto."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1657,
+    "slug": "clareador-cicatribem-como-usar",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "type": "Guia",
+    "title": "Clareador Cicatribem: como usar e qual escolher?",
+    "seoTitle": "Clareador Cicatribem: como usar e qual escolher?",
+    "description": "O creme e o sérum clareador da Cicatribem lado a lado: onde passar cada um, como começar sem irritar a pele, o que tem na fórmula e quanto fica com o cupom.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF no clareador da Cicatribem. Veja a diferença entre o creme e o sérum e como usar no rosto, na axila e na virilha.",
+    "image": "/images/reviews/cicatribem/clareador-cicatribem-como-usar-capa.webp",
+    "imageAlt": "Bisnaga do Creme Clareador e frasco do Sérum Clareador Íntimo da Cicatribem em fotos oficiais, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta Clareador: creme ou sérum?",
+    "cta": {
+      "text": "Veja o creme e o sérum no site da Cicatribem. No carrinho, digite EMCASACOMCECILIA em “Código de desconto” para aplicar 10% OFF.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas e os rótulos da loja e um carrinho nosso com o código; não usamos os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+      },
+      {
+        "slug": "cupom-cicatribem-como-usar"
+      },
+      {
+        "slug": "cicatribem-e-confiavel"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer um produto só para o rosto, a axila e a virilha: o creme cobre as três áreas.",
+        "Você já tem o hábito de passar protetor solar todo dia e topa passar o clareador só à noite."
+      ],
+      "skipIf": [
+        "Você está grávida ou amamentando: a loja diz que o creme não é indicado, e o sérum pede conversa com o seu médico antes.",
+        "Sua pele está irritada ou recém-depilada: espere ela se acalmar antes de começar.",
+        "Você não vai usar protetor solar: sem ele, o tratamento perde o sentido."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Escolha o creme se quer um produto só para o rosto, a axila e a virilha. O sérum é para a virilha, a axila e a parte externa da área íntima. Os dois são de uso noturno: escolha pela área onde você quer aplicar e, de manhã, lave a pele e passe protetor solar."
+        ]
+      },
+      {
+        "heading": "Creme ou sérum: a diferença",
+        "paragraphs": [
+          "Os dois são da linha de clareadores da Cicatribem e custam o mesmo na página. A diferença está em onde cada um vai: o creme é mais abrangente, e o sérum é feito para a região íntima, em gotas."
+        ],
+        "comparisonTable": {
+          "caption": "Como cada produto aparece na página da loja.",
+          "headers": [
+            "",
+            "Creme Clareador",
+            "Sérum Clareador Íntimo"
+          ],
+          "rows": [
+            [
+              "Onde usar",
+              "Rosto, axila, virilha, joelho, cotovelo e pele externa da área íntima",
+              "Pele externa da área íntima, virilha e axila"
+            ],
+            [
+              "Como aplicar",
+              "À noite; na primeira semana, em dias alternados, depois todo dia (nas olheiras, uma vez por semana)",
+              "3 a 4 gotas na pele limpa e seca, à noite"
+            ],
+            [
+              "Tamanho",
+              "60 g",
+              "30 ml"
+            ],
+            [
+              "Preço na página",
+              "R$ 159,90",
+              "R$ 159,90"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/clareador-cicatribem-creme-quadrada.webp",
+            "alt": "Bisnaga do Creme Clareador da Cicatribem, em foto oficial do produto",
+            "caption": "O Creme Clareador, de 60 g. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/clareador-dermico-cicatribem-60g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          },
+          {
+            "src": "/images/reviews/cicatribem/clareador-cicatribem-serum-quadrada.webp",
+            "alt": "Frasco do Sérum Clareador Íntimo da Cicatribem, em foto oficial do produto",
+            "caption": "O Sérum Clareador Íntimo, de 30 ml. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/serum-clareador-intimo-cicatribem-30ml?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          }
+        ]
+      },
+      {
+        "heading": "Como começar sem irritar a pele",
+        "paragraphs": [
+          "O que mais se esquece é o protetor solar: a loja o chama de obrigatório durante o tratamento, e ele faz parte do modo de uso. Todo dia, de manhã, depois de lavar a pele.",
+          "No creme, a loja pede dias alternados na primeira semana, e depois todos os dias; nas olheiras, só uma vez por semana. No sérum, são 3 a 4 gotas na pele limpa e seca, à noite.",
+          "Os dois têm perfume na fórmula. Quem tem pele sensível faz um teste numa área pequena antes de passar na região toda."
+        ]
+      },
+      {
+        "heading": "No rosto, na axila e na virilha",
+        "bullets": [
+          "**Rosto:** só o creme, à noite, e protetor solar no dia seguinte. Nas olheiras, a loja pede uma vez por semana, só na pele ao redor dos olhos, sem tocar as pálpebras.",
+          "**Axila e virilha:** nunca na pele recém-depilada. Quem faz depilação a laser suspende 3 dias antes e volta 3 dias depois, como a loja pede.",
+          "**Área íntima:** só na pele externa e seca. Nenhum dos dois vai em mucosa."
+        ]
+      },
+      {
+        "heading": "O que tem na fórmula",
+        "paragraphs": [
+          "O creme traz os ácidos glicólico, kójico e fítico, a nicotinamida e o extrato de picão-preto, além de perfume. O sérum tem nicotinamida, ácido tranexâmico, vitamina C na forma de ascorbil glucosídeo, peptídeos e perfume.",
+          "Quem procura hidroquinona não a encontra na lista de ingredientes que a loja publica, em nenhum dos dois."
+        ]
+      },
+      {
+        "heading": "Funciona?",
+        "paragraphs": [
+          "A loja indica os dois para manchas e tom desigual da pele, e o resultado varia de pessoa para pessoa. Não usamos os produtos, então não há relato nosso para dar.",
+          "Melasma, ou mancha que muda de cor, forma ou tamanho, é assunto para o dermatologista antes de qualquer creme."
+        ]
+      },
+      {
+        "heading": "Gestação e amamentação",
+        "paragraphs": [
+          "A loja diz que o creme não é indicado na gestação e na amamentação. Com o sérum, converse com o seu médico antes de usar."
+        ]
+      },
+      {
+        "heading": "Quanto fica com o cupom",
+        "paragraphs": [
+          "Um creme sai por R$ 143,91 com o EMCASACOMCECILIA, que dá 10% OFF na Cicatribem e entra no campo “Código de desconto” do carrinho. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. O mesmo vale para o sérum, que custa o mesmo na página.",
+          "Os kits entram na conta com o código por cima do preço da loja. Valores do carrinho, antes do frete:"
+        ],
+        "comparisonTable": {
+          "caption": "Contas do carrinho com o código, antes do frete. O preço dos kits pode mudar.",
+          "headers": [
+            "Kit",
+            "Preço na loja",
+            "Com o EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "Creme clareador e Protetor Solar FPS 50",
+              "R$ 251,82",
+              "R$ 226,64"
+            ],
+            [
+              "Creme clareador e Esfoliante Corporal",
+              "R$ 233,82",
+              "R$ 210,44"
+            ]
+          ]
+        },
+        "emphasis": "Ainda não tem protetor solar para o rosto? O kit com o protetor faz mais sentido que levar dois cremes. Se já tem, comece com uma unidade e veja como a pele reage.",
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/clareador-cicatribem-kit-protetor-quadrada.webp",
+            "alt": "Kit Manchas Zero da Cicatribem, com o creme clareador e o Protetor Solar Mineral FPS 50, em foto oficial",
+            "caption": "O kit com o creme clareador e o protetor FPS 50. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/kit-manchas-zero-protetor-solar-mineral-clareador-de-manchas?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          }
+        ],
+        "postParagraphs": [
+          "Se o seu caso são estrias, veja o [creme para estrias da Cicatribem e o Desafio 90 Dias](/reviews/creme-para-estrias-cicatribem-desafio-90-dias). O passo a passo do código no carrinho está em [como usar o cupom da Cicatribem](/reviews/cupom-cicatribem-como-usar)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O clareador da Cicatribem tem hidroquinona? A hidroquinona não aparece na lista de ingredientes que a loja publica, nem no creme nem no sérum.",
+          "Grávida pode usar o clareador Cicatribem? A loja diz que o creme não é indicado na gestação e na amamentação. Com o sérum, converse com o seu médico antes.",
+          "Posso usar o clareador todo dia? No creme, a loja pede dias alternados na primeira semana, depois todos os dias. Nas olheiras, só uma vez por semana. No sérum, a aplicação é à noite, com 3 a 4 gotas, e de manhã vai protetor solar nas áreas expostas ao sol.",
+          "Posso usar o clareador depois de depilar? Não na pele recém-depilada. Quem faz laser suspende 3 dias antes e volta 3 dias depois.",
+          "Qual é melhor, o creme ou o sérum clareador? Depende da área: o creme vai no rosto, na axila, na virilha, no joelho e no cotovelo; o sérum é para a virilha, a axila e a pele externa da área íntima. Os dois custam o mesmo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1658,
+    "slug": "cicatribem-reclame-aqui-nota-reputacao",
+    "locale": "pt",
+    "category": "confianca-reputacao",
+    "reviewKind": "editorial",
+    "bodyDatesReason": "reclame-aqui",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "title": "Cicatribem no Reclame Aqui: por que a reputação é Regular?",
+    "seoTitle": "Cicatribem no Reclame Aqui: nota e reclamações",
+    "type": "Análise de Reputação",
+    "description": "A nota da Cicatribem no Reclame Aqui, quantas reclamações a loja resolve, por que a entrega é a queixa mais comum e o que fazer se o seu pedido atrasar.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cicatribem. Antes de comprar, veja a nota da loja no Reclame Aqui e o que mais gera reclamação.",
+    "image": "/images/reviews/cicatribem/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+    "imageAlt": "Creme Clareador e Protetor Solar FPS 50 da Cicatribem em foto oficial, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e o título Nota no Reclame Aqui e queixas",
+    "cta": {
+      "text": "Se a Cicatribem faz sentido para a sua compra, abra o site pelo botão e digite EMCASACOMCECILIA em “Código de desconto”, no carrinho.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com o perfil público da Cicatribem no Reclame Aqui e as páginas da loja. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "cicatribem-e-confiavel"
+      },
+      {
+        "slug": "cupom-cicatribem-como-usar"
+      },
+      {
+        "slug": "clareador-cicatribem-como-usar"
+      }
+    ],
+    "updatedAt": "2026-12-04",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Cicatribem tem reputação Regular e nota 6,8 no Reclame Aqui, nos últimos seis meses. A loja respondeu a 99% das reclamações, e, entre as avaliadas pelos consumidores, cerca de três em cada quatro foram consideradas resolvidas. A queixa mais comum é pedido que não chegou, então compre com folga de prazo."
+        ]
+      },
+      {
+        "heading": "A nota em números",
+        "paragraphs": [
+          "O perfil da Cicatribem no Reclame Aqui tem duas abas que ajudam aqui: os últimos seis meses (de 01/06 a 30/11/2026) e os últimos doze meses (de 01/12/2025 a 30/11/2026). A reputação é Regular nas duas, e a diferença entre elas é grande."
+        ],
+        "comparisonTable": {
+          "caption": "Indicadores da Cicatribem no Reclame Aqui nas abas de seis e de doze meses.",
+          "headers": [
+            "Indicador",
+            "6 meses",
+            "12 meses"
+          ],
+          "rows": [
+            [
+              "Reputação e nota",
+              "Regular, 6,8",
+              "Regular, 6,2"
+            ],
+            [
+              "Reclamações recebidas",
+              "922",
+              "2.254"
+            ],
+            [
+              "Respondidas",
+              "99%",
+              "91,1%"
+            ],
+            [
+              "Resolvidas",
+              "76,8%",
+              "71,2%"
+            ],
+            [
+              "Voltariam a fazer negócio",
+              "49,7%",
+              "46,6%"
+            ],
+            [
+              "Reclamações avaliadas",
+              "328",
+              "758"
+            ],
+            [
+              "Nota média do consumidor",
+              "5",
+              "4,33"
+            ],
+            [
+              "Tempo médio de resposta",
+              "3 dias e 6 horas",
+              "77 dias e 10 horas"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade do produto. Sem o total de pedidos da loja no mesmo período, o número de reclamações não vira taxa: não dá para dizer se 922 é muito ou pouco para o tamanho da operação."
+        ]
+      },
+      {
+        "heading": "A nota melhorou nos últimos meses",
+        "paragraphs": [
+          "No histórico do perfil, a reputação ficou em Ruim em junho e julho e passou a Regular de agosto em diante. A resposta também ficou bem mais rápida: nos seis meses, a Cicatribem levou em média 3 dias e 6 horas para responder, contra 77 dias e 10 horas na janela de doze meses.",
+          "Isso é uma melhora, não uma reputação boa. Regular, com 6,8, quer dizer que ainda há muita reclamação sem solução, e menos da metade das pessoas que avaliaram diz que voltaria a comprar."
+        ]
+      },
+      {
+        "heading": "O que mais gera reclamação",
+        "paragraphs": [
+          "Nos seis meses, os dois motivos principais são “Produto não recebido” e “Atraso na entrega”. Na aba geral, que reúne até três anos, “Produto não recebido” sozinho responde por 34,72% dos problemas registrados.",
+          "Ou seja, a queixa dominante é de logística, não de uma linha de produto específica. É o ponto que mais pesa na decisão de comprar com ou sem pressa."
+        ]
+      },
+      {
+        "heading": "Como se proteger de um atraso",
+        "paragraphs": [
+          "O prazo que a loja informa tem duas partes: de 3 a 5 dias úteis para faturar e despachar o pedido e, pelas perguntas frequentes do site, de 7 a 15 dias úteis de entrega. Somadas, as duas partes podem passar de três semanas.",
+          "Alguns cuidados ajudam:"
+        ],
+        "bullets": [
+          "**Folga de prazo.** Se o produto tem data marcada, como viagem ou presente, compre com bastante antecedência.",
+          "**Endereço.** Confira o CEP, o número e o complemento antes de pagar.",
+          "**Número do pedido.** Guarde o e-mail de confirmação e o número do pedido.",
+          "**Rastreio.** A loja tem uma página de rastreio em rastreio.cicatribem.com.br, em que você acompanha o pedido pelo CPF."
+        ]
+      },
+      {
+        "heading": "Se o pedido não chegar",
+        "paragraphs": [
+          "Comece pelo atendimento da própria loja, com o número do pedido à mão, e peça uma posição do envio. Guarde os prints e as respostas. Se o prazo informado passou e a loja não resolve, aí sim registre a reclamação no Reclame Aqui, que é o canal em que a loja costuma responder.",
+          "Se você ainda está dentro dos 7 dias corridos do recebimento e quer desistir da compra, o reembolso sai em até 10 dias úteis."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-quadrada.webp",
+            "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias de 150 g, em foto oficial da loja",
+            "caption": "Regenerador Dérmico, creme para estrias de 150 g. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          }
+        ]
+      },
+      {
+        "heading": "Vale comprar na Cicatribem?",
+        "emphasis": "Pelo Reclame Aqui, dá para comprar no site da Cicatribem, mas com folga de prazo e o número do pedido guardado: a entrega é a maior queixa.",
+        "paragraphs": [
+          "A loja responde quase tudo e a nota vem subindo, mas a reputação segue Regular, e o problema recorrente é o pedido que demora ou não chega. Se você tem data marcada, confira a previsão de entrega para o seu CEP antes de pagar.",
+          "Se decidir comprar, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF no site oficial. Quem é a empresa, qual é o endereço certo e como funciona a troca está em [a Cicatribem é confiável?](/reviews/cicatribem-e-confiavel)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A Cicatribem responde no Reclame Aqui? Sim. Nos últimos seis meses, respondeu a 99% das 922 reclamações, em média em 3 dias e 6 horas.",
+          "Qual é a nota da Cicatribem no Reclame Aqui? Reputação Regular, com nota 6,8 de 10 nos últimos seis meses e 6,2 nos últimos doze.",
+          "Quanto demora a entrega da Cicatribem? A loja informa de 3 a 5 dias úteis para faturar e despachar e de 7 a 15 dias úteis de entrega. O rastreio fica em rastreio.cicatribem.com.br, pelo CPF.",
+          "Como cancelo uma compra da Cicatribem? Em até 7 dias corridos do recebimento você pode desistir da compra, e o reembolso sai em até 10 dias úteis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1659,
+    "slug": "cicatribem-e-confiavel",
+    "locale": "pt",
+    "title": "Cicatribem é confiável?",
+    "seoTitle": "Cicatribem é confiável? Entrega, troca e site oficial",
+    "type": "Editorial",
+    "category": "confianca-reputacao",
+    "reviewKind": "editorial",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "description": "Quem está por trás da Cicatribem, qual é o site oficial, como conferir o vendedor em marketplace e o que a loja promete de entrega, troca e reembolso.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF no site da Cicatribem. Veja quem é a empresa, qual é o site oficial, como funciona a troca e quanto demora a entrega.",
+    "image": "/images/reviews/cicatribem/cicatribem-e-confiavel-capa.webp",
+    "imageAlt": "Frasco do Sérum Clareador Íntimo e bisnaga do Regenerador Dérmico da Cicatribem em fotos oficiais, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta É confiável?",
+    "cta": {
+      "text": "Se a Cicatribem faz sentido para a sua compra, abra o site oficial pelo botão e digite EMCASACOMCECILIA em “Código de desconto”, no carrinho.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com o perfil público do Reclame Aqui, as páginas da loja, a base pública da Receita e a busca do Mercado Livre. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "cicatribem-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "cupom-cicatribem-primeira-compra"
+      },
+      {
+        "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+      }
+    ],
+    "updatedAt": "2026-12-04",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Cicatribem é uma empresa ativa desde 2020, com sede em Osasco (SP), e o site oficial é cicatribem.com.br. Você tem 7 dias corridos a partir do recebimento para desistir da compra. Compre com folga, porque a entrega é a principal reclamação dos clientes."
+        ]
+      },
+      {
+        "heading": "Quem é a empresa por trás da Cicatribem",
+        "paragraphs": [
+          "Pela base pública da Receita Federal, a Cicatribem é o nome fantasia da Facco e F Comércio de Cosméticos, com CNPJ 39.420.373/0001-57, em atividade desde 14/10/2020 e com sede em Osasco, na Grande São Paulo. Nos termos de uso da loja, a razão social aparece como FACCO E F Comércio de Cosméticos e Suplemento e Serviços EIRELI, com o mesmo CNPJ.",
+          "O mesmo CNPJ é o do perfil da Cicatribem no Reclame Aqui. Sobre a reputação, a nota hoje é Regular, e a entrega é a maior queixa: os números estão em [Cicatribem no Reclame Aqui](/reviews/cicatribem-reclame-aqui-nota-reputacao)."
+        ]
+      },
+      {
+        "heading": "O site é oficial?",
+        "paragraphs": [
+          "O endereço da loja oficial é cicatribem.com.br. É nele que valem o código de desconto e o Desafio 90 Dias, a garantia de reembolso que a loja oferece para o Regenerador Dérmico, com regras próprias, como pedido de três unidades ou mais.",
+          "Para conferir o código, abra o site, coloque o produto no carrinho e digite EMCASACOMCECILIA no campo “Código de desconto”. O resumo do pedido mostra a linha do desconto com o código, como neste print de um pedido com um kit e um creme avulso."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
+            "alt": "Resumo do checkout da Cicatribem com o código EMCASACOMCECILIA aplicado e o desconto de 6% para duas unidades",
+            "caption": "Resumo do checkout com o EMCASACOMCECILIA aplicado. Print nosso.",
+            "objectFit": "contain",
+            "aspectRatio": 0.883
+          }
+        ]
+      },
+      {
+        "heading": "E nos marketplaces: Mercado Livre, Shopee e TikTok?",
+        "paragraphs": [
+          "No Mercado Livre, os anúncios que vimos com o selo “Loja oficial” identificavam o vendedor como “CICATRIBEM por SARKY”. Também aparecem anúncios de outros vendedores, sem selo, e de vendedores internacionais. Confira o selo e o nome do vendedor no anúncio antes de pagar.",
+          "Na Shopee e no TikTok, não conferimos o perfil de nenhuma loja da marca, então não dá para afirmar se existe loja oficial por lá. O que vale em qualquer marketplace é conferir o nome do vendedor e se há um selo de loja oficial, antes de pagar.",
+          "O cupom EMCASACOMCECILIA e o Desafio 90 Dias valem só no site oficial. Compra em marketplace não entra em nenhum dos dois."
+        ]
+      },
+      {
+        "heading": "Entrega, troca e reembolso",
+        "paragraphs": [
+          "A loja informa de 3 a 5 dias úteis para faturar e despachar o pedido e, pelas perguntas frequentes do site, de 7 a 15 dias úteis de entrega. O rastreio fica em rastreio.cicatribem.com.br, pelo CPF."
+        ],
+        "bullets": [
+          "**Desistência.** Em até 7 dias corridos do recebimento da compra.",
+          "**Reembolso.** Em até 10 dias úteis, ou troca por outro produto em estoque.",
+          "**Prazo de entrega.** Somados o despacho e a entrega, o pedido pode passar de três semanas: compre com folga se tiver data marcada."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/clareador-cicatribem-creme-quadrada.webp",
+            "alt": "Bisnaga do Creme Clareador da Cicatribem de 60 g, em foto oficial da loja",
+            "caption": "Creme Clareador de 60 g, um dos produtos mais procurados da marca. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/clareador-dermico-cicatribem-60g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          }
+        ]
+      },
+      {
+        "heading": "A Cicatribem vende em farmácia?",
+        "paragraphs": [
+          "A loja não lista farmácias nem redes revendedoras. Se você procura a marca em farmácia, confirme com o próprio estabelecimento.",
+          "Cicatricure é outra marca. Os nomes se confundem na busca, mas a Cicatribem é a da empresa descrita acima, de cicatribem.com.br."
+        ]
+      },
+      {
+        "heading": "Vale comprar na Cicatribem?",
+        "emphasis": "Para comprar com mais segurança, vá ao site cicatribem.com.br, confira o CNPJ no rodapé e compre com folga de prazo: a entrega é a parte que mais dá dor de cabeça.",
+        "paragraphs": [
+          "Os dados públicos mostram uma empresa identificável, com CNPJ, razão social e canal de rastreio. O ponto de atenção é a entrega, que lidera as reclamações no Reclame Aqui.",
+          "Se decidir comprar, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF no site oficial."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o site oficial da Cicatribem? É cicatribem.com.br. O cupom e o Desafio 90 Dias valem só nele.",
+          "A Cicatribem vende em farmácia? A loja não lista farmácias. Confirme com o estabelecimento antes de comprar.",
+          "Cicatribem e Cicatricure são a mesma marca? Não. São marcas diferentes, com nomes parecidos.",
+          "Quanto tempo tenho para devolver? Você pode desistir da compra em até 7 dias corridos do recebimento, e o reembolso sai em até 10 dias úteis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1660,
+    "slug": "cupom-cicatribem-primeira-compra",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "title": "Cupom Cicatribem na primeira compra: quanto fica?",
+    "seoTitle": "Cupom Cicatribem na primeira compra: quanto fica?",
+    "type": "Guia & Cupons",
+    "description": "Quanto fica a primeira compra na Cicatribem com um creme, com um kit ou com três unidades, e por que a escolha do primeiro pedido pode dar direito a reembolso.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF na primeira compra da Cicatribem e nas seguintes. Veja quanto fica começar com um creme, um kit ou três unidades.",
+    "image": "/images/reviews/cicatribem/cupom-cicatribem-primeira-compra-capa.webp",
+    "imageAlt": "Bisnaga do Creme Clareador da Cicatribem em foto oficial, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e a pergunta Primeira compra: quanto fica?",
+    "cta": {
+      "text": "Abra a Cicatribem pelo botão, escolha o primeiro pedido e vá para o carrinho. Digite EMCASACOMCECILIA em “Código de desconto”, clique em Aplicar e confira o total.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas da loja e um carrinho nosso com o código, sem comprar e sem usar os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-cicatribem-como-usar"
+      },
+      {
+        "slug": "creme-para-estrias-cicatribem-desafio-90-dias"
+      },
+      {
+        "slug": "cicatribem-e-confiavel"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Sim, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF na primeira compra e nas seguintes. O Desafio 90 Dias exige pelo menos três unidades do Regenerador Dérmico no primeiro pedido. Se pretende usar o cupom e participar do Desafio, confirme com a loja antes de pagar."
+        ]
+      },
+      {
+        "heading": "Três jeitos de começar",
+        "paragraphs": [
+          "O código dá 10% OFF em qualquer um dos três, e o que muda é o tamanho do primeiro pedido. Os valores abaixo são os do carrinho, com o código aplicado e antes do frete."
+        ],
+        "comparisonTable": {
+          "caption": "Primeiro pedido na Cicatribem com o EMCASACOMCECILIA, lido no carrinho, sem frete",
+          "headers": [
+            "Jeito de começar",
+            "Preço antes dos descontos do carrinho",
+            "Com o EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "Um creme (Regenerador Dérmico ou Creme Clareador)",
+              "R$ 159,90",
+              "R$ 143,91"
+            ],
+            [
+              "Kit Duplinha: creme para estrias + esfoliante corporal",
+              "R$ 233,82",
+              "R$ 210,44"
+            ],
+            [
+              "Três cremes para estrias",
+              "R$ 479,70",
+              "R$ 379,93"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Nos três cremes, o total já leva o desconto por quantidade da loja (12% com três unidades), que entra depois dos 10% do código. O preço do kit muda com a campanha, então vale o que o seu carrinho mostrar."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-quadrada.webp",
+            "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias de 150 g",
+            "caption": "Regenerador Dérmico, o creme para estrias de 150 g. Foto: Cicatribem.",
+            "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Onde digitar o código",
+        "paragraphs": [
+          "O código entra na gaveta “Seu carrinho”, no campo “Código de desconto”, com o botão “Aplicar”. A loja oferece um item extra antes dessa tela, e dá para seguir sem ele em “Não quero, seguir sem”. O passo a passo, com o print do checkout, está em [como usar o cupom EMCASACOMCECILIA na Cicatribem](/reviews/cupom-cicatribem-como-usar)."
+        ]
+      },
+      {
+        "heading": "Por que o primeiro pedido conta mais",
+        "emphasis": "Quem compra um creme para estrias agora e mais dois depois fica de fora do Desafio 90 Dias: a regra olha o primeiro pedido.",
+        "paragraphs": [
+          "O Desafio 90 Dias é um programa da própria Cicatribem para o creme para estrias. Ele pede três unidades ou mais num único pedido, feito na primeira compra no site oficial. Também pede que o uso comece em até 24 horas depois do recebimento, o envio de quatro fotos por e-mail e a devolução das bisnagas vazias. O frete da devolução é do cliente, e a loja pode contestar o pedido. Compra em marketplace não participa.",
+          "Não achamos uma regra que diga se o programa vale em pedido feito com cupom. Se o Desafio pesa na sua decisão, pergunte à loja antes de pagar. As regras completas estão no guia do [Desafio 90 Dias do creme para estrias da Cicatribem](/reviews/creme-para-estrias-cicatribem-desafio-90-dias). É um programa de reembolso da loja, com condições, e não uma promessa de resultado."
+        ]
+      },
+      {
+        "heading": "E na segunda compra?",
+        "paragraphs": [
+          "O mesmo código, com o mesmo 10% OFF. O EMCASACOMCECILIA na Cicatribem serve para cliente novo e para quem já comprou, então não há pressa em usar o código só no primeiro pedido. A pressa, se houver, é do Desafio 90 Dias, que só olha a primeira compra."
+        ]
+      },
+      {
+        "heading": "Se não gostar",
+        "paragraphs": [
+          "A política de reembolso da Cicatribem aceita troca ou desistência em até 7 dias corridos do recebimento, com reembolso em até 10 dias úteis ou troca por outro produto em estoque. Produto com defeito se resolve pelo contato com a equipe da loja."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Tem cupom de primeira compra na Cicatribem? O EMCASACOMCECILIA dá 10% OFF no site da loja já no primeiro pedido e continua valendo nos pedidos seguintes.",
+          "O cupom vale na segunda compra? Vale. O código é o mesmo e o desconto também, para quem já comprou.",
+          "Quanto fica um creme com o cupom? R$ 143,91, no carrinho, com o código aplicado e antes do frete. O preço sem o código é de R$ 159,90.",
+          "Posso desistir da primeira compra? Pode, em até 7 dias corridos do recebimento. A política de reembolso da loja prevê reembolso em até 10 dias úteis ou troca por produto em estoque."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1661,
+    "slug": "creme-para-estrias-cicatribem-desafio-90-dias",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "cicatribem",
+    "type": "Guia",
+    "title": "Cicatribem para estrias: como usar e pedir reembolso",
+    "seoTitle": "Cicatribem para estrias: como usar e pedir reembolso",
+    "description": "Como usar o creme para estrias da Cicatribem, o que tem na fórmula e as regras do Desafio 90 Dias, que permite pedir o reembolso a quem não vê resultado.",
+    "metaDescription": "EMCASACOMCECILIA dá 10% OFF no creme para estrias da Cicatribem. Veja como usar e o que o Desafio 90 Dias pede para devolver o dinheiro.",
+    "image": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+    "imageAlt": "Bisnaga do Regenerador Dérmico, o creme para estrias da Cicatribem, em foto oficial, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e o título Creme para estrias e o Desafio 90 Dias",
+    "cta": {
+      "text": "Veja o Regenerador Dérmico no site da Cicatribem. No carrinho, digite EMCASACOMCECILIA em “Código de desconto” para aplicar 10% OFF.",
+      "label": "Ir para a Cicatribem",
+      "url": "https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas e os rótulos da loja e um carrinho nosso com o código; não usamos os produtos. Somos parceiros da Cicatribem e podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "clareador-cicatribem-como-usar"
+      },
+      {
+        "slug": "cupom-cicatribem-primeira-compra"
+      },
+      {
+        "slug": "cicatribem-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você vai usar o creme por 90 dias e topa tirar as fotos nos dias certos.",
+        "Você quer comprar três unidades de uma vez e guardar as bisnagas vazias."
+      ],
+      "skipIf": [
+        "Você quer só testar: com uma unidade, você fica fora do Desafio.",
+        "Você não vai guardar as bisnagas nem tirar as fotos no prazo.",
+        "Você vai comprar em marketplace: lá o Desafio não vale."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Passe o creme de manhã e à noite, na pele limpa e seca. Se comprar três unidades no primeiro pedido e não vir resultado em 90 dias, você pode pedir o reembolso pelo Desafio 90 Dias, e a loja analisa as fotos antes de aprovar. Para isso, tire a primeira foto em até 24 horas depois de receber."
+        ]
+      },
+      {
+        "heading": "Como usar o creme para estrias",
+        "paragraphs": [
+          "O produto é o Regenerador Dérmico, de 150 g. A loja pede uma pequena quantidade, com movimentos circulares, de manhã e à noite, sobre a pele limpa e seca. O Esfoliante Corporal da marca é opcional."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-quadrada.webp",
+            "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias, em foto oficial do produto",
+            "caption": "O Regenerador Dérmico, de 150 g. Foto: Cicatribem.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
+          }
+        ]
+      },
+      {
+        "heading": "O que tem na fórmula",
+        "paragraphs": [
+          "A fórmula destaca os óleos de amêndoas, de rosa mosqueta e de pracaxi, e leva perfume. Quem tem pele sensível faz um teste numa área pequena antes.",
+          "A pergunta “funciona?” a loja responde assim: o creme é indicado para melhorar a aparência das estrias, e o resultado varia de pessoa para pessoa. É por isso que existe o Desafio 90 Dias."
+        ]
+      },
+      {
+        "heading": "O Desafio 90 Dias, passo a passo",
+        "paragraphs": [
+          "O Desafio permite pedir o reembolso do valor pago pelos cremes. A Cicatribem analisa as fotos e verifica se as regras foram cumpridas. Os passos abaixo são os do regulamento da loja:"
+        ],
+        "checklist": {
+          "title": "Desafio 90 Dias: o que fazer, em ordem",
+          "items": [
+            "Comprar três unidades ou mais num só pedido, no site oficial da Cicatribem.",
+            "Ser a primeira compra no site, com o CPF de quem vai participar (uma participação por CPF, a partir dos 18 anos).",
+            "Começar a usar em até 24 horas depois de receber.",
+            "Mandar por e-mail o nome completo, o CPF e a primeira foto da área escolhida (uma área só).",
+            "Enviar as fotos dos dias 30 e 60 para o mesmo e-mail.",
+            "No dia 90, enviar a foto final e o pedido de reembolso.",
+            "Depois da aprovação, enviar no mínimo três bisnagas vazias e as unidades lacradas que sobrarem."
+          ]
+        }
+      },
+      {
+        "heading": "O que faz perder o reembolso",
+        "paragraphs": [
+          "Comprar em marketplace, jogar fora as bisnagas ou deixar de enviar uma foto tira você do Desafio. A loja leva até 7 dias úteis para analisar as fotos e pode contestar o pedido se achar que houve melhora. O frete não volta: o reembolso é do valor pago pelos produtos.",
+          "E o cupom? O regulamento não fala de pedido com código. Se você quer usar o EMCASACOMCECILIA e o Desafio juntos, confirme com a loja antes de comprar."
+        ]
+      },
+      {
+        "heading": "Quanto fica com o cupom",
+        "paragraphs": [
+          "O EMCASACOMCECILIA dá 10% OFF na Cicatribem e entra no campo “Código de desconto” do carrinho. A loja ainda dá desconto por quantidade, e o código entra primeiro. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. As contas abaixo são do carrinho, antes do frete."
+        ],
+        "simulator": {
+          "title": "Simulador: Regenerador Dérmico com o código, por quantidade",
+          "scenarios": [
+            {
+              "label": "1 unidade",
+              "lines": [
+                {
+                  "label": "Regenerador Dérmico",
+                  "value": "R$ 159,90"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 15,99",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 143,91",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "2 unidades",
+              "lines": [
+                {
+                  "label": "2 Regeneradores Dérmicos",
+                  "value": "R$ 319,80"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 31,98",
+                  "highlight": true
+                },
+                {
+                  "label": "6% OFF - 2 UNIDADES",
+                  "value": "− R$ 17,26"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 270,56",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "3 unidades",
+              "lines": [
+                {
+                  "label": "3 Regeneradores Dérmicos",
+                  "value": "R$ 479,70"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 47,97",
+                  "highlight": true
+                },
+                {
+                  "label": "12% OFF - 3 UNIDADES",
+                  "value": "− R$ 51,80"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 379,93",
+              "note": "Visto no carrinho, antes do frete."
+            },
+            {
+              "label": "4 unidades",
+              "lines": [
+                {
+                  "label": "4 Regeneradores Dérmicos",
+                  "value": "R$ 639,60"
+                },
+                {
+                  "label": "EMCASACOMCECILIA (10%)",
+                  "value": "− R$ 63,96",
+                  "highlight": true
+                },
+                {
+                  "label": "18% OFF - 4 UNIDADES",
+                  "value": "− R$ 103,61"
+                }
+              ],
+              "totalLabel": "Total na Cicatribem",
+              "totalValue": "R$ 472,03",
+              "note": "Visto no carrinho, antes do frete."
+            }
+          ]
+        },
+        "emphasis": "Só quer experimentar? Compre uma. Se a ideia é tratar por três meses, leve as três no primeiro pedido, porque comprar aos poucos tira você do Desafio.",
+        "postParagraphs": [
+          "Se o seu caso é mancha na pele, veja o [clareador da Cicatribem, com o creme e o sérum lado a lado](/reviews/clareador-cicatribem-como-usar). Para a primeira compra, o passo a passo do código está em [primeira compra na Cicatribem](/reviews/cupom-cicatribem-primeira-compra) e em [como usar o cupom da Cicatribem](/reviews/cupom-cicatribem-como-usar)."
+        ]
+      },
+      {
+        "heading": "Grávida pode usar?",
+        "paragraphs": [
+          "Converse com o seu médico antes de usar, principalmente se você está grávida ou amamentando."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Quantas vezes por dia passar o creme para estrias da Cicatribem? A loja pede duas, de manhã e à noite, na pele limpa e seca.",
+          "Em quanto tempo posso pedir o reembolso do Desafio? No dia 90, com as fotos dos dias 30, 60 e 90 e as bisnagas vazias.",
+          "O Desafio 90 Dias vale na Shopee? Não: a loja pede compra no site oficial e que seja a primeira compra no site.",
+          "Pedido com o cupom participa do Desafio? O regulamento não fala de cupom. Confirme com a loja antes de comprar.",
+          "Grávida pode usar o creme para estrias? Converse com o seu médico antes de usar."
+        ]
+      }
+    ]
   }
 ];
 

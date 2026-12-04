@@ -25,7 +25,7 @@
   "type": "Guia",
   "title": "Cicatribem para estrias: como usar e pedir reembolso",
   "seoTitle": "Cicatribem para estrias: como usar e pedir reembolso",
-  "description": "Como usar o creme para estrias da Cicatribem, o que tem na fórmula e quais são as regras do Desafio 90 Dias, que devolve o dinheiro de quem não vê resultado.",
+  "description": "Como usar o creme para estrias da Cicatribem, o que tem na fórmula e as regras do Desafio 90 Dias, que permite pedir o reembolso a quem não vê resultado.",
   "metaDescription": "EMCASACOMCECILIA dá 10% OFF no creme para estrias da Cicatribem. Veja como usar e o que o Desafio 90 Dias pede para devolver o dinheiro.",
   "image": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
   "imageAlt": "Bisnaga do Regenerador Dérmico, o creme para estrias da Cicatribem, em foto oficial, com o logo da loja e o cupom EMCASACOMCECILIA no painel verde, e o título Creme para estrias e o Desafio 90 Dias",
@@ -62,7 +62,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Passe o creme de manhã e à noite, na pele limpa e seca. Se comprar três unidades no primeiro pedido e não vir resultado em 90 dias, você pode pedir o dinheiro de volta pelo Desafio 90 Dias. Para isso, tire a primeira foto em até 24 horas depois de receber."
+        "Passe o creme de manhã e à noite, na pele limpa e seca. Se comprar três unidades no primeiro pedido e não vir resultado em 90 dias, você pode pedir o reembolso pelo Desafio 90 Dias, e a loja analisa as fotos antes de aprovar. Para isso, tire a primeira foto em até 24 horas depois de receber."
       ]
     },
     {
@@ -72,12 +72,12 @@
       ],
       "images": [
         {
-          "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-quadrada.webp",
           "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias, em foto oficial do produto",
           "caption": "O Regenerador Dérmico, de 150 g. Foto: Cicatribem.",
           "objectFit": "contain",
           "aspectRatio": 1,
-          "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g"
+          "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA"
         }
       ]
     },
@@ -91,32 +91,32 @@
     {
       "heading": "O Desafio 90 Dias, passo a passo",
       "paragraphs": [
-        "O Desafio devolve o dinheiro de quem não vê resultado visível. As regras abaixo são as do regulamento da loja:"
+        "O Desafio permite pedir o reembolso do valor pago pelos cremes. A Cicatribem analisa as fotos e verifica se as regras foram cumpridas. Os passos abaixo são os do regulamento da loja:"
       ],
       "checklist": {
         "title": "Desafio 90 Dias: o que fazer, em ordem",
         "items": [
           "Comprar três unidades ou mais num só pedido, no site oficial da Cicatribem.",
-          "Ser a primeira compra no site: a loja pede que seja o primeiro pedido.",
-          "Começar a usar em até 24 horas depois de receber, com a primeira foto.",
-          "Mandar por e-mail o seu nome, o CPF e a foto.",
-          "Tirar as fotos de acompanhamento nos dias 30, 60 e 90.",
-          "Pedir o reembolso no dia 90.",
-          "Guardar as bisnagas vazias: a loja pede que elas sejam enviadas."
+          "Ser a primeira compra no site, com o CPF de quem vai participar (uma participação por CPF, a partir dos 18 anos).",
+          "Começar a usar em até 24 horas depois de receber.",
+          "Mandar por e-mail o nome completo, o CPF e a primeira foto da área escolhida (uma área só).",
+          "Enviar as fotos dos dias 30 e 60 para o mesmo e-mail.",
+          "No dia 90, enviar a foto final e o pedido de reembolso.",
+          "Depois da aprovação, enviar no mínimo três bisnagas vazias e as unidades lacradas que sobrarem."
         ]
       }
     },
     {
       "heading": "O que faz perder o reembolso",
       "paragraphs": [
-        "Comprar em marketplace, jogar fora a bisnaga ou esquecer uma foto tira você do Desafio. O frete não volta, e a loja pode contestar o pedido se achar que houve melhora.",
+        "Comprar em marketplace, jogar fora as bisnagas ou deixar de enviar uma foto tira você do Desafio. A loja leva até 7 dias úteis para analisar as fotos e pode contestar o pedido se achar que houve melhora. O frete não volta: o reembolso é do valor pago pelos produtos.",
         "E o cupom? O regulamento não fala de pedido com código. Se você quer usar o EMCASACOMCECILIA e o Desafio juntos, confirme com a loja antes de comprar."
       ]
     },
     {
       "heading": "Quanto fica com o cupom",
       "paragraphs": [
-        "O EMCASACOMCECILIA dá 10% OFF e entra no campo “Código de desconto” do carrinho. A loja ainda dá desconto por quantidade, e o código entra primeiro. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. As contas abaixo são do carrinho, antes do frete."
+        "O EMCASACOMCECILIA dá 10% OFF na Cicatribem e entra no campo “Código de desconto” do carrinho. A loja ainda dá desconto por quantidade, e o código entra primeiro. O [cupom Cicatribem](/cupons/cicatribem) tem as regras completas. As contas abaixo são do carrinho, antes do frete."
       ],
       "simulator": {
         "title": "Simulador: Regenerador Dérmico com o código, por quantidade",

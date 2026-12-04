@@ -51,7 +51,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sim, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA vale na primeira compra, com 10% OFF, e continua valendo nas próximas. Para experimentar, comece com uma unidade. Para tratar estrias com direito ao Desafio 90 Dias da loja, o primeiro pedido precisa ter três cremes."
+        "Sim, o [cupom Cicatribem](/cupons/cicatribem) EMCASACOMCECILIA dá 10% OFF na primeira compra e nas seguintes. O Desafio 90 Dias exige pelo menos três unidades do Regenerador Dérmico no primeiro pedido. Se pretende usar o cupom e participar do Desafio, confirme com a loja antes de pagar."
       ]
     },
     {
@@ -63,7 +63,7 @@
         "caption": "Primeiro pedido na Cicatribem com o EMCASACOMCECILIA, lido no carrinho, sem frete",
         "headers": [
           "Jeito de começar",
-          "Sem o código",
+          "Preço antes dos descontos do carrinho",
           "Com o EMCASACOMCECILIA"
         ],
         "rows": [
@@ -89,10 +89,10 @@
       ],
       "images": [
         {
-          "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "src": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-quadrada.webp",
           "alt": "Bisnaga do Regenerador Dérmico da Cicatribem, creme para estrias de 150 g",
           "caption": "Regenerador Dérmico, o creme para estrias de 150 g. Foto: Cicatribem.",
-          "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g",
+          "href": "https://cicatribem.com.br/products/regenerador-dermico-cicatribem-150g?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA",
           "objectFit": "contain",
           "aspectRatio": 1
         }
