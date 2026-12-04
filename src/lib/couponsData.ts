@@ -5101,7 +5101,7 @@ const STORE_COUPONS: Coupon[] = [
   {
     offerMode: 'discount-code',
     slug: 'rituaria',
-    cartPrint: { article: 'cupom-rituaria-como-usar', src: '/images/reviews/rituaria/cupom-rituaria-checkout-com-cupom.webp', alt: 'Resumo do checkout da Rituária com o cupom EMCASA no campo Tem um cupom?, o aviso Desconto (- R$ 11,98), a linha Descontos e o total de R$ 107,82', aspectRatio: 0.894 },
+    cartPrint: { src: '/images/reviews/rituaria/cupom-rituaria-checkout-brain-7191-0412.webp', alt: 'Resumo do checkout da Rituária com a Fórmula Brain+ 30 dias, o cupom EMCASA no campo Tem um cupom?, o aviso Desconto (- R$ 7,99), produtos de R$ 79,90 e o total de R$ 71,91', aspectRatio: 0.67 },
     brand: 'Rituária',
     officialUrl: 'https://www.rituaria.com.br/',
     // A parceria não tem link próprio (Bruno, 17/11/2026): o botão leva ao site oficial.
@@ -5130,14 +5130,14 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
-      'Frete grátis acima de R$ 199 em SP, ES, RJ e MG, de R$ 229 no Sul e no Centro-Oeste, de R$ 279 no Nordeste e de R$ 349 no Norte, segundo a central de ajuda da loja; abaixo disso, frete e prazo saem no checkout pelo CEP',
+      'Frete grátis acima de R$ 159,90 em SP, ES, RJ e MG, de R$ 169,90 no Sul e no Centro-Oeste (PR, SC, RS, DF, GO, MS e MT) e de R$ 189,90 no Nordeste e no Norte, segundo a central de ajuda da loja, que não diz se o mínimo conta antes ou depois do cupom; abaixo disso, frete e prazo saem no checkout pelo CEP',
     combinable:
       'Soma com as promoções vigentes do site e vale com todas as formas de pagamento; pelos termos da loja, não junta com o cashback',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional e sobre o Leve 3, Pague 2: no teste, os 10% entraram depois da promoção, até com 3 unidades iguais' },
-      { benefit: 'pix', stacks: 'sim', condition: 'No Pix, a loja dá 5% de desconto, que soma com o código' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre os preços promocionais e os kits do site: no teste, o Brain+, de R$ 99,90 por R$ 79,90, caiu para R$ 71,91 com os 10% do código' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O checkout mostra o aviso de 5% no Pix, e o código vale em todas as formas de pagamento; confira o total final na etapa de pagamento' },
       { benefit: 'cashback', stacks: 'nao', condition: 'O cashback de 10% chega como cupom para a compra seguinte, e os termos da loja dizem que desconto e cashback não são cumulativos: um benefício por compra' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 199 no Sudeste, de R$ 229 no Sul e no Centro-Oeste, de R$ 279 no Nordeste e de R$ 349 no Norte' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 159,90 no Sudeste, R$ 169,90 no Sul e no Centro-Oeste e R$ 189,90 no Nordeste e no Norte; a loja não diz se conta antes ou depois do cupom' },
     ],
     paymentPerks: ['Até 3x sem juros no cartão de crédito'],
     relatedContent: [
@@ -5177,10 +5177,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Aplicamos o EMCASA na Fórmula Brain+ 30 dias, em promoção por R$ 59,90: o cupom tirou R$ 8,99 e o total caiu para R$ 50,92, 15% naquele carrinho, mais do que os 10% do código.',
+      'Aplicamos o EMCASA na Fórmula Brain+ 30 dias, em promoção por R$ 79,90: o cupom tirou R$ 7,99, os 10% exatos, e o total caiu para R$ 71,91. Num carrinho com Greens Maçã Verde, Mov Nutri e Fórmula Fabulosa, os R$ 199,70 caíram para R$ 179,73.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Rituária pelo botão indicado, coloque os produtos no carrinho e siga para o checkout.',
@@ -5198,7 +5198,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Rituária?',
         answer:
-          '10% OFF nos produtos do site oficial. Na Black Friday, numa Fórmula Greens e Superfood de R$ 59,90, o EMCASA tirou R$ 8,99, mais do que os 10% do código, e o total ficou em R$ 50,92, mostrado na linha Descontos.',
+          '10% OFF nos produtos do site oficial. No nosso teste de 04/12/2026, a Fórmula Brain+ 30 dias, em promoção por R$ 79,90, caiu para R$ 71,91 com o EMCASA (- R$ 7,99), desconto mostrado na linha Descontos.',
       },
       {
         question: 'Existe cupom Rituária de 20%?',
@@ -5226,7 +5226,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, a Fórmula 4Mag (Magnésio) - 30 dias estava em promoção, de R$ 99,90 por R$ 59,90, e o cupom tirou os 10% dela também.',
+          'Sim. No nosso teste de 04/12/2026, a Fórmula Brain+ 30 dias estava em promoção, de R$ 99,90 por R$ 79,90, e caiu para R$ 71,91 com o cupom. Num carrinho com Greens Maçã Verde, Mov Nutri e Fórmula Fabulosa, os R$ 199,70 caíram para R$ 179,73, os 10% do código.',
       },
       {
         question: 'O cupom EMCASA soma com o cashback da Rituária?',
@@ -5246,17 +5246,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Rituária na Black Friday?',
         answer:
-          'Tem. O cupom Rituária EMCASA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
+          'A Black November de 2026 da Rituária já acabou, e o cupom segue o mesmo: o EMCASA dá 10% OFF no site oficial o ano todo, em todas as formas de pagamento, também sobre as promoções e os kits.',
       },
       {
         question: 'O cupom Rituária vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, os 10% entraram em fórmulas que já estavam em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Valeu na Black November de 2026, que já acabou: nos testes, os 10% entraram em fórmulas que estavam em promoção. O EMCASA segue ativo com os mesmos 10% sobre as promoções e os kits do site; confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete, mas a loja dá frete grátis acima de R$ 199 em SP, ES, RJ e MG, de R$ 229 no Sul e no Centro-Oeste, de R$ 279 no Nordeste e de R$ 349 no Norte. Abaixo disso, o frete é calculado pelo peso e pelo volume e aparece no checkout depois do CEP. A loja envia pelos Correios, com PAC e SEDEX.',
+          'O cupom não mexe no frete, mas a loja dá frete grátis acima de R$ 159,90 em SP, ES, RJ e MG, de R$ 169,90 no Sul e no Centro-Oeste (PR, SC, RS, DF, GO, MS e MT) e de R$ 189,90 no Nordeste e no Norte. A central de ajuda não diz se o mínimo conta antes ou depois do cupom. Abaixo disso, o frete é calculado pelo peso e pelo volume e aparece no checkout depois do CEP. A loja envia pelos Correios, com PAC e SEDEX.',
       },
       {
         question: 'Como funciona a troca na Rituária?',
