@@ -1,0 +1,401 @@
+{
+  "id": 1647,
+  "slug": "base-oceane-qual-escolher",
+  "locale": "pt",
+  "title": "Base Océane: qual formato e tom escolher?",
+  "seoTitle": "Base Océane: qual formato e tom escolher?",
+  "type": "Guia de Escolha",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "Líquida, bastão, cushion ou Skin Tint: o acabamento e a cobertura de cada uma, o que as fichas dizem de pele oleosa e a tabela da marca que leva o seu tom de um formato a outro.",
+  "metaDescription": "O EMCASA dá 10% OFF nas bases da Océane. Compare líquida, bastão, cushion e Skin Tint pelo acabamento, pela cobertura e pelos tons.",
+  "publishedAt": "3 de dezembro de 2026",
+  "publishedAtISO": "2026-12-03",
+  "draft": false,
+  "isNew": true,
+  "image": "/images/reviews/oceane/base-oceane-qual-escolher-capa.webp",
+  "imageAlt": "Quatro bases da Océane Edition lado a lado: a líquida Skin Foundation, o bastão Foundation Stick, o cushion aberto com a esponja e a Skin Tint com conta-gotas, em fotos oficiais, com o logo da loja e o cupom EMCASA no painel verde.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "decision": {
+    "takeIf": [
+      "Quer cobertura média e acabamento semi-matte: a líquida Skin Foundation ou a base em bastão.",
+      "Quer uma camada leve e retoque fora de casa: o cushion, com esponja e espelho no estojo.",
+      "Quer pele natural com FPS 30 e o seu tom vai do 300M ao 550D: a Skin Tint."
+    ],
+    "skipIf": [
+      "Procura protetor solar: a própria Océane diz que a Skin Tint não substitui o protetor.",
+      "Tem pele clara e quer base com FPS: a Skin Tint não estava à venda nos tons claros.",
+      "Quer cobertura alta numa camada só: as fichas falam em cobertura média ou leve."
+    ]
+  },
+  "cta": {
+    "text": "Confira o tom na página de cada base e aplique EMCASA na sacola para ter 10% OFF na Océane.",
+    "label": "Ir para a Océane",
+    "url": "https://www.oceane.com.br/?utmi_pc=emcasa",
+    "sponsored": true
+  },
+  "coupon": "EMCASA",
+  "affiliate": "oceane",
+  "editorialNote": "Ninguém da equipe usou as bases: os dados vêm das páginas e da tabela de tons da Océane e do carrinho da loja. Podemos receber comissão pelo cupom e pelos links.",
+  "relatedArticles": [
+    {
+      "slug": "corretivo-oceane-cores-qual-escolher"
+    },
+    {
+      "slug": "oceane-e-boa"
+    },
+    {
+      "slug": "cupom-oceane-como-usar"
+    },
+    {
+      "slug": "maquiagem-natal-reveillon-oceane-biobio"
+    },
+    {
+      "slug": "oceane-e-confiavel"
+    },
+    {
+      "slug": "cupom-oceane-primeira-compra"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Para cobertura média e acabamento semi-matte, a líquida Skin Foundation ou o bastão, que cabe na bolsa; para uma camada leve e retoque fora de casa, o cushion. Para pele natural com FPS 30, a Skin Tint, que não substitui o protetor. Em qualquer uma, o EMCASA dá 10% OFF na Océane."
+      ]
+    },
+    {
+      "heading": "Quatro formatos, quatro acabamentos",
+      "paragraphs": [
+        "Quem escolhe base pela internet olha primeiro o tom e esquece o que muda de um formato para outro: o acabamento, a cobertura e o jeito de aplicar. Na Océane, a líquida, o bastão e o cushion são semi-matte, e a Skin Tint tem acabamento natural. A cobertura vai de média, na líquida e no bastão, a leve, na Skin Tint.",
+        "O cushion fica no meio: a página dele fala em cobertura média e modulável, e o resumo da mesma página fala em cobertura suave. Na prática, é uma base para uma camada leve, que a marca diz aceitar mais camadas."
+      ],
+      "comparisonTable": {
+        "caption": "Pelas páginas de cada base na loja da Océane.",
+        "headers": [
+          "",
+          "Líquida Skin Foundation",
+          "Bastão Foundation Stick",
+          "Cushion Foundation",
+          "Skin Tint"
+        ],
+        "rows": [
+          [
+            "Embalagem",
+            "35 ml, com válvula pump",
+            "8 g, bastão triangular",
+            "12 g, com esponja e espelho",
+            "30 ml"
+          ],
+          [
+            "Acabamento",
+            "Semi-matte",
+            "Semi-matte",
+            "Semi-matte",
+            "Natural"
+          ],
+          [
+            "Cobertura",
+            "Média",
+            "Média",
+            "Leve a média",
+            "Leve, aceita camadas"
+          ],
+          [
+            "Proteção solar",
+            "Não tem",
+            "Não tem",
+            "Não tem",
+            "FPS 30 PA+++"
+          ],
+          [
+            "Como a marca indica aplicar",
+            "Pincel ou esponja",
+            "Direto no rosto, depois pincel ou esponja",
+            "Esponja do estojo, com batidinhas",
+            "Pincel, esponja ou dedos"
+          ],
+          [
+            "Tons à venda",
+            "8",
+            "8",
+            "9",
+            "8"
+          ]
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/reviews/oceane/base-oceane-qual-escolher-skin-foundation-315m.webp",
+          "alt": "Base líquida Skin Foundation 315M da Océane Edition, frasco de 35 ml com válvula pump, em foto oficial do produto",
+          "caption": "Skin Foundation, a líquida, no tom 315M. Foto: Océane.",
+          "objectFit": "contain",
+          "aspectRatio": 0.7028,
+          "href": "https://www.oceane.com.br/base-liquida-skin-foundation-315m-oceane-edition-35ml-ap2001156co031f/p?utmi_pc=emcasa"
+        },
+        {
+          "src": "/images/reviews/oceane/base-oceane-qual-escolher-foundation-stick-ivory.webp",
+          "alt": "Base em bastão Foundation Stick Ivory da Océane Edition, bastão triangular de 8 g, em foto oficial do produto",
+          "caption": "Foundation Stick, o bastão, no tom Ivory. Foto: Océane.",
+          "objectFit": "contain",
+          "aspectRatio": 0.6152,
+          "href": "https://www.oceane.com.br/base-em-bastao-clara-semimatte-foundation-stick-ivory-oceane-edition-8g-ap2001278co056f/p?utmi_pc=emcasa"
+        }
+      ]
+    },
+    {
+      "heading": "Pele oleosa: o que a página de cada base diz",
+      "paragraphs": [
+        "Para pele mista ou oleosa, o cushion é a única base que a Océane indica pelo nome: a página diz “principalmente para peles mistas e oleosas”. As outras três respondem cada uma de um jeito. Do bastão, a página diz que ele serve para todos os tipos de pele, incluindo as oleosas. A líquida traz no campo de tipo de pele “de todos os tipos” e diz ser não comedogênica e dermatologicamente testada.",
+        "A Skin Tint, de acabamento natural, responde que pode ser usada com oleosidade e sugere selar a base com pó facial. O cushion também sugere finalizar com pó translúcido para um acabamento mais sequinho. Nenhuma página promete controlar a oleosidade o dia todo."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/oceane/base-oceane-qual-escolher-cushion-30.webp",
+          "alt": "Base Cushion Foundation 30 da Océane Edition, estojo redondo de 12 g, em foto oficial do produto",
+          "caption": "Cushion Foundation, no tom 30. Foto: Océane.",
+          "objectFit": "contain",
+          "aspectRatio": 0.8608,
+          "href": "https://www.oceane.com.br/base-liquida-media-semimatte-cushion-foundation-30-oceane-edition-ap2001365co078f/p?utmi_pc=emcasa"
+        }
+      ]
+    },
+    {
+      "heading": "Skin Tint: FPS 30, mas não é protetor",
+      "paragraphs": [
+        "A Skin Tint é a única base da Océane com proteção solar: FPS 30 PA+++, contra UVA e UVB, segundo a página. A mesma página avisa que ela “não é um protetor solar”, e sim uma base multifuncional, e não recomenda trocar o protetor por ela. O protetor continua na rotina, e a Skin Tint vem por cima.",
+        "O outro ponto é o tom. A Skin Tint e a líquida usam a mesma numeração, e a página diz que o 315M é o mesmo nas duas. A loja vendia a Skin Tint só do 300M ao 550D: os tons claros, 110F, 210L e 230L, não estavam à venda. Quem tem pele clara e quer cor com FPS fica, por ora, sem a Skin Tint."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/oceane/base-oceane-qual-escolher-skin-tint-315m.webp",
+          "alt": "Base fluida Skin Tint 315M com FPS 30 da Océane Edition, frasco de 30 ml, em foto oficial do produto",
+          "caption": "Skin Tint, com FPS 30, no tom 315M. Foto: Océane.",
+          "objectFit": "contain",
+          "aspectRatio": 0.8308,
+          "href": "https://www.oceane.com.br/base-fluida-com-protecao-fps-30-skin-tint-315m-oceane-edition-30ml-ap2001301co031f/p?utmi_pc=emcasa"
+        }
+      ]
+    },
+    {
+      "heading": "Como levar o seu tom de um formato para outro",
+      "paragraphs": [
+        "Quem já usa uma base da Océane e quer trocar de formato costuma procurar o mesmo nome e não acha: a líquida vai de 110F a 550D, o cushion de 05 a 80 e o bastão tem nomes, de Ivory a Espresso. A própria marca publica uma tabela que liga os três, na página do corretivo em bastão. Esta é a parte das bases:"
+      ],
+      "comparisonTable": {
+        "caption": "Tabela “Descubra seu tom ideal”, da Océane. A Skin Tint segue a numeração da líquida.",
+        "headers": [
+          "Líquida e Skin Tint",
+          "Cushion",
+          "Bastão"
+        ],
+        "rows": [
+          [
+            "110F",
+            "05",
+            "Ivory"
+          ],
+          [
+            "210L",
+            "10",
+            "Sand"
+          ],
+          [
+            "230L",
+            "20",
+            "Sand"
+          ],
+          [
+            "300M",
+            "30",
+            "Desert"
+          ],
+          [
+            "315M",
+            "30",
+            "Desert"
+          ],
+          [
+            "340M",
+            "40",
+            "Beige"
+          ],
+          [
+            "400M",
+            "40 ou 50",
+            "Honey"
+          ],
+          [
+            "420T",
+            "50 ou 60",
+            "Almond"
+          ],
+          [
+            "440T",
+            "60",
+            "Almond"
+          ],
+          [
+            "500D",
+            "70",
+            "Cognac"
+          ],
+          [
+            "550D",
+            "80",
+            "Espresso"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "A tabela ajuda quem procura tom escuro. A líquida não estava à venda no 420T, no 500D e no 550D, mas a Skin Tint estava nesses três tons, com a mesma numeração, e também o cushion 60, 70 e 80 e os bastões Almond, Cognac e Espresso. A mesma tabela aponta o corretivo de cada base: está no [guia do corretivo Océane](/reviews/corretivo-oceane-cores-qual-escolher), com o subtom dos 18 bastões."
+      ]
+    },
+    {
+      "heading": "Quanto sai com o EMCASA",
+      "paragraphs": [
+        "O preço muda de tom para tom dentro do mesmo formato: no bastão, o Cognac custa menos que o Ivory. Vale olhar o preço do seu tom antes de comparar formatos."
+      ],
+      "comparisonTable": {
+        "caption": "Preços na loja da Océane em 3 de dezembro de 2026, antes do frete; com o código, pela conta dos 10%, conferida no carrinho na líquida 315M.",
+        "headers": [
+          "Base",
+          "Tons",
+          "Preço",
+          "Com o EMCASA"
+        ],
+        "rows": [
+          [
+            "Líquida Skin Foundation, 35 ml",
+            "110F a 400M",
+            "R$ 82,90",
+            "R$ 74,61"
+          ],
+          [
+            "Líquida Skin Foundation, 35 ml",
+            "440T",
+            "R$ 69,90",
+            "R$ 62,91"
+          ],
+          [
+            "Bastão Foundation Stick, 8 g",
+            "Ivory, Sand, Beige, Desert e Honey",
+            "R$ 89,90",
+            "R$ 80,91"
+          ],
+          [
+            "Bastão Foundation Stick, 8 g",
+            "Almond e Espresso",
+            "R$ 69,90",
+            "R$ 62,91"
+          ],
+          [
+            "Bastão Foundation Stick, 8 g",
+            "Cognac",
+            "R$ 49,90",
+            "R$ 44,91"
+          ],
+          [
+            "Cushion Foundation, 12 g",
+            "Todos",
+            "R$ 69,90",
+            "R$ 62,91"
+          ],
+          [
+            "Skin Tint FPS 30, 30 ml",
+            "315M a 550D",
+            "R$ 79,90",
+            "R$ 71,91"
+          ],
+          [
+            "Skin Tint FPS 30, 30 ml",
+            "300M",
+            "R$ 94,90",
+            "R$ 85,41"
+          ]
+        ]
+      },
+      "simulator": {
+        "title": "Simulador: o carrinho da Océane com o EMCASA",
+        "scenarios": [
+          {
+            "label": "Só a base",
+            "lines": [
+              {
+                "label": "Base líquida Skin Foundation 315M",
+                "value": "R$ 82,90"
+              },
+              {
+                "label": "EMCASA (10%)",
+                "value": "− R$ 8,29",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total antes do frete",
+            "totalValue": "R$ 74,61",
+            "note": "Visto no carrinho da Océane."
+          },
+          {
+            "label": "Base e corretivo",
+            "lines": [
+              {
+                "label": "Base líquida 315M + corretivo em bastão 3.3",
+                "value": "R$ 142,80"
+              },
+              {
+                "label": "Desconto progressivo da loja (5% em 2 itens)",
+                "value": "− R$ 7,14"
+              },
+              {
+                "label": "EMCASA (10%)",
+                "value": "− R$ 13,57",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total antes do frete",
+            "totalValue": "R$ 122,09",
+            "note": "Visto no carrinho da Océane: o código somou com o desconto progressivo de Natal da loja."
+          }
+        ]
+      },
+      "postParagraphs": [
+        "O desconto progressivo é uma campanha da Océane em itens selecionados: 5% em 2 itens e 10% em 3 ou mais, no site. As líquidas e os bastões de base de preço cheio e os corretivos em bastão estavam na seleção; o cushion, quase toda a Skin Tint e os tons já remarcados, não.",
+        "O [cupom Océane](/cupons/oceane) vale no site e no app, em todas as formas de pagamento. Cole EMCASA no campo “Cupom de desconto”, na sacola, antes de se identificar."
+      ]
+    },
+    {
+      "heading": "Qual escolher",
+      "paragraphs": [
+        "A escolha começa pelo acabamento que você quer e por onde vai retocar; o tom vem depois, pela tabela."
+      ],
+      "bullets": [
+        "Cobertura média, para aplicar em casa com pincel ou esponja: a líquida Skin Foundation.",
+        "Cobertura média que vai na bolsa: o bastão Foundation Stick.",
+        "Camada leve e retoque no meio do dia, com espelho: o cushion, que a marca indica para pele mista e oleosa.",
+        "Pele natural com FPS 30, por cima do protetor: a Skin Tint, se o seu tom está à venda.",
+        "Tom escuro: a Skin Tint, o cushion e o bastão tinham os tons que a líquida não tinha à venda."
+      ],
+      "emphasis": "Vai depender de onde você retoca a maquiagem. Se sai cedo e só se olha no espelho de novo à noite, a líquida resolve em casa, com pincel. Se retoca no trabalho depois do almoço, o cushion já vem com a esponja e o espelho, e o bastão passa direto no rosto. E se o seu tom é 500D, a Skin Tint tem o mesmo número; no semi-matte, comece pelo cushion 70 ou pelo bastão Cognac."
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "A base Océane é boa para pele oleosa? A marca indica o cushion principalmente para pele mista e oleosa. A líquida diz servir para todos os tipos de pele, o bastão diz servir para todos os tipos, incluindo a oleosa, e a Skin Tint diz que pode ser usada com oleosidade e sugere selar com pó facial.",
+        "A Skin Tint tem protetor solar? Ela tem FPS 30 PA+++, mas a própria Océane diz que ela não é protetor solar e não substitui o protetor da rotina.",
+        "Qual a diferença entre a base líquida e a Skin Tint? A líquida tem acabamento semi-matte e cobertura média, sem FPS. A Skin Tint tem acabamento natural, cobertura leve e FPS 30. As duas usam a mesma numeração de tons.",
+        "Qual corretivo combina com a minha base? A tabela da Océane aponta de dois a três corretivos em bastão para cada tom de base. Estão no [guia do corretivo Océane](/reviews/corretivo-oceane-cores-qual-escolher).",
+        "Qual é o cupom da Océane? O EMCASA dá 10% OFF no site e no app da Océane, em todas as formas de pagamento. Ele entra na sacola, no campo “Cupom de desconto”."
+      ]
+    }
+  ]
+}
