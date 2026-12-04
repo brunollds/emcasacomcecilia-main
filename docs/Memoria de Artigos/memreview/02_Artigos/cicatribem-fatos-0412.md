@@ -1,6 +1,6 @@
 # Cicatribem: fatos e propostas do pacote inicial (04/12/2026)
 
-Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashback estão no dossiê [[Cicatribem]]. Este arquivo traz só o que o Job 1 leu para as pautas, em 04/12, no navegador do app, sem login e sem o link da parceria. CI1, CI2, CI3, CI4 e CI7 têm briefing (seção 1 da [[Fila-de-Pautas]]); CI5, CI6 e CI8 seguem na seção 3.
+Parceira nova (#1762), página `/cupons/cicatribem`. Código, frete, Pix e cashback estão no dossiê [[Cicatribem]]. Este arquivo traz só o que o Job 1 leu para as pautas, em 04/12, no navegador do app, sem login e sem o link da parceria. CI1 a CI4, CI6 e CI7 têm briefing (seção 1 da [[Fila-de-Pautas]]); CI5 e CI8 seguem na seção 3.
 
 ## 1. Busca (autocompletar de 04/12: presença, não volume)
 
