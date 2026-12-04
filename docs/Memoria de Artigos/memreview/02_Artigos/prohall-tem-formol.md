@@ -31,6 +31,11 @@ status_i18n: "nao-aplicavel"
 
 # Briefing de Pauta: A Prohall tem formol? (PH9)
 
+> **Recorte de 04/12/2026 (vale sobre o resto do briefing).** O Bruno decidiu que questão regulatória não entra em artigo. Saem os capítulos e dados de Anvisa: resoluções, processos, registros e CNPJ da fabricante. Ficam três coisas: o que a marca declara em cada produto, o que a página não responde e como ler os ativos no rótulo do frasco.
+> - **Título:** "Progressiva Prohall tem formol?"
+> - **Resposta rápida, ponto de partida:** "A Prohall diz que a Select One não tem formol, e a página da Burix One de 300 ml também traz 'sem formol'. Nas outras, a página não responde: confira os ativos no rótulo ou pergunte à loja antes de aplicar."
+> - **Falta o Bruno decidir:** com ou sem o cupom CECILIAMC. Sugestão do Job 1: com o cupom, como nos outros artigos da Prohall.
+
 GO do Bruno em 20/11/2026 (pauta 3 da rodada). Fatos em `prohall-fatos-2011.md` (§5). Leitura de 20/11/2026: FAQ e modo de uso das páginas pelo Chrome e o catálogo completo (`products.json`, 299 itens) pesquisado por "formol", "formald", "anvisa", "registro", "nocivo" e "hipoalerg".
 
 **Veredito de portão, direto:** a pauta como foi pedida ("tem formol?" como resposta) **não passa** nos portões 1 e 2. A evidência é só o que a loja declara, em frases de FAQ, e nenhuma página publica a composição completa nem o registro. Dizer "sem formol" por conta própria seria alegação de segurança sem prova. A pauta **passa só reformulada**, como "o que a marca declara e como conferir no rótulo e na Anvisa". Este briefing é escrito nessa versão. A versão original não deve ir à redação.
