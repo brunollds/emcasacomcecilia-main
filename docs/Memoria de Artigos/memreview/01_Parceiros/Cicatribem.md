@@ -52,5 +52,12 @@ CNPJ 39.420.373/0001-57.
 
 ## 4. Mídia da Marca
 
-Pendente (logo, bolinha, marca-d'água e o print do checkout de 04/12), pelo fluxo de `docs/GUIA-MIDIA-EDITORIAL.md`,
-com o OK do Bruno. Cor da marca usada na página: #00869e (o azul-petróleo do site).
+| Arquivo | Origem | Uso | Licença |
+|---|---|---|---|
+| `/images/about/partners/cicatribem.png` | Logo do cabeçalho do site (`cicatribem.com.br/cdn/shop/files/LogoSite.png`, 280 × 80 px, baixado em 2026-12-04 com o OK do Bruno), 196 px de largura centrado em 256 × 256 sobre branco | Página da loja, cards, imagem de compartilhamento e `/sobre` | Logo da marca, para divulgação do cupom |
+| `/images/logos/bolinhas/cicatribem.png` | O mesmo letreiro em branco, 400 px de largura em 512 × 512 transparente, sobre o `background` #007ca0, com `round: true` | Bolinha da vitrine e de /reviews | Idem |
+| `/images/logos/watermarks/cicatribem.webp` | O mesmo letreiro nas cores originais, 480 px de largura | Marca-d'água da página e dos cards | Idem |
+| `/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp` | Print do resumo do checkout com o EMCASACOMCECILIA e o 6% por 2 unidades (teste pelo Chrome, 04/12/2026) | `cartPrint` da página | Print próprio |
+
+O logo de origem é pequeno: se a marca mandar o arquivo em vetor, refazer os três com nome novo, conforme
+`docs/GUIA-MIDIA-EDITORIAL.md`. Cor da marca: #007ca0, a do letreiro.

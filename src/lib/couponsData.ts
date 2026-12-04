@@ -7129,7 +7129,17 @@ const STORE_COUPONS: Coupon[] = [
     // Link da parceria como veio (Bruno, 04/12/2026): o site oficial com os parâmetros da Inbazz.
     offerUrl: 'https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA',
     brandIcon: 'CB',
-    brandColor: '#00869e',
+    brandLogo: '/images/about/partners/cicatribem.png',
+    brandLogoAlt: 'Marca Cicatribem',
+    // O letreiro é largo: em branco, ocupa o disco azul-petróleo quase inteiro, como o da Arm Fitness.
+    bubble: { src: '/images/logos/bolinhas/cicatribem.png', background: '#007ca0', round: true },
+    brandWatermark: '/images/logos/watermarks/cicatribem.webp',
+    brandColor: '#007ca0',
+    cartPrint: {
+      src: '/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp',
+      alt: 'Resumo do checkout da Cicatribem com o Kit Duplinha Regenerador e Esfoliante Corporal a R$ 210,44 e o Creme Clareador a R$ 143,91, o cupom EMCASACOMCECILIA aplicado nos dois, a linha 6% OFF - 2 UNIDADES de menos R$ 21,26 e o total de R$ 333,09',
+      aspectRatio: 0.883,
+    },
     code: 'EMCASACOMCECILIA',
     codeFieldLabel: 'Código de desconto',
     discount: '10% OFF',
