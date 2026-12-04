@@ -312404,7 +312404,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Select One e a Burix One são de uso profissional, e quem define qual usar no seu fio é o cabeleireiro que vai aplicar — as páginas da Prohall não comparam o resultado das duas. Na consulta da Cyber Week, os preços empataram nos frascos de 120 ml e de 1 L, com a Burix One um pouco abaixo em 300 ml; como os valores oscilam por campanha, o preço não deve substituir a indicação técnica. No site oficial, o cupom CECILIAMC dá até 10% OFF."
+          "A Select One e a Burix One são de uso profissional, e quem define qual usar no seu fio é o cabeleireiro que vai aplicar, e as páginas da Prohall não comparam o resultado das duas. Na consulta da Cyber Week, os preços empataram nos frascos de 120 ml e de 1 L, com a Burix One um pouco abaixo em 300 ml; como os valores oscilam por campanha, o preço não deve substituir a indicação técnica. No site oficial, o cupom CECILIAMC dá até 10% OFF."
         ]
       },
       {
@@ -312526,7 +312526,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale o kit com as duas de 300 ml?",
         "paragraphs": [
-          "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml), listado a R$ 219,90 na consulta da Cyber Week. Na mesma data, os dois frascos avulsos somavam R$ 209,80 — R$ 10,10 a menos que o kit. Some os avulsos antes de fechar, e lembre que o combo só serve a um salão que trabalhe com as duas linhas."
+          "A loja vende um [kit com a Burix One de 300 ml e a Select One de 300 ml](https://lojaprohall.com.br/products/kit-reestruturacao-molecular-tanino-organica-burix-one-300ml-select-one-300ml), listado a R$ 219,90 na consulta da Cyber Week. Na mesma data, os dois frascos avulsos somavam R$ 209,80, R$ 10,10 a menos que o kit. Some os avulsos antes de fechar, e lembre que o combo só serve a um salão que trabalhe com as duas linhas."
         ]
       },
       {
@@ -315764,7 +315764,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na Force Hair, não publicamos conta de economia do kit porque a página do combo descreve o tônico como 120 g e o anúncio avulso traz 120 ml. Por ml, na consulta da Cyber Week, o shampoo do Selve Power (400 ml) saía a cerca de R$ 0,09 e o do Encorpax (300 ml), a R$ 0,18 — em propostas diferentes.",
+          "Na Force Hair, não publicamos conta de economia do kit porque a página do combo descreve o tônico como 120 g e o anúncio avulso traz 120 ml. Por ml, na consulta da Cyber Week, o shampoo do Selve Power (400 ml) saía a cerca de R$ 0,09 e o do Encorpax (300 ml), a R$ 0,18, em propostas diferentes.",
           "O [cupom Prohall](/cupons/prohall) CECILIAMC dá até 10% OFF. Para usar, no checkout do site oficial, digite CECILIAMC no campo “Código de desconto” e toque em “Aplicar”; o resumo do pedido mostra o “Desconto no pedido”. Vale também no aplicativo. O passo a passo está em [como usar o cupom da Prohall](/reviews/cupom-prohall-como-usar)."
         ]
       },
