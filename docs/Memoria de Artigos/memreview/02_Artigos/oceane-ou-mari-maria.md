@@ -1,7 +1,7 @@
 ---
-titulo_provisorio: "Océane ou Mari Maria: base, corretivo e blush pelo formato, tons e preço"
-seo_title: "Océane ou Mari Maria: base, corretivo e blush"
-meta_description: "EMCASA na Océane dá 10% OFF. Compare base, corretivo e blush da Océane e da Mari Maria pelo formato, número de tons e preço por grama da ficha."
+titulo_provisorio: "Océane ou Mari Maria: qual escolher?"
+seo_title: "Océane ou Mari Maria: qual escolher?"
+meta_description: "O EMCASA dá 10% OFF na Océane. Compare com a Mari Maria a base, o corretivo e o blush, pelos tons, pelo formato e pelo preço."
 slug_sugerido: "oceane-ou-mari-maria"
 parceiro: "[[Oceane]]"
 parceiro_slug: "oceane"
@@ -35,7 +35,9 @@ Pauta do lote Océane (23/11/2026). Fatos comuns em `oceane-fatos-2311.md`. Comp
 (Mari Maria Makeup). A marca concorrente não tem link de afiliado, cupom nem foto no artigo. O texto não recomenda a
 Mari Maria como compra nem como veredito de qualidade: compara formato, tons, gramatura e preço da ficha.
 
-**Antes da redação, o Bruno decide se a pauta de comparativo com concorrente segue** (ver Perguntas).
+**GO confirmado pelo Bruno em 03/12/2026, depois da OC8.** A releitura de 03/12, no fim do arquivo, vale sobre o resto: a Mari Maria passou a publicar o peso e o volume. Preço por grama ou por ml só quando as duas usam a mesma unidade.
+
+Preços da Océane em 03/12 (os de 23/11 subiram): Skin Foundation R$ 82,90 (440T a R$ 69,90); Skin Tint R$ 79,90 (300M a R$ 94,90); cushion R$ 69,90; base em bastão R$ 49,90 a R$ 89,90; corretivo em bastão R$ 59,90; blush em bastão de 12 g R$ 69,90. No corretivo, comparar só com o bastão: o líquido tinha um tom à venda.
 
 ## Busca (autocompletar de 23/11/2026, `suggest.txt`)
 
