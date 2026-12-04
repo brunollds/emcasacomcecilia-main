@@ -7121,6 +7121,140 @@ const STORE_COUPONS: Coupon[] = [
     status: 'ativo',
     featured: false,
   },
+  {
+    offerMode: 'discount-code',
+    slug: 'cicatribem',
+    brand: 'Cicatribem',
+    officialUrl: 'https://cicatribem.com.br/',
+    // Link da parceria como veio (Bruno, 04/12/2026): o site oficial com os parâmetros da Inbazz.
+    offerUrl: 'https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA',
+    brandIcon: 'CB',
+    brandColor: '#00869e',
+    code: 'EMCASACOMCECILIA',
+    codeFieldLabel: 'Código de desconto',
+    discount: '10% OFF',
+    discountNumber: 10,
+    category: 'Dermocosméticos para manchas, estrias e skincare',
+    hubCategory: 'beleza',
+    shortDescription: 'clareadores, antiestrias, séruns e kits da Cicatribem, inclusive os kits em promoção',
+    longDescription:
+      'O cupom Cicatribem EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os kits em promoção e com o desconto por quantidade. No nosso teste, o Creme Clareador de R$ 159,90 saiu por R$ 143,91.',
+    metaTitle: 'Cupom Cicatribem: EMCASACOMCECILIA 10% OFF',
+    metaTitleMonth: true,
+    metaDescription:
+      'Cupom Cicatribem: EMCASACOMCECILIA dá 10% OFF em clareadores, antiestrias e kits, cliente novo ou antigo, e soma com o desconto por quantidade.',
+    eligibleCategories: 'Produtos do site oficial da Cicatribem, inclusive os kits que estão em promoção',
+    validity: 'Cupom ativo enquanto a parceria estiver vigente',
+    reusable: 'Pode ser usado por clientes novos e antigos',
+    shipping:
+      'Sem frete grátis: segundo a loja, o frete é de R$ 4,90 no Sul, no Sudeste e no Centro-Oeste acima de R$ 124,90 e de R$ 9,90 no Norte e no Nordeste acima de R$ 199, e abaixo disso sai pela cotação da transportadora. O valor conta depois do cupom; informe o CEP no checkout e confira o total',
+    combinable:
+      'Soma com as promoções do site, como os kits com desconto e o desconto por quantidade do carrinho: no teste, os 10% entraram no Kit Duplinha que já estava com desconto e o pedido ainda ganhou os 6% de 2 unidades. Vale no Pix e no cartão',
+    stacking: [
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço dos kits em promoção e soma com o desconto por quantidade: no teste, o pedido de 2 itens ganhou os 10% e depois os 6% de 2 unidades' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix e no cartão; a loja anuncia 5% no Pix, e o total final aparece na etapa de pagamento' },
+      { benefit: 'cashback', stacks: 'depende', condition: 'A loja devolve 25% em cashback; pelo regulamento, o cupom de resgate não soma com outros cupons, e o acúmulo junto com o código não testamos' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Sem frete grátis: R$ 4,90 no Sul, Sudeste e Centro-Oeste acima de R$ 124,90 e R$ 9,90 no Norte e Nordeste acima de R$ 199, depois do cupom' },
+    ],
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
+    testNote:
+      'Na gaveta do carrinho do site, o EMCASACOMCECILIA tirou R$ 15,99 do Creme Clareador para Rosto, Corpo e Área Íntima, que saiu de R$ 159,90 por R$ 143,91. Com o Kit Duplinha Regenerador e Esfoliante Corporal, que estava a R$ 233,82 em vez de R$ 259,80, o cupom tirou mais R$ 23,38, e o desconto por quantidade de 6% em 2 unidades entrou depois: o pedido de R$ 393,72 ficou em R$ 333,09 no checkout, R$ 60,63 a menos.',
+    codeInstructions: [
+      'Copie o código EMCASACOMCECILIA no card acima.',
+      'Acesse o site oficial da Cicatribem pelo botão indicado e clique em "Comprar agora" no produto. Se aparecer uma oferta extra, você pode recusar em "Não quero, seguir sem".',
+      'Na gaveta "Seu carrinho", digite o código no campo "Código de desconto" e clique em "Aplicar".',
+      'Confira a linha "Desconto" e o total antes de clicar em "Finalizar compra". O código segue aplicado no checkout.',
+    ],
+    aboutBrand:
+      'A Cicatribem é uma marca brasileira de dermocosméticos vendida no site oficial (FACCO E F Comércio de Cosméticos e Suplemento e Serviços, CNPJ 39.420.373/0001-57, segundo os termos da loja): clareadores para manchas no rosto, no corpo e na área íntima, cremes e esfoliantes para estrias, gel redutor, séruns faciais, protetor solar mineral e kits de rotina. O cupom EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, também nos kits em promoção.',
+    faqs: [
+      {
+        question: 'Qual é o cupom de desconto da Cicatribem?',
+        answer:
+          'O cupom da Cicatribem da nossa parceria é o EMCASACOMCECILIA, com 10% OFF no site oficial, para clientes novos e antigos, somando com os kits em promoção e com o desconto por quantidade.',
+      },
+      {
+        question: 'Quanto de desconto o cupom EMCASACOMCECILIA dá na Cicatribem?',
+        answer:
+          '10% OFF no site oficial. No nosso teste, o Creme Clareador para Rosto, Corpo e Área Íntima caiu de R$ 159,90 para R$ 143,91 (-R$ 15,99).',
+      },
+      {
+        question: 'O cupom Cicatribem vale na primeira compra?',
+        answer: 'Sim. O EMCASACOMCECILIA vale na primeira compra e também para quem já comprou na Cicatribem.',
+      },
+      {
+        question: 'Qual cupom Cicatribem vale para quem já é cliente?',
+        answer: 'O EMCASACOMCECILIA. Ele dá 10% no site da Cicatribem para quem compra pela primeira vez e para quem já comprou.',
+      },
+      {
+        question: 'O EMCASACOMCECILIA é cupom de influenciadora da Cicatribem?',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no carrinho. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
+      },
+      {
+        question: 'O cupom Cicatribem soma com o desconto por quantidade?',
+        answer:
+          'Sim. No nosso teste, com o Creme Clareador e o Kit Duplinha Regenerador e Esfoliante Corporal, o EMCASACOMCECILIA tirou 10% de cada item, e o desconto de 6% por 2 unidades entrou sobre o valor já com o cupom: o pedido de R$ 393,72 ficou em R$ 333,09. O carrinho mostra a faixa seguinte do desconto por quantidade; confira o total antes de pagar.',
+      },
+      {
+        question: 'O cupom Cicatribem vale nos kits em promoção?',
+        answer:
+          'Vale. No nosso teste, o Kit Duplinha Regenerador e Esfoliante Corporal estava a R$ 233,82 em vez de R$ 259,80, e o EMCASACOMCECILIA tirou mais 10%: o kit saiu por R$ 210,44.',
+      },
+      {
+        question: 'Onde coloco o cupom na Cicatribem?',
+        answer:
+          'Na gaveta "Seu carrinho", que abre quando você clica em "Comprar agora": digite EMCASACOMCECILIA no campo "Código de desconto" e clique em "Aplicar". O desconto aparece em cada produto e na linha "Desconto", e o código segue aplicado no checkout, antes de você preencher os dados de entrega.',
+      },
+      {
+        question: 'O cupom EMCASACOMCECILIA está funcionando hoje?',
+        answer:
+          'Sim. No teste de carrinho mais recente, o EMCASACOMCECILIA foi aceito. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
+      },
+      {
+        question: 'O cupom dá frete grátis na Cicatribem?',
+        answer:
+          'Não, e a loja também não tem frete grátis. Pelas condições de frete da Cicatribem, a entrega custa R$ 4,90 no Sul, no Sudeste e no Centro-Oeste em compras acima de R$ 124,90 e R$ 9,90 no Norte e no Nordeste acima de R$ 199; abaixo disso, o frete sai pela cotação da transportadora. O valor considerado é o total dos produtos depois dos descontos, então um pedido perto do mínimo pode passar para a cotação com o cupom. Informe o CEP no checkout e confira o total.',
+      },
+      {
+        question: 'A Cicatribem tem desconto no Pix e parcela no cartão?',
+        answer:
+          'Segundo a página de formas de pagamento da loja, o Pix tem 5% de desconto, e o cartão de crédito parcela em até 12x, conforme o valor do pedido, com juros a partir de 2x. A loja também aceita Apple Pay e Google Pay. O EMCASACOMCECILIA vale no Pix e no cartão.',
+      },
+      {
+        question: 'O cupom Cicatribem soma com o cashback?',
+        answer:
+          'Pelo regulamento da loja, cada compra gera 25% do valor dos produtos em cashback, que chega como um cupom pelo WhatsApp, vale por 60 dias e pede um pedido de pelo menos 4 vezes o valor do cashback. Esse cupom de resgate não é cumulativo com outros cupons, salvo indicação em contrário, então o EMCASACOMCECILIA e o cashback não entram juntos na mesma compra. Não testamos se uma compra com o EMCASACOMCECILIA acumula o cashback.',
+      },
+      {
+        question: 'Como funciona a troca na Cicatribem?',
+        answer:
+          'Pela política da loja, a troca ou a desistência pode ser pedida em até 7 dias corridos depois do recebimento, com reembolso em até 10 dias úteis ou troca por outro produto em estoque. O produto com defeito que não foi causado pelo uso é trocado pelo contato com a equipe, com o número e a data do pedido. Pelo Código de Defesa do Consumidor, o fornecedor tem até 30 dias para resolver o defeito.',
+      },
+      {
+        question: 'O site oficial da Cicatribem é cicatribem.com.br?',
+        answer:
+          'Sim. O site oficial é cicatribem.com.br, e o carrinho e o checkout ficam no mesmo endereço. É lá que o EMCASACOMCECILIA dá 10% OFF; a própria loja avisa que os preços e as condições valem para as compras feitas no site oficial.',
+      },
+      {
+        question: 'O que fazer se o cupom EMCASACOMCECILIA não funcionar?',
+        answer:
+          'Confira se o código foi digitado inteiro, sem espaços, no campo "Código de desconto" do carrinho, e se você clicou em "Aplicar". Se outro código já estiver aplicado, remova-o antes. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+      },
+      {
+        question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
+        answer:
+          'Sim, a compra pode gerar comissão para o Em Casa com Cecília, sem custo extra para você. O desconto aparece no carrinho quando o cupom é aceito.',
+      },
+    ],
+    monthlyHighlight: {
+      scope: 'no site oficial',
+      note: 'Soma com os kits em promoção e com o desconto por quantidade',
+    },
+    status: 'ativo',
+    featured: false,
+  },
 ];
 
 export const COUPONS: Coupon[] = STORE_COUPONS.map(withMercadoLivreCouponsFaq);
