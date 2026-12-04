@@ -43357,6 +43357,334 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/cicatribem/cicatribem-e-confiavel-capa.webp",
+      "local_url": "/images/reviews/cicatribem/cicatribem-e-confiavel-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 65496,
+      "sha256": "71d2b2da02a2d595ba32d69d91d0c4f08055df2f50f36cb2aaaa0422417f8979",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cicatribem-e-confiavel-capa.webp",
+      "storage_filename": "cicatribem-e-confiavel-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cicatribem-e-confiavel.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cicatribem-e-confiavel.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/cicatribem-e-confiavel-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/71d2b2da02a2d595ba32d69d91d0c4f08055df2f50f36cb2aaaa0422417f8979/cicatribem-e-confiavel-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/71d2b2da02a2d595ba32d69d91d0c4f08055df2f50f36cb2aaaa0422417f8979/cicatribem-e-confiavel-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.280Z",
+      "verification_etag_or_digest": "71d2b2da02a2d595ba32d69d91d0c4f08055df2f50f36cb2aaaa0422417f8979",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "local_url": "/images/reviews/cicatribem/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 73480,
+      "sha256": "0d797f138cd88e10fb2d00d30c9361c8b8974c14d71b54b2089ec6b006bafe7f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "storage_filename": "cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cicatribem-reclame-aqui-nota-reputacao.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cicatribem-reclame-aqui-nota-reputacao.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0d797f138cd88e10fb2d00d30c9361c8b8974c14d71b54b2089ec6b006bafe7f/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0d797f138cd88e10fb2d00d30c9361c8b8974c14d71b54b2089ec6b006bafe7f/cicatribem-reclame-aqui-nota-reputacao-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "0d797f138cd88e10fb2d00d30c9361c8b8974c14d71b54b2089ec6b006bafe7f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/clareador-cicatribem-como-usar-capa.webp",
+      "local_url": "/images/reviews/cicatribem/clareador-cicatribem-como-usar-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 72572,
+      "sha256": "06de2fc6aadbbf09559ac0fcd095775cf96b3bc69a28c132ca791e9b3724c5aa",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "clareador-cicatribem-como-usar-capa.webp",
+      "storage_filename": "clareador-cicatribem-como-usar-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/clareador-cicatribem-como-usar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/clareador-cicatribem-como-usar.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/clareador-cicatribem-como-usar-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/06de2fc6aadbbf09559ac0fcd095775cf96b3bc69a28c132ca791e9b3724c5aa/clareador-cicatribem-como-usar-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/06de2fc6aadbbf09559ac0fcd095775cf96b3bc69a28c132ca791e9b3724c5aa/clareador-cicatribem-como-usar-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "06de2fc6aadbbf09559ac0fcd095775cf96b3bc69a28c132ca791e9b3724c5aa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/clareador-cicatribem-creme-frasco.webp",
+      "local_url": "/images/reviews/cicatribem/clareador-cicatribem-creme-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 37908,
+      "sha256": "0dd833774ab553494886e6fd0aba20df8b08a78f3d03676c0cc9bddcfef9bc6c",
+      "width": 511,
+      "height": 703,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "clareador-cicatribem-creme-frasco.webp",
+      "storage_filename": "clareador-cicatribem-creme-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cicatribem-e-confiavel.json",
+        "content/reviews/clareador-cicatribem-como-usar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cicatribem-e-confiavel.json",
+          "line": 97,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/clareador-cicatribem-creme-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/clareador-cicatribem-como-usar.json",
+          "line": 105,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/clareador-cicatribem-creme-frasco.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0dd833774ab553494886e6fd0aba20df8b08a78f3d03676c0cc9bddcfef9bc6c/clareador-cicatribem-creme-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0dd833774ab553494886e6fd0aba20df8b08a78f3d03676c0cc9bddcfef9bc6c/clareador-cicatribem-creme-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "0dd833774ab553494886e6fd0aba20df8b08a78f3d03676c0cc9bddcfef9bc6c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/clareador-cicatribem-kit-protetor.webp",
+      "local_url": "/images/reviews/cicatribem/clareador-cicatribem-kit-protetor.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52448,
+      "sha256": "0d30b98a15c266674c153a71be189076659d78fe3e4b778f67e6b5ee7a7a6a7c",
+      "width": 541,
+      "height": 719,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "clareador-cicatribem-kit-protetor.webp",
+      "storage_filename": "clareador-cicatribem-kit-protetor.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/clareador-cicatribem-como-usar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/clareador-cicatribem-como-usar.json",
+          "line": 187,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/clareador-cicatribem-kit-protetor.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0d30b98a15c266674c153a71be189076659d78fe3e4b778f67e6b5ee7a7a6a7c/clareador-cicatribem-kit-protetor.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0d30b98a15c266674c153a71be189076659d78fe3e4b778f67e6b5ee7a7a6a7c/clareador-cicatribem-kit-protetor.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "0d30b98a15c266674c153a71be189076659d78fe3e4b778f67e6b5ee7a7a6a7c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/clareador-cicatribem-serum-frasco.webp",
+      "local_url": "/images/reviews/cicatribem/clareador-cicatribem-serum-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 23762,
+      "sha256": "d90e4b42205ff30dda12cc2f6441fb72e3cc3bd3fabc07a0b8ca0ede4189a234",
+      "width": 512,
+      "height": 703,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "clareador-cicatribem-serum-frasco.webp",
+      "storage_filename": "clareador-cicatribem-serum-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/clareador-cicatribem-como-usar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/clareador-cicatribem-como-usar.json",
+          "line": 113,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/clareador-cicatribem-serum-frasco.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/d90e4b42205ff30dda12cc2f6441fb72e3cc3bd3fabc07a0b8ca0ede4189a234/clareador-cicatribem-serum-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d90e4b42205ff30dda12cc2f6441fb72e3cc3bd3fabc07a0b8ca0ede4189a234/clareador-cicatribem-serum-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "d90e4b42205ff30dda12cc2f6441fb72e3cc3bd3fabc07a0b8ca0ede4189a234",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "local_url": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 60922,
+      "sha256": "aef1ceb0a68d87328c062f11aebb8d1f99e8532866bbaf67bc8d01cf9a0e2b3e",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "storage_filename": "creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/creme-para-estrias-cicatribem-desafio-90-dias.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/creme-para-estrias-cicatribem-desafio-90-dias.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/aef1ceb0a68d87328c062f11aebb8d1f99e8532866bbaf67bc8d01cf9a0e2b3e/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/aef1ceb0a68d87328c062f11aebb8d1f99e8532866bbaf67bc8d01cf9a0e2b3e/creme-para-estrias-cicatribem-desafio-90-dias-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "aef1ceb0a68d87328c062f11aebb8d1f99e8532866bbaf67bc8d01cf9a0e2b3e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+      "local_url": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25604,
+      "sha256": "f27ddd0435e8262f0c51b8ed6c297563592b8a9bfee0190008fa0b1c18934999",
+      "width": 246,
+      "height": 820,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "creme-para-estrias-cicatribem-frasco.webp",
+      "storage_filename": "creme-para-estrias-cicatribem-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cicatribem-reclame-aqui-nota-reputacao.json",
+        "content/reviews/creme-para-estrias-cicatribem-desafio-90-dias.json",
+        "content/reviews/cupom-cicatribem-primeira-compra.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cicatribem-reclame-aqui-nota-reputacao.json",
+          "line": 149,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/creme-para-estrias-cicatribem-desafio-90-dias.json",
+          "line": 75,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/cupom-cicatribem-primeira-compra.json",
+          "line": 92,
+          "column": 19,
+          "literal": "/images/reviews/cicatribem/creme-para-estrias-cicatribem-frasco.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/f27ddd0435e8262f0c51b8ed6c297563592b8a9bfee0190008fa0b1c18934999/creme-para-estrias-cicatribem-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f27ddd0435e8262f0c51b8ed6c297563592b8a9bfee0190008fa0b1c18934999/creme-para-estrias-cicatribem-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "f27ddd0435e8262f0c51b8ed6c297563592b8a9bfee0190008fa0b1c18934999",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
       "local_url": "/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp",
       "staged": true,
@@ -43383,6 +43711,82 @@
       "uploaded_at": null,
       "verified_at": "2026-12-04T18:18:12.150Z",
       "verification_etag_or_digest": "90aabb397536a3098f69ca57de305849b56e65d566da059c638e5039c0672ae8",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/cupom-cicatribem-como-usar-capa.webp",
+      "local_url": "/images/reviews/cicatribem/cupom-cicatribem-como-usar-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 83434,
+      "sha256": "615d264ed8ed6088c9aee24b499858d692a50b0e072bf39e1e981741980cbe19",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-cicatribem-como-usar-capa.webp",
+      "storage_filename": "cupom-cicatribem-como-usar-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-cicatribem-como-usar.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-cicatribem-como-usar.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/cupom-cicatribem-como-usar-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/615d264ed8ed6088c9aee24b499858d692a50b0e072bf39e1e981741980cbe19/cupom-cicatribem-como-usar-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/615d264ed8ed6088c9aee24b499858d692a50b0e072bf39e1e981741980cbe19/cupom-cicatribem-como-usar-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "615d264ed8ed6088c9aee24b499858d692a50b0e072bf39e1e981741980cbe19",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/cicatribem/cupom-cicatribem-primeira-compra-capa.webp",
+      "local_url": "/images/reviews/cicatribem/cupom-cicatribem-primeira-compra-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63086,
+      "sha256": "26350f98d6c09acb4d6ade153504f41c4bee2cca0aabad07dac4f13160e3e924",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-cicatribem-primeira-compra-capa.webp",
+      "storage_filename": "cupom-cicatribem-primeira-compra-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-cicatribem-primeira-compra.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-cicatribem-primeira-compra.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/cicatribem/cupom-cicatribem-primeira-compra-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/26350f98d6c09acb4d6ade153504f41c4bee2cca0aabad07dac4f13160e3e924/cupom-cicatribem-primeira-compra-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/26350f98d6c09acb4d6ade153504f41c4bee2cca0aabad07dac4f13160e3e924/cupom-cicatribem-primeira-compra-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-04T19:24:39.281Z",
+      "verification_etag_or_digest": "26350f98d6c09acb4d6ade153504f41c4bee2cca0aabad07dac4f13160e3e924",
       "verification_status": "verified"
     },
     {

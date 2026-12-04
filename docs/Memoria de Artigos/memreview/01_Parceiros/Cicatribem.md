@@ -58,6 +58,7 @@ CNPJ 39.420.373/0001-57.
 | `/images/logos/bolinhas/cicatribem.png` | O mesmo letreiro em branco, 400 px de largura em 512 × 512 transparente, sobre o `background` #007ca0, com `round: true` | Bolinha da vitrine e de /reviews | Idem |
 | `/images/logos/watermarks/cicatribem.webp` | O mesmo letreiro nas cores originais, 480 px de largura | Marca-d'água da página e dos cards | Idem |
 | `/images/reviews/cicatribem/cupom-cicatribem-checkout-33309-0412.webp` | Print do resumo do checkout com o EMCASACOMCECILIA e o 6% por 2 unidades (teste pelo Chrome, 04/12/2026) | `cartPrint` da página | Print próprio |
+| `/images/reviews/cicatribem/*-capa.webp` (seis capas do pacote CI1 a CI4, CI6 e CI7) e as fotos `clareador-cicatribem-creme-frasco`, `clareador-cicatribem-serum-frasco`, `clareador-cicatribem-kit-protetor` e `creme-para-estrias-cicatribem-frasco` | Fotos das páginas de produto no CDN da loja, baixadas em 2026-12-04 com o OK do Bruno; capas no painel verde, aprovadas no mesmo dia (`docs/auditoria-capas/lote-20261204-cicatribem`); nas capas, os selos de texto das fotos do creme e do sérum foram apagados | Artigos do pacote Cicatribem | Imagens oficiais da marca parceira, para divulgação |
 
 O logo de origem é pequeno: se a marca mandar o arquivo em vetor, refazer os três com nome novo, conforme
 `docs/GUIA-MIDIA-EDITORIAL.md`. Cor da marca: #007ca0, a do letreiro.
