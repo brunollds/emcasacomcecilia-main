@@ -400169,6 +400169,284 @@ const reviewsChunk3: unknown[] = [
       }
     ],
     "updatedAt": "2026-12-04"
+  },
+  {
+    "id": 1665,
+    "slug": "po-translucido-biobio-fps-42",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASABIOBIO",
+    "affiliate": "biobio",
+    "type": "Guia de Produto",
+    "title": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
+    "seoTitle": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
+    "description": "O pó translúcido BioBio FPS 42 tem 4 g de filtro mineral não nano para retocar a proteção. Ele não substitui o protetor da manhã e custa mais por grama que os pós da Ollie.",
+    "metaDescription": "EMCASABIOBIO dá 10% OFF no Pó Translúcido BioBio FPS 42. Ele reforça o protetor da manhã, não substitui, e custa mais por grama que os pós da Ollie.",
+    "image": "/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp",
+    "imageAlt": "Pote do pó translúcido BioBio no centro de uma foto da marca, entre um bastão de BBS e a base em bastão. O painel verde traz o logo da BioBio, a pergunta «Pó com FPS substitui o protetor?» e o cupom EMCASABIOBIO.",
+    "cta": {
+      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e a linha Cupom de desconto confirma os 10%.",
+      "label": "Ver o pó na BioBio",
+      "url": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as informações do site oficial da BioBio e dos sites da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
+    "relatedArticles": [
+      {
+        "slug": "protetor-solar-biobio-e-bom"
+      },
+      {
+        "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "protetor-solar-mineral-ou-quimico-rotulo"
+      },
+      {
+        "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "cupom-biobio-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer um retoque em pó com FPS 42 e filtro só mineral, não nano, por cima da maquiagem ou do protetor da manhã.",
+        "Você já compra na BioBio, no Leve 2 ou num kit, e quer o pó no mesmo pedido com a base e o BBS."
+      ],
+      "skipIf": [
+        "Você vai à praia, à piscina ou ao treino: a página não declara resistência à água nem ao suor.",
+        "Você quer o pó como protetor da manhã: a própria BioBio diz que ele não substitui esse passo.",
+        "Você quer o grama mais barato: os dois pós da Ollie custam menos por grama na tabela."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para retocar a proteção por cima da maquiagem, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. São 4 g de pó mineral não nano a R$ 32,48 o grama na tabela, mais caro que os dois pós da Ollie. O EMCASABIOBIO dá 10% OFF."
+        ]
+      },
+      {
+        "heading": "Substitui o protetor solar? O que a BioBio diz",
+        "paragraphs": [
+          "A página do pó responde a dúvida com a frase da própria marca: o pó é um reforço para reaplicar a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
+          "Por isso, o pó entra depois do protetor, não no lugar dele. Se você ainda não escolheu o seu, veja [protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom) e [protetor mineral ou químico: como ler o rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo).",
+          "A BioBio também fala em reaplicação. A orientação geral para protetor é a cada 2 horas, e o pó só reforça o que já está na pele. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
+          "Um detalhe pesa mais que o resto: a página não declara resistência à água nem ao suor. Para praia, piscina ou treino, o pó não é a escolha."
+        ],
+        "emphasis": "A proteção do dia vem do protetor que você passa de manhã; o pó não substitui esse passo."
+      },
+      {
+        "heading": "Pote, esponja, composição e o cuidado com o excesso",
+        "paragraphs": [
+          "São 4 g de pó solto e fino, num pote compacto com espelho na tampa e esponja embutida. Não vem pincel. A cor é uma só, translúcida, e a BioBio diz que o pó foi feito para selar a maquiagem sem pesar.",
+          "Os filtros são óxido de zinco e dióxido de titânio, e a lista diz que são não nano. A base é caulim e sílica, sem talco. Entre os outros itens estão niacinamida, vitamina E (tocoferol), extratos de algas e Óleo de Lavandin. A marca diz que 88% dos ingredientes são de origem natural e declara proteção contra a luz azul.",
+          "Quem reage a óleo essencial ou a fragrância precisa olhar esse item antes de comprar: o Óleo de Lavandin está na lista.",
+          "Sobre o acabamento, a BioBio escreve que, por ter filtros minerais, o pó pode esbranquiçar quando vai em excesso. A orientação dela é dar dois toques leves no dorso da mão antes de aplicar e construir em camadas finas. Para a pele muito oleosa, ela pede retoque na zona T no meio do dia."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/cupom-biobio-primeira-compra-base-bbs-po.webp",
+            "alt": "O pó translúcido Sunnature FPS 42 da BioBio ao lado da base em bastão e de um BBS da marca",
+            "caption": "O pó com a base e o BBS, na linha de maquiagem com FPS da BioBio. Foto: BioBio.",
+            "href": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "BioBio ou Ollie: os pós com FPS lado a lado",
+        "paragraphs": [
+          "A Ollie tem dois pós com FPS. A tabela traz só o que cada página declara. A Ollie não é parceira, então não há link, cupom nem foto dela aqui."
+        ],
+        "comparisonTable": {
+          "caption": "O que cada página declara. A coluna de filtros é a leitura da lista de ingredientes.",
+          "headers": [
+            "Pó",
+            "Formato e conteúdo",
+            "FPS e UVA",
+            "Filtros e talco",
+            "Água e suor"
+          ],
+          "rows": [
+            [
+              "BioBio Sunnature FPS 42",
+              "Pó solto, pote com espelho e esponja, 4 g",
+              "FPS 42, UVA 14",
+              "Só minerais não nano; sem talco",
+              "Não declara"
+            ],
+            [
+              "Ollie Pó Translúcido Facial FPS 30",
+              "Pó solto, pote com esponja, 5 g; 1 cor",
+              "FPS 30, FPUVA 10",
+              "Só minerais; sem talco",
+              "Declara resistência à água"
+            ],
+            [
+              "Ollie Pó Compacto Ultrafino FPS 50",
+              "Pó prensado com espelho, 10 g; 6 tons com cor",
+              "FPS 50; FPUVA não informado",
+              "Filtros químicos (octinoxato e octissalato); tem talco",
+              "Declara resistência à água e ao suor"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O pó da BioBio tem o FPS mais alto dos três e filtro mineral, como o translúcido da Ollie. O compacto da Ollie é químico, com talco e cor. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
+        ]
+      },
+      {
+        "heading": "Preço por grama: os dois pós da Ollie custam menos",
+        "paragraphs": [
+          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, então o preço por grama é a conta que importa. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
+        ],
+        "comparisonTable": {
+          "caption": "Preço de tabela de cada página e o preço que ela mostrava em 4 de dezembro. O código só vale na BioBio.",
+          "headers": [
+            "Pó",
+            "Preço de tabela",
+            "Por grama na tabela",
+            "Página em 4 de dezembro",
+            "Com EMCASABIOBIO na oferta"
+          ],
+          "rows": [
+            [
+              "BioBio Sunnature FPS 42, 4 g",
+              "R$ 129,90",
+              "R$ 32,48",
+              "R$ 116,90",
+              "R$ 105,21 (R$ 26,30 o grama)"
+            ],
+            [
+              "Ollie Translúcido FPS 30, 5 g",
+              "R$ 119,00",
+              "R$ 23,80",
+              "R$ 101,15 (R$ 20,23 o grama)",
+              "Não se aplica"
+            ],
+            [
+              "Ollie Compacto Ultrafino FPS 50, 10 g",
+              "R$ 119,00",
+              "R$ 11,90",
+              "R$ 101,15 (R$ 10,12 o grama)",
+              "Não se aplica"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "No preço de tabela, os dois pós da Ollie custam menos por grama que o da BioBio: R$ 23,80 o grama do translúcido e R$ 11,90 o do compacto, contra R$ 32,48 do pó da BioBio. Mesmo com o EMCASABIOBIO aplicado sobre a tabela, o grama da BioBio fica em R$ 29,23.",
+          "A Ollie declara resistência à água no translúcido e no compacto, e a BioBio não declara. Essa diferença pesa tanto quanto o preço para quem vai suar ou entrar na água."
+        ]
+      },
+      {
+        "heading": "Avulso, Leve 2 e kits, com o EMCASABIOBIO",
+        "paragraphs": [
+          "O código entra no resumo da compra, no campo Cupom (opcional). O passo a passo está no [cupom BioBio](/cupons/biobio) e no [guia de como usar o código](/reviews/cupom-biobio-como-usar). Ele vale no pó avulso, no Leve 2 e nos kits."
+        ],
+        "simulator": {
+          "title": "Três compras com o EMCASABIOBIO, a 10%",
+          "scenarios": [
+            {
+              "label": "Um pó avulso",
+              "lines": [
+                {
+                  "label": "Pó Translúcido FPS 42, 4 g, na página do dia",
+                  "value": "R$ 116,90"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 11,69",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 105,21",
+              "note": "Sai a R$ 26,30 o grama."
+            },
+            {
+              "label": "Dois pós no Leve 2",
+              "lines": [
+                {
+                  "label": "2 × Pó Translúcido FPS 42, R$ 109,90 cada",
+                  "value": "R$ 219,80"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 21,98",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 197,82",
+              "note": "Cada pó sai a R$ 98,91 e a R$ 24,73 o grama, o menor preço do pó da BioBio."
+            },
+            {
+              "label": "Trio Essencial",
+              "lines": [
+                {
+                  "label": "Base em bastão, BBS e Pó Translúcido",
+                  "value": "R$ 299,70"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 29,97",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 269,73",
+              "note": "Os três avulsos somam R$ 311,70 com o BBS Romã e R$ 326,70 nas outras cores."
+            }
+          ]
+        },
+        "postParagraphs": [
+          "Os kits saem mais baratos que as peças avulsas no mesmo dia. A Dupla Essencial, com base e pó, sai a R$ 219,80, contra R$ 236,80 comprando os dois separados. Para a base e o BBS, veja o [guia da base em bastão](/reviews/base-biobio-bastao-cores) e o [guia do BBS](/reviews/bbs-biobio-blush-batom-sombra-fps-63).",
+          "A BioBio parcela em até 3x sem juros no cartão e tem frete grátis no Sul e no Sudeste acima de R$ 279. Ela também devolve 10% em pedidos a partir de R$ 99,90, como saldo para a próxima compra, com 45 dias para usar; o saldo pode entrar junto com o cupom na mesma compra."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/base-biobio-bastao-cores-trio-essencial.webp",
+            "alt": "A base em bastão, o BBS e o Pó Translúcido da BioBio reunidos no Trio Essencial",
+            "caption": "O Trio Essencial: base em bastão, BBS e o pó. Foto: BioBio.",
+            "href": "https://biobio.com.br/products/trio-essencial-biobio",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O pó translúcido BioBio substitui o protetor solar? Não. A própria BioBio diz que o pó reforça a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
+          "O pó BioBio resiste à água ou ao suor? A página não declara resistência à água nem ao suor, então ele não é para praia, piscina ou treino.",
+          "Ele pode deixar a pele esbranquiçada? A BioBio diz que, por ter filtros minerais, o pó pode esbranquiçar quando vai em excesso. Dê dois toques leves no dorso da mão antes de aplicar e construa em camadas finas.",
+          "Tem óleo essencial na fórmula? Tem: Óleo de Lavandin, na lista de ingredientes. Quem reage a óleo essencial ou a fragrância deve ler a composição antes de comprar.",
+          "Qual sai mais barato por grama, o pó da BioBio ou o da Ollie? Na tabela, os dois pós da Ollie custam menos: R$ 23,80 e R$ 11,90 o grama, contra R$ 32,48 do pó da BioBio."
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
   }
 ];
 
