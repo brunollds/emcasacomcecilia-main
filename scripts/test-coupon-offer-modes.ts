@@ -106,7 +106,7 @@ const newPartners = [
   { slug: 'prohall', code: 'CECILIAMC', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://lojaprohall.com.br/' },
   { slug: 'la-ganexa', code: 'CECILIA', discountNumber: 10, hubCategory: 'alimentacao', offerUrl: 'https://lojalaganexa.com.br/' },
   { slug: 'baw', code: 'BAWEMCASACOMCECILIA', discountNumber: 10, hubCategory: 'moda', offerUrl: 'https://www.bawclothing.com.br/' },
-  { slug: 'lamazonie', code: 'CECILIA', discountNumber: 5, hubCategory: 'beleza', offerUrl: 'https://www.lamazonie.com.br/' },
+  { slug: 'lamazonie', code: 'CECILIA', discountNumber: 12, hubCategory: 'beleza', offerUrl: 'https://www.lamazonie.com.br/' },
   { slug: 'rituaria', code: 'EMCASA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.rituaria.com.br/' },
   { slug: 'adaptogen', code: 'CECILIA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.adaptogen.com.br/?parceiro=CECILIA' },
   { slug: 'barbours', code: 'CECILIALINHARES', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://barbours.gogroup.com.br/emcasacomcecilia' },
