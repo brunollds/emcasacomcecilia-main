@@ -1,0 +1,44 @@
+{
+  "partner": "denavita",
+  "round": "2026-12-04-segunda-passada-pos-bf",
+  "approvedBy": "Bruno",
+  "approvedAt": "2026-12-05T00:05:25-03:00",
+  "decisions": {
+    "banner": {
+      "action": "delete_without_replacement",
+      "deletedFile": "content/campanhas/denavita-black-friday-2026.json",
+      "reason": "Black Friday encerrada na vitrine e nos ~480 anúncios ativos da Meta; faixa Até 40% OFF + frete grátis a partir de R$ 139* virou regra padrão sem campanha sazonal nomeada."
+    },
+    "coupon": {
+      "code": "EMCASA",
+      "verifiedDiscount": "10% OFF",
+      "verifiedAt": "2026-12-04",
+      "stacksOnSinglePromo": true,
+      "stacksOnMultiBottleVariant": true,
+      "stacksOnKits": true,
+      "handoffTarget": "src/lib/couponsData.ts (slug: denavita) — atualizar lastTested, stacking, testNote e faqs[0..2] de 15% (01/12) para 10% OFF (04/12)"
+    },
+    "articlesUpdated": [
+      "black-friday-denavita",
+      "cupom-denavita-como-usar",
+      "cupom-denavita-primeira-compra",
+      "denavita-e-boa",
+      "denavita-e-confiavel",
+      "denavita-ou-rituaria",
+      "denavita-tons",
+      "laranja-moro-denavita",
+      "laranja-moro-denavita-ou-desincha",
+      "trio-magnesio-ou-bio-magnesio-denavita"
+    ],
+    "articlesUntouched": [
+      "denavita-reclame-aqui-nota-reputacao (já atualizado em 04/12 no #1750)"
+    ],
+    "backlog": {
+      "DV12": "publicada e indexada (141 impr., pos. 9,2) — limpa do resumo da seção 1 e linkada em prosa",
+      "DV14": "publicada e indexada (64 impr., pos. 6,3) — limpa do resumo da seção 1, linkada em prosa e atualizada com virada de preços/combos de 04/12",
+      "DV13": "mantida bloqueada na seção 2 (galeria em 04/12 segue sem tabela nutricional traseira nem linha ALÉRGICOS:; preços fora da BF lidos em R$ 59,90 / R$ 119,80 / R$ 179,70)",
+      "DV11": "mantida parada na seção 2",
+      "DV15": "mantida parada na seção 2 (botão Esgotado em 04/12 a R$ 89,90)"
+    }
+  }
+}

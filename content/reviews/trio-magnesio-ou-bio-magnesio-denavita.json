@@ -54,13 +54,13 @@
   ],
   "decision": {
     "takeIf": [
-      "Trio Magnésio: você quer gastar menos por pote ou no combo Leve 3 e Pague 2 e prefere a combinação de bisglicinato, taurato e dimagnésio malato com tabela nutricional publicada na página.",
-      "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco e bisglicinato na lista de ingredientes.",
+      "Trio Magnésio: você quer a combinação de três sais (bisglicinato, taurato e dimagnésio malato, 210 mg em 2 cápsulas) com tabela nutricional e alerta de alergênicos publicados na página, ou pretende comprar o pacote de 2 unidades ou o kit misto Trio de Favoritos.",
+      "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco, bisglicinato nos ingredientes e menor preço tanto no pote avulso quanto nos combos de 3 e 5 potes na leitura atual.",
       "Qualquer um dos dois: você já alinhou a suplementação com médico ou nutricionista e vai conferir o código EMCASA na Denavita no checkout."
     ],
     "skipIf": [
       "Você tem alergia a soja, peixe, crustáceos, pinoli ou ovo: o Trio Magnésio traz esse alerta de pode conter na página, e o Bio Magnésio exige conferir o rótulo físico antes do uso.",
-      "Você pretende levar os combos de 3 ou 5 potes do Bio Magnésio sem comparar o total entregue com potes avulsos, já que o valor unitário dos kits ficou acima do avulso antes do frete.",
+      "Você vai comprar combos de 3 ou 5 potes sem verificar a validade e o prazo de consumo após aberto (60 dias no Trio Magnésio e preferencialmente 30 dias no Bio Magnésio).",
       "Você busca indicação clínica para sono, cãibras ou ansiedade: o comparativo lê apenas composição, cápsula e preço."
     ]
   },
@@ -68,7 +68,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Os dois frascos rendem 30 dias, mas mudam na fórmula e na cápsula. O Trio Magnésio junta três sais (210 mg em 2 cápsulas de gelatina) pelo menor preço, enquanto o Bio Magnésio traz bisglicinato em 1 cápsula vegana (270 mg de magnésio no frasco). Compare abaixo alergênicos, combos e o código EMCASA na Denavita."
+        "Os dois frascos rendem 30 dias, mas mudam na fórmula e na cápsula. O Trio Magnésio junta três sais (210 mg em 2 cápsulas de gelatina, com tabela nutricional na página), enquanto o Bio Magnésio traz bisglicinato em 1 cápsula vegana (270 mg no rótulo frontal) e custou menos na leitura de 04/12. Compare abaixo alergênicos, combos e o código EMCASA na Denavita."
       ]
     },
     {
@@ -147,12 +147,12 @@
       ]
     },
     {
-      "heading": "Preço por dia, por 100 mg e o cuidado nos combos de múltiplos potes",
+      "heading": "Preço por dia, por 100 mg e a diferença nos combos de múltiplos potes",
       "paragraphs": [
-        "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e simulamos os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Na campanha de Black Friday, o código chegou a aplicar 15% OFF em carrinhos testados; confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a base de preço e abatimento de cada opção no resumo do checkout."
+        "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e calculamos a estimativa com os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Como não testamos esses combos específicos de magnésio no checkout, os valores com cupom abaixo são cálculo — confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a linha “Cupom de desconto” no resumo antes de pagar."
       ],
       "comparisonTable": {
-        "caption": "Preços de tabela e valores à vista em denavita.com.br em 27/11, antes do frete. A coluna final é estimativa de 10% sobre o preço da página (confira o abatimento no checkout).",
+        "caption": "Preços de tabela e valores à vista em denavita.com.br em 04/12, antes do frete. A coluna final é cálculo de 10% sobre o preço da página (confira o abatimento no checkout).",
         "headers": [
           "Suplemento e variante",
           "Duração",
@@ -166,25 +166,25 @@
             "[Trio Magnésio, 1 unidade](https://www.denavita.com.br/products/trio-magnesio)",
             "30 dias",
             "R$ 89,90",
-            "R$ 44,90",
-            "R$ 44,90",
-            "R$ 1,50 → R$ 1,35 (R$ 40,41)"
+            "R$ 69,90",
+            "R$ 69,90",
+            "R$ 2,33 → R$ 2,10 (R$ 62,91)"
           ],
           [
             "[Trio Magnésio, 2 unidades](https://www.denavita.com.br/products/trio-magnesio)",
             "60 dias",
             "R$ 179,80",
-            "R$ 85,90",
-            "R$ 42,95",
-            "R$ 1,43 → R$ 1,29 (R$ 77,31)"
+            "R$ 114,90",
+            "R$ 57,45",
+            "R$ 1,92 → R$ 1,72 (R$ 103,41)"
           ],
           [
             "[Trio Magnésio, Leve 3 e Pague 2](https://www.denavita.com.br/products/trio-magnesio)",
             "90 dias",
             "R$ 269,70",
-            "R$ 89,80",
-            "R$ 29,93",
-            "R$ 1,00 → R$ 0,90 (R$ 80,82)"
+            "R$ 149,90",
+            "R$ 49,97",
+            "R$ 1,67 → R$ 1,50 (R$ 134,91)"
           ],
           [
             "[Bio Magnésio, 1 unidade](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
@@ -198,35 +198,35 @@
             "[Bio Magnésio, Compre 2 Leve 3](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
             "90 dias",
             "R$ 251,70",
-            "R$ 219,90",
-            "R$ 73,30",
-            "R$ 2,44 → R$ 2,20 (R$ 197,91)"
+            "R$ 119,80",
+            "R$ 39,93",
+            "R$ 1,33 → R$ 1,20 (R$ 107,82)"
           ],
           [
             "[Bio Magnésio, Compre 3 Leve 5](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
             "150 dias",
             "R$ 419,50",
-            "R$ 329,90",
-            "R$ 65,98",
-            "R$ 2,20 → R$ 1,98 (R$ 296,91)"
+            "R$ 179,70",
+            "R$ 35,94",
+            "R$ 1,20 → R$ 1,08 (R$ 161,73)"
           ]
         ]
       },
       "postParagraphs": [
-        "Dois cálculos ajudam a enxergar além do preço de vitrine. Primeiro, no pote avulso, o Trio Magnésio custa R$ 15 a menos que o Bio Magnésio; porém, dividindo a diária estimada com 10% OFF pelos miligramas declarados na porção (210 mg contra 270 mg), cada 100 mg de magnésio ficam quase empatados: R$ 0,64 no Trio Magnésio contra R$ 0,67 no Bio Magnésio (conta nossa).",
-        "Segundo, repare que os dois combos do Bio Magnésio saíram mais caros por pote que o avulso antes do frete: na tabela acima, são R$ 73,30 por unidade no Compre 2 Leve 3 e R$ 65,98 no Compre 3 Leve 5, contra R$ 59,90 no pote único (enquanto no Trio Magnésio o Leve 3 e Pague 2 derrubou o pote para R$ 29,93). Como a loja sinaliza Frete Grátis nos dois combos do Bio Magnésio, simule com o seu CEP no checkout e compare o total entregue dos potes avulsos contra o kit.",
-        "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos — veja a simulação de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
+        "Dois pontos se destacam nos números atuais. Primeiro, o Bio Magnésio ficou R$ 10 abaixo do Trio Magnésio no pote avulso (R$ 59,90 contra R$ 69,90) e, dividindo a diária calculada com 10% OFF pelos miligramas declarados na porção (270 mg no frasco do Bio contra 210 mg na tabela do Trio), cada 100 mg de magnésio saem por R$ 0,67 no Bio Magnésio contra R$ 1,00 no Trio Magnésio (conta nossa).",
+        "Segundo, os combos do Bio Magnésio passaram a dar desconto progressivo real sobre o avulso (R$ 39,93 por pote no Compre 2 Leve 3 e R$ 35,94 no Compre 3 Leve 5, abaixo dos R$ 49,97 por pote do Leve 3 e Pague 2 do Trio Magnésio), enquanto apenas o Trio Magnésio oferece opção intermediária de 2 unidades (R$ 114,90). Como os preços oscilam entre campanhas, simule com o seu CEP no checkout (a faixa da loja anuncia frete grátis a partir de R$ 139*) e confira a validade antes de estocar vários potes.",
+        "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos — veja o teste de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
       ]
     },
     {
       "heading": "Trio Magnésio ou Bio Magnésio: qual escolher por perfil",
-      "emphasis": "Para gastar menos por frasco ou aproveitar o Leve 3 e Pague 2 com três sais na fórmula, escolha o Trio Magnésio; para tomar apenas uma cápsula vegetal (vegana) ao dia com 270 mg de magnésio declarados no frasco e bisglicinato na fórmula, escolha o Bio Magnésio comparando o total entregue entre pote avulso e combos.",
+      "emphasis": "A escolha passa primeiro pela fórmula e pela cápsula: escolha o Bio Magnésio se você prefere 1 cápsula vegana ao dia com bisglicinato (270 mg no rótulo frontal) e menor preço por pote e nos combos de 3 e 5 unidades; escolha o Trio Magnésio se você busca o blend de três sais (210 mg em 2 cápsulas de gelatina) com tabela nutricional publicada na página, opção de 2 potes ou o kit Trio de Favoritos.",
       "paragraphs": [
         "Como decidir de acordo com a sua prioridade:"
       ],
       "bullets": [
-        "**Quer menor desembolso por pote ou estoque de 90 dias mais barato:** vá de Trio Magnésio, em que tanto o avulso quanto o Leve 3 e Pague 2 entregam o menor valor por unidade, com 210 mg em 2 cápsulas de gelatina.",
-        "**Prefere 1 cápsula vegana ao dia sem dióxido de titânio:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes), conferindo no carrinho se somar potes avulsos com frete compensa mais que os combos com Frete Grátis.",
+        "**Prefere 1 cápsula vegana ao dia e menor custo por pote na leitura atual:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes e sem dióxido de titânio), conferindo tabela nutricional e alergênicos na embalagem ao receber.",
+        "**Quer o blend de três sais com tabela nutricional na página ou 2 potes:** vá de Trio Magnésio (bisglicinato, taurato e dimagnésio malato somando 210 mg em 2 cápsulas de gelatina), que também participa do kit Trio de Favoritos.",
         "**Tem alergia alimentar ou condição clínica:** não feche sem ler a embalagem física e alinhar forma e dosagem com médico ou nutricionista, sobretudo gestantes, lactantes, idosos e pessoas com restrição renal."
       ],
       "postParagraphs": [
@@ -236,7 +236,7 @@
         "title": "Antes de fechar a compra",
         "items": [
           "Confirme se você prefere 2 cápsulas de gelatina (Trio Magnésio, 210 mg) ou 1 cápsula vegana HPMC (Bio Magnésio, 270 mg).",
-          "Compare o total já com frete entre potes avulsos e combos antes de pagar, especialmente no Bio Magnésio.",
+          "Compare o total já com frete e o cálculo com cupom entre potes avulsos e combos antes de pagar.",
           "Ao receber o pedido, confira a tabela nutricional, a validade e a linha de alergênicos impressas na embalagem.",
           "Aplique o código EMCASA na Denavita no checkout e verifique o abatimento no resumo."
         ]
@@ -263,5 +263,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-05"
 }

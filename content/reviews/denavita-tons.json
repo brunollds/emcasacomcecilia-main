@@ -127,7 +127,7 @@
         "Com uma cápsula ao dia, o pote de 30 dura 30 dias. O selo “Frete Grátis” aparece na opção de 3 unidades."
       ],
       "comparisonTable": {
-        "caption": "Preços à vista da página em 23/11, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código é 10% sobre o preço da página.",
+        "caption": "Preços à vista da página em 04/12, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código calcula 10% sobre o preço da página.",
         "headers": [
           "Opção",
           "Total",
@@ -149,9 +149,9 @@
           ],
           [
             "[3 unidades](https://www.denavita.com.br/products/tons)",
-            "R$ 208,90",
-            "R$ 2,32",
-            "R$ 2,09 (total de R$ 188,01)"
+            "R$ 151,80",
+            "R$ 1,69",
+            "R$ 1,52 (total de R$ 136,62)"
           ]
         ]
       },
@@ -161,7 +161,7 @@
     },
     {
       "heading": "Tons: o que a ficha permite concluir",
-      "emphasis": "Na conta por dia, a opção de 3 unidades é a mais baixa para quem já escolheu o Tons, porque o pote sai por R$ 69,63 contra R$ 75,90 do avulso, desde que a validade dos potes permita usar um por mês.",
+      "emphasis": "Na conta por dia, a opção de 3 unidades ficou bem abaixo do avulso para quem já escolheu o Tons, porque o pote sai por R$ 50,60 antes do cupom (R$ 45,54 na estimativa com EMCASA) contra R$ 75,90 do frasco único, desde que a validade permita usar um por mês.",
       "paragraphs": [
         "A ficha dá a composição e a dose de uma cápsula por dia; não dá indicação de uso nem prazo de resultado. Quem ainda não escolheu o suplemento tem na tabela apenas os três componentes e as quantidades, e a decisão fica fora do que este guia afirma."
       ]
@@ -169,7 +169,7 @@
     {
       "heading": "Antes de comprar",
       "paragraphs": [
-        "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
+        "A faixa da Denavita anuncia frete grátis a partir de R$ 139*, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
       ],
       "checklist": {
         "title": "Antes de pagar",
@@ -193,5 +193,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-05"
 }
