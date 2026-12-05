@@ -59,11 +59,11 @@
   ],
   "decision": {
     "takeIf": [
-      "Você quer uma fórmula coreana específica e vai juntar outros itens no mesmo pedido, para o frete e o imposto pesarem menos.",
+      "Você quer uma fórmula coreana específica e já ia comprar outros itens: compare quanto fica o pedido completo, com frete e tributos.",
       "Você já sabe o tipo da sua pele e quer uma textura escolhida: a página de cada item diz para quem ele é indicado."
     ],
     "skipIf": [
-      "Você quer um só protetor e não planeja pagar o imposto de importação, que dobra o valor do pedido.",
+      "Você quer um só protetor e não quer pagar o Imposto de Importação e o ICMS na chegada, que somam quase o valor do pedido.",
       "Você precisa de protetor para esta semana, porque a entrega internacional leva de 21 a 25 dias úteis."
     ]
   },
@@ -148,9 +148,9 @@
       ]
     },
     {
-      "heading": "Creme, sérum ou gel: qual combina com a sua pele?",
+      "heading": "Qual textura combina com a sua pele?",
       "paragraphs": [
-        "Quem busca protetor coreano costuma pegar o mais famoso. Só que os dois Relief Sun são para peles diferentes. O de 2026 tem textura cremosa, e a página o indica para todas as peles, em especial seca, desidratada e sensível. O Aqua-fresh tem textura entre matte e luminoso, e a página o indica para todas as peles, em especial oleosa e mista.",
+        "Quem busca protetor coreano costuma pegar o mais famoso. Só que os dois Relief Sun têm destaques diferentes. O de 2026 tem textura cremosa, e a página o indica para todas as peles, em especial seca, desidratada e sensível. O Aqua-fresh tem textura entre matte e luminoso, e a página o indica para todas as peles, em especial oleosa e mista.",
         "A textura de sérum da SKIN1004 aparece com indicação para seca, desidratada, normal e sensível. A aquosa, da ROUND LAB, para seca, desidratada, mista e sensível. Nenhuma das duas cita pele oleosa.",
         "Se a sua pele é oleosa, a página indica o Aqua-fresh ou o bastão TOCOBO Cotton Soft, que serve a todas as peles, inclusive a oleosa. Na dúvida sobre a sua pele, procure um dermatologista."
       ]
@@ -174,8 +174,8 @@
     {
       "heading": "Vale pedir do exterior?",
       "paragraphs": [
-        "Conta nossa, não da loja. Com o Relief Sun em oferta, a R$ 94,12, e o frete de US$ 15 convertido pelo câmbio da loja (US$ 80 = R$ 445), que dá R$ 83,44, o pedido de um item soma R$ 177,56. O Imposto de Importação de 60% dá R$ 106,54, e o ICMS de 20% soma mais R$ 71,02. Total: R$ 355,12.",
-        "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 435,80. O imposto dobra o valor do pedido: o que se paga na chegada é igual ao produto e ao frete juntos.",
+        "Nesta simulação, que é nossa e não da loja, a YesStyle fica fora do Remessa Conforme e o ICMS é de 20%. Com o Relief Sun em oferta, a R$ 94,12, e o frete de US$ 15 convertido pelo câmbio da loja (US$ 80 = R$ 445), que dá R$ 83,44, o pedido de um item soma R$ 177,56. O Imposto de Importação de 60% dá R$ 106,54, e o ICMS de 20% soma mais R$ 71,02. Total: R$ 355,12. A alíquota do ICMS vai de 17% a 20%, conforme o estado de destino.",
+        "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 435,80. Com ICMS de 20%, o que se paga na chegada é igual ao produto e ao frete juntos: o pedido dobra.",
         "A política da YesStyle diz que o Imposto de Importação volta em crédito na loja, com comprovante enviado em até 30 dias. Ela não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
         "Leitura nossa: um protetor sozinho não compensa essa conta. Vale pedir de fora num pedido com outros itens, ou quando você quer exatamente aquela fórmula.",
         "Prefere comprar com envio nacional? Estas três marcas têm protetor com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 04/12. Nenhuma é melhor que as outras; escolha pelo que você procura."
@@ -186,7 +186,7 @@
         "[Pink Cheeks Clear Stick FPS 70, 12 g](/cupons/pinkcheeks): bastão transparente para retoque. R$ 139,90, ou R$ 125,91 com o código PNK-EMCASACOMCECILIA."
       ],
       "postParagraphs": [
-        "Quem quer comparar as três marcas pode ler o guia de [Creamy, Océane ou Pink Cheeks](/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks)."
+        "Veja também o comparativo entre [Creamy, Océane e Pink Cheeks](/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks)."
       ]
     },
     {
