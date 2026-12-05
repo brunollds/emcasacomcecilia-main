@@ -312495,7 +312495,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Declaração sobre formol",
               "A Prohall afirma que a Select One não é formulada com formol",
-              "A página da Burix One de 300 ml traz “sem formol”"
+              "As páginas da Burix One trazem “sem formol”"
             ]
           ]
         },
@@ -312606,7 +312606,7 @@ const reviewsChunk2: unknown[] = [
           "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale nos frascos da Select One e da Burix One.",
           "Qual alisa mais, Select One ou Burix One? A Prohall não compara as duas. A página da Select One diz que o resultado depende da curvatura, do diagnóstico do profissional e do calor.",
           "Qual a melhor, Select One ou Burix One? A loja não publica comparação de resultado entre as duas, e os preços mudam conforme a campanha. Quem define qual usar é o cabeleireiro que avalia o seu fio e faz o teste de mecha.",
-          "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. A página da Burix One de 300 ml também traz a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar. Veja o que cada linha diz em [Progressiva Prohall tem formol?](/reviews/prohall-tem-formol).",
+          "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. As páginas da Burix One, em todos os tamanhos, também trazem a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar. Veja o que cada linha diz em [Progressiva Prohall tem formol?](/reviews/prohall-tem-formol).",
           "Select One e Burix One são para usar em casa? As páginas trazem a indicação de uso profissional, e a da Select One diz que a aplicação deve ser feita por cabeleireiro habilitado."
         ]
       }
@@ -399458,7 +399458,7 @@ const reviewsChunk3: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
-    "imageAlt": "Capa do guia sobre a máscara em spray Absolut One da Prohall, com a pergunta para que serve.",
+    "imageAlt": "Frasco vermelho da máscara em spray Absolut One, da Prohall, em foto da marca. O painel verde traz o logo da Prohall, a pergunta “Absolut One: para que serve e como usar?” e o cupom CECILIAMC com até 10% OFF.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -399500,13 +399500,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Absolut One é a linha da Prohall para fios limpos e úmidos, e o spray de 200 ml é um leave-in sem enxágue. Antes de comprar kit, some os avulsos: o Kit Diário e o de cinco itens saem abaixo da soma, e o de seis itens sai acima. Com o CECILIAMC, até 10% OFF na Prohall."
+          "O Absolut One de 200 ml é um finalizador sem enxágue: a Prohall orienta borrifar do comprimento às pontas, com os fios limpos e úmidos, antes de secar ao natural ou com secador e prancha. Nos kits, some os avulsos: o de seis itens sai acima da soma. O CECILIAMC dá até 10% OFF na Prohall."
         ]
       },
       {
         "heading": "O que a Prohall declara para o spray Absolut One",
         "paragraphs": [
-          "Na loja, o spray de 200 ml aparece como “Máscara em Spray”, mas a página pede aplicação sem enxágue, nos fios úmidos. O nome “12 em 1” vem da lista de benefícios que a própria marca publica. A lista é dela:"
+          "Na loja, o [spray de 200 ml](https://lojaprohall.com.br/products/mascara-em-spray-absolut-one-12-beneficios-em-1-200ml) aparece como “Máscara em Spray”, mas a página pede aplicação sem enxágue, nos fios úmidos. O nome “12 em 1” vem da lista de benefícios que a própria marca publica. A lista é dela:"
         ],
         "bullets": [
           "Reparação da fibra.",
@@ -399544,10 +399544,10 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "O restante da linha: shampoo, condicionador, máscara, sérum e óleo",
         "paragraphs": [
-          "Fora o spray, a linha tem lavagem, tratamento e óleo. A tabela traz o que a página de cada item diz, o volume e o preço lido nesta conta."
+          "Fora o spray, a linha tem lavagem, tratamento e óleo. A tabela traz o que a página de cada item diz, o volume e o preço no site da Prohall."
         ],
         "comparisonTable": {
-          "caption": "Preço na Prohall, sem cupom, na leitura desta conta.",
+          "caption": "Preços no site da Prohall em 4 de dezembro de 2026, sem cupom.",
           "headers": [
             "Item",
             "O que a página diz",
@@ -399604,7 +399604,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Avulso ou kit: onde a conta fecha",
         "paragraphs": [
-          "Os preços desta conta são os lidos no dia da consulta e podem mudar. Refaça a soma no carrinho antes de pagar. Na tabela, o Kit Diário e o de cinco itens saem abaixo da soma dos avulsos; o de seis itens e o combo de spray com Absolut Oil saem acima."
+          "Nos preços da tabela, o Kit Diário e o de cinco itens saíram mais baratos que os avulsos. Para levar só o spray e o Absolut Oil de 60 ml, os dois separados saíram R$ 60,10 abaixo do kit, e o de seis itens também sai acima da soma. Preço muda: refaça a conta no carrinho antes de pagar."
         ],
         "comparisonTable": {
           "caption": "Kit contra a soma dos itens comprados separados, sem cupom e antes do frete.",
@@ -399781,7 +399781,7 @@ const reviewsChunk3: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/prohall/prohall-tem-formol-capa.webp",
-    "imageAlt": "Capa do guia “Progressiva Prohall tem formol?”, com o logo da Prohall e a pergunta em destaque.",
+    "imageAlt": "Frascos de 1 litro da Select One e da Burix One, da Prohall, em fotos da marca. O painel verde traz o logo da Prohall, a pergunta “Progressiva tem formol?” e o cupom CECILIAMC com até 10% OFF.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -399826,7 +399826,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Prohall diz que a Select One, a Burix One e o BTX Blend Repair não têm formol, e a página da Select Blond não fala do assunto. Nenhuma página publica a composição completa, e a declaração da marca não substitui a conferência. Antes de aplicar, leia a linha de ativos no rótulo do frasco ou pergunte à loja."
+          "A Prohall descreve a Select One, a Burix One e o BTX Blend Repair como produtos sem formol. A página da Select Blond não fala do assunto, e nenhuma publica a composição completa. Para conferir, procure a lista de ingredientes na embalagem antes de aplicar, ou pergunte à loja."
         ]
       },
       {
@@ -399860,7 +399860,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Nenhuma dessas frases é nossa. Não analisamos a fórmula de nenhum desses produtos."
+          "Não analisamos a fórmula de nenhum desses produtos."
         ],
         "images": [
           {
@@ -399883,7 +399883,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Progressiva ou selagem?",
         "paragraphs": [
           "As páginas respondem a pergunta de jeitos diferentes. Na Select One, a Prohall diz que o produto é “um alinhamento antifrizz de um passo só”, e que o alisamento “vem do conjunto”: a máscara, a escova e a prancha. A mesma página diz que o resultado depende da sua curvatura, do diagnóstico do profissional e da quantidade de calor.",
-          "Do BTX Blend Repair, a página diz que ele “sela as cutículas” e deixa os fios alinhados. O uso também muda: a Select One pede aplicação por cabeleireiro habilitado, e o BTX se lava com shampoo de limpeza profunda, entra mecha a mecha, age de 40 a 60 minutos e sai no enxágue."
+          "Do BTX Blend Repair, a página diz que ele “sela as cutículas” e deixa os fios alinhados. O uso também muda: a Select One pede aplicação por cabeleireiro habilitado, e, no protocolo do BTX, a Prohall orienta lavar o cabelo com shampoo de limpeza profunda antes de aplicar o produto mecha a mecha, deixar agir de 40 a 60 minutos e enxaguar. O passo a passo está em [como usar o BTX Blend Repair](/reviews/btx-blend-repair-prohall-como-usar), e a diferença entre as duas linhas de alinhamento, em [Select One ou Burix One](/reviews/select-one-ou-burix-one)."
         ],
         "images": [
           {
@@ -399902,10 +399902,10 @@ const reviewsChunk3: unknown[] = [
         ],
         "bullets": [
           "O nome e o tamanho: o rótulo precisa bater com a linha que você escolheu.",
-          "A linha de ativos ou a lista de ingredientes. Procure os ativos que a página cita e veja se estão lá.",
+          "A lista de ingredientes. Procure nela os ativos que a página cita.",
           "A indicação de uso profissional e as advertências.",
           "O modo de uso. Select One, Burix One e Select Blond pedem pausa de 60 a 90 minutos e prancha de até 230 °C, ou 180 °C no cabelo descolorido. O BTX pede de 40 a 60 minutos.",
-          "Se a linha de ativos não estiver no rótulo, ou se algo não bater com a página, pergunte à loja antes de aplicar."
+          "Se a lista de ingredientes não estiver na embalagem, ou se algo não bater com a página, pergunte à loja antes de aplicar."
         ]
       },
       {
@@ -399932,9 +399932,9 @@ const reviewsChunk3: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Prohall tem formol? A Prohall diz que a Select One, a Burix One e o BTX Blend Repair não têm formol, em frases das próprias páginas. A página da Select Blond não fala do assunto, e nenhuma publica a composição completa.",
-          "O botox ou BTX da Prohall tem formol? A página do BTX Blend Repair diz “fibra reparada sem formol” e “sem ativos nocivos”, sem listar os ativos. Confira a linha de ativos no rótulo do frasco.",
+          "O botox ou BTX da Prohall tem formol? A página do BTX Blend Repair diz “fibra reparada sem formol” e “sem ativos nocivos”, sem listar os ativos. Confira a lista de ingredientes na embalagem.",
           "A Burix One tem formol? A descrição diz “Liso real sem formol”, em todos os tamanhos. As perguntas frequentes não falam do assunto, e a lista completa não está na página.",
-          "A Select Blond tem formol? A página não fala de formol. Ela pede teste de alergia e de mechas antes de aplicar, e a linha de ativos do rótulo é o lugar para conferir.",
+          "A Select Blond tem formol? A página não fala de formol. Ela pede teste de alergia e de mechas antes de aplicar, e a lista de ingredientes da embalagem é o lugar para conferir.",
           "A Select One é progressiva ou selagem? A Prohall diz que a Select One é “um alinhamento antifrizz de um passo só”, e diz que o BTX Blend Repair “sela as cutículas”.",
           "Grávida pode usar? Fale com o seu médico antes de aplicar. As páginas da Select One e da Burix One pedem a mesma coisa."
         ]
@@ -399965,7 +399965,7 @@ const reviewsChunk3: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
-    "imageAlt": "Capa do comparativo entre a Select One, da Prohall, e a Não Chore Mais, da Borabella, com a pergunta “Prohall ou Borabella?”.",
+    "imageAlt": "Frasco de 1 litro da Select One, da Prohall, entre cocos, em foto da marca. O painel verde traz o logo da Prohall, a pergunta “Select One ou Não Chore Mais?” e até 10% OFF na Prohall.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -400012,14 +400012,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Se o seu cabelo é platinado ou muito claro, leve a Select One ao cabeleireiro, porque a Prohall orienta esse uso. Para cabelo escuro ou loiro até o tom 8, a Não Chore Mais também serve e custa menos. O CECILIAMC dá até 10% OFF na Prohall."
+          "Se o seu cabelo é platinado ou muito claro, leve a Select One ao cabeleireiro, porque a Prohall orienta esse uso. Para cabelo escuro ou loiro até o tom 8, a Não Chore Mais também serve, e o passo 2 dela custa menos. O CECILIAMC dá até 10% OFF na Prohall."
         ]
       },
       {
         "heading": "A cor do cabelo decide primeiro",
         "paragraphs": [
           "A pergunta que mais aparece é qual das duas alisa mais. Só que a resposta começa antes, na cor do fio e na química que ele já levou. Cabelo platinado, mecha clareada ou fio que já passou por descoloração pedem um produto que a marca indique para isso.",
-          "A Select One diz que combina com cabelo com química, mechas ou descolorido, e pede que quem vai colorir ou descolorir faça isso antes e espere de 15 a 30 dias. A Não Chore Mais atende todas as cores, mas no loiro e nas mechas só até o tom 8. É esse limite que separa as duas na prática."
+          "A [Select One](/reviews/select-one-como-usar) diz que combina com cabelo com química, mechas ou descolorido, e pede que quem vai colorir ou descolorir faça isso antes e espere de 15 a 30 dias. A Não Chore Mais atende todas as cores, mas no loiro e nas mechas só até o tom 8. É esse limite que separa as duas na prática."
         ]
       },
       {
@@ -400086,15 +400086,15 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Qual alisa mais?",
         "paragraphs": [
-          "Nenhuma das duas marcas compara o próprio resultado com o do concorrente, e nenhuma página traz dado que diga qual deixa o fio mais liso. Quem decide é o cabelo. Na Select One, a Prohall diz que o resultado depende da curvatura, do calor (temperatura e número de passadas) e do conjunto de máscara, escova e prancha.",
+          "Nenhuma das duas marcas compara o próprio resultado com o do concorrente, e nenhuma página traz dado que diga qual deixa o fio mais liso. As duas marcas orientam aplicação profissional, e o resultado muda de fio para fio. Na Select One, a Prohall diz que o resultado depende da curvatura, do calor (temperatura e número de passadas) e do conjunto de máscara, escova e prancha.",
           "Por isso, a conta prática é o teste de mecha. Um teste feito pelo cabeleireiro, no seu fio, mostra mais que qualquer tabela."
         ]
       },
       {
         "heading": "Quanto custa cada uma",
         "paragraphs": [
-          "Os preços da Prohall são de campanha e foram lidos em 4 de dezembro de 2026. Com o CECILIAMC, a conta usa 7%, o desconto que apareceu nos nossos testes de checkout. O cupom diz até 10% OFF, e o valor exato aparece no resumo do seu pedido.",
-          "A Borabella custa menos em todos os tamanhos. Os preços dela são da revenda que o site oficial indica no botão “Quero comprar”, sem cupom. Os tamanhos não são iguais (120 ml contra 90 ml, 300 ml contra 350 ml), por isso a tabela traz também o preço por ml."
+          "Os preços da Prohall são de campanha e foram lidos em 4 de dezembro de 2026. Com o CECILIAMC, o [cupom Prohall](/cupons/prohall), a conta usa 7%, o desconto que apareceu nos nossos testes de checkout. O cupom diz até 10% OFF, e o valor exato aparece no resumo do seu pedido.",
+          "O passo 2 da Borabella saiu mais barato, no preço e por ml, nos três pares da tabela. Os preços dela são da revenda que o site oficial indica no botão “Quero comprar”, sem cupom. Os tamanhos não são iguais (120 ml contra 90 ml, 300 ml contra 350 ml), por isso a tabela traz também o preço por ml."
         ],
         "comparisonTable": {
           "caption": "Select One com o CECILIAMC (7%, nos nossos testes) e Não Chore Mais na revenda. Sem frete.",
@@ -400147,13 +400147,13 @@ const reviewsChunk3: unknown[] = [
         "heading": "Tem formol?",
         "paragraphs": [
           "As duas marcas dizem que não têm formol. A Prohall escreve nas perguntas frequentes da Select One que a fórmula não é feita com formol (formaldeído), e a Borabella diz “sem formol” na página. Nenhuma das duas páginas publica a lista completa de ingredientes: o que aparece são os ativos citados na tabela.",
-          "Dizer que não tem formol não basta para decidir. A Select One pede teste de mecha e de sensibilidade antes de aplicar, por ser de uso profissional e não hipoalergênico. Leia também a linha de ativos e as advertências do frasco que chegar, e veja o que as páginas dizem em [Prohall tem formol?](/reviews/prohall-tem-formol)."
+          "Dizer que não tem formol não basta para decidir. A Select One pede teste de mecha e de sensibilidade antes de aplicar, por ser de uso profissional e não hipoalergênico. Leia também a lista de ingredientes e as advertências da embalagem que chegar, e veja o que as páginas dizem em [Prohall tem formol?](/reviews/prohall-tem-formol)."
         ]
       },
       {
         "heading": "Quem vai aplicar decide",
         "paragraphs": [
-          "As duas marcas indicam aplicação profissional. Quando o cabelo vai ao salão, a pergunta mais útil é qual dos dois produtos o profissional sabe usar bem."
+          "As duas marcas indicam aplicação profissional. Quando o cabelo vai ao salão, a pergunta mais útil é qual dos dois produtos o profissional sabe usar bem. Se a dúvida é entre as duas linhas da Prohall, veja [Select One ou Burix One](/reviews/select-one-ou-burix-one)."
         ],
         "emphasis": "Vai fazer no salão? Pergunte antes com qual das duas o cabeleireiro trabalha. A prática dele com o produto pesa mais que a diferença entre os frascos."
       },
@@ -400161,7 +400161,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual alisa mais? Nenhuma das duas páginas compara resultado. O que decide é a curvatura do fio, o calor usado e o teste de mecha feito pelo cabeleireiro.",
-          "Qual dura mais? A Select One tem 3 a 5 meses, e a Não Chore Mais, até 4 meses. Os dois números vêm das marcas, e não há comparação entre eles.",
+          "Qual dura mais? A Prohall informa de 3 a 5 meses para a Select One, e a Borabella anuncia até 4 meses para a Não Chore Mais. Não há comparação entre os dois números.",
           "Posso passar em cabelo descolorido? A Select One serve para descolorido e platinado, com prancha de no máximo 180 °C nesse caso. Pela página da Não Chore Mais, o loiro vai só até o tom 8: descolorido mais claro que isso fica fora dela.",
           "Posso aplicar em casa? Não, pela indicação das duas. A Prohall diz que a Select One não é para uso em casa, e a Borabella indica protocolo profissional.",
           "Grávida pode usar? Se estiver grávida ou amamentando, fale com o seu médico antes."

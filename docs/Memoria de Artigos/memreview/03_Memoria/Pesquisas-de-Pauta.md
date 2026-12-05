@@ -8,6 +8,27 @@ Memória paralela das pesquisas de estratégia de conteúdo: o que foi buscado, 
 
 ---
 
+## K-Beauty por categoria: YesStyle (04/12/2026)
+
+- **Gatilho:** ideia do Bruno de uma série pelas categorias de beleza da YesStyle, com mais três afiliadas na versão em português e só a YesStyle nos outros idiomas.
+- **No ar:** `k-beauty-o-que-e-onde-comprar` (família em 11 idiomas) explica o termo e onde comprar; `skincare-coreano-30-anos-rotina-iniciante-yesstyle` mostra uma rotina. Nenhum artigo trata de uma categoria de produto coreano.
+- **Formato que o site aceita:** família com `affiliate: "yesstyle"` e o CECILIA010 nas 11 versões. O artigo de várias lojas não serve: não aceita código de recompensa, e a família precisa da mesma loja em todos os idiomas. As três parceiras entram num capítulo só do português ("E se eu não quiser importar?"), cada uma com o próprio código e link interno para `/cupons` ou para o guia dela.
+- **Trends: pendente.** Em 04/12 o navegador embutido recebeu 429 e o Chrome não estava conectado. A ordem abaixo vem só do autocompletar, que mostra presença, não volume.
+
+| Pauta | Autocompletar em português | Autocompletar em inglês (EUA) | Parceiras em português (conferir o catálogo no briefing) |
+|---|---|---|---|
+| KB1 Protetor solar | "melhor protetor solar coreano" (pele oleosa, com cor, bastão, pele madura) | "best korean sunscreen" (oily, sensitive, dry skin, stick) | BioBio, Pink Cheeks, Océane |
+| KB2 Óleo de limpeza | "cleansing oil coreano" e "oleo de limpeza coreano" (centella, anua) | "korean cleansing oil" (oily, dry skin, how to use) | L'Amazonie, Simple Organic, Océane |
+| KB3 Sérum | "serum coreano" (rosto, centella, pdrn), "serum coreano qual o melhor" | "korean serum for face" | Simple Organic, L'Amazonie, Cicatribem |
+| KB4 Lip tint | "melhor lip tint coreano" (romand, peripera) | "korean lip tint" (brands, stain, romand) | Océane, BioBio, Pink Cheeks |
+| KB5 Cushion | "cushion coreano" (tirtir, clio, missha) | "korean cushion foundation" (dry, oily skin) | Océane, BioBio |
+| KB6 Hidratante e tônico | "hidratante coreano 345", "tonico coreano facial" | "korean moisturizer", "korean toner pads" | Simple Organic, L'Amazonie |
+| KB7 Cabelo | "shampoo coreano" (tsubaki, kerasys), "mascara capilar coreana" | "korean shampoo", "korean hair treatment" | Prohall e outra a definir |
+
+- **Reserva:** corpo ("creme corporal coreano" puxa clareador e firmador), blush, aparelhos ("aparelho coreano rosto" sem variação) e desodorante. "yesstyle best sellers 2026" aparece em inglês e pode virar pauta própria.
+- **Antes do briefing:** conferir se os produtos da categoria são enviados aos países dos 11 idiomas. Foi o que parou o calendário do Advento (NT7) e os kits (YS1).
+- **Travas:** marca japonesa (Bioré, Tsubaki, Hada Labo) aparece nas buscas por "coreano", e o texto diz de onde ela é. Efeito na pele só como o fabricante descreve. Queda de cabelo, melasma e acne ficam fora. Nada de "qual é melhor" entre as parceiras.
+
 ## Natal 2026: demanda e prazos (24/11/2026)
 
 - **Gatilho:** o Bruno pediu o plano para depois da Black Friday (Cyber Monday e Natal) e mostrou o modelo "o que comprar na Black Friday <loja>" de um concorrente (Piuka, viroutendencia.com, 22/11): um passeio pelo catálogo com o cupom da influenciadora.
