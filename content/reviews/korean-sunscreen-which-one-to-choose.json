@@ -75,13 +75,13 @@
         "Six Korean sunscreens sold on YesStyle, and each page states SPF 50+ and PA++++. The table uses the list price as the reference and shows the offer read on the page, which changes over time. Prices are in US dollars, for delivery to the United States, and they change with the delivery country."
       ],
       "comparisonTable": {
-        "caption": "Flash sale: prices may change, and the list price is the reference. Per ml or g, the calculation uses the list price.",
+        "caption": "Flash sale: prices may change, and the list price is the reference. Per ml or g, the calculation uses the list price. Prices checked for delivery to the United States.",
         "headers": [
           "Product",
           "Size",
           "List price",
           "Per ml or g (list)",
-          "Offer read on Dec 5",
+          "Sale price on Dec 5",
           "Who the page recommends it for"
         ],
         "rows": [
