@@ -67,18 +67,18 @@ export const storeBannersData: StoreBanner[] = [
     "href": "https://www.bawclothing.com.br/",
     "art": {
       "kind": "tag",
-      "value": "90%"
+      "value": "80%"
     },
     "copy": {
       "pt": {
-        "headline": "Cyber Monday da BAW: até 90% OFF",
-        "text": "Campanha da própria BAW. As peças e as condições aparecem no site da loja.",
+        "headline": "Cyber Week da BAW: até 80% OFF",
+        "text": "Campanha da própria BAW, com +30% OFF na segunda peça na vitrine. As peças e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de bawclothing.com.br (\"Cyber Monday Pix Night, até 90% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Banner da home de bawclothing.com.br (\"CYBER WEEK Last Call ATÉ 80% off +30% OFF NA SEGUNDA PEÇA\") e menu Black Friday, lidos no navegador em 05/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "belive-panetones-2026",

@@ -1,0 +1,73 @@
+{
+  "collectedAt": "2026-12-05",
+  "verifiedSeal": false,
+  "cnpjProfile": "27.238.862/0001-03",
+  "yearsRegistered": 11,
+  "windows": {
+    "6m_2026-06-01_2026-11-30": {
+      "reputation": "Boa",
+      "score": 7.1,
+      "complaints": 899,
+      "answeredPct": 99.7,
+      "waiting": 3,
+      "avgResponse": "8 dias e 9 horas",
+      "evaluated": 351,
+      "consumerScore": 5.25,
+      "solvedPct": 81.8,
+      "wouldBuyAgainPct": 53.0
+    },
+    "12m_2025-12-01_2026-11-30": {
+      "reputation": "Boa",
+      "score": 7.3,
+      "complaints": 1475,
+      "answeredPct": 99.8,
+      "waiting": 3,
+      "avgResponse": "8 dias",
+      "evaluated": 620,
+      "consumerScore": 5.66,
+      "solvedPct": 81.9,
+      "wouldBuyAgainPct": 59.5
+    },
+    "2025": {
+      "reputation": "Regular",
+      "score": 6.9,
+      "complaints": 3805,
+      "answeredPct": 100.0,
+      "waiting": 0,
+      "avgResponse": "9 dias e 1 hora",
+      "evaluated": 1586,
+      "consumerScore": 4.96,
+      "solvedPct": 79.0,
+      "wouldBuyAgainPct": 52.8
+    },
+    "2024": {
+      "reputation": "Boa",
+      "score": 7.6,
+      "complaints": 2689,
+      "answeredPct": 100.0,
+      "waiting": 0,
+      "avgResponse": "3 dias e 7 horas",
+      "evaluated": 1292,
+      "consumerScore": 6.07,
+      "solvedPct": 81.9,
+      "wouldBuyAgainPct": 63.7
+    },
+    "geral_2023-12-04_2026-12-03": {
+      "reputation": "Boa",
+      "score": 7.2,
+      "complaints": 8243,
+      "answeredPct": 99.9,
+      "waiting": 9,
+      "avgResponse": "7 dias e 22 horas",
+      "evaluated": 3580,
+      "consumerScore": 5.5,
+      "solvedPct": 80.8,
+      "wouldBuyAgainPct": 57.8
+    }
+  },
+  "topGeral": {
+    "problem": "Produto não recebido (25,76%, 2.104)",
+    "product": "Camisetas (42,73%, 3.490)",
+    "category": "Moda Masculina (38,52%, 3.146)"
+  }
+}

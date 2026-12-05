@@ -58,8 +58,8 @@ fora da página.
 | Fichas de produto: medidas e composição ficam na aba "Descrição" de cada peça, com aviso de variação de até 3%; várias fichas sem descrição (camisetas da campanha, infantil, todos os tênis lidos); não há guia de tamanhos único | fato_oficial | Páginas de produto lidas pelo Job 1 ([[baw-fatos-1611]], 9.5) | 2026-11-16 | 2026-12-16 | Não generalizar modelagem nem grade |
 | História da marca: fundada em 2014 em São Paulo pelos irmãos Bruno Karra e Lucas Karra; comprada pela Arezzo&Co em junho de 2021 por R$ 105 milhões; revendida pela Azzas 2154 aos fundadores em fevereiro de 2025 | fato_de_imprensa | NeoFeed, 25/02/2025 (título e linha fina lidos); FashionUnited, 26/02/2025 | 2026-11-16 | 2027-02-16 | Sempre com atribuição; valor da revenda não divulgado |
 | Loja Oficial BAW no Mercado Livre: aparece no resultado do Google, mas nenhuma sessão abriu a página (em 18/11 o Mercado Livre pediu verificação de conta, etapa 3 do Programa de Demanda); o cupom não vale lá | a_confirmar | Handoff de 16/11/2026; resultado do Google (`lista.mercadolivre.com.br/baw-clothing`) | 2026-11-16 | 2026-12-16 | A redação abre a página antes de citar |
-| Lojas físicas: pendente. A página `/nossas-lojas` abriu vazia duas vezes em 16/11 | pendente | bawclothing.com.br/nossas-lojas | 2026-11-16 | 2026-12-16 | Não listar endereço nem recomendar loja; o Bom Retiro é dado de imprensa e de rede social |
-| Programa de fidelidade BAWPOINTS: pontos e cashback para quem se cadastra | fato_oficial | bawclothing.com.br/cashback | 2026-11-16 | 2027-02-16 | Soma com o cupom sem teste |
+| Lojas físicas: `/nossas-lojas` seguia vazia em 05/12, mas anúncio oficial ativo da própria página BAW na Meta Ads (`id 1989081478461613`) divulga a **BAW Retiro Store — Rua Três Rios, 72, Bom Retiro/SP** | fato_oficial | bawclothing.com.br/nossas-lojas; Meta Ads Library (`@bawoficial`), 05/12/2026 | 2026-12-05 | 2027-02-05 | Pendente confirmar horário, se é outlet e se o cupom vale na loja física (`op-baw-0009`) |
+| Programa de fidelidade BAWPOINTS: 10% de cashback em pontos nas fichas (`1 ponto por R$ 1,00 gasto`, trocado por cupom de recompensa por e-mail; valores pagos com vale não pontuam) | fato_oficial | bawclothing.com.br/cashback e fichas de produto, 05/12/2026 | 2026-12-05 | 2027-02-16 | Convivência do resgate com cupom sem leitura |
 
 ---
 
@@ -110,3 +110,8 @@ Consultas literais, com a fonte. Autocompletar é presença, sem volume. Coleta 
 ## Teste de 25/11/2026 (Black Week)
 
 Carrinho pelo navegador, sem login e sem compra (evidência em `05_Demanda/parceiros/baw/1-bruto/20261125-1617-navegador-carrinho/`). Três camisetas BR Regular em promoção: R$ 227,00 → R$ 204,30 com o BAWEMCASACOMCECILIA (linha Cupom, menos R$ 22,70). Quatro camisetas (R$ 306,00 na vitrine): subtotal R$ 243,90 com o "pague 3, leve 4" (a quarta peça a R$ 6,90), Cupom menos R$ 30,60, total R$ 213,30. Pix: a loja anuncia 5%; a base do cálculo não foi vista (pede login). Frete: a faixa diz grátis a partir de R$ 399, mas o resumo cobrou a Loggi (R$ 11,63 a R$ 13,06, CEP 01001-000) em carrinhos acima disso: frete grátis não confirmado. Fim da Black Week e peças do "pague 3, leve 4": a loja não publica. O teste de 17/11 (R$ 148,00 → R$ 133,20) saiu da página e fica registrado acima.
+
+
+## Teste de 05/12/2026 (Cyber Week — [[baw-reforco-fatos-0512]])
+
+Vitrine com `CYBER WEEK Last Call ATÉ 80% off +30% OFF NA SEGUNDA PEÇA` e menu `Black Friday` aberto. No carrinho (`/checkout`, sem login): 1x `Goth 3.0` (R$ 69,00) caiu para **R$ 62,10** (`- R$ 6,90`, 10% exatos); `Baby Look` (R$ 99,00) + `Goth 3.0` (`R$ 48,30` com `-30%` na 2ª peça, subtotal R$ 147,30) caiu para **R$ 130,50** (`- R$ 16,80` na linha Cupom). Mesmo num pedido de **R$ 486,90 após o cupom** (subtotal R$ 543,30, CEP `01310-100`), o resumo cobrou `Loggi Envio Nacional R$ 17,60` — frete grátis de R$ 399 seguiu sem zerar.

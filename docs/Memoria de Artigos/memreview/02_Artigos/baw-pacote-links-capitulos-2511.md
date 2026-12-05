@@ -2,8 +2,8 @@
 titulo: "BAW: pacote de links e capítulos (op-baw-0021, 0022, 0023 e 0006)"
 parceiro: "[[BAW-Clothing]]"
 tipo: "mudanca-em-artigos-no-ar"
-status: "pauta-aprovada"
-proxima_acao: "redacao"
+status: "publicado"
+proxima_acao: "nenhuma"
 responsavel: "Job-1"
 data_criacao: "2026-11-25"
 ---
@@ -71,5 +71,5 @@ na Fila, seção 2: entra no mesmo lugar quando for ao ar, não nesta edição.
 
 ## Publicação
 
-Pendente. Ao sair o PR da sessão de artigos, avisar a coordenação do Programa de Demanda com o número, para fechar as
+Publicado em 25/11/2026 nos PRs #1482 e #1483 (confirmado na main e em produção em 05/12/2026). Histórico: ao sair o PR da sessão de artigos, avisar a coordenação do Programa de Demanda com o número, para fechar as
 linhas no `decisoes.json`.

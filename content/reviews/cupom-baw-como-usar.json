@@ -44,6 +44,12 @@
     },
     {
       "slug": "baw-clothing-e-confiavel"
+    },
+    {
+      "slug": "baw-clothing-e-boa"
+    },
+    {
+      "slug": "tabela-medidas-baw"
     }
   ],
   "contentSections": [
@@ -80,8 +86,8 @@
     {
       "heading": "Quanto o cupom tira: a conta do nosso teste",
       "paragraphs": [
-        "Em 16 de novembro de 2026, montamos um carrinho com duas camisetas. A [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) estava pelo preço cheio de R$ 89,00, e a [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), em promoção, de R$ 89,00 por R$ 59,00. O código tirou R$ 14,80 dos R$ 148,00 em produtos, deixando R$ 133,20 antes do frete.",
-        "São 10% sobre os produtos do carrinho, inclusive sobre a camiseta que já estava em promoção. O código vale em todo o site, e o valor descontado aparece na linha Cupom antes do pagamento."
+        "Em 05/12, testamos o código em dois carrinhos no site oficial. Com uma única [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220) em promoção de R$ 89,00 por R$ 69,00, o BAWEMCASACOMCECILIA tirou R$ 6,90 (10%) e reduziu o pedido a R$ 62,10 antes do frete. Em seguida, num carrinho da Cyber Week com uma baby look de R$ 99,00 e a Goth 3.0 (que caiu de R$ 69,00 para R$ 48,30 pelos 30% OFF na segunda peça, subtotal de R$ 147,30), a linha Cupom abateu mais R$ 16,80 e deixou R$ 130,50.",
+        "Na leitura anterior, de 16/11 (reproduzida no print e na tabela abaixo), o carrinho tinha a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) a R$ 89,00 e a Goth 3.0 a R$ 59,00: os R$ 148,00 caíram para R$ 133,20 (- R$ 14,80, 10%). O valor descontado aparece sempre na linha Cupom antes do pagamento."
       ],
       "images": [
         {
@@ -139,9 +145,9 @@
     {
       "heading": "Frete e pagamento",
       "paragraphs": [
-        "O cupom não dá frete grátis. O frete sai pelo CEP, à parte do desconto: no teste, para um CEP da cidade de São Paulo, ficou em R$ 10,62. Segundo a página de entrega da loja, o prazo conta a partir do faturamento do pedido.",
-        "Para comparar com outra loja, olhe o total entregue: produtos, já com o cupom, mais o frete do seu CEP.",
-        "No cartão, a BAW parcela em até 10 vezes sem juros, com parcela mínima de R$ 50. O cupom vale em todas as formas de pagamento."
+        "O cupom não dá frete grátis. Embora a faixa da vitrine anuncie frete grátis a partir de R$ 399, a página de entrega não publica condições e, nos nossos testes para São Paulo em 05/12, a Loggi cobrou R$ 10,58 num pedido de R$ 130,50 e R$ 17,60 mesmo num carrinho de R$ 486,90 após o cupom. Segundo a política da loja, o prazo conta a partir do faturamento.",
+        "Para comparar com outra loja, olhe o total entregue: produtos, já com o cupom, mais o frete cotado pelo seu CEP no carrinho.",
+        "No cartão, a BAW parcela em até 10 vezes sem juros, com parcela mínima de R$ 50, e oferece 5% OFF no Pix. As fichas também exibem o programa BAWPOINTS (10% de cashback em pontos para compras futuras, sem confirmação na página sobre acumular o resgate com cupom)."
       ]
     },
     {
@@ -168,9 +174,11 @@
         "Onde coloco o cupom na BAW? No carrinho do site oficial, no campo “Cupom de desconto”, ao lado do resumo do pedido. Digite BAWEMCASACOMCECILIA e confirme pela seta.",
         "O cupom BAW vale para quem já é cliente? Vale. O BAWEMCASACOMCECILIA serve para a primeira compra e para as seguintes.",
         "O cupom soma com peça em promoção? Sim. No nosso teste, os 10% entraram também sobre uma camiseta que já estava em promoção.",
-        "O cupom dá frete grátis? Não. O frete sai pelo CEP, à parte do desconto.",
+        "O cupom dá frete grátis? Não. A vitrine anuncia frete grátis a partir de R$ 399, mas no nosso teste acima desse valor o carrinho seguiu cobrando a transportadora; confira sempre pelo CEP.",
         "O cupom vale no Mercado Livre? Não. O código vale no site oficial e no aplicativo da BAW; em marketplace, vale o preço do anúncio."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

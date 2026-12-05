@@ -108,7 +108,7 @@
       "heading": "O cupom soma com kit, promoção e Pix?",
       "paragraphs": [
         "Com kit em promoção, somou no nosso teste: os 12% saíram do preço promocional do kit de dois desodorantes (de R$ 258,00 por R$ 219,00, caindo para R$ 192,72), e em novembro já tinham entrado sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick). Confira sempre a linha Descontos no seu carrinho.",
-        "Atenção aos brindes automáticos do checkout: em 05/12, o brinde do Gel de Limpeza de Vitamina C apareceu nos pedidos a partir de R$ 199 já com o desconto aplicado (como no carrinho de R$ 258,00 por R$ 227,04), mas saiu do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 após o cupom.",
+        "Atenção aos brindes automáticos do checkout: na vitrine, a loja divulga a promoção de Natal por quantidade de itens; no checkout em 05/12, o brinde do Gel de Limpeza de Vitamina C permaneceu no carrinho de R$ 227,04 (após os 12% sobre R$ 258,00), mas saiu automaticamente do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 com o cupom.",
         "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não trate os dois percentuais como um número só: o desconto do código é o da linha Descontos, e o efeito do Pix aparece na etapa do pagamento."
       ]
     },
@@ -153,7 +153,7 @@
       "bullets": [
         "Onde coloco o cupom na L'Amazonie? No checkout aberto pelo botão “Finalizar compra”, no campo “Tem um cupom?” do resumo. Clique em “Adicionar” e confira a linha Descontos.",
         "Por que aparece “Insira um código de desconto válido”? No nosso teste, a mensagem apareceu quando digitamos o código na página lamazonie.com.br/checkout, no campo “Código de desconto”. Volte ao carrinho, clique em “Finalizar compra” e use o campo “Tem um cupom?”.",
-        "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira se ele permanece no resumo caso o total com desconto fique abaixo de R$ 199.",
+        "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira antes de pagar se ele permaneceu no resumo após aplicar o desconto.",
         "O cupom soma com o Pix? A loja anuncia 3% de desconto no Pix, mas não testamos o Pix junto com o cupom. Confira o total do resumo na etapa do pagamento.",
         "O cupom vale no Mercado Livre? Não. O código vale no site oficial da L'Amazonie. Em marketplace, vale o preço do anúncio.",
         "O cupom CECILIA vale para quem já é cliente? Vale, no primeiro pedido e nos seguintes."

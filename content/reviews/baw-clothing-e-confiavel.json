@@ -13,7 +13,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -45,6 +45,12 @@
     },
     {
       "slug": "black-friday-baw"
+    },
+    {
+      "slug": "baw-clothing-e-boa"
+    },
+    {
+      "slug": "tabela-medidas-baw"
     }
   ],
   "contentSections": [
@@ -111,7 +117,7 @@
     {
       "heading": "A reputação em resumo",
       "paragraphs": [
-        "No Reclame Aqui, a BAW tem reputação Boa e nota 7,3 no recorte de seis meses. Todas as reclamações do período receberam resposta. Entre as avaliadas, 83,7% tiveram o problema considerado resolvido e 56,6% dos consumidores voltariam a comprar. Os números completos, o histórico e as queixas mais comuns estão em [BAW Clothing no Reclame Aqui](/reviews/baw-clothing-reclame-aqui-nota-reputacao)."
+        "No Reclame Aqui, a BAW tem reputação Boa e nota 7,1 no recorte de seis meses (e 7,3 em doze meses). No semestre, 99,7% das 899 reclamações receberam resposta, em média de 8 dias e 9 horas. Entre as 351 avaliadas, 81,8% tiveram o problema considerado resolvido e 53% dos consumidores voltariam a comprar. Os números completos, o histórico e as queixas mais comuns estão em [BAW Clothing no Reclame Aqui](/reviews/baw-clothing-reclame-aqui-nota-reputacao)."
       ]
     },
     {
@@ -124,7 +130,7 @@
     {
       "heading": "Troca vira crédito, devolução devolve o dinheiro",
       "paragraphs": [
-        "Pela [política de trocas e devoluções da BAW](https://www.bawclothing.com.br/trocas-e-devolucoes), lida em 16 de novembro de 2026, a troca e a devolução têm o mesmo prazo e resultados diferentes:"
+        "Pela [política de trocas e devoluções da BAW](https://www.bawclothing.com.br/trocas-e-devolucoes), a troca e a devolução têm o mesmo prazo e resultados diferentes:"
       ],
       "bullets": [
         "**Prazo.** Até 7 dias corridos do recebimento, para troca ou devolução. A página cita o Código de Defesa do Consumidor, que garante o direito de arrependimento nas compras feitas pela internet.",
@@ -170,7 +176,7 @@
       "heading": "A BAW Clothing tem loja física?",
       "paragraphs": [
         "A página “Nossas Lojas” do site estava sem nenhum endereço na nossa leitura. Por isso, este artigo trata só da compra no site e no aplicativo, que é onde a BAW publica as condições.",
-        "A faixa do site informa frete grátis a partir de R$ 399, primeira troca grátis, 5% de desconto no Pix e parcelamento em até 10x sem juros. O frete e o prazo de cada pedido saem pelo CEP, no carrinho, e a política de entrega diz que o prazo conta do faturamento.",
+        "A faixa do site anuncia frete grátis a partir de R$ 399, primeira troca grátis, 5% de desconto no Pix e parcelamento em até 10x sem juros — mas a página de entrega não detalha regras dessa gratuidade e, no teste de carrinho de 05/12 com R$ 486,90 após o cupom para São Paulo, o resumo seguiu cobrando o envio pela transportadora Loggi (R$ 17,60). Confira sempre o valor e o prazo pelo CEP no carrinho, lembrando que o prazo conta do faturamento.",
         "Na troca ou na devolução, o pedido pede o código de postagem dos Correios, e a primeira é gratuita. Nas seguintes, o frete é do cliente. A política de trocas e devoluções cita o prazo de 7 dias corridos do recebimento, e as regras completas estão no capítulo sobre crédito e devolução, acima.",
         "No pagamento, vale a regra do site: Pix com 5% de desconto, mostrado na página de cada produto, ou cartão em até 10 vezes sem juros, com parcela mínima de R$ 50."
       ]
@@ -178,7 +184,7 @@
     {
       "heading": "Vale comprar na BAW Clothing?",
       "paragraphs": [
-        "A BAW tem uma trajetória documentada e reputação Boa no Reclame Aqui. Todas as reclamações dos recortes analisados receberam resposta, mas isso não garante uma compra sem problemas: produto não recebido lidera as queixas no histórico geral, e pouco mais da metade de quem avaliou em seis meses voltaria a comprar. Se decidir fazer o pedido, confira o prazo para seu CEP e as medidas da peça; se precisar devolver, escolha entre crédito e reembolso conforme a política.",
+        "A BAW tem uma trajetória documentada e reputação Boa no Reclame Aqui. Mais de 99% das reclamações dos recortes analisados receberam resposta, mas isso não garante uma compra sem problemas: produto não recebido lidera as queixas no histórico geral, e 53% de quem avaliou em seis meses voltaria a comprar. Se decidir fazer o pedido, confira o prazo para seu CEP e as medidas na [tabela de medidas BAW](/reviews/tabela-medidas-baw); se precisar devolver, escolha entre crédito e reembolso conforme a política.",
         "Se decidir comprar, o código BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo. As condições estão na página do código da BAW, e o passo a passo, em [como usar o cupom da BAW](/reviews/cupom-baw-como-usar)."
       ]
     },

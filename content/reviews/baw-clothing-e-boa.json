@@ -13,7 +13,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -203,7 +203,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Preços das peças e cores indicadas lidos em 16/11/2026. Valores com o código calculados sobre o preço da página, sem frete.",
+        "caption": "Preços promocionais das peças e cores indicadas lidos em 05/12/2026. Valores com o código calculados sobre o preço da página, sem frete.",
         "headers": [
           "Peça",
           "Cor",
@@ -213,33 +213,33 @@
         "rows": [
           [
             "[Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220)",
-            "Preta",
-            "R$ 59,00",
-            "R$ 53,10"
+            "Branca ou preta",
+            "R$ 69,00",
+            "R$ 62,10"
           ],
           [
             "[Regular Selfie Logo](https://www.bawclothing.com.br/produto/camiseta-regular-selfie-logo-153490)",
             "Off white",
-            "R$ 89,00",
-            "R$ 80,10"
+            "R$ 69,00",
+            "R$ 62,10"
           ],
           [
             "[Oversized BAW Subscript](https://www.bawclothing.com.br/produto/camiseta-oversized-baw-subscript-151896)",
             "Off white",
-            "R$ 89,00",
-            "R$ 80,10"
+            "R$ 99,00",
+            "R$ 89,10"
           ],
           [
             "[Moletom Basic Label](https://www.bawclothing.com.br/produto/moletom-basic-label-153706)",
-            "Azul-escuro",
-            "R$ 139,00",
-            "R$ 125,10"
+            "Azul-escuro ou verde",
+            "R$ 199,00",
+            "R$ 179,10"
           ],
           [
             "[Moletom Hoodie BAW Subscript](https://www.bawclothing.com.br/produto/moletom-hoodie-baw-subscript-151918)",
             "Preta",
-            "R$ 179,00",
-            "R$ 161,10"
+            "R$ 199,00",
+            "R$ 179,10"
           ],
           [
             "[Calça Track BAW Tag](https://www.bawclothing.com.br/produto/calca-track-baw-tag-151973)",

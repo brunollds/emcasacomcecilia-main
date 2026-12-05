@@ -14,7 +14,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -24,9 +24,9 @@
   "coupon": "BAWEMCASACOMCECILIA",
   "affiliate": "baw",
   "title": "BAW Clothing no Reclame Aqui: quanto tempo a loja leva para responder?",
-  "seoTitle": "BAW Clothing no Reclame Aqui: nota 7,3 e reclamações",
+  "seoTitle": "BAW Clothing no Reclame Aqui: nota 7,1 e reclamações",
   "type": "Análise de Reputação",
-  "description": "A nota 7,3 da BAW Clothing no Reclame Aqui, os pontos positivos, as queixas mais citadas e o que conferir sobre entrega, troca e devolução antes de comprar.",
+  "description": "A nota 7,1 da BAW Clothing no Reclame Aqui em 6 meses (7,3 em 12 meses), as queixas mais citadas e o que conferir sobre entrega, troca e devolução.",
   "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW Clothing. Veja a nota no Reclame Aqui, as queixas mais citadas e o que conferir sobre entrega e devolução.",
   "image": "/images/reviews/baw/baw-clothing-reclame-aqui-nota-reputacao-capa-v2.webp",
   "imageAlt": "Modelo com o moletom BAW All Stars e, ao lado, detalhe ampliado da estampa de estrelas da mesma peça. Fotos oficiais. A capa traz o logo BAW e a chamada “Reclame Aqui — Nota e queixas”, com o cupom BAWEMCASACOMCECILIA.",
@@ -46,19 +46,25 @@
     },
     {
       "slug": "black-friday-baw"
+    },
+    {
+      "slug": "baw-clothing-e-boa"
+    },
+    {
+      "slug": "tabela-medidas-baw"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A BAW Clothing tem reputação Boa e nota 7,3 no Reclame Aqui, tanto em seis quanto em doze meses, com 100% das reclamações respondidas e 83,7% resolvidas entre as avaliadas. O ponto de atenção é o tempo de resposta, de mais de oito dias, e produto não recebido na aba geral. O código BAWEMCASACOMCECILIA dá 10% OFF."
+        "A BAW Clothing tem reputação Boa no Reclame Aqui, com nota 7,1 nos últimos seis meses e 7,3 em doze meses, 99,7% das reclamações do semestre respondidas e 81,8% resolvidas entre as avaliadas. Os pontos de atenção são o tempo médio de resposta acima de oito dias e produto não recebido liderando a aba geral. O código BAWEMCASACOMCECILIA dá 10% OFF."
       ]
     },
     {
       "heading": "A nota e os indicadores do período",
       "paragraphs": [
-        "Consultamos o [perfil Baw Clothing no Reclame Aqui](https://www.reclameaqui.com.br/empresa/baw-clothing/) em 21 de novembro de 2026, nas abas de seis e de doze meses. As duas janelas se sobrepõem: a de doze meses inclui os seis meses da outra. Na aba de seis meses, nenhuma reclamação aguardava resposta."
+        "Consultamos o [perfil Baw Clothing no Reclame Aqui](https://www.reclameaqui.com.br/empresa/baw-clothing/) em 5 de dezembro de 2026, nas abas de seis meses (junho a novembro de 2026) e de doze meses. As duas janelas se sobrepõem: a de doze meses inclui o semestre mais recente. Na leitura, três reclamações aguardavam resposta em cada recorte."
       ],
       "comparisonTable": {
         "caption": "Perfil “Baw Clothing” no Reclame Aqui, abas de 6 e de 12 meses. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
@@ -75,43 +81,43 @@
           ],
           [
             "Nota",
-            "7,3",
+            "7,1",
             "7,3"
           ],
           [
             "Reclamações recebidas",
-            "843",
-            "1.442"
+            "899",
+            "1.475"
           ],
           [
             "Respondidas",
-            "100%",
-            "100%"
+            "99,7%",
+            "99,8%"
           ],
           [
             "Avaliadas",
-            "350",
-            "624"
+            "351",
+            "620"
           ],
           [
             "Problema resolvido, entre as avaliadas",
-            "83,7%",
-            "81,7%"
+            "81,8%",
+            "81,9%"
           ],
           [
             "Voltariam a fazer negócio, entre as avaliadas",
-            "56,6%",
+            "53%",
             "59,5%"
           ],
           [
             "Nota média do consumidor",
-            "5,38",
-            "5,65"
+            "5,25",
+            "5,66"
           ],
           [
             "Tempo médio de resposta",
-            "8 dias e 18 horas",
-            "8 dias e 16 horas"
+            "8 dias e 9 horas",
+            "8 dias"
           ]
         ]
       }
@@ -120,7 +126,7 @@
       "heading": "O que a nota e o selo medem, e o que não medem",
       "paragraphs": [
         "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade das peças, o caimento nem a durabilidade, e muda conforme novas reclamações entram e são avaliadas.",
-        "Há duas notas diferentes no perfil. A de 7,3 é a nota geral, calculada pela plataforma, e define a reputação Boa. A de 5,38 (seis meses) e 5,65 (doze meses) é a média que os próprios consumidores deram ao atendimento depois de encerrar a reclamação. Pela [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), o índice de solução e a intenção de voltar a comprar são calculados sobre as reclamações avaliadas, que aqui são menos da metade das recebidas.",
+        "Há duas notas diferentes no perfil. A de 7,1 (seis meses) e 7,3 (doze meses) é a nota calculada pela plataforma e define a reputação Boa. Já a de 5,25 (seis meses) e 5,66 (doze meses) é a média que os próprios consumidores deram ao atendimento depois de encerrar a reclamação. Pela [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), o índice de solução e a intenção de voltar a comprar são calculados sobre as reclamações avaliadas, que aqui são menos da metade das recebidas.",
         "O selo Empresa Verificada reconhece as empresas aprovadas na verificação mensal do Reclame Aqui de que existem de fato. Na nossa consulta, o perfil da BAW não mostrava esse selo. Isso é só uma informação do perfil, e não diz nada sobre a qualidade da loja."
       ]
     },
@@ -130,20 +136,20 @@
         "Estes são os sinais favoráveis que o perfil mostrava:"
       ],
       "bullets": [
-        "**Reputação.** Boa, com nota 7,3, tanto na aba de seis meses quanto na de doze.",
-        "**Resposta.** 100% das 843 reclamações de seis meses e das 1.442 de doze meses tiveram resposta, e nenhuma aguardava resposta na aba de seis meses.",
-        "**Solução, entre as avaliadas.** Das 350 reclamações avaliadas em seis meses, 83,7% foram consideradas resolvidas. Em doze meses, 81,7% das 624 avaliadas.",
+        "**Reputação.** Boa nos recortes de seis meses (7,1), de doze meses (7,3) e também na aba Geral (7,2).",
+        "**Resposta.** 99,7% das 899 reclamações de seis meses e 99,8% das 1.475 de doze meses tiveram resposta (com 3 aguardando na leitura).",
+        "**Solução, entre as avaliadas.** Das 351 reclamações avaliadas em seis meses, 81,8% foram consideradas resolvidas. Em doze meses, 81,9% das 620 avaliadas.",
         "**Tempo de casa.** O perfil está no Reclame Aqui há 11 anos."
       ],
       "postParagraphs": [
-        "As 843 reclamações do semestre são um número absoluto. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
+        "As 899 reclamações do semestre são um número absoluto. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
       ]
     },
     {
       "heading": "Pontos de atenção e principais queixas",
       "paragraphs": [
-        "Dois números da aba de seis meses pedem atenção. O tempo médio de resposta é de 8 dias e 18 horas. E, entre as avaliadas, 56,6% dizem que voltariam a fazer negócio com a loja, o índice mais baixo da tabela (59,5% em doze meses).",
-        "Os motivos de reclamação ficam na aba geral do perfil, que soma até três anos, e não nas janelas da tabela. Nessa aba, o problema mais citado é “Produto não recebido”, com 25,93%. Camisetas são o produto mais citado, com 43,96%, e Moda Masculina é a categoria mais citada, com 40,21%.",
+        "Dois números da aba de seis meses pedem atenção. O tempo médio de resposta é de 8 dias e 9 horas. E, entre as avaliadas, 53% dizem que voltariam a fazer negócio com a loja, abaixo dos 59,5% do recorte de doze meses.",
+        "Os motivos de reclamação ficam na aba geral do perfil, que soma até três anos (8.243 reclamações, 99,9% respondidas), e não nas janelas da tabela. Nessa aba, o problema mais citado é “Produto não recebido”, com 25,76%. Camisetas são o produto mais citado, com 42,73%, e Moda Masculina é a categoria mais citada, com 38,52%.",
         "As reclamações recentes que consultamos repetem alguns temas:"
       ],
       "bullets": [
@@ -168,7 +174,7 @@
         "**Promoção.** A política avisa que, em períodos promocionais, os prazos de envio podem mudar. Isso vale para a [Black Friday da BAW](/reviews/black-friday-baw).",
         "**Rastreio.** O código de rastreamento chega por e-mail quando o pedido é enviado.",
         "**Endereço e cancelamento.** Para endereço errado, a central de ajuda orienta falar com o atendimento imediatamente. Ela informa que o cancelamento do pedido só é aceito antes da expedição. Se o pedido já foi enviado, consulte o procedimento de devolução descrito abaixo.",
-        "**Tamanho.** As medidas ficam na descrição de cada peça, quando a loja publica, e algumas descrições estão vazias. A loja não troca peça por peça, nem mesmo por tamanho, e a troca vira crédito no valor pago.",
+        "**Tamanho.** As medidas ficam na descrição de cada peça, quando a loja publica (veja a [tabela de medidas BAW](/reviews/tabela-medidas-baw)), e algumas descrições estão vazias. A loja não troca peça por peça, nem mesmo por tamanho, e a troca vira crédito no valor pago.",
         "**Dinheiro de volta.** Quem quer o reembolso pede a devolução, em até 7 dias corridos do recebimento, com a peça sem uso, com etiqueta e na embalagem original. A primeira troca ou devolução tem frete grátis, e nas seguintes o frete é do cliente.",
         "**Depois da devolução.** Recebida a peça, a loja faz a análise em até 10 dias úteis e segue com a opção escolhida, reembolso ou crédito. No Pix, o reembolso costuma sair em até 10 dias úteis depois da confirmação da devolução. No cartão, o prazo do estorno depende da administradora."
       ],
@@ -190,16 +196,16 @@
     {
       "heading": "Vale a pena comprar na BAW Clothing?",
       "paragraphs": [
-        "Pelo Reclame Aqui, a BAW responde todas as reclamações e a maioria das avaliadas é resolvida, com reputação Boa nos dois recortes. Os pontos fracos são a demora média de mais de oito dias para responder, o produto não recebido no topo da aba geral e o índice de pouco mais da metade que voltaria a comprar. Simule o prazo pelo CEP e acompanhe o rastreio.",
+        "Pelo Reclame Aqui, a BAW responde mais de 99% das reclamações e resolve cerca de 82% das avaliadas, com reputação Boa nos recortes de seis e doze meses. Os pontos fracos são a demora média de mais de oito dias para responder, o produto não recebido no topo da aba geral e o índice de 53% que voltaria a comprar no semestre. Simule o prazo pelo CEP e acompanhe o rastreio.",
         "Se decidir comprar, o [código BAW](/cupons/baw) BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo. O passo a passo do carrinho está em [como usar o código da BAW](/reviews/cupom-baw-como-usar)."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual a nota da BAW Clothing no Reclame Aqui? A reputação é Boa, com nota 7,3 nas abas de seis e de doze meses. A média que os consumidores deram ao atendimento é 5,38 em seis meses e 5,65 em doze.",
-        "A BAW Clothing tem o selo Empresa Verificada? Na nossa consulta, o perfil não mostrava o selo. A reputação Boa e a nota 7,3 vêm dos indicadores da plataforma e não dependem dele.",
-        "A BAW responde e resolve as reclamações? Respondeu 100% das reclamações nas abas de seis e de doze meses, em cerca de oito dias, em média. Entre as avaliadas, 83,7% (seis meses) e 81,7% (doze meses) foram consideradas resolvidas.",
+        "Qual a nota da BAW Clothing no Reclame Aqui? A reputação é Boa, com nota 7,1 na aba de seis meses e 7,3 na de doze meses. A média que os consumidores deram ao atendimento é 5,25 em seis meses e 5,66 em doze.",
+        "A BAW Clothing tem o selo Empresa Verificada? Na nossa consulta, o perfil não mostrava o selo. A reputação Boa e a nota vêm dos indicadores da plataforma e não dependem dele.",
+        "A BAW responde e resolve as reclamações? Respondeu 99,7% das reclamações em seis meses e 99,8% em doze meses, em cerca de oito dias, em média. Entre as avaliadas, 81,8% (seis meses) e 81,9% (doze meses) foram consideradas resolvidas.",
         "O que fazer se o pedido da BAW não chegou? Confira o rastreio enviado por e-mail e o prazo, que conta do faturamento. Depois, fale com o atendimento da loja pelo WhatsApp, em dias úteis, com o número do pedido.",
         "Tem código de desconto na BAW Clothing? Tem. O BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo."
       ]
