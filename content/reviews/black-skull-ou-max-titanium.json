@@ -13,11 +13,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Veja quem escolhe o quê.",
+  "description": "Na creatina e no pote de 1,8 kg de whey, a Black Skull sai mais barata; em 900 g as duas encostam, e a Max tem Creapure e desconto extra no Pix.",
   "metaDescription": "CECILIA10 dá 10% OFF na Black Skull e MAX10EMCASACOMCECILIA, até 10% OFF na Max. Whey e creatina comparados pelo rótulo e pelo preço por dose.",
   "publishedAt": "16 de outubro de 2026",
   "publishedAtISO": "2026-10-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/black-skull/black-skull-ou-max-titanium-capa-v2.webp",
@@ -28,16 +28,16 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Os códigos são CECILIA10, com 10% OFF no [cupom Black Skull](/cupons/black-skull), e MAX10EMCASACOMCECILIA, com até 10% OFF no [cupom Max Titanium](/cupons/max-titanium)."
+        "Na leitura conjunta de dezembro, a Black Skull vence com folga o preço da creatina (Creator a R$ 0,45 por dose com código) e do whey grande (100% HD 1,8 kg a R$ 22,28 por 100 g de proteína com código); em 900 g as duas marcas encostam, e a Max Titanium leva vantagem no Kit 2x Whey Pro em promoção, no desconto cumulativo do Pix e na única Creapure. Use CECILIA10 (10% OFF no [cupom Black Skull](/cupons/black-skull)) ou MAX10EMCASACOMCECILIA (até 10% OFF no [cupom Max Titanium](/cupons/max-titanium))."
       ]
     },
     {
       "heading": "Whey: proteína, porção e preço por dose",
       "paragraphs": [
-        "Oito opções das duas lojas, comparadas pelo preço por 100 g de proteína. Essa é a régua que iguala os potes: o Whey 100% HD da Black Skull dá 21 g de proteína em 35 g de pó, e o 100% Whey da Max Titanium dá os mesmos 21 g em 30 g, então o preço do pote sozinho não mostra quanto custa a proteína. Preços do site oficial em novembro, antes do cupom."
+        "Oito opções das duas lojas, lidas no mesmo dia (05/12/2026) e comparadas pelo preço por 100 g de proteína antes do cupom e do Pix. Essa régua iguala porções diferentes (como os 21 g em 35 g do 100% HD da Black Skull contra os 21 g em 30 g do 100% Whey da Max)."
       ],
       "comparisonTable": {
-        "caption": "Oito opções das duas lojas, pela mesma régua. Preços do site oficial em novembro, antes do cupom e do Pix; porções e proteína vêm da tabela nutricional de cada produto. Por dose é o preço ÷ porções; por 100 g de proteína é o preço ÷ (porções × proteína por porção) × 100. As contas são nossas.",
+        "caption": "Preços lidos nos sites oficiais em 05/12/2026, no cartão, antes do cupom e do Pix.",
         "headers": [
           "Marca e produto",
           "Tipo de proteína (ingredientes)",
@@ -49,49 +49,40 @@
         ],
         "rows": [
           [
+            "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+            "WPC, peptídeos hidrolisados, proteína do leite, WPI e WPH",
+            "21 g em 35 g",
+            "50",
+            "R$ 259,90 (de R$ 279,00)",
+            "R$ 5,20",
+            "R$ 24,75"
+          ],
+          [
+            "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
+            "os mesmos do 1,8 kg",
+            "21 g em 35 g",
+            "25",
+            "R$ 184,90 / R$ 169,90",
+            "R$ 7,40 / R$ 6,80",
+            "R$ 35,22 / R$ 32,36"
+          ],
+          [
             "Black Skull [Whey 80% HD refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
             "WPC",
             "23 g em 30 g",
             "30",
-            "R$ 139,90 (de R$ 159,90)",
-            "R$ 4,66",
-            "R$ 20,28"
-          ],
-          [
-            "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-            "WPC, peptídeos hidrolisados, proteína concentrada de leite, WPI e WPH",
-            "21 g em 35 g",
-            "25",
-            "R$ 133,22 / R$ 122,11",
-            "R$ 5,33 / R$ 4,88",
-            "R$ 25,37 / R$ 23,26"
-          ],
-          [
-            "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-            "os mesmos do 900 g",
-            "21 g em 35 g",
-            "50",
-            "R$ 244,33 (de R$ 279,00)",
-            "R$ 4,89",
-            "R$ 23,27"
+            "R$ 229,90",
+            "R$ 7,66",
+            "R$ 33,32"
           ],
           [
             "Black Skull [Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
             "WPC, WPI e WPH",
             "31 g em 40 g",
             "22",
-            "R$ 224,90 (de R$ 279,90)",
-            "R$ 10,22",
-            "R$ 32,98"
-          ],
-          [
-            "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
-            "WPC, com 20 g de carboidrato por porção",
-            "15 g em 40 g",
-            "25",
-            "R$ 109,90 (de R$ 126,20)",
-            "R$ 4,40",
-            "R$ 29,31"
+            "R$ 269,90 (de R$ 299,90)",
+            "R$ 12,27",
+            "R$ 39,57"
           ],
           [
             "Max Titanium 100% Whey 900 g: [pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p) / [refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p)",
@@ -104,12 +95,21 @@
           ],
           [
             "Max Titanium [Top Whey 3W Mais Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p)",
-            "WPC, WPI e WPH, com granulado em alguns sabores",
+            "WPC, WPI e WPH",
             "25 g em 40 g",
             "22,5 (nossa conta)",
             "R$ 189,00 (de R$ 273,55)",
             "R$ 8,40",
             "R$ 33,60"
+          ],
+          [
+            "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
+            "WPC, com 19 g de carboidrato por porção",
+            "15 g em 40 g",
+            "25",
+            "R$ 126,20",
+            "R$ 5,05",
+            "R$ 33,65"
           ],
           [
             "Max Titanium [Top Whey 3W + Performance 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p)",
@@ -202,9 +202,8 @@
     {
       "heading": "Menor preço por 100 g de proteína",
       "paragraphs": [
-        "O [Whey 80% HD](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) da Black Skull é o mais barato por 100 g de proteína na tabela, a R$ 20,28.",
-        "Logo atrás vem o [Whey 100% HD](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull: R$ 23,26 no refil de 900 g e R$ 23,27 no pote de 1,8 kg, contra R$ 25,37 no pote de 900 g.",
-        "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) da Max Titanium aparece depois, a R$ 29,31 por 100 g de proteína e R$ 4,40 por dose, a dose mais barata da tabela. A diferença está no rótulo: a porção de 40 g dá 15 g de proteína e 20 g de carboidrato, menos proteína e mais carboidrato por dose que qualquer outro whey da tabela. O [100% Whey](https://www.maxtitanium.com.br/100-whey-pote-900g/p) da Max Titanium fica em R$ 33,40 no pote e R$ 31,17 no refil, e o [3W Core](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull, em R$ 32,98."
+        "Sem cupom, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) lidera em R$ 24,75 por 100 g de proteína (já quem aceita 15 g de proteína em 40 g encontra na Max o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) em promoção até 15/12 por R$ 169,80, ou R$ 22,64 por 100 g antes do código).",
+        "Nos pacotes de 900 g, sem cupom o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max sai a R$ 31,17 por 100 g de proteína, ligeiramente abaixo do 100% HD Refil (R$ 32,36) e do 80% HD Refil (R$ 33,32) da Black Skull — mas os 10% cheios do CECILIA10 invertem essa ordem no cartão, levando o 100% HD Refil a R$ 29,13 e o 80% HD Refil a R$ 29,99 contra R$ 30,55 do Refil da Max e R$ 30,62 do Top Whey 3W + Sabor."
       ]
     },
     {
@@ -274,10 +273,10 @@
     {
       "heading": "Creatina: preço por dose nas duas lojas",
       "paragraphs": [
-        "Na creatina, a régua é a mesma para todos os produtos: cada dose do rótulo tem 5 g de creatina. O que muda é o que vem junto no pote e quanto custa cada dose. Os preços são do site oficial em novembro, antes do cupom."
+        "Na creatina (todas com porção de 5 g de creatina no rótulo), os preços lidos em 05/12/2026 mostram vantagem ampla da Black Skull em todos os tamanhos sem selo:"
       ],
       "comparisonTable": {
-        "caption": "Preços do site oficial em novembro, antes do cupom. Preço por dose: conta nossa, o preço dividido pelas doses do rótulo.",
+        "caption": "Preços nos sites oficiais em 05/12/2026, antes do cupom.",
         "headers": [
           "Marca e produto",
           "Ingredientes",
@@ -287,13 +286,6 @@
         ],
         "rows": [
           [
-            "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-            "creatina monohidratada (sem dosador)",
-            "100",
-            "R$ 39,90 (de R$ 59,90)",
-            "R$ 0,40"
-          ],
-          [
             "Black Skull [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
             "creatina monohidratada",
             "60",
@@ -301,31 +293,38 @@
             "R$ 0,50"
           ],
           [
+            "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+            "creatina monohidratada (sem dosador)",
+            "100",
+            "R$ 49,90 (de R$ 59,90)",
+            "R$ 0,50"
+          ],
+          [
             "Black Skull [Creatine 300 g sem sabor](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
             "creatina monohidratada",
             "60",
-            "R$ 42,30 (de R$ 49,90)",
-            "R$ 0,71"
+            "R$ 49,90",
+            "R$ 0,83"
           ],
           [
             "Black Skull [Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
             "creatina e maltodextrina (dose de 10 g)",
             "30",
-            "R$ 31,90 (de R$ 39,90)",
-            "R$ 1,06"
+            "R$ 29,90 (de R$ 39,90)",
+            "R$ 1,00"
           ],
           [
-            "Max Titanium [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
+            "Max Titanium [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p)",
             "creatina monohidratada e dióxido de silício",
-            "100",
-            "R$ 69,90 (de R$ 115,60)",
-            "R$ 0,70"
+            "200",
+            "R$ 119,90",
+            "R$ 0,60"
           ],
           [
             "Max Titanium [Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p)",
             "creatina monohidratada e dióxido de silício",
             "60",
-            "R$ 59,90 (de R$ 75,10)",
+            "R$ 59,90",
             "R$ 1,00"
           ],
           [
@@ -370,8 +369,8 @@
         {
           "src": "/images/reviews/max-titanium/max-titanium-ou-integralmedica-creatina-500g.webp",
           "alt": "Pote de Creatina de 500 g da Max Titanium, em foto oficial",
-          "caption": "Creatina 500 g. Foto oficial da Max Titanium.",
-          "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+          "caption": "Linha Creatine da Max Titanium. Foto oficial da Max Titanium.",
+          "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
           "objectFit": "contain",
           "aspectRatio": 0.6787,
           "store": "max-titanium"
@@ -385,8 +384,8 @@
           "store": "black-skull"
         },
         {
-          "label": "Ver a Creatina 500 g na Max Titanium",
-          "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+          "label": "Ver a Creatina 1 kg na Max Titanium",
+          "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
           "sponsored": true,
           "store": "max-titanium"
         }
@@ -395,10 +394,10 @@
     {
       "heading": "Preço depois do cupom",
       "paragraphs": [
-        "O cupom da Black Skull é fixo: 10% em qualquer item. O da Max Titanium dá até 10% OFF, e a tabela usa o preço que o carrinho mostrou em novembro para cada item. Mesmo com o cupom, o Whey 80% HD e o Creator seguem como os menores custos da comparação."
+        "Na sacola de 05/12/2026, o CECILIA10 abateu 10% exatos na Black Skull e o MAX10EMCASACOMCECILIA reduziu os itens da Max aos valores reais abaixo:"
       ],
       "comparisonTable": {
-        "caption": "Preço por 100 g de proteína e por dose depois do cupom. Black Skull: 10% sobre o preço do site. Max Titanium: o preço que o carrinho mostrou com o código em novembro. As contas são nossas.",
+        "caption": "Valores reais medidos nos carrinhos das duas lojas em 05/12/2026, no cartão.",
         "headers": [
           "Produto",
           "Desconto do cupom",
@@ -407,28 +406,22 @@
         ],
         "rows": [
           [
-            "Black Skull Whey 80% HD refil 900 g",
+            "Black Skull Whey 100% HD 1,8 kg",
             "10%",
-            "R$ 125,91",
-            "R$ 18,25 por 100 g de proteína"
+            "R$ 233,91",
+            "R$ 22,28 por 100 g de proteína"
           ],
           [
             "Black Skull Whey 100% HD refil 900 g",
             "10%",
-            "R$ 109,90",
-            "R$ 20,93 por 100 g de proteína"
+            "R$ 152,91",
+            "R$ 29,13 por 100 g de proteína"
           ],
           [
-            "Max Titanium Whey Pro 1 kg",
-            "até 10% OFF",
-            "R$ 100,17",
-            "R$ 26,71 por 100 g de proteína"
-          ],
-          [
-            "Max Titanium Top Whey 3W Mais Sabor 900 g",
-            "até 10% OFF",
-            "R$ 172,25",
-            "R$ 30,62 por 100 g de proteína"
+            "Black Skull Whey 80% HD refil 900 g",
+            "10%",
+            "R$ 206,91",
+            "R$ 29,99 por 100 g de proteína"
           ],
           [
             "Max Titanium 100% Whey refil 900 g",
@@ -437,22 +430,28 @@
             "R$ 30,55 por 100 g de proteína"
           ],
           [
-            "Black Skull Creator refil 500 g",
+            "Max Titanium Top Whey 3W Mais Sabor 900 g",
+            "até 10% OFF",
+            "R$ 172,25",
+            "R$ 30,62 por 100 g de proteína"
+          ],
+          [
+            "Max Titanium Kit 2x Whey Pro 1 kg (até 15/12)",
+            "até 10% OFF",
+            "R$ 166,40",
+            "R$ 22,19 por 100 g de proteína"
+          ],
+          [
+            "Black Skull Creator 300 g / refil 500 g",
             "10%",
-            "R$ 35,91",
-            "R$ 0,36 por dose"
+            "R$ 26,91 / R$ 44,91",
+            "R$ 0,45 por dose"
           ],
           [
-            "Max Titanium Creatina 500 g",
+            "Max Titanium Creatina 1 kg / 300 g",
             "até 10% OFF",
-            "R$ 68,50",
-            "R$ 0,69 por dose"
-          ],
-          [
-            "Max Titanium Creatina 300 g",
-            "até 10% OFF",
-            "R$ 58,70",
-            "R$ 0,98 por dose"
+            "R$ 117,50 / R$ 58,70",
+            "R$ 0,59 / R$ 0,98 por dose"
           ]
         ]
       }
@@ -520,17 +519,17 @@
     },
     {
       "heading": "Quem escolhe o quê",
-      "emphasis": "Pelo preço e pelo cupom, a Black Skull fecha a conta mais barata de whey e de creatina; a Max Titanium só ganha de quem quer Creapure ou o Top Whey 3W com 32 g por dose.",
+      "emphasis": "Na creatina e no pote de 1,8 kg de whey, a Black Skull fecha a conta mais barata; em 900 g as duas marcas ficam próximas, e a Max ganha para quem busca Creapure, desconto extra no Pix ou o Kit 2x Whey Pro em oferta.",
       "paragraphs": [
         "A escolha aqui é por critério de compra, com os números do rótulo e os preços; dúvida sobre dose, horário ou restrição alimentar vai para o médico ou o nutricionista."
       ],
       "bullets": [
-        "**Quer pagar menos por grama de proteína:** Whey 80% HD da Black Skull. O Whey 100% HD, da Black Skull, vem logo atrás; o Whey Pro da Max Titanium, com menos proteína e mais carboidrato por dose, vem depois.",
+        "**Quer pagar menos por grama de proteína:** em pote grande com 21 g por dose, o Whey 100% HD de 1,8 kg da Black Skull (R$ 22,28/100 g com código); em 900 g no cartão, o 100% HD Refil (R$ 29,13) e o 80% HD Refil (R$ 29,99) ficam um pouco abaixo do 100% Whey Refil (R$ 30,55) e do Top Whey 3W + Sabor (R$ 30,62) da Max.",
         "**Quer mais proteína por dose:** Top Whey 3W + Performance da Max Titanium ou Whey 3W Core da Black Skull, os mais caros por dose da comparação.",
         "**Quer whey só de proteína do soro do leite:** Whey 80% HD da Black Skull ou 100% Whey da Max Titanium, os dois só com WPC. O 100% Whey contém soja.",
         "**Quer creatina sem outro ingrediente:** Creator ou Creatine sem sabor, da Black Skull, ou a Creapure da Max Titanium. A Creatine Turbo leva maltodextrina: dose de 10 g para 5 g de creatina.",
         "**Quer Creapure:** só a Max Titanium vende.",
-        "**Quer a creatina mais barata por dose:** Creator refil 500 g da Black Skull, sem dosador.",
+        "**Quer a creatina mais barata por dose:** Creator 300 g (R$ 26,91 com código) ou refil 500 g (R$ 44,91) na Black Skull, ambos a R$ 0,45 por dose.",
         "**Vai pagar no Pix ou no boleto:** na Max Titanium, o cupom soma com o desconto de até 5% da loja. Na Black Skull, o desconto é o mesmo em qualquer forma de pagamento: os 10% do cupom."
       ]
     },
@@ -538,12 +537,12 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Black Skull e o da Max Titanium? O da Black Skull é o CECILIA10, com 10% OFF em todo o site; o da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo. Os dois valem em todas as formas de pagamento, para conta nova e antiga. No carrinho da Max, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”; os códigos e as regras ficam no [cupom Black Skull](/cupons/black-skull) e no [cupom Max Titanium](/cupons/max-titanium).",
-        "Black Skull ou Max Titanium: qual é melhor? Nos preços de novembro, o Whey 80% HD e o Creator da Black Skull tinham menor custo por grama de proteína e por dose de creatina, com ou sem o cupom. Fórmula, sabor escolhido e preço final atual podem mudar a escolha.",
-        "Qual whey é melhor, Black Skull ou Max Titanium? Depende do critério. Mais proteína por dose é o Top Whey 3W + Performance (32 g) ou o Whey 3W Core (31 g); menor preço por 100 g de proteína é o Whey 80% HD da Black Skull.",
+        "Black Skull ou Max Titanium: qual compensa mais no preço? Na creatina sem selo e no pote de 1,8 kg de whey, a Black Skull sai mais barata; nos pacotes de 900 g as duas ficam próximas após os cupons, com desconto adicional no Pix a favor da Max.",
+        "Qual whey compensa mais, Black Skull ou Max Titanium? Mais proteína por dose está no Top Whey 3W + Performance (32 g) e no 3W Core (31 g); menor custo por 100 g em dose cheia está no Whey 100% HD 1,8 kg da Black Skull (e, em 900 g no cartão, no 100% HD Refil).",
         "Black Skull é brasileira? É da Integralmédica? É brasileira, da GDS Grow Dietary Supplements do Brasil, em Embu das Artes (SP). Nenhuma fonte oficial liga a marca à Integralmédica.",
         "Max Titanium é brasileira? Sim. A marca é do Grupo Supley, o mesmo da Probiótica e da Dr. Peanut.",
         "Whey Max Titanium vale a pena? O 100% Whey dá 21 g de proteína em 30 g, a R$ 7,01 por dose no pote e R$ 6,55 no refil. O cupom de até 10% OFF vale nele, e o Pix soma até 5% a mais; se compensa depende do critério que pesa para você.",
-        "Creatina Max Titanium vale a pena? A de 300 g dá 5 g de creatina por dose a R$ 1,00, e a Creapure, a R$ 2,80. Na Black Skull, o Creator sai a R$ 0,50 a dose, ou R$ 0,40 no refil.",
+        "Creatina Max Titanium ou Black Skull? Na Max, o pote de 1 kg sai a R$ 0,59 por dose com o código e o de 300 g a R$ 0,98 (além da Creapure a R$ 2,74). Na Black Skull, o Creator de 300 g ou de 500 g sai a R$ 0,45 por dose com o CECILIA10.",
         "Qual a melhor creatina da Black Skull? Para quem quer só creatina, o Creator ou a Creatine sem sabor, com um ingrediente só. A Creatine Turbo leva maltodextrina.",
         "Os cupons somam com promoção e com Pix? Os dois somam com as promoções das lojas. Na Max Titanium, o cupom soma também com o desconto de até 5% do Pix e do boleto; a Black Skull não anuncia desconto no Pix.",
         "Vale esperar a Black Friday? Os dois cupons valem hoje, e os preços de novembro da comparação já são de campanha. A espera só compensa se o preço baixar mais; os preços de cada loja estão em [Black Friday Black Skull 2026](/reviews/black-friday-black-skull) e em [Black Friday Max Titanium 2026](/reviews/black-friday-max-titanium)."
@@ -552,7 +551,7 @@
   ],
   "decision": {
     "takeIf": [
-      "Você decide pelo menor custo por proteína ou por dose de creatina: o Whey 80% HD e o Creator refil, da Black Skull, são os menores custos da tabela, com ou sem cupom."
+      "Você busca a creatina monohidratada mais barata por dose (linha Creator em 300 g ou 500 g) ou o pote de 1,8 kg do Whey 100% HD."
     ],
     "skipIf": [
       "Você quer mais proteína por dose e aceita pagar mais por ela: aí é o Top Whey 3W + Performance, da Max Titanium, com 32 g.",
@@ -579,6 +578,13 @@
     },
     {
       "slug": "black-friday-max-titanium"
+    },
+    {
+      "slug": "thermo-flame-black-skull-e-bom"
+    },
+    {
+      "slug": "barra-de-proteina-black-skull-whey-bar"
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }

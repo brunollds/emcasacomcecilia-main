@@ -25,13 +25,13 @@
   "imageAspect": "landscape",
   "decision": {
     "takeIf": [
-      "Leve o 80% HD Refil 900 g se você quer o menor custo por grama de proteína.",
-      "Leve o 100% HD de 1,8 kg se você prefere o blend e aceita comprar mais de uma vez.",
+      "Leve o Whey 100% HD de 1,8 kg se você quer o menor custo por grama de proteína entre os wheys principais da marca (ou o Refil de 900 g para gastar menos de uma vez).",
+      "Leve o 80% HD Refil 900 g se você faz questão de whey só concentrado (WPC puro, 23 g em 30 g), sem blend.",
       "Leve o 3W Core se você quer 31 g de proteína por porção e aceita pagar mais por grama."
     ],
     "skipIf": [
-      "Passe na Black Skull se você procura whey isolado ou sem lactose: os wheys da linha declaram \"Contém lactose\".",
-      "Passe no Gourmet e no Turbo se você escolhe pelo nome do pote: eles têm outra dose e outra conta."
+      "Passe na Black Skull se você procura whey isolado puro ou zero lactose: os wheys da linha declaram \"Contém lactose\".",
+      "Passe no Gourmet e no Turbo se você escolhe só pelo preço do pacote: o Gourmet entrega 12 g de proteína por dose e o Turbo é hipercalórico."
     ]
   },
   "pros": [],
@@ -60,20 +60,26 @@
     },
     {
       "slug": "hipercalorico-black-skull-qual-escolher"
+    },
+    {
+      "slug": "barra-de-proteina-black-skull-whey-bar"
+    },
+    {
+      "slug": "black-skull-ou-dark-lab"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O 80% HD Refil 900 g tem o menor custo por proteína entre as versões comparadas. Na linha 100% HD, que é um blend, compare o refil de 900 g e o pote de 1,8 kg pelo preço do dia. O 3W Core declara 31 g por porção. O CECILIA10 dá 10% OFF em todo o site."
+        "Na leitura de dezembro, o Whey 100% HD de 1,8 kg tem o menor custo por grama de proteína entre os wheys principais da marca, seguido em 900 g pelo 100% HD Refil e pelo 80% HD Refil (único só de WPC, com 23 g em 30 g). O 3W Core declara 31 g por porção. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
       ]
     },
     {
       "heading": "Preço por 100 g de proteína na linha",
       "paragraphs": [
         "A Black Skull vende 11 wheys e um kit de Turbo. A comparação considera proteína declarada por porção, custo dessa proteína, ingredientes e sabores cadastrados.",
-        "O preço do pote engana porque dois potes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e o preço de venda de 23/10/2026. Exemplo com o 80% HD: o refil de 900 g tem 30 porções de 23 g de proteína, ou seja, 690 g de proteína. R$ 159,90 ÷ 690 × 100 = R$ 23,17 por 100 g de proteína.",
+        "O preço do pote engana porque dois pacotes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e os preços lidos em 05/12/2026. Exemplo com o 100% HD de 1,8 kg: são 50 porções de 21 g (1.050 g de proteína no pote), e R$ 259,90 ÷ 1.050 × 100 = R$ 24,75 por 100 g de proteína (R$ 22,28 com o CECILIA10).",
         "Todos os wheys da linha declaram \"Contém lactose\" no catálogo do site. Algumas fórmulas listam proteína isolada na mistura, o que não equivale a um whey vendido como isolado."
       ]
     },
@@ -84,7 +90,7 @@
         "O que muda de um tamanho para o outro é a embalagem e o preço por proteína. O refil de 450 g tem rótulo próprio, com dose de 30 g, e estava sem estoque nos quatro sabores."
       ],
       "comparisonTable": {
-        "caption": "Preços de venda do site oficial, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
+        "caption": "Preços de venda do site oficial em 05/12/2026, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
         "headers": [
           "Tamanho",
           "Proteína por dose",
@@ -97,22 +103,22 @@
             "[Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
             "21 g em 35 g",
             "25",
-            "R$ 159,90",
-            "R$ 30,46"
+            "R$ 169,90",
+            "R$ 32,36"
           ],
           [
             "[Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
             "21 g em 35 g",
             "25",
-            "R$ 169,90",
-            "R$ 32,36"
+            "R$ 184,90",
+            "R$ 35,22"
           ],
           [
             "[1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
             "21 g em 35 g",
             "50",
-            "R$ 279,90",
-            "R$ 26,66"
+            "R$ 259,90 (de R$ 279,00)",
+            "R$ 24,75"
           ],
           [
             "[Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -124,7 +130,7 @@
         ]
       },
       "postParagraphs": [
-        "Na linha 100% HD, o pote de 900 g custa mais que o refil com a mesma tabela nutricional. Na tabela, a embalagem de 1,8 kg tinha o menor custo por proteína, mas exige maior desembolso. A tabela acima permite comparar as duas decisões: quanto você paga de uma vez e quanto paga pela proteína."
+        "Na linha 100% HD, o refil de 900 g custa R$ 15,00 menos que o pote rígido com a mesma tabela nutricional (caindo para R$ 152,91 na sacola com o CECILIA10), e o pote de 1,8 kg derruba o custo para R$ 24,75 por 100 g de proteína (R$ 22,28 com o código, já acima do piso de frete grátis de R$ 199,90 no Sul e Sudeste)."
       ],
       "image": {
         "src": "/images/reviews/black-skull/whey-black-skull-100-hd-refil.webp",
@@ -136,11 +142,10 @@
       }
     },
     {
-      "heading": "80% HD: o menor custo por proteína, com preço que varia por sabor",
+      "heading": "80% HD: concentrado puro de 23 g em 30 g",
       "paragraphs": [
-        "O [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) declara 23 g de proteína em porção de 30 g, cerca de 77% do pó, com 30 porções. A lista traz WPC, proteína concentrada do soro do leite, e o produto contém lactose. A conta de referência usa o preço de Morango e Cookies; o sabor Banana custa menos, como explicado abaixo.",
-        "Na tabela, era o único whey da linha com preço diferente por sabor: Banana sai a R$ 139,90, ou R$ 20,28 por 100 g de proteína. Morango e Cookies custam R$ 159,90.",
-        "O \"80\" do nome também não é o teor exato do pó: a tabela mostra 23 g em 30 g, cerca de 77%, e é essa conta que vale."
+        "Diferente do 100% HD (que é um blend com dose de 35 g), o [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) traz apenas proteína concentrada do soro do leite (WPC) como fonte proteica, entregando **23 g de proteína em cada dose de 30 g** (690 g de proteína no pacote de 30 porções).",
+        "Na leitura de 05/12/2026, todos os cinco sabores (Morango, Chocolate, Baunilha, Banana e Cookies) saíram das ofertas de R$ 139,90 de novembro e unificaram preço em **R$ 229,90** (R$ 33,32 por 100 g de proteína sem cupom, e R$ 206,91 ou R$ 29,99 por 100 g com o CECILIA10) — ficando logo atrás do 100% HD Refil (R$ 29,13 com o código) no preço, mas entregando maior concentração proteica por colher."
       ],
       "postParagraphs": [
         "Com o 100% HD Refil ao mesmo preço, o 80% HD tem menor custo pela proteína declarada. A composição também é diferente: o 80% HD lista só WPC, sem isolado, hidrolisado ou peptídeos. Isso descreve a fórmula, não comprova qualidade superior. Na leitura de novembro, os cinco sabores do 80% HD estavam a R$ 139,90, ou R$ 20,28 por 100 g de proteína, e o 100% HD refil de 900 g e o de 1,8 kg empatavam perto de R$ 23,27. A ordem não muda: o 80% HD segue o mais barato por proteína."
@@ -187,8 +192,8 @@
         "rows": [
           [
             "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-            "Morango, Banana (R$ 139,90) e Cookies",
-            "Chocolate e Baunilha"
+            "Morango, Chocolate, Baunilha, Banana e Cookies",
+            "Nenhum"
           ],
           [
             "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
@@ -259,7 +264,7 @@
         "O quadro compara o custo pela proteína declarada, não pelo peso total do pó. Na linha do 80% HD, o preço é o de Morango e Cookies; Banana tem preço menor. Composição, tamanho da porção e quantidade comprada continuam relevantes para decidir."
       ],
       "comparisonTable": {
-        "caption": "Preços de referência, sem frete ou cupom. Custo por 100 g de proteína = preço ÷ (porções × proteína declarada por porção) × 100. 80% HD: preço de Morango/Cookies; Banana é o caso separado. Turbo é hipercalórico, com conta apenas de referência.",
+        "caption": "Preços lidos em blackskullusa.com.br em 05/12/2026, antes dos 10% OFF do CECILIA10.",
         "headers": [
           "Produto",
           "Dose e proteína por dose",
@@ -269,32 +274,32 @@
         ],
         "rows": [
           [
-            "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) (preço de Morango/Cookies)",
+            "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
             "30 g, 23 g de proteína",
             "30",
-            "R$ 159,90",
-            "R$ 23,17"
+            "R$ 229,90",
+            "R$ 33,32"
           ],
           [
             "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-            "35 g, 21 g",
-            "25",
-            "R$ 159,90",
-            "R$ 30,46"
-          ],
-          [
-            "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
             "35 g, 21 g",
             "25",
             "R$ 169,90",
             "R$ 32,36"
           ],
           [
+            "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
+            "35 g, 21 g",
+            "25",
+            "R$ 184,90",
+            "R$ 35,22"
+          ],
+          [
             "[100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
             "35 g, 21 g",
             "50",
-            "R$ 279,90",
-            "R$ 26,66"
+            "R$ 259,90",
+            "R$ 24,75"
           ],
           [
             "[100% HD Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -307,29 +312,29 @@
             "[Gourmet Pote 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
             "30 g, 12 g",
             "30",
-            "R$ 129,90",
-            "R$ 36,08"
+            "R$ 109,90",
+            "R$ 30,53"
           ],
           [
             "[Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
             "30 g, 12 g",
             "30",
-            "R$ 119,90",
-            "R$ 33,31"
+            "R$ 99,90",
+            "R$ 27,75"
           ],
           [
             "[Gourmet 450 g](https://www.blackskullusa.com.br/whey-100-gourmet-450/p)",
             "30 g, 12 g",
             "15",
-            "R$ 84,90",
-            "R$ 47,17"
+            "R$ 69,90",
+            "R$ 38,83"
           ],
           [
             "[3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
             "40 g, 31 g",
             "22",
-            "R$ 279,90",
-            "R$ 41,04"
+            "R$ 269,90",
+            "R$ 39,57"
           ],
           [
             "[Whey Protein (WPI, WPC, WPH) Refil 900 g](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p)",
@@ -344,13 +349,6 @@
             "7",
             "R$ 79,90",
             "R$ 38,05"
-          ],
-          [
-            "[Kit 2x Turbo 907 g](https://www.blackskullusa.com.br/kit-2-unidades-whey-protein-907g-whey-turbo/p) (hipercalórico)",
-            "120 g, 30 g",
-            "14",
-            "R$ 132,81",
-            "R$ 31,62"
           ]
         ]
       }
@@ -377,14 +375,14 @@
         ],
         "rows": [
           [
-            "Custo por proteína",
-            "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-            "Preço do sabor escolhido e rótulo atual"
+            "Menor custo por proteína (dose >= 21 g)",
+            "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou [Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) em 900 g)",
+            "Pote de 1,8 kg cai a R$ 22,28/100 g de proteína com o CECILIA10"
           ],
           [
-            "Mistura do 100% HD",
-            "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) ou [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-            "Composição, quantidade que quer comprar e custo por proteína"
+            "Concentrado puro (só WPC, 23 g em 30 g)",
+            "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+            "Maior concentração por grama de pó que o 100% HD"
           ],
           [
             "Porção declarada de 31 g de proteína",
@@ -399,7 +397,8 @@
         ]
       },
       "postParagraphs": [
-        "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente."
+        "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente.",
+        "Para comparar o whey da marca contra concorrentes diretas, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium). Se você procura proteína pronta para lanche, veja o guia da [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar)."
       ],
       "links": [
         {
@@ -417,7 +416,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Vale em todos os wheys da marca.",
-        "Qual whey da Black Skull é o mais barato por proteína? O Whey 80% HD Refil 900 g, no sabor Banana ou em Morango/Cookies.",
+        "Qual a diferença entre o Whey 80% HD e o 100% HD? O 80% HD traz apenas WPC, com 23 g de proteína em 30 g; o 100% HD é um blend com 21 g em 35 g, que sai mais barato no pote de 1,8 kg e no refil de 900 g.",
         "A Black Skull tem whey isolado ou sem lactose? Não. Nenhum whey da linha é vendido como isolado, e todos declaram \"Contém lactose\"; algumas fórmulas só listam proteína isolada na mistura.",
         "O 100% HD tem colágeno? O texto de venda da loja fala em \"peptídeos hidrolisados de colágeno\", e a lista de ingredientes diz só \"peptídeos hidrolisados\". A quantidade não é publicada.",
         "Qual sabor da Black Skull é o melhor? A loja não publica venda por sabor, então a comparação não escolhe sabor. A tabela mostra as opções e o estoque informado pelo site; confirme o estoque atual da versão que prefere.",
@@ -425,5 +424,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

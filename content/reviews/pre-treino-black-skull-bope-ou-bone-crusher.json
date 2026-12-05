@@ -17,7 +17,7 @@
   "metaDescription": "Pré-treino Black Skull com o CECILIA10 e 10% OFF: BOPE ou Bone Crusher, com cafeína, beta-alanina e preço por dose comparados pelo rótulo.",
   "publishedAt": "23 de outubro de 2026",
   "publishedAtISO": "2026-10-23",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/black-skull/pre-treino-black-skull-bope-ou-bone-crusher-capa-v2.webp",
@@ -107,7 +107,7 @@
     {
       "heading": "Quanto custa cada dose?",
       "paragraphs": [
-        "O BOPE custa menos por dose nos dois tamanhos; o kit de três BOPE de 150 g tem o menor preço por dose. O preço por dose é o preço de venda do site em 23/10/2026 dividido pelas doses do pote. A última coluna aplica o cupom CECILIA10, de 10% em todo o site, sobre esse preço. O cálculo é nosso e está arredondado para o centavo."
+        "O BOPE custa menos por dose nos dois tamanhos. A tabela usa os preços lidos no site oficial em 05/12/2026 divididos pelas doses do pote, e a última coluna aplica os 10% do CECILIA10 (o Legacy 300 g manteve a última cotação registrada antes de esgotar)."
       ],
       "comparisonTable": {
         "headers": [
@@ -121,52 +121,43 @@
           [
             "[BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p)",
             "7,5 g, 40 doses",
-            "R$ 64,90",
-            "R$ 1,62",
-            "R$ 1,46"
+            "R$ 44,90 (de R$ 49,90)",
+            "R$ 1,12",
+            "R$ 1,01"
           ],
           [
             "[BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p)",
             "7,5 g, 20 doses",
-            "R$ 34,90",
-            "R$ 1,75",
-            "R$ 1,57"
-          ],
-          [
-            "[Kit BOPE 3 × 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p)",
-            "7,5 g, 60 doses",
-            "R$ 85,22",
-            "R$ 1,42",
-            "R$ 1,28"
+            "R$ 24,90 (de R$ 29,90)",
+            "R$ 1,25",
+            "R$ 1,12"
           ],
           [
             "[Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
             "7,5 g, 40 doses",
-            "R$ 69,90",
-            "R$ 1,75",
-            "R$ 1,57"
+            "R$ 59,90 (de R$ 69,90)",
+            "R$ 1,50",
+            "R$ 1,35"
           ],
           [
             "[Bone Crusher 150 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p), exceto Uva",
             "7,5 g, 20 doses",
-            "R$ 44,90",
-            "R$ 2,25",
-            "R$ 2,02"
+            "R$ 34,90 (de R$ 39,90)",
+            "R$ 1,75",
+            "R$ 1,57"
           ],
           [
-            "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
+            "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p) (sem estoque em 05/12)",
             "10 g, 30 doses",
-            "R$ 71,30",
+            "R$ 71,30 (tabela)",
             "R$ 2,38",
             "R$ 2,14"
           ]
         ]
       },
       "postParagraphs": [
-        "Dentro de cada linha, o pote maior sai mais barato por dose: o BOPE de 300 g custa R$ 1,62 contra R$ 1,75 do de 150 g, e o Bone Crusher de 300 g, R$ 1,75 contra R$ 2,25. No mesmo tamanho, o BOPE custa menos por dose: R$ 0,13 a menos no 300 g e R$ 0,50 a menos no 150 g.",
-        "O kit de três BOPE de 150 g estava em promoção, de R$ 89,70 por R$ 85,22. Três potes de 150 g comprados avulsos custariam R$ 104,70, ou seja, R$ 19,48 a mais.",
-        "Com o cupom, o BOPE 300 g vai de R$ 64,90 para R$ 58,41, e o Bone Crusher 300 g, de R$ 69,90 para R$ 62,91. O [cupom Black Skull](/cupons/black-skull) CECILIA10 vale também em produto em promoção, em todas as formas de pagamento, e soma com as promoções do site. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. Vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
-        "Edição limitada: a [Promopack](https://www.blackskullusa.com.br/kit-pre-treino-bone-crusher-300g-coqueteleira/p) traz dois potes de Bone Crusher de 300 g e uma coqueteleira de brinde, por R$ 139,90, com 80 doses (dois potes de 40). Ela fica fora da conta por dose, porque a página não traz tabela própria."
+        "Dentro de cada linha, o pote de 300 g sai mais barato por dose que o de 150 g: R$ 1,12 contra R$ 1,25 no BOPE, e R$ 1,50 contra R$ 1,75 no Bone Crusher. Com o [cupom Black Skull](/cupons/black-skull) CECILIA10 na sacola, o BOPE 300 g cai para R$ 40,41 (R$ 1,01 por dose) e o Bone Crusher 300 g para R$ 53,91 (R$ 1,35 por dose). Veja o passo a passo em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
+        "Se o objetivo for apenas cafeína concentrada em tabletes (sem beta-alanina nem creatina), compare também o [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
       ]
     },
     {
@@ -199,12 +190,12 @@
     },
     {
       "heading": "Qual pré-treino da Black Skull escolher?",
-      "emphasis": "Para gastar menos por dose, eu escolheria o BOPE 300 g: R$ 1,62, contra R$ 1,75 do Bone Crusher 300 g. É comparação de preço, não de efeito.",
+      "emphasis": "Para gastar menos por dose, o BOPE 300 g sai na frente: R$ 1,12 sem cupom e R$ 1,01 com o CECILIA10, contra R$ 1,50 (R$ 1,35 com o código) do Bone Crusher 300 g.",
       "paragraphs": [
         "A escolha segue o que pesa para você no rótulo e no preço por dose."
       ],
       "bullets": [
-        "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,62 por dose (R$ 1,46 com o cupom), e o [kit de três BOPE de 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p), a R$ 1,42 (R$ 1,28 com o cupom).",
+        "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,12 por dose (R$ 1,01 com o cupom), e o [BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) a R$ 1,25 (R$ 1,12 com o cupom).",
         "Mais beta-alanina, mais arginina e menos carboidrato: [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p). Pelo rótulo do 150 g, são 2 g de beta-alanina, 500 mg de arginina e 0,9 g de carboidrato por dose de 7,5 g, contra 750 mg, 150 mg e 2,2 a 2,3 g do BOPE.",
         "Mais cafeína por dose: [Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p), com 200 mg numa dose de 10 g. BOPE tem 135 mg e Bone Crusher 150 g, 140 mg, os dois em 7,5 g.",
         "Sem cafeína: a Black Skull não tem pré-treino sem cafeína."
@@ -262,6 +253,13 @@
     },
     {
       "slug": "cupom-black-skull-como-usar"
+    },
+    {
+      "slug": "thermo-flame-black-skull-e-bom"
+    },
+    {
+      "slug": "bcaa-black-skull-qual-escolher"
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }

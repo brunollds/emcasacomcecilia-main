@@ -76,7 +76,7 @@
       "heading": "3. Confira a linha \"Descontos\" antes de finalizar",
       "paragraphs": [
         "Depois do \"Adicionar\", o quadro à direita passa a mostrar três valores: \"Subtotal\", \"Descontos\" e \"Total\". O desconto do cupom aparece como valor negativo na linha \"Descontos\", e o total já vem abatido. No print, o subtotal de R$ 364,33 teve R$ 36,44 de desconto e o total ficou em R$ 327,89, os 10% do cupom.",
-        "No teste mais recente, de 30/11/2026, seis itens (Whey 100% HD em refil, creatina Creator, pré-treino Bone Crusher, combo de whey com creatina, camiseta e coqueteleira) somaram R$ 434,81 na sacola. O CECILIA10 tirou R$ 43,48 na linha \"Descontos\" e o total ficou em R$ 391,33, com frete grátis em São Paulo.",
+        "No reteste de 05/12/2026, quatro itens (Whey 100% HD Refil 900 g, Creator Refil 500 g, caixa de 12 da Whey Bar Gourmet Zero e Thermo Flame 120 tabletes) somaram R$ 354,60 na sacola; o CECILIA10 abateu R$ 35,46 (10% exatos) na linha \"Descontos\" e o total fechou em R$ 319,14, com entrega grátis pela Mandaê em São Paulo.",
         "Antes de clicar em \"Finalizar Compra\", confira que a linha \"Descontos\" existe e que o total é o que você espera pagar. Depois, siga para Identificação, Entrega e Pagamento."
       ],
       "image": "/images/reviews/black-skull/black-skull-cupom-03-desconto-aplicado.webp",
@@ -115,7 +115,7 @@
         ]
       },
       "postParagraphs": [
-        "A loja considera o valor dos produtos já com o desconto do cupom. Na nossa simulação na capital paulista, uma sacola de R$ 213,60 tinha frete grátis antes do código; com o CECILIA10, os produtos caíram para R$ 192,24, entrou o frete de R$ 13,26 e o total a pagar ficou em R$ 205,50, ainda R$ 8,10 abaixo do pedido sem cupom. Confira o total com o código aplicado antes de finalizar."
+        "A loja considera o valor dos produtos já com o desconto do cupom. Em 05/12/2026 na capital paulista (CEP 01310-100), uma sacola com Whey 100% HD Refil + Creator 500 g somava R$ 219,80 (acima de R$ 199,90); com o CECILIA10, os produtos caíram para R$ 197,82, entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14 — ainda R$ 8,66 mais barato que sem cupom. Confira sempre o resumo antes de finalizar."
       ]
     },
     {
@@ -135,8 +135,8 @@
     {
       "heading": "Qual produto levar com o cupom da Black Skull?",
       "paragraphs": [
-        "O CECILIA10 vale em todo o site, então a escolha é do produto. Três pontos de partida: o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), a [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
-        "Para comparar antes de comprar, veja o [guia de whey da Black Skull](/reviews/whey-black-skull-qual-escolher), o [guia de creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e a [avaliação de se a Black Skull é boa](/reviews/black-skull-e-boa)."
+        "O CECILIA10 vale em todo o site, então a escolha vai pelo custo do rótulo: o [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou o [80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) para WPC puro), a [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) / [Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
+        "Compare antes nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher), [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher), [Thermo Flame](/reviews/thermo-flame-black-skull-e-bom), [BCAA 2400 ou 9EAA](/reviews/bcaa-black-skull-qual-escolher), [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar) e [se a Black Skull é boa](/reviews/black-skull-e-boa)."
       ],
       "images": [
         {
@@ -205,9 +205,18 @@
     },
     {
       "slug": "black-skull-e-boa"
+    },
+    {
+      "slug": "thermo-flame-black-skull-e-bom"
+    },
+    {
+      "slug": "bcaa-black-skull-qual-escolher"
+    },
+    {
+      "slug": "barra-de-proteina-black-skull-whey-bar"
     }
   ],
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "decision": {
     "takeIf": [
       "Quer 10% de desconto em todo o site oficial, em todas as formas de pagamento e somando com as promoções.",
@@ -217,5 +226,6 @@
       "Vai comprar pelo Mercado Livre: o CECILIA10 não vale lá.",
       "Precisa de frete grátis garantido: o mínimo muda por região e conta o valor já com o desconto."
     ]
-  }
+  },
+  "bodyDatesReason": "campanha"
 }

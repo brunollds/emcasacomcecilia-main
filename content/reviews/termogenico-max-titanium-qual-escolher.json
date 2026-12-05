@@ -18,7 +18,7 @@
   "metaDescription": "Com o código MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. 2Hot e Shot Dry comparados pela cafeína do rótulo e pelo preço por porção.",
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/max-titanium/termogenico-max-titanium-qual-escolher-capa-v2.webp",
@@ -184,6 +184,9 @@
           "href": "https://www.maxtitanium.com.br/shot-dry-150g-/p",
           "sponsored": true
         }
+      ],
+      "postParagraphs": [
+        "Se você prefere cafeína em tabletes em vez de pó, compare a concentração e o preço por porção no guia do [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
       ]
     },
     {
@@ -218,6 +221,9 @@
     },
     {
       "slug": "whey-max-titanium-qual-escolher"
+    },
+    {
+      "slug": "thermo-flame-black-skull-e-bom"
     }
   ]
 }
