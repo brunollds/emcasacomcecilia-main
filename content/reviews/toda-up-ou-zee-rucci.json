@@ -16,7 +16,7 @@
   },
   "publishedAt": "6 de novembro de 2026",
   "publishedAtISO": "2026-11-06",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "description": "Nos preços comparados, a Toda Up com MAUAD custa menos na fita por embalagem e no protetor; a Zee Rucci, no sutiã. Compare tamanhos e limites de reutilização.",
@@ -78,7 +78,7 @@
     {
       "heading": "Fita Up ou fita da Zee Rucci",
       "paragraphs": [
-        "Conta nossa, pelos preços da tabela: com os 10% do MAUAD, a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) fica em R$ 105,21 por embalagem, abaixo dos R$ 107,26 da Zee Rucci à vista. Com a Black Week no carrinho, chega a R$ 78,92, R$ 28,34 abaixo do preço à vista da Zee Rucci. Os valores não incluem frete."
+        "Conta nossa, pelos preços da tabela: com os 10% do MAUAD, a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) fica em R$ 105,21 por embalagem, abaixo dos R$ 107,26 da Zee Rucci à vista (e caiu para R$ 100,73 com o código na Oferta Relâmpago lida em 05/12/2026). Os valores não incluem frete."
       ],
       "image": {
         "src": "/images/reviews/toda-up/fita-up-embalagem-modelo.webp",
@@ -93,7 +93,7 @@
         "Quer os protetores na mesma caixa e a metragem informada: considere a Zee Rucci. Quer escolher entre larguras P, M e G: considere a Fita Up e confira o guia da marca. No maior tamanho, há divergência entre o guia, que indica até 54, e o FAQ, que menciona até 52; confirme com a Toda Up se essa diferença afetar sua escolha. Veja [Fita Up: como usar](/reviews/fita-up-como-usar)."
       ],
       "comparisonTable": {
-        "caption": "Preços por embalagem em 23/11/2026, antes do frete. Os valores da Toda Up com MAUAD incluem o desconto de 10%; o da Black Week foi visto no carrinho.",
+        "caption": "Preços por embalagem em 23/11/2026, antes do frete. Os valores da Toda Up com MAUAD incluem o desconto de 10%.",
         "headers": [
           "",
           "Fita Up (Toda Up)",
@@ -102,7 +102,7 @@
         "rows": [
           [
             "Preço por embalagem",
-            "R$ 116,90 na página; R$ 105,21 com o cupom MAUAD; R$ 78,92 com a Black Week e o MAUAD",
+            "R$ 116,90 na página; R$ 105,21 com o cupom MAUAD",
             "R$ 112,90 na página; R$ 107,26 à vista"
           ],
           [
@@ -235,11 +235,10 @@
       }
     },
     {
-      "heading": "Preço com o MAUAD e a Black Week",
+      "heading": "Preço com o MAUAD e frete",
       "paragraphs": [
         "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
-        "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+        "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
       ]
     },
     {
@@ -271,7 +270,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "A fita da Zee Rucci é boa? A composição e o conteúdo da caixa não comprovam aderência, conforto ou sustentação no uso. A página informa 5 metros e 5 pares de protetores, mas não a largura. A Fita Up custa menos por embalagem com MAUAD nos preços comparados; faltam dados para comparar rendimento.",
-        "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+        "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
         "A fita da Zee Rucci é a Fita Up? Não. A Fita Up é da Toda Up, e a fita da Zee Rucci é a Fita Adesiva Push Up, de outra marca.",
         "O sutiã adesivo da Zee Rucci é bom? Ele tem o menor preço entre os dois sutiãs comparados, mas preço e limite anunciado de até 30 usos não comprovam qualidade ou ajuste.",
         "Qual protetor de mamilo é mais barato? Nos valores comparados, o da Toda Up com MAUAD custa menos, inclusive frente ao preço à vista da Zee Rucci. A conta está no capítulo do protetor."

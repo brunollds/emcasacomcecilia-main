@@ -115,3 +115,6 @@ Carrinho pelo navegador, sem login e sem compra (evidência em `05_Demanda/parce
 ## Teste de 05/12/2026 (Cyber Week — [[baw-reforco-fatos-0512]])
 
 Vitrine com `CYBER WEEK Last Call ATÉ 80% off +30% OFF NA SEGUNDA PEÇA` e menu `Black Friday` aberto. No carrinho (`/checkout`, sem login): 1x `Goth 3.0` (R$ 69,00) caiu para **R$ 62,10** (`- R$ 6,90`, 10% exatos); `Baby Look` (R$ 99,00) + `Goth 3.0` (`R$ 48,30` com `-30%` na 2ª peça, subtotal R$ 147,30) caiu para **R$ 130,50** (`- R$ 16,80` na linha Cupom). Mesmo num pedido de **R$ 486,90 após o cupom** (subtotal R$ 543,30, CEP `01310-100`), o resumo cobrou `Loggi Envio Nacional R$ 17,60` — frete grátis de R$ 399 seguiu sem zerar.
+## Teste de 05/12/2026
+
+Handoff colado pelo Bruno, aplicado pela sessão de /cupons: Camiseta Regular Goth 3.0 em oferta R$ 69,00 (de R$ 89,00) → R$ 62,10 (−R$ 6,90, 10%); carrinho da Cyber Week com duas peças e 30% OFF automáticos na segunda, subtotal R$ 147,30 → R$ 130,50 (−R$ 16,80 na linha Cupom) antes do frete. Frete: a faixa anuncia grátis a partir de R$ 399, mas `/entrega-e-frete` não publica a regra, e um pedido de R$ 486,90 depois do cupom (CEP 01310-100) pagou R$ 17,60 pela Loggi. BAWPOINTS: 10% de volta em pontos (1 ponto por R$ 1,00, trocados por cupom de recompensa). Título sem o mês (613 px com ele, 502 px sem).

@@ -4816,28 +4816,29 @@ const STORE_COUPONS: Coupon[] = [
     longDescription:
       'O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no aplicativo, para quem compra pela primeira vez e para quem já é cliente. Na primeira compra, compare a oferta da parceria com o FIRSTBAW no carrinho. Soma com as promoções e com os 5% do Pix, em qualquer forma de pagamento.',
     metaTitle: 'Cupom BAW: BAWEMCASACOMCECILIA 10% OFF',
-    metaTitleMonth: true,
+    // Sem o mês: com ele o título ia a 613 px; sem ele, 502 px, com marca, código e desconto juntos (exceção).
+    metaTitleMonth: false,
     metaDescription:
       'Cupom BAW Clothing: BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no app, para cliente novo ou antigo, e soma com as promoções e os 5% do Pix.',
     eligibleCategories: 'Todos os produtos do site oficial e do aplicativo da BAW Clothing, inclusive os que já estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
-    shipping: 'Frete grátis a partir de R$ 399, segundo o aviso do site; abaixo disso, frete e prazo calculados no carrinho pelo CEP, a partir do faturamento do pedido',
+    shipping: 'A faixa do site anuncia frete grátis a partir de R$ 399, mas a página de entrega não traz regra para isso, e no nosso teste um pedido de R$ 486,90 depois do cupom pagou R$ 17,60 de frete para São Paulo. Confira o frete pelo CEP no carrinho, mesmo acima de R$ 399',
     combinable:
       'Soma com as promoções vigentes do site e com os 5% de desconto do Pix, e vale com todas as formas de pagamento e no aplicativo; o frete grátis depende do valor do pedido, não do cupom',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'O código entrou sobre o preço promocional da camiseta testada' },
       { benefit: 'pix', stacks: 'sim', condition: 'No Pix, a loja dá 5% de desconto, que soma com o código' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 399, segundo o aviso do site; abaixo disso, o frete sai pelo CEP, à parte do cupom' },
+      { benefit: 'frete', stacks: 'depende', condition: 'A faixa do site anuncia grátis a partir de R$ 399, mas no teste um pedido de R$ 486,90 depois do cupom pagou frete; confira pelo CEP no carrinho' },
     ],
     paymentPerks: [
       'Até 10x sem juros no cartão, com parcela mínima de R$ 50',
-      'Programa de fidelidade BAWPOINTS, com pontos e cashback para quem se cadastra no site',
+      'BAWPOINTS: 10% de volta em pontos, 1 ponto por R$ 1,00 gasto, trocados por cupom de recompensa na conta do site',
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Testamos o BAWEMCASACOMCECILIA na Camiseta Oversized BawEnt Circuit Preto Stoned, tamanho M. O subtotal de R$ 149,00 caiu para R$ 111,75. A linha Cupom mostrou R$ 37,25 de desconto, equivalente a 25% naquele carrinho.',
+      'Aplicamos o BAWEMCASACOMCECILIA numa Camiseta Regular Goth 3.0 em oferta por R$ 69,00 (de R$ 89,00): o cupom tirou R$ 6,90, 10%, e a camiseta caiu para R$ 62,10. Num carrinho da Cyber Week com duas peças e 30% OFF automáticos na segunda, com subtotal de R$ 147,30, o código tirou mais R$ 16,80 na linha Cupom e deixou R$ 130,50 antes do frete.',
     codeInstructions: [
       'Copie o código BAWEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da BAW Clothing pelo botão indicado, escolha o tamanho de cada peça e coloque no carrinho.',
@@ -4855,7 +4856,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom BAWEMCASACOMCECILIA dá?',
         answer:
-          'O desconto da parceria é de 10%. No carrinho testado, a linha Cupom mostrou R$ 37,25 de desconto sobre R$ 149,00. Confira o valor aplicado ao seu item.',
+          'O desconto da parceria é de 10%. No nosso teste mais recente, a linha Cupom mostrou R$ 6,90 de desconto numa camiseta de R$ 69,00, que saiu por R$ 62,10. Confira o valor aplicado ao seu item.',
       },
       {
         question: 'O cupom BAWEMCASACOMCECILIA soma com o desconto do Pix?',
@@ -4880,7 +4881,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, a Camiseta Oversized BawEnt Circuit em promoção caiu de R$ 149,00 para R$ 111,75.',
+          'Sim. No nosso teste, a Camiseta Regular Goth 3.0 em oferta, de R$ 89,00 por R$ 69,00, caiu para R$ 62,10 com o código. Num carrinho com os 30% OFF automáticos da Cyber Week na segunda peça, o código também entrou: o subtotal de R$ 147,30 ficou em R$ 130,50.',
       },
       {
         question: 'O cupom BAWEMCASACOMCECILIA está funcionando hoje?',
@@ -4910,7 +4911,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis: o site anuncia frete grátis a partir de R$ 399, e abaixo disso o frete e o prazo saem no carrinho pelo CEP.',
+          'O cupom não dá frete grátis. A faixa do site anuncia frete grátis a partir de R$ 399, mas a página de entrega e frete não traz regra para isso, e no nosso teste um pedido de R$ 486,90 em produtos, já com o cupom, pagou R$ 17,60 de frete pela Loggi para São Paulo. Confira sempre o frete pelo CEP no carrinho, mesmo acima de R$ 399.',
       },
       {
         question: 'Como funciona a troca na BAW Clothing?',
@@ -4940,6 +4941,10 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Sandália Linus + BAW: cores e numeração', url: '/reviews/sandalia-linus-baw', type: 'review', publishedAt: '2026-11-21' },
       { title: 'BAW ou Pace? Preço, peças e tênis', url: '/reviews/baw-ou-pace', type: 'review', publishedAt: '2026-11-21' },
       { title: 'BAW Clothing no Reclame Aqui: nota e reclamações', url: '/reviews/baw-clothing-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-16' },
+      { url: '/reviews/baw-clothing-e-confiavel', type: 'review', publishedAt: '2026-11-16' },
+      { url: '/reviews/black-friday-baw', type: 'review', publishedAt: '2026-11-16' },
+      { url: '/reviews/tabela-medidas-baw', type: 'review', publishedAt: '2026-11-23' },
+      { url: '/reviews/baw-ou-carnan', type: 'review', publishedAt: '2026-11-23' },
     ],
     status: 'ativo',
     featured: false,

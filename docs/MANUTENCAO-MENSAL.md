@@ -218,6 +218,7 @@ Para cada oferta ativa, reconferir:
   - exceções do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
     60 caracteres e cerca de 708 px, e o corte comeria o percentual; a Cola e Decora também (#1671 -> #1677,
     05/12/2026): com o mês o título ia a cerca de 656 px, e sem ele fica em 545 px, com o código e os 10% juntos;
+    e a BAW (05/12/2026): 613 px com o mês, 502 px sem;
   - lojas de mecânica própria (YesStyle, SHEIN, Lejour, Starlink, Magalu, Temu, AliExpress e Proton) têm
     título próprio, fora dessa ordem.
 

@@ -12,8 +12,7 @@
   },
   "publishedAt": "8 de novembro de 2026",
   "publishedAtISO": "2026-11-08",
-  "updatedAt": "2026-11-28",
-  "bodyDatesReason": "campanha",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -261,12 +260,12 @@
       ]
     },
     {
-      "heading": "Preço, cupom e Black Week",
+      "heading": "Preço, cupom e frete",
       "paragraphs": [
         "Os preços abaixo são os da página, no cartão. A coluna do cupom é conta nossa, o preço da página menos 10%."
       ],
       "comparisonTable": {
-        "caption": "Preços da página em 23/11/2026, sem a Black Week. Conta nossa na última coluna.",
+        "caption": "Preços exibidos nas páginas em 05/12/2026, antes do cupom. Conta nossa na última coluna.",
         "headers": [
           "Peça",
           "Preço da página",
@@ -275,18 +274,18 @@
         "rows": [
           [
             "[Top Segunda Pele](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-            "R$ 169,90 (de R$ 179,90)",
-            "R$ 152,91"
+            "R$ 135,92 (de R$ 179,90)",
+            "R$ 122,33"
           ],
           [
             "[Sutiã Top Alça Fina](https://todaup.com/discount/MAUAD?redirect=/products/top-alca-fina-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-            "R$ 199,90",
-            "R$ 179,91"
+            "R$ 209,90",
+            "R$ 188,91"
           ],
           [
             "[Sutiã Clássico](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-            "R$ 208,90 (de R$ 219,90)",
-            "R$ 188,01"
+            "R$ 197,90 (de R$ 219,90)",
+            "R$ 178,11"
           ],
           [
             "[Calcinha Fio Dental](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), [Fio Dental Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), [Biquíni](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e [Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -307,8 +306,8 @@
       },
       "postParagraphs": [
         "O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento. Pelo botão do artigo ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. A escada entra primeiro e o MAUAD sai do que sobra, sem somar percentuais: no checkout de 28/11, um Sutiã Comfort Up de R$ 189,90 caiu para R$ 132,93 na campanha e fechou em R$ 119,64 com o MAUAD. Conta nossa pela regra vigente: o Top Segunda Pele sozinho cai de R$ 169,90 para R$ 118,93 com os 30% e fica perto de R$ 107 com o MAUAD. Acima de R$ 249,90 depois de todos os descontos, a loja inclui um Protetor de Silicone de brinde.",
-        "Na campanha lida em 28/11, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout. A comparação completa das duas linhas está em [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up), e o tamanho de cada peça, em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
+        "Quando uma peça entra em Oferta Relâmpago na vitrine, como o Top Segunda Pele e o Clássico na leitura da tabela, os 10% do MAUAD saem sobre o valor já remarcado, sem somar percentuais.",
+        "Na oferta vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout. A comparação completa das duas linhas está em [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up), e o tamanho de cada peça, em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
       ]
     },
     {

@@ -1,0 +1,165 @@
+{
+  "collectedAt": "2026-12-05T14:20:00-03:00",
+  "partner": "toda-up",
+  "storefront": {
+    "blackWeekEnded": true,
+    "campaignName": "Oferta Especial de Natal / Oferta Relâmpago Toda Up",
+    "rulesUrl": "https://todaup.com/pages/regras-black-week-todos-os-produtos",
+    "effectiveSince": "2026-12-03",
+    "endsAt": null,
+    "discountRule": "Até 50% OFF aplicado direto em peças selecionadas, sem escada progressiva no carrinho; soma com MAUAD (10% OFF)",
+    "shipping": "Frete grátis para todo o Brasil na modalidade gratuita, sem valor mínimo",
+    "cashback": "5% de cashback",
+    "gifts": {
+      "from199": "1x Botão Mágico",
+      "above299": "1x Botão Mágico + 1x Protetor de Silicone Ultrafino",
+      "exclusions": [
+        "itens - Black",
+        "kits presenteáveis",
+        "kits 3 sutiãs / sutiã+calcinha / top+calcinha",
+        "calcinhas Segunda Pele"
+      ]
+    },
+    "priceChangesVs2311": {
+      "top-alca-fina-segunda-pele-skinup": "R$ 199,90 -> R$ 209,90 (novo preço cheio)",
+      "fita-up": "R$ 111,92 (de R$ 179,90, Oferta Relâmpago)",
+      "protetor-de-silicone-ultrafino": "R$ 55,92 (de R$ 69,90, Oferta Relâmpago)",
+      "top-segunda-pele-skin-up": "R$ 135,92 (de R$ 179,90, Oferta Relâmpago)",
+      "classico-segunda-pele-skinup": "R$ 197,90 (de R$ 219,90, Oferta Relâmpago)"
+    }
+  },
+  "checkoutTests": [
+    {
+      "cart": "1x Sutiã Comfort Up (Rose, M)",
+      "subtotal": 189.9,
+      "mauad": -18.99,
+      "total": 170.91
+    },
+    {
+      "cart": "1x Fita Up avulsa (Bege, M)",
+      "subtotal": 111.92,
+      "mauad": -11.19,
+      "total": 100.73
+    },
+    {
+      "cart": "1x Kit Comfort Up + Calcinha Biquíni SkinUp",
+      "subtotal": 205.53,
+      "mauad": -20.55,
+      "total": 184.98
+    },
+    {
+      "cart": "2x Sutiã Comfort Up (Compre 2)",
+      "subtotal": 303.84,
+      "mauad": -30.38,
+      "total": 273.46,
+      "giftsKept": [
+        "Botão Mágico",
+        "Calcinha Fio Dental SkinUp"
+      ],
+      "giftRemovedBelow299": "Protetor de Silicone Ultrafino"
+    }
+  ],
+  "reclameAqui": {
+    "6m": {
+      "period": "01/06/2026 a 30/11/2026",
+      "reputation": "Ótima",
+      "score": 8.0,
+      "complaints": 415,
+      "answeredPct": 100.0,
+      "evaluated": 231,
+      "solvedPct": 85.3,
+      "wouldBuyAgainPct": 68.0,
+      "consumerScore": 6.8,
+      "avgResponse": "1 dia e 6 horas"
+    },
+    "12m": {
+      "period": "01/12/2025 a 30/11/2026",
+      "reputation": "RA1000",
+      "score": 8.2,
+      "complaints": 985,
+      "answeredPct": 100.0,
+      "evaluated": 540,
+      "solvedPct": 90.0,
+      "wouldBuyAgainPct": 71.5,
+      "consumerScore": 7.04,
+      "avgResponse": "1 dia e 3 horas"
+    },
+    "2025": {
+      "reputation": "RA1000",
+      "score": 8.7,
+      "complaints": 486,
+      "answeredPct": 100.0,
+      "evaluated": 294,
+      "solvedPct": 93.2,
+      "wouldBuyAgainPct": 78.6,
+      "consumerScore": 7.81,
+      "avgResponse": "4 dias e 9 horas"
+    },
+    "geral": {
+      "period": "05/12/2023 a 04/12/2026",
+      "reputation": "RA1000",
+      "score": 8.4,
+      "complaints": 1493,
+      "answeredPct": 99.6,
+      "evaluated": 849,
+      "solvedPct": 90.8,
+      "wouldBuyAgainPct": 74.4,
+      "consumerScore": 7.42,
+      "avgResponse": "5 dias e 19 horas",
+      "ranking": "15º",
+      "topIssue": "Atraso na entrega (18,93% / 283)"
+    }
+  },
+  "gsc28d": {
+    "period": "2026-11-06 a 2026-12-03",
+    "todaUpUrls": {
+      "urls": 17,
+      "clicks": 21,
+      "impressions": 5377,
+      "pos": 7.8
+    },
+    "fitaUpUrls": {
+      "urls": 5,
+      "clicks": 8,
+      "impressions": 1634,
+      "pos": 7.8
+    },
+    "cupomTodaUpQuery": {
+      "total": {
+        "clicks": 1,
+        "impressions": 556,
+        "pos": 7.3
+      },
+      "/cupons/toda-up": {
+        "clicks": 0,
+        "impressions": 275,
+        "pos": 6.8
+      },
+      "/reviews/cupom-toda-up-primeira-compra": {
+        "clicks": 1,
+        "impressions": 264,
+        "pos": 7.9
+      },
+      "/reviews/cupom-toda-up-como-usar": {
+        "clicks": 0,
+        "impressions": 71,
+        "pos": 9.1
+      }
+    },
+    "tu25Indexed": true,
+    "tu25Impressions": 7,
+    "tu25Pos": 5.3
+  },
+  "bing30d": {
+    "clicks": 2,
+    "impressions": 16,
+    "copilotCitations": {
+      "/reviews/sutia-toda-up-qual-escolher": 6
+    }
+  },
+  "metaAds": {
+    "activeTotal": "~730",
+    "natalAds": "~58",
+    "cyberAds": 0
+  }
+}
