@@ -59,6 +59,9 @@
     },
     {
       "slug": "wafer-proteico-qual-escolher"
+    },
+    {
+      "slug": "barra-de-proteina-max-titanium-power-protein-bar"
     }
   ],
   "contentSections": [
@@ -399,7 +402,7 @@
       ],
       "postParagraphs": [
         "As regras estão nas páginas de cada cupom. Confira também o frete no resumo do pedido para comparar o total que vai pagar.",
-        "A Max Titanium também vende barras de proteína. As regras do código da marca estão em [cupom Max Titanium](/cupons/max-titanium).",
+        "A Max Titanium também vende [barras](/reviews/barra-de-proteina-max-titanium-power-protein-bar) de proteína. As regras do código da marca estão em [cupom Max Titanium](/cupons/max-titanium).",
         "Se você quer outro formato de lanche, compare também [wafers proteicos](/reviews/wafer-proteico-qual-escolher) e [salgadinhos proteicos](/reviews/salgadinho-proteico-qual-escolher)."
       ]
     },
@@ -415,5 +418,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-05"
 }

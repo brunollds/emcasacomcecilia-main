@@ -18,7 +18,7 @@
   "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. Kit ou avulso: a conta por item de whey e creatina, o kit de brinde e o frete por região.",
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-capa-v2.webp",
@@ -65,6 +65,9 @@
     },
     {
       "slug": "bcaa-max-titanium-qual-escolher"
+    },
+    {
+      "slug": "barra-de-proteina-max-titanium-power-protein-bar"
     }
   ],
   "contentSections": [
@@ -129,7 +132,7 @@
       "postParagraphs": [
         "O kit de Whey Pro com Creatina 500 g lidera em reais e em percentual. Ele também custa R$ 10,00 menos que o kit de Whey Pro 1 kg com Creatina 300 g, que sai a R$ 169,80, e traz o pote maior de creatina. O preço riscado do kit, R$ 241,80, mede contra o preço antigo: o que conta é a soma dos avulsos de hoje.",
         "Nos outros cinco kits, a diferença é de R$ 10,00 a R$ 13,39. É um desconto pequeno, que vale se o whey do kit é o que você já ia comprar.",
-        "Os packs do mesmo item também compensam: o Kit 2x Whey Pro 1 kg sai por R$ 189,90 contra R$ 219,80 dos dois avulsos, R$ 29,90 a menos, e o Pack 2x Creatina 500 g, por R$ 119,80 contra R$ 139,80, R$ 20,00 a menos."
+        "Os packs do mesmo item também compensam, como na leitura de 05/12/2026, em que o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) entrou em Promoção Relâmpago até 15/12 por R$ 169,80 contra R$ 252,40 dos dois potes avulsos (que voltaram a R$ 126,20 cada), uma economia de R$ 82,60 antes mesmo do cupom."
       ],
       "image": {
         "src": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-whey-pro-creatina-500g.webp",
@@ -218,7 +221,7 @@
       "paragraphs": [
         "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o kit de Whey Pro 1 kg com Creatina 500 g foi de R$ 159,80 para R$ 156,60, o de Creatina 500 g com Hórus de brinde, de R$ 69,90 para R$ 68,50, o de Creatina 300 g com Shot Dry, de R$ 149,78 para R$ 146,78, e o Kit 2x Whey Pro 1 kg, de R$ 189,90 para R$ 173,08.",
         "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 e a Creatina 500 g, de R$ 69,90 para R$ 68,50. Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso, como o Top Whey 3W + Sabor (de R$ 189,00 para R$ 172,25) e o Whey Blend.",
-        "Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”; o desconto aparece na linha Descontos do resumo. As regras estão em [cupom Max Titanium](/cupons/max-titanium), e o guia de [como usar o cupom](/reviews/cupom-max-titanium-como-usar) explica o carrinho."
+        "No reteste de 05/12/2026, o Kit 2x Whey Pro 1 kg caiu de R$ 169,80 para R$ 166,40 com o MAX10EMCASACOMCECILIA (R$ 83,20 por quilo), e nos avulsos de creatina o pote de [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) saiu de R$ 119,90 por R$ 117,50 com o código (já que o pote avulso de 500 g saiu da promoção de R$ 69,90 de novembro). Para lanches prontos em caixa fechada, veja também o guia das [barras de proteína da Max Titanium](/reviews/barra-de-proteina-max-titanium-power-protein-bar)."
       ]
     },
     {
@@ -304,5 +307,6 @@
         "O kit com Hórus de brinde cobra o Hórus? Não. O carrinho mostrou para o kit o mesmo preço da creatina de 500 g sozinha. Confira o sabor e o total antes de pagar."
       ]
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }

@@ -14,11 +14,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Whey Pro e 100% Whey Refil lideram o custo por proteína no quadro comparado. Veja como Top Whey 3W, IsoWhey e Super Whey diferem em porção, composição e preço.",
+  "description": "Na unidade avulsa, 100% Whey Refil e Top Whey 3W + Sabor com cupom têm o menor custo por proteína; em 2 kg, o Kit 2x Whey Pro lidera. Veja a conta pelo rótulo.",
   "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. 100%, Pro, 3W, IsoWhey e Super Whey comparados por dose e preço por 100 g de proteína.",
   "publishedAt": "5 de novembro de 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/max-titanium/whey-max-titanium-qual-escolher-capa-v2.webp",
@@ -27,7 +27,7 @@
   "imageAspect": "landscape",
   "decision": {
     "takeIf": [
-      "Leve o Whey Pro se prioriza custo por proteína: com o código ele fica com o menor custo do quadro.",
+      "Leve o 100% Whey Refil ou o Top Whey 3W + Sabor com o código para pagar menos por proteína numa embalagem avulsa de 900 g (ou o Kit 2x Whey Pro 1 kg na oferta se aceita 15 g de proteína em 40 g).",
       "Leve o 100% Whey Refil se quer o concentrado padrão em pote de 900 g: sai mais barato que o pote, com a mesma proteína por porção.",
       "Leve o Top Whey 3W + Performance se quer mais proteína na mesma porção de pó, e o IsoWhey se procura isolado com menos carboidrato, aceitando pagar mais por proteína."
     ],
@@ -65,13 +65,19 @@
     },
     {
       "slug": "cupom-max-titanium-primeira-compra"
+    },
+    {
+      "slug": "adaptogen-ou-max-titanium"
+    },
+    {
+      "slug": "max-titanium-ou-dark-lab"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "No quadro comparado, o Whey Pro e o 100% Whey Refil têm os menores custos por proteína declarada. O Top Whey 3W reúne três proteínas do soro, o IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+        "Para pagar menos por proteína, fique com o 100% Whey Refil ou o Top Whey 3W + Sabor com o código; quem leva dois quilos até 15/12 paga ainda menos no Kit 2x Whey Pro 1 kg. O IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
       ]
     },
     {
@@ -88,7 +94,7 @@
         "Quanto menor o preço por 100 g de proteína declarada, menor o custo por proteína. A conta é nossa, e as bases estão na legenda."
       ],
       "comparisonTable": {
-        "caption": "Preços de venda do site oficial em novembro, sem cupom e sem Pix. Entre parênteses, o preço de lista quando diferente. Porções e proteínas das tabelas nutricionais de cada sabor; Super Whey: baunilha, porção de 120 g. A proteína no pote é o peso líquido ÷ a porção × a proteína por porção, e o preço por 100 g é o preço ÷ essa proteína × 100, com a proteína total declarada, inclusive as outras fontes do Super Whey. No Performance de 1,8 kg, a conta usa a porção do rótulo de 900 g (32 g de proteína em 40 g): confira a tabela nutricional do sabor. A última coluna usa o valor do carrinho depois do código, em novembro; o Natural e o Performance de 1,8 kg não passaram pelo carrinho.",
+        "caption": "Preços no cartão lidos em 05/12/2026, sem cupom e sem Pix (entre parênteses, o preço de lista quando em promoção). Porções e proteínas das tabelas nutricionais; a última coluna usa o valor real medido no carrinho com o código (Natural e Performance 1,8 kg não passaram pelo carrinho).",
         "headers": [
           "Produto",
           "Dose: proteína por dose",
@@ -118,9 +124,9 @@
             "[Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
             "40 g: 15 g",
             "375 g",
-            "R$ 109,90 (de R$ 126,20)",
-            "R$ 29,31 (de R$ 33,65)",
-            "R$ 26,71"
+            "R$ 126,20",
+            "R$ 33,65",
+            "R$ 32,98 (no Kit 2x: R$ 22,19)"
           ],
           [
             "[Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p)",
@@ -173,8 +179,8 @@
         ]
       },
       "postParagraphs": [
-        "Nos valores do quadro, a porção do Whey Pro custa menos que a do refil, mas também entrega menos proteína e usa mais pó. Para comparar o custo da mesma quantidade de proteína declarada, use as duas últimas colunas.",
-        "Com o código, o Top Whey 3W + Sabor (R$ 30,62) passa o 100% Whey Pote (R$ 32,73) e fica ao lado do Refil (R$ 30,55) em custo por proteína, e o Whey Pro cai para R$ 26,71. Se o preço mudar, a ordem pode mudar junto."
+        "Nos avulsos, o 100% Whey Refil (R$ 30,55 por 100 g de proteína com o código) e o Top Whey 3W + Sabor (que cai de R$ 189,00 para R$ 172,25 no carrinho com o código, R$ 30,62 por 100 g de proteína) empatam no menor custo por proteína, à frente do 100% Whey Pote (R$ 32,73) e do Whey Pro avulso a R$ 126,20 (R$ 32,98).",
+        "Já quem leva duas unidades no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) (em Promoção Relâmpago até 15/12 por R$ 169,80, caindo para R$ 166,40 com o código no carrinho de 05/12) paga R$ 83,20 por quilo, derrubando a conta para R$ 22,19 por 100 g de proteína. A ressalva é que a dose de 40 g entrega 15 g de proteína e 19 g de carboidrato."
       ],
       "links": [
         {
@@ -256,9 +262,9 @@
     {
       "heading": "Whey Pro: 15 g por dose, pote de 1 kg",
       "paragraphs": [
-        "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) combina embalagem de 1 kg e o menor custo por proteína na promoção registrada. Sua porção tem mais carboidrato que proteína: são 19 g de carboidrato em 40 g de pó. No preço de lista do quadro, o custo por proteína fica acima do refil.",
-        "Com o código, ele foi de R$ 109,90 para R$ 100,17 no carrinho de novembro, o que dá R$ 26,71 por 100 g de proteína.",
-        "O Pro entra na escolha de quem prioriza custo por proteína e aceita essa proporção de carboidrato. Para obter mais proteína na mesma quantidade de pó, as outras opções do quadro, exceto o Super Whey, têm proporção maior."
+        "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) traz pote de 1 kg com mais carboidrato que proteína por porção: são 19 g de carboidrato e 15 g de proteína em 40 g de pó. Fora de promoção avulsa (R$ 126,20 em 05/12), o custo por 100 g de proteína dele (R$ 33,65) fica atrás do 100% Whey Refil.",
+        "Onde ele vira o jogo no preço é no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p): na oferta até 15/12, os dois potes saíram por R$ 169,80 no site e R$ 166,40 no carrinho com o MAX10EMCASACOMCECILIA (R$ 22,19 por 100 g de proteína).",
+        "O Pro entra na escolha de quem leva o kit em promoção e aceita essa proporção de carboidrato. Para obter mais proteína na mesma quantidade de pó, as outras opções do quadro, exceto o Super Whey, têm concentração maior."
       ],
       "links": [
         {
@@ -338,16 +344,17 @@
     },
     {
       "heading": "Qual whey escolher",
-      "emphasis": "O Whey Pro tem o menor custo por proteína do quadro, e com o código o 100% Whey Refil e o Top Whey 3W + Sabor ficam empatados logo atrás.",
+      "emphasis": "Na unidade avulsa com o código, o 100% Whey Refil (R$ 30,55/100 g) e o Top Whey 3W + Sabor (R$ 30,62/100 g) têm o menor custo por proteína; em 2 kg, o Kit 2x Whey Pro lidera na oferta.",
       "bullets": [
-        "Prioriza custo por proteína: o Whey Pro lidera, seguido do 100% Whey Refil e do Top Whey 3W + Sabor com o código. Confira se essa ordem se mantém no carrinho.",
+        "Prioriza custo por proteína: em 1 unidade, o 100% Whey Refil e o Top Whey 3W + Sabor com o código empatam na ponta; em 2 unidades na oferta, o Kit 2x Whey Pro 1 kg entrega o menor valor por grama de proteína.",
         "Já escolheu o Top Whey 3W + Performance: o de 1,8 kg sai mais barato por proteína na tabela, com desembolso maior; confira o rótulo do sabor.",
         "Procura isolado e menos carboidrato que o 100% Whey: IsoWhey, com custo maior por proteína no quadro e declaração de lactose no rótulo.",
         "Procura uma mistura com mais carboidrato que proteína: considere o Super Whey pela composição. Seu menor preço por embalagem não representa menor custo por proteína.",
         "Precisa evitar lactose: os rótulos declaram lactose. Decisões sobre intolerância, quantidade de consumo e outras questões de saúde devem ser feitas com médico ou nutricionista."
       ],
       "paragraphs": [
-        "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela."
+        "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela.",
+        "Se quiser comparar os wheys da Max com outras marcas pela mesma conta de proteína por 100 g, veja também [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium) e [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab)."
       ],
       "links": [
         {
@@ -366,12 +373,13 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Digite o código no carrinho e confira a linha Descontos antes de pagar. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-        "Qual whey da Max Titanium compensa mais? No quadro comparado, o Whey Pro e o 100% Whey Refil têm os menores custos por proteína declarada. Entre os tamanhos do Top Whey 3W + Performance, o de 1,8 kg sai mais barato por proteína na tabela; confira o rótulo do sabor.",
+        "Qual whey da Max Titanium compensa mais? Em uma embalagem avulsa com o código, o 100% Whey Refil e o Top Whey 3W + Sabor empatam no menor custo por proteína declarada; em dois quilos, o Kit 2x Whey Pro 1 kg cai ainda mais quando está em promoção.",
         "Super Whey é whey? Ele contém proteínas do soro, junto com colágeno, maltodextrina e frutose. Compare a composição na mesma quantidade de pó e o custo por proteína declarada; a porção maior não significa maior proporção de proteína.",
-        "A Max Titanium tem whey zero lactose? Os wheys do quadro declaram “contém lactose”. Confirme o catálogo atual e o rótulo da versão que pretende comprar.",
+        "A Max Titanium tem whey zero lactose? Os wheys de soro do quadro declaram “contém lactose” (para quem busca proteína sem lactose, a marca vende o Fruit Juice Protein, proteína bovina hidrolisada). Confirme o rótulo antes de comprar.",
         "O cupom da Max vale em todos os wheys? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra em todos os wheys do quadro. A linha Descontos do carrinho mostra o valor de cada item antes de pagar.",
         "E o whey Dr. Peanut? Para comparar os canais de compra do 100% Whey Dr. Peanut, veja [whey Dr. Peanut: Max ou Dr. Peanut](/reviews/whey-dr-peanut-max-titanium) e confira o preço final com o cupom em cada loja."
       ]
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }
