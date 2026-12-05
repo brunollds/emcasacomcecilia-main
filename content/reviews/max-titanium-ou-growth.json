@@ -17,7 +17,7 @@
   "metaDescription": "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max. Max Titanium ou Growth: whey, creatina e hipercalórico por 100 g de proteína e por 1.000 kcal.",
   "publishedAt": "18 de outubro de 2026",
   "publishedAtISO": "2026-10-18",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/max-titanium/max-titanium-ou-growth-capa-v2.webp",
@@ -378,7 +378,7 @@
       ],
       "postParagraphs": [
         "Os preços são de outubro e novembro e mudam: compare as duas lojas no mesmo dia antes de comprar. Sabor, dissolução e digestão ficam fora da conta; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-        "Para comparar com outra marca, há os textos [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max, que fica fora desta comparação, aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
+        "Para comparar com outras marcas pelo mesmo método, veja [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab), [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium), [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
       ],
       "links": [
         {
@@ -443,6 +443,12 @@
     },
     {
       "slug": "cupom-max-titanium-como-usar"
+    },
+    {
+      "slug": "max-titanium-ou-dark-lab"
+    },
+    {
+      "slug": "adaptogen-ou-max-titanium"
     }
   ]
 }

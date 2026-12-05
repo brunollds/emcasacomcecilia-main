@@ -17,7 +17,7 @@
   "metaDescription": "Max Titanium ou Dux, com o cupom MAX10EMCASACOMCECILIA de até 10% OFF: whey, creatina, multivitamínico e pré-treino por proteína, por dia e por dose.",
   "publishedAt": "20 de outubro de 2026",
   "publishedAtISO": "2026-10-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/max-titanium/max-titanium-ou-dux-capa-v2.webp",
@@ -423,7 +423,7 @@
       ],
       "postParagraphs": [
         "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. Sabor, dissolução e digestão ficam fora deste texto; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-        "A série contra a Dux tem outros dois textos: [Black Skull ou Dux](/reviews/black-skull-ou-dux) e [Probiótica ou Dux](/reviews/probiotica-ou-dux). A comparação com a Growth está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+        "A série contra a Dux tem também [Black Skull ou Dux](/reviews/black-skull-ou-dux), [Probiótica ou Dux](/reviews/probiotica-ou-dux) e [Adaptogen ou DUX](/reviews/adaptogen-ou-dux). Na própria Max, compare ainda [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium)."
       ],
       "links": [
         {
@@ -486,6 +486,12 @@
     },
     {
       "slug": "max-titanium-ou-integralmedica"
+    },
+    {
+      "slug": "max-titanium-ou-dark-lab"
+    },
+    {
+      "slug": "adaptogen-ou-max-titanium"
     }
   ]
 }
