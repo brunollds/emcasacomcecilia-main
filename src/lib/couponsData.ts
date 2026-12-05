@@ -6276,19 +6276,19 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
-      'O site anuncia frete grátis em compras a partir de R$ 199,90, com regras próprias; o valor do frete e o prazo saem no checkout depois do CEP',
+      'O site anuncia frete grátis em compras a partir de R$ 139, com regras próprias; o valor do frete e o prazo saem no checkout depois do CEP',
     // O "Leve 3, Pague 2" do carrinho não apareceu junto com o cupom em nenhum teste: só os preços em promoção.
     combinable: 'Soma com as promoções de preço do site e vale com todas as formas de pagamento, inclusive o Pix',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a Laranja Moro de R$ 129,90 por R$ 76,90 também ganhou os 10%' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, combos e kits: no teste, abateu 10% na Laranja Moro (R$ 76,90 para R$ 69,21) e no Trio de Favoritos (R$ 138,90 para R$ 125,01)' },
       { benefit: 'pix', stacks: 'sim', condition: 'No teste, o desconto do cupom se manteve com o Pix escolhido' },
-      { benefit: 'frete', stacks: 'depende', condition: 'O site anuncia frete grátis a partir de R$ 199,90; confira a opção no checkout depois do CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'O site anuncia frete grátis a partir de R$ 139; confira a opção no checkout depois do CEP' },
     ],
     paymentPerks: ['Parcelamento em até 12x no cartão de crédito, como mostra o resumo do checkout'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, mais do que os 10% do código, e o resumo exibiu R$ 76,42 antes da entrega.',
+      'Retestamos o EMCASA no resumo do checkout oficial depois da Black Friday, e o código voltou aos 10% OFF de sempre: abateu R$ 7,69 na Laranja Moro avulsa (R$ 76,90 por R$ 69,21), R$ 15,38 na opção de 3 meses, com 90 cápsulas (R$ 153,80 por R$ 138,42), e R$ 13,89 no kit Trio de Favoritos (R$ 138,90 por R$ 125,01), antes da entrega.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Denavita pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6301,17 +6301,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Denavita?',
         answer:
-          '10% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90, mais do que os 10% do código.',
+          '10% OFF nos produtos do site oficial. No nosso teste mais recente, a linha Cupom de desconto abateu R$ 7,69 na Laranja Moro de R$ 76,90, que saiu por R$ 69,21, e R$ 15,38 na opção de 90 cápsulas, de R$ 153,80 por R$ 138,42.',
       },
       {
         question: 'Os cupons de 15% e 20% que aparecem por aí funcionam na Denavita?',
         answer:
-          'O EMCASA é o código da parceria. No nosso teste, ele deu cerca de 15% na Laranja Moro já em promoção. Confira a linha de desconto no resumo do pedido antes de pagar.',
+          'O EMCASA é o código da parceria e dá 10% OFF: no nosso teste mais recente, abateu 10% na Laranja Moro, na opção de 90 cápsulas e no Trio de Favoritos. Confira a linha de desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'O cupom Denavita soma com os produtos em promoção?',
         answer:
-          'Sim. Na Laranja Moro em promoção por R$ 89,90, o checkout mostrou o total de R$ 76,42 com o código.',
+          'Sim. No nosso teste, o código abateu 10% sobre o preço promocional e também no kit: a Laranja Moro de R$ 76,90 saiu por R$ 69,21, e o Trio de Favoritos de R$ 138,90, por R$ 125,01.',
       },
       {
         question: 'O cupom EMCASA vale no Pix?',
@@ -6354,7 +6354,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete. O site da Denavita anuncia frete grátis em compras a partir de R$ 199,90, com regras próprias: confira a opção no checkout, depois de informar o CEP.',
+          'O cupom não mexe no frete. O site da Denavita anuncia frete grátis em compras a partir de R$ 139, com regras próprias: confira a opção no checkout, depois de informar o CEP.',
       },
       {
         question: 'Como funciona a troca na Denavita?',
