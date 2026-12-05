@@ -16,8 +16,7 @@
   },
   "publishedAt": "31 de outubro de 2026",
   "publishedAtISO": "2026-10-31",
-  "updatedAt": "2026-11-29",
-  "bodyDatesReason": "campanha",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "description": "SkinUp (segunda pele, sem costura) ou Cotton Up (algodão), da Toda Up: as dez peças das duas linhas, para qual roupa cada uma serve, as faixas de tamanho, as cores e o preço.",
@@ -115,7 +114,7 @@
             "SkinUp",
             "PP (34-36) a GG (44-46)",
             "Baunilha, Rose e Preto",
-            "R$ 199,90"
+            "R$ 209,90"
           ],
           [
             "[Sutiã Clássico SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -663,12 +662,12 @@
       ]
     },
     {
-      "heading": "Preço, cupom e Black Week",
+      "heading": "Preço, cupom e frete",
       "paragraphs": [
         "A Cotton Up custa menos que a SkinUp em todas as peças que se comparam: tops e calcinha de algodão ficam abaixo dos equivalentes de segunda pele. O Sutiã Top Alça Fina é o único dos dez sem preço riscado na página.",
         "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, nas duas linhas, em todas as formas de pagamento. Pelo botão Ver na Toda Up ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. A escada entra primeiro e o MAUAD sai do que sobra, sem somar percentuais: no checkout de 28/11, um Sutiã Comfort Up de R$ 189,90 caiu para R$ 132,93 na campanha e fechou em R$ 119,64 com o MAUAD. Acima de R$ 249,90 depois de todos os descontos, a loja inclui um Protetor de Silicone de brinde.",
-        "Na campanha lida em 28/11, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
+        "Quando a peça já está remarcada na vitrine — na leitura de 05/12, o Top Segunda Pele saía a R$ 135,92 e o Clássico a R$ 197,90 na Oferta Relâmpago, enquanto o Top Alça Fina passou a R$ 209,90 —, os 10% do MAUAD incidem sobre o valor exibido no carrinho, sem somar percentuais.",
+        "Na oferta de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento."
       ]
     },
     {
@@ -722,5 +721,6 @@
       "Quem quer sustentação alta no Cotton Up: a loja a classifica como leve.",
       "Quem veste P ou M e procura a Calcinha Biquíni Cotton Up sem conferir a página: na consulta mais recente, ela estava esgotada nesses tamanhos, com o G apenas no cinza e GG e G1 disponíveis."
     ]
-  }
+  },
+  "bodyDatesReason": "campanha"
 }

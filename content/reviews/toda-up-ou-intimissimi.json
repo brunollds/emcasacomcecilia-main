@@ -16,10 +16,10 @@
   },
   "publishedAt": "6 de novembro de 2026",
   "publishedAtISO": "2026-11-06",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
-  "description": "Com o MAUAD, o protetor da Toda Up custa cerca de metade do da Intimissimi. Compare também as copas bege M/G e o preço das fitas, com e sem a Black Week.",
+  "description": "Com o MAUAD, o protetor da Toda Up custa cerca de metade do da Intimissimi. Compare também as copas bege M/G e o preço das fitas nas duas marcas.",
   "metaDescription": "O cupom MAUAD dá 10% OFF na Toda Up. Fita, sutiã adesivo e protetor de mamilo da Toda Up ou da Intimissimi: preço com cupom e tamanhos.",
   "image": "/images/reviews/toda-up/toda-up-ou-intimissimi-capa-v2.webp",
   "imageAlt": "Modelo adulta com tranças curtas usando protetores ultrafinos e segurando a caixa Invisible Up, em foto oficial da Toda Up, ao lado da pergunta Toda Up ou Intimissimi? e do apoio Fitas e adesivos.",
@@ -30,11 +30,11 @@
   "decision": {
     "takeIf": [
       "Você quer o protetor de menor preço entre os comparados ou procura diâmetro de 10 ou 12 cm: considere a Toda Up com MAUAD, pelos valores da tabela.",
-      "Você quer pagar menos pela fita enquanto a Black Week estiver no ar: a Fita Up com a Black Week e o MAUAD fica abaixo da fita bege da Intimissimi. Isso não indica maior rendimento."
+      "Você precisa escolher entre três larguras de fita (P, M e G, até o 54 pelo guia da página): a Fita Up oferece grade por tamanho, com 10% OFF do MAUAD."
     ],
     "skipIf": [
       "Você prioriza o menor preço entre os sutiãs comparados: as Copas de Silicone bege em M e G da Intimissimi custam menos que o sutiã da Toda Up com MAUAD.",
-      "Você quer uma fita só, pelo menor desembolso fora da Black Week: a fita bege da Intimissimi custa menos que a Fita Up com MAUAD, pelos valores da tabela."
+      "Você quer uma fita pelo menor desembolso nos preços de página comparados: a fita bege da Intimissimi custa menos que a Fita Up com MAUAD na tabela."
     ]
   },
   "cta": {
@@ -70,13 +70,13 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Nos valores comparados, o protetor da Toda Up com MAUAD (10% OFF) custa cerca de metade do da Intimissimi, e as copas bege M/G da Intimissimi custam menos que o sutiã da Toda Up. Na fita, a Intimissimi custa menos, a não ser com a Black Week. Veja o [cupom Toda Up](/cupons/toda-up) no capítulo do preço."
+        "Nos valores comparados, o protetor da Toda Up com MAUAD (10% OFF) custa cerca de metade do da Intimissimi, e as copas bege M/G da Intimissimi custam menos que o sutiã da Toda Up. Na fita, a Intimissimi custa menos nos preços de página comparados. Veja o [cupom Toda Up](/cupons/toda-up) no capítulo do preço."
       ]
     },
     {
       "heading": "Fita Up ou fita da Intimissimi",
       "paragraphs": [
-        "Entre as fitas, a da Intimissimi custa menos que a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) com o MAUAD sozinho: R$ 89,00 contra R$ 105,21. Com a Black Week no carrinho, a Fita Up sai por R$ 78,92, R$ 10,08 abaixo. Sem a metragem das fitas, essa diferença não demonstra menor custo por aplicação."
+        "Entre as fitas, a da Intimissimi custa menos que a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) com o MAUAD nos preços comparados da tabela: R$ 89,00 contra R$ 105,21 (em 05/12/2026, com a Fita Up em Oferta Relâmpago a R$ 111,92, o checkout com MAUAD fechou em R$ 100,73, ainda acima dos R$ 89,00). Sem a metragem das fitas, essa diferença não demonstra menor custo por aplicação."
       ],
       "image": {
         "src": "/images/reviews/toda-up/fita-up-embalagem-modelo.webp",
@@ -91,7 +91,7 @@
         "A política informada pela Intimissimi exige fita sem sinais de uso e embalagem intacta para devolução por higiene; para defeitos, a loja informa garantia de devolução. O passo a passo da Fita Up está em [Fita Up: como usar](/reviews/fita-up-como-usar), e os cuidados com a pele e a cola, em [Fita Up não cola ou descola?](/reviews/fita-up-cuidados-cola-pele-agua)."
       ],
       "comparisonTable": {
-        "caption": "Preços em 23/11/2026: Toda Up com MAUAD e com a Black Week (vista no carrinho) e Intimissimi na versão bege, sem frete.",
+        "caption": "Preços em 23/11/2026: Toda Up com cálculo de 10% do MAUAD e Intimissimi na versão bege, sem frete.",
         "headers": [
           "",
           "Fita Up (Toda Up)",
@@ -100,7 +100,7 @@
         "rows": [
           [
             "Preço",
-            "R$ 116,90 na página; R$ 105,21 com MAUAD; R$ 78,92 com a Black Week e o MAUAD",
+            "R$ 116,90 na página; R$ 105,21 com MAUAD",
             "R$ 89,00 na página"
           ],
           [
@@ -238,18 +238,17 @@
       }
     },
     {
-      "heading": "Preço com o MAUAD e a Black Week",
+      "heading": "Preço com o MAUAD e frete",
       "paragraphs": [
         "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
-        "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+        "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
       ]
     },
     {
       "heading": "Qual escolher",
       "paragraphs": [
         "Quer o protetor de menor preço entre os comparados ou procura diâmetro de 10 ou 12 cm: considere a Toda Up com MAUAD, pelos valores da tabela.",
-        "Quer uma fita só pelo menor desembolso fora da Black Week: a fita bege da Intimissimi. Com a Black Week no ar, a Fita Up com o MAUAD fica abaixo dela. Veja [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original).",
+        "Quer uma fita pelo menor desembolso nos preços comparados: a fita bege da Intimissimi. Confira no dia se há oferta pontual na Toda Up e veja [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original).",
         "Prioriza preço no sutiã adesivo: as Copas de Silicone bege em M e G da Intimissimi custam menos que o sutiã da Toda Up. Procura tamanho P: considere a Toda Up e confira as medidas antes de comprar."
       ],
       "emphasis": "Eu pagaria menos pelo protetor da Toda Up, que custa cerca de metade do da Intimissimi, e deixaria o sutiã adesivo para as copas da Intimissimi, que saem mais baratas.",
@@ -269,7 +268,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "A Intimissimi tem fita para seios? Tem: a Fita Adesiva Tapa-Seio, de tecido e tamanho único. A página não informa metragem, largura nem duração.",
-        "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+        "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
         "As copas de silicone da Intimissimi são boas? Adesivo interno, gancho central e instruções de lavagem descrevem a peça, mas não comprovam conforto ou durabilidade. A versão bege em M e G custa menos que o sutiã da Toda Up com MAUAD; a Intimissimi não informa uma quantidade de usos.",
         "Qual protetor de mamilo é mais barato? Pelos valores da tabela, o da Toda Up com MAUAD custa cerca de metade do Protetor de Silicone Opaco da Intimissimi.",
         "Posso devolver a fita ou as copas da Intimissimi? A política informada pela loja exige peças sem sinais de uso e embalagem intacta por higiene; para defeitos, a Intimissimi informa garantia de devolução."
