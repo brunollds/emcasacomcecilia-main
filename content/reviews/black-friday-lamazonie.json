@@ -13,7 +13,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
@@ -23,11 +23,11 @@
   "cons": [],
   "coupon": "CECILIA",
   "affiliate": "lamazonie",
-  "title": "Black Friday L’Amazonie 2026: o que é campanha, o que é kit da tabela regular e como o cupom entra",
-  "seoTitle": "Black Friday L’Amazonie 2026: kits e cupom CECILIA",
+  "title": "Black Friday L’Amazonie 2026 acabou: o que ainda vale com o CECILIA?",
+  "seoTitle": "Black Friday L’Amazonie 2026: o que valeu com CECILIA",
   "type": "Guia de Black Friday",
-  "description": "O que a L’Amazonie publicou para a Black Friday, os kits da tabela regular, os preços do sérum por quantidade e como ficam o cupom, o Pix e o frete.",
-  "metaDescription": "CECILIA dá 5% OFF na L’Amazonie e, no teste, entrou em oferta de Black Friday e em kit em promoção. Veja os preços de 1, 2 ou 3 séruns e o frete.",
+  "description": "O que valeu na Black Friday da L’Amazonie, como ficou a vitrine em dezembro e os preços atuais dos kits com 12% OFF no cupom CECILIA.",
+  "metaDescription": "A Black Friday L’Amazonie acabou, mas o cupom CECILIA subiu para 12% OFF e soma nos kits. Veja o que valeu na campanha e os preços atuais.",
   "image": "/images/reviews/lamazonie/black-friday-lamazonie-capa-v2.webp",
   "imageAlt": "Bisnaga oficial do sérum facial C20 da L’Amazonie sobre uma bancada de pedra em cenário ilustrativo com luz de janela. A capa traz o logo L’Amazonie, a chamada “Black Friday — Kit ou oferta?” e o cupom CECILIA.",
   "cta": {
@@ -49,6 +49,12 @@
     },
     {
       "slug": "lamazonie-e-confiavel"
+    },
+    {
+      "slug": "serum-vitamina-c20-lamazonie"
+    },
+    {
+      "slug": "creamy-simple-organic-ou-lamazonie"
     }
   ],
   "decision": {
@@ -60,22 +66,22 @@
     "skipIf": [
       "A compra só faz sentido por um brinde ou pelo preço por frasco do kit maior.",
       "Você precisa do produto em data marcada e não fez a conta do prazo com folga.",
-      "A lista de ingredientes pesa na sua decisão e você ainda não a recebeu da loja."
+      "Você exige a lista INCI completa também nos itens faciais como o Sérum Vitamina C20, cuja página ainda não publica todos os ingredientes (ao contrário do sérum de sobrancelhas)."
     ]
   },
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O cupom CECILIA dá 5% OFF no site da L’Amazonie e, no teste de 22/11, entrou na oferta de Black Friday do sérum de sobrancelhas, que vem com um protetor FPS 99 de brinde. A loja anuncia frete grátis e 15% de cashback nessa oferta e não publicou data de fim. Os kits de duas e três unidades fazem parte da tabela regular."
+        "A Black Friday da L’Amazonie deixou a vitrine principal em dezembro, que passou a destacar Presentes de Natal, mas o cupom CECILIA subiu para 12% OFF no site oficial (em novembro era de 5%) e segue entrando sobre kits em promoção. Os kits de duas e três unidades permanecem na tabela regular."
       ]
     },
     {
-      "heading": "O que a L’Amazonie tem de Black Friday",
+      "heading": "O que valeu na Black Friday e como ficou a vitrine",
       "paragraphs": [
-        "A campanha está no ar: a oferta central é o [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), vendida a R$ 159,00 (ou 6x de R$ 26,50 sem juros), com frete grátis e 15% de cashback, que a loja anuncia como “a maior promo do ano”. A faixa do topo do site segue anunciando frete grátis acima de R$ 199.",
-        "A loja não publicou data de início, data de fim nem regulamento. Em 22/11, a única referência de prazo que vimos era a antiga indicação de que a oferta valia até 26 de novembro, que não aparece na página do produto, então não tratamos esse dia como prazo. A Black Friday cai em 27 de novembro, e a oferta pode mudar sem aviso até lá.",
-        "Há outras páginas de oferta com “Black Friday” no nome, fora da vitrine principal. Os kits de vitamina C, como o [Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza + Brinde Surpresa + Frete Grátis](https://www.lamazonie.com.br/products/bf-vitamina-c-kit-2-sp), saem a R$ 289,00 com frete grátis e brinde. Não testamos o cupom nessas páginas: confira a linha Descontos no resumo antes de pagar."
+        "Em novembro, a oferta central da campanha foi o [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), por R$ 159,00 (ou 6x de R$ 26,50 sem juros), com frete grátis e 15% de cashback, além de páginas avulsas como o [Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza + Brinde Surpresa + Frete Grátis](https://www.lamazonie.com.br/products/bf-vitamina-c-kit-2-sp), a R$ 289,00.",
+        "Na leitura de 05/12, a home trocou toda referência de Black Friday por “Natal L’Amazonie” (Presentes de Natal, com brindes por quantidade na vitrine e brindes automáticos no checkout), e tanto /pages/black-friday quanto /collections/oferta-black-friday estavam vazias.",
+        "Ainda assim, aquelas duas páginas avulsas com “bf-” no endereço seguiam abertas e em estoque fora do menu em 05/12, pelos mesmos R$ 159,00 e R$ 289,00. Como são páginas fora da navegação principal, podem sair do ar sem aviso: confira disponibilidade e a linha Descontos no resumo antes de pagar."
       ]
     },
     {
@@ -88,33 +94,33 @@
     {
       "heading": "Sérum de cílios e sobrancelhas: um, dois ou três frascos",
       "paragraphs": [
-        "Os preços abaixo são os da [página do sérum](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), conferidos em 22/11. A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias."
+        "Os preços abaixo são os da [página principal do sérum](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), conferidos em 05/12. A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias."
       ],
       "comparisonTable": {
         "caption": "Preços da página do sérum, sem frete. As colunas de CECILIA e Pix são cálculos separados sobre o preço publicado; não representam os dois descontos juntos.",
         "headers": [
           "Quantidade",
           "Preço no site",
-          "Com CECILIA (5%)",
+          "Com CECILIA (12%)",
           "Só no Pix (3%)"
         ],
         "rows": [
           [
             "1 unidade",
             "R$ 159,00",
-            "R$ 151,05",
+            "R$ 139,92",
             "R$ 154,23"
           ],
           [
             "2 unidades",
             "R$ 249,00",
-            "R$ 236,55",
+            "R$ 219,12",
             "R$ 241,53"
           ],
           [
             "3 unidades",
             "R$ 329,00",
-            "R$ 312,55",
+            "R$ 289,52",
             "R$ 319,13"
           ]
         ]
@@ -142,63 +148,63 @@
     {
       "heading": "Linha facial: avulsos e kits",
       "paragraphs": [
-        "Para o rosto, a loja vende o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), avulsos e em kit, além do [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95), que sai a R$ 149,00. Preços conferidos em 22/11, na página de cada produto. O [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) e o [Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza) têm página própria."
+        "Para o rosto, a loja vende o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), avulsos e em kit, além do [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95), a R$ 149,00 (na leitura de 05/12, só a cor 10 estava disponível). Os detalhes da fórmula declarada estão no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e no [comparativo com Creamy e Simple Organic](/reviews/creamy-simple-organic-ou-lamazonie)."
       ],
       "comparisonTable": {
         "caption": "Preços do site, sem frete. As colunas de CECILIA e Pix são cálculos separados sobre o preço publicado.",
         "headers": [
           "Produto",
           "Preço no site",
-          "Com CECILIA (5%)",
+          "Com CECILIA (12%)",
           "Só no Pix (3%)"
         ],
         "rows": [
           [
             "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 1 unidade",
             "R$ 289,00",
-            "R$ 274,55",
+            "R$ 254,32",
             "R$ 280,33"
           ],
           [
             "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 2 unidades",
             "R$ 397,00",
-            "R$ 377,15",
+            "R$ 349,36",
             "R$ 385,09"
           ],
           [
             "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 3 unidades",
             "R$ 569,00",
-            "R$ 540,55",
+            "R$ 500,72",
             "R$ 551,93"
           ],
           [
             "[Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), 1 unidade",
             "R$ 159,00",
-            "R$ 151,05",
+            "R$ 139,92",
             "R$ 154,23"
           ],
           [
             "[Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) (página do kit)",
             "R$ 249,00",
-            "R$ 236,55",
+            "R$ 219,12",
             "R$ 241,53"
           ],
           [
             "[Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), 3 unidades",
             "R$ 349,00",
-            "R$ 331,55",
+            "R$ 307,12",
             "R$ 338,53"
           ],
           [
             "[Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), 1 unidade",
             "R$ 99,00",
-            "R$ 94,05",
+            "R$ 87,12",
             "R$ 96,03"
           ],
           [
             "[Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza)",
             "R$ 397,00",
-            "R$ 377,15",
+            "R$ 349,36",
             "R$ 385,09"
           ]
         ]
@@ -212,16 +218,15 @@
     {
       "heading": "Como o cupom entra",
       "paragraphs": [
-        "No teste de 22/11, o cupom CECILIA na L’Amazonie foi aceito no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. O carrinho tinha uma unidade da oferta de Black Friday do [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) com protetor de brinde: os R$ 159,00 viraram R$ 151,05, com desconto de R$ 7,95 (5%). Paramos antes dos dados pessoais, então o frete não foi calculado.",
-        "Em um teste anterior, o código também tinha sido aceito sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick): no carrinho com o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), os R$ 408,00 em produtos viraram R$ 387,60, e os 5% entraram também sobre o kit.",
-        "O cupom foi testado em uma oferta, com uma unidade. Nas outras páginas de Black Friday, confira a linha Descontos no resumo antes de pagar. Vamos refazer o teste na semana da Black Friday.",
-        "O passo a passo e o que fazer se o código for recusado estão em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+        "Em 05/12, o cupom CECILIA passou a aplicar 12% OFF no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. Nos testes do dia, reduziu duas unidades avulsas do [Desodorante Clareador sem Alumínio](https://www.lamazonie.com.br/products/desodorante-clareador) de R$ 258,00 para R$ 227,04 (- R$ 30,96) e também entrou sobre o kit promocional de dois desodorantes, de R$ 219,00 para R$ 192,72 (- R$ 26,28). Nesse segundo teste, ao cair abaixo de R$ 199 com o cupom, o brinde do Gel de Limpeza saiu do resumo.",
+        "Durante a Black Friday (testes de 16/11 e 22/11, quando o percentual do código era de 5%), o CECILIA já havia entrado tanto no [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) (carrinho de R$ 408,00 por R$ 387,60) quanto na oferta de Black Friday do [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) com protetor de brinde (de R$ 159,00 por R$ 151,05, - R$ 7,95, registrado no print histórico abaixo).",
+        "O passo a passo atualizado e o que fazer se o código for recusado estão em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
       ],
       "images": [
         {
           "src": "/images/reviews/lamazonie/black-friday-lamazonie-checkout-cecilia-oferta-bf.webp",
           "alt": "Resumo do checkout da L’Amazonie com a oferta de Black Friday do sérum de cílios e sobrancelhas, o cupom CECILIA no campo Tem um cupom?, desconto de menos R$ 7,95 e total de R$ 151,05",
-          "caption": "O CECILIA na oferta de Black Friday do sérum, no checkout seguro da loja: R$ 159,00 viraram R$ 151,05.",
+          "caption": "Registro histórico do teste na oferta de Black Friday do sérum, quando o CECILIA aplicava 5% OFF (R$ 159,00 para R$ 151,05).",
           "objectFit": "contain",
           "aspectRatio": 1.043
         }
@@ -236,7 +241,7 @@
       ]
     },
     {
-      "heading": "Antes de comprar na Black Friday",
+      "heading": "Antes de comprar no fim de ano",
       "bullets": [
         "**Despacho.** Pela [política de frete](https://www.lamazonie.com.br/policies/shipping-policy), o pedido sai em até 3 dias úteis depois da compensação do pagamento, e o prazo de entrega conta da postagem. A política cita datas festivas entre os motivos de atraso. Se precisa do produto em data marcada, faça a conta com folga.",
         "**Devolução.** A [política da loja](https://www.lamazonie.com.br/pages/trocas-e-devolucoes) pede a solicitação por e-mail, em até sete dias do recebimento, com caixa lacrada, e cobra o frete de retorno do cliente. Se houver problema com o pedido, o canal é o atendimento da loja, pelo sac@lamazonie.com.br; guarde a nota e as fotos do produto.",
@@ -250,11 +255,11 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "O cupom CECILIA vale na Black Friday da L’Amazonie? O código dá 5% OFF no site oficial e, no nosso teste mais recente, entrou na oferta de Black Friday do sérum de sobrancelhas com protetor de brinde. Nas outras ofertas, confira a linha Descontos no resumo do pedido.",
-        "A L’Amazonie tem Black Friday? Tem: a oferta central é o sérum de sobrancelhas com um protetor FPS 99 de brinde, com frete grátis e cashback anunciado pela loja. Ela não publicou data de fim nem regulamento. Este guia é atualizado se a loja mudar a campanha.",
-        "Vale mais comprar 1, 2 ou 3 séruns? Depende do tempo de uso que você planeja. O preço por frasco cai nos kits, e a garantia de 60 dias exige dois frascos e uso contínuo.",
+        "A Black Friday da L’Amazonie ainda está no ar? Não na vitrine principal: a loja trocou a home para a campanha de Natal, embora algumas páginas avulsas da promoção ainda estivessem abertas fora do menu na nossa última leitura.",
+        "Qual é o desconto atual do cupom CECILIA na L’Amazonie? Hoje o código dá 12% OFF no site oficial (acima dos 5% praticados na época da Black Friday) e entra no campo “Tem um cupom?” do checkout seguro.lamazonie.com.br, inclusive sobre kits em promoção.",
+        "Vale mais comprar 1, 2 ou 3 séruns? Depende do tempo de uso que você planeja. O preço por frasco cai nos kits da tabela regular, e a garantia de 60 dias exige dois frascos e uso contínuo.",
         "O cupom soma com o Pix? A loja anuncia 3% no Pix, mas não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não somamos os dois percentuais: confira o total do resumo antes de pagar.",
-        "O frete é grátis na Black Friday? A oferta do sérum anuncia frete grátis. Na regra geral, o frete é grátis acima de R$ 199 na maior parte do país e de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Simule com o seu CEP."
+        "Como fica o frete grátis? Na regra geral da loja, o frete é grátis acima de R$ 199 na maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Simule com o seu CEP."
       ]
     }
   ]

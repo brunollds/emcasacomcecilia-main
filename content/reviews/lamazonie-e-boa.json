@@ -13,7 +13,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -26,7 +26,7 @@
   "seoTitle": "L’Amazonie é boa? Linha facial, sérum e garantia",
   "type": "Guia de Marca",
   "description": "Veja para quem a L’Amazonie vale a pena, o catálogo vegano e sem perfume, os preços por kit do sérum, o cupom CECILIA e as regras documentadas da garantia de 60 dias.",
-  "metaDescription": "CECILIA dá 5% OFF na L’Amazonie. Veja para quem a marca vale a pena, preços dos frascos do sérum e as regras da garantia de 60 dias.",
+  "metaDescription": "CECILIA dá 12% OFF na L’Amazonie. Veja para quem a marca vale a pena, a composição publicada do sérum, preços dos kits e a garantia de 60 dias.",
   "image": "/images/reviews/lamazonie/lamazonie-e-boa-capa-v2.webp",
   "imageAlt": "Frasco verde aberto do sérum de sobrancelhas L’Amazonie com a escova e a tampa dourada, em montagem ilustrativa sobre bancada rosada. A capa traz o logo L’Amazonie, a chamada “Sérum de sobrancelhas: vale a pena?” e o cupom CECILIA.",
   "cta": {
@@ -48,6 +48,12 @@
     },
     {
       "slug": "black-friday-lamazonie"
+    },
+    {
+      "slug": "serum-vitamina-c20-lamazonie"
+    },
+    {
+      "slug": "creamy-simple-organic-ou-lamazonie"
     }
   ],
   "decision": {
@@ -56,7 +62,7 @@
       "Você quer seguir o uso de 60 dias com dois frascos comprados no site oficial cumprindo os prazos das fotos da Garantia Mais Fios."
     ],
     "skipIf": [
-      "Você exige o INCI completo já aberto na página antes de consultar o atendimento por histórico de alergias.",
+      "Você tem alergia de contato a conservantes liberadores de formaldeído, já que o INCI publicado do sérum de sobrancelhas inclui DMDM Hydantoin (ou exige INCI aberto também no Sérum Vitamina C20, cuja página ainda não o publica).",
       "Você está grávida, amamenta ou tem sensibilidade na área dos olhos e ainda não conversou com seu médico.",
       "Você pretende comprar em marketplace ou salão esperando garantia ou cupom, pois a Garantia Mais Fios e o CECILIA valem só no site oficial."
     ]
@@ -65,14 +71,14 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sim, a L’Amazonie vale a pena para quem busca dermocosméticos veganos, sem parabenos e sem perfume, especialmente a linha facial de vitamina C ou o sérum de sobrancelhas com a Garantia Mais Fios no site oficial. O cupom CECILIA dá 5% OFF no checkout próprio da loja. Veja os kits e as regras abaixo."
+        "Sim, a L’Amazonie vale a pena para quem busca dermocosméticos veganos, sem parabenos e sem perfume, especialmente a linha facial de vitamina C ou o sérum de sobrancelhas com composição agora aberta na página e Garantia Mais Fios no site oficial. O cupom CECILIA dá 12% OFF no checkout próprio da loja."
       ]
     },
     {
       "heading": "Quem é a L’Amazonie e o que a marca vende",
       "paragraphs": [
         "A L’Amazonie Skincare é uma marca brasileira de dermocosméticos com operação em Serra (ES) e foco em ativos da Amazônia, posicionando todo o catálogo como vegano, cruelty free, sem parabenos e sem perfume.",
-        "Além do carro-chefe [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), o site reúne o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), o [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g). Para conferir CNPJ, prazos de entrega e troca em 7 dias, leia se a [L’Amazonie é confiável](/reviews/lamazonie-e-confiavel) e o panorama da [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
+        "Além do carro-chefe [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), o site reúne o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20) (detalhado no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e no [comparativo com Creamy e Simple Organic](/reviews/creamy-simple-organic-ou-lamazonie)), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), o [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95) (na leitura de 05/12, só a cor 10 estava disponível) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g). Para conferir CNPJ, entrega e troca em 7 dias, leia se a [L’Amazonie é confiável](/reviews/lamazonie-e-confiavel) e o panorama da [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
       ]
     },
     {
@@ -93,8 +99,9 @@
     {
       "heading": "Composição e volume: o que conferir antes do pedido",
       "paragraphs": [
-        "A caixa oficial exibida na loja indica volume de 4 ml, dado ausente do texto descritivo da página.",
-        "A página cita peptídeos e ativos vegetais, mas não publica a lista completa INCI de ingredientes. Se você tem alergia, pele sensível ou restrição a algum composto, peça a lista completa ao atendimento pelo sac@lamazonie.com.br ou WhatsApp antes de finalizar a compra."
+        "A caixa oficial exibida na loja indica volume de 4 ml. Na página do produto, o botão “Ver composição completa” publica a lista INCI do sérum: a relação confirma ausência de Parfum (fragrância) e de parabenos, e a marca declara ali mesmo que a fórmula é “sem prostaglandina e sem bimatoprosta”.",
+        "Entre os ativos destacados pela marca, entram na lista três peptídeos (Copper Tripeptide-1, SH-Oligopeptide-2 e SH-Polypeptide-9), extrato da folha de jaborandi (Pilocarpus Microphyllus Leaf Extract), biotina, cafeína, pantenol, óleo de jojoba e acetato de tocoferol, sem concentrações divulgadas.",
+        "Para quem tem histórico de alergia de contato perto dos olhos, vale conferir na lista a presença do conservante DMDM Hydantoin (ao lado de Phenoxyethanol e Sorbic Acid) e de Propylene Glycol antes de usar."
       ],
       "images": [
         {
@@ -117,33 +124,33 @@
     {
       "heading": "Quanto custam um, dois ou três frascos",
       "paragraphs": [
-        "A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias. Dois frascos correspondem, portanto, a 50 a 60 dias nessa estimativa. Já o regulamento da garantia exige dois frascos e 60 dias seguidos: confirme com a loja como cumprir o período se o produto acabar antes. A tabela compara quantidades de compra, com os preços do site em 16/11."
+        "A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias. Dois frascos correspondem, portanto, a 50 a 60 dias nessa estimativa. Já o regulamento da garantia exige dois frascos e 60 dias seguidos: confirme com a loja como cumprir o período se o produto acabar antes. A tabela compara quantidades de compra, com os preços do site em 05/12."
       ],
       "comparisonTable": {
         "caption": "Preços do site, sem frete. As colunas de CECILIA e Pix são cálculos separados, sobre o preço publicado; não representam os dois descontos juntos.",
         "headers": [
           "Quantidade",
           "Preço no site",
-          "Com CECILIA (5%)",
+          "Com CECILIA (12%)",
           "Só no Pix (3%)"
         ],
         "rows": [
           [
             "1 unidade",
             "R$ 159,00",
-            "R$ 151,05",
+            "R$ 139,92",
             "R$ 154,23"
           ],
           [
             "2 unidades",
             "R$ 249,00",
-            "R$ 236,55",
+            "R$ 219,12",
             "R$ 241,53"
           ],
           [
             "3 unidades",
             "R$ 329,00",
-            "R$ 312,55",
+            "R$ 289,52",
             "R$ 319,13"
           ]
         ]
@@ -151,7 +158,7 @@
       "postParagraphs": [
         "Antes dos descontos, o preço por frasco é de R$ 159,00 na unidade, R$ 124,50 na opção com dois e R$ 109,67 na opção com três. Considere o prazo de 60 dias da garantia e sua rotina antes de definir a quantidade.",
         "As opções com dois e três frascos mostram selo de frete grátis na página do produto. A regra geral informa frete grátis acima de R$ 199 na maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima; confirme para seu CEP após aplicar o código.",
-        "A loja anuncia 3% de desconto no pagamento por Pix na etapa final do pedido, mas as duas colunas da tabela mostram cálculos separados sobre o preço publicado, sem somar em um único percentual; o total real aparece no resumo de checkout (`seguro.lamazonie.com.br`). No teste em carrinho, o CECILIA reduziu um item de R$ 159,00 para R$ 151,05. Veja o passo a passo em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+        "A loja anuncia 3% de desconto no pagamento por Pix na etapa final do pedido, mas as duas colunas da tabela mostram cálculos separados sobre o preço publicado, sem somar em um único percentual; o total real aparece no resumo de checkout (`seguro.lamazonie.com.br`). Com os 12% do CECILIA confirmados no checkout, um frasco de R$ 159,00 sai por R$ 139,92 antes do frete. Veja o passo a passo em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
       ]
     },
     {
@@ -165,9 +172,9 @@
       "heading": "Para quem indicamos a L’Amazonie e o que conferir antes",
       "paragraphs": [
         "A L’Amazonie vale a pena para quem busca uma linha brasileira de cuidados faciais e para sobrancelhas sem parabenos, sem perfume e vegana, seja nos bastões de proteção solar FPS 99/95 e na linha de vitamina C, seja testando o sérum dentro do regulamento documentado da Garantia Mais Fios de 60 dias no site oficial.",
-        "Para comprar com o cupom CECILIA (5% OFF), acesse o site oficial, clique em “Finalizar compra” na gaveta do carrinho (para abrir o checkout próprio onde o código entra) e consulte todas as condições na página do [cupom L’Amazonie](/cupons/lamazonie)."
+        "Para comprar com o cupom CECILIA (12% OFF), acesse o site oficial, clique em “Finalizar compra” na gaveta do carrinho (para abrir o checkout próprio onde o código entra) e consulte todas as condições na página do [cupom L’Amazonie](/cupons/lamazonie)."
       ],
-      "emphasis": "Sim, a L’Amazonie vale a pena para quem procura dermocosméticos veganos sem perfume e, no sérum, valoriza a cobertura documentada da Garantia Mais Fios em dois frascos pelo site oficial com 5% OFF no cupom CECILIA.",
+      "emphasis": "Sim, a L’Amazonie vale a pena para quem procura dermocosméticos veganos sem perfume e, no sérum, valoriza o INCI aberto na ficha e a cobertura documentada da Garantia Mais Fios em dois frascos pelo site oficial com 12% OFF no cupom CECILIA.",
       "links": [
         {
           "label": "Ver o cupom L'Amazonie",
@@ -178,11 +185,11 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A L’Amazonie é boa? Sim, a L’Amazonie vale a pena para quem prioriza dermocosméticos veganos, sem parabenos e sem perfume (como a linha facial com vitamina C20 e os bastões solares) ou quer testar o sérum com 5% OFF no cupom CECILIA e regras da Garantia Mais Fios.",
+        "A L’Amazonie é boa? Sim, a L’Amazonie vale a pena para quem prioriza dermocosméticos veganos, sem parabenos e sem perfume (como a linha facial com vitamina C20 e os bastões solares) ou quer testar o sérum com 12% OFF no cupom CECILIA e regras da Garantia Mais Fios.",
         "O sérum de sobrancelha da L’Amazonie funciona? A marca anuncia ação fortalecedora e preenchimento cosmético sem publicar estudo clínico independente na página; para compras no site oficial em dois frascos por 60 dias seguidos, aplica-se a Garantia Mais Fios de reembolso conforme regulamento.",
-        "Qual é a composição do sérum L’Amazonie? A página oficial cita peptídeos em fórmula vegana, sem parabenos e sem perfume (4 ml na caixa), sem exibir o INCI completo; solicite a lista ao atendimento antes da compra se tiver alergia.",
-        "Como usar o sérum L’Amazonie e grávida pode usar? A loja orienta aplicar camada fina na sobrancelha limpa e seca de manhã e à noite; a loja escreve que o sérum é livre de hormônios, mas na gravidez e na amamentação quem decide o uso é o médico (assim como para quem usa colírio ou tem olhos sensíveis), levando o INCI pedido ao SAC.",
-        "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 5% OFF no checkout próprio aberto pelo botão “Finalizar compra” em lamazonie.com.br; regras completas na página do [cupom L’Amazonie](/cupons/lamazonie)."
+        "Qual é a composição do sérum L’Amazonie? O botão “Ver composição completa” na página oficial lista três peptídeos (Copper Tripeptide-1, SH-Oligopeptide-2 e SH-Polypeptide-9), jaborandi, biotina, cafeína, pantenol e óleo de jojoba, sem Parfum nem parabenos; a marca declara fórmula “sem prostaglandina e sem bimatoprosta”, e quem tem alergia deve observar a presença do conservante DMDM Hydantoin.",
+        "Como usar o sérum L’Amazonie e grávida pode usar? A loja orienta aplicar camada fina na sobrancelha limpa e seca de manhã e à noite e diz que pode ir nos cílios; a marca escreve que o sérum é livre de hormônios, mas na gravidez e na amamentação quem decide o uso é o médico (assim como para quem usa colírio ou tem olhos sensíveis), levando a composição publicada na página.",
+        "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 12% OFF no checkout próprio aberto pelo botão “Finalizar compra” em lamazonie.com.br; regras completas na página do [cupom L’Amazonie](/cupons/lamazonie)."
       ]
     }
   ]

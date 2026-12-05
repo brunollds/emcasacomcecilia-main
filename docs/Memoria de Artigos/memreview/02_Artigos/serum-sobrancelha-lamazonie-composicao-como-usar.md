@@ -250,3 +250,7 @@ Há uma segunda página do sérum, fora do menu, com outro preço (fatos, 9.7): 
 
 - Virou ajuste (23/11): a `lamazonie-e-boa` já cobre composição, uso, frasco, preço e garantia. Quando o rótulo (INCI e volume) for lido, atualizar o capítulo "Composição" dela (Fila, seção 4), sem recitar o INCI inteiro (Anexo de Beleza).
 - Leituras pendentes: pelo navegador do app no dia da redação (o 429 de 23/11 veio só das leituras por script; o navegador abre as lojas).
+
+## Execução (05/12/2026)
+
+- **Concluída como ajuste em `lamazonie-e-boa.json` (05/12):** a ficha oficial `/products/serum-fortalecedor-de-sobrancelhas` passou a publicar o INCI completo em `Ver composição completa` (incluindo os peptídeos, jaborandi, ausência de `Parfum`/parabenos, declaração da marca `sem prostaglandina e sem bimatoprosta` e conservante `DMDM Hydantoin`), já incorporado no capítulo de composição, no quadro `decision` e no FAQ de `lamazonie-e-boa`, junto da atualização do `CECILIA` para 12% OFF.

@@ -6,9 +6,21 @@
     "evidencia": "1-bruto/20261117-1848-checkout-oferta-bf; PR #1106"
   },
   "op-lamazonie-0007": {
-    "decisao": "aprovada em parte",
-    "data": "2026-11-17",
-    "execucao": "parcial: o guia de Black Friday recebeu o resultado do teste (PR #1109); falta a releitura da semana de 27/11",
-    "evidencia": "PR #1109"
+    "decisao": "aprovada",
+    "data": "2026-12-05",
+    "execucao": "concluída em 2026-12-05: guia black-friday-lamazonie atualizado para pós-BF/Natal com CECILIA 12% OFF e histórico datado de 5%",
+    "evidencia": "1-bruto/20261205-reforco"
+  },
+  "op-lamazonie-0008": {
+    "decisao": "aprovada",
+    "data": "2026-12-05",
+    "execucao": "concluída em 2026-12-05: INCI oficial publicado na ficha do sérum incorporado em lamazonie-e-boa (peptídeos, sem prostaglandina/bimatoprosta segundo a marca, DMDM Hydantoin para alérgicos)",
+    "evidencia": "1-bruto/20261205-reforco"
+  },
+  "op-lamazonie-0016": {
+    "decisao": "aprovada",
+    "data": "2026-12-05",
+    "execucao": "concluída em 2026-12-05: Reclame Aqui atualizado para jun–nov/2026 (Boa 7,1/10, 100% no semestre e 99,1% no Geral) em LZ2 e LZ3",
+    "evidencia": "1-bruto/20261205-reforco"
   }
 }

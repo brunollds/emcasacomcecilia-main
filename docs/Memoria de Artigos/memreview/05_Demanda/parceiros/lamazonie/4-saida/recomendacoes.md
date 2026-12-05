@@ -4,7 +4,7 @@ Gerado por `gerar-recomendacoes.cjs` a partir de `3-matriz/matriz.csv`. Não edi
 novo. Primeiro piloto do Programa de Demanda, com coletas de 17/11/2026.
 
 **Estado: 29 oportunidades revisadas: 15 com ação recomendada, 2 ideias registradas e não recomendadas agora, e
-12 de manter. Todas passaram pela revisão independente (`3-matriz/REVISAO.md`, duas passadas). 2 têm decisão do
+12 de manter. Todas passaram pela revisão independente (`3-matriz/REVISAO.md`, duas passadas). 4 têm decisão do
 Bruno registrada em `decisoes.json`; as outras esperam.**
 
 Revisão, decisão e execução são coisas diferentes: a matriz guarda o estado da revisão; a decisão do Bruno e o que já
@@ -57,8 +57,8 @@ de 30/11.
 - **Pendências e notas:** A indicação "Até 26/11" está só no resumo de uma busca (serp-01, linha de patrocinados), escrito pela sessão que coletou: não há captura da página nem sinal no sinais.csv. Quem chega pelo anúncio cai na página de oferta, então ela é pública por esse caminho. A releitura da semana de 27/11 já estava na Fila de Pautas. Depois da campanha, decidir o destino da tabela de kits do guia (pergunta nova na LEITURA).
 - **Destino, se aprovada:** Sessão de artigos, com esta ficha como escopo
 - **Revisado por:** sessão de revisão independente, 17/11/2026
-- **Decisão do Bruno:** aprovada em parte, em 2026-11-17
-- **Execução:** parcial: o guia de Black Friday recebeu o resultado do teste (PR #1109); falta a releitura da semana de 27/11 (PR #1109)
+- **Decisão do Bruno:** aprovada, em 2026-12-05
+- **Execução:** concluída em 2026-12-05: guia black-friday-lamazonie atualizado para pós-BF/Natal com CECILIA 12% OFF e histórico datado de 5% (1-bruto/20261205-reforco)
 
 ### op-lamazonie-0027 · atualizar-fatos · prioridade alta
 
@@ -103,7 +103,8 @@ de 30/11.
 - **Pendências e notas:** Pendência conhecida desde a semente (seção 9.9) e já anotada na Fila. A posição do nosso artigo é de uma leitura só, com local definido pelo IP. Com a lista, a recomendação é ampliar este capítulo, não abrir artigo novo.
 - **Destino, se aprovada:** Sessão de artigos, com esta ficha como escopo
 - **Revisado por:** sessão de revisão independente, 17/11/2026
-- **Decisão do Bruno:** em espera
+- **Decisão do Bruno:** aprovada, em 2026-12-05
+- **Execução:** concluída em 2026-12-05: INCI oficial publicado na ficha do sérum incorporado em lamazonie-e-boa (peptídeos, sem prostaglandina/bimatoprosta segundo a marca, DMDM Hydantoin para alérgicos) (1-bruto/20261205-reforco)
 
 ### op-lamazonie-0009 · melhorar-capitulo · prioridade media
 
@@ -232,7 +233,8 @@ de 30/11.
 - **Pendências e notas:** A semente pede reler o perfil antes de citar a nota em outro texto.
 - **Destino, se aprovada:** Sessão de artigos, com esta ficha como escopo
 - **Revisado por:** sessão de revisão independente, 17/11/2026
-- **Decisão do Bruno:** em espera
+- **Decisão do Bruno:** aprovada, em 2026-12-05
+- **Execução:** concluída em 2026-12-05: Reclame Aqui atualizado para jun–nov/2026 (Boa 7,1/10, 100% no semestre e 99,1% no Geral) em LZ2 e LZ3 (1-bruto/20261205-reforco)
 
 ### op-lamazonie-0017 · video · prioridade baixa
 

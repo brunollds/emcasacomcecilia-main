@@ -13,7 +13,7 @@
   },
   "publishedAt": "16 de novembro de 2026",
   "publishedAtISO": "2026-11-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
@@ -24,10 +24,10 @@
   "coupon": "CECILIA",
   "affiliate": "lamazonie",
   "title": "Cupom L'Amazonie: como aplicar o CECILIA pelo botão Finalizar compra",
-  "seoTitle": "Como usar o cupom CECILIA na L'Amazonie: 5% OFF",
+  "seoTitle": "Como usar o cupom CECILIA na L'Amazonie: 12% OFF",
   "type": "Guia & Cupons",
   "description": "Onde digitar o cupom CECILIA na L'Amazonie, o caminho em que ele é recusado, a conta do nosso teste e como ficam o Pix, os kits e o frete.",
-  "metaDescription": "CECILIA dá 5% OFF na L'Amazonie. No teste, entrou pelo botão Finalizar compra; veja onde digitar, como conferir o desconto e o que soma.",
+  "metaDescription": "CECILIA dá 12% OFF na L'Amazonie. No teste, entrou pelo botão Finalizar compra; veja onde digitar, como conferir o desconto e o que soma.",
   "image": "/images/reviews/lamazonie/cupom-lamazonie-como-usar-capa-v2.webp",
   "imageAlt": "Mão segurando a bisnaga do Gel de Limpeza Vitamina C da L’Amazonie sobre água, em cena de catálogo. A capa traz o logo L’Amazonie e a chamada “Como aplicar o cupom”, com o cupom CECILIA.",
   "cta": {
@@ -49,13 +49,19 @@
     },
     {
       "slug": "black-friday-lamazonie"
+    },
+    {
+      "slug": "lamazonie-e-boa"
+    },
+    {
+      "slug": "serum-vitamina-c20-lamazonie"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O cupom CECILIA dá 5% OFF na L'Amazonie, para cliente novo e antigo. No teste, funcionou no checkout aberto pelo botão Finalizar compra, no campo Tem um cupom?, sobre um kit em promoção e sobre a oferta de Black Friday. A loja anuncia 3% no Pix; não testamos o Pix junto com o cupom."
+        "O cupom CECILIA dá 12% OFF na L'Amazonie, para cliente novo e antigo. No teste de 05/12, entrou pelo botão Finalizar compra, no campo Tem um cupom?, tanto nos avulsos quanto em kit em promoção. A loja anuncia 3% no Pix e 15% de cashback; o teste parou antes do pagamento."
       ]
     },
     {
@@ -67,18 +73,18 @@
         "Coloque os produtos no carrinho.",
         "No carrinho, clique em “Finalizar compra”. O endereço da página muda para seguro.lamazonie.com.br.",
         "No resumo da compra, digite CECILIA no campo “Tem um cupom?” e clique em “Adicionar”.",
-        "Confira o aviso “Cupom adicionado”, o “Desconto” em verde e a linha Descontos no resumo, com o valor abatido."
+        "Confira o aviso “Cupom adicionado”, a etiqueta “Desconto” com o valor abatido e a linha Descontos no resumo."
       ],
       "postParagraphs": [
         "No nosso teste, o código entrou sem preencher nenhum dado pessoal. Dá para ver o desconto antes de se identificar."
       ],
       "images": [
         {
-          "src": "/images/reviews/lamazonie/cupom-lamazonie-checkout-com-cupom.webp",
-          "alt": "Resumo do checkout da L'Amazonie com o cupom CECILIA no campo Tem um cupom?, o aviso Desconto de menos R$ 20,40, a linha Descontos e o total de R$ 387,60",
-          "caption": "O CECILIA aplicado no checkout da L'Amazonie, no nosso teste. A linha Descontos mostra quanto saiu do pedido.",
+          "src": "/images/reviews/lamazonie/cupom-lamazonie-checkout-12off-0512.webp",
+          "alt": "Resumo do checkout da L'Amazonie com o cupom CECILIA no campo Tem um cupom?, a etiqueta Desconto de menos R$ 30,96, a linha Descontos e o total de R$ 227,04",
+          "caption": "O CECILIA aplicado com 12% OFF no checkout da L'Amazonie. A linha Descontos mostra quanto saiu do pedido.",
           "objectFit": "contain",
-          "aspectRatio": 1.06
+          "aspectRatio": 0.94
         }
       ]
     },
@@ -93,17 +99,17 @@
     {
       "heading": "Quanto o cupom tira: a conta do nosso teste",
       "paragraphs": [
-        "Em 16/11 montamos um carrinho com dois itens. O [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) custava R$ 159,00. O [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) custava R$ 249,00. Dois protetores avulsos, a R$ 159,00 cada, sairiam mais caros.",
-        "Com o código, os R$ 408,00 em produtos viraram R$ 387,60, antes do frete. A linha Descontos mostrou R$ 20,40. São 5% sobre os produtos do carrinho, inclusive sobre o kit.",
-        "No teste de 22/11, repetimos o caminho com a oferta de Black Friday de [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), a R$ 159,00. No checkout seguro.lamazonie.com.br, o CECILIA foi aceito (“Cupom adicionado”), e o total foi de R$ 159,00 para R$ 151,05, com desconto de R$ 7,95. Paramos antes dos dados pessoais, então o frete não foi calculado."
+        "Em 05/12 testamos três carrinhos em seguro.lamazonie.com.br. Com duas unidades avulsas do [Desodorante Clareador sem Alumínio](https://www.lamazonie.com.br/products/desodorante-clareador) (R$ 129,00 cada), os R$ 258,00 em produtos caíram para R$ 227,04 antes do frete, com R$ 30,96 na linha Descontos (12% OFF).",
+        "No kit promocional de dois desodorantes com frete grátis, anunciado de R$ 258,00 por R$ 219,00, o CECILIA também entrou sobre o valor promocional: tirou R$ 26,28 (12%) e levou o total a R$ 192,72.",
+        "Em um terceiro carrinho com um [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) (R$ 159,00) e dois desodorantes avulsos (R$ 258,00), os R$ 417,00 viraram R$ 366,96 (- R$ 50,04, 12%). Paramos antes dos dados pessoais, então o frete não foi calculado."
       ]
     },
     {
       "heading": "O cupom soma com kit, promoção e Pix?",
       "paragraphs": [
-        "Com kit em promoção, somou no nosso teste. Os 5% saíram do preço do kit, que já era menor que o de dois avulsos. Na oferta de Black Friday do sérum, de 22/11, o código também entrou sobre o preço da oferta. Foram dois itens testados, então confira a linha Descontos no seu carrinho.",
-        "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Escolha a forma de pagamento e confira o total do resumo antes de concluir.",
-        "Por isso, não trate os dois percentuais como um número só. O desconto do código é o que você vê na linha Descontos; o que o Pix muda no total só aparece na etapa do pagamento."
+        "Com kit em promoção, somou no nosso teste: os 12% saíram do preço promocional do kit de dois desodorantes (de R$ 258,00 por R$ 219,00, caindo para R$ 192,72), e em novembro já tinham entrado sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick). Confira sempre a linha Descontos no seu carrinho.",
+        "Atenção aos brindes automáticos do checkout: em 05/12, o brinde do Gel de Limpeza de Vitamina C apareceu nos pedidos a partir de R$ 199 já com o desconto aplicado (como no carrinho de R$ 258,00 por R$ 227,04), mas saiu do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 após o cupom.",
+        "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não trate os dois percentuais como um número só: o desconto do código é o da linha Descontos, e o efeito do Pix aparece na etapa do pagamento."
       ]
     },
     {
@@ -138,8 +144,8 @@
       "heading": "Vale para quem já é cliente?",
       "paragraphs": [
         "Vale. O CECILIA serve para o primeiro pedido e para os seguintes, então dá para usar de novo em cada compra no site oficial. Em cada pedido, repita o caminho: Finalizar compra, campo Tem um cupom?, Adicionar e conferir a linha Descontos.",
-        "O mesmo código existe em outra loja parceira, a La Ganexa, com outro percentual ([como usar o CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)). Na L'Amazonie, são 5%: não leve a porcentagem de uma loja para a outra.",
-        "Se você ainda vai escolher o que comprar, o guia de [primeira compra](/reviews/cupom-lamazonie-primeira-compra) e o da [Black Friday](/reviews/black-friday-lamazonie) mostram os preços e as ofertas do site."
+        "O mesmo código existe em outra loja parceira, a La Ganexa, com outro percentual ([como usar o CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)). Na L'Amazonie, são 12%: não leve a porcentagem de uma loja para a outra.",
+        "Se você ainda vai escolher o que comprar, veja o que dá para conferir do sérum de sobrancelhas em [L’Amazonie é boa?](/reviews/lamazonie-e-boa), os ativos declarados no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e os preços por quantidade no guia de [primeira compra](/reviews/cupom-lamazonie-primeira-compra)."
       ]
     },
     {
@@ -147,7 +153,7 @@
       "bullets": [
         "Onde coloco o cupom na L'Amazonie? No checkout aberto pelo botão “Finalizar compra”, no campo “Tem um cupom?” do resumo. Clique em “Adicionar” e confira a linha Descontos.",
         "Por que aparece “Insira um código de desconto válido”? No nosso teste, a mensagem apareceu quando digitamos o código na página lamazonie.com.br/checkout, no campo “Código de desconto”. Volte ao carrinho, clique em “Finalizar compra” e use o campo “Tem um cupom?”.",
-        "O cupom vale nos kits em promoção? No nosso teste, valeu. Os 5% entraram sobre o preço de um kit de protetores e sobre a oferta de Black Friday do sérum de sobrancelhas.",
+        "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira se ele permanece no resumo caso o total com desconto fique abaixo de R$ 199.",
         "O cupom soma com o Pix? A loja anuncia 3% de desconto no Pix, mas não testamos o Pix junto com o cupom. Confira o total do resumo na etapa do pagamento.",
         "O cupom vale no Mercado Livre? Não. O código vale no site oficial da L'Amazonie. Em marketplace, vale o preço do anúncio.",
         "O cupom CECILIA vale para quem já é cliente? Vale, no primeiro pedido e nos seguintes."

@@ -249,3 +249,7 @@ existe. Só começa depois do rótulo e das páginas lidas.
 
 - GO (Bruno, 23/11). Recorte: os cremes clareadores do corpo (íntimo, axilas e virilha), sem o sérum C20. Só rótulo e ficha, sem eficácia nem promessa de clarear.
 - Leituras pendentes: pelo navegador do app no dia da redação (o 429 de 23/11 veio só das leituras por script; o navegador abre as lojas).
+
+## Decisões do Bruno (05/12/2026)
+
+- **Segurada na fila (05/12):** na releitura de 05/12/2026 ([[lamazonie-reforco-fatos-0512]]), os três cremes clareadores corporais (`íntimo`, `axilas` e `virilha`, bisnagas de `80 g`) estavam esgotados e seguiam sem lista INCI publicada (o `Desodorante Clareador sem Alumínio`, `118 ml`, R$ 129 / 2 un R$ 219, estava em estoque, também sem INCI). Aguardar retorno de estoque ou envio do INCI pela marca. Nota: o código `CECILIA` subiu de 5% para **12% OFF** em 05/12.

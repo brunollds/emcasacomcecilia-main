@@ -29510,11 +29510,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Vitamina C, niacinamida e retinol: compare o ativo declarado, a fragrância e o preço por frasco da Creamy, da Simple Organic e da L’Amazonie, com os códigos de 5%.",
-    "metaDescription": "Séruns de vitamina C, niacinamida e retinol da Creamy, Simple Organic e L’Amazonie: ativo, fragrância e preço por frasco, com os códigos de 5%.",
+    "description": "Vitamina C, niacinamida e retinol: compare o ativo declarado, a fragrância e o preço por frasco da Creamy, da Simple Organic (5% OFF) e da L’Amazonie (12% OFF).",
+    "metaDescription": "Séruns de vitamina C, niacinamida e retinol da Creamy, Simple Organic e L’Amazonie: ativo, fragrância e preço com códigos de 5% e 12%.",
     "publishedAt": "27 de novembro de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": true,
@@ -29564,7 +29564,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Não há vencedora única: a Simple Organic vende um ativo por frasco, com o menor preço de entrada e Parfum nos Ultra Séruns Niacinamida e Retinol; a L’Amazonie reúne vitamina C a 20%, pantenol e niacinamida num sérum declarado sem fragrância; a Creamy tem o Niacinamide B, retinol em creme e duas vitaminas C. Cada parceira tem código de 5%."
+          "Não há vencedora única: a Simple Organic vende um ativo por frasco, com o menor preço de entrada e Parfum nos Ultra Séruns Niacinamida e Retinol; a L’Amazonie reúne vitamina C a 20%, pantenol e niacinamida num sérum declarado sem fragrância; a Creamy tem o Niacinamide B, retinol em creme e duas vitaminas C. Há código de 5% na Simple Organic e de 12% na L’Amazonie."
         ]
       },
       {
@@ -29764,10 +29764,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto custa cada frasco",
         "paragraphs": [
-          "Por frasco, a Simple Organic é a entrada mais barata, a Creamy fica no meio e a L’Amazonie custa mais, reunindo cinco ativos num único sérum. Na leitura de 2 de dezembro de 2026, a Simple Organic voltou aos preços regulares nos avulsos (R$ 69 nos Ultra Séruns e R$ 99 nas Soluções), mas colocou os três Ultra Séruns na ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) até 3 de janeiro de 2027 (no teste com dois séruns e o S-EMCASACOMCECILIA, os dois saíram por R$ 65,55, ou R$ 32,78 cada). Na L’Amazonie, o preço de catálogo é R$ 289 e cai a R$ 274,55 com o CECILIA. Onde a página não informa o volume, compare pelo preço do frasco."
+          "Por frasco, a Simple Organic segue como a entrada mais barata, a Creamy fica no meio e a L’Amazonie custa mais, reunindo cinco ativos num único sérum. Na leitura de 2 de dezembro de 2026, a Simple Organic voltou aos preços regulares nos avulsos (R$ 69 nos Ultra Séruns e R$ 99 nas Soluções), mas colocou os três Ultra Séruns na ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) até 3 de janeiro de 2027 (no teste com dois séruns e o S-EMCASACOMCECILIA, os dois saíram por R$ 65,55, ou R$ 32,78 cada). Na L’Amazonie (conferida em 5 de dezembro de 2026), o preço de catálogo é R$ 289 e cai a R$ 254,32 com os 12% do CECILIA. Onde a página não informa o volume, compare pelo preço do frasco."
         ],
         "comparisonTable": {
-          "caption": "Preços regulares e valores com os códigos de 5%. Creamy e L’Amazonie conferidas em 26/11 e Simple Organic atualizada em 02/12/2026.",
+          "caption": "Preços regulares e valores com os códigos de 5% (Simple Organic) e 12% (L’Amazonie). Creamy conferida em 26/11, Simple Organic em 02/12 e L’Amazonie em 05/12/2026.",
           "headers": [
             "Sérum e medida",
             "Tabela",
@@ -29843,8 +29843,8 @@ const reviewsChunk0: unknown[] = [
               "Vitamina C20, L’Amazonie, 30 ml (tubo)",
               "R$ 289,00",
               "R$ 289,00",
-              "R$ 274,55",
-              "R$ 9,63; com o código, R$ 9,15"
+              "R$ 254,32",
+              "R$ 9,63; com o código, R$ 8,48"
             ]
           ]
         },
@@ -29857,7 +29857,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Como usar o S-EMCASACOMCECILIA e o CECILIA",
         "paragraphs": [
           "Cada código vale só na loja dele. O S-EMCASACOMCECILIA dá 5% OFF no site da Simple Organic e, nos nossos testes de carrinho, entrou também sobre produtos em promoção e nos kits. O link do botão abre o site com o código aplicado; confira a linha de desconto no resumo do pedido antes de pagar.",
-          "O CECILIA dá 5% OFF na L’Amazonie e entra no checkout próprio da loja, não no carrinho padrão: clique em “Finalizar compra” e digite o código no campo “Tem um cupom?”, no resumo do pedido. A loja mostra ainda 3% de desconto no Pix, numa linha separada do cupom."
+          "O CECILIA dá 12% OFF na L’Amazonie e entra no checkout próprio da loja, não no carrinho padrão: clique em “Finalizar compra” e digite o código no campo “Tem um cupom?”, no resumo do pedido. A loja mostra ainda 3% de desconto no Pix, numa linha separada do cupom."
         ],
         "comparisonTable": {
           "headers": [
@@ -29876,7 +29876,7 @@ const reviewsChunk0: unknown[] = [
             [
               "L’Amazonie",
               "CECILIA",
-              "5%",
+              "12%",
               "[Cupom L’Amazonie](/cupons/lamazonie)"
             ]
           ]
@@ -29906,7 +29906,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Um ativo por frasco e o menor preço de entrada: os Ultra Séruns da Simple Organic, a partir de R$ 69 de tabela.",
-          "Vitamina C a 20% com pantenol e niacinamida num sérum que a página declara sem fragrância: o Vitamina C20 da L’Amazonie, R$ 289 de tabela e R$ 274,55 com o CECILIA.",
+          "Vitamina C a 20% com pantenol e niacinamida num sérum que a página declara sem fragrância: o Vitamina C20 da L’Amazonie, R$ 289 de tabela e R$ 254,32 com o CECILIA.",
           "O Niacinamide B ou o retinol em creme: só a Creamy vende."
         ]
       },
@@ -259339,7 +259339,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": true,
@@ -259350,10 +259350,10 @@ const reviewsChunk1: unknown[] = [
     "coupon": "CECILIA",
     "affiliate": "lamazonie",
     "title": "Cupom L'Amazonie: como aplicar o CECILIA pelo botão Finalizar compra",
-    "seoTitle": "Como usar o cupom CECILIA na L'Amazonie: 5% OFF",
+    "seoTitle": "Como usar o cupom CECILIA na L'Amazonie: 12% OFF",
     "type": "Guia & Cupons",
     "description": "Onde digitar o cupom CECILIA na L'Amazonie, o caminho em que ele é recusado, a conta do nosso teste e como ficam o Pix, os kits e o frete.",
-    "metaDescription": "CECILIA dá 5% OFF na L'Amazonie. No teste, entrou pelo botão Finalizar compra; veja onde digitar, como conferir o desconto e o que soma.",
+    "metaDescription": "CECILIA dá 12% OFF na L'Amazonie. No teste, entrou pelo botão Finalizar compra; veja onde digitar, como conferir o desconto e o que soma.",
     "image": "/images/reviews/lamazonie/cupom-lamazonie-como-usar-capa-v2.webp",
     "imageAlt": "Mão segurando a bisnaga do Gel de Limpeza Vitamina C da L’Amazonie sobre água, em cena de catálogo. A capa traz o logo L’Amazonie e a chamada “Como aplicar o cupom”, com o cupom CECILIA.",
     "cta": {
@@ -259375,13 +259375,19 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-lamazonie"
+      },
+      {
+        "slug": "lamazonie-e-boa"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O cupom CECILIA dá 5% OFF na L'Amazonie, para cliente novo e antigo. No teste, funcionou no checkout aberto pelo botão Finalizar compra, no campo Tem um cupom?, sobre um kit em promoção e sobre a oferta de Black Friday. A loja anuncia 3% no Pix; não testamos o Pix junto com o cupom."
+          "O cupom CECILIA dá 12% OFF na L'Amazonie, para cliente novo e antigo. No teste de 05/12, entrou pelo botão Finalizar compra, no campo Tem um cupom?, tanto nos avulsos quanto em kit em promoção. A loja anuncia 3% no Pix e 15% de cashback; o teste parou antes do pagamento."
         ]
       },
       {
@@ -259393,18 +259399,18 @@ const reviewsChunk1: unknown[] = [
           "Coloque os produtos no carrinho.",
           "No carrinho, clique em “Finalizar compra”. O endereço da página muda para seguro.lamazonie.com.br.",
           "No resumo da compra, digite CECILIA no campo “Tem um cupom?” e clique em “Adicionar”.",
-          "Confira o aviso “Cupom adicionado”, o “Desconto” em verde e a linha Descontos no resumo, com o valor abatido."
+          "Confira o aviso “Cupom adicionado”, a etiqueta “Desconto” com o valor abatido e a linha Descontos no resumo."
         ],
         "postParagraphs": [
           "No nosso teste, o código entrou sem preencher nenhum dado pessoal. Dá para ver o desconto antes de se identificar."
         ],
         "images": [
           {
-            "src": "/images/reviews/lamazonie/cupom-lamazonie-checkout-com-cupom.webp",
-            "alt": "Resumo do checkout da L'Amazonie com o cupom CECILIA no campo Tem um cupom?, o aviso Desconto de menos R$ 20,40, a linha Descontos e o total de R$ 387,60",
-            "caption": "O CECILIA aplicado no checkout da L'Amazonie, no nosso teste. A linha Descontos mostra quanto saiu do pedido.",
+            "src": "/images/reviews/lamazonie/cupom-lamazonie-checkout-12off-0512.webp",
+            "alt": "Resumo do checkout da L'Amazonie com o cupom CECILIA no campo Tem um cupom?, a etiqueta Desconto de menos R$ 30,96, a linha Descontos e o total de R$ 227,04",
+            "caption": "O CECILIA aplicado com 12% OFF no checkout da L'Amazonie. A linha Descontos mostra quanto saiu do pedido.",
             "objectFit": "contain",
-            "aspectRatio": 1.06
+            "aspectRatio": 0.94
           }
         ]
       },
@@ -259419,17 +259425,17 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do nosso teste",
         "paragraphs": [
-          "Em 16/11 montamos um carrinho com dois itens. O [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) custava R$ 159,00. O [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) custava R$ 249,00. Dois protetores avulsos, a R$ 159,00 cada, sairiam mais caros.",
-          "Com o código, os R$ 408,00 em produtos viraram R$ 387,60, antes do frete. A linha Descontos mostrou R$ 20,40. São 5% sobre os produtos do carrinho, inclusive sobre o kit.",
-          "No teste de 22/11, repetimos o caminho com a oferta de Black Friday de [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), a R$ 159,00. No checkout seguro.lamazonie.com.br, o CECILIA foi aceito (“Cupom adicionado”), e o total foi de R$ 159,00 para R$ 151,05, com desconto de R$ 7,95. Paramos antes dos dados pessoais, então o frete não foi calculado."
+          "Em 05/12 testamos três carrinhos em seguro.lamazonie.com.br. Com duas unidades avulsas do [Desodorante Clareador sem Alumínio](https://www.lamazonie.com.br/products/desodorante-clareador) (R$ 129,00 cada), os R$ 258,00 em produtos caíram para R$ 227,04 antes do frete, com R$ 30,96 na linha Descontos (12% OFF).",
+          "No kit promocional de dois desodorantes com frete grátis, anunciado de R$ 258,00 por R$ 219,00, o CECILIA também entrou sobre o valor promocional: tirou R$ 26,28 (12%) e levou o total a R$ 192,72.",
+          "Em um terceiro carrinho com um [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) (R$ 159,00) e dois desodorantes avulsos (R$ 258,00), os R$ 417,00 viraram R$ 366,96 (- R$ 50,04, 12%). Paramos antes dos dados pessoais, então o frete não foi calculado."
         ]
       },
       {
         "heading": "O cupom soma com kit, promoção e Pix?",
         "paragraphs": [
-          "Com kit em promoção, somou no nosso teste. Os 5% saíram do preço do kit, que já era menor que o de dois avulsos. Na oferta de Black Friday do sérum, de 22/11, o código também entrou sobre o preço da oferta. Foram dois itens testados, então confira a linha Descontos no seu carrinho.",
-          "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Escolha a forma de pagamento e confira o total do resumo antes de concluir.",
-          "Por isso, não trate os dois percentuais como um número só. O desconto do código é o que você vê na linha Descontos; o que o Pix muda no total só aparece na etapa do pagamento."
+          "Com kit em promoção, somou no nosso teste: os 12% saíram do preço promocional do kit de dois desodorantes (de R$ 258,00 por R$ 219,00, caindo para R$ 192,72), e em novembro já tinham entrado sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick). Confira sempre a linha Descontos no seu carrinho.",
+          "Atenção aos brindes automáticos do checkout: em 05/12, o brinde do Gel de Limpeza de Vitamina C apareceu nos pedidos a partir de R$ 199 já com o desconto aplicado (como no carrinho de R$ 258,00 por R$ 227,04), mas saiu do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 após o cupom.",
+          "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não trate os dois percentuais como um número só: o desconto do código é o da linha Descontos, e o efeito do Pix aparece na etapa do pagamento."
         ]
       },
       {
@@ -259464,8 +259470,8 @@ const reviewsChunk1: unknown[] = [
         "heading": "Vale para quem já é cliente?",
         "paragraphs": [
           "Vale. O CECILIA serve para o primeiro pedido e para os seguintes, então dá para usar de novo em cada compra no site oficial. Em cada pedido, repita o caminho: Finalizar compra, campo Tem um cupom?, Adicionar e conferir a linha Descontos.",
-          "O mesmo código existe em outra loja parceira, a La Ganexa, com outro percentual ([como usar o CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)). Na L'Amazonie, são 5%: não leve a porcentagem de uma loja para a outra.",
-          "Se você ainda vai escolher o que comprar, o guia de [primeira compra](/reviews/cupom-lamazonie-primeira-compra) e o da [Black Friday](/reviews/black-friday-lamazonie) mostram os preços e as ofertas do site."
+          "O mesmo código existe em outra loja parceira, a La Ganexa, com outro percentual ([como usar o CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)). Na L'Amazonie, são 12%: não leve a porcentagem de uma loja para a outra.",
+          "Se você ainda vai escolher o que comprar, veja o que dá para conferir do sérum de sobrancelhas em [L’Amazonie é boa?](/reviews/lamazonie-e-boa), os ativos declarados no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e os preços por quantidade no guia de [primeira compra](/reviews/cupom-lamazonie-primeira-compra)."
         ]
       },
       {
@@ -259473,7 +259479,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Onde coloco o cupom na L'Amazonie? No checkout aberto pelo botão “Finalizar compra”, no campo “Tem um cupom?” do resumo. Clique em “Adicionar” e confira a linha Descontos.",
           "Por que aparece “Insira um código de desconto válido”? No nosso teste, a mensagem apareceu quando digitamos o código na página lamazonie.com.br/checkout, no campo “Código de desconto”. Volte ao carrinho, clique em “Finalizar compra” e use o campo “Tem um cupom?”.",
-          "O cupom vale nos kits em promoção? No nosso teste, valeu. Os 5% entraram sobre o preço de um kit de protetores e sobre a oferta de Black Friday do sérum de sobrancelhas.",
+          "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira se ele permanece no resumo caso o total com desconto fique abaixo de R$ 199.",
           "O cupom soma com o Pix? A loja anuncia 3% de desconto no Pix, mas não testamos o Pix junto com o cupom. Confira o total do resumo na etapa do pagamento.",
           "O cupom vale no Mercado Livre? Não. O código vale no site oficial da L'Amazonie. Em marketplace, vale o preço do anúncio.",
           "O cupom CECILIA vale para quem já é cliente? Vale, no primeiro pedido e nos seguintes."
@@ -259509,7 +259515,7 @@ const reviewsChunk1: unknown[] = [
     "seoTitle": "L’Amazonie no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "description": "A nota da L’Amazonie no Reclame Aqui em cinco janelas, o tamanho da base por trás dela, as queixas mais citadas e o que conferir sobre entrega e devolução.",
-    "metaDescription": "CECILIA dá 5% OFF na L’Amazonie. Veja a nota no Reclame Aqui, as queixas mais citadas e por que a base pequena de avaliações pede cuidado na leitura.",
+    "metaDescription": "CECILIA dá 12% OFF na L’Amazonie. Veja a nota no Reclame Aqui, as queixas mais citadas e por que a base pequena de avaliações pede cuidado na leitura.",
     "image": "/images/reviews/lamazonie/lamazonie-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Modelo com o protetor solar em bastão com cor da L’Amazonie junto à bochecha, em foto oficial. A capa traz o logo L’Amazonie e a chamada “Reclame Aqui — Nota e queixas”, com o cupom CECILIA.",
     "cta": {
@@ -259525,22 +259531,28 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-lamazonie-como-usar"
+      },
+      {
+        "slug": "lamazonie-e-boa"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A L’Amazonie tem reputação Boa, nota 7,2 no Reclame Aqui nos últimos 6 meses, selo Empresa Verificada e 100% das reclamações respondidas. A base é pequena, com 18 avaliadas, e o atraso na entrega lidera os motivos na aba Geral. Se decidir comprar, o [cupom L’Amazonie](/cupons/lamazonie) CECILIA dá 5% OFF."
+          "A L’Amazonie tem reputação Boa, nota 7,1 no Reclame Aqui nos últimos 6 meses, selo Empresa Verificada e 100% das reclamações do semestre respondidas (99,1% na aba Geral). A base é pequena, com 20 avaliadas, e o atraso na entrega lidera os motivos no Geral. Se decidir comprar, o [cupom L’Amazonie](/cupons/lamazonie) CECILIA dá 12% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "O [perfil L’Amazonie no Reclame Aqui](https://www.reclameaqui.com.br/empresa/l-amazonie/) mostra os indicadores por janela. A tabela traz as cinco que o perfil oferece, lidas em 22/11. As janelas de 6 e de 12 meses se sobrepõem, e a aba Geral soma até três anos."
+          "O [perfil L’Amazonie no Reclame Aqui](https://www.reclameaqui.com.br/empresa/l-amazonie/) mostra os indicadores por janela. A tabela traz as cinco que o perfil oferece, lidas em 05/12 (com o semestre de junho a novembro de 2026). As janelas de 6 e de 12 meses se sobrepõem, e a aba Geral soma até três anos."
         ],
         "comparisonTable": {
-          "caption": "Perfil “L’Amazonie” no Reclame Aqui, lido em 22/11. O perfil não calcula índice para 2024, que teve menos de 10 avaliadas.",
+          "caption": "Perfil “L’Amazonie” no Reclame Aqui, lido em 05/12. O perfil não calcula índice para 2024, que teve menos de 10 avaliadas.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -259552,7 +259564,7 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "Reputação",
-              "Boa 7,2",
+              "Boa 7,1",
               "Boa 7,5",
               "Boa 7,6",
               "Sem índice",
@@ -259560,8 +259572,8 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Reclamações recebidas",
-              "30",
-              "64",
+              "32",
+              "47",
               "58",
               "17",
               "115"
@@ -259572,83 +259584,83 @@ const reviewsChunk1: unknown[] = [
               "100%",
               "100%",
               "100%",
-              "100%"
+              "99,1%"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 14 horas",
-              "2 dias e 15 horas",
+              "1 dia e 11 horas",
+              "1 dia e 22 horas",
               "4 dias e 9 horas",
               "6 dias e 19 horas",
-              "3 dias e 22 horas"
+              "3 dias e 20 horas"
             ],
             [
               "Avaliadas",
-              "18",
-              "39",
+              "20",
+              "28",
               "31",
               "8",
-              "60"
+              "62"
             ],
             [
               "Problema resolvido, entre as avaliadas",
-              "77,8%",
-              "84,6%",
+              "80%",
+              "85,7%",
               "86,7%",
               "–",
-              "84,7%"
+              "85,2%"
             ],
             [
               "Voltariam a fazer negócio",
-              "61,1%",
-              "59%",
+              "55%",
+              "60,7%",
               "60%",
               "–",
-              "59,3%"
+              "59%"
             ],
             [
               "Nota média do consumidor",
-              "5,56",
-              "5,85",
+              "5,2",
+              "5,68",
               "5,83",
               "–",
-              "5,68"
+              "5,64"
             ]
           ]
         },
         "postParagraphs": [
-          "Os números de recebidas e de avaliadas são absolutos. Sem o total de pedidos da loja, o Reclame Aqui e este artigo não permitem transformar as 30 reclamações de 6 meses em uma proporção das vendas."
+          "Os números de recebidas e de avaliadas são absolutos. Sem o total de pedidos da loja, o Reclame Aqui e este artigo não permitem transformar as 32 reclamações de 6 meses em uma proporção das vendas."
         ]
       },
       {
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
-          "A nota de reputação, como 7,2, é calculada pelo Reclame Aqui a partir de como a empresa atende as reclamações registradas na plataforma. Ela não mede a qualidade do produto, a entrega de quem nunca reclamou nem a experiência de todos os clientes, e muda com o tempo, conforme entram reclamações e avaliações novas. A [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica os critérios.",
-          "A nota média do consumidor, 5,56 no recorte de 6 meses, é outra coisa: é a média que quem reclamou deu ao atendimento recebido. O selo Empresa Verificada, que o perfil exibe, também não é uma avaliação de qualidade do produto. O perfil não mostra o selo RA1000."
+          "A nota de reputação, como 7,1, é calculada pelo Reclame Aqui a partir de como a empresa atende as reclamações registradas na plataforma. Ela não mede a qualidade do produto, a entrega de quem nunca reclamou nem a experiência de todos os clientes, e muda com o tempo, conforme entram reclamações e avaliações novas. A [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica os critérios.",
+          "A nota média do consumidor, 5,2 no recorte de 6 meses, é outra coisa: é a média que quem reclamou deu ao atendimento recebido. O selo Empresa Verificada, que o perfil exibe, também não é uma avaliação de qualidade do produto. O perfil não mostra o selo RA1000."
         ]
       },
       {
         "heading": "Pontos positivos identificados",
         "paragraphs": [
-          "Estes são os pontos que o perfil mostra a favor da L’Amazonie na leitura de 22/11:"
+          "Estes são os pontos que o perfil mostra a favor da L’Amazonie na leitura de 05/12:"
         ],
         "bullets": [
           "**Empresa Verificada.** O perfil tem o selo e informa 5 anos de cadastro no Reclame Aqui.",
-          "**Reputação Boa.** Boa nos recortes de 6 meses (7,2), de 12 meses (7,5) e de 2025 (7,6), e Boa também no Geral (7,4). O histórico do perfil vai de “Sem índice” a “Boa”.",
-          "**100% respondidas.** Todas as reclamações de todas as janelas tiveram resposta da empresa, sem nenhuma aguardando.",
-          "**Tempo de resposta caindo.** A média era de 4 dias e 9 horas em 2025 e ficou em 1 dia e 14 horas nos últimos 6 meses.",
-          "**Solução e intenção de voltar.** Entre as avaliadas, 77,8% tiveram o problema considerado resolvido e 61,1% voltariam a fazer negócio nos últimos 6 meses. Os dois índices valem só para as reclamações avaliadas, e não para todos os clientes."
+          "**Reputação Boa.** Boa nos recortes de 6 meses (7,1), de 12 meses (7,5) e de 2025 (7,6), e Boa também no Geral (7,4). O histórico do perfil vai de “Sem índice” a “Boa”.",
+          "**Índice alto de resposta.** 100% das reclamações tiveram resposta nas janelas de 6 meses, 12 meses, 2025 e 2024, e 99,1% no Geral (1 aguardando resposta).",
+          "**Tempo de resposta caindo.** A média era de 4 dias e 9 horas em 2025 e ficou em 1 dia e 11 horas nos últimos 6 meses.",
+          "**Solução e intenção de voltar.** Entre as avaliadas, 80% tiveram o problema considerado resolvido e 55% voltariam a fazer negócio nos últimos 6 meses. Os dois índices valem só para as reclamações avaliadas, e não para todos os clientes."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "A base é pequena. O recorte de 6 meses tem 30 reclamações e 18 avaliadas, então uma ou duas avaliações novas mudam os índices de solução e de intenção de voltar. A nota 7,2 de agora pode ser outra na próxima leitura, e foi por isso que a tabela mostra as cinco janelas lado a lado.",
-          "A solução caiu na comparação entre janelas, de 86,7% em 2025 para 77,8% nos últimos 6 meses, sempre sobre poucas avaliadas. O ponto mais citado fica na aba Geral, que cobre até três anos e é outro período, diferente do semestre:"
+          "A base é pequena. O recorte de 6 meses tem 32 reclamações e 20 avaliadas, então uma ou duas avaliações novas mudam os índices de solução e de intenção de voltar. A nota 7,1 de agora pode ser outra na próxima leitura, e foi por isso que a tabela mostra as cinco janelas lado a lado.",
+          "A solução ficou próxima entre janelas, de 86,7% em 2025 para 80% nos últimos 6 meses, sempre sobre poucas avaliadas. O ponto mais citado fica na aba Geral, que cobre até três anos e é outro período, diferente do semestre:"
         ],
         "bullets": [
-          "**Atraso na entrega:** 43,48% das reclamações da aba Geral.",
-          "**“Não encontrei meu problema”:** 6,96% das reclamações da aba Geral."
+          "**Atraso na entrega:** 42,61% das reclamações da aba Geral (49 registros).",
+          "**“Não encontrei meu problema”:** 6,96% das reclamações da aba Geral (8 registros)."
         ],
         "postParagraphs": [
           "Os dois percentuais são da aba Geral e não dizem nada sobre o semestre. Também não dizem quem tinha razão em cada caso, porque são relatos de consumidores."
@@ -259689,23 +259701,23 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na L’Amazonie?",
         "paragraphs": [
-          "Pelo perfil, a L’Amazonie tem reputação Boa em todas as janelas com índice, selo de empresa verificada, 5 anos de cadastro, todas as reclamações respondidas e um tempo de resposta que caiu de 4 dias e 9 horas para 1 dia e 14 horas. Do outro lado, a base de avaliadas é pequena, a solução ficou em 77,8% nos últimos 6 meses e o atraso na entrega lidera os motivos da aba Geral.",
-          "Na prática, a conta do prazo merece atenção antes do pagamento, e o perfil vale uma abertura no dia da compra para ver a nota atual. Quem vende, o que a Anvisa mostra sobre o sérum e as condições da garantia de 60 dias estão em [L’Amazonie é confiável?](/reviews/lamazonie-e-confiavel).",
-          "Se decidir comprar, o cupom CECILIA na L’Amazonie dá 5% OFF no site oficial e funciona no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho. As condições estão na [página do cupom da L’Amazonie](/cupons/lamazonie), e o passo a passo, em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+          "Pelo perfil, a L’Amazonie tem reputação Boa em todas as janelas com índice, selo de empresa verificada, 5 anos de cadastro, 100% das reclamações respondidas no semestre (99,1% no Geral) e tempo médio de resposta que caiu de 4 dias e 9 horas para 1 dia e 11 horas. Do outro lado, a base de avaliadas é pequena (20 no semestre), a intenção de voltar a comprar ficou em 55% e o atraso na entrega lidera os motivos da aba Geral.",
+          "Na prática, a conta do prazo merece atenção antes do pagamento, e o perfil vale uma abertura no dia da compra para ver a nota atual. Quem vende, o que a Anvisa mostra sobre o sérum e as condições da garantia de 60 dias estão em [L’Amazonie é confiável?](/reviews/lamazonie-e-confiavel), e a análise da composição e dos kits está em [L’Amazonie é boa?](/reviews/lamazonie-e-boa).",
+          "Se decidir comprar, o cupom CECILIA na L’Amazonie dá 12% OFF no site oficial e funciona no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho. As condições estão na [página do cupom da L’Amazonie](/cupons/lamazonie), e o passo a passo, em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A L’Amazonie é confiável no Reclame Aqui? O perfil tem selo de empresa verificada, 5 anos de cadastro e reputação Boa, com nota 7,2 nos últimos 6 meses. A base é pequena, de 18 avaliadas, e a nota muda com cada avaliação nova.",
+          "A L’Amazonie é confiável no Reclame Aqui? O perfil tem selo de empresa verificada, 5 anos de cadastro e reputação Boa, com nota 7,1 nos últimos 6 meses. A base é pequena, de 20 avaliadas, e a nota muda com cada avaliação nova.",
           "O que significa a reputação Boa da L’Amazonie? É a faixa que o Reclame Aqui dá a partir do atendimento às reclamações registradas na plataforma. Ela não mede a qualidade do produto nem a opinião de todos os clientes.",
-          "A L’Amazonie responde as reclamações? Sim. Em todas as janelas do perfil, 100% das reclamações tiveram resposta. A média de resposta nos últimos 6 meses foi de 1 dia e 14 horas, contra 4 dias e 9 horas em 2025.",
+          "A L’Amazonie responde as reclamações? Sim. Nos recortes de 6 meses, 12 meses, 2025 e 2024, 100% das reclamações tiveram resposta, e na aba Geral o índice é de 99,1%. A média de resposta nos últimos 6 meses foi de 1 dia e 11 horas, contra 4 dias e 9 horas em 2025.",
           "O que fazer se o pedido da L’Amazonie não chegou? Confira o rastreio enviado por e-mail e lembre que o prazo conta da postagem, depois de até 3 dias úteis de despacho. Se o código não avançar, fale com a loja pelo WhatsApp (92) 98614-5476 ou pelo e-mail sac@lamazonie.com.br, com o número do pedido.",
-          "O cupom CECILIA vale na L’Amazonie? O CECILIA dá 5% OFF no site oficial e só funciona no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. Detalhes na [página do cupom da L’Amazonie](/cupons/lamazonie)."
+          "O cupom CECILIA vale na L’Amazonie? O CECILIA dá 12% OFF no site oficial e só funciona no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. Detalhes na [página do cupom da L’Amazonie](/cupons/lamazonie)."
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 994,
@@ -259734,7 +259746,7 @@ const reviewsChunk1: unknown[] = [
     "seoTitle": "L’Amazonie é confiável? CNPJ, Anvisa e devolução",
     "type": "Editorial",
     "description": "Quem vende a L’Amazonie, o que a base da Anvisa mostra sobre o sérum, a reputação e as condições da garantia de 60 dias e da devolução.",
-    "metaDescription": "CECILIA dá 5% OFF na L’Amazonie. Antes, veja quem vende, o que a Anvisa mostra, a nota no Reclame Aqui e as regras da garantia e da devolução.",
+    "metaDescription": "CECILIA dá 12% OFF na L’Amazonie. Antes, veja quem vende, o que a Anvisa mostra, a nota no Reclame Aqui e as regras da garantia e da devolução.",
     "image": "/images/reviews/lamazonie/lamazonie-e-confiavel-capa-v2.webp",
     "imageAlt": "Close da embalagem verde e dourada do Desodorante Clareador L’Amazonie Intimus, em foto oficial. A capa traz o logo L’Amazonie e a chamada “É confiável?”, com o cupom CECILIA.",
     "cta": {
@@ -259750,6 +259762,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-lamazonie-como-usar"
+      },
+      {
+        "slug": "lamazonie-e-boa"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
       }
     ],
     "contentSections": [
@@ -259764,7 +259782,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "O site oficial é lamazonie.com.br. O rodapé traz a razão social ABRAHAO VAREJISTA LTDA, o CNPJ 60.522.061/0001-40 e um endereço em Serra, no Espírito Santo. O rodapé do checkout seguro.lamazonie.com.br traz o mesmo CNPJ e um endereço em Osasco, em São Paulo.",
           "O [perfil da marca no Reclame Aqui](https://www.reclameaqui.com.br/empresa/l-amazonie/) aponta para o mesmo site e mostra outro CNPJ, 31.469.239/0001-39.",
-          "A marca se apresenta no site como de dermocosméticos brasileira, com ativos da Amazônia. O catálogo tem o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) em bastão, o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g) e kits, como o [Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza)."
+          "A marca se apresenta no site como de dermocosméticos brasileira, com ativos da Amazônia. O catálogo tem o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) (analisado em [L’Amazonie é boa?](/reviews/lamazonie-e-boa)), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) em bastão, o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20) (veja o [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie)), o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g) e kits, como o [Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza)."
         ]
       },
       {
@@ -259778,9 +259796,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "A reputação em resumo",
         "paragraphs": [
-          "No Reclame Aqui, a L’Amazonie tem reputação Boa e nota 7,2 no recorte de 6 meses, com selo de empresa verificada e 5 anos de cadastro. Todas as reclamações foram respondidas, e o tempo médio de resposta nesse recorte é de 1 dia e 14 horas.",
-          "Entre as 18 avaliadas, 77,8% tiveram o problema considerado resolvido e 61,1% de quem avaliou voltaria a comprar. A base é pequena, e esses índices valem só para as reclamações avaliadas.",
-          "A queixa mais citada na aba Geral, que cobre até três anos, é atraso na entrega, com 43,48% das reclamações. Os números completos de cada janela estão em [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
+          "No Reclame Aqui, a L’Amazonie tem reputação Boa e nota 7,1 no recorte de 6 meses, com selo de empresa verificada e 5 anos de cadastro. No semestre, 100% das 32 reclamações foram respondidas (e 99,1% no histórico Geral), com tempo médio de resposta de 1 dia e 11 horas.",
+          "Entre as 20 avaliadas nos últimos 6 meses, 80% tiveram o problema considerado resolvido e 55% de quem avaliou voltaria a comprar. A base é pequena, e esses índices valem só para as reclamações avaliadas.",
+          "A queixa mais citada na aba Geral, que cobre até três anos, é atraso na entrega, com 42,61% das reclamações. Os números completos de cada janela estão em [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -259864,7 +259882,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Formas de pagamento",
         "paragraphs": [
           "A loja aceita cartão de crédito, em até 6 vezes sem juros, e Pix. No pagamento do checkout aparecem as bandeiras Visa, Mastercard, Elo, American Express, Diners, Discover e Hipercard.",
-          "O checkout mostra a frase da loja “Você ganhou 3% de desconto pagando com Pix”. No teste de 22/11 paramos antes da etapa de pagamento, então não vimos o Pix aplicado junto com o cupom CECILIA, e a conta dos dois fica para a tela de pagamento.",
+          "O checkout mostra a frase da loja “Você ganhou 3% de desconto pagando com Pix”. No teste de 05/12 paramos antes da etapa de pagamento, então não vimos o Pix aplicado junto com o cupom CECILIA, e a conta dos dois fica para a tela de pagamento.",
           "O site também anuncia cashback de 15% para a próxima compra, que é um crédito futuro e fica fora da conta do pedido de hoje. O cupom CECILIA funciona no checkout próprio, seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho."
         ]
       },
@@ -259880,7 +259898,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Vale comprar na L’Amazonie?",
         "paragraphs": [
           "A L’Amazonie tem CNPJ no site e reputação Boa no Reclame Aqui, mas as avaliações ainda são poucas e atraso na entrega lidera as queixas no histórico geral. Os dados abertos da Anvisa trazem processos de séruns da marca; sem conferir o número no rótulo, não identificamos qual corresponde ao frasco vendido hoje. Antes de pagar, confira o prazo para seu CEP e, se a garantia for decisiva, as condições das fotos e do uso por 60 dias. Para desistir da compra em até sete dias, leia a política de devolução da loja e escreva para o atendimento dentro do prazo.",
-          "Se decidir comprar, o cupom CECILIA na L’Amazonie dá 5% OFF no site oficial. As condições estão na [página do cupom da L’Amazonie](/cupons/lamazonie), e o passo a passo, em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+          "Se decidir comprar, o cupom CECILIA na L’Amazonie dá 12% OFF no site oficial. As condições estão na [página do cupom da L’Amazonie](/cupons/lamazonie), e o passo a passo, em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
         ]
       },
       {
@@ -259894,7 +259912,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 995,
@@ -259911,7 +259929,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -259924,7 +259942,7 @@ const reviewsChunk1: unknown[] = [
     "seoTitle": "L’Amazonie é boa? Linha facial, sérum e garantia",
     "type": "Guia de Marca",
     "description": "Veja para quem a L’Amazonie vale a pena, o catálogo vegano e sem perfume, os preços por kit do sérum, o cupom CECILIA e as regras documentadas da garantia de 60 dias.",
-    "metaDescription": "CECILIA dá 5% OFF na L’Amazonie. Veja para quem a marca vale a pena, preços dos frascos do sérum e as regras da garantia de 60 dias.",
+    "metaDescription": "CECILIA dá 12% OFF na L’Amazonie. Veja para quem a marca vale a pena, a composição publicada do sérum, preços dos kits e a garantia de 60 dias.",
     "image": "/images/reviews/lamazonie/lamazonie-e-boa-capa-v2.webp",
     "imageAlt": "Frasco verde aberto do sérum de sobrancelhas L’Amazonie com a escova e a tampa dourada, em montagem ilustrativa sobre bancada rosada. A capa traz o logo L’Amazonie, a chamada “Sérum de sobrancelhas: vale a pena?” e o cupom CECILIA.",
     "cta": {
@@ -259946,6 +259964,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-lamazonie"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
+      },
+      {
+        "slug": "creamy-simple-organic-ou-lamazonie"
       }
     ],
     "decision": {
@@ -259954,7 +259978,7 @@ const reviewsChunk1: unknown[] = [
         "Você quer seguir o uso de 60 dias com dois frascos comprados no site oficial cumprindo os prazos das fotos da Garantia Mais Fios."
       ],
       "skipIf": [
-        "Você exige o INCI completo já aberto na página antes de consultar o atendimento por histórico de alergias.",
+        "Você tem alergia de contato a conservantes liberadores de formaldeído, já que o INCI publicado do sérum de sobrancelhas inclui DMDM Hydantoin (ou exige INCI aberto também no Sérum Vitamina C20, cuja página ainda não o publica).",
         "Você está grávida, amamenta ou tem sensibilidade na área dos olhos e ainda não conversou com seu médico.",
         "Você pretende comprar em marketplace ou salão esperando garantia ou cupom, pois a Garantia Mais Fios e o CECILIA valem só no site oficial."
       ]
@@ -259963,14 +259987,14 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, a L’Amazonie vale a pena para quem busca dermocosméticos veganos, sem parabenos e sem perfume, especialmente a linha facial de vitamina C ou o sérum de sobrancelhas com a Garantia Mais Fios no site oficial. O cupom CECILIA dá 5% OFF no checkout próprio da loja. Veja os kits e as regras abaixo."
+          "Sim, a L’Amazonie vale a pena para quem busca dermocosméticos veganos, sem parabenos e sem perfume, especialmente a linha facial de vitamina C ou o sérum de sobrancelhas com composição agora aberta na página e Garantia Mais Fios no site oficial. O cupom CECILIA dá 12% OFF no checkout próprio da loja."
         ]
       },
       {
         "heading": "Quem é a L’Amazonie e o que a marca vende",
         "paragraphs": [
           "A L’Amazonie Skincare é uma marca brasileira de dermocosméticos com operação em Serra (ES) e foco em ativos da Amazônia, posicionando todo o catálogo como vegano, cruelty free, sem parabenos e sem perfume.",
-          "Além do carro-chefe [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), o site reúne o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), o [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g). Para conferir CNPJ, prazos de entrega e troca em 7 dias, leia se a [L’Amazonie é confiável](/reviews/lamazonie-e-confiavel) e o panorama da [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
+          "Além do carro-chefe [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), o site reúne o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20) (detalhado no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e no [comparativo com Creamy e Simple Organic](/reviews/creamy-simple-organic-ou-lamazonie)), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), o [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95) (na leitura de 05/12, só a cor 10 estava disponível) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g). Para conferir CNPJ, entrega e troca em 7 dias, leia se a [L’Amazonie é confiável](/reviews/lamazonie-e-confiavel) e o panorama da [L’Amazonie no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -259991,8 +260015,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Composição e volume: o que conferir antes do pedido",
         "paragraphs": [
-          "A caixa oficial exibida na loja indica volume de 4 ml, dado ausente do texto descritivo da página.",
-          "A página cita peptídeos e ativos vegetais, mas não publica a lista completa INCI de ingredientes. Se você tem alergia, pele sensível ou restrição a algum composto, peça a lista completa ao atendimento pelo sac@lamazonie.com.br ou WhatsApp antes de finalizar a compra."
+          "A caixa oficial exibida na loja indica volume de 4 ml. Na página do produto, o botão “Ver composição completa” publica a lista INCI do sérum: a relação confirma ausência de Parfum (fragrância) e de parabenos, e a marca declara ali mesmo que a fórmula é “sem prostaglandina e sem bimatoprosta”.",
+          "Entre os ativos destacados pela marca, entram na lista três peptídeos (Copper Tripeptide-1, SH-Oligopeptide-2 e SH-Polypeptide-9), extrato da folha de jaborandi (Pilocarpus Microphyllus Leaf Extract), biotina, cafeína, pantenol, óleo de jojoba e acetato de tocoferol, sem concentrações divulgadas.",
+          "Para quem tem histórico de alergia de contato perto dos olhos, vale conferir na lista a presença do conservante DMDM Hydantoin (ao lado de Phenoxyethanol e Sorbic Acid) e de Propylene Glycol antes de usar."
         ],
         "images": [
           {
@@ -260015,33 +260040,33 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custam um, dois ou três frascos",
         "paragraphs": [
-          "A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias. Dois frascos correspondem, portanto, a 50 a 60 dias nessa estimativa. Já o regulamento da garantia exige dois frascos e 60 dias seguidos: confirme com a loja como cumprir o período se o produto acabar antes. A tabela compara quantidades de compra, com os preços do site em 16/11."
+          "A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias. Dois frascos correspondem, portanto, a 50 a 60 dias nessa estimativa. Já o regulamento da garantia exige dois frascos e 60 dias seguidos: confirme com a loja como cumprir o período se o produto acabar antes. A tabela compara quantidades de compra, com os preços do site em 05/12."
         ],
         "comparisonTable": {
           "caption": "Preços do site, sem frete. As colunas de CECILIA e Pix são cálculos separados, sobre o preço publicado; não representam os dois descontos juntos.",
           "headers": [
             "Quantidade",
             "Preço no site",
-            "Com CECILIA (5%)",
+            "Com CECILIA (12%)",
             "Só no Pix (3%)"
           ],
           "rows": [
             [
               "1 unidade",
               "R$ 159,00",
-              "R$ 151,05",
+              "R$ 139,92",
               "R$ 154,23"
             ],
             [
               "2 unidades",
               "R$ 249,00",
-              "R$ 236,55",
+              "R$ 219,12",
               "R$ 241,53"
             ],
             [
               "3 unidades",
               "R$ 329,00",
-              "R$ 312,55",
+              "R$ 289,52",
               "R$ 319,13"
             ]
           ]
@@ -260049,7 +260074,7 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Antes dos descontos, o preço por frasco é de R$ 159,00 na unidade, R$ 124,50 na opção com dois e R$ 109,67 na opção com três. Considere o prazo de 60 dias da garantia e sua rotina antes de definir a quantidade.",
           "As opções com dois e três frascos mostram selo de frete grátis na página do produto. A regra geral informa frete grátis acima de R$ 199 na maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima; confirme para seu CEP após aplicar o código.",
-          "A loja anuncia 3% de desconto no pagamento por Pix na etapa final do pedido, mas as duas colunas da tabela mostram cálculos separados sobre o preço publicado, sem somar em um único percentual; o total real aparece no resumo de checkout (`seguro.lamazonie.com.br`). No teste em carrinho, o CECILIA reduziu um item de R$ 159,00 para R$ 151,05. Veja o passo a passo em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+          "A loja anuncia 3% de desconto no pagamento por Pix na etapa final do pedido, mas as duas colunas da tabela mostram cálculos separados sobre o preço publicado, sem somar em um único percentual; o total real aparece no resumo de checkout (`seguro.lamazonie.com.br`). Com os 12% do CECILIA confirmados no checkout, um frasco de R$ 159,00 sai por R$ 139,92 antes do frete. Veja o passo a passo em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
         ]
       },
       {
@@ -260063,9 +260088,9 @@ const reviewsChunk1: unknown[] = [
         "heading": "Para quem indicamos a L’Amazonie e o que conferir antes",
         "paragraphs": [
           "A L’Amazonie vale a pena para quem busca uma linha brasileira de cuidados faciais e para sobrancelhas sem parabenos, sem perfume e vegana, seja nos bastões de proteção solar FPS 99/95 e na linha de vitamina C, seja testando o sérum dentro do regulamento documentado da Garantia Mais Fios de 60 dias no site oficial.",
-          "Para comprar com o cupom CECILIA (5% OFF), acesse o site oficial, clique em “Finalizar compra” na gaveta do carrinho (para abrir o checkout próprio onde o código entra) e consulte todas as condições na página do [cupom L’Amazonie](/cupons/lamazonie)."
+          "Para comprar com o cupom CECILIA (12% OFF), acesse o site oficial, clique em “Finalizar compra” na gaveta do carrinho (para abrir o checkout próprio onde o código entra) e consulte todas as condições na página do [cupom L’Amazonie](/cupons/lamazonie)."
         ],
-        "emphasis": "Sim, a L’Amazonie vale a pena para quem procura dermocosméticos veganos sem perfume e, no sérum, valoriza a cobertura documentada da Garantia Mais Fios em dois frascos pelo site oficial com 5% OFF no cupom CECILIA.",
+        "emphasis": "Sim, a L’Amazonie vale a pena para quem procura dermocosméticos veganos sem perfume e, no sérum, valoriza o INCI aberto na ficha e a cobertura documentada da Garantia Mais Fios em dois frascos pelo site oficial com 12% OFF no cupom CECILIA.",
         "links": [
           {
             "label": "Ver o cupom L'Amazonie",
@@ -260076,11 +260101,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A L’Amazonie é boa? Sim, a L’Amazonie vale a pena para quem prioriza dermocosméticos veganos, sem parabenos e sem perfume (como a linha facial com vitamina C20 e os bastões solares) ou quer testar o sérum com 5% OFF no cupom CECILIA e regras da Garantia Mais Fios.",
+          "A L’Amazonie é boa? Sim, a L’Amazonie vale a pena para quem prioriza dermocosméticos veganos, sem parabenos e sem perfume (como a linha facial com vitamina C20 e os bastões solares) ou quer testar o sérum com 12% OFF no cupom CECILIA e regras da Garantia Mais Fios.",
           "O sérum de sobrancelha da L’Amazonie funciona? A marca anuncia ação fortalecedora e preenchimento cosmético sem publicar estudo clínico independente na página; para compras no site oficial em dois frascos por 60 dias seguidos, aplica-se a Garantia Mais Fios de reembolso conforme regulamento.",
-          "Qual é a composição do sérum L’Amazonie? A página oficial cita peptídeos em fórmula vegana, sem parabenos e sem perfume (4 ml na caixa), sem exibir o INCI completo; solicite a lista ao atendimento antes da compra se tiver alergia.",
-          "Como usar o sérum L’Amazonie e grávida pode usar? A loja orienta aplicar camada fina na sobrancelha limpa e seca de manhã e à noite; a loja escreve que o sérum é livre de hormônios, mas na gravidez e na amamentação quem decide o uso é o médico (assim como para quem usa colírio ou tem olhos sensíveis), levando o INCI pedido ao SAC.",
-          "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 5% OFF no checkout próprio aberto pelo botão “Finalizar compra” em lamazonie.com.br; regras completas na página do [cupom L’Amazonie](/cupons/lamazonie)."
+          "Qual é a composição do sérum L’Amazonie? O botão “Ver composição completa” na página oficial lista três peptídeos (Copper Tripeptide-1, SH-Oligopeptide-2 e SH-Polypeptide-9), jaborandi, biotina, cafeína, pantenol e óleo de jojoba, sem Parfum nem parabenos; a marca declara fórmula “sem prostaglandina e sem bimatoprosta”, e quem tem alergia deve observar a presença do conservante DMDM Hydantoin.",
+          "Como usar o sérum L’Amazonie e grávida pode usar? A loja orienta aplicar camada fina na sobrancelha limpa e seca de manhã e à noite e diz que pode ir nos cílios; a marca escreve que o sérum é livre de hormônios, mas na gravidez e na amamentação quem decide o uso é o médico (assim como para quem usa colírio ou tem olhos sensíveis), levando a composição publicada na página.",
+          "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 12% OFF no checkout próprio aberto pelo botão “Finalizar compra” em lamazonie.com.br; regras completas na página do [cupom L’Amazonie](/cupons/lamazonie)."
         ]
       }
     ]
@@ -260100,7 +260125,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -260109,11 +260134,11 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "CECILIA",
     "affiliate": "lamazonie",
-    "title": "Cupom L’Amazonie primeira compra: CECILIA dá 5% OFF e vale nas compras seguintes",
-    "seoTitle": "Use CECILIA: 5% OFF na 1ª compra da L’Amazonie",
+    "title": "Cupom L’Amazonie primeira compra: CECILIA dá 12% OFF e vale nas compras seguintes",
+    "seoTitle": "Use CECILIA: 12% OFF na 1ª compra da L’Amazonie",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na L’Amazonie e nos seguintes, a conta do nosso teste, onde digitar e o que conferir antes de pagar.",
-    "metaDescription": "CECILIA dá 5% OFF na primeira compra na L’Amazonie e nas seguintes. Veja onde digitar, o teste em kit em promoção e o que conferir antes de pagar.",
+    "metaDescription": "CECILIA dá 12% OFF na primeira compra na L’Amazonie e nas seguintes. Veja onde digitar, o teste em kit em promoção e o que conferir antes de pagar.",
     "image": "/images/reviews/lamazonie/cupom-lamazonie-primeira-compra-capa-v2.webp",
     "imageAlt": "Protetor facial em bastão FPS 99 da L’Amazonie, em cena de catálogo com musgo e luz atravessando a folhagem. A capa traz o logo L’Amazonie, a chamada “Cupom na primeira compra” e o cupom CECILIA.",
     "cta": {
@@ -260135,27 +260160,30 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "lamazonie-e-confiavel"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "CECILIA dá 5% OFF na primeira compra na L’Amazonie e também vale nos pedidos seguintes. No teste, o código entrou em kit em promoção, no checkout aberto pelo botão Finalizar compra, em “Tem um cupom?”. A loja anuncia 3% no Pix; não testamos o Pix junto com o cupom. Confira a linha Descontos antes de pagar."
+          "CECILIA dá 12% OFF na primeira compra na L’Amazonie e também vale nos pedidos seguintes. No teste, o código entrou em itens avulsos e em kit em promoção, no checkout aberto pelo botão Finalizar compra, em “Tem um cupom?”. A loja anuncia 3% no Pix; não testamos o Pix junto com o cupom. Confira a linha Descontos antes de pagar."
         ]
       },
       {
         "heading": "Cupom L’Amazonie primeira compra: qual usar",
         "paragraphs": [
-          "A L’Amazonie se apresenta como marca brasileira de dermocosméticos e vende pelo site lamazonie.com.br. O produto mais buscado é o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas). Se este é o seu primeiro pedido, olhe também as ofertas do momento no guia da [Black Friday da L’Amazonie](/reviews/black-friday-lamazonie).",
-          "O cupom CECILIA na L’Amazonie dá 5% OFF no site oficial. Ele serve para quem nunca comprou na loja e para quem já comprou, então o mesmo código atende o primeiro pedido e os próximos."
+          "A L’Amazonie se apresenta como marca brasileira de dermocosméticos e vende pelo site lamazonie.com.br. O produto mais buscado é o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas). Se este é o seu primeiro pedido, veja também a tabela de kits no guia pós-[Black Friday da L’Amazonie](/reviews/black-friday-lamazonie).",
+          "O cupom CECILIA na L’Amazonie dá 12% OFF no site oficial. Ele serve para quem nunca comprou na loja e para quem já comprou, então o mesmo código atende o primeiro pedido e os próximos."
         ]
       },
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "Em 16 de novembro de 2026, montamos um carrinho com um [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), de R$ 159,00, e um [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick), de R$ 249,00.",
-          "Com o código, os R$ 408,00 em produtos viraram R$ 387,60, antes do frete. A linha Descontos mostrou R$ 20,40. São 5% sobre os produtos do carrinho, inclusive sobre o kit."
+          "Em 5 de dezembro de 2026, testamos o código com duas unidades avulsas do [Desodorante Clareador sem Alumínio](https://www.lamazonie.com.br/products/desodorante-clareador) (R$ 258,00): o total caiu para R$ 227,04 antes do frete, com R$ 30,96 na linha Descontos (12% OFF).",
+          "No mesmo dia, no kit promocional de dois desodorantes (de R$ 258,00 por R$ 219,00), os 12% também entraram sobre o preço promocional, levando o total a R$ 192,72 (- R$ 26,28). Nesse segundo carrinho, ao ficar abaixo de R$ 199 após o desconto, o brinde do Gel de Limpeza saiu do resumo; no pedido de R$ 227,04 depois do cupom, ele continuou."
         ]
       },
       {
@@ -260189,7 +260217,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Soma com kit em promoção e com o Pix?",
         "paragraphs": [
-          "Com kit em promoção, somou no nosso teste. Os 5% entraram também sobre o kit de dois protetores. Foi um kit testado, então confira a linha Descontos no seu carrinho.",
+          "Com kit em promoção, somou no nosso teste: os 12% saíram sobre o valor promocional do kit de dois desodorantes. Confira sempre a linha Descontos e os brindes do resumo no seu carrinho.",
           "A loja anuncia 3% de desconto no Pix, e o checkout avisa “Você ganhou 3% de desconto pagando com Pix”. Não chegamos à etapa do pagamento no teste e não testamos o Pix junto com o cupom, então não somamos os dois percentuais: escolha a forma de pagamento e confira o total do resumo antes de pagar."
         ]
       },
@@ -260199,7 +260227,7 @@ const reviewsChunk1: unknown[] = [
           "**Total entregue.** O frete e o prazo saem pelo CEP. A loja anuncia frete grátis acima de R$ 199 para a maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Compare o valor final com o frete.",
           "**Garantia do sérum.** Se o primeiro pedido for o sérum de sobrancelhas, a [Garantia Mais Fios](https://www.lamazonie.com.br/pages/garantia) pede dois frascos, 60 dias seguidos de uso e a foto do dia 1 em até 3 dias do recebimento. A página da garantia não fala de compra com cupom.",
           "**Devolução.** A [política da loja](https://www.lamazonie.com.br/pages/trocas-e-devolucoes) pede a solicitação por e-mail, em até sete dias do recebimento, com caixa lacrada, e cobra o frete de retorno do cliente. Se houver problema com o pedido, o canal é o atendimento da loja, pelo sac@lamazonie.com.br; guarde a nota e as fotos do produto.",
-          "**O produto.** O que dá para verificar sobre o sérum antes de comprar está em [L’Amazonie é boa?](/reviews/lamazonie-e-boa). Para a linha facial, a loja vende o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g)."
+          "**O produto.** O que dá para verificar sobre o sérum de sobrancelhas e sua composição está em [L’Amazonie é boa?](/reviews/lamazonie-e-boa). Para a linha facial, veja o [guia do Sérum Clareador Vitamina C20](/reviews/serum-vitamina-c20-lamazonie), além do [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e do [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g)."
         ],
         "postParagraphs": [
           "As condições do código ficam na [página do cupom da L’Amazonie](/cupons/lamazonie)."
@@ -260208,10 +260236,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O cupom L’Amazonie vale na primeira compra? Sim. O CECILIA dá 5% OFF no site oficial para quem compra pela primeira vez e para quem já é cliente.",
-          "Como conseguir desconto na primeira compra na L’Amazonie? Digite CECILIA no campo “Tem um cupom?”, no checkout aberto pelo botão “Finalizar compra”. São 5% OFF sobre os produtos. O desconto de 3% do Pix é da loja e vem à parte.",
+          "O cupom L’Amazonie vale na primeira compra? Sim. O CECILIA dá 12% OFF no site oficial para quem compra pela primeira vez e para quem já é cliente.",
+          "Como conseguir desconto na primeira compra na L’Amazonie? Digite CECILIA no campo “Tem um cupom?”, no checkout aberto pelo botão “Finalizar compra”. São 12% OFF sobre os produtos. O desconto de 3% do Pix é da loja e vem à parte.",
           "Posso usar o mesmo cupom de novo? Sim. O código vale para cliente novo e antigo. Confira a linha Descontos no resumo de cada pedido.",
-          "O cupom soma com kit em promoção? No nosso teste, somou. Os 5% entraram sobre o preço de um kit de protetores.",
+          "O cupom soma com kit em promoção? No nosso teste, somou: os 12% entraram sobre o preço promocional do kit de dois desodorantes.",
           "Onde coloco o cupom na primeira compra? No resumo do pedido, no campo “Tem um cupom?”, depois de clicar em “Finalizar compra” no carrinho."
         ]
       }
@@ -260232,7 +260260,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": true,
@@ -260242,11 +260270,11 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "CECILIA",
     "affiliate": "lamazonie",
-    "title": "Black Friday L’Amazonie 2026: o que é campanha, o que é kit da tabela regular e como o cupom entra",
-    "seoTitle": "Black Friday L’Amazonie 2026: kits e cupom CECILIA",
+    "title": "Black Friday L’Amazonie 2026 acabou: o que ainda vale com o CECILIA?",
+    "seoTitle": "Black Friday L’Amazonie 2026: o que valeu com CECILIA",
     "type": "Guia de Black Friday",
-    "description": "O que a L’Amazonie publicou para a Black Friday, os kits da tabela regular, os preços do sérum por quantidade e como ficam o cupom, o Pix e o frete.",
-    "metaDescription": "CECILIA dá 5% OFF na L’Amazonie e, no teste, entrou em oferta de Black Friday e em kit em promoção. Veja os preços de 1, 2 ou 3 séruns e o frete.",
+    "description": "O que valeu na Black Friday da L’Amazonie, como ficou a vitrine em dezembro e os preços atuais dos kits com 12% OFF no cupom CECILIA.",
+    "metaDescription": "A Black Friday L’Amazonie acabou, mas o cupom CECILIA subiu para 12% OFF e soma nos kits. Veja o que valeu na campanha e os preços atuais.",
     "image": "/images/reviews/lamazonie/black-friday-lamazonie-capa-v2.webp",
     "imageAlt": "Bisnaga oficial do sérum facial C20 da L’Amazonie sobre uma bancada de pedra em cenário ilustrativo com luz de janela. A capa traz o logo L’Amazonie, a chamada “Black Friday — Kit ou oferta?” e o cupom CECILIA.",
     "cta": {
@@ -260268,6 +260296,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "lamazonie-e-confiavel"
+      },
+      {
+        "slug": "serum-vitamina-c20-lamazonie"
+      },
+      {
+        "slug": "creamy-simple-organic-ou-lamazonie"
       }
     ],
     "decision": {
@@ -260279,22 +260313,22 @@ const reviewsChunk1: unknown[] = [
       "skipIf": [
         "A compra só faz sentido por um brinde ou pelo preço por frasco do kit maior.",
         "Você precisa do produto em data marcada e não fez a conta do prazo com folga.",
-        "A lista de ingredientes pesa na sua decisão e você ainda não a recebeu da loja."
+        "Você exige a lista INCI completa também nos itens faciais como o Sérum Vitamina C20, cuja página ainda não publica todos os ingredientes (ao contrário do sérum de sobrancelhas)."
       ]
     },
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O cupom CECILIA dá 5% OFF no site da L’Amazonie e, no teste de 22/11, entrou na oferta de Black Friday do sérum de sobrancelhas, que vem com um protetor FPS 99 de brinde. A loja anuncia frete grátis e 15% de cashback nessa oferta e não publicou data de fim. Os kits de duas e três unidades fazem parte da tabela regular."
+          "A Black Friday da L’Amazonie deixou a vitrine principal em dezembro, que passou a destacar Presentes de Natal, mas o cupom CECILIA subiu para 12% OFF no site oficial (em novembro era de 5%) e segue entrando sobre kits em promoção. Os kits de duas e três unidades permanecem na tabela regular."
         ]
       },
       {
-        "heading": "O que a L’Amazonie tem de Black Friday",
+        "heading": "O que valeu na Black Friday e como ficou a vitrine",
         "paragraphs": [
-          "A campanha está no ar: a oferta central é o [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), vendida a R$ 159,00 (ou 6x de R$ 26,50 sem juros), com frete grátis e 15% de cashback, que a loja anuncia como “a maior promo do ano”. A faixa do topo do site segue anunciando frete grátis acima de R$ 199.",
-          "A loja não publicou data de início, data de fim nem regulamento. Em 22/11, a única referência de prazo que vimos era a antiga indicação de que a oferta valia até 26 de novembro, que não aparece na página do produto, então não tratamos esse dia como prazo. A Black Friday cai em 27 de novembro, e a oferta pode mudar sem aviso até lá.",
-          "Há outras páginas de oferta com “Black Friday” no nome, fora da vitrine principal. Os kits de vitamina C, como o [Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza + Brinde Surpresa + Frete Grátis](https://www.lamazonie.com.br/products/bf-vitamina-c-kit-2-sp), saem a R$ 289,00 com frete grátis e brinde. Não testamos o cupom nessas páginas: confira a linha Descontos no resumo antes de pagar."
+          "Em novembro, a oferta central da campanha foi o [sérum de sobrancelhas com o protetor solar incolor FPS 99 de presente](https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis), por R$ 159,00 (ou 6x de R$ 26,50 sem juros), com frete grátis e 15% de cashback, além de páginas avulsas como o [Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza + Brinde Surpresa + Frete Grátis](https://www.lamazonie.com.br/products/bf-vitamina-c-kit-2-sp), a R$ 289,00.",
+          "Na leitura de 05/12, a home trocou toda referência de Black Friday por “Natal L’Amazonie” (Presentes de Natal, com brindes por quantidade na vitrine e brindes automáticos no checkout), e tanto /pages/black-friday quanto /collections/oferta-black-friday estavam vazias.",
+          "Ainda assim, aquelas duas páginas avulsas com “bf-” no endereço seguiam abertas e em estoque fora do menu em 05/12, pelos mesmos R$ 159,00 e R$ 289,00. Como são páginas fora da navegação principal, podem sair do ar sem aviso: confira disponibilidade e a linha Descontos no resumo antes de pagar."
         ]
       },
       {
@@ -260307,33 +260341,33 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Sérum de cílios e sobrancelhas: um, dois ou três frascos",
         "paragraphs": [
-          "Os preços abaixo são os da [página do sérum](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), conferidos em 22/11. A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias."
+          "Os preços abaixo são os da [página principal do sérum](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), conferidos em 05/12. A página informa rendimento de 25 a 30 dias por frasco, com duas aplicações diárias."
         ],
         "comparisonTable": {
           "caption": "Preços da página do sérum, sem frete. As colunas de CECILIA e Pix são cálculos separados sobre o preço publicado; não representam os dois descontos juntos.",
           "headers": [
             "Quantidade",
             "Preço no site",
-            "Com CECILIA (5%)",
+            "Com CECILIA (12%)",
             "Só no Pix (3%)"
           ],
           "rows": [
             [
               "1 unidade",
               "R$ 159,00",
-              "R$ 151,05",
+              "R$ 139,92",
               "R$ 154,23"
             ],
             [
               "2 unidades",
               "R$ 249,00",
-              "R$ 236,55",
+              "R$ 219,12",
               "R$ 241,53"
             ],
             [
               "3 unidades",
               "R$ 329,00",
-              "R$ 312,55",
+              "R$ 289,52",
               "R$ 319,13"
             ]
           ]
@@ -260361,63 +260395,63 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Linha facial: avulsos e kits",
         "paragraphs": [
-          "Para o rosto, a loja vende o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), avulsos e em kit, além do [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95), que sai a R$ 149,00. Preços conferidos em 22/11, na página de cada produto. O [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) e o [Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza) têm página própria."
+          "Para o rosto, a loja vende o [Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), o [Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick) e o [Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), avulsos e em kit, além do [Bastão Multifuncional com Cor FPS 95](https://www.lamazonie.com.br/products/bastao-multifuncional-com-cor-fps-95), a R$ 149,00 (na leitura de 05/12, só a cor 10 estava disponível). Os detalhes da fórmula declarada estão no [guia do Sérum Vitamina C20](/reviews/serum-vitamina-c20-lamazonie) e no [comparativo com Creamy e Simple Organic](/reviews/creamy-simple-organic-ou-lamazonie)."
         ],
         "comparisonTable": {
           "caption": "Preços do site, sem frete. As colunas de CECILIA e Pix são cálculos separados sobre o preço publicado.",
           "headers": [
             "Produto",
             "Preço no site",
-            "Com CECILIA (5%)",
+            "Com CECILIA (12%)",
             "Só no Pix (3%)"
           ],
           "rows": [
             [
               "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 1 unidade",
               "R$ 289,00",
-              "R$ 274,55",
+              "R$ 254,32",
               "R$ 280,33"
             ],
             [
               "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 2 unidades",
               "R$ 397,00",
-              "R$ 377,15",
+              "R$ 349,36",
               "R$ 385,09"
             ],
             [
               "[Sérum Clareador Vitamina C20](https://www.lamazonie.com.br/products/serum-facial-antioxidante-c20), 3 unidades",
               "R$ 569,00",
-              "R$ 540,55",
+              "R$ 500,72",
               "R$ 551,93"
             ],
             [
               "[Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), 1 unidade",
               "R$ 159,00",
-              "R$ 151,05",
+              "R$ 139,92",
               "R$ 154,23"
             ],
             [
               "[Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) (página do kit)",
               "R$ 249,00",
-              "R$ 236,55",
+              "R$ 219,12",
               "R$ 241,53"
             ],
             [
               "[Protetor Solar de Tratamento FPS 99](https://www.lamazonie.com.br/products/protetor-solar-facial-stick), 3 unidades",
               "R$ 349,00",
-              "R$ 331,55",
+              "R$ 307,12",
               "R$ 338,53"
             ],
             [
               "[Gel de Limpeza de Vitamina C 60 g](https://www.lamazonie.com.br/products/gel-de-limpeza-de-vitamina-c-60g), 1 unidade",
               "R$ 99,00",
-              "R$ 94,05",
+              "R$ 87,12",
               "R$ 96,03"
             ],
             [
               "[Kit Completo Sérum de Vitamina C20 + Protetor Solar + Gel de Limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza)",
               "R$ 397,00",
-              "R$ 377,15",
+              "R$ 349,36",
               "R$ 385,09"
             ]
           ]
@@ -260431,16 +260465,15 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Como o cupom entra",
         "paragraphs": [
-          "No teste de 22/11, o cupom CECILIA na L’Amazonie foi aceito no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. O carrinho tinha uma unidade da oferta de Black Friday do [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) com protetor de brinde: os R$ 159,00 viraram R$ 151,05, com desconto de R$ 7,95 (5%). Paramos antes dos dados pessoais, então o frete não foi calculado.",
-          "Em um teste anterior, o código também tinha sido aceito sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick): no carrinho com o [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas), os R$ 408,00 em produtos viraram R$ 387,60, e os 5% entraram também sobre o kit.",
-          "O cupom foi testado em uma oferta, com uma unidade. Nas outras páginas de Black Friday, confira a linha Descontos no resumo antes de pagar. Vamos refazer o teste na semana da Black Friday.",
-          "O passo a passo e o que fazer se o código for recusado estão em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+          "Em 05/12, o cupom CECILIA passou a aplicar 12% OFF no checkout seguro.lamazonie.com.br, aberto pelo botão “Finalizar compra” do carrinho, no campo “Tem um cupom?”. Nos testes do dia, reduziu duas unidades avulsas do [Desodorante Clareador sem Alumínio](https://www.lamazonie.com.br/products/desodorante-clareador) de R$ 258,00 para R$ 227,04 (- R$ 30,96) e também entrou sobre o kit promocional de dois desodorantes, de R$ 219,00 para R$ 192,72 (- R$ 26,28). Nesse segundo teste, ao cair abaixo de R$ 199 com o cupom, o brinde do Gel de Limpeza saiu do resumo.",
+          "Durante a Black Friday (testes de 16/11 e 22/11, quando o percentual do código era de 5%), o CECILIA já havia entrado tanto no [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick) (carrinho de R$ 408,00 por R$ 387,60) quanto na oferta de Black Friday do [Sérum para crescimento de Cílios e Sobrancelhas](https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas) com protetor de brinde (de R$ 159,00 por R$ 151,05, - R$ 7,95, registrado no print histórico abaixo).",
+          "O passo a passo atualizado e o que fazer se o código for recusado estão em [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
         ],
         "images": [
           {
             "src": "/images/reviews/lamazonie/black-friday-lamazonie-checkout-cecilia-oferta-bf.webp",
             "alt": "Resumo do checkout da L’Amazonie com a oferta de Black Friday do sérum de cílios e sobrancelhas, o cupom CECILIA no campo Tem um cupom?, desconto de menos R$ 7,95 e total de R$ 151,05",
-            "caption": "O CECILIA na oferta de Black Friday do sérum, no checkout seguro da loja: R$ 159,00 viraram R$ 151,05.",
+            "caption": "Registro histórico do teste na oferta de Black Friday do sérum, quando o CECILIA aplicava 5% OFF (R$ 159,00 para R$ 151,05).",
             "objectFit": "contain",
             "aspectRatio": 1.043
           }
@@ -260455,7 +260488,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Antes de comprar na Black Friday",
+        "heading": "Antes de comprar no fim de ano",
         "bullets": [
           "**Despacho.** Pela [política de frete](https://www.lamazonie.com.br/policies/shipping-policy), o pedido sai em até 3 dias úteis depois da compensação do pagamento, e o prazo de entrega conta da postagem. A política cita datas festivas entre os motivos de atraso. Se precisa do produto em data marcada, faça a conta com folga.",
           "**Devolução.** A [política da loja](https://www.lamazonie.com.br/pages/trocas-e-devolucoes) pede a solicitação por e-mail, em até sete dias do recebimento, com caixa lacrada, e cobra o frete de retorno do cliente. Se houver problema com o pedido, o canal é o atendimento da loja, pelo sac@lamazonie.com.br; guarde a nota e as fotos do produto.",
@@ -260469,11 +260502,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O cupom CECILIA vale na Black Friday da L’Amazonie? O código dá 5% OFF no site oficial e, no nosso teste mais recente, entrou na oferta de Black Friday do sérum de sobrancelhas com protetor de brinde. Nas outras ofertas, confira a linha Descontos no resumo do pedido.",
-          "A L’Amazonie tem Black Friday? Tem: a oferta central é o sérum de sobrancelhas com um protetor FPS 99 de brinde, com frete grátis e cashback anunciado pela loja. Ela não publicou data de fim nem regulamento. Este guia é atualizado se a loja mudar a campanha.",
-          "Vale mais comprar 1, 2 ou 3 séruns? Depende do tempo de uso que você planeja. O preço por frasco cai nos kits, e a garantia de 60 dias exige dois frascos e uso contínuo.",
+          "A Black Friday da L’Amazonie ainda está no ar? Não na vitrine principal: a loja trocou a home para a campanha de Natal, embora algumas páginas avulsas da promoção ainda estivessem abertas fora do menu na nossa última leitura.",
+          "Qual é o desconto atual do cupom CECILIA na L’Amazonie? Hoje o código dá 12% OFF no site oficial (acima dos 5% praticados na época da Black Friday) e entra no campo “Tem um cupom?” do checkout seguro.lamazonie.com.br, inclusive sobre kits em promoção.",
+          "Vale mais comprar 1, 2 ou 3 séruns? Depende do tempo de uso que você planeja. O preço por frasco cai nos kits da tabela regular, e a garantia de 60 dias exige dois frascos e uso contínuo.",
           "O cupom soma com o Pix? A loja anuncia 3% no Pix, mas não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não somamos os dois percentuais: confira o total do resumo antes de pagar.",
-          "O frete é grátis na Black Friday? A oferta do sérum anuncia frete grátis. Na regra geral, o frete é grátis acima de R$ 199 na maior parte do país e de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Simule com o seu CEP."
+          "Como fica o frete grátis? Na regra geral da loja, o frete é grátis acima de R$ 199 na maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Simule com o seu CEP."
         ]
       }
     ]
@@ -260505,7 +260538,7 @@ const reviewsChunk1: unknown[] = [
     "seoTitle": "Sérum Vitamina C20 L’Amazonie: fórmula, uso e preço",
     "type": "Guia de Produto",
     "description": "Os ativos e as concentrações que a L’Amazonie declara no Sérum Vitamina C20, o uso com protetor solar, a conta por frasco e onde entra o cupom CECILIA no checkout.",
-    "metaDescription": "Com o CECILIA, 5% OFF no Sérum Vitamina C20 L’Amazonie. Veja os ativos que a marca declara, como usar de manhã e à noite e o preço por frasco.",
+    "metaDescription": "Com o CECILIA, 12% OFF no Sérum Vitamina C20 L’Amazonie. Veja os ativos que a marca declara, como usar de manhã e à noite e o preço por frasco.",
     "image": "/images/reviews/lamazonie/serum-vitamina-c20-lamazonie-capa.webp",
     "imageAlt": "Dois tubos verdes do Sérum Vitamina C20 da L’Amazonie, com as concentrações e 30 ml impressos na embalagem, em foto oficial da loja. A capa traz o logo L’Amazonie, a chamada “Sérum Vitamina C20: fórmula, uso e preço” e o cupom CECILIA.",
     "cta": {
@@ -260530,6 +260563,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-lamazonie"
+      },
+      {
+        "slug": "creamy-simple-organic-ou-lamazonie"
       }
     ],
     "decision": {
@@ -260548,7 +260584,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Sérum Clareador Vitamina C20 da L’Amazonie é um sérum facial vegano e sem perfume com 20% de vitamina C, 5% de pantenol, 1% de niacinamida, vitamina E e ácido ferúlico, segundo a marca. A página indica uso de manhã e à noite, com protetor solar de dia. O cupom CECILIA na L’Amazonie dá 5% OFF."
+          "O Sérum Clareador Vitamina C20 da L’Amazonie é um sérum facial vegano e sem perfume com 20% de vitamina C, 5% de pantenol, 1% de niacinamida, vitamina E e ácido ferúlico, segundo a marca. A página indica uso de manhã e à noite, com protetor solar de dia. O cupom CECILIA na L’Amazonie dá 12% OFF."
         ]
       },
       {
@@ -260611,16 +260647,16 @@ const reviewsChunk1: unknown[] = [
         "heading": "Para quem a marca indica",
         "paragraphs": [
           "A página diz que o sérum serve para todos os tipos de pele e cita a pele madura, a seca, a oleosa, a mista, a sensível e a com rosácea. Nas perguntas frequentes, a marca liga a pele sensível ao pantenol e a oleosa à niacinamida.",
-          "O sérum faz sentido para quem já quer um produto de vitamina C sem perfume e aceita comprar com as concentrações declaradas pela marca. Quem está com a pele irritada ou lesionada espera, como pede a advertência, e quem tem rosácea ou trata melasma fala antes com o dermatologista."
+          "O sérum faz sentido para quem já quer um produto de vitamina C sem perfume e aceita comprar com as concentrações declaradas pela marca (para ver como ele se posiciona frente a séruns isolados mais baratos, leia o [comparativo entre Creamy, Simple Organic e L’Amazonie](/reviews/creamy-simple-organic-ou-lamazonie)). Quem está com a pele irritada ou lesionada espera, como pede a advertência, e quem tem rosácea ou trata melasma fala antes com o dermatologista."
         ]
       },
       {
         "heading": "Quanto custa por frasco",
         "paragraphs": [
-          "O frasco avulso é o mais caro por unidade: com dois ou três, o preço por frasco cai cerca de um terço. A tabela divide o preço do site pelo número de frascos e aplica os 5% do CECILIA, sem frete e sem o desconto do Pix."
+          "O frasco avulso é o mais caro por unidade: com dois ou três, o preço por frasco cai cerca de um terço antes mesmo do cupom. A tabela divide o preço do site pelo número de frascos e aplica o cálculo dos 12% do CECILIA, sem frete e sem o desconto do Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 25/11/2026. O total de 3 unidades com o CECILIA é o do teste no carrinho; os outros são a mesma conta de 5%.",
+          "caption": "Preços do site conferidos em 05/12/2026, com o cálculo dos 12% OFF do cupom CECILIA.",
           "headers": [
             "Quantidade",
             "Preço no site",
@@ -260633,27 +260669,27 @@ const reviewsChunk1: unknown[] = [
               "1 unidade",
               "R$ 289,00",
               "R$ 289,00",
-              "R$ 274,55",
-              "R$ 274,55"
+              "R$ 254,32",
+              "R$ 254,32"
             ],
             [
               "2 unidades",
               "R$ 397,00",
               "R$ 198,50",
-              "R$ 377,15",
-              "R$ 188,58"
+              "R$ 349,36",
+              "R$ 174,68"
             ],
             [
               "3 unidades",
               "R$ 569,00",
               "R$ 189,67",
-              "R$ 540,55",
-              "R$ 180,18"
+              "R$ 500,72",
+              "R$ 166,91"
             ]
           ]
         },
         "postParagraphs": [
-          "A loja parcela em até 6x sem juros. Há também dois kits com o sérum: o [Kit Sérum Vitamina C20 + Protetor Solar de Tratamento](https://www.lamazonie.com.br/products/kit-serum-amazon-miracle-protetor-solar-de-tratamento), por R$ 365,90, e o [Kit Completo com protetor e gel de limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza), por R$ 397,00. No kit com protetor, o CECILIA também entrou: o total caiu para R$ 347,61.",
+          "A loja parcela em até 6x sem juros. Há também dois kits com o sérum: o [Kit Sérum Vitamina C20 + Protetor Solar de Tratamento](https://www.lamazonie.com.br/products/kit-serum-amazon-miracle-protetor-solar-de-tratamento), por R$ 365,90 (R$ 321,99 pelo cálculo dos 12% do CECILIA), e o [Kit Completo com protetor e gel de limpeza](https://www.lamazonie.com.br/products/kit-completo-serum-protetor-gel-de-limpeza), por R$ 397,00 (R$ 349,36 com os 12%).",
           "A página mostra “frete grátis” nas três quantidades, mas a regra da loja é frete grátis acima de R$ 199, e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Nesses quatro estados, um e dois frascos ficam abaixo do mínimo: confira o frete pelo CEP no checkout.",
           "A troca, pela política da loja, pede a caixa lacrada e sem uso, em até 7 dias; um frasco aberto para testar a pele não volta. A Garantia Mais Fios é do sérum de sobrancelhas e não cobre este sérum. Para o resto das regras e a reputação da loja, veja se a [L’Amazonie é confiável](/reviews/lamazonie-e-confiavel) e a [nota no Reclame Aqui](/reviews/lamazonie-reclame-aqui-nota-reputacao)."
         ],
@@ -260678,15 +260714,15 @@ const reviewsChunk1: unknown[] = [
           "confira a linha “Descontos” antes de seguir para a entrega."
         ],
         "postParagraphs": [
-          "No mesmo dia da tabela, com três frascos no carrinho, o CECILIA tirou R$ 28,45, e o total foi o da última linha dela. O checkout também mostra 3% de desconto no pagamento por Pix; o valor final, com o frete do seu CEP, aparece no resumo antes do pagamento. As outras regras do código estão na página do [cupom L’Amazonie](/cupons/lamazonie) e no passo a passo de [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
+          "Na verificação mais recente no checkout próprio da loja, o CECILIA aplicou 12% OFF tanto em itens avulsos (R$ 258,00 para R$ 227,04) quanto sobre kit em promoção. O checkout também mostra aviso de 3% de desconto no pagamento por Pix; o valor final, com o frete do seu CEP, aparece no resumo antes do pagamento. As outras regras do código estão na página do [cupom L’Amazonie](/cupons/lamazonie) e no passo a passo de [como usar o cupom da L’Amazonie](/reviews/cupom-lamazonie-como-usar)."
         ],
         "images": [
           {
-            "src": "/images/reviews/lamazonie/serum-vitamina-c20-lamazonie-checkout-kit-cecilia.webp",
-            "alt": "Resumo do checkout da L’Amazonie com o Kit Sérum Vitamina C20 + Protetor Solar de Tratamento, o código CECILIA no campo “Tem um cupom?”, desconto de R$ 18,30 e total de R$ 347,61",
-            "caption": "O CECILIA aplicado no kit com protetor, no checkout próprio da loja.",
+            "src": "/images/reviews/lamazonie/cupom-lamazonie-checkout-12off-0512.webp",
+            "alt": "Resumo do checkout da L’Amazonie com o código CECILIA no campo Tem um cupom?, etiqueta Desconto de menos R$ 30,96 e total de R$ 227,04",
+            "caption": "O CECILIA aplicando 12% OFF no checkout próprio da loja.",
             "objectFit": "contain",
-            "aspectRatio": 1.11
+            "aspectRatio": 0.94
           }
         ],
         "links": [
@@ -260703,10 +260739,11 @@ const reviewsChunk1: unknown[] = [
           "O Sérum Vitamina C20 serve para pele sensível? A marca diz que sim e liga a pele sensível ao pantenol da fórmula. A própria página pede para não aplicar em pele irritada ou lesionada.",
           "Em quanto tempo a marca fala em resultado? As perguntas frequentes da loja falam em primeiros resultados a partir de 15 dias e em tratamento de 90 dias. É prazo da marca.",
           "Grávida ou lactante pode usar o sérum? Nas perguntas frequentes, a marca responde que a gestante e a lactante devem consultar o dermatologista antes de usar.",
-          "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 5% OFF no campo “Tem um cupom?” do checkout próprio da loja. No teste no carrinho, ele entrou no sérum e no kit com o protetor solar; as contas estão em “Quanto custa por frasco”."
+          "Qual é o cupom da L’Amazonie? O cupom é CECILIA, com 12% OFF no campo “Tem um cupom?” do checkout próprio da loja; os valores calculados por quantidade estão em “Quanto custa por frasco”."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 999,

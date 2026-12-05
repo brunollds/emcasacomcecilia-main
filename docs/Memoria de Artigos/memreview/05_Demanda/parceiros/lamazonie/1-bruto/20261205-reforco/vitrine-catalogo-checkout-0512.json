@@ -1,0 +1,117 @@
+{
+  "collectedAt": "2026-12-05",
+  "storefrontCampaign": {
+    "topBar": "NATAL L'AMAZONIE · FRETE GRÁTIS ACIMA DE R$ 199",
+    "hero": "PRESENTES DE NATAL / Fios novos nas falhas da sua sobrancelha",
+    "blackFridayPage": "empty (HTTP 200)",
+    "blackFridayCollection": "0 products (HTTP 200)",
+    "offMenuBfUrlsStillLive": [
+      {
+        "url": "https://www.lamazonie.com.br/products/bf-serum-sobrancelhas-protetor-gratis",
+        "price": 159.0,
+        "inStock": true
+      },
+      {
+        "url": "https://www.lamazonie.com.br/products/bf-vitamina-c-kit-2-sp",
+        "price": 289.0,
+        "inStock": true
+      }
+    ]
+  },
+  "couponTests": {
+    "code": "CECILIA",
+    "checkoutDomain": "seguro.lamazonie.com.br",
+    "discountPercent": 12,
+    "tests": [
+      {
+        "cart": "2x Desodorante Clareador avulso",
+        "before": 258.0,
+        "discount": 30.96,
+        "after": 227.04,
+        "gifts": [
+          "Gel de Limpeza de Vitamina C"
+        ]
+      },
+      {
+        "cart": "1x Sérum Sobrancelhas + 2x Desodorante avulso",
+        "before": 417.0,
+        "discount": 50.04,
+        "after": 366.96,
+        "gifts": [
+          "Gel de Limpeza de Vitamina C",
+          "Protetor Solar de Tratamento FPS 99"
+        ]
+      },
+      {
+        "cart": "Kit 2 Desodorantes + frete grátis (de R$ 258 por R$ 219)",
+        "before": 219.0,
+        "discount": 26.28,
+        "after": 192.72,
+        "gifts": [],
+        "note": "Gel de Limpeza gift present at R$ 219.00 was removed automatically when total dropped to R$ 192.72 (< R$ 199 post-coupon)"
+      }
+    ]
+  },
+  "eyebrowSerumInci": {
+    "url": "https://www.lamazonie.com.br/products/serum-fortalecedor-de-sobrancelhas",
+    "volumeBox": "4 ml",
+    "prices": {
+      "1_un": 159.0,
+      "2_un": 249.0,
+      "3_un": 329.0,
+      "pix_1_un": 154.23
+    },
+    "inci": "Aqua, Xanthan Gum, Disodium EDTA, Glycerin, Pentylene Glycol, 1,2-Hexanediol, Sodium Phosphate, Lecithin, Copper Tripeptide-1, SH-Oligopeptide-2, Biotin, Butylene Glycol, Caffeine, Caprylyl Glycol, Copernicia Cerifera Cera, DMDM Hydantoin, Phenoxyethanol, Phosphate Buffered Saline, Pilocarpus Microphyllus Leaf Extract, Poloxamer 407, Propylene Glycol, SH-Polypeptide-9, Siloxanetriol Alginate, Simmondsia Chinensis (Jojoba) Seed Oil, Sorbic Acid, Sorbitan Oleate, Steareth-21, Tocopheryl Acetate, Vegetable Oil, Panthenol, Hydroxyethylcellulose, 2-Pyrrolidinone 1-Ethenyl Homopolymer, PEG-12, Hydroxypropyl Starch Phosphate, Guar Hydroxypropyltrimonium Chloride, Silicon Dioxide.",
+    "brandClaimBelowInci": "Sem prostaglandina e sem bimatoprosta."
+  },
+  "catalogHighlights": {
+    "vitaminaC20": {
+      "1_un": 289.0,
+      "2_un": 397.0,
+      "3_un": 569.0,
+      "volumeTube": "30 ml",
+      "inciPublished": false
+    },
+    "protetorStickFps99": {
+      "1_un": 159.0,
+      "2_un_pdp": 269.0,
+      "kit_2_page": 249.0,
+      "3_un": 349.0,
+      "weight": "13 g"
+    },
+    "bastaoCorFps95": {
+      "price": 149.0,
+      "availableShades": [
+        "Cor 10"
+      ],
+      "soldOutShades": [
+        "Cor 20",
+        "Cor 30",
+        "Cor 40",
+        "Cor 50"
+      ]
+    },
+    "gelLimpeza60g": {
+      "1_un": 99.0,
+      "2_un": 149.9
+    },
+    "desodoranteClareador": {
+      "url": "https://www.lamazonie.com.br/products/desodorante-clareador",
+      "inStock": true,
+      "volume": "118 ml",
+      "1_un": 129.0,
+      "2_un": 219.0,
+      "inciPublished": false
+    },
+    "cremesClareadoresCorpo": {
+      "handles": [
+        "creme-clareador-intimo",
+        "creme-clareador-para-axilas",
+        "creme-clareador-para-virilha"
+      ],
+      "inStock": false,
+      "weightPhoto": "80 g",
+      "inciPublished": false
+    }
+  }
+}
