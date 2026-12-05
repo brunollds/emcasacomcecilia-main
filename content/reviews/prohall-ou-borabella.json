@@ -1,0 +1,228 @@
+{
+  "id": 1664,
+  "slug": "prohall-ou-borabella",
+  "locale": "pt",
+  "title": "Prohall ou Borabella: Select One ou Não Chore Mais?",
+  "seoTitle": "Prohall ou Borabella: Select One ou Não Chore Mais?",
+  "type": "Comparativo",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "A Select One, da Prohall, e a Não Chore Mais, da Borabella, lado a lado: para qual cor de cabelo, quanto tempo de pausa, a temperatura da prancha e quanto custa.",
+  "metaDescription": "Com o CECILIAMC, até 10% OFF na Prohall. Select One ou Não Chore Mais, da Borabella: a cor do cabelo decide, e a Borabella custa menos.",
+  "publishedAt": "4 de dezembro de 2026",
+  "publishedAtISO": "2026-12-04",
+  "draft": false,
+  "isNew": true,
+  "image": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
+  "imageAlt": "Capa do comparativo entre a Select One, da Prohall, e a Não Chore Mais, da Borabella, com a pergunta “Prohall ou Borabella?”.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "decision": {
+    "takeIf": [
+      "Seu cabelo é descolorido ou platinado e um cabeleireiro vai aplicar a Select One."
+    ],
+    "skipIf": [
+      "Você quer pagar menos e o cabelo é escuro ou loiro até o tom 8.",
+      "Você pretende aplicar sozinha: a Select One não é para uso em casa, e a Não Chore Mais também tem protocolo profissional."
+    ]
+  },
+  "cta": {
+    "text": "Se a comparação ajudou, abra o site oficial da Prohall pelo botão e digite CECILIAMC em “Código de desconto”, no checkout.",
+    "label": "Ir para a Prohall",
+    "url": "https://lojaprohall.com.br/",
+    "sponsored": true
+  },
+  "coupon": "CECILIAMC",
+  "affiliate": "prohall",
+  "editorialNote": "Podemos receber comissão pelo cupom da Prohall. Ninguém da equipe usou os produtos.",
+  "relatedArticles": [
+    {
+      "slug": "select-one-como-usar"
+    },
+    {
+      "slug": "select-one-ou-burix-one"
+    },
+    {
+      "slug": "prohall-tem-formol"
+    },
+    {
+      "slug": "prohall-ou-forever-liss"
+    },
+    {
+      "slug": "prohall-ou-cadiveu"
+    },
+    {
+      "slug": "prohall-e-boa"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Se o seu cabelo é platinado ou muito claro, leve a Select One ao cabeleireiro, porque a Prohall orienta esse uso. Para cabelo escuro ou loiro até o tom 8, a Não Chore Mais também serve e custa menos. O CECILIAMC dá até 10% OFF na Prohall."
+      ]
+    },
+    {
+      "heading": "A cor do cabelo decide primeiro",
+      "paragraphs": [
+        "A pergunta que mais aparece é qual das duas alisa mais. Só que a resposta começa antes, na cor do fio e na química que ele já levou. Cabelo platinado, mecha clareada ou fio que já passou por descoloração pedem um produto que a marca indique para isso.",
+        "A Select One diz que combina com cabelo com química, mechas ou descolorido, e pede que quem vai colorir ou descolorir faça isso antes e espere de 15 a 30 dias. A Não Chore Mais atende todas as cores, mas no loiro e nas mechas só até o tom 8. É esse limite que separa as duas na prática."
+      ]
+    },
+    {
+      "heading": "O que muda na aplicação",
+      "paragraphs": [
+        "A tabela mostra o que cada página declara. Dois pontos pesam no salão: a Borabella não informa a temperatura da prancha, e a Select One dá o teto de calor por tipo de cabelo. Quem aplica precisa desse dado antes de encostar a prancha."
+      ],
+      "comparisonTable": {
+        "caption": "O que cada página declara sobre a aplicação.",
+        "headers": [
+          "Item",
+          "Select One (Prohall)",
+          "Não Chore Mais (Borabella)"
+        ],
+        "rows": [
+          [
+            "Como a marca descreve",
+            "Alinhamento antifrizz de um passo só",
+            "Progressiva alisante"
+          ],
+          [
+            "Cabelo loiro",
+            "Serve para descolorido e platinado, com prancha até 180 °C",
+            "Todas as cores; no loiro e nas mechas, só até o tom 8"
+          ],
+          [
+            "Pausa",
+            "60 a 90 minutos",
+            "40 a 70 minutos"
+          ],
+          [
+            "Prancha",
+            "10 a 15 passadas; até 230 °C no cabelo resistente",
+            "10 a 20 passadas; a página não dá a temperatura"
+          ],
+          [
+            "Duração que a marca informa",
+            "3 a 5 meses",
+            "Até 4 meses"
+          ],
+          [
+            "Formol",
+            "A Prohall diz que não tem",
+            "A marca diz “sem formol”"
+          ],
+          [
+            "Ativos citados",
+            "Lumini System, colágeno, ácido lático e óleo de coco",
+            "BioComplex (ácido hialurônico, glutâmico e aspártico), 19 aminoácidos, proteína da seda, óleos de coco e de ojon"
+          ],
+          [
+            "Quem aplica",
+            "Cabeleireiro habilitado; a marca diz que não é para uso em casa",
+            "Protocolo profissional"
+          ],
+          [
+            "Depois da prancha",
+            "Equalize Mask",
+            "NeutraQuimic"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qual alisa mais?",
+      "paragraphs": [
+        "Nenhuma das duas marcas compara o próprio resultado com o do concorrente, e nenhuma página traz dado que diga qual deixa o fio mais liso. Quem decide é o cabelo. Na Select One, a Prohall diz que o resultado depende da curvatura, do calor (temperatura e número de passadas) e do conjunto de máscara, escova e prancha.",
+        "Por isso, a conta prática é o teste de mecha. Um teste feito pelo cabeleireiro, no seu fio, mostra mais que qualquer tabela."
+      ]
+    },
+    {
+      "heading": "Quanto custa cada uma",
+      "paragraphs": [
+        "Os preços da Prohall são de campanha e foram lidos em 4 de dezembro de 2026. Com o CECILIAMC, a conta usa 7%, o desconto que apareceu nos nossos testes de checkout. O cupom diz até 10% OFF, e o valor exato aparece no resumo do seu pedido.",
+        "A Borabella custa menos em todos os tamanhos. Os preços dela são da revenda que o site oficial indica no botão “Quero comprar”, sem cupom. Os tamanhos não são iguais (120 ml contra 90 ml, 300 ml contra 350 ml), por isso a tabela traz também o preço por ml."
+      ],
+      "comparisonTable": {
+        "caption": "Select One com o CECILIAMC (7%, nos nossos testes) e Não Chore Mais na revenda. Sem frete.",
+        "headers": [
+          "Tamanho",
+          "Select One, com 7%",
+          "Por ml da Select One",
+          "Não Chore Mais (passo 2)",
+          "Por ml da Não Chore Mais"
+        ],
+        "rows": [
+          [
+            "Pequeno",
+            "120 ml: R$ 51,06 (de R$ 54,90)",
+            "R$ 0,43",
+            "90 ml: R$ 23,45",
+            "R$ 0,26"
+          ],
+          [
+            "Médio",
+            "300 ml: R$ 102,21 (de R$ 109,90)",
+            "R$ 0,34",
+            "350 ml: R$ 56,18",
+            "R$ 0,16"
+          ],
+          [
+            "Grande",
+            "1 L: R$ 251,01 (de R$ 269,90)",
+            "R$ 0,25",
+            "1 L: R$ 153,81",
+            "R$ 0,15"
+          ]
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/reviews/prohall/black-friday-prohall-select-one-1l.webp",
+          "alt": "Pote de 1 litro da Select One, da Prohall, em foto oficial da loja",
+          "caption": "Select One de 1 L, da Prohall. Foto: Prohall.",
+          "objectFit": "contain",
+          "aspectRatio": 1,
+          "href": "https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850"
+        }
+      ],
+      "postParagraphs": [
+        "A tabela compara só o passo 2, que é o tratamento. O shampoo antirresíduos do passo 1 vem à parte, ou no kit de 2 × 350 ml com os dois, que custa R$ 89,58. Frete não entra na conta: na Prohall, o grátis começa em R$ 99 no Sudeste e em R$ 199 no Norte e no Nordeste."
+      ]
+    },
+    {
+      "heading": "Tem formol?",
+      "paragraphs": [
+        "As duas marcas dizem que não têm formol. A Prohall escreve nas perguntas frequentes da Select One que a fórmula não é feita com formol (formaldeído), e a Borabella diz “sem formol” na página. Nenhuma das duas páginas publica a lista completa de ingredientes: o que aparece são os ativos citados na tabela.",
+        "Dizer que não tem formol não basta para decidir. A Select One pede teste de mecha e de sensibilidade antes de aplicar, por ser de uso profissional e não hipoalergênico. Leia também a linha de ativos e as advertências do frasco que chegar, e veja o que as páginas dizem em [Prohall tem formol?](/reviews/prohall-tem-formol)."
+      ]
+    },
+    {
+      "heading": "Quem vai aplicar decide",
+      "paragraphs": [
+        "As duas marcas indicam aplicação profissional. Quando o cabelo vai ao salão, a pergunta mais útil é qual dos dois produtos o profissional sabe usar bem."
+      ],
+      "emphasis": "Vai fazer no salão? Pergunte antes com qual das duas o cabeleireiro trabalha. A prática dele com o produto pesa mais que a diferença entre os frascos."
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Qual alisa mais? Nenhuma das duas páginas compara resultado. O que decide é a curvatura do fio, o calor usado e o teste de mecha feito pelo cabeleireiro.",
+        "Qual dura mais? A Select One tem 3 a 5 meses, e a Não Chore Mais, até 4 meses. Os dois números vêm das marcas, e não há comparação entre eles.",
+        "Posso passar em cabelo descolorido? A Select One serve para descolorido e platinado, com prancha de no máximo 180 °C nesse caso. Pela página da Não Chore Mais, o loiro vai só até o tom 8: descolorido mais claro que isso fica fora dela.",
+        "Posso aplicar em casa? Não, pela indicação das duas. A Prohall diz que a Select One não é para uso em casa, e a Borabella indica protocolo profissional.",
+        "Grávida pode usar? Se estiver grávida ou amamentando, fale com o seu médico antes."
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-04"
+}

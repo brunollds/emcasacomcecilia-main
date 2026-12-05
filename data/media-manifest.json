@@ -177731,6 +177731,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
+      "local_url": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 101576,
+      "sha256": "f028c8b75e4b25df7ea75bb6c8ae449f1227a02046c779f45a19a6f7d796b4ce",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "absolut-one-prohall-para-que-serve-capa.webp",
+      "storage_filename": "absolut-one-prohall-para-que-serve-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/absolut-one-prohall-para-que-serve.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/absolut-one-prohall-para-que-serve.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/f028c8b75e4b25df7ea75bb6c8ae449f1227a02046c779f45a19a6f7d796b4ce/absolut-one-prohall-para-que-serve-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f028c8b75e4b25df7ea75bb6c8ae449f1227a02046c779f45a19a6f7d796b4ce/absolut-one-prohall-para-que-serve-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T00:03:32.347Z",
+      "verification_etag_or_digest": "f028c8b75e4b25df7ea75bb6c8ae449f1227a02046c779f45a19a6f7d796b4ce",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/prohall/biomask-prohall-para-que-serve-ampola.webp",
       "local_url": "/images/reviews/prohall/biomask-prohall-para-que-serve-ampola.webp",
       "media_kind": "image",
@@ -179716,6 +179754,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/prohall/prohall-ou-borabella-capa.webp",
+      "local_url": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64342,
+      "sha256": "83bcb267202a48cd2cbb8e329ff4b31ac074280db75d26e1e3f34b7524b940dc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "prohall-ou-borabella-capa.webp",
+      "storage_filename": "prohall-ou-borabella-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/prohall-ou-borabella.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/prohall-ou-borabella.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/83bcb267202a48cd2cbb8e329ff4b31ac074280db75d26e1e3f34b7524b940dc/prohall-ou-borabella-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/83bcb267202a48cd2cbb8e329ff4b31ac074280db75d26e1e3f34b7524b940dc/prohall-ou-borabella-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T00:03:32.348Z",
+      "verification_etag_or_digest": "83bcb267202a48cd2cbb8e329ff4b31ac074280db75d26e1e3f34b7524b940dc",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/prohall/prohall-ou-cadiveu-capa.webp",
       "local_url": "/images/reviews/prohall/prohall-ou-cadiveu-capa.webp",
       "media_kind": "image",
@@ -180167,6 +180243,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-13T00:29:43.986Z",
       "verification_etag_or_digest": "ae03ddc66a11d6e19e48935909e576236f73b2ed40f76267c52fa2351b3ca3c3",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/prohall/prohall-tem-formol-capa.webp",
+      "local_url": "/images/reviews/prohall/prohall-tem-formol-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 79814,
+      "sha256": "1e90e203a61a85904d0e9997231338e057ec834492e1b35d632096def147d665",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "prohall-tem-formol-capa.webp",
+      "storage_filename": "prohall-tem-formol-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/prohall-tem-formol.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/prohall-tem-formol.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/prohall-tem-formol-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/1e90e203a61a85904d0e9997231338e057ec834492e1b35d632096def147d665/prohall-tem-formol-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1e90e203a61a85904d0e9997231338e057ec834492e1b35d632096def147d665/prohall-tem-formol-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T00:03:32.348Z",
+      "verification_etag_or_digest": "1e90e203a61a85904d0e9997231338e057ec834492e1b35d632096def147d665",
       "verification_status": "verified"
     },
     {
