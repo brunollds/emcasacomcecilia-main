@@ -291743,7 +291743,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-reclame-aqui-nota-reputacao",
     "translationKey": "starlink-reputation",
     "locale": "pt",
-    "title": "Starlink no Reclame Aqui: a nota mede o atendimento, não o sinal",
+    "title": "Starlink no Reclame Aqui: a nota preocupa?",
     "seoTitle": "Starlink no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
