@@ -4977,7 +4977,7 @@ const STORE_COUPONS: Coupon[] = [
     combinable:
       'Soma com as promoções vigentes do site e com os 3% de desconto do Pix, e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 12% entraram no kit de 2 desodorantes, de R$ 219,00 por R$ 192,72' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, o kit de 2 Desodorantes Clareadores em promoção caiu de R$ 219,00 para R$ 192,72 com os 12% do código' },
       { benefit: 'pix', stacks: 'sim', condition: 'A loja anuncia 3% de desconto no Pix no checkout; o código e o desconto do Pix são calculados à parte, sem virar um percentual único' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 199 para quase todo o Brasil; no Acre, no Piauí, em Rondônia e em Roraima, acima de R$ 500' },
     ],
@@ -5017,16 +5017,26 @@ const STORE_COUPONS: Coupon[] = [
         type: 'review',
         publishedAt: '2026-11-16',
       },
+      {
+        url: '/reviews/serum-vitamina-c20-lamazonie',
+        type: 'review',
+        publishedAt: '2026-11-25',
+      },
+      {
+        url: '/reviews/creamy-simple-organic-ou-lamazonie',
+        type: 'review',
+        publishedAt: '2026-11-27',
+      },
     ],
     lastVerified: '2026-12-05',
     testedAt: '2026-12-05',
     testNote:
-      'No checkout seguro.lamazonie.com.br, aplicamos o CECILIA em dois Desodorantes Clareadores sem Alumínio, de R$ 129,00 cada: o cupom tirou R$ 30,96, 12% do pedido, e o total caiu para R$ 227,04, com o Gel de Limpeza de brinde. No kit de 2 desodorantes em promoção, de R$ 219,00, o total foi a R$ 192,72; abaixo de R$ 199 depois do cupom, o brinde saiu do pedido.',
+      'No checkout seguro.lamazonie.com.br, aplicamos o CECILIA num carrinho de R$ 258,00, com duas unidades avulsas do Desodorante Clareador sem Alumínio, de R$ 129,00 cada: o cupom tirou R$ 30,96, 12% do pedido, e o total caiu para R$ 227,04 antes do frete, com o brinde do Gel de Limpeza de Vitamina C e os avisos de 15% de cashback e de 3% no Pix na tela. No kit promocional de 2 desodorantes, de R$ 258,00 por R$ 219,00, o cupom tirou R$ 26,28 e o total caiu para R$ 192,72; abaixo de R$ 199 depois do desconto, o brinde automático saiu do resumo.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       "Acesse o site oficial da L'Amazonie pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar compra.",
       'No checkout da própria loja, em seguro.lamazonie.com.br, digite o código no campo Tem um cupom?, no resumo, e clique em Adicionar.',
-      'Confira o aviso Desconto em verde e a linha Descontos no resumo antes de pagar.',
+      'Confira o aviso Cupom adicionado, a etiqueta Desconto com o valor abatido e a linha Descontos no resumo antes de pagar.',
     ],
     aboutBrand:
       "A L'Amazonie Skincare é uma marca brasileira de dermocosméticos veganos e cruelty free, com ativos da Amazônia: sérum para crescimento de cílios e sobrancelhas, sérum de vitamina C, protetor solar e cremes clareadores, vendidos no site oficial. O cupom CECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 12% OFF, com qualquer forma de pagamento e também sobre os kits em promoção.",
@@ -5034,7 +5044,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Quanto de desconto o cupom CECILIA dá na L'Amazonie?",
         answer:
-          '12% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 30,96 de um carrinho de R$ 258,00, e o resumo do checkout mostrou o total de R$ 227,04.',
+          '12% OFF nos produtos do site oficial. No nosso teste mais recente, o cupom tirou R$ 30,96 de um carrinho de R$ 258,00, e o resumo do checkout mostrou o valor na linha Descontos.',
       },
       {
         question: "O cupom CECILIA soma com o desconto do Pix na L'Amazonie?",
@@ -5057,7 +5067,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o kit de 2 Desodorantes Clareadores estava em promoção, de R$ 258,00 por R$ 219,00, e o cupom tirou os 12% dele também: o total foi a R$ 192,72.',
+          'Sim. No nosso teste, o kit de 2 Desodorantes Clareadores estava em promoção, de R$ 258,00 por R$ 219,00, e o cupom tirou os 12% dele também: o total caiu para R$ 192,72.',
       },
       {
         question: 'O cupom CECILIA está funcionando hoje?',
@@ -5067,7 +5077,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Onde coloco o cupom na L'Amazonie?",
         answer:
-          'No checkout do site oficial, que abre pelo botão Finalizar compra do carrinho: digite CECILIA no campo Tem um cupom?, no resumo, e clique em Adicionar. Aparece o aviso Desconto em verde, e o resumo passa a mostrar a linha Descontos.',
+          'No checkout do site oficial, que abre pelo botão Finalizar compra do carrinho: digite CECILIA no campo Tem um cupom?, no resumo, e clique em Adicionar. Aparecem o aviso Cupom adicionado e a etiqueta Desconto com o valor abatido, e o resumo passa a mostrar a linha Descontos.',
       },
       {
         question: "Tem cupom L'Amazonie na Black Friday?",
@@ -5092,7 +5102,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O que fazer se o cupom CECILIA não funcionar?',
         answer:
-          "Confira se a barra de endereço mostra seguro.lamazonie.com.br, o checkout da própria loja, que abre pelo botão Finalizar compra do carrinho: o código só vale lá. Depois, veja se ele foi digitado no campo Tem um cupom?, sem espaços, e se o aviso Desconto apareceu em verde. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.",
+          "Confira se a barra de endereço mostra seguro.lamazonie.com.br, o checkout da própria loja, que abre pelo botão Finalizar compra do carrinho: o código só vale lá. Depois, veja se ele foi digitado no campo Tem um cupom?, sem espaços, e se apareceram o aviso Cupom adicionado e a etiqueta Desconto com o valor abatido. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.",
+      },
+      {
+        question: 'O cupom CECILIA vale no Mercado Livre?',
+        answer:
+          "Não. O cupom CECILIA vale só no site oficial da L'Amazonie (lamazonie.com.br), no checkout aberto pelo botão Finalizar compra. Nos anúncios de marketplace valem apenas o preço e as condições publicados lá.",
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
