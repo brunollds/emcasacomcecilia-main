@@ -75,7 +75,7 @@
         "Six crèmes solaires coréennes vendues sur YesStyle, et la fiche de chacune affiche SPF 50+ et PA++++. Le tableau prend le prix catalogue comme référence et montre l'offre lue sur la fiche, qui change avec le temps. Les prix sont en dollars américains, pour une livraison aux États-Unis, et ils varient selon le pays de livraison."
       ],
       "comparisonTable": {
-        "caption": "Vente flash : les prix peuvent changer, et le prix catalogue sert de référence. Par ml ou g, le calcul utilise le prix catalogue.",
+        "caption": "Vente flash : les prix peuvent changer, et le prix catalogue sert de référence. Par ml ou g, le calcul utilise le prix catalogue. Prix consultés pour une livraison aux États-Unis.",
         "headers": [
           "Produit",
           "Contenance",
