@@ -18,9 +18,9 @@ Probiótica e da Dr. Peanut (ver [[Probiotica]] e [[Dr-Peanut]]).
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `MAX10EMCASACOMCECILIA`: até 10% OFF | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `max-titanium`) | 2026-10-14 | 2026-11-14 | O percentual varia por produto: nem todo item recebe 10% (Bruno, 14/10) | Alta |
-| Todas as formas de pagamento; conta nova e antiga; soma com as promoções do site | condicao_comercial_volatil | Bruno, 14/10/2026 | 2026-10-14 | 2026-11-14 | Nenhuma exclusão vista nas regras | Alta |
-| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-10-14 | 2026-11-14 | A atribuição é pelo cupom | Alta |
+| Cupom `MAX10EMCASACOMCECILIA`: até 10% OFF | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `max-titanium`) | 2026-12-05 | 2027-01-05 | O percentual varia por produto: nem todo item recebe 10% (Bruno, 14/10) | Alta |
+| Todas as formas de pagamento; conta nova e antiga; soma com as promoções do site | condicao_comercial_volatil | Bruno, 14/10/2026 | 2026-12-05 | 2027-01-05 | Nenhuma exclusão vista nas regras | Alta |
+| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-12-05 | 2027-01-05 | A atribuição é pelo cupom | Alta |
 
 Teste de checkout em 2026-10-14 (prints do Bruno, guardados para o futuro artigo de como usar):
 Top Whey 3W 900 g em promoção, de R$ 273,55 por R$ 189,00, e dois brindes no carrinho; com o cupom,
@@ -49,7 +49,7 @@ Pagamento, frete e brindes publicados pela loja (relidos em `2026-11-30`, ver [[
 ## 3. Alertas Editoriais
 
 - **Proteína por dose (23/10/2026):** vale a tabela nutricional, não o texto da página. O Top Whey 3W "+ Sabor" (Brigadeiro) tem 25 g em 40 g na tabela, e a página diz 26 g. As tabelas ficam na última imagem da galeria (`...-Tabela-Nutricional`).
-- A Max não vende whey zero lactose: o "Zero Lactose" do menu é o Mass Titanium 17500 (hipercalórico).
+- A Max não vende **whey** de soro zero lactose (todos declaram lactose): o "Zero Lactose" tradicional do menu é o hipercalórico Mass Titanium 17500, e em dezembro de 2026 a marca lançou o `Fruit Juice Protein 900 g` (proteína bovina hidrolisada sem lactose).
 Nos artigos deste parceiro, usar `affiliate: "max-titanium"` e link relativo para
 `/cupons/max-titanium`, conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`. Nunca prometer 10% em todo
 produto. Os artigos de onboarding passam primeiro pela pauta (Job 1) e depois pela sessão de
@@ -68,3 +68,7 @@ artigos (Bruno, 14/10/2026).
 
 Os logos estão no CDN e no mapa de entrega. Para trocar um logo, criar arquivo com nome novo,
 conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+- **2026-12-05 (`1-bruto/20261205-reforco/`, `[[max-titanium-reforco-fatos-0512]]`):**
+  - Pós-*Max November* confirmado (sem banner sazonal datado): `Top Whey 3W + Sabor 900 g` manteve `R$ 189,00 -> R$ 172,25` (`-R$ 16,75`), `Kit 2x Whey Pro 1 kg` caiu para `R$ 169,80 -> R$ 166,40` com o código (oferta até `15/12`; avulso a `R$ 126,20`), e nas creatinas sem sabor (`5 g = 5.000 mg` em todas as tabelas) a `Creatina 1 kg` (`R$ 119,90 -> R$ 117,50`, `R$ 113,98` Pix) assumiu o menor custo por grama (`150 g` `R$ 38,89 -> R$ 38,11`; `300 g` `R$ 59,90 -> R$ 58,70`; `Creapure 250 g` `R$ 139,89 -> R$ 137,09`; `100 g` e `500 g` esgotados na data).
+  - Reclame Aqui `01/06 a 30/11/2026`: `Boa 7,9/10` nos 6 meses (`370` recebidas, `97,3%` respondidas, `84,5%` resolvidas, `67%` voltariam, `6,79`, `8d 15h`), `7,4` em 12m, `7,6` em 2025 e `7,5` no Geral (`28,87%` atraso na entrega).
