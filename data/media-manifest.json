@@ -276157,6 +276157,190 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20276,
+      "sha256": "36bcca925eefd8ef30862ebfe6453138609703847508017bf1c82b287a4016a6",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 140,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386187,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/36bcca925eefd8ef30862ebfe6453138609703847508017bf1c82b287a4016a6/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/36bcca925eefd8ef30862ebfe6453138609703847508017bf1c82b287a4016a6/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.823Z",
+      "verification_etag_or_digest": "36bcca925eefd8ef30862ebfe6453138609703847508017bf1c82b287a4016a6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43540,
+      "sha256": "95f9ace106f09f1fa52ee528ae6fc9c876b20232277ee44ae4e5549ac02fd0cc",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 132,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386179,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/95f9ace106f09f1fa52ee528ae6fc9c876b20232277ee44ae4e5549ac02fd0cc/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/95f9ace106f09f1fa52ee528ae6fc9c876b20232277ee44ae4e5549ac02fd0cc/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "95f9ace106f09f1fa52ee528ae6fc9c876b20232277ee44ae4e5549ac02fd0cc",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 22268,
+      "sha256": "af476eb6b76a2ddbd5a279218401307c02eaba5f115863da74efe8edc7dc8d0d",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 209,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386256,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/af476eb6b76a2ddbd5a279218401307c02eaba5f115863da74efe8edc7dc8d0d/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/af476eb6b76a2ddbd5a279218401307c02eaba5f115863da74efe8edc7dc8d0d/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "af476eb6b76a2ddbd5a279218401307c02eaba5f115863da74efe8edc7dc8d0d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29108,
+      "sha256": "2ed99d662b0d4fc9c32e2f3824c8083b0ed5341b9787675a92858ef004301f42",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 217,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386264,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2ed99d662b0d4fc9c32e2f3824c8083b0ed5341b9787675a92858ef004301f42/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2ed99d662b0d4fc9c32e2f3824c8083b0ed5341b9787675a92858ef004301f42/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "2ed99d662b0d4fc9c32e2f3824c8083b0ed5341b9787675a92858ef004301f42",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
       "media_kind": "image",
@@ -276208,6 +276392,144 @@
       "uploaded_at": null,
       "verified_at": "2026-12-01T16:54:01.238Z",
       "verification_etag_or_digest": "1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 41070,
+      "sha256": "ac8a3d3f09df7cde4937cda5c1b8cf288ef58c7ddcdbb85d388ff35805bc560f",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 164,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386211,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ac8a3d3f09df7cde4937cda5c1b8cf288ef58c7ddcdbb85d388ff35805bc560f/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ac8a3d3f09df7cde4937cda5c1b8cf288ef58c7ddcdbb85d388ff35805bc560f/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "ac8a3d3f09df7cde4937cda5c1b8cf288ef58c7ddcdbb85d388ff35805bc560f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34632,
+      "sha256": "5125c85737539b5af97bb1831f3aca2fadfc6fc581652c27d36aebb8b9a9d690",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 156,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386203,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5125c85737539b5af97bb1831f3aca2fadfc6fc581652c27d36aebb8b9a9d690/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5125c85737539b5af97bb1831f3aca2fadfc6fc581652c27d36aebb8b9a9d690/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "5125c85737539b5af97bb1831f3aca2fadfc6fc581652c27d36aebb8b9a9d690",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 19588,
+      "sha256": "dd5624dae01084e83a384f173c8da20595c31ffa05b78f92dc0b3fbce8ffdf8e",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 148,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386195,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dd5624dae01084e83a384f173c8da20595c31ffa05b78f92dc0b3fbce8ffdf8e/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dd5624dae01084e83a384f173c8da20595c31ffa05b78f92dc0b3fbce8ffdf8e/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "dd5624dae01084e83a384f173c8da20595c31ffa05b78f92dc0b3fbce8ffdf8e",
       "verification_status": "verified"
     },
     {
@@ -276576,6 +276898,98 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/sandalia-branca-arlene-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-branca-arlene-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 11858,
+      "sha256": "4ed3781a021fdd7055f563173da82485e453c9248d1647806657677003eb2715",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-branca-arlene-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-branca-arlene-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 130,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-arlene-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386486,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-arlene-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4ed3781a021fdd7055f563173da82485e453c9248d1647806657677003eb2715/sandalia-branca-arlene-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4ed3781a021fdd7055f563173da82485e453c9248d1647806657677003eb2715/sandalia-branca-arlene-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "4ed3781a021fdd7055f563173da82485e453c9248d1647806657677003eb2715",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 12562,
+      "sha256": "91ca365290f01a0de99558ebdecb979b6d42a711d45279ee326a449fc0894953",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 114,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386470,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/91ca365290f01a0de99558ebdecb979b6d42a711d45279ee326a449fc0894953/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/91ca365290f01a0de99558ebdecb979b6d42a711d45279ee326a449fc0894953/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "91ca365290f01a0de99558ebdecb979b6d42a711d45279ee326a449fc0894953",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
       "local_url": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
       "media_kind": "image",
@@ -276627,6 +277041,98 @@
       "uploaded_at": null,
       "verified_at": "2026-12-01T17:05:20.138Z",
       "verification_etag_or_digest": "d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 27226,
+      "sha256": "2837e2cddd6365d017265e72537f2ef8cf2412ee1b731a57df59b11983e580b0",
+      "width": 900,
+      "height": 1308,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 192,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-keefa-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386548,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-keefa-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2837e2cddd6365d017265e72537f2ef8cf2412ee1b731a57df59b11983e580b0/sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2837e2cddd6365d017265e72537f2ef8cf2412ee1b731a57df59b11983e580b0/sandalia-dourada-keefa-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "2837e2cddd6365d017265e72537f2ef8cf2412ee1b731a57df59b11983e580b0",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29458,
+      "sha256": "3a45a8cd0936f0858455e51835a4fad6f99701b6d59fb8411c839ed460cc9bb1",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 176,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386532,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3a45a8cd0936f0858455e51835a4fad6f99701b6d59fb8411c839ed460cc9bb1/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3a45a8cd0936f0858455e51835a4fad6f99701b6d59fb8411c839ed460cc9bb1/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "3a45a8cd0936f0858455e51835a4fad6f99701b6d59fb8411c839ed460cc9bb1",
       "verification_status": "verified"
     },
     {
@@ -276738,6 +277244,144 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 23498,
+      "sha256": "a1f761d2f7848e549b445d3052325313467d6dc7f1f1385c88b77349a8208b80",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 246,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386602,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a1f761d2f7848e549b445d3052325313467d6dc7f1f1385c88b77349a8208b80/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a1f761d2f7848e549b445d3052325313467d6dc7f1f1385c88b77349a8208b80/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "a1f761d2f7848e549b445d3052325313467d6dc7f1f1385c88b77349a8208b80",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 19602,
+      "sha256": "cdfb24c338474b76b7d7f59ccb83319b17d09c506e0e9e344db0aad421674440",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 238,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386594,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cdfb24c338474b76b7d7f59ccb83319b17d09c506e0e9e344db0aad421674440/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cdfb24c338474b76b7d7f59ccb83319b17d09c506e0e9e344db0aad421674440/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "cdfb24c338474b76b7d7f59ccb83319b17d09c506e0e9e344db0aad421674440",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 8384,
+      "sha256": "65aee7e4c9211b2b6e0dfeba9e400fec9c02f6652743eb77f1f73eaeceb35d86",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 300,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386656,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/65aee7e4c9211b2b6e0dfeba9e400fec9c02f6652743eb77f1f73eaeceb35d86/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/65aee7e4c9211b2b6e0dfeba9e400fec9c02f6652743eb77f1f73eaeceb35d86/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "65aee7e4c9211b2b6e0dfeba9e400fec9c02f6652743eb77f1f73eaeceb35d86",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
       "local_url": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
       "media_kind": "image",
@@ -276789,6 +277433,52 @@
       "uploaded_at": null,
       "verified_at": "2026-12-01T17:05:20.138Z",
       "verification_etag_or_digest": "17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14730,
+      "sha256": "09be432284f3d3bb2c8acbf82832ea7edba3c375238b1ab0a3afa55033aceb38",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 308,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386664,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/09be432284f3d3bb2c8acbf82832ea7edba3c375238b1ab0a3afa55033aceb38/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/09be432284f3d3bb2c8acbf82832ea7edba3c375238b1ab0a3afa55033aceb38/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T23:32:35.824Z",
+      "verification_etag_or_digest": "09be432284f3d3bb2c8acbf82832ea7edba3c375238b1ab0a3afa55033aceb38",
       "verification_status": "verified"
     },
     {
