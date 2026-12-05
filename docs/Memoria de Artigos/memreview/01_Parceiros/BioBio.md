@@ -58,3 +58,7 @@ de origem natural e veganos (BioBio Cosméticos Naturais LTDA, CNPJ 50.300.951/0
 | `/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp` | Capa da BI11 (lote `docs/auditoria-capas/lote-20261204-biobio-bi11`): recorte da foto oficial da base, do BBS e do pó, com o logo da BioBio; aprovada pelo Bruno em 04/12/2026 | Capa de `po-translucido-biobio-fps-42` (#1778) | Foto oficial da loja |
 
 Para trocar um logo, criar arquivo com nome novo, conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+## Teste de 04/12/2026
+
+Handoff de outra sessão, aplicado com o GO do Bruno em 04/12 (PR da sessão de /cupons): no checkout `seguro.biobio.com.br`, o EMCASABIOBIO levou o Trio Essencial BioBio de R$ 299,70 a R$ 269,73 (−R$ 29,97, 10%) e o Leve 2 do Sunnature Facial FPS 30 de R$ 219,80 a R$ 197,82 (−R$ 21,98), com o aviso de 10% de cashback nos dois. Parcelamento: até 3x sem juros na home e nas fichas em 04/12 (era 8x). O `metaTitle` perdeu o "+ cashback" (634 px com o mês); o cashback segue na `metaDescription`.

@@ -6626,7 +6626,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'protetor solar, maquiagem com FPS e skincare da BioBio, inclusive os produtos em promoção',
     longDescription:
       'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num carrinho com protetor solar em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
-    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF + cashback',
+    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BioBio: EMCASABIOBIO dá 10% OFF em protetor solar e maquiagem com FPS, soma com promoção e com o cashback da loja. Testado no checkout.',
@@ -6641,11 +6641,11 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix e nas outras formas de pagamento; desconto próprio no Pix é critério da loja' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis para o Sul e o Sudeste acima de R$ 279, segundo a loja; abaixo disso e nas outras regiões, o frete sai pelo CEP' },
     ],
-    paymentPerks: ['Até 8x sem juros no cartão de crédito'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    paymentPerks: ['Até 3x sem juros no cartão de crédito'],
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Num carrinho com um conjunto de protetores Sunnature FPS 30 e um Bastão Antioleosidade, o EMCASABIOBIO tirou R$ 39,87. O resumo mostrou R$ 398,65 em produtos e total de R$ 358,79 antes do frete. O aviso de 10% de cashback continuou no checkout.',
+      'No checkout do site oficial, o EMCASABIOBIO tirou R$ 29,97 do Trio Essencial BioBio, que passou de R$ 299,70 para R$ 269,73, e R$ 21,98 do Leve 2 do Sunnature Facial FPS 30, que passou de R$ 219,80 para R$ 197,82. Nos dois carrinhos, o aviso de 10% de cashback para a próxima compra continuou no checkout.',
     codeInstructions: [
       'Copie o código EMCASABIOBIO no card acima.',
       'Acesse o site oficial da BioBio pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6658,7 +6658,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASABIOBIO dá na BioBio?',
         answer:
-          '10% OFF nos produtos do site oficial. Num carrinho de R$ 398,65, o resumo da compra mostrou R$ 39,87 na linha Cupom de desconto.',
+          '10% OFF nos produtos do site oficial. No nosso teste mais recente, o Trio Essencial BioBio passou de R$ 299,70 para R$ 269,73, com R$ 29,97 na linha Cupom de desconto.',
       },
       {
         question: 'O cupom BioBio vale na primeira compra?',
