@@ -357,7 +357,7 @@ Ficaram sem dado, por leitura que não fechou. Reler na rodada de 01/12/2026:
   no ar, e Probiótica, Max Titanium, Mais Mu, Black Skull, Toda Up e Dr. Peanut mandam conferir o carrinho:
   testar na semana da Black Friday e trocar a resposta pelo resultado. O guia `black-friday-<loja>` responde a
   mesma coisa pela pergunta com o código; mudou um, conferir o outro.
-- **Parcelamento:** Max Titanium (3x sem juros no produto, 6x na descrição da página), Dr. Peanut ("em até 4x",
+- **Parcelamento:** Max Titanium (até 6x sem juros, com as parcelas conforme o valor do produto; no `paymentPerks` desde 05/12), Dr. Peanut ("em até 4x",
   sem dizer se é sem juros), Toda Up, Skelt, Dolce Gusto, Insider, Let's Eat It, I Wanna Sleep, HolyFoods e Magalu.
 - **Frete:** I Wanna Sleep (R$ 150 na central de ajuda, R$ 399 na home), Toda Up (faixa de campanha com frete grátis
   em todos os pedidos) e Nestlé Nutre (R$ 200 na home, em campanha). Na Belive, a página de regras de frete põe o RJ
