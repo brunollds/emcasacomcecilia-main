@@ -8,9 +8,9 @@ category: "produtos-experiencias"
 reviewKind: "editorial"
 type: "Experiência Própria"
 anexo_tipo: "nenhum"
-status: "pauta-aprovada"
-responsavel: "Claude"
-proxima_acao: "redacao"
+status: "em-revisao"
+responsavel: "Job-2"
+proxima_acao: "revisao-tecnica"
 bloqueado_por: null
 score_autoridade: 84
 score_conversao: 66
@@ -404,3 +404,298 @@ Originais em `DownloadsLocalSend`, 1080 × 2340, conversa do Bruno com o agente 
 - **Para a revisora técnica, fora do artigo:** "Quero cupom na Amazon" e "Quero cupom Amazon" caíram na busca de produto ("Encontrei 1 opção para…"); "Tem cupom da Amazon?" foi para os cupons. O agente também mandou sozinho um lembrete cinco minutos depois da última resposta ("Ainda posso ajudar com essa busca").
 - **Regra para os prints (Bruno, 05/12):** nome de cupom de outra loja sai borrado; link nosso convertido pode aparecer.
 - **Cartão de destaque:** a correção do nome está pronta no Redesenho e espera o "pode" do Bruno para o PR. Depois do merge e do deploy, o destaque da H23 pode sair em primeira pessoa do Bruno.
+
+---
+
+## Rascunho do Job 2 (05/12/2026, sessão de artigos)
+
+Texto em português, fonte canônica da família. Volta pelo Bruno para a revisão técnica antes do Job 3.
+Os trechos marcados com **[REVISÃO TÉCNICA]** são os que a decisão 3 e a decisão 9 mandam conferir.
+
+**Ficha.**
+- **H1:** Agente de IA no WhatsApp numa VPS da Hostinger: como montei o meu
+- **seoTitle:** Agente de IA no WhatsApp na VPS Hostinger: como fiz (541 px)
+- **description (175 caracteres):** Montei um agente de IA que atende no WhatsApp numa VPS KVM 2 da Hostinger. Conto o que instalei, o que falhou, quanto ele pesa no servidor e o risco de ter o número bloqueado.
+- **metaDescription (143 caracteres):** Com o SONAR20, 20% OFF na VPS da Hostinger onde rodo meu agente no WhatsApp com WAHA. Veja o que instalei, o que falhou e o risco de banimento.
+- **editorialNote:** Uso a VPS da Hostinger desde fevereiro. Compras com o SONAR20 ou pelo link podem me render comissão, sem custo extra para você.
+- **author/authors:** bruno-luiz · **affiliate:** hostinger · **coupon:** SONAR20 · **category:** produtos-experiencias · **reviewKind:** editorial · **type:** Experiência Própria
+- **Sem `emphasis`** até o PR do Redesenho (cartão assinado pelo autor) entrar e ir ao ar. O lugar dele está marcado no capítulo "Vale montar o seu?".
+
+---
+
+# Agente de IA no WhatsApp numa VPS da Hostinger: como montei o meu
+
+## Resposta rápida
+
+Dá para rodar, e sobra servidor: o agente do Sonar de Ofertas atende no WhatsApp desde agosto numa VPS KVM 2 da Hostinger, que sai por R$ 825,41 em 24 meses com o SONAR20. A conexão não é a oficial do WhatsApp e o número pode ser bloqueado: o capítulo "Dá ban?" mostra se vale o risco.
+
+*(57 palavras, sem link e sem negrito.)*
+
+## Uma conversa com o agente
+
+Escrevi "Tem air fryer até 300 reais?" e voltou uma lista de dez opções, todas abaixo do teto, com a loja e o desconto de cada uma. Respondi "1" e chegou o card do produto, com foto, preço e link.
+
+**[Imagem: print _162048, a pergunta e a lista]**
+
+Quem responde é o assistente de compras do Sonar de Ofertas, um agente de IA que eu montei e que roda numa VPS da Hostinger, ao lado do n8n e de outros serviços do site. Aqui conto o que instalei, em que ordem, o que deu errado e quanto ele ocupa do servidor.
+
+## O que o agente faz
+
+O agente faz no WhatsApp o que o site faz na busca: acha a oferta, mostra o cupom e avisa quando o preço cai. São 25 funções. As que mais aparecem na conversa:
+
+- buscar oferta, com teto de preço, e mostrar o card do item escolhido;
+- mostrar o histórico de preço de um produto;
+- criar alerta de preço e lista de desejos;
+- mostrar os cupons de uma loja e os cupons novos;
+- converter o link de uma loja (Amazon, Mercado Livre, KaBuM, Shopee, Magalu e outras) em link de afiliado, inclusive link curto;
+- entender áudio: a pessoa fala, ele transcreve e responde como se fosse texto.
+
+**[Imagem: print _163221, a partir de "Tem cupom da Amazon?", com o nome do cupom borrado]**
+
+A regra do projeto é uma só: a IA entende o pedido, e o código decide preço e link. Quando alguém escreve "quero uma air fryer até 300 reais", a IA só separa o produto e o teto. Preço, link e estoque vêm do catálogo do site, e a IA nunca decide nenhum dos três. É isso que evita resposta inventada.
+
+O código foi escrito com agentes de IA de programação: Claude Code, Codex e Muse. As decisões ficaram comigo: o que o agente pode fazer, em que ordem cada peça entra e quando uma versão vai ao ar. Os testes também: nenhuma etapa seguiu sem eu ver funcionar. **[REVISÃO TÉCNICA: conferir se "as decisões e os testes ficaram comigo" descreve bem a divisão do trabalho.]** Em quatro meses foram 709 versões salvas (commits), cerca de 70 mil linhas sem nenhuma biblioteca de fora e 356 arquivos de teste.
+
+## Como uma mensagem chega e volta
+
+São quatro peças, e só uma delas fala com o WhatsApp.
+
+**[Imagem: desenho do fluxo de uma mensagem]**
+
+1. **O número.** Um WhatsApp Business só do agente, com o WAHA entrando como "aparelho conectado", do mesmo jeito que o WhatsApp Web entra na sua conta.
+2. **O WAHA.** Recebe a mensagem e avisa o agente por um webhook (um aviso automático entre os dois programas), assinado e pela rede interna do servidor.
+3. **O agente.** Confere se o aviso veio mesmo do WAHA, passa pelas travas (robô conversando com robô, consentimento, comandos como "cancelar" e "menu") e, quando é frase livre, pergunta à IA o que a pessoa quer. A IA devolve os campos num formato fixo, conferido por um schema (o molde que diz quais campos a resposta precisa ter). Só então o código faz a busca, o cupom ou o alerta e monta a resposta, com texto e card.
+4. **A volta.** O WAHA envia a resposta para a pessoa.
+
+A peça que você não escreve é o WAHA. O resto é seu: as travas, a conversa com a IA e o que o agente faz com a resposta.
+
+## A VPS que eu uso e quanto ela aguenta
+
+Uma VPS KVM 2 da Hostinger aguenta o agente com folga: ele e o WAHA somam menos de 1 GB dos 8 GB do plano.
+
+Usei: tenho a VPS desde fevereiro, e o agente roda nela desde agosto. Criei a máquina com o modelo de Ubuntu 24.04 com n8n, que já traz o Docker. Além do agente e do WAHA, rodam nela o n8n, um painel e os coletores de ofertas.
+
+**[metrics]**
+- VPS KVM 2: 2 vCPU, 8 GB de memória, 100 GB de disco
+- Agente: 67 MB de memória (limite de 256 MB)
+- WAHA: cerca de 800 MB (limite de 1 GB)
+- Mínimo que o WAHA pede: 2 CPU e 4 GB
+- *Resumo:* memória medida com uma sessão de WhatsApp, no mesmo dia da leitura de preço.
+
+A peça pesada é o WAHA: o agente usa menos de um décimo da memória dele. Pelo mínimo que o próprio WAHA indica, o KVM 1, com 1 vCPU, fica abaixo do que ele pede; o KVM 2 é o primeiro plano que cumpre, e ainda sobra máquina para o n8n. Se a sua automação vai morar no n8n, o [n8n na Hostinger](/reviews/n8n-hostinger-gerenciado-ou-vps) compara o plano gerenciado com a VPS.
+
+**[comparisonTable: VPS da Hostinger, 24 meses]**
+
+| Plano | Recursos | Por mês | Total de 24 meses | Renova por mês |
+|---|---|---|---|---|
+| KVM 1 | 1 vCPU, 4 GB, 50 GB | R$ 29,99 | R$ 719,76 | R$ 59,99 |
+| KVM 2 | 2 vCPU, 8 GB, 100 GB | R$ 42,99 | R$ 1.031,76 | R$ 77,99 |
+| KVM 4 | 4 vCPU, 16 GB, 200 GB | R$ 69,99 | R$ 1.679,76 | R$ 149,99 |
+
+*Legenda:* Preço da vitrine em 05/12, antes do cupom.
+
+Com o SONAR20, o total do KVM 2 de 24 meses cai de R$ 1.031,76 para R$ 825,41 no carrinho. É preço de Black Friday, que a Hostinger mantém até 14/12. Se você ainda está decidindo entre servidor próprio e hospedagem comum, o [VPS ou hospedagem compartilhada](/reviews/vps-ou-hospedagem-compartilhada-qual-escolher) faz essa conta por cenário.
+
+O que fechou a escolha para mim foi a mesma máquina levar tudo. Nos Aplicativos gerenciados da Hostinger, o plano roda um app só, e o SONAR20 não entrou no carrinho; na VPS, o cupom entra e a mesma máquina leva o WAHA, o agente e o n8n. A Hostinger também tem data center de VPS em São Paulo, para quem quer o servidor perto do público daqui.
+
+**[botão sponsored: "Ver os planos VPS com o SONAR20"]**
+
+## Evolution API ou WAHA: o que tentei
+
+Comecei pela Evolution API e terminei no WAHA, que é o que roda até hoje.
+
+Em julho, o plano era a Evolution API em Docker na VPS. Cheguei a prepará-la, com a versão fixada, e não segui com ela. Em agosto, testei a Evolution Go: uma versão deixava conexões abertas no banco de dados, e a anterior ficou estável por 15 minutos, mas, na hora de parear o número, deu erro de cliente desatualizado e não gerou o QR. No mesmo dia, passei para o WAHA, na edição Core, que é gratuita, com o motor GOWS.
+
+A Hostinger oferece os dois caminhos em um clique, no catálogo de aplicativos da VPS: o WAHA, com o motor NOWEB, e a Evolution API, que já vem com banco de dados e cache e conversa com o n8n. Eu instalei o WAHA à mão, com o GOWS. Se for começar hoje, o modelo pronto poupa a instalação; o que vale do meu caso é parear um número de teste antes de escrever qualquer linha do agente.
+
+## Instalação, na ordem em que fiz
+
+Instalei uma peça de cada vez, e só passava para a próxima depois de ver a anterior funcionar, sem mandar mensagem para ninguém.
+
+1. **A VPS,** com o modelo de Ubuntu 24.04 com n8n, que já traz o Docker e o proxy com HTTPS. É a única porta aberta para a internet.
+2. **O WAHA parado.** Um contêiner com o motor GOWS e a imagem presa a uma versão, a porta aberta só dentro do servidor, limite de 1 GB de memória e religamento automático. Rodou mais de uma hora sem sessão nenhuma.
+3. **A configuração do WAHA.** Os nomes estão no quadro abaixo.
+4. **O pareamento.** Um QR só, sessão ativa por meia hora e nenhuma mensagem enviada.
+5. **O primeiro envio,** para um grupo de testes: um card com imagem, conferido no celular.
+6. **O agente,** num contêiner próprio, sem porta aberta. O WAHA avisa o agente pelo webhook assinado, e o agente só aceita aviso que vem de dentro do servidor. Antes de falar com gente, ele rodou com um WhatsApp de mentira.
+7. **A liberação aos poucos:** primeiro o grupo de testes e um usuário, depois todos.
+
+**[accordionBlock: Configurações do WAHA que uso]**
+- **WHATSAPP_DEFAULT_ENGINE:** o motor do WhatsApp; o meu é o GOWS.
+- **WAHA_API_KEY:** a chave que protege a API do WAHA.
+- **WHATSAPP_RESTART_ALL_SESSIONS:** religa a sessão depois que o servidor reinicia.
+- **WAHA_PRINT_QR, WAHA_DASHBOARD_ENABLED e WHATSAPP_SWAGGER_ENABLED:** ligam ou desligam o QR no registro, o painel e a documentação da API.
+- **TZ:** o fuso horário.
+
+**[REVISÃO TÉCNICA: conferir os nomes na documentação do WAHA da versão citada; `WAHA_WORKER_RESTART_SESSIONS` ficou de fora porque a referência não diz o que ele faz.]**
+
+Hoje, cada versão nova do agente é montada na própria VPS. Um script guarda a configuração, troca a versão, confere se ela subiu e, se algo falha, volta sozinho para a anterior. O agente fica cerca de 10 segundos fora do ar. A regra que vale para qualquer instalação: a API do WAHA nunca fica aberta na internet.
+
+## Como conectei o número
+
+Use um número só para o agente: se ele for bloqueado, o seu WhatsApp do dia a dia continua.
+
+O meu é um WhatsApp Business num celular, só para isso. O WAHA entra como mais um aparelho conectado desse número, e o celular precisa continuar com o número ativo. Hoje pareio por código, e não pelo QR: quando troquei de número, o QR venceu antes da leitura, e o código de 8 caracteres funcionou de primeira. No celular, ele fica em Aparelhos conectados, depois Conectar com número de telefone.
+
+Duas coisas derrubam a conexão, e só uma se resolve sozinha.
+
+- **Logout.** Quando troquei de celular, a sessão caiu, e só um pareamento novo resolveu. Religar o WAHA não basta.
+- **Reinício do servidor.** A Hostinger reiniciou a máquina numa manutenção, e o WAHA voltou com a sessão parada: ficou 1h53 sem responder até alguém notar. A correção foi uma linha de configuração, **WHATSAPP_RESTART_ALL_SESSIONS**, que religa as sessões quando o servidor volta.
+
+Desde então, um vigia confere a sessão a cada poucos segundos e, se ela cair sem logout, religa sozinho, até três vezes por dia. Logout ainda pede uma pessoa.
+
+## Qual IA responde: do gratuito ao Claude Haiku
+
+Comecei só com IA gratuita, e ela não aguentou: hoje um modelo pago, o Claude Haiku 5.5, responde primeiro, e os gratuitos ficam de reserva.
+
+Cada teste mediu a mesma coisa: se a resposta voltava no formato que o código entende. O agente precisa disso sempre, porque o código só executa o que passa na conferência.
+
+**[comparisonTable: Modelos que testei]**
+
+| Modelo | Tipo | O que aconteceu | Onde ficou |
+|---|---|---|---|
+| Gemini (Google) | gratuito | 30 falhas seguidas pelo limite de pedidos por minuto; teto de 500 pedidos por dia em cada conta | reserva, e transcreve os áudios |
+| Mistral | gratuito | 47 de 47 pedidos com erro de cota; com o Ministral 3B, 15 de 47 respostas fora do formato; depois, saldo esgotado duas vezes | reserva |
+| Cloudflare Workers AI | gratuito | com o modelo Granite, 39 de 47 respostas fora do formato | reserva, com o Llama 3.1 8B |
+| Claude Haiku 5.5 (Anthropic) | pago | num teste de classificar 90 produtos, formato certo em 85 de 85 e categoria certa em 72 de 74 | primeiro da fila |
+
+O teste do Haiku foi de classificar produtos, não de conversa, mas mediu o que importa aqui: o formato. Os gratuitos falham justo no horário de pico, quando a cota acaba, e erram o formato. Por isso viraram reserva: entram quando o pago falha. OpenRouter e Groq, que também testei na camada gratuita, ficaram de fora por instabilidade.
+
+O pago tem teto: 30 pedidos por minuto e 900 por dia. **[REVISÃO TÉCNICA: a frase a seguir precisa da conferência antes de sair.]** A chave paga da Anthropic faz parte do plano mensal que já uso, e não é um gasto só do agente.
+
+As conversas passam pelo provedor de IA: a Anthropic e, na reserva, o Google, a Mistral e a Cloudflare. O texto de quem conversa não vai para os registros do agente, que guarda os contatos só como código embaralhado (hash).
+
+Dá para começar na camada gratuita para testar. Para atender gente de verdade, conte com um modelo pago na frente e com um teto diário nele.
+
+## O que deu errado, e o que mudei
+
+Quase tudo o que deu errado veio de três coisas: achar que funcionava sem testar com dado real, o reinício do servidor e duas peças escrevendo no mesmo lugar ao mesmo tempo.
+
+**[comparisonTable: O que deu errado]**
+
+| O que aconteceu | O que mudei |
+|---|---|
+| O áudio quebrava: o contêiner não tinha o ffmpeg, o programa que converte o áudio | ffmpeg na imagem, com versão fixa |
+| O WAHA entregou a mensagem, mas demorou mais de 30 segundos para confirmar, e o sistema achou que tinha falhado e parou os envios | demora virou "incerto", e não "falhou" |
+| O servidor reiniciou e a sessão do WhatsApp não voltou | as sessões religam sozinhas, e o vigia confere |
+| A limpeza automática do Docker apagou a versão de reserva, a que serve para voltar atrás | a limpeza poupa as imagens do projeto |
+| Duas partes gravavam no banco ao mesmo tempo, uma linha travou e disparou um falso alarme | o banco espera a outra escrita terminar |
+| Outro robô começou a conversar com o meu: 210 mensagens num dia | trava por contato: 20 respostas em 5 minutos, ou o mesmo texto 3 vezes em 10 minutos, dão 2 horas de silêncio para aquele contato |
+| A API da Anthropic recusava o molde de resposta, e cada conversa caía na reserva sem aviso | molde corrigido |
+| "tv lg" achava 21 ofertas e mostrava 2: a busca não ligava "tv" a "Smart TV" | ordem da busca corrigida |
+
+A primeira causa é a que mais engana. A lista de reservas parecia funcionar porque a primeira IA escondia os defeitos das outras; só o teste de cada uma, sozinha e com mensagem real, mostrou o problema. Antes de abrir para gente de verdade, desligue o servidor e veja se o agente volta sozinho.
+
+## Dá ban? O risco e a via oficial
+
+Pode dar: o WAHA usa o WhatsApp Web, e os termos do WhatsApp não permitem esse uso.
+
+O próprio WAHA avisa que não tem ligação com o WhatsApp e que não garante que o número não seja bloqueado ([documentação do WAHA](https://waha.devlike.pro/docs/overview/introduction/)). Os [termos do WhatsApp](https://www.whatsapp.com/legal/terms-of-service) proíbem acessar o serviço por meios automáticos sem autorização. A Evolution e as outras ferramentas do tipo seguem o mesmo caminho.
+
+Os cuidados que valem para qualquer agente desses, os mesmos que o WAHA recomenda:
+
+- número só para o agente, com um plano B se ele cair;
+- número aquecido antes, com uso normal;
+- nunca começar a conversa nem mandar o que ninguém pediu;
+- variar o texto e o intervalo das mensagens.
+
+A via oficial é a WhatsApp Business Platform, da Meta, cobrada por mensagem pela tabela dela. Se o número for o principal de uma empresa, que atende cliente todo dia, é por ela que eu iria.
+
+## Vale montar o seu?
+
+Vale se você quer um assistente próprio e aceita cuidar do servidor; se o WhatsApp é o canal principal da sua empresa, não.
+
+- **Tem um site ou um canal e quer um assistente próprio:** serve, e um KVM 2 aguenta com folga.
+- **Só quer um assistente pessoal pronto:** o OpenClaw gerenciado da Hostinger resolve sem servidor para cuidar.
+- **Atende clientes no número principal da empresa:** fique na via oficial.
+
+A armadilha é achar que funcionou porque a primeira mensagem saiu. O que derruba um agente desses é o reinício (do servidor, do celular, do contêiner) e a IA gratuita no horário de pico. Monte o seu contando com os dois desde o primeiro dia.
+
+**[Lugar do `emphasis` do Bruno, em primeira pessoa, quando o PR do Redesenho estiver no ar.]**
+
+## Cupom SONAR20 e renovação
+
+O SONAR20 dá 20% no primeiro período de uma compra nova de VPS. Digite o código no carrinho, no campo "Tem um cupom de desconto?", ou entre pelo link dos planos, e confira o total antes de pagar.
+
+A renovação sai pelo preço da tabela, que está no quadro de preços. O [cupom Hostinger](/cupons/hostinger) tem o passo a passo do código, e a [renovação da Hostinger](/reviews/hostinger-renovacao-cupom-sonar20) explica o que acontece quando o plano vence.
+
+**[botão sponsored: "Ver os planos VPS com o SONAR20"]**
+
+## Perguntas frequentes
+
+- Precisa de VPS ou roda em hospedagem comum? Precisa de VPS: o WAHA roda em contêiner Docker, que pede acesso de administrador ao servidor. O capítulo da VPS mostra quanto ele ocupa.
+- Qual plano de VPS basta para um agente no WhatsApp? O KVM 2, com 2 vCPU e 8 GB, é o primeiro que cumpre o mínimo do WAHA e ainda sobra para o n8n.
+- A Hostinger instala o WAHA sozinha? Ela oferece o WAHA em um clique no catálogo da VPS, com o motor NOWEB; eu instalei à mão, com o GOWS.
+- Precisa de um número de WhatsApp separado? Precisa: o número pode ser bloqueado, e o agente entra como aparelho conectado de um celular que fica com o número ativo.
+- Qual é o cupom da Hostinger? O SONAR20, com 20% no primeiro período da compra nova, inclusive na VPS.
+
+## Leve se / Passe se (`decision`)
+
+- **Leve se:** você quer um assistente próprio no WhatsApp e aceita cuidar do servidor. · Você usa um número só para o agente e aceita que ele pode ser bloqueado.
+- **Passe se:** o número é o principal do seu negócio: aí o caminho é a via oficial do WhatsApp. · Você não quer manutenção: um logout ou um reinício pedem alguém por perto.
+
+---
+
+### Plano de imagens
+
+| Onde | O que mostra | Origem | Alt (sugestão) | Legenda |
+|---|---|---|---|---|
+| Capa | Logo da Hostinger, "Agente de IA no WhatsApp" e o SONAR20, painel verde | Job 6, uma por idioma | Capa com o logo da Hostinger e o código SONAR20 | — |
+| "Uma conversa com o agente" | Print _162048: a pergunta "Tem air fryer até 300 reais?" e a lista | Print do Bruno; cortar a barra de status, o campo de mensagem e a foto cortada no fim | Conversa no WhatsApp em que o assistente responde a um pedido de air fryer com uma lista de opções e preços | Conversa de teste com o assistente do Sonar de Ofertas. |
+| "O que o agente faz" | Print _163221 a partir de "Tem cupom da Amazon?" | Print do Bruno; borrar NATALPRIME20; o `link.amazon` fica | Pedido de cupom da Amazon no WhatsApp e a resposta com o link da página de cupons | Conversa de teste com o assistente do Sonar de Ofertas. |
+| "O que o agente faz" (opcional) | Print _162058: o card da air fryer | Print do Bruno; borrar IMPERDIVEL30; cortar antes de "Quero cupom na Amazon" | Card de oferta no WhatsApp com foto, preço e link do produto | Conversa de teste com o assistente do Sonar de Ofertas. |
+| "Como uma mensagem chega e volta" | Desenho do fluxo: WhatsApp → WAHA → agente → IA → resposta | Feito por nós, sem nome de contêiner, porta ou endereço | Desenho do caminho de uma mensagem do WhatsApp até a IA e de volta | Caminho de uma mensagem no agente. |
+
+Nenhuma foto com link de afiliado. Preparo dos prints (corte, borrão, EXIF, WebP) pelo agente de mídia e pelo `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+### Datas no corpo
+
+Duas: "05/12" na legenda da tabela de preço e "14/12" no fim da Black Friday (campanha). O resto vai por mês ("em julho", "em agosto", "desde fevereiro").
+
+### Universal ou por mercado (para o Job 4)
+
+- **Por mercado:** a tabela de preço, o total com o SONAR20, o fim da Black Friday, o data center de São Paulo (fora do PT, dizer só que há data center em várias regiões, ou omitir), o nome do campo do cupom ("Have a coupon code?" fora do PT) e os nomes do menu do WhatsApp (no idioma do aplicativo).
+- **Universal:** a stack, a ordem das tentativas, os testes de IA, as falhas, o risco de ban e a via oficial.
+
+### Matriz de claims do rascunho
+
+| Afirmação | Rótulo | Fonte | Status |
+|---|---|---|---|
+| VPS KVM 2 desde fevereiro; agente nela desde agosto | Usei: | Decisões do Bruno 1; referência, seção 1 | ok |
+| 2 vCPU, 8 GB, 100 GB; modelo Ubuntu 24.04 com n8n; Docker | Usei: | Referência, seções 3 e 4 | ok |
+| Agente 67 MB (limite 256 MB); WAHA ~800 MB (limite 1 GB) | Usei: | Referência, seção 3 (medido em 05/12) | ok |
+| WAHA pede no mínimo 2 CPU e 4 GB | O WAHA informa | waha.devlike.pro/docs/overview/faq/ (briefing, 05/12) | ok |
+| Preços KVM 1, 2 e 4 | A loja informa | /br/servidor-vps, relido em 05/12 (KVM 4 mudou desde o briefing: R$ 69,99, R$ 1.679,76) | ok |
+| KVM 2 24 meses com SONAR20: R$ 825,41 | Visto no carrinho | Teste de 29/11 (dossiê), mesmo preço de tabela em 05/12 | ok |
+| Black Friday até 14/12 | A loja informa | hostinger.com/br/black-friday (content/campanhas/hostinger-black-friday-2026.json) | ok |
+| Aplicativos gerenciados: um app só; SONAR20 não entrou | Teste nosso | Briefing, seção 9 (teste de 29/11) | ok |
+| Data center de VPS em São Paulo | A loja informa | Blog da Hostinger (14/12/2022); /br/servidor-vps lista o Brasil | ok |
+| Evolution API em julho, preparada, abandonada | Usei: | Referência, seção 8 | ok |
+| Evolution Go: vazamento numa versão; a outra 15 min estável, erro de cliente desatualizado, sem QR; WAHA no mesmo dia | Usei: | Referência, seção 8 (dois fatos em sequência, sem causa) | ok |
+| WAHA Core gratuito, motor GOWS | Usei: | Referência, seção 3 | ok |
+| Hostinger vende WAHA (NOWEB) e Evolution API (com Postgres e Redis, compatível com n8n) em um clique | A loja informa | /br/vps/docker/waha e /br/vps/docker/evolution-api (briefing, 05/12) | ok |
+| Passos da instalação, 75 min inerte, QR único, 30 min, card no grupo de testes, transporte falso, liberação gradual | Usei: | Referência, seção 4 | ok |
+| Deploy com rollback, ~10 s fora do ar | Usei: | Referência, seções 4 e 10 | ok |
+| Nomes das configurações do WAHA | Usei: | Referência, seção 4; conferir na doc | revisão técnica |
+| Número dedicado, código de 8 caracteres, QR venceu na troca de número | Usei: | Referência, seção 5 | ok |
+| Logout ao trocar de celular; reboot da Hostinger, 1h53 | Usei: | Referência, seções 5 e 10 | ok |
+| Vigia: religa até 3 vezes por dia, logout pede pessoa | Usei: | Referência, seção 5 | ok |
+| Testes dos gratuitos (30 falhas, 47/47, 39/47, 15/47; 500 por dia; saldo esgotado duas vezes) | Usei: | Referência, seção 6 | ok |
+| Haiku: 85/85, 72/74, teste de classificar 90 produtos | Usei: | Referência, seção 6 | ok |
+| OpenRouter e Groq fora por instabilidade | Usei: | Referência, seção 8 | ok |
+| Teto de 30/min e 900/dia | Usei: | Referência, seção 6 | ok |
+| Chave paga no plano mensal | — | Decisão 3 do Bruno | revisão técnica |
+| Conversas passam pelo provedor; texto fora do log; contatos em hash | Usei: | Referência, seções 7 e 9 | ok |
+| 25 funções; conversão de link (lojas) e áudio | Usei: | Referência, seção 7 | ok |
+| Código com Claude Code, Codex e Muse; decisões e testes com o Bruno | Usei: | Referência, seção 12; decisão 9 | revisão técnica |
+| 709 commits em ~4 meses; ~70 mil linhas; zero dependências; 356 arquivos de teste | Usei: | Referência, seção 3 | ok |
+| Tabela de falhas | Usei: | Referência, seções 6, 7 e 8 | ok |
+| WAHA não afiliado e sem garantia contra bloqueio; recomendações de uso | O WAHA informa | waha.devlike.pro (introdução e "How to avoid blocking") | ok |
+| Termos do WhatsApp vedam acesso automatizado sem autorização | Os termos dizem | whatsapp.com/legal/terms-of-service | ok |
+| Via oficial cobrada por mensagem | A Meta informa | developers.facebook.com/docs/whatsapp/pricing | ok |
+
+### Achados para a revisora técnica (fora do artigo)
+
+- "Quero cupom na Amazon" cai na busca de produto; "Tem cupom da Amazon?" vai para os cupons.
+- O agente mandou sozinho um lembrete cinco minutos depois da última resposta.
+- Desde a versão 2026.6.1, o WAHA Plus foi incorporado ao Core: "Core × Plus" deixou de existir.
