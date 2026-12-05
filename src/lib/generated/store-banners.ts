@@ -130,6 +130,7 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "70%"
     },
+    "endsAt": "2026-12-10T23:59:59-03:00",
     "copy": {
       "pt": {
         "headline": "Cyber Week da BioBio: até 70% OFF",
@@ -138,7 +139,7 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de biobio.com.br (\"Cyber Week até 70% OFF\", \"Frete grátis Sul Sudeste, compras acima de 279,00\") e página /collections/cyber-week (\"A Cyber Week BioBio vai de 1 a 10 de dezembro de 2026, com descontos de até 70% OFF em produtos e kits.\"), lidos no navegador em 04/12/2026 (capturas biobio-home-cyber-week-0412.webp e biobio-colecao-cyber-week-0412.webp). Sem endsAt para reconferência em 11/12.",
+    "source": "Banner da home de biobio.com.br (\"Cyber Week até 70% OFF\", \"Frete grátis Sul Sudeste, compras acima de 279,00\") e página /collections/cyber-week (\"A Cyber Week BioBio vai de 1 a 10 de dezembro de 2026, com descontos de até 70% OFF em produtos e kits.\"), lidos no navegador em 04/12/2026 (capturas biobio-home-cyber-week-0412.webp e biobio-colecao-cyber-week-0412.webp).",
     "verifiedAt": "2026-12-04"
   },
   {
