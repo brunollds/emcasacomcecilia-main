@@ -72,7 +72,7 @@
       "heading": "Festa, pele e tom: o que decide a base",
       "paragraphs": [
         "O tom da pele decide a base antes do nome da linha. Nas duas lojas, é na ficha de cada produto que se confere o tom antes de pagar.",
-        "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. A BioBio vende a base em bastão em seis tons. O link de cada produto leva à lista de tons."
+        "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. Na BioBio, o seletor da base em bastão lista oito tons, com seis descritos na página “Encontre seu tom”. O link de cada produto leva à lista de tons."
       ],
       "images": [
         {
@@ -103,7 +103,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Preços exibidos na releitura de 03/12; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+        "caption": "Preços exibidos nas releituras de 03/12 (Océane) e 04/12 (BioBio); não usamos o preço riscado. O que está entre aspas vem da ficha da loja.",
         "headers": [
           "Produto",
           "Loja",
@@ -132,13 +132,13 @@
           [
             "Base Multifuncional em Bastão com Protetor FPS 33, 14 g",
             "BioBio",
-            "R$ 109,90",
+            "R$ 119,90",
             "“FPS 33 e UVA 25”; “Toque seco”"
           ],
           [
             "Protetor Solar 100% Físico e Mineral FPS 30, 50 g",
             "BioBio",
-            "R$ 111,92",
+            "R$ 125,90",
             "“FPS 30 e UVA 16”; “Toque seco”"
           ],
           [
@@ -150,7 +150,7 @@
           [
             "Pó Translúcido Facial Sunnature FPS 42",
             "BioBio",
-            "R$ 114,31",
+            "R$ 116,90",
             "Na página da base, a loja diz que ele “reaplica a proteção sem desmanchar a maquiagem”"
           ]
         ]
@@ -246,7 +246,7 @@
       "heading": "Código e conta: uma loja de cada vez",
       "paragraphs": [
         "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
-        "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos — confira sempre o total entregue na sacola. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+        "Em conta de um item só na leitura promocional, o pó FPS 42 da BioBio, de R$ 116,90 (tabela R$ 129,90), sai por R$ 105,21 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos — confira sempre o total entregue na sacola. Para os dados de cada marca, veja [a Océane é boa?](/reviews/oceane-e-boa) e [BioBio Cosméticos é boa?](/reviews/biobio-e-boa)."
       ],
       "comparisonTable": {
         "headers": [
@@ -291,10 +291,10 @@
         "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
         "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
         "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na sacola e também somou ao progressivo de três itens selecionados; como o mínimo de frete grátis e brindes conta depois dos descontos, confira o total na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
-        "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
+        "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio descreve seis dos oito tons listados no seletor da base (os dois mais escuros seguiam indisponíveis na última leitura).",
         "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
       ]
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

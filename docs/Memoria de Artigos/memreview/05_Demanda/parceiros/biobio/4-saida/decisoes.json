@@ -18,10 +18,10 @@
     "evidencia": "autocompletar de 27/11 (\"biobio ou ollie\" e \"ollie ou biobio\"); Trends com a âncora pink cheeks; GO de 27/11 registrado na Fila; PR #1538"
   },
   "op-biobio-0004": {
-    "decisao": "adiada: BI11, pós faciais com FPS (solto translúcido FPS 42 contra compacto, por formato, acabamento declarado e preço por grama), para a próxima rodada",
-    "data": "2026-11-27",
-    "execucao": "pendente: no estoque da Fila; reler preço e ficha do pó depois da Black Friday",
-    "evidencia": "Trends de 27/11 (\"po com protetor solar\" e \"protetor solar em pó\" em alta); FONTE.md da coleta"
+    "decisao": "aprovada na opção 4A (04/12): BI11, guia do Pó Translúcido Facial Sunnature FPS 42 (`po-translucido-biobio-fps-42`, seoTitle \"Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?\", 570 px), com quadro comparativo dos dois pós da Ollie no miolo (deixando claro que a Ollie custa menos por grama e sem prometer proteção em 10 segundos)",
+    "data": "2026-12-04",
+    "execucao": "briefing pronto em 02_Artigos/po-translucido-biobio-fps-42.md e na seção 1 da Fila-de-Pautas.md, aguardando redação (Job 2–6)",
+    "evidencia": "1-bruto/20261204-reforco/FONTE.md; 02_Artigos/biobio-reforco-fatos-0412.md; revisões de ChatGPT e Claude consolidadas pelo Bruno em 04/12"
   },
   "op-biobio-0005": {
     "decisao": "em pesquisa: BI10, bases em bastão, até haver produtos comparáveis (o bastão da Océane é maquiagem sem FPS e o bastão com cor da Ollie é vendido como protetor solar)",
@@ -30,9 +30,9 @@
     "evidencia": "Trends de 27/11 (\"base em bastao\", com oceane, boca rosa, dior e ollie nas principais consultas)"
   },
   "op-biobio-0006": {
-    "decisao": "aprovada: releitura pós-campanha antes de trocar as 8x dos artigos (3x sem juros e frete de R$ 9,99 acima de R$ 199 vistos só na campanha)",
-    "data": "2026-11-27",
-    "execucao": "pendente: a loja prorrogou a Black Friday até o fim de 28/11; reler entre 29/11 e 01/12, corrigindo também o \"terminou às 23h59 da sexta-feira\" do FAQ do black-friday-biobio. O que mudar em /cupons/biobio vai à sessão de cupons com o OK do Bruno",
-    "evidencia": "02_Artigos/biobio-bbs-fatos-2811.md (faixa \"PRORROGADO\" ao meio-dia de 28/11); Fila, seção 4"
+    "decisao": "concluída em 04/12: releitura pós-Black Friday e Frente A aplicada nos artigos no ar + banner Cyber Week (`biobio-cyber-week-2026.json`, anunciada de 1 a 10/12, reconferir em 11/12)",
+    "data": "2026-12-04",
+    "execucao": "parcelamento confirmado em 3x sem juros (trocadas as 8x nos 5 artigos e no handoff de /cupons/biobio), frete de R$ 9,99 removido das condições atuais, FAQ e seoTitle (582 px) corrigidos em black-friday-biobio, conclusões ancoradas na tabela com preços de 04/12 como nota datada, aviso curto mantido para #700/#800 ainda esgotados, Reclame Aqui atualizado para Boa 7,4 em 12 meses e malha interna reforçada para BI8, BI9 e NT12",
+    "evidencia": "1-bruto/20261204-reforco/FONTE.md; 02_Artigos/biobio-reforco-fatos-0412.md"
   }
 }

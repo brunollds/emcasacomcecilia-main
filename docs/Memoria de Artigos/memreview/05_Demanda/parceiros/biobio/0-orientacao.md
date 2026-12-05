@@ -27,3 +27,11 @@
   (28/11, para a BI9); dossiê `../../01_Parceiros/BioBio.md`.
 - Decisões e execução: `4-saida/decisoes.json`. Andamento: `DIARIO.md`.
 - Pautas: `../../03_Memoria/Fila-de-Pautas.md` (BI11 e BI10 no estoque; a releitura pós-campanha na seção 4).
+
+---
+
+## Atualização — Segunda rodada enxuta pós-Black Friday (`04/12/2026`)
+
+- **Acervo no ar na abertura (`origin/main` `9c55e96c8`):** `/cupons/biobio` e 11 artigos em PT (os 8 anteriores + `bbs-biobio-blush-batom-sombra-fps-63` [`BI9`], `biobio-ou-ollie` [`BI8`] e o multi-loja `maquiagem-natal-reveillon-oceane-biobio` [`NT12`]).
+- **Fontes e capturas de `04/12`:** `1-bruto/20261204-reforco/FONTE.md` e `leituras.txt`.
+- **Consolidação factual e briefing `BI11`:** `../../02_Artigos/biobio-reforco-fatos-0412.md` e `../../02_Artigos/po-translucido-biobio-fps-42.md`.

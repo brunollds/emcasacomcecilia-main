@@ -13,7 +13,7 @@
   },
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "bodyDatesReason": "campanha",
@@ -24,8 +24,8 @@
   "coupon": "EMCASABIOBIO",
   "affiliate": "biobio",
   "type": "Guia de Black Friday",
-  "title": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
-  "seoTitle": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
+  "title": "Black Friday BioBio 2026 acabou: o que ainda vale com o EMCASABIOBIO?",
+  "seoTitle": "Black Friday BioBio 2026: o que valeu com EMCASABIOBIO",
   "description": "O que a BioBio colocou em oferta na Black Friday, quanto o cupom EMCASABIOBIO tirou nos kits testados, o cashback e a conta contra os itens avulsos.",
   "metaDescription": "O EMCASABIOBIO dá 10% OFF na BioBio, inclusive sobre ofertas e kits da Black Friday. Veja os testes no carrinho, o cashback e as regras de frete.",
   "image": "/images/reviews/biobio/black-friday-biobio-capa-v2.webp",
@@ -52,13 +52,19 @@
     },
     {
       "slug": "base-biobio-bastao-cores"
+    },
+    {
+      "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+    },
+    {
+      "slug": "biobio-ou-ollie"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Na sexta da Black Friday (27/11), a BioBio chegou a até 70% OFF com contador até as 23h59 e parcelamento exibido como “Até 3x sem juros ou até 10x”. Nos nossos testes, o cupom EMCASABIOBIO tirou mais 10% sobre itens e kits promocionais, mantendo o cashback; depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos."
+        "A Black Friday da BioBio chegou a até 70% OFF no fim de novembro, com parcelamento em até 3x sem juros, e o EMCASABIOBIO tirou mais 10% sobre itens e kits promocionais mantendo o cashback. Na sequência, a loja abriu a Cyber Week anunciada de 1 a 10/12 também com até 70% OFF: na releitura de 04/12, o Trio Essencial caiu de R$ 299,70 para R$ 269,73 com o código."
       ]
     },
     {
@@ -123,7 +129,8 @@
         ]
       },
       "postParagraphs": [
-        "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês. Por isso o preço exibido no dia da compra é sempre o que decide."
+        "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês.",
+        "Na releitura pós-Black Friday, em 04/12, a vitrine e a coleção oficial anunciavam a Cyber Week (de 1 a 10/12, até 70% OFF em produtos e kits): o Sunnature Facial saía a R$ 125,90 (ou R$ 109,90 por unidade no Leve 2), a Base FPS 33 a R$ 119,90, o BBS a R$ 74,90 na cor Romã e R$ 89,90 nas demais cores à venda, o Pó FPS 42 a R$ 116,90, a Dupla Make Prática a R$ 199,80 e o Trio Essencial a R$ 299,70. Para comparar fora de campanha, veja [BioBio ou Ollie nos protetores faciais](/reviews/biobio-ou-ollie) e o guia de cores do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
       ],
       "images": [
         {
@@ -152,11 +159,11 @@
     {
       "heading": "Quanto fica com o cupom",
       "paragraphs": [
-        "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto no Black Month quanto na sexta de Black Friday: no Trio Essencial testado em 27/11, o pedido caiu de R$ 269,70 para R$ 242,73 (-R$ 26,97), mantendo o aviso de 10% de cashback.",
-        "Nas linhas marcadas como cálculo na tabela abaixo, aplicamos os mesmos 10% sobre o preço exibido na vitrine — confira sempre a linha de desconto no resumo antes de pagar."
+        "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto em novembro quanto na Cyber Week: no Trio Essencial testado em 04/12, o pedido caiu de R$ 299,70 para R$ 269,73 (-R$ 29,97), e o Leve 2 do Sunnature Facial caiu de R$ 219,80 para R$ 197,82 (-R$ 21,98), mantendo o aviso de 10% de cashback.",
+        "A tabela reúne os testes reais no checkout em cada fase da campanha, sempre antes do frete — confira a linha de desconto no resumo antes de pagar."
       ],
       "comparisonTable": {
-        "caption": "Três testes reais no checkout e dois cálculos sobre os preços de campanha, antes do frete.",
+        "caption": "Testes reais no checkout da BioBio ao longo da Black Friday e da Cyber Week, antes do frete.",
         "headers": [
           "Produto ou kit",
           "Preço na ocasião",
@@ -165,34 +172,34 @@
         ],
         "rows": [
           [
-            "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (teste no checkout em 27/11)",
-            "R$ 269,70",
-            "-R$ 26,97",
-            "R$ 242,73"
+            "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Cyber Week)",
+            "R$ 299,70",
+            "-R$ 29,97",
+            "R$ 269,73"
           ],
           [
-            "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (teste anterior no checkout)",
-            "R$ 104,93",
-            "-R$ 10,49",
-            "R$ 94,44"
+            "[Sunnature Facial FPS 30, Leve 2](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Cyber Week)",
+            "R$ 219,80",
+            "-R$ 21,98",
+            "R$ 197,82"
           ],
           [
-            "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (teste anterior no checkout)",
+            "[Dupla Make Prática com Romã](https://biobio.com.br/products/dupla-make-pratica) (Cyber Week)",
             "R$ 199,80",
             "-R$ 19,98",
             "R$ 179,82"
           ],
           [
-            "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), preço de sexta (cálculo)",
-            "R$ 184,90",
-            "-R$ 18,49",
-            "R$ 166,41"
+            "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (pico da Black Friday)",
+            "R$ 269,70",
+            "-R$ 26,97",
+            "R$ 242,73"
           ],
           [
-            "[BBS](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63), cor Amora (cálculo)",
-            "R$ 59,94",
-            "-R$ 5,99",
-            "R$ 53,95"
+            "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Black Month)",
+            "R$ 104,93",
+            "-R$ 10,49",
+            "R$ 94,44"
           ]
         ]
       },
@@ -208,27 +215,27 @@
       ]
     },
     {
-      "heading": "Kits ou avulso: quando a cor Amora inverte a conta",
+      "heading": "Kits ou avulso: quando uma cor em oferta inverte a conta",
       "paragraphs": [
-        "Na leitura registrada em 27/11, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS:",
-        "Se a escolha fosse o BBS na cor Amora (em oferta avulsa por R$ 59,94) junto de 1 unidade da Base em Bastão (R$ 109,90), comprar os dois avulsos somava R$ 169,84 antes do cupom — R$ 15,06 mais barato que levar o kit fechado de R$ 184,90 (e, na conta com 10% do EMCASABIOBIO, R$ 152,86 nos avulsos contra R$ 166,41 no kit). Já nas demais cores do BBS (a R$ 84,92 cada naquela leitura), os avulsos somavam R$ 194,82 e o kit economizava R$ 9,92 antes do código.",
-        "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote de R$ 269,70 venceu os avulsos mesmo com o BBS Amora (R$ 284,15 separados, ou R$ 309,13 nas demais cores) e caiu para R$ 242,73 com o EMCASABIOBIO no checkout. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política da loja exige todos os itens juntos."
+        "Na sexta da Black Friday, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS: com a Amora em oferta avulsa por R$ 59,94 junto da Base a R$ 109,90, comprar os dois avulsos somava R$ 169,84 antes do código — R$ 15,06 abaixo do kit fechado.",
+        "Na Cyber Week, a inversão trocou de cor: com o BBS Romã a R$ 74,90 e a Base a R$ 119,90, os dois avulsos somaram R$ 194,80 antes do código, R$ 5,00 abaixo dos R$ 199,80 cobrados pela Dupla no checkout (com o EMCASABIOBIO, R$ 175,32 na simulação dos avulsos contra R$ 179,82 testados no kit); já nas cores de R$ 89,90, a Dupla economizou R$ 10,00.",
+        "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote venceu os avulsos nas duas leituras e saiu por R$ 269,73 com o EMCASABIOBIO na Cyber Week. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política exige todos os itens juntos."
       ]
     },
     {
       "heading": "Frete e prazo",
       "paragraphs": [
-        "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279; na campanha registrada na sexta de Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199 (reconferir se continua ativo após o fim da promoção).",
+        "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279. No pico da Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199, mas essa faixa já não aparecia mais na vitrine nem nas fichas na leitura da Cyber Week.",
         "Dois cuidados práticos antes de pagar: primeiro, o botão “Calcular Frete” dentro da página individual do produto simula apenas aquela unidade isolada, ignorando o restante da sacola; segundo, como o checkout em seguro.biobio.com.br só abre o cálculo final de entrega depois da identificação cadastral, não foi possível confirmar sem login se o piso de R$ 279 conta antes ou depois do cupom — confira no resumo após informar o CEP. Os dados de CNPJ e trocas estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF) e, na sexta da Black Friday, chegou a até 70% OFF exibindo “Até 3x sem juros ou até 10x” na home. Depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos.",
-        "O cupom EMCASABIOBIO soma com as ofertas de Black Friday? Soma. Nos nossos testes no checkout oficial, o EMCASABIOBIO tirou mais 10% sobre produtos e kits já remarcados na campanha, mantendo o aviso de 10% de cashback para a próxima compra.",
-        "Até quando foi a promoção de até 70% OFF da BioBio? Ela terminou às 23h59 da sexta-feira da Black Friday, conforme o contador do banner principal registrado na abertura deste guia. Depois desse horário, confira diretamente em biobio.com.br quais descontos e faixas de frete permanecem no ar.",
-        "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial (que baixou de R$ 269,70 para R$ 242,73 no teste). Ainda assim, compare no carrinho o kit contra a soma das cores avulsas: quando um tom específico entra em oferta maior sozinho, como aconteceu com o BBS Amora, os avulsos podem custar menos que a dupla fechada."
+        "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF), chegou a até 70% OFF na Black Friday com parcelamento em até 3x sem juros (ou até 10x) e emendou a Cyber Week em produtos e kits. Confira sempre na página de cada item qual preço segue ativo.",
+        "O cupom EMCASABIOBIO soma com as ofertas da campanha? Soma. Nos testes no checkout oficial tanto na Black Friday quanto na Cyber Week, o EMCASABIOBIO tirou mais 10% sobre produtos, combos Leve 2 e kits já remarcados, mantendo o aviso de 10% de cashback para a próxima compra.",
+        "Até quando foi a promoção de até 70% OFF da BioBio? O contador inicial da sexta-feira da Black Friday foi prorrogado até o fim daquele domingo e, logo depois, a loja abriu a Cyber Week no começo do mês seguinte com descontos de até 70% OFF em produtos e kits. Confira em biobio.com.br qual campanha está no ar hoje.",
+        "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial. Ainda assim, some sempre os avulsos na cor que você quer: quando um tom específico entra em desconto maior sozinho, como aconteceu primeiro com a Amora e depois com a Romã, comprar separado pode sair mais barato que a dupla fechada."
       ]
     }
   ]
