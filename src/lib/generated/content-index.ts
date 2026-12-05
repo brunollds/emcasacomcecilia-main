@@ -288685,13 +288685,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Soma com promoção, kits e Pix?",
         "paragraphs": [
           "O desconto entrou no avulso já remarcado, no pacote [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), na combinação de [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) com [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) e também no pagamento via Pix.",
-          "Nas opções por quantidade na página de cada produto — como 3 meses (90 cápsulas) do [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 do [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps) e Leve 3 e Pague 2 do [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) —, o reteste confirmou os 10% sobre o Laranja Moro de 90 cápsulas; nas demais variantes, confira sempre a linha “Cupom de desconto” no resumo antes de pagar. Veja o [histórico das ofertas da Denavita](/reviews/black-friday-denavita)."
+          "Nas opções por quantidade na página de cada produto, como 3 meses (90 cápsulas) do [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 do [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps) e Leve 3 e Pague 2 do [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) —, o reteste confirmou os 10% sobre o Laranja Moro de 90 cápsulas; nas demais variantes, confira sempre a linha “Cupom de desconto” no resumo antes de pagar. Veja o [histórico das ofertas da Denavita](/reviews/black-friday-denavita)."
         ]
       },
       {
         "heading": "Frete, prazo e parcelamento",
         "paragraphs": [
-          "A faixa do topo da Denavita anuncia frete grátis em compras a partir de R$ 139*, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
+          "A faixa do topo da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
           "O pagamento pode ser em até 12x no cartão ou no Pix, com o EMCASA aplicado nos dois. Mais sobre entrega e atendimento em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
@@ -288721,7 +288721,7 @@ const reviewsChunk2: unknown[] = [
           "Onde coloco o cupom na Denavita? No checkout, abra “Tem um cupom?”, cole EMCASA e clique em “Adicionar”. Confira na linha “Cupom de desconto” se os 10% entraram.",
           "O cupom EMCASA vale no Pix? No nosso teste, o desconto de 10% se manteve quando selecionamos Pix no pedido com Kit Vida Fit e Turbo Metabolismo.",
           "Dá para parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
-          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 139*, com asterisco para regras regionais. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 139, com regras regionais. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "O cupom vale no Mercado Livre? O EMCASA é do site oficial da Denavita: é no checkout da loja, em seguro.denavita.com.br, que o código entra.",
           "O cupom vale no Laranja Moro? Vale: no nosso teste, o [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps) em promoção ganhou os 10%. A conta está no quadro acima, e o produto tem guia próprio: [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ]
@@ -288789,13 +288789,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday 2026 da Denavita já encerrou: a vitrine mantém descontos de até 40% OFF e frete grátis anunciado a partir de R$ 139*, mas o código EMCASA voltou aos 10% OFF regulares no reteste de 04/12 após ter chegado a 15% OFF na sexta da campanha (27/11). Veja abaixo o histórico do que valeu e os preços atuais por pote."
+          "A Black Friday da Denavita acabou, e o EMCASA voltou aos 10% OFF depois de chegar a 15% na campanha. Para quem vai comprar agora, a vitrine segue com descontos de até 40% e frete grátis anunciado a partir de R$ 139, e o código tira mais 10% por cima."
         ]
       },
       {
         "heading": "O que entrou na campanha e o que segue na vitrine",
         "paragraphs": [
-          "Durante novembro, a vitrine da Denavita anunciou até 40% OFF em todo o site — faixa que permaneceu como política padrão após o fim da Black Friday. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) combina descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
+          "Durante novembro, a vitrine da Denavita anunciou até 40% OFF em todo o site, faixa que permaneceu como política padrão após o fim da Black Friday. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) combina descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
         ],
         "bullets": [
           "**Avulsos em promoção.** [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), [Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo) e [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) estiveram entre os itens acompanhados antes e depois da campanha.",
@@ -288876,7 +288876,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Trio de Favoritos ou os três potes separados: pico da Black Friday vs. pós-campanha",
         "paragraphs": [
-          "O [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) — que junta um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas) — manteve o preço de vitrine de R$ 138,90 após a campanha (de R$ 306,10).",
+          "O [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas), manteve o preço de vitrine de R$ 138,90 após a campanha (de R$ 306,10).",
           "No pico da Black Friday, com o EMCASA a 15% OFF, o kit desceu a R$ 118,07 contra R$ 157,00 dos três avulsos na ocasião (R$ 184,70 antes do código). Fora da campanha, como o Trio Magnésio avulso subiu para R$ 69,90 (enquanto a Laranja Moro voltou a R$ 76,90 e o NAC seguiu a R$ 49,90, somando R$ 196,70 nos três potes), o pacote pronto seguiu economizando R$ 52,02 já com os 10% OFF atuais do EMCASA."
         ],
         "comparisonTable": {
@@ -289058,7 +289058,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "Na sexta da Black Friday, a faixa do topo baixou o aviso de frete grátis de R$ 199,90 para R$ 139*, patamar que seguiu anunciado após o encerramento da campanha, conforme as regras da loja. A incidência do piso (antes ou depois do cupom) deve ser conferida ao preencher o CEP no checkout, onde também aparecem o parcelamento em até 12x no cartão e o Pix.",
+          "Na sexta da Black Friday, a faixa do topo baixou o aviso de frete grátis de R$ 199,90 para R$ 139, patamar que seguiu anunciado após o encerramento da campanha, conforme as regras da loja. A incidência do piso (antes ou depois do cupom) deve ser conferida ao preencher o CEP no checkout, onde também aparecem o parcelamento em até 12x no cartão e o Pix.",
           "Algumas variantes de múltiplos potes (como 5 meses de Laranja Moro, 5 unidades de Creatina e 2 ou 3 unidades de Jejoom) também exibem selo próprio de Frete Grátis na página do produto. Dúvidas sobre quem vende e como funciona a entrega estão em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
@@ -289068,7 +289068,7 @@ const reviewsChunk2: unknown[] = [
           "A Black Friday da Denavita já acabou? Sim: os avisos sazonais de Black Friday saíram da vitrine e dos anúncios da marca, mas a loja manteve descontos de até 40% OFF em kits e ofertas por quantidade.",
           "Quanto o cupom EMCASA tira hoje e quanto deu na Black Friday? O código aplica 10% OFF regulares no site oficial (inclusive em avulso promocional, na opção de 90 cápsulas do Laranja Moro, no Trio de Favoritos e no Pix) e chegou temporariamente a 15% OFF no pico da Black Friday. Veja as condições vigentes na página do [cupom Denavita](/cupons/denavita).",
           "O EMCASA soma com combos de vários potes? Na opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos testados, os 10% OFF entraram normalmente no resumo; nas demais opções por quantidade, confira sempre a linha Cupom de desconto antes de pagar.",
-          "Qual é o frete grátis atual da Denavita? A faixa do site segue anunciando frete grátis a partir de R$ 139*, sujeito às regras da loja e ao CEP. Preencha a identificação e o endereço no checkout para confirmar o valor da entrega após aplicar o cupom."
+          "Qual é o frete grátis atual da Denavita? A faixa do site segue anunciando frete grátis a partir de R$ 139, sujeito às regras da loja e ao CEP. Preencha a identificação e o endereço no checkout para confirmar o valor da entrega após aplicar o cupom."
         ]
       }
     ]
@@ -289204,7 +289204,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como comparar um suplemento de laranja moro",
         "paragraphs": [
-          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome — se estiver em dúvida entre cápsula e chá solúvel/infusão, veja também [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha). A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
+          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. Se estiver em dúvida entre cápsula e chá solúvel/infusão, veja também [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha). A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
         ],
         "comparisonTable": {
           "caption": "O que conferir no rótulo de um suplemento de laranja moro e o que a ficha da Denavita informa.",
@@ -289308,7 +289308,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que conferir antes de comprar",
         "paragraphs": [
           "Se você já escolheu esse suplemento, compare o custo e a quantidade com a validade de todos os potes. Para decidir se deve usar, para dúvidas sobre dose ou para conciliar com medicamentos, fale com médico ou nutricionista.",
-          "A loja anuncia frete grátis a partir de R$ 139* na faixa do topo (além do selo de Frete Grátis na variante de 5 meses), conforme as regras do site. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
+          "A loja anuncia frete grátis a partir de R$ 139 na faixa do topo (além do selo de Frete Grátis na variante de 5 meses), conforme as regras do site. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
         ]
       },
       {
@@ -289597,7 +289597,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Trio de Favoritos ou os três potes separados?",
         "paragraphs": [
           "Na vitrine de mais vendidos e nos anúncios da marca, o principal pacote misto é o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta três suplementos para 30 dias cada: um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas).",
-          "No reteste de 04/12 em seguro.denavita.com.br, o kit pronto de R$ 138,90 caiu para R$ 125,01 com os 10% OFF do EMCASA. Somando os três potes avulsos equivalentes pelos preços da vitrine (R$ 76,90 + R$ 49,90 + R$ 69,90 = R$ 196,70, ou R$ 177,03 calculando 10% OFF), o pacote fechado economiza R$ 52,02 antes do frete — além de na simulação anterior com três avulsos diferentes o desconto de Leve 3, Pague 2 da gaveta não ter aparecido no resumo antes da identificação."
+          "No reteste de 04/12 em seguro.denavita.com.br, o kit pronto de R$ 138,90 caiu para R$ 125,01 com os 10% OFF do EMCASA. Somando os três potes avulsos equivalentes pelos preços da vitrine (R$ 76,90 + R$ 49,90 + R$ 69,90 = R$ 196,70, ou R$ 177,03 calculando 10% OFF), o pacote fechado economiza R$ 52,02 antes do frete, além de na simulação anterior com três avulsos diferentes o desconto de Leve 3, Pague 2 da gaveta não ter aparecido no resumo antes da identificação."
         ],
         "comparisonTable": {
           "caption": "Comparação entre o kit Trio de Favoritos testado em seguro.denavita.com.br e a soma dos três potes avulsos equivalentes, antes do frete.",
@@ -289630,7 +289630,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Onde aplicar o cupom, entrega e devolução",
         "paragraphs": [
           "Para usar o código, finalize o carrinho até o checkout em seguro.denavita.com.br, digite o cupom EMCASA da Denavita no campo “Tem um cupom?” e clique em “Adicionar”; o abatimento de 10% aparece na linha “Cupom de desconto” do resumo, funcionando para clientes novos e antigos no cartão em até 12x e também no Pix. Veja o passo a passo de tela em [como usar o cupom Denavita](/reviews/cupom-denavita-como-usar).",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 139*, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
         ]
       },
       {
@@ -289748,7 +289748,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Como conferir a entrega pelo CEP",
         "paragraphs": [
           "Informe o CEP no checkout antes de pagar e guarde a previsão mostrada para o seu pedido. Se estiver comprando para uma data marcada, compare o prazo com o dia em que precisa receber.",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 139*, com asterisco para as regras da loja. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
         ]
       },
       {
@@ -290052,7 +290052,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que conferir antes de fechar o primeiro pedido",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis em compras a partir de R$ 139*, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
+          "A faixa da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
         ],
         "bullets": [
           "**Pagamento.** Até 12x no cartão ou Pix, com o EMCASA aplicado nos dois.",
@@ -290146,7 +290146,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o desconto na primeira compra da Denavita? Use EMCASA para ter 10% OFF no site oficial. Aplique o código em “Tem um cupom?” no resumo do checkout e clique em “Adicionar”.",
           "O cupom Denavita vale para quem já comprou? O EMCASA dá 10% OFF também para quem já é cliente.",
-          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 139*, conforme as regras regionais do site. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 139, conforme as regras regionais do site. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "Posso parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
           "O cupom soma com combos de vários potes? No teste com a opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos, os 10% OFF entraram no resumo; nas demais opções por quantidade, confira a linha “Cupom de desconto” antes de pagar."
         ]
@@ -307406,6 +307406,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -307537,7 +307540,7 @@ const reviewsChunk2: unknown[] = [
           "Criança ou dia de água: [Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50).",
           "Cor cremosa e acabamento mate: [base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), com o [guia da base](/reviews/base-biobio-bastao-cores).",
           "Lábios e bochechas: [BBS (blush, batom e sombra) FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63).",
-          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)."
+          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42), com o guia em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "images": [
           {
@@ -336187,7 +336190,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No magnésio, o Trio Magnésio da Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina (a marca também vende o Bio Magnésio em cápsula vegana a R$ 59,90 — veja [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita)); a Rituária traz 152 mg no frasco atual do 4Mag, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
+          "No magnésio, o Trio Magnésio da Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina (a marca também vende o Bio Magnésio em cápsula vegana a R$ 59,90; veja [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita)); a Rituária traz 152 mg no frasco atual do 4Mag, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
           "No NAC, as fórmulas não são equivalentes: a da Denavita é um polivitamínico com NAC; a da Rituária, NAC com dois minerais. A ficha da Denavita imprime “150 mg” de iodo, mas a unidade deve ser conferida no rótulo. A página também traz valores diferentes de NAC: 600 mg por cápsula no texto e 300 mg de L-cisteína na fórmula."
         ],
         "images": [
@@ -336433,7 +336436,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Frete grátis",
-              "A partir de R$ 139*, conforme a faixa da loja",
+              "A partir de R$ 139, conforme a faixa da loja",
               "De R$ 159,90 a R$ 189,90, conforme a região do CEP"
             ],
             [
@@ -336693,7 +336696,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Antes de comprar",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 139*, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ],
         "checklist": {
           "title": "Antes de pagar",
@@ -351694,6 +351697,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -351724,7 +351730,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Bastões de cuidado facial:** Bastão Antimarcas, Bastão Anti Inchaço e Bastão Antioleosidade, vendidos avulsos ou juntos no Trio Anti.",
           "**Proteção solar Sunnature:** o Sunnature Facial tem FPS 30, UVA 16 e 99,01% de ingredientes de origem natural.",
-          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e Pó Translúcido Sunnature FPS 42."
+          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e [Pó Translúcido Sunnature FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "postParagraphs": [
           "Para ler os detalhes técnicos dos filtros solares e a comparação com concorrentes, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom), [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo) e [BioBio ou Ollie](/reviews/biobio-ou-ollie). Já as nuances de cor estão nos guias da [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
@@ -359650,7 +359656,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por dia: tabela cheia, oferta e código EMCASA na Denavita",
         "paragraphs": [
-          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, aplicamos os 10% OFF regulares do código EMCASA na Denavita (confirmados no checkout em 04/12 para 1 pote e para a opção de 3 meses, e calculados para a de 5 meses — confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto antes de pagar). Não temos parceria nem cupom para a Desinchá."
+          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, aplicamos os 10% OFF regulares do código EMCASA na Denavita (confirmados no checkout em 04/12 para 1 pote e para a opção de 3 meses, e calculados para a de 5 meses: confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto antes de pagar). Não temos parceria nem cupom para a Desinchá."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela e valores à vista nas lojas oficiais em 04/12, antes do frete (Desinchá ainda em campanha prorrogada). Na Denavita, a coluna final traz os 10% do EMCASA.",
@@ -359730,7 +359736,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,31 contra R$ 3,81 do Moro HD) e amplia a diferença nas opções de 3 e 5 meses (R$ 1,54 e R$ 1,38 contra R$ 3,11), além de anunciar frete grátis a partir de R$ 139* na faixa da loja (e selo de Frete Grátis na opção de 5 meses), enquanto a Desinchá exige acima de R$ 299.",
+          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,31 contra R$ 3,81 do Moro HD) e amplia a diferença nas opções de 3 e 5 meses (R$ 1,54 e R$ 1,38 contra R$ 3,11), além de anunciar frete grátis a partir de R$ 139 na faixa da loja (e selo de Frete Grátis na opção de 5 meses), enquanto a Desinchá exige acima de R$ 299.",
           "Contra o chá em sachê, 1 unidade diária da Desinchá em oferta (200 mg de extrato, a R$ 1,87 por dia no avulso) custa menos que 1 pote isolado da Denavita, mas fica acima das opções de 3 e 5 meses da parceira com o EMCASA (R$ 1,54 e R$ 1,38). Com 2 sachês ao dia (que somam 400 mg de extrato, segundo a Desinchá), a caixa avulsa sobe para R$ 3,75 por dia e baixa para R$ 2,33 no combo promocional Compre 1 Leve 2. Se você também cogita juntar o Laranja Moro com NAC e Trio Magnésio, veja a conta do kit Trio de Favoritos em [Denavita é boa?](/reviews/denavita-e-boa)."
         ]
       },
@@ -359851,7 +359857,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Os dois frascos rendem 30 dias, mas mudam na fórmula e na cápsula. O Trio Magnésio junta três sais (210 mg em 2 cápsulas de gelatina, com tabela nutricional na página), enquanto o Bio Magnésio traz bisglicinato em 1 cápsula vegana (270 mg no rótulo frontal) e custou menos na leitura de 04/12. Compare abaixo alergênicos, combos e o código EMCASA na Denavita."
+          "Quem quer uma cápsula só por dia, vegana, fica com o Bio Magnésio: 270 mg de bisglicinato no rótulo, e ele custou menos em 04/12. Quem prefere a mistura de três sais fica com o Trio Magnésio, com 210 mg em 2 cápsulas de gelatina. Os dois rendem 30 dias, e o EMCASA dá 10% OFF."
         ]
       },
       {
@@ -359932,7 +359938,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço por dia, por 100 mg e a diferença nos combos de múltiplos potes",
         "paragraphs": [
-          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e calculamos a estimativa com os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Como não testamos esses combos específicos de magnésio no checkout, os valores com cupom abaixo são cálculo — confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a linha “Cupom de desconto” no resumo antes de pagar."
+          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e calculamos a estimativa com os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Como não testamos esses combos específicos de magnésio no checkout, os valores com cupom abaixo são cálculo: confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a linha “Cupom de desconto” no resumo antes de pagar."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela e valores à vista em denavita.com.br em 04/12, antes do frete. A coluna final é cálculo de 10% sobre o preço da página (confira o abatimento no checkout).",
@@ -359997,8 +360003,8 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Dois pontos se destacam nos números atuais. Primeiro, o Bio Magnésio ficou R$ 10 abaixo do Trio Magnésio no pote avulso (R$ 59,90 contra R$ 69,90) e, dividindo a diária calculada com 10% OFF pelos miligramas declarados na porção (270 mg no frasco do Bio contra 210 mg na tabela do Trio), cada 100 mg de magnésio saem por R$ 0,67 no Bio Magnésio contra R$ 1,00 no Trio Magnésio (conta nossa).",
-          "Segundo, os combos do Bio Magnésio passaram a dar desconto progressivo real sobre o avulso (R$ 39,93 por pote no Compre 2 Leve 3 e R$ 35,94 no Compre 3 Leve 5, abaixo dos R$ 49,97 por pote do Leve 3 e Pague 2 do Trio Magnésio), enquanto apenas o Trio Magnésio oferece opção intermediária de 2 unidades (R$ 114,90). Como os preços oscilam entre campanhas, simule com o seu CEP no checkout (a faixa da loja anuncia frete grátis a partir de R$ 139*) e confira a validade antes de estocar vários potes.",
-          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos — veja o teste de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
+          "Segundo, os combos do Bio Magnésio passaram a dar desconto progressivo real sobre o avulso (R$ 39,93 por pote no Compre 2 Leve 3 e R$ 35,94 no Compre 3 Leve 5, abaixo dos R$ 49,97 por pote do Leve 3 e Pague 2 do Trio Magnésio), enquanto apenas o Trio Magnésio oferece opção intermediária de 2 unidades (R$ 114,90). Como os preços oscilam entre campanhas, simule com o seu CEP no checkout (a faixa da loja anuncia frete grátis a partir de R$ 139) e confira a validade antes de estocar vários potes.",
+          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos; veja o teste de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
         ]
       },
       {
@@ -369202,6 +369208,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-biobio-como-usar"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -369224,7 +369233,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os protetores faciais da BioBio e da Ollie lado a lado",
         "paragraphs": [
-          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto, o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
+          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto (comparado com o pó da BioBio em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)), o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
           "A tabela traz o que cada ficha declara, com os nomes dos filtros escritos como cada loja escreve."
         ],
         "comparisonTable": {
@@ -400231,17 +400240,17 @@ const reviewsChunk3: unknown[] = [
     "type": "Guia de Produto",
     "title": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
     "seoTitle": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
-    "description": "O pó translúcido BioBio FPS 42 tem 4 g de filtro mineral não nano para retocar a proteção. Ele não substitui o protetor da manhã e custa mais por grama que os pós da Ollie.",
+    "description": "O pó translúcido BioBio FPS 42 tem 4 g de pó solto com filtros minerais não nano, para retocar. Não substitui o protetor da manhã e custa mais por grama que os da Ollie.",
     "metaDescription": "EMCASABIOBIO dá 10% OFF no Pó Translúcido BioBio FPS 42. Ele reforça o protetor da manhã, não substitui, e custa mais por grama que os pós da Ollie.",
     "image": "/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp",
     "imageAlt": "Pote do pó translúcido BioBio no centro de uma foto da marca, entre um bastão de BBS e a base em bastão. O painel verde traz o logo da BioBio, a pergunta «Pó com FPS substitui o protetor?» e o cupom EMCASABIOBIO.",
     "cta": {
-      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e a linha Cupom de desconto confirma os 10%.",
+      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e o resumo mostra os 10% abatidos.",
       "label": "Ver o pó na BioBio",
       "url": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
       "sponsored": true
     },
-    "editorialNote": "Feito com as informações do site oficial da BioBio e dos sites da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
+    "editorialNote": "Feito com as informações do site oficial da BioBio e do site da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
     "relatedArticles": [
       {
         "slug": "protetor-solar-biobio-e-bom"
@@ -400277,7 +400286,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para retocar a proteção por cima da maquiagem, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. São 4 g de pó mineral não nano a R$ 32,48 o grama na tabela, mais caro que os dois pós da Ollie. O EMCASABIOBIO dá 10% OFF."
+          "Para retocar a maquiagem e complementar a proteção, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. O pote tem 4 g de pó solto com filtros minerais não nano, e os dois pós da Ollie custam menos por grama. Na BioBio, o EMCASABIOBIO dá 10% OFF."
         ]
       },
       {
@@ -400285,10 +400294,10 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "A página do pó responde a dúvida com a frase da própria marca: o pó é um reforço para reaplicar a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
           "Por isso, o pó entra depois do protetor, não no lugar dele. Se você ainda não escolheu o seu, veja [protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom) e [protetor mineral ou químico: como ler o rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo).",
-          "A BioBio também fala em reaplicação. A orientação geral para protetor é a cada 2 horas, e o pó só reforça o que já está na pele. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
+          "A BioBio também fala em reaplicação: a página lembra que a orientação geral é reaplicar o protetor a cada 2 horas. Use o pó para retocar a maquiagem; para reaplicar o protetor solar, siga o rótulo do protetor. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
           "Um detalhe pesa mais que o resto: a página não declara resistência à água nem ao suor. Para praia, piscina ou treino, o pó não é a escolha."
         ],
-        "emphasis": "A proteção do dia vem do protetor que você passa de manhã; o pó não substitui esse passo."
+        "emphasis": "Pense no pó como item de bolsa: o protetor vai de manhã, antes de sair, e o pó fica para retocar a zona T no meio do dia, sem desmanchar a maquiagem."
       },
       {
         "heading": "Pote, esponja, composição e o cuidado com o excesso",
@@ -400348,13 +400357,13 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O pó da BioBio tem o FPS mais alto dos três e filtro mineral, como o translúcido da Ollie. O compacto da Ollie é químico, com talco e cor. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
+          "Entre os dois pós translúcidos, a BioBio declara FPS 42 e a Ollie, FPS 30, ambos com filtro mineral. O compacto com cor da Ollie declara FPS 50, com filtro químico e talco. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
         ]
       },
       {
         "heading": "Preço por grama: os dois pós da Ollie custam menos",
         "paragraphs": [
-          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, então o preço por grama é a conta que importa. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
+          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, e o preço por grama ajuda a comparar quanto você paga pela mesma quantidade de pó. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
         ],
         "comparisonTable": {
           "caption": "Preço de tabela de cada página e o preço que ela mostrava em 4 de dezembro. O código só vale na BioBio.",
