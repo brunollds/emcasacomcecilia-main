@@ -7,6 +7,7 @@ import { DropCapParagraph, EditorialReveal, PretextShrinkwrap, TopTenList } from
 import { HighlightCoupon } from './HighlightCoupon';
 import { CopyButton, CouponStoreLink } from '@/components/CouponComponents';
 import type { ContentSection } from '@/lib/content';
+import { CECILIA_AUTHOR } from '@/lib/content/authors';
 import { FOCUS_RING } from '@/components/ui/focusRing';
 import { getFaqItems, isFaqHeading } from '@/lib/faq';
 import type { Locale } from '@/lib/i18n/locales';
@@ -32,6 +33,8 @@ export interface ReviewSectionContentProps {
   storeBrand?: string;
   // O artigo de várias lojas: as lojas dele (slug: marca e código), para o `store` dos links, das fotos e do card.
   multiStores?: MultiStores;
+  // Quem assina a fala do destaque (emphasis): o autor do artigo quando há um só (getEmphasisAuthorName).
+  emphasisAuthor?: string;
   locale?: Locale;
 }
 
@@ -77,6 +80,7 @@ export function ReviewSectionContent({
   affiliate,
   storeBrand,
   multiStores,
+  emphasisAuthor = CECILIA_AUTHOR.name,
   locale = 'pt',
 }: ReviewSectionContentProps): React.ReactElement {
   const showDropCap = isFirst && Boolean(kind);
@@ -122,7 +126,7 @@ export function ReviewSectionContent({
           <blockquote className="m-0 font-editorial text-lg italic leading-relaxed text-marinho">
             &quot;<HighlightCoupon text={section.emphasis} />&quot;
           </blockquote>
-          <cite className="mt-3 block text-sm font-bold not-italic text-marinho-suave">Cecília Mauad</cite>
+          <cite className="mt-3 block text-sm font-bold not-italic text-marinho-suave">{emphasisAuthor}</cite>
         </PretextShrinkwrap>
       </div>
       {withImage && section.image && (

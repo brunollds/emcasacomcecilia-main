@@ -2,7 +2,7 @@ import { SectionLinkButton, SectionHeadingReveal, EditorialReveal, EditorialAmbi
 import TextToSpeechButton from '@/components/TextToSpeechButton';
 import { asSentence, couponFontVariables } from '@/components/coupons/CouponBlocks';
 import { COUPON_STORE_COPY } from '@/components/coupons/couponStoreCopy';
-import { generateSectionIds, type Review, type ReviewViewModel } from '@/lib/content';
+import { generateSectionIds, getEmphasisAuthorName, type Review, type ReviewViewModel } from '@/lib/content';
 import { FOCUS_RING } from '@/components/ui/focusRing';
 import { getCouponBySlug, getStoreCodeKind } from '@/lib/couponsData';
 import { getLocalizedCoupon } from '@/lib/couponTranslations';
@@ -181,6 +181,8 @@ export function ReviewNotebookTemplate({
     : undefined;
   // Só no artigo de várias lojas: prop undefined passada a componente cliente vira "$undefined" no payload.
   const multiStoreProps = multiStores ? { multiStores } : {};
+  // Quem assina a fala do cartão de destaque (emphasis): o autor, quando o artigo tem um só.
+  const emphasisAuthor = getEmphasisAuthorName(review.authors);
   const storeBlocksProps = multiStoreBlocks ? { storeBlocks: multiStoreBlocks } : {};
   const inlineCodeCopy = storeBlocks.length > 0
     ? storeBlocks.flatMap(toInlineCopy)
@@ -349,6 +351,7 @@ export function ReviewNotebookTemplate({
                         affiliate={storeSlug}
                         storeBrand={store?.brand}
                         {...multiStoreProps}
+                        emphasisAuthor={emphasisAuthor}
                         locale={couponCopyLocale}
                         noteLabels={noteLabels}
                         slots={sectionSlots}
@@ -365,6 +368,7 @@ export function ReviewNotebookTemplate({
                             affiliate={storeSlug}
                             storeBrand={store?.brand}
                             {...multiStoreProps}
+                            emphasisAuthor={emphasisAuthor}
                             locale={couponCopyLocale}
                           />
                         </div>
@@ -386,6 +390,7 @@ export function ReviewNotebookTemplate({
                             affiliate={storeSlug}
                             storeBrand={store?.brand}
                             {...multiStoreProps}
+                            emphasisAuthor={emphasisAuthor}
                             locale={couponCopyLocale}
                             noteLabels={noteLabels}
                             slots={sectionSlots}
@@ -407,6 +412,7 @@ export function ReviewNotebookTemplate({
                       affiliate={storeSlug}
                       storeBrand={store?.brand}
                       {...multiStoreProps}
+                      emphasisAuthor={emphasisAuthor}
                       locale={couponCopyLocale}
                       noteLabels={noteLabels}
                       slots={sectionSlots}

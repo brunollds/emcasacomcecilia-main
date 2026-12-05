@@ -36,3 +36,11 @@ export function resolveAuthors(
   if (author) return [author];
   return [CECILIA_AUTHOR];
 }
+
+/**
+ * Quem assina a fala do cartão de destaque (`emphasis`) de um artigo: o autor, quando há um só; com dois
+ * autores ou sem `authors`, a Cecília.
+ */
+export function getEmphasisAuthorName(authors: PersonRef[] | undefined): string {
+  return authors?.length === 1 ? authors[0].name : CECILIA_AUTHOR.name;
+}

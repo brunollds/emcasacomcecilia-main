@@ -22,6 +22,7 @@ export interface ReviewContentSectionsProps {
   storeBrand?: string;
   // O artigo de várias lojas: o `store` dos links, das fotos e do card de estilo.
   multiStores?: MultiStores;
+  emphasisAuthor?: string;
   locale?: Locale;
   noteLabels: EditorialNoteLabels;
   // O que entra antes ou depois de uma seção, pelo id dela: os banners de campanha da loja.
@@ -61,6 +62,7 @@ export function ReviewContentSections({
   affiliate,
   storeBrand,
   multiStores,
+  emphasisAuthor,
   locale = 'pt',
   noteLabels,
   slots = {},
@@ -138,6 +140,7 @@ export function ReviewContentSections({
                   affiliate={affiliate}
                   storeBrand={storeBrand}
                   multiStores={multiStores}
+                  emphasisAuthor={emphasisAuthor}
                   locale={locale}
                 />
               </MarginNoteRail>
