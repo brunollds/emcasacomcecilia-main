@@ -95727,11 +95727,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Max Titanium é operada pela Supley, com CNPJ ativo e reputação Boa no Reclame Aqui, nota 7,8 em 6 meses. Veja os prazos de troca, o frete e como conferir o site oficial.",
+    "description": "A Max Titanium é operada pela Supley, com CNPJ ativo e reputação Boa no Reclame Aqui, nota 7,9 em 6 meses. Veja os prazos de troca, o frete e como comprar no site oficial.",
     "metaDescription": "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial. A Max Titanium é confiável? Quem opera a loja, CNPJ, trocas, frete e Reclame Aqui.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-e-confiavel-capa-v2.webp",
@@ -95910,7 +95910,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "A reputação da Max Titanium no Reclame Aqui",
         "paragraphs": [
-          "O perfil \"Max Titanium Suplementos\" no Reclame Aqui mostra reputação **Boa** e nota 7,8 nos 6 meses de maio a outubro de 2026, com 99,5% das reclamações respondidas. O índice de solução é de 84,6% entre as reclamações finalizadas e avaliadas. A tabela das quatro abas, o que mais aparece nas reclamações e o que fazer se o pedido der problema estão em [Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde](/reviews/max-titanium-reclame-aqui-nota-reputacao)."
+          "O perfil \"Max Titanium Suplementos\" no Reclame Aqui mostra reputação **Boa** e nota 7,9 nos 6 meses de junho a novembro de 2026 (leitura de 05/12/2026), com 97,3% das reclamações respondidas e 84,5% de índice de solução entre as reclamações avaliadas. A tabela completa das abas, o que mais aparece nas queixas e o que fazer se o pedido atrasar estão em [Max Titanium no Reclame Aqui](/reviews/max-titanium-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -95925,7 +95925,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vale comprar na Max Titanium",
         "paragraphs": [
           "Do ponto de vista da confiança, sim. A identificação da loja pode ser conferida pelo domínio e pelo CNPJ do rodapé, e a política de trocas está publicada. A reputação Boa vale para a leitura dos 6 meses e não garante o resultado de um novo pedido.",
-          "Há três pontos de atenção. O frete grátis depende da região: começa em R$ 104 na capital paulista e chega a R$ 599 no Norte. O tempo médio de resposta no Reclame Aqui é de 8 dias e 11 horas nos 6 meses, e 64,9% das reclamações avaliadas terminaram com o consumidor disposto a voltar. E o atraso na entrega é o problema mais citado: acompanhe o rastreio do pedido e abra chamado cedo se ele parar.",
+          "Há três pontos de atenção. O frete grátis depende da região: começa em R$ 104 na capital paulista e chega a R$ 599 no Norte. O tempo médio de resposta no Reclame Aqui é de 8 dias e 15 horas nos 6 meses, e 67% das reclamações avaliadas terminaram com o consumidor disposto a voltar. E o atraso na entrega é o problema mais citado (28,87% na aba Geral): acompanhe o rastreio do pedido e abra chamado cedo se ele parar.",
           "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e para quem já comprou. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\". As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
         ],
         "emphasis": "Pela confiança, a Max Titanium passa: loja identificável pelo CNPJ do rodapé, trocas publicadas e um atendimento que responde, com o atraso na entrega como ponto a vigiar.",
@@ -95939,7 +95939,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Max Titanium é confiável? Sim. A loja é operada pela Supley, com CNPJ ativo e trocas publicadas no site. Nos 6 meses até outubro, a reputação no Reclame Aqui era Boa, com 99,5% das reclamações respondidas.",
+          "A Max Titanium é confiável? Sim. A loja é operada pela Supley, com CNPJ ativo e trocas publicadas no site. Nos últimos 6 meses apurados, a reputação no Reclame Aqui é Boa (nota 7,9), com 97,3% das reclamações respondidas.",
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Digite o código no campo de cupom do carrinho e veja as condições no [cupom Max Titanium](/cupons/max-titanium).",
           "A Max Titanium é da Supley? Sim. A própria Supley lista a Max Titanium entre as marcas do grupo, ao lado de Probiótica, Dr. Peanut e Znack That, e o rodapé da loja traz a razão social da Supley.",
           "Quem é o dono da Max Titanium? A marca pertence ao grupo Supley, que é a empresa que aparece no rodapé do site, com o CNPJ 07.578.713/0004-29. O site da Supley diz que a trajetória do grupo começou em 2006.",
@@ -95949,14 +95949,15 @@ const reviewsChunk0: unknown[] = [
           "A Max Titanium tem frete grátis? Tem, a partir de um valor de pedido que depende da região: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 249 no Sul, R$ 204 no Centro-Oeste, R$ 299 no Nordeste e R$ 599 no Norte. Vale na forma de envio mais barata, não no Sedex."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "reclame-aqui"
   },
   {
     "bodyDatesReason": "reclame-aqui",
     "id": 431,
     "slug": "max-titanium-reclame-aqui-nota-reputacao",
     "title": "Max Titanium no Reclame Aqui: o atraso é o que mais gera queixa",
-    "seoTitle": "Max Titanium no Reclame Aqui: nota 7,8 e reclamações",
+    "seoTitle": "Max Titanium no Reclame Aqui: nota Boa e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -95967,11 +95968,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Max Titanium tem reputação Boa no Reclame Aqui, com nota 7,8 em 6 meses e 99,5% das reclamações respondidas. Veja os números, o que mais gera queixa e o cupom.",
-    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Veja a nota 7,8 no Reclame Aqui, as reclamações respondidas e o que mais gera queixa.",
+    "description": "A Max Titanium tem reputação Boa no Reclame Aqui, com nota 7,9 em 6 meses e 97,3% das reclamações respondidas. Veja os números, o que mais gera queixa e o cupom.",
+    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Veja a nota 7,9 no Reclame Aqui, as reclamações respondidas e o que mais gera queixa.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -95995,22 +95996,28 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "max-titanium-e-boa"
+      },
+      {
+        "slug": "creatina-max-titanium-qual-pote"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Max Titanium tem reputação Boa no Reclame Aqui, com nota 7,8 nos últimos 6 meses e 99,5% das reclamações respondidas. O ponto de atenção é o atraso na entrega, o problema mais citado na aba geral. Para comprar, o [cupom Max Titanium](/cupons/max-titanium) é o MAX10EMCASACOMCECILIA, com até 10% OFF."
+          "A Max Titanium tem reputação Boa no Reclame Aqui, com nota 7,9 nos últimos 6 meses e 97,3% das reclamações respondidas. O ponto de atenção é o atraso na entrega, o problema mais citado na aba geral. Para comprar, o [cupom Max Titanium](/cupons/max-titanium) é o MAX10EMCASACOMCECILIA, com até 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores da Max Titanium no Reclame Aqui",
         "paragraphs": [
-          "A tabela põe lado a lado as quatro abas do perfil \"Max Titanium Suplementos\": 6 meses, que cobre de maio a outubro de 2026; 12 meses; o ano fechado de 2025; e a aba Geral, que soma até 3 anos. Os números mudam todo dia, então abra o perfil de novo no dia da compra."
+          "A tabela põe lado a lado as quatro abas principais do perfil \"Max Titanium Suplementos\": 6 meses (de junho a novembro de 2026), 12 meses, o ano fechado de 2025 e a aba Geral, que soma até 3 anos (em 2024, a marca também fechou com reputação Boa e nota 7,4 em 1.603 queixas). Os números mudam todo dia, então abra o perfil de novo no dia da compra."
         ],
         "comparisonTable": {
-          "caption": "Perfil Max Titanium Suplementos no Reclame Aqui, lido em 22/11/2026. Resolvidas e voltariam a fazer negócio contam só as reclamações avaliadas.",
+          "caption": "Perfil Max Titanium Suplementos no Reclame Aqui, lido em 05/12/2026 (janela de 6 meses: 01/06 a 30/11/2026). Resolvidas e voltariam a fazer negócio contam só as reclamações avaliadas.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -96021,72 +96028,72 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Reputação",
-              "Boa, nota 7,8",
-              "Boa, nota 7,3",
+              "Boa, nota 7,9",
+              "Boa, nota 7,4",
               "Boa, nota 7,6",
               "Boa, nota 7,5"
             ],
             [
               "Reclamações recebidas",
-              "399",
-              "1.031",
+              "370",
+              "1.040",
               "1.975",
-              "4.736"
+              "4.671"
             ],
             [
               "Respondidas",
-              "99,5%",
+              "97,3%",
+              "99%",
               "99,8%",
-              "99,8%",
-              "99,1%"
+              "99,2%"
             ],
             [
               "Reclamações avaliadas",
-              "208",
-              "521",
+              "194",
+              "526",
               "985",
-              "2.381"
+              "2.353"
             ],
             [
               "Resolvidas, nas avaliadas",
-              "84,6%",
-              "81,6%",
+              "84,5%",
+              "82,1%",
               "85,1%",
-              "83,8%"
+              "83,6%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "64,9%",
-              "56%",
+              "67%",
+              "57,4%",
               "61,1%",
-              "61,1%"
+              "60,9%"
             ],
             [
               "Nota média do consumidor",
-              "6,64",
-              "5,78",
+              "6,79",
+              "5,89",
               "6,01",
-              "6,06"
+              "6,04"
             ],
             [
               "Tempo médio de resposta",
-              "8 dias e 11 horas",
+              "8 dias e 15 horas",
               "7 dias e 20 horas",
               "12 dias e 23 horas",
-              "12 dias e 11 horas"
+              "12 dias e 13 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A reputação é Boa nas quatro abas, e o histórico de maio a outubro de 2026 também mostra Boa em todos os meses. As 399 reclamações do semestre são um número absoluto: sem o total de pedidos da loja no período, ele não vira proporção, e não dá para dizer se são muitas ou poucas para o tamanho da operação. A janela de 12 meses é a de menor nota (7,3) e a de menor recompra entre as avaliadas (56%)."
+          "A reputação é Boa em todas as abas. As 370 reclamações de junho a novembro de 2026 são um número absoluto: sem o total de pedidos da loja no período, ele não vira proporção. A janela de 12 meses segue com a menor nota (7,4) e a menor recompra entre as avaliadas (57,4%), enquanto o recorte mais recente de 6 meses subiu para 7,9."
         ]
       },
       {
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
           "A nota de reputação do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade do produto e muda conforme novas reclamações entram e são avaliadas.",
-          "O perfil mostra três medidas diferentes. A de 7,8 é a nota de reputação do semestre, calculada pela plataforma. A de 6,64 é a média que os consumidores deram ao atendimento depois de encerrar a reclamação. A de 4,8 em 5 vem do RA Reviews, a avaliação de compra: são 1.727 avaliações verificadas nos 6 meses. Nenhuma contradiz as outras, porque cada uma mede uma coisa.",
-          "Solução e \"voltariam a fazer negócio\" valem só para as reclamações avaliadas: 208 no semestre. Elas descrevem quem reclamou e avaliou, não todos os compradores. O perfil está há 15 anos no Reclame Aqui."
+          "O perfil mostra três medidas diferentes. A de 7,9 é a nota de reputação do semestre, calculada pela plataforma. A de 6,79 é a média que os consumidores deram ao atendimento depois de encerrar a reclamação. A de 4,8 em 5 vem do RA Reviews, a avaliação de compra: são 1.706 avaliações verificadas nos 6 meses. Nenhuma contradiz as outras, porque cada uma mede uma coisa.",
+          "Solução e \"voltariam a fazer negócio\" valem só para as reclamações avaliadas: 194 no semestre (com 9 aguardando resposta no momento da leitura). Elas descrevem quem reclamou e avaliou, não todos os compradores. O perfil está há 15 anos no Reclame Aqui."
         ]
       },
       {
@@ -96095,11 +96102,11 @@ const reviewsChunk0: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostra:"
         ],
         "bullets": [
-          "**Reputação.** Boa nas quatro abas, com nota 7,8 nos 6 meses e 7,5 na aba Geral.",
-          "**Resposta.** De 99,1% a 99,8% das reclamações respondidas em todas as abas, com apenas 1 aguardando resposta nos 6 meses.",
-          "**Tempo de resposta.** Caiu de 12 dias e 23 horas em 2025 para 8 dias e 11 horas nos últimos 6 meses.",
-          "**Solução, nas avaliadas.** Entre as 208 reclamações avaliadas no semestre, 84,6% foram consideradas resolvidas.",
-          "**Avaliação de compra.** O RA Reviews mostra 4,8 em 5, com 1.727 avaliações verificadas nos 6 meses.",
+          "**Reputação.** Boa em todas as abas, com nota 7,9 nos 6 meses e 7,5 na aba Geral.",
+          "**Resposta.** De 97,3% a 99,8% das reclamações respondidas nas abas, com 9 aguardando resposta nos 6 meses.",
+          "**Tempo de resposta.** Caiu de 12 dias e 23 horas em 2025 para 8 dias e 15 horas nos últimos 6 meses.",
+          "**Solução, nas avaliadas.** Entre as 194 reclamações avaliadas no semestre, 84,5% foram consideradas resolvidas e 67% voltariam a comprar.",
+          "**Avaliação de compra.** O RA Reviews mostra 4,8 em 5, com 1.706 avaliações verificadas nos 6 meses.",
           "**Defeito.** A política da loja prevê coleta e reenvio por conta da Max Titanium."
         ]
       },
@@ -96109,9 +96116,9 @@ const reviewsChunk0: unknown[] = [
           "Os motivos ficam na aba Geral do perfil, que reúne até 3 anos, e não no semestre da tabela. Nela, a lista é esta:"
         ],
         "bullets": [
-          "**Categoria:** Suplementos Alimentares, com 67,61%.",
-          "**Problema:** atraso na entrega, com 29,12%.",
-          "**Produto:** Whey Protein, com 36,7%."
+          "**Categoria:** Suplementos Alimentares, com 67,04% (3.133 registros).",
+          "**Problema:** atraso na entrega, com 28,87% (1.349), seguido por produto não recebido e produto com defeito.",
+          "**Produto:** Whey Protein, com 36,42% (1.702), seguido por Creatina e Pré-Treino."
         ],
         "postParagraphs": [
           "O atraso na entrega é o problema que mais se repete, em quase 3 de cada 10 reclamações. O Whey Protein é só o produto mais citado: os números do perfil não dizem que ele dê mais problema que os outros."
@@ -96139,7 +96146,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Max Titanium?",
         "paragraphs": [
-          "Pelo Reclame Aqui, o atendimento a quem reclama é bom: reputação Boa nas quatro abas, quase todas as reclamações respondidas e 84,6% de solução entre as avaliadas no semestre. O que segura a nota é a espera pela resposta, de 8 dias e 11 horas em média, e o atraso na entrega no topo da aba Geral.",
+          "Pelo Reclame Aqui, o atendimento a quem reclama é bom: reputação Boa nas quatro abas, 97,3% das reclamações respondidas e 84,5% de solução entre as avaliadas no semestre. O que segura a nota é a espera pela resposta, de 8 dias e 15 horas em média, e o atraso na entrega no topo da aba Geral.",
           "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, que dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e antiga. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\"; o valor aparece na linha \"Descontos\" do resumo. As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
         ],
         "emphasis": "Os dados do perfil sustentam a compra, com o atraso na entrega como ponto a vigiar: acompanhe o rastreio e guarde o pedido e a nota fiscal.",
@@ -96168,9 +96175,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Max Titanium no Reclame Aqui? A reputação é Boa em todas as abas: nota 7,8 nos 6 meses, 7,3 nos 12, 7,6 em 2025 e 7,5 na Geral. A nota do consumidor, dada por quem avaliou o atendimento, é de 6,64 no semestre.",
+          "Qual a nota da Max Titanium no Reclame Aqui? A reputação é Boa em todas as abas: nota 7,9 nos 6 meses, 7,4 nos 12, 7,6 no ano fechado anterior e 7,5 na Geral. A nota do consumidor, dada por quem avaliou o atendimento, é de 6,79 no semestre.",
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Cole no campo de cupom do carrinho e confira a linha \"Descontos\"; as regras estão no [cupom Max Titanium](/cupons/max-titanium).",
-          "A Max Titanium responde e resolve as reclamações? Respondeu 99,5% nos 6 meses, em média em 8 dias e 11 horas, e 84,6% das avaliadas do semestre foram consideradas resolvidas. Entre elas, 64,9% voltariam a fazer negócio.",
+          "A Max Titanium responde e resolve as reclamações? Respondeu 97,3% nos 6 meses, em média em 8 dias e 15 horas, e 84,5% das avaliadas do semestre foram consideradas resolvidas. Entre elas, 67% voltariam a fazer negócio.",
           "O que fazer se o pedido da Max Titanium atrasar? Acompanhe o rastreio e, quando o prazo informado na compra vencer, abra um chamado em \"Problemas com seu pedido\" no portal de atendimento ou fale com o SAC pelo 4004-2696 ou por sac@supley.com.br, com o número do pedido.",
           "Como pedir troca ou reembolso na Max Titanium? Procure o atendimento da loja e informe o motivo. No arrependimento, são 7 dias corridos, com reembolso integral e frete pago na compra. Em caso de defeito, são 30 dias corridos para suplementos e 90 para duráveis, com coleta e reenvio por conta da Max Titanium."
         ]
@@ -96196,7 +96203,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Onde digitar no carrinho, a linha Descontos e o frete grátis por região.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/cupom-max-titanium-como-usar-capa-v2.webp",
@@ -96226,6 +96233,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "kit-max-titanium-quando-compensa"
+      },
+      {
+        "slug": "horus-elite-max-titanium-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-max-titanium-power-protein-bar"
       }
     ],
     "contentSections": [
@@ -96283,12 +96296,12 @@ const reviewsChunk0: unknown[] = [
         "imageAspectRatio": 2.6757
       },
       {
-        "heading": "O cupom no carrinho: o teste de novembro",
+        "heading": "O cupom no carrinho: o que os testes mostraram",
         "paragraphs": [
-          "Refizemos o teste em novembro, com 31 itens em dois carrinhos, e os valores do whey se repetiram:"
+          "Reconfirmamos o código no carrinho em 05/12/2026, e o abatimento sobre o Top Whey 3W + Sabor se repetiu exatamente igual:"
         ],
         "comparisonTable": {
-          "caption": "Teste do cupom MAX10EMCASACOMCECILIA no carrinho da Max Titanium, em novembro",
+          "caption": "Teste do cupom MAX10EMCASACOMCECILIA no carrinho da Max Titanium em 05/12/2026",
           "headers": [
             "Item",
             "Valor"
@@ -96314,7 +96327,7 @@ const reviewsChunk0: unknown[] = [
         },
         "bullets": [
           "**O cupom somou com a promoção.** O whey já estava com preço promocional e o cupom abateu mais R$ 16,75 em cima dele.",
-          "**O brinde depende do valor final após os descontos.** A política de brindes do site informa que o recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento. Quando o total depois do código seguiu acima do mínimo da campanha, o brinde continuou no carrinho; quando um pedido de R$ 203,19 caiu para R$ 185,04 com o código, abaixo do mínimo de R$ 199,90 da meia da campanha, o brinde saiu."
+          "**O brinde depende do valor final após os descontos.** A política de brindes do site informa que o recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento. Nos carrinhos acima de R$ 350 em 05/12, o Display Doctor Bar (8 unidades de 62 g) entrou grátis; já quando um pedido no limite caiu de R$ 203,19 para R$ 185,04 com o código em 30/11, abaixo do piso de R$ 199,90 daquele dia, o brinde saiu."
         ],
         "postParagraphs": [
           "O IsoWhey de 900 g, por exemplo, foi de R$ 326,18 para R$ 319,66 com o código. Confira a linha “Descontos” antes de pagar."
@@ -96375,13 +96388,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que comprar com o cupom",
         "paragraphs": [
-          "O cupom vale no site oficial e no app da Max Titanium, que vende whey protein, creatina, pré-treinos, aminoácidos e snacks proteicos, além de roupas, acessórios e coqueteleiras. O que o teste de novembro mostrou, item a item, serve de régua para escolher onde o código pesa mais."
+          "O cupom vale no site oficial e no app da Max Titanium, que vende whey protein, creatina, pré-treinos, aminoácidos e [barras de proteína](/reviews/barra-de-proteina-max-titanium-power-protein-bar), além de roupas e coqueteleiras. Os carrinhos testados em 05/12/2026 mostram quanto saiu em reais em cada linha:"
         ],
         "bullets": [
-          "**Whey:** o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) foi de R$ 189,00 para R$ 172,25, e o [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p), de R$ 109,90 para R$ 100,17.",
-          "**Whey:** o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) foi de R$ 196,39 para R$ 192,44.",
-          "**Creatina:** a [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) foi de R$ 69,90 para R$ 68,50.",
-          "**Pré-treino:** o [Égide 300 g](https://www.maxtitanium.com.br/egide-300g/p) foi de R$ 89,90 para R$ 88,10."
+          "**Whey em oferta:** o [Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) foi de R$ 189,00 para R$ 172,25 (−R$ 16,75), e o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) (em Promoção Relâmpago até 15/12) caiu de R$ 169,80 para R$ 166,40.",
+          "**100% Whey:** o [100% Whey Pote 900 g](https://www.maxtitanium.com.br/100-whey-pote-900g/p) foi de R$ 210,39 para R$ 206,18 (e o Refil de R$ 196,39 para R$ 192,44).",
+          "**Creatina:** a [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) foi de R$ 119,90 para R$ 117,50 no cartão (R$ 113,98 no Pix com o código), e a [Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p) de R$ 59,90 para R$ 58,70.",
+          "**Pré-treino:** o [Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p) foi de R$ 136,74 para R$ 134,01, detalhado no guia do [Hórus Elite](/reviews/horus-elite-max-titanium-e-bom)."
         ],
         "postParagraphs": [
           "Produto que não está nessa lista também recebe o desconto do código: a linha “Descontos” mostra o valor depois que você o adiciona. A escolha entre whey, creatina e pré-treino está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher), e a comparação entre combo fechado e itens separados está em [quando o kit Max Titanium compensa](/reviews/kit-max-titanium-quando-compensa)."
@@ -96401,8 +96414,8 @@ const reviewsChunk0: unknown[] = [
             "sponsored": true
           },
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           }
         ]
@@ -96452,7 +96465,8 @@ const reviewsChunk0: unknown[] = [
         "Não use o código como motivo para comprar pelo Mercado Livre: lá ele não vale.",
         "Não conte com o subtotal bruto para garantir frete grátis ou brinde: os mínimos valem sobre o valor final depois dos descontos."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 433,
@@ -97642,7 +97656,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Max Titanium 2026: MAX10EMCASACOMCECILIA dá até 10% OFF. Veja qual whey, creatina e pré-treino comprar e a conta com o Pix de até 5%.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/black-friday-max-titanium-capa-v2.webp",
@@ -97652,7 +97666,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Entre na Max Titanium pelo link da parceria e digite o MAX10EMCASACOMCECILIA no carrinho. Compare com a tabela de preços de outubro e confira a linha Descontos antes de pagar.",
+      "text": "Entre na Max Titanium pelo botão abaixo e digite o MAX10EMCASACOMCECILIA no carrinho. Confira os preços do dia e a linha Descontos antes de pagar.",
       "label": "Ir para a Max Titanium com o cupom",
       "url": "https://www.maxtitanium.com.br/",
       "sponsored": true
@@ -97669,13 +97683,19 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "creatina-max-titanium-qual-pote"
+      },
+      {
+        "slug": "horus-elite-max-titanium-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-max-titanium-power-protein-bar"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF, em todas as formas de pagamento, e soma com as promoções. A linha “Descontos” do carrinho mostra o valor abatido antes de pagar."
+          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido, já encerrada na leitura de 05/12. Em dezembro, o [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA continua ativo com até 10% OFF, somando com ofertas pontuais como o Kit 2x Whey Pro 1 kg por R$ 169,80 (R$ 166,40 com o código até 15/12) e o Top Whey 3W + Sabor por R$ 189,00 (R$ 172,25 com o código)."
         ]
       },
       {
@@ -98126,22 +98146,22 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Qual compra fez sentido no Max November",
+        "heading": "O que mudou nos preços depois do Max November",
         "paragraphs": [
-          "No carrinho de novembro, o código entrou nos wheys em oferta, como o Whey Pro e o Top Whey 3W + Sabor, e também na creatina e no pré-treino. Por isso a conta por proteína e por dose pesa mais que o cupom.",
-          "Na creatina, o pote de 500 g teve a dose mais barata, R$ 0,69 com o código. No pré-treino, o Égide de 300 g saiu a R$ 1,76 por porção, contra R$ 2,44 do Hórus. Se um suplemento com cafeína ou a dose de creatina faz sentido para você, é conversa para ter com um médico ou nutricionista.",
-          "O passo a passo do código está em [como usar o cupom](/reviews/cupom-max-titanium-como-usar), e as condições, na página do [cupom Max Titanium](/cupons/max-titanium)."
+          "Na releitura pós-campanha em 05/12/2026, a vitrine da Max November já havia saído do ar sem novo banner sazonal de Natal, mas boa parte da linha manteve os preços: o [Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) seguiu em R$ 189,00 (R$ 172,25 com o código), o 100% Whey permaneceu em R$ 196,39 no refil e R$ 210,39 no pote, e a Creatina 300 g continuou em R$ 59,90 (R$ 58,70 com o código).",
+          "Duas contas mudaram de direção: o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) ficou ainda mais barato que em novembro na Promoção Relâmpago válida até 15/12, caindo de R$ 189,90 para R$ 169,80 no site e R$ 166,40 com o MAX10EMCASACOMCECILIA (enquanto o Whey Pro avulso voltou a R$ 126,20). Já na creatina, o pote de 500 g encerrou a oferta de R$ 69,90 e ficou sem estoque, fazendo da [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) (R$ 119,90 no site e R$ 117,50 com o código, ou R$ 0,59 por dose) o menor custo por grama em dezembro. Nos carrinhos acima de R$ 350, entrou como brinde automático o Display Doctor Bar de 8 unidades.",
+          "Se um suplemento com cafeína ou a dose de creatina faz sentido para você, fale antes com médico ou nutricionista. Veja o passo a passo em [como usar o cupom](/reviews/cupom-max-titanium-como-usar) e as regras em [cupom Max Titanium](/cupons/max-titanium)."
         ],
-        "emphasis": "No teste de novembro, o código entrou nos wheys, na creatina e no pré-treino, e quem decide a compra é o preço por proteína e por dose.",
+        "emphasis": "Encerrado o Max November, o Top Whey 3W + Sabor manteve R$ 172,25 com o código, o Kit 2x Whey Pro 1 kg caiu para R$ 166,40 com o código e a Creatina 1 kg assumiu a menor dose (R$ 0,59).",
         "links": [
           {
-            "label": "Ver o Whey Pro 1 kg na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/whey-pro-1kg/p",
+            "label": "Ver o Kit 2x Whey Pro 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p",
             "sponsored": true
           },
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           }
         ]
@@ -98166,7 +98186,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Compre o Whey Pro, o Kit 2x Whey Pro ou o Top Whey 3W + Sabor com o código: nos três, o carrinho de novembro mostrou o abatimento do código sobre o preço já em oferta.",
-        "Escolha a Creatina 500 g se vai tomar todo dia: na nossa leitura, foi a de menor custo por dose de 5 g, com ou sem o código.",
+        "Escolha a Creatina 1 kg se vai tomar todo dia: com o fim da oferta de novembro no pote de 500 g, o quilo passou a ter o menor custo por dose de 5 g.",
         "Pegue o Égide de 300 g se o critério é preço por porção: ele ficou abaixo do Hórus na conta da tabela."
       ],
       "skipIf": [
@@ -110080,7 +110100,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max. Max Titanium ou Growth: whey, creatina e hipercalórico por 100 g de proteína e por 1.000 kcal.",
     "publishedAt": "18 de outubro de 2026",
     "publishedAtISO": "2026-10-18",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-ou-growth-capa-v2.webp",
@@ -110441,7 +110461,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Os preços são de outubro e novembro e mudam: compare as duas lojas no mesmo dia antes de comprar. Sabor, dissolução e digestão ficam fora da conta; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-          "Para comparar com outra marca, há os textos [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max, que fica fora desta comparação, aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
+          "Para comparar com outras marcas pelo mesmo método, veja [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab), [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium), [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
         ],
         "links": [
           {
@@ -110506,6 +110526,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ]
   },
@@ -125673,7 +125699,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Max Titanium ou Dux, com o cupom MAX10EMCASACOMCECILIA de até 10% OFF: whey, creatina, multivitamínico e pré-treino por proteína, por dia e por dose.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-ou-dux-capa-v2.webp",
@@ -126079,7 +126105,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. Sabor, dissolução e digestão ficam fora deste texto; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-          "A série contra a Dux tem outros dois textos: [Black Skull ou Dux](/reviews/black-skull-ou-dux) e [Probiótica ou Dux](/reviews/probiotica-ou-dux). A comparação com a Growth está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+          "A série contra a Dux tem também [Black Skull ou Dux](/reviews/black-skull-ou-dux), [Probiótica ou Dux](/reviews/probiotica-ou-dux) e [Adaptogen ou DUX](/reviews/adaptogen-ou-dux). Na própria Max, compare ainda [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium)."
         ],
         "links": [
           {
@@ -126142,6 +126168,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "max-titanium-ou-integralmedica"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ]
   },
@@ -167942,11 +167974,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Qual dos quatro potes de creatina da Max Titanium compensa? A conta pelo preço por 100 g e por dose, onde está o selo Creapure e quanto cada pote dura.",
-    "metaDescription": "Creatina Max Titanium com o MAX10EMCASACOMCECILIA e até 10% OFF: os potes de 100 g, 300 g, 500 g e a Creapure 250 g por 100 g e por dose.",
+    "description": "Qual pote de creatina da Max Titanium compensa? A conta pelo preço por 100 g e por dose nos potes de 150 g, 300 g, 1 kg e na Creapure 250 g, e quanto cada um dura.",
+    "metaDescription": "Creatina Max Titanium com o MAX10EMCASACOMCECILIA e até 10% OFF: potes de 150 g, 300 g, 1 kg e Creapure 250 g por 100 g e por dose.",
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/creatina-max-titanium-qual-pote-capa-v2.webp",
@@ -167957,23 +167989,23 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços da tabela, o pote de 500 g tem o menor custo por grama e por porção de 5 g. A Creapure de 250 g, a única com selo, custa 4 vezes o valor por grama do pote de 500 g. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+          "Pelos preços da tabela, o pote de 1 kg tem o menor custo por grama e por porção de 5 g: R$ 119,90 no site e R$ 117,50 no carrinho com o código (R$ 0,59 por dose). A Creapure de 250 g, a única com o selo alemão, custa 4,7 vezes o valor por grama do pote de 1 kg. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
-        "heading": "Os quatro potes de creatina da Max",
+        "heading": "Os potes de creatina sem sabor da Max",
         "paragraphs": [
-          "No site da Max Titanium, a creatina sem sabor vem em três potes, de 100 g, 300 g e 500 g, e há um quarto pote, a Creatina Creapure de 250 g. Os quatro são creatina monohidratada em pó e têm a mesma tabela nutricional por dose: porção de 5 g (1 dosador) com 5.000 mg de creatina, sem quantidade significativa de calorias, carboidratos, proteínas, gorduras ou sódio. O que muda entre eles é o tamanho, o número de porções, o preço por grama e, no de 250 g, o selo Creapure.",
-          "A Max também vende a Creatina 7Belo de 300 g, com sabor, que fica fora deste guia: a conta dela, ao lado das creatinas com sabor de outras marcas, está no [guia de creatina com sabor](/reviews/creatina-com-sabor-qual-escolher). A creatina em cápsulas (120 unidades) estava sem estoque e por isso não entra na tabela. O pote de 100 g também estava sem estoque em novembro, mas fica na conta como régua de preço."
+          "No site da Max Titanium, a creatina sem sabor ativa para compra reúne três potes monohidratados regulares, de 150 g, 300 g e 1 kg, além da Creatina Creapure de 250 g. Os quatro trazem na tabela nutricional a mesma dose de 5 g (1 dosador) com 5.000 mg de creatina, sem quantidade significativa de calorias, carboidratos, proteínas, gorduras ou sódio. O que muda entre eles é o rendimento (de 30 a 200 porções), o preço por grama e, no de 250 g, o selo Creapure.",
+          "A linha também cadastra embalagens de 100 g e de 500 g (sem estoque na leitura de 05/12/2026, quando o pote de 500 g já marcava R$ 115,60 fora da oferta de novembro, sem opção em refil). A Creatina 7Belo de 300 g, com sabor, fica fora deste guia: a conta dela aparece no [guia de creatina com sabor](/reviews/creatina-com-sabor-qual-escolher)."
         ]
       },
       {
         "heading": "Preço por 100 g e por dose",
         "paragraphs": [
-          "Preços do site oficial da Max em novembro, sem cupom e sem frete. Preço, estoque e promoções mudam; vale o que aparece no site na hora da compra. O preço de lista aparece entre parênteses quando o pote estava em promoção. A porção e o número de porções vêm da tabela nutricional de cada pote, publicada na página do produto."
+          "Preços lidos no site oficial da Max em 05/12/2026, no cartão e sem frete, seguidos do valor real medido no carrinho com o MAX10EMCASACOMCECILIA. Preço, estoque e promoções mudam; vale o que aparece no site na hora da compra. A porção de 5 g e o total de doses vêm da tabela nutricional de cada pote."
         ],
         "comparisonTable": {
-          "caption": "Creatinas da Max Titanium: preço de venda do site e valor no carrinho com o MAX10EMCASACOMCECILIA, na nossa leitura de novembro. O pote de 100 g, sem estoque, não passou pelo carrinho. Por 100 g e por dose usam o preço sem cupom.",
+          "caption": "Creatinas em estoque na Max Titanium em 05/12/2026: preço no cartão e valor medido no carrinho com o MAX10EMCASACOMCECILIA (no Pix com o código, os quatro saíram a R$ 36,97, R$ 54,90, R$ 113,98 e R$ 132,98). Por 100 g e por dose usam o preço de cartão sem cupom.",
           "headers": [
             "Produto",
             "Porções (5 g)",
@@ -167984,28 +168016,28 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Creatina 100 g](https://www.maxtitanium.com.br/creatina-pote-100g/p)",
-              "20",
-              "R$ 33,89 (de R$ 39,90)",
-              "R$ 33,89",
-              "R$ 1,69",
-              "sem estoque"
+              "[Creatina 150 g](https://www.maxtitanium.com.br/creatina-pote-150g/p)",
+              "30",
+              "R$ 38,89 (de R$ 47,52)",
+              "R$ 25,93",
+              "R$ 1,30",
+              "R$ 38,11"
             ],
             [
               "[Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p)",
               "60",
-              "R$ 59,90 (de R$ 75,10)",
+              "R$ 59,90",
               "R$ 19,97",
               "R$ 1,00",
               "R$ 58,70"
             ],
             [
-              "[Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
-              "100",
-              "R$ 69,90 (de R$ 115,60)",
-              "R$ 13,98",
-              "R$ 0,70",
-              "R$ 68,50"
+              "[Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p)",
+              "200",
+              "R$ 119,90",
+              "R$ 11,99",
+              "R$ 0,60",
+              "R$ 117,50"
             ],
             [
               "[Creatina Creapure 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p)",
@@ -168018,23 +168050,23 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A conta por 100 g é preço dividido pelos gramas do pote, vezes 100. O de 500 g fica cerca de 30% abaixo do de 300 g por grama, e o de 100 g é o mais caro entre os sem o selo Creapure. A Creapure de 250 g custa R$ 55,96 por 100 g, 4 vezes o de 500 g e 2,8 vezes o de 300 g.",
-          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções. No carrinho de novembro, o pote de 500 g saiu a R$ 68,50 com o código, ou R$ 0,69 por dose. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
+          "A conta por 100 g divide o preço pelos gramas do pote e multiplica por 100. O pote de 1 kg fica 40% abaixo do de 300 g por grama e 54% abaixo do de 150 g. Já a Creapure de 250 g custa R$ 55,96 por 100 g, cerca de 4,7 vezes o pote de 1 kg e 2,8 vezes o de 300 g.",
+          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções e com o desconto do Pix. No carrinho, o pote de 1 kg caiu para R$ 117,50 no cartão (R$ 0,59 por dose) e R$ 113,98 no Pix. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
         ],
         "images": [
           {
             "src": "/images/reviews/max-titanium/creatina-max-titanium-qual-pote-creatina-500g.webp",
             "alt": "Pote de 500 g da Creatine da Max Titanium, suplemento alimentar de creatina em pó",
-            "caption": "Pote de 500 g: menor preço por grama entre os quatro comparados. Imagem: Max Titanium.",
+            "caption": "Linha Creatine monohidratada sem sabor da Max Titanium. Imagem: Max Titanium.",
             "objectFit": "contain",
             "aspectRatio": 0.6721,
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p"
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p"
           }
         ],
         "links": [
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           },
           {
@@ -168047,9 +168079,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Creapure: em qual pote está e quanto custa a mais",
         "paragraphs": [
-          "Só a Creatina Creapure de 250 g traz o selo Creapure, na embalagem e na página do produto. A página diz que a matéria-prima vem da Alemanha, da Alzchem, dona da Creapure. As páginas dos potes de 100 g, 300 g e 500 g não citam Creapure: são creatina monohidratada sem o selo.",
+          "Só a Creatina Creapure de 250 g traz o selo Creapure, na embalagem e na página do produto. A página diz que a matéria-prima vem da Alemanha, da Alzchem, dona da Creapure. As páginas dos potes de 150 g, 300 g e 1 kg não citam Creapure: são creatina monohidratada sem o selo.",
           "Pela tabela nutricional, a dose é a mesma nos quatro potes: 5 g com 5.000 mg de creatina. A Creapure acrescenta a origem da matéria-prima e os testes de pureza do fabricante alemão, diz a página.",
-          "A diferença é de preço. Pela tabela de preços, a Creapure custava R$ 139,89 por 250 g, ou R$ 2,80 por dose. O pote de 500 g sem o selo custava R$ 69,90 pelo dobro de produto, ou R$ 0,70 por dose. Quem quer o selo paga cerca de R$ 2,10 a mais por dose, ou R$ 105 a mais a cada 50 doses."
+          "A diferença é de preço. Na tabela, a Creapure sai a R$ 139,89 por 250 g (R$ 2,80 por dose), enquanto o pote de 1 kg sem o selo entrega quatro vezes mais produto por R$ 119,90 (R$ 0,60 por dose), e o de 300 g custa R$ 59,90 (R$ 1,00 por dose)."
         ],
         "images": [
           {
@@ -168072,11 +168104,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que o rótulo diz: ingredientes, dose e porções",
         "bullets": [
-          "**Ingredientes dos potes de 100 g, 300 g e 500 g:** creatina monohidratada e antiumectante dióxido de silício. Não contém glúten. O rótulo avisa: pode conter derivados de leite, ovo e soja.",
+          "**Ingredientes dos potes de 150 g, 300 g e 1 kg:** creatina monohidratada e antiumectante dióxido de silício. Não contém glúten. O rótulo avisa: pode conter derivados de leite, ovo e soja.",
           "**Ingrediente da Creapure 250 g:** só creatina monohidratada. Não contém glúten. Sem aviso de alergênicos no rótulo.",
-          "**Porção:** 5 g (1 dosador) com 5.000 mg de creatina, nos quatro potes.",
-          "**Porções por embalagem:** 20 no pote de 100 g, 60 no de 300 g, 100 no de 500 g e 50 na Creapure de 250 g, pela tabela nutricional.",
-          "**O dosador do pote de 300 g:** o modo de preparo da página manda encher o dosador até a marcação de 3 g, mas a tabela nutricional do mesmo pote diz porção de 5 g e 60 porções, e a recomendação de uso na mesma página fala em 5 g por dia. A conta deste guia usa a tabela. Confira a marcação do dosador na embalagem antes de preparar."
+          "**Porção:** 5 g (1 dosador) com 5.000 mg de creatina, padronizada nas tabelas nutricionais dos quatro potes.",
+          "**Porções por embalagem:** 30 no pote de 150 g, 50 na Creapure de 250 g, 60 no de 300 g e 200 no pote de 1 kg.",
+          "**O dosador do pote de 300 g:** o modo de preparo da página menciona marcação de 3 g, mas a tabela nutricional do mesmo pote publica porção de 5 g e 60 porções, e a recomendação de uso fala em 5 g por dia. A conta deste guia usa os 5 g da tabela; confira a marcação do dosador na embalagem."
         ],
         "images": [
           {
@@ -168094,10 +168126,10 @@ const reviewsChunk1: unknown[] = [
           "Com uma porção de 5 g por dia, que é a dose das tabelas, cada pote rende o número de porções em dias:"
         ],
         "bullets": [
-          "**100 g:** 20 dias.",
+          "**150 g:** 30 dias, um mês.",
           "**Creapure 250 g:** 50 dias.",
           "**300 g:** 60 dias, dois meses.",
-          "**500 g:** 100 dias, pouco mais de três meses."
+          "**1 kg:** 200 dias, pouco mais de seis meses e meio."
         ],
         "postParagraphs": [
           "Quem toma mais ou menos que isso refaz a conta pela própria dose."
@@ -168106,19 +168138,19 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Qual pote compensa",
         "bullets": [
-          "**Menor preço por grama:** o [pote de 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p), a R$ 13,98 por 100 g e R$ 0,70 por dose, ou R$ 0,69 com o código. Rende 100 porções, pouco mais de três meses com uma dose por dia. É a escolha para quem já sabe que vai tomar todo dia.",
-          "**Primeiro pote ou pouco espaço:** o [pote de 100 g](https://www.maxtitanium.com.br/creatina-pote-100g/p), a R$ 33,89, quando voltar ao estoque. Custa mais que o dobro por grama do de 500 g, mas é o menor valor para começar e rende 20 porções.",
-          "**Meio-termo:** o [pote de 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p) sai a R$ 59,90, ou R$ 1,00 por porção de 5 g. Por grama, fica cerca de 43% acima do de 500 g; o desembolso pelo pote é menor.",
-          "**Quer o selo Creapure:** só a [Creatina Creapure de 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a R$ 139,89 e R$ 2,80 por dose. É o único pote da Max com o selo, e custa 4 vezes o de 500 g por grama, com a mesma dose de 5.000 mg na tabela."
+          "**Menor preço por grama:** o [pote de 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p), a R$ 11,99 por 100 g e R$ 0,60 por dose (R$ 11,75 por 100 g e R$ 0,59 por dose com o código no cartão). Rende 200 porções e é a escolha para uso contínuo ou para dividir em casa.",
+          "**Menor desembolso para começar:** o [pote de 150 g](https://www.maxtitanium.com.br/creatina-pote-150g/p), a R$ 38,89 (R$ 38,11 com o código), rendendo 30 dias. Custa mais que o dobro por grama do de 1 kg, mas exige o menor gasto inicial.",
+          "**Meio-termo de dois meses:** o [pote de 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p), a R$ 59,90 (R$ 58,70 com o código), ou R$ 1,00 por dose de 5 g.",
+          "**Quer o selo Creapure:** só a [Creatina Creapure de 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a R$ 139,89 (R$ 137,09 com o código) e R$ 2,80 por dose."
         ],
         "postParagraphs": [
-          "O código MAX10EMCASACOMCECILIA, de até 10% OFF, entra em qualquer um dos quatro. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista. Para ver a creatina da Max ao lado da de outras marcas, com a mesma conta por grama, há o [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e o [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+          "O código MAX10EMCASACOMCECILIA, de até 10% OFF, entra em qualquer um dos quatro potes. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com médico ou nutricionista. Para ver a creatina da Max ao lado de outras marcas pela mesma conta por grama, confira [Max Titanium ou Dux](/reviews/max-titanium-ou-dux), [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium)."
         ],
-        "emphasis": "Para quem vai tomar todo dia, o pote de 500 g é o que compensa: R$ 0,70 por dose, contra R$ 1,00 no de 300 g.",
+        "emphasis": "Para quem toma todo dia, o pote de 1 kg é o que mais compensa: R$ 0,60 por dose (R$ 0,59 com o código), contra R$ 1,00 no de 300 g e R$ 1,30 no de 150 g.",
         "links": [
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           },
           {
@@ -168132,12 +168164,12 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Digite o código no carrinho e confira a linha Descontos antes de pagar. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-          "A creatina da Max Titanium é boa? Os quatro potes declaram 5.000 mg de creatina por porção de 5 g. Os de 100 g, 300 g e 500 g listam creatina monohidratada e dióxido de silício; a Creapure de 250 g lista só creatina monohidratada.",
-          "A creatina da Max Titanium é Creapure? Só a Creatina Creapure de 250 g, que traz o selo na embalagem e na página e, segundo a ficha, é produzida na Alemanha pela Alzchem. Os potes de 100 g, 300 g e 500 g não declaram o selo nas páginas dos produtos.",
-          "A creatina da Max Titanium é pura? Os potes de 100 g, 300 g e 500 g incluem dióxido de silício como antiumectante; a Creapure de 250 g lista só creatina monohidratada. Lista de ingredientes não é laudo de pureza.",
-          "Qual pote de creatina da Max rende mais? O de 500 g: 100 porções de 5 g, a R$ 0,70 por dose. O de 300 g rende 60 porções, a Creapure de 250 g rende 50 e o de 100 g rende 20.",
-          "O cupom vale na creatina? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra nos quatro potes. A linha Descontos do carrinho mostra o valor antes de pagar.",
-          "A creatina de 300 g e a de 500 g da Max são iguais? Pela ficha, sim: os mesmos ingredientes, a mesma porção de 5 g com 5.000 mg de creatina e nenhum dos dois declara Creapure. Muda o número de porções (60 e 100) e o preço por grama, mais baixo no de 500 g."
+          "A creatina da Max Titanium é boa? Os potes de 150 g, 300 g, 1 kg e a Creapure de 250 g declaram 5.000 mg de creatina por porção de 5 g na tabela nutricional. Os regulares listam creatina monohidratada e dióxido de silício; a Creapure lista só creatina monohidratada.",
+          "A creatina da Max Titanium é Creapure? Só a Creatina Creapure de 250 g, que traz o selo na embalagem e na página e, segundo a ficha, é produzida na Alemanha pela Alzchem. Os potes de 150 g, 300 g e 1 kg não declaram o selo.",
+          "A creatina da Max Titanium é pura? Os potes regulares incluem dióxido de silício como antiumectante; a Creapure de 250 g lista só creatina monohidratada. Lista de ingredientes não é laudo de pureza.",
+          "Qual pote de creatina da Max rende mais e sai mais barato por dose? O pote de 1 kg: são 200 porções de 5 g, a R$ 0,60 por dose no cartão (R$ 0,59 com o código). O de 300 g rende 60 porções, a Creapure de 250 g rende 50 e o de 150 g rende 30.",
+          "O cupom vale na creatina? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra em todos os potes disponíveis no site. A linha Descontos do carrinho mostra o valor abatido antes de pagar.",
+          "A creatina de 300 g e a de 1 kg da Max são iguais? Pela ficha, sim: os mesmos ingredientes, a mesma porção de 5 g com 5.000 mg de creatina e nenhuma das duas declara Creapure. Muda o rendimento (60 contra 200 porções) e o preço por grama, 40% menor no pote de 1 kg."
         ]
       }
     ],
@@ -168164,19 +168196,26 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "creatina-com-sabor-qual-escolher"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ],
     "decision": {
       "takeIf": [
-        "Escolha o pote de 500 g se você vai tomar todo dia: é a menor dose da Max, e o código de até 10% OFF entra no carrinho.",
-        "Escolha o de 300 g se prefere um desembolso menor e aceita pagar mais por dose.",
+        "Escolha o pote de 1 kg se você vai tomar todo dia: tem o menor preço por grama da Max, e o código de até 10% OFF entra no carrinho.",
+        "Escolha o de 300 g para dois meses de uso ou o de 150 g para o menor desembolso inicial, sabendo que a dose sai mais cara que no pote de 1 kg.",
         "Escolha a Creapure de 250 g se o selo e a origem alemã da matéria-prima pesam mais que o preço."
       ],
       "skipIf": [
-        "Passe no pote de 100 g como compra de rotina: é o mais caro por grama entre os sem selo e estava sem estoque em novembro.",
-        "Passe na Creapure se a conta é só preço: a dose de 5.000 mg é a mesma dos outros potes, por quatro vezes o valor por grama do de 500 g."
+        "Passe no pote de 150 g como compra recorrente: o grama dele custa mais que o dobro do pote de 1 kg.",
+        "Passe na Creapure se a conta é só preço: a dose de 5.000 mg é a mesma dos outros potes, por quase cinco vezes o valor por grama do pote de 1 kg."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 654,
@@ -168198,7 +168237,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Pré-treino Max Titanium com o MAX10EMCASACOMCECILIA e até 10% OFF: Hórus ou Égide pela cafeína e pelo preço por dose, e o Night Train sem cafeína.",
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-capa-v2.webp",
@@ -168365,7 +168404,7 @@ const reviewsChunk1: unknown[] = [
           "A página do [Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p) destaca 400 mg de cafeína, e o rótulo explica como esse número se divide. A tabela nutricional publica uma única coluna de **13 g (2 dosadores)**, com cerca de 30 porções na embalagem: 400 mg de cafeína, 2.000 mg de beta-alanina, 2.000 mg de taurina, 2.000 mg de arginina e 4 mg de L-citrulinilarginina, sem tirosina.",
           "Já o modo de preparo do verso manda diluir **6,5 g (1 dosador raso)** em 150 ml de água gelada, e a sugestão de uso indica consumir **2 porções de 6,5 g ao dia**, preferencialmente uma hora antes do exercício. Cada dosador de 6,5 g entrega metade da tabela: 200 mg de cafeína e 1.000 mg de beta-alanina, de taurina e de arginina.",
           "Nos carboidratos e calorias da porção de 13 g, há pequena variação entre os três sabores: 20 kcal, 4,9 g de carboidratos, 2,1 g de açúcares adicionados e 6 mg de sódio no Orange Nitro; 22 kcal, 5,4 g de carboidratos e 2,5 g de açúcares adicionados no Pink Lemonade; e 22 kcal, 5,5 g de carboidratos e 2,6 g de açúcares adicionados no Red Explosion. A lista de ingredientes traz isomaltulose, beta-alanina, taurina, L-arginina, cafeína, alga Chondrus crispus invernal, aromatizantes, ácido cítrico, ácido málico, estearato de magnésio, sucralose e corantes artificiais.",
-          "Para quem compara produtos com cafeína em cápsula ou pó fora dos pré-treinos, há também o guia de [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher)."
+          "A comparação detalhada dele com o Hórus tradicional, o Shook e o TDZ Force está em [Hórus Elite da Max Titanium é bom?](/reviews/horus-elite-max-titanium-e-bom). Para quem avalia fórmulas com cafeína em cápsula ou pó fora dos pré-treinos, há também o guia de [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher)."
         ],
         "images": [
           {
@@ -168503,6 +168542,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "bcaa-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "horus-elite-max-titanium-e-bom"
       }
     ],
     "decision": {
@@ -168533,11 +168575,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "No whey, a Max Titanium sai mais barata por 100 g de proteína; na creatina, a Max ganha em 500 g e 1 kg e a Integralmédica, no pote de 300 g. Veja o veredito por perfil.",
-    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max. Max ou Integralmédica: whey mais barato na Max; creatina, Max em 500 g e 1 kg, Integralmédica em 300 g.",
+    "description": "No whey, a Max Titanium sai mais barata por 100 g de proteína; na creatina, a Max ganha em 150 g, 1 kg e Creapure, e a Integralmédica em 300 g e 500 g.",
+    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max. Whey mais barato na Max; na creatina, Max leva em 1 kg e 150 g, e Integralmédica em 300 g e 500 g.",
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-ou-integralmedica-capa-v2.webp",
@@ -168548,7 +168590,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No whey, a Max sai mais barata por 100 g de proteína, no Whey Pro e no 100% Whey Refil, contra os pouches da Integralmédica. Na creatina, a Max ganha em 500 g e em 1 kg, e a Integralmédica, no pote de 300 g. O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max; veja o [cupom Max Titanium](/cupons/max-titanium)."
+          "No whey concentrado, a Max sai mais barata por 100 g de proteína: o 100% Whey Refil lidera na compra avulsa e o Kit 2x Whey Pro 1 kg derruba ainda mais o custo na promoção até 15/12. Na creatina, a Max ganha em 150 g, no pote de 1 kg (menor preço por grama de toda a comparação) e na Creapure, enquanto a Integralmédica leva em 300 g e em 500 g. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
@@ -168593,30 +168635,30 @@ const reviewsChunk1: unknown[] = [
               "[Max Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
               "1 kg",
               "40 g, 15 g de proteína, 25 porções",
-              "R$ 109,90 (de R$ 126,20)",
-              "R$ 29,31"
+              "R$ 126,20",
+              "R$ 33,65"
             ],
             [
               "Integralmédica Whey Protein Concentrado pouch",
               "900 g",
               "30 g, 21 g de proteína, 30 porções",
-              "R$ 227,00",
-              "R$ 36,03"
+              "R$ 218,00",
+              "R$ 34,60"
             ],
             [
-              "Integralmédica Whey Protein Concentrado pouch",
-              "1,8 kg",
-              "30 g, 21 g de proteína, 60 pelo peso",
-              "R$ 404,00",
-              "R$ 32,06"
+              "Integralmédica Whey Protein Concentrado pote",
+              "900 g",
+              "30 g, 21 g de proteína, 30 porções",
+              "R$ 229,00",
+              "R$ 36,35"
             ]
           ],
-          "caption": "Baunilha, preços no cartão, sem frete nem cupom; a conta é o preço ÷ (porções × proteína por porção) × 100. O Whey Pro está em promoção de novembro."
+          "caption": "Baunilha, preços no cartão lidos nos dois sites em 05/12/2026, sem frete nem cupom; a conta é preço ÷ (porções × proteína por porção) × 100."
         },
         "postParagraphs": [
-          "Conta nossa, pelo carrinho de novembro, com o cupom: por 100 g de proteína, no cartão, o Refil cai para R$ 30,55, o Pote, para R$ 32,73 e o Whey Pro, para R$ 26,71. O cupom é da Max; este texto não traz cupom da Integralmédica. Por dose, no cartão, o Refil fica em R$ 6,55, o Pote em R$ 7,01 e o Whey Pro em R$ 4,40, porque a dose dele tem menos proteína; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg).",
-          "O Whey Pro é o pote mais barato da tabela, R$ 10,99 por 100 g de produto, e na promoção também o de menor preço por 100 g de proteína. A dose de 40 g traz 15 g de proteína e 18 g de açúcares, diz a tabela do rótulo, e sem a promoção, a R$ 126,20, ele volta a R$ 33,65 por 100 g de proteína, atrás do Refil. O pote de 900 g da Integralmédica, sem tabela nutricional na comparação, entra só pelo preço por 100 g de produto: R$ 26,67. Nos sabores chocolate e cookies and cream, a tabela da Integralmédica traz 20 g de proteína por porção: o pouch de 900 g sobe para R$ 37,83 por 100 g de proteína e o de 1,8 kg, para R$ 33,67.",
-          "Nos isolados, o [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) custava R$ 326,18, com 26 g de proteína em 30 g e 30 porções: R$ 41,82 por 100 g de proteína, ou R$ 40,98 com o cupom. O Whey Protein Isolado de 900 g da Integralmédica custava R$ 483,00, R$ 53,67 por 100 g de produto contra R$ 36,24 do IsoWhey; a tabela dele não entra na comparação, então não há preço por 100 g de proteína. A comparação do IsoWhey com outro isolado está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+          "Com o MAX10EMCASACOMCECILIA no carrinho da Max, o 100% Whey Refil cai para R$ 192,44 (R$ 30,55 por 100 g de proteína) e o 100% Whey Pote para R$ 206,18 (R$ 32,73 por 100 g de proteína), ambos abaixo do pouch (R$ 34,60) e do pote (R$ 36,35) da Integralmédica no cartão. Este texto não traz cupom da Integralmédica (que anunciava 10% no Pix na leitura, levando o pouch de 900 g a R$ 196,20 ou R$ 31,14 por 100 g de proteína, praticamente empatado com os R$ 190,50 do Refil da Max no Pix antes mesmo do cupom).",
+          "No Whey Pro de 1 kg (15 g de proteína e 18 g de açúcares em 40 g), o pote avulso voltou de R$ 109,90 em novembro para R$ 126,20 (R$ 33,65 por 100 g de proteína, logo atrás do 100% Whey Pote). Já levando duas unidades no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p), em Promoção Relâmpago até 15/12 por R$ 169,80 (e R$ 166,40 com o código no carrinho de 05/12), cada quilo sai a R$ 83,20, derrubando a conta para R$ 22,19 por 100 g de proteína.",
+          "Nos isolados, o [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) custava R$ 326,18 (26 g de proteína em 30 g, R$ 41,82 por 100 g de proteína, ou R$ 40,98 com o cupom), bem abaixo do isolado de 900 g da Integralmédica. A comparação do IsoWhey com outros isolados está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium)."
         ],
         "links": [
           {
@@ -168635,22 +168677,22 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que o rótulo diz",
         "paragraphs": [
           "Os três wheys concentrados da Max, o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p), o [100% Whey Pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p) e o [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p), listam proteína concentrada do soro do leite (WPC), aromatizante, emulsificante lecitina de soja e edulcorante sucralose, e o rótulo diz que não contêm glúten. O pouch de 900 g da Integralmédica, no sabor baunilha, lista proteína de soro do leite concentrada, aromatizante e edulcorante sucralose; o rótulo diz que contém leite, derivados de leite e soja, contém lactose e não contém glúten. No adoçante, as duas marcas se igualam, e a conta de preço não muda por isso.",
-          "Na creatina, os potes de [300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p) e de [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) da Max listam creatina monohidratada e antiumectante dióxido de silício, sem glúten, com dose de 5 g (5.000 mg) e 60 ou 100 porções. A Creatina 100% Pura pouch de 1 kg da Integralmédica lista só creatina monohidratada, sem glúten, com a mesma dose de 5 g. \"100% Pura\" é o nome do produto, não um selo de pureza, e o texto não usa a palavra como qualidade."
+          "Na creatina, os potes de [150 g](https://www.maxtitanium.com.br/creatina-pote-150g/p), [300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p) e [1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) da Max listam creatina monohidratada e antiumectante dióxido de silício, sem glúten, com dose de 5 g (5.000 mg) na tabela nutricional. Na Integralmédica, a linha Creatina Hardcore / 100% Pura lista creatina monohidratada sem glúten. \"100% Pura\" é nome comercial, não selo de pureza."
         ]
       },
       {
         "heading": "Creatina: preço por 100 g de produto",
         "paragraphs": [
-          "A tabela compara as creatinas monohidratadas por 100 g de produto, nos tamanhos de 300 g, 500 g e 1 kg. Os preços são os do cartão no site de cada marca, e o do pouch de 1 kg da Integralmédica oscilou: confira o preço do dia antes de comprar."
+          "A tabela compara as creatinas monohidratadas sem sabor lidas nos dois sites em 05/12/2026, por 100 g de produto no cartão (na data, o pote de 500 g da Max e o pouch de 1 kg da Integralmédica estavam sem estoque)."
         ],
         "images": [
           {
             "src": "/images/reviews/max-titanium/max-titanium-ou-integralmedica-creatina-500g.webp",
             "alt": "Pote de Creatina de 500 g da Max Titanium.",
-            "caption": "Creatina 500 g, o pote da Max mais barato por 100 g. Imagem: Max Titanium.",
+            "caption": "Linha Creatine sem sabor da Max Titanium. Imagem: Max Titanium.",
             "objectFit": "contain",
             "aspectRatio": 0.6787,
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p"
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p"
           }
         ],
         "comparisonTable": {
@@ -168662,6 +168704,18 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
+              "[Max Creatina](https://www.maxtitanium.com.br/creatina-pote-150g/p)",
+              "150 g",
+              "R$ 38,89 (de R$ 47,52)",
+              "R$ 25,93"
+            ],
+            [
+              "Integralmédica Creatina Hardcore pote",
+              "150 g",
+              "R$ 41,00 (de R$ 43,90)",
+              "R$ 27,33"
+            ],
+            [
               "[Max Creatina](https://www.maxtitanium.com.br/creatina-pote-300g/p)",
               "300 g",
               "R$ 59,90",
@@ -168670,49 +168724,37 @@ const reviewsChunk1: unknown[] = [
             [
               "Integralmédica Creatina Hardcore pote",
               "300 g",
-              "R$ 50,00 (de R$ 60,00)",
-              "R$ 16,67"
+              "R$ 53,00 (de R$ 79,90)",
+              "R$ 17,67"
             ],
             [
-              "[Max Creatina](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
+              "Integralmédica Creatina Hardcore pouch",
               "500 g",
-              "R$ 69,90",
-              "R$ 13,98"
+              "R$ 70,00 (de R$ 104,90)",
+              "R$ 14,00"
             ],
             [
-              "Integralmédica Creatina Hardcore pote",
-              "500 g",
-              "R$ 83,00",
-              "R$ 16,60"
-            ],
-            [
-              "[Max Pack 2 x Creatina 500 g](https://www.maxtitanium.com.br/pack-creatina-500g/p)",
+              "[Max Creatina](https://www.maxtitanium.com.br/creatina-1kg/p)",
               "1 kg",
-              "R$ 119,80",
-              "R$ 11,98"
-            ],
-            [
-              "Integralmédica Creatina 100% Pura pouch",
-              "1 kg",
-              "R$ 125,00 (de R$ 156,00)",
-              "R$ 12,50"
+              "R$ 119,90",
+              "R$ 11,99"
             ]
           ],
-          "caption": "Preços no cartão, sem frete nem cupom; comparação por 100 g de produto. Os preços da Max de 500 g e do pack são de novembro, e os demais são da leitura original."
+          "caption": "Preços no cartão lidos nos dois sites em 05/12/2026, sem frete nem cupom (na Integralmédica, o pote de 500 g custava R$ 79,00 ou R$ 15,80/100 g)."
         },
         "postParagraphs": [
-          "Sem cupom, a Integralmédica custa menos no tamanho de 300 g (R$ 16,67 contra R$ 19,97 por 100 g). A Max de 500 g fica abaixo dos dois potes dela, e no 1 kg o pack da Max, a R$ 11,98, fica abaixo do pouch da Integralmédica, a R$ 12,50. Conta nossa, pelo carrinho de novembro: com o cupom, a creatina de 300 g da Max vai a R$ 19,57, e a de 500 g, a R$ 13,70; o pack não entrou no teste, e o desconto dele aparece no carrinho. Mesmo com o cupom, a Max de 500 g fica acima do pouch de 1 kg da Integralmédica (R$ 13,70 contra R$ 12,50). Por dose declarada de 5 g, eram R$ 1,00 na Max de 300 g, R$ 0,70 na de 500 g e R$ 0,63 no pouch de 1 kg da Integralmédica.",
-          "Nas Creapure, a [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) custava R$ 139,89, R$ 55,96 por 100 g, com dose de 5 g e 50 porções, e R$ 54,84 com o cupom; a ficha diz que a creatina é produzida na Alemanha pela Alzchem. A Creatina Creapure de 300 g da Integralmédica custava R$ 184,00, R$ 61,33 por 100 g. As duas marcas declaram o selo."
+          "O resultado se divide pela faixa de tamanho: em 150 g, a Max sai mais barata no cartão (R$ 25,93 contra R$ 27,33 por 100 g, caindo para R$ 25,41 com o código, e empatando no Pix em R$ 36,97 contra R$ 36,90). Em 300 g e em 500 g, a Integralmédica leva vantagem (R$ 17,67 por 100 g no pote de 300 g e R$ 14,00 no pouch de 500 g, já que o pote de 500 g da Max saiu da oferta de novembro). Já em 1 kg, o pote da Max em estoque por R$ 119,90 (R$ 11,99 por 100 g, e R$ 117,50 ou R$ 11,75 por 100 g com o MAX10EMCASACOMCECILIA no carrinho) entrega o menor custo por grama de toda a comparação — abaixo até do pouch de 500 g da Integralmédica.",
+          "Nas Creapure, a [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) custava R$ 139,89 (R$ 55,96 por 100 g, e R$ 137,09 ou R$ 54,84 por 100 g com o código no carrinho), contra R$ 195,00 (R$ 65,00 por 100 g no cartão; R$ 175,50 ou R$ 58,50 por 100 g no Pix) da Creatina Creapure de 300 g da Integralmédica."
         ],
         "links": [
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           },
           {
-            "label": "Ver o Pack 2 x Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/pack-creatina-500g/p",
+            "label": "Ver a Creatina 300 g na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-pote-300g/p",
             "sponsored": true
           }
         ]
@@ -168726,20 +168768,20 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Qual escolher",
         "paragraphs": [
-          "**Whey: a Max.** No cartão, o Whey Pro de 1 kg, em promoção, sai por R$ 29,31 por 100 g de proteína (R$ 26,71 com o cupom), e o 100% Whey Refil, por R$ 31,17 (R$ 30,55 com o cupom). Os pouches da Integralmédica custam R$ 36,03 no de 900 g e R$ 32,06 no de 1,8 kg, acima dos dois. O Whey Pro rende menos proteína por dose, e sem a promoção volta a ficar atrás do Refil.",
+          "**Whey: a Max.** No cartão, o 100% Whey Refil (R$ 31,17 por 100 g de proteína, ou R$ 30,55 com o cupom) e o 100% Whey Pote (R$ 33,40, ou R$ 32,73 com o cupom) ficam abaixo do pouch (R$ 34,60) e do pote (R$ 36,35) de 900 g da Integralmédica. Para quem aceita 15 g de proteína em 40 g e leva dois quilos, o Kit 2x Whey Pro 1 kg em oferta até 15/12 cai a R$ 22,19 por 100 g de proteína com o código.",
           "**Creatina: depende do tamanho.**"
         ],
         "bullets": [
-          "No pote de 300 g, a Integralmédica: R$ 16,67 por 100 g contra R$ 19,97 da Max.",
-          "No pote de 500 g, a Max: R$ 13,98 por 100 g (R$ 13,70 com o cupom), abaixo do Hardcore de 500 g (R$ 16,60).",
-          "No 1 kg, o pack da Max, a R$ 11,98, fica abaixo do pouch da Integralmédica, a R$ 12,50.",
-          "Nas Creapure, a Max sai mais barata por grama: R$ 55,96 contra R$ 61,33 por 100 g."
+          "No pote de 150 g no cartão, a Max: R$ 25,93 por 100 g (R$ 25,41 com o código) contra R$ 27,33 da Integralmédica.",
+          "Em 300 g e em 500 g, a Integralmédica: R$ 17,67 por 100 g no pote de 300 g e R$ 14,00 no pouch de 500 g.",
+          "No pote de 1 kg, a Max: R$ 11,99 por 100 g (R$ 11,75 com o código no carrinho), o menor valor por grama entre todos os tamanhos das duas marcas.",
+          "Nas Creapure, a Max sai mais barata por grama: R$ 55,96 (R$ 54,84 com o código) contra R$ 65,00 por 100 g no cartão."
         ],
         "postParagraphs": [
           "Se o preço mudar, a conta muda; refaça as contas com o preço do dia. Sabor, dissolução e digestão ficam fora da conta; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-          "A série compara a Max com uma marca por vez: [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica) seguem o mesmo método. A Integralmédica já apareceu em [Black Skull ou Integralmédica](/reviews/black-skull-ou-integralmedica)."
+          "A série compara a Max com uma marca por vez: [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dux](/reviews/max-titanium-ou-dux), [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium) seguem o mesmo método. A Integralmédica também aparece em [Black Skull ou Integralmédica](/reviews/black-skull-ou-integralmedica)."
         ],
-        "emphasis": "Pelos números desta tabela, no whey concentrado a escolha é a Max, no Whey Pro pelo menor custo de proteína e no Refil pela dose de 21 g; na creatina, a Max ganha em 500 g e em 1 kg, e a Integralmédica, só no pote de 300 g.",
+        "emphasis": "Pelos números desta leitura, no whey concentrado a escolha é a Max (100% Whey Refil pela dose de 21 g e Kit 2x Whey Pro pelo menor custo em 2 kg); na creatina, a Max ganha em 1 kg, 150 g e Creapure, e a Integralmédica em 300 g e 500 g.",
         "links": [
           {
             "label": "Ver o 100% Whey Refil na Max Titanium",
@@ -168747,8 +168789,8 @@ const reviewsChunk1: unknown[] = [
             "sponsored": true
           },
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true
           }
         ]
@@ -168757,8 +168799,8 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-          "Max Titanium ou Integralmédica, qual whey compensa? Pelo preço por 100 g de proteína no cartão, o Whey Pro de 1 kg e o 100% Whey Refil da Max ficam abaixo dos pouches da Integralmédica; a ordem e os valores estão na tabela acima. O Whey Pro depende da promoção do mês e traz 15 g de proteína por dose.",
-          "Creatina Max Titanium ou Integralmédica, qual é melhor? Pelo preço por 100 g de produto no cartão, a Integralmédica ganha no pote de 300 g, e a Max ganha no de 500 g e no pack de 1 kg. Isso compara custo de produto, não eficácia.",
+          "Max Titanium ou Integralmédica, qual whey compensa? Pelo preço por 100 g de proteína no cartão, o 100% Whey Refil e o 100% Whey Pote da Max ficam abaixo do pouch e do pote de 900 g da Integralmédica; para quem leva dois quilos, o Kit 2x Whey Pro 1 kg baixa ainda mais a conta enquanto estiver em promoção.",
+          "Creatina Max Titanium ou Integralmédica, qual compensa? Pelo preço por 100 g no cartão, a Max ganha no pote de 1 kg (o mais barato por grama de todos), no de 150 g e na Creapure 250 g, enquanto a Integralmédica ganha em 300 g e no pouch ou pote de 500 g. Isso compara custo de produto, não eficácia.",
           "O whey da Integralmédica tem sucralose? Sim. A lista de ingredientes do pouch de 900 g, sabor baunilha, traz edulcorante sucralose. Os wheys concentrados da Max desta comparação também listam sucralose.",
           "Quantas gramas de proteína tem o whey da Max e o da Integralmédica? O 100% Whey da Max, no Refil e no Pote de 900 g, traz 21 g em cada porção de 30 g, e o Whey Pro de 1 kg, 15 g em 40 g. O pouch da Integralmédica, no sabor baunilha, traz 21 g em 30 g; no chocolate e no cookies and cream, 20 g.",
           "A Integralmédica tem cupom? Não neste site. A Integralmédica não é parceira, e o MAX10EMCASACOMCECILIA vale só na Max Titanium."
@@ -168788,20 +168830,27 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve o Whey Pro da Max se o menor custo por grama de proteína decide e você aceita uma dose de 40 g com 15 g de proteína, enquanto a promoção durar.",
-        "Leve o 100% Whey Refil da Max se você quer 21 g de proteína por dose de 30 g pelo menor preço entre os wheys de dose cheia.",
-        "Leve a creatina de 500 g da Max, ou o pack de 1 kg, se o preço por grama decide."
+        "Leve o 100% Whey Refil da Max se você quer 21 g de proteína por dose de 30 g pelo menor preço avulso entre as duas marcas.",
+        "Leve o Kit 2x Whey Pro 1 kg da Max se o menor custo por grama de proteína em 2 kg decide e você aceita a dose de 40 g com 15 g de proteína.",
+        "Leve a creatina de 1 kg da Max (ou a Creapure 250 g se faz questão do selo) para pagar menos por grama."
       ],
       "skipIf": [
-        "Passe nos pouches de whey da Integralmédica se o custo por grama de proteína decide: os dois ficam acima do Refil e do Whey Pro.",
-        "Passe na Max de 300 g se você compra o pote pequeno de creatina pelo preço: o Hardcore de 300 g da Integralmédica sai mais barato por grama.",
+        "Passe no pouch e no pote de whey da Integralmédica no cartão se o custo por grama de proteína decide.",
+        "Passe na Max de 300 g se você busca creatina de 300 g ou 500 g pelo preço: a linha Hardcore da Integralmédica sai mais barata nessas duas faixas.",
         "Passe no Whey Pro se você quer 20 g ou mais de proteína por dose: ele traz 15 g em 40 g."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 656,
@@ -201438,7 +201487,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "A Max Titanium é boa com o cupom MAX10EMCASACOMCECILIA de até 10% OFF? Proteína por dose e preço por 100 g do 100% Whey, Top Whey 3W, Whey Pro e IsoWhey.",
     "publishedAt": "2 de novembro de 2026",
     "publishedAtISO": "2026-11-02",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/max-titanium-e-boa-capa-v2.webp",
@@ -201461,11 +201510,11 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Whey:** [100% Whey](https://www.maxtitanium.com.br/100-whey-refil-900g/p), [Top Whey 3W](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p), [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p), [IsoWhey](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) e [Super Whey](https://www.maxtitanium.com.br/super-whey-900g/p), no resumo abaixo. O Super Whey é uma mistura com carboidrato, não um whey de dose baixa.",
-          "**Creatina:** potes de 100 g a [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) e a [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p), de 250 g. A conta de cada pote está em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
-          "**Pré-treino:** [Hórus](https://www.maxtitanium.com.br/horus/p), [Égide](https://www.maxtitanium.com.br/egide-300g/p) e o [Night Train](https://www.maxtitanium.com.br/night-train-/p), sem cafeína, comparados em [Hórus ou Égide](/reviews/pre-treino-max-titanium-horus-ou-egide).",
+          "**Creatina:** potes de [150 g](https://www.maxtitanium.com.br/creatina-pote-150g/p), [300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p) e [1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) (além de 100 g e 500 g no catálogo) e a [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p), de 250 g. A conta de cada tamanho está em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
+          "**Pré-treino:** [Hórus](https://www.maxtitanium.com.br/horus/p), [Égide](https://www.maxtitanium.com.br/egide-300g/p), [Night Train](https://www.maxtitanium.com.br/night-train-/p) (sem cafeína) e o [Hórus Elite 390 g](/reviews/horus-elite-max-titanium-e-bom), comparados em [Hórus ou Égide](/reviews/pre-treino-max-titanium-horus-ou-egide).",
           "**Glutamina e BCAA:** a glutamina tem guia em [glutamina: qual escolher](/reviews/glutamina-qual-escolher-black-skull-max-probiotica). O BCAA vem em cápsulas e em pó para beber, e o [guia do BCAA Max Titanium](/reviews/bcaa-max-titanium-qual-escolher) compara os dois formatos.",
           "**Hipercalórico:** o [Mass Titanium 17500](https://www.maxtitanium.com.br/mass-titanium-17500-14kg/p), que tem a versão \"Zero Lactose\" de 2,4 kg, explicada mais abaixo e no [guia do Mass 17500](/reviews/hipercalorico-max-titanium-mass-17500).",
-          "**Snacks:** barras de proteína, como a [Top Whey Bar](https://www.maxtitanium.com.br/top-whey-bar-41g/p)."
+          "**Snacks:** [barras de proteína da Max Titanium](/reviews/barra-de-proteina-max-titanium-power-protein-bar), incluindo Power Protein Bar (41 g e 90 g) e Power Protein Crisp."
         ]
       },
       {
@@ -201523,7 +201572,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Zero lactose na Max Titanium: o Mass 17500",
         "paragraphs": [
-          "A Max não vende whey zero lactose. O 100% Whey, o Top Whey 3W, o Whey Pro e o IsoWhey trazem \"contém lactose\" no rótulo. O \"Zero Lactose\" do menu da loja é o hipercalórico [Mass Titanium 17500 Zero Lactose 2,4 kg](https://www.maxtitanium.com.br/mass-titanium-17500-zero-lactose/p), que não é whey.",
+          "Nos wheys de soro do leite, a Max não vende versão zero lactose: o 100% Whey, o Top Whey 3W, o Whey Pro e o IsoWhey trazem \"contém lactose\" no rótulo (como alternativa sem leite, a marca lançou o [Fruit Juice Protein 900 g](https://www.maxtitanium.com.br/fruit-juice-protein-pote-900g/p), proteína bovina hidrolisada sem lactose). Já o \"Zero Lactose\" tradicional do menu é o hipercalórico [Mass Titanium 17500 Zero Lactose 2,4 kg](https://www.maxtitanium.com.br/mass-titanium-17500-zero-lactose/p), que não é whey.",
           "A ficha do Mass 17500 diz \"lactose: não contém\", mas a lista de ingredientes traz WPI, o isolado de soro de leite, e o aviso de alergênicos diz \"contém derivados de leite e soja\". Com intolerância à lactose ou alergia ao leite, a escolha do suplemento fica com um médico ou nutricionista."
         ],
         "links": [
@@ -201537,9 +201586,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Creatina, pré-treino, glutamina e BCAA",
         "paragraphs": [
-          "**Creatina.** O pote de [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) é o mais barato por grama entre os quatro do guia, e o selo [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p) só existe no pote de 250 g. Os números estão em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
+          "**Creatina.** O pote de [1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) tem o menor preço por grama entre os tamanhos em estoque, e o selo [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p) só existe no pote de 250 g. Os números estão em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
           "**Pré-treino e termogênicos.** O [Hórus](https://www.maxtitanium.com.br/horus/p), o [Égide](https://www.maxtitanium.com.br/egide-300g/p) e o [Hórus Elite](https://www.maxtitanium.com.br/horus-elite-390g/p) mudam na cafeína e no preço por dose, e o [Night Train](https://www.maxtitanium.com.br/night-train-/p) é o que não tem cafeína: veja a tabela de cada um em [Hórus ou Égide](/reviews/pre-treino-max-titanium-horus-ou-egide). Nas fórmulas de cafeína em pó e em cápsula fora dos pré-treinos, a comparação está no guia de [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher).",
-          "**Glutamina, BCAA e outras marcas.** O guia de [glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica) traz o rótulo e o preço por 100 g do pote de 300 g da Max, e o BCAA tem os dois formatos comparados no [guia do BCAA](/reviews/bcaa-max-titanium-qual-escolher). Para ver o whey e a creatina da marca frente a frente com outra fabricante tradicional, leia também [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica)."
+          "**Glutamina, BCAA e outras marcas.** O guia de [glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica) traz o rótulo e o preço por 100 g do pote de 300 g da Max, e o BCAA tem os dois formatos comparados no [guia do BCAA](/reviews/bcaa-max-titanium-qual-escolher). Para ver o whey e a creatina da marca frente a frente com concorrentes diretas, leia [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab) e [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium)."
         ]
       },
       {
@@ -201627,6 +201676,18 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "max-titanium-e-confiavel"
+      },
+      {
+        "slug": "horus-elite-max-titanium-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-max-titanium-power-protein-bar"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ]
   },
@@ -216269,11 +216330,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Whey Pro e 100% Whey Refil lideram o custo por proteína no quadro comparado. Veja como Top Whey 3W, IsoWhey e Super Whey diferem em porção, composição e preço.",
+    "description": "Na unidade avulsa, 100% Whey Refil e Top Whey 3W + Sabor com cupom têm o menor custo por proteína; em 2 kg, o Kit 2x Whey Pro lidera. Veja a conta pelo rótulo.",
     "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. 100%, Pro, 3W, IsoWhey e Super Whey comparados por dose e preço por 100 g de proteína.",
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/whey-max-titanium-qual-escolher-capa-v2.webp",
@@ -216282,7 +216343,7 @@ const reviewsChunk1: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Leve o Whey Pro se prioriza custo por proteína: com o código ele fica com o menor custo do quadro.",
+        "Leve o 100% Whey Refil ou o Top Whey 3W + Sabor com o código para pagar menos por proteína numa embalagem avulsa de 900 g (ou o Kit 2x Whey Pro 1 kg na oferta se aceita 15 g de proteína em 40 g).",
         "Leve o 100% Whey Refil se quer o concentrado padrão em pote de 900 g: sai mais barato que o pote, com a mesma proteína por porção.",
         "Leve o Top Whey 3W + Performance se quer mais proteína na mesma porção de pó, e o IsoWhey se procura isolado com menos carboidrato, aceitando pagar mais por proteína."
       ],
@@ -216320,13 +216381,19 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-primeira-compra"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
+      },
+      {
+        "slug": "max-titanium-ou-dark-lab"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No quadro comparado, o Whey Pro e o 100% Whey Refil têm os menores custos por proteína declarada. O Top Whey 3W reúne três proteínas do soro, o IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+          "Na compra de uma embalagem avulsa, o 100% Whey Refil e o Top Whey 3W + Sabor com o código têm os menores custos por proteína declarada (e, levando dois quilos até 15/12, o Kit 2x Whey Pro 1 kg cai ainda mais). O Top Whey 3W reúne três proteínas do soro, o IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
@@ -216343,7 +216410,7 @@ const reviewsChunk1: unknown[] = [
           "Quanto menor o preço por 100 g de proteína declarada, menor o custo por proteína. A conta é nossa, e as bases estão na legenda."
         ],
         "comparisonTable": {
-          "caption": "Preços de venda do site oficial em novembro, sem cupom e sem Pix. Entre parênteses, o preço de lista quando diferente. Porções e proteínas das tabelas nutricionais de cada sabor; Super Whey: baunilha, porção de 120 g. A proteína no pote é o peso líquido ÷ a porção × a proteína por porção, e o preço por 100 g é o preço ÷ essa proteína × 100, com a proteína total declarada, inclusive as outras fontes do Super Whey. No Performance de 1,8 kg, a conta usa a porção do rótulo de 900 g (32 g de proteína em 40 g): confira a tabela nutricional do sabor. A última coluna usa o valor do carrinho depois do código, em novembro; o Natural e o Performance de 1,8 kg não passaram pelo carrinho.",
+          "caption": "Preços no cartão lidos em 05/12/2026, sem cupom e sem Pix (entre parênteses, o preço de lista quando em promoção). Porções e proteínas das tabelas nutricionais; a última coluna usa o valor real medido no carrinho com o código (Natural e Performance 1,8 kg não passaram pelo carrinho).",
           "headers": [
             "Produto",
             "Dose: proteína por dose",
@@ -216373,9 +216440,9 @@ const reviewsChunk1: unknown[] = [
               "[Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
               "40 g: 15 g",
               "375 g",
-              "R$ 109,90 (de R$ 126,20)",
-              "R$ 29,31 (de R$ 33,65)",
-              "R$ 26,71"
+              "R$ 126,20",
+              "R$ 33,65",
+              "R$ 32,98 (no Kit 2x: R$ 22,19)"
             ],
             [
               "[Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p)",
@@ -216428,8 +216495,8 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Nos valores do quadro, a porção do Whey Pro custa menos que a do refil, mas também entrega menos proteína e usa mais pó. Para comparar o custo da mesma quantidade de proteína declarada, use as duas últimas colunas.",
-          "Com o código, o Top Whey 3W + Sabor (R$ 30,62) passa o 100% Whey Pote (R$ 32,73) e fica ao lado do Refil (R$ 30,55) em custo por proteína, e o Whey Pro cai para R$ 26,71. Se o preço mudar, a ordem pode mudar junto."
+          "Nos avulsos, o 100% Whey Refil (R$ 30,55 por 100 g de proteína com o código) e o Top Whey 3W + Sabor (que cai de R$ 189,00 para R$ 172,25 no carrinho com o código, R$ 30,62 por 100 g de proteína) empatam no menor custo por proteína, à frente do 100% Whey Pote (R$ 32,73) e do Whey Pro avulso a R$ 126,20 (R$ 32,98).",
+          "Já quem leva duas unidades no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) (em Promoção Relâmpago até 15/12 por R$ 169,80, caindo para R$ 166,40 com o código no carrinho de 05/12) paga R$ 83,20 por quilo, derrubando a conta para R$ 22,19 por 100 g de proteína — com a ressalva de que a dose de 40 g entrega 15 g de proteína e 19 g de carboidrato."
         ],
         "links": [
           {
@@ -216511,9 +216578,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Whey Pro: 15 g por dose, pote de 1 kg",
         "paragraphs": [
-          "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) combina embalagem de 1 kg e o menor custo por proteína na promoção registrada. Sua porção tem mais carboidrato que proteína: são 19 g de carboidrato em 40 g de pó. No preço de lista do quadro, o custo por proteína fica acima do refil.",
-          "Com o código, ele foi de R$ 109,90 para R$ 100,17 no carrinho de novembro, o que dá R$ 26,71 por 100 g de proteína.",
-          "O Pro entra na escolha de quem prioriza custo por proteína e aceita essa proporção de carboidrato. Para obter mais proteína na mesma quantidade de pó, as outras opções do quadro, exceto o Super Whey, têm proporção maior."
+          "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) traz pote de 1 kg com mais carboidrato que proteína por porção: são 19 g de carboidrato e 15 g de proteína em 40 g de pó. Fora de promoção avulsa (R$ 126,20 em 05/12), o custo por 100 g de proteína dele (R$ 33,65) fica atrás do 100% Whey Refil.",
+          "Onde ele vira o jogo no preço é no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p): na oferta até 15/12, os dois potes saíram por R$ 169,80 no site e R$ 166,40 no carrinho com o MAX10EMCASACOMCECILIA (R$ 22,19 por 100 g de proteína).",
+          "O Pro entra na escolha de quem leva o kit em promoção e aceita essa proporção de carboidrato. Para obter mais proteína na mesma quantidade de pó, as outras opções do quadro, exceto o Super Whey, têm concentração maior."
         ],
         "links": [
           {
@@ -216593,16 +216660,17 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "heading": "Qual whey escolher",
-        "emphasis": "O Whey Pro tem o menor custo por proteína do quadro, e com o código o 100% Whey Refil e o Top Whey 3W + Sabor ficam empatados logo atrás.",
+        "emphasis": "Na unidade avulsa com o código, o 100% Whey Refil (R$ 30,55/100 g) e o Top Whey 3W + Sabor (R$ 30,62/100 g) têm o menor custo por proteína; em 2 kg, o Kit 2x Whey Pro lidera na oferta.",
         "bullets": [
-          "Prioriza custo por proteína: o Whey Pro lidera, seguido do 100% Whey Refil e do Top Whey 3W + Sabor com o código. Confira se essa ordem se mantém no carrinho.",
+          "Prioriza custo por proteína: em 1 unidade, o 100% Whey Refil e o Top Whey 3W + Sabor com o código empatam na ponta; em 2 unidades na oferta, o Kit 2x Whey Pro 1 kg entrega o menor valor por grama de proteína.",
           "Já escolheu o Top Whey 3W + Performance: o de 1,8 kg sai mais barato por proteína na tabela, com desembolso maior; confira o rótulo do sabor.",
           "Procura isolado e menos carboidrato que o 100% Whey: IsoWhey, com custo maior por proteína no quadro e declaração de lactose no rótulo.",
           "Procura uma mistura com mais carboidrato que proteína: considere o Super Whey pela composição. Seu menor preço por embalagem não representa menor custo por proteína.",
           "Precisa evitar lactose: os rótulos declaram lactose. Decisões sobre intolerância, quantidade de consumo e outras questões de saúde devem ser feitas com médico ou nutricionista."
         ],
         "paragraphs": [
-          "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela."
+          "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela.",
+          "Se quiser comparar os wheys da Max com outras marcas pela mesma conta de proteína por 100 g, veja também [Adaptogen ou Max Titanium](/reviews/adaptogen-ou-max-titanium) e [Max Titanium ou Dark Lab](/reviews/max-titanium-ou-dark-lab)."
         ],
         "links": [
           {
@@ -216621,14 +216689,15 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Digite o código no carrinho e confira a linha Descontos antes de pagar. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-          "Qual whey da Max Titanium compensa mais? No quadro comparado, o Whey Pro e o 100% Whey Refil têm os menores custos por proteína declarada. Entre os tamanhos do Top Whey 3W + Performance, o de 1,8 kg sai mais barato por proteína na tabela; confira o rótulo do sabor.",
+          "Qual whey da Max Titanium compensa mais? Em uma embalagem avulsa com o código, o 100% Whey Refil e o Top Whey 3W + Sabor empatam no menor custo por proteína declarada; em dois quilos, o Kit 2x Whey Pro 1 kg cai ainda mais quando está em promoção.",
           "Super Whey é whey? Ele contém proteínas do soro, junto com colágeno, maltodextrina e frutose. Compare a composição na mesma quantidade de pó e o custo por proteína declarada; a porção maior não significa maior proporção de proteína.",
-          "A Max Titanium tem whey zero lactose? Os wheys do quadro declaram “contém lactose”. Confirme o catálogo atual e o rótulo da versão que pretende comprar.",
+          "A Max Titanium tem whey zero lactose? Os wheys de soro do quadro declaram “contém lactose” (para quem busca proteína sem lactose, a marca vende o Fruit Juice Protein, proteína bovina hidrolisada). Confirme o rótulo antes de comprar.",
           "O cupom da Max vale em todos os wheys? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra em todos os wheys do quadro. A linha Descontos do carrinho mostra o valor de cada item antes de pagar.",
           "E o whey Dr. Peanut? Para comparar os canais de compra do 100% Whey Dr. Peanut, veja [whey Dr. Peanut: Max ou Dr. Peanut](/reviews/whey-dr-peanut-max-titanium) e confira o preço final com o cupom em cada loja."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 836,
@@ -237631,10 +237700,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "No lugar da creatina em pó: o Creator da Black Skull",
         "paragraphs": [
-          "Na Growth, o pote de 250 g custa R$ 39,90 no Pix e R$ 44,33 no cartão (cerca de 11% acima): R$ 15,96 e R$ 17,73 por 100 g de creatina. O refil de 500 g fica no mesmo nível, com R$ 15,98 por 100 g no Pix. As quatro opções da tabela custam menos com o código."
+          "Na Growth, o pote de 250 g custava R$ 39,90 no Pix e R$ 44,33 no cartão (cerca de 11% acima): R$ 15,96 e R$ 17,73 por 100 g de creatina. O refil de 500 g ficava no mesmo nível, com R$ 15,98 por 100 g no Pix. As três opções da tabela abaixo custam menos com o código."
         ],
         "comparisonTable": {
-          "caption": "Preços dos sites em 10 de novembro de 2026, no cartão, sem frete, com o código de cada loja: 10% na Black Skull e na Mais Mu; na Max Titanium e na Probiótica, o valor que o carrinho mostrou com o código. Conta nossa: preço dividido pela creatina declarada no rótulo (doses vezes a creatina de cada dose); o peso do pote não serve na goma nem no pó com sabor, em que parte do peso não é creatina. O preço por dose só vale entre produtos com a mesma dose: 5 g no pó sem sabor, no sachê e nas creatinas com sabor da Black Skull e da Max; 3 g na gummy, no comprimido, na cápsula e na creatina da Mais Mu.",
+          "caption": "Preços no cartão, sem frete, com o código de cada loja (Black Skull, Probiótica, Mais Mu e Growth lidas em 10/11/2026; Max Titanium Creatina 1 kg relida e testada no carrinho em 05/12/2026). Conta: preço ÷ creatina total declarada no rótulo.",
           "headers": [
             "Produto e preço com o código",
             "Dose do rótulo",
@@ -237655,22 +237724,16 @@ const reviewsChunk1: unknown[] = [
               "R$ 0,45"
             ],
             [
-              "[Max Titanium Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p): R$ 107,70 com MAX10EMCASACOMCECILIA",
+              "[Max Titanium Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p): R$ 117,50 com MAX10EMCASACOMCECILIA",
               "5 g, 200 doses",
-              "R$ 10,77",
-              "R$ 0,54"
-            ],
-            [
-              "[Max Titanium Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p): R$ 68,50 com MAX10EMCASACOMCECILIA",
-              "5 g, 100 doses",
-              "R$ 13,70",
-              "R$ 0,69"
+              "R$ 11,75",
+              "R$ 0,59"
             ]
           ]
         },
         "postParagraphs": [
           "Com o CECILIA10, o Creator refil custa 55% menos por grama que o pote de 250 g da Growth no Pix, e cerca de 60% menos no cartão. Na Black Skull, o CECILIA10 vale em todas as formas de pagamento.",
-          "O MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho, o pote de 1 kg fica em R$ 10,77 por 100 g e o de 500 g, em R$ 13,70, os dois abaixo da Growth no Pix (R$ 15,96 no pote de 250 g). O Pix e o boleto têm até 5% de desconto na Max, que soma com o código; o Pix com o código não foi medido.",
+          "O MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho de 05/12/2026, o pote de 1 kg da Max saiu a R$ 117,50 no cartão (R$ 11,75 por 100 g) e R$ 113,98 no Pix com o código (R$ 11,40 por 100 g), ambos abaixo da Growth no Pix (R$ 15,96 no pote de 250 g), já que o pote de 500 g da Max encerrou a oferta de novembro.",
           "O [refil sem sabor de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/) também fica abaixo da Growth: R$ 13,48 por 100 g de creatina com o MMEMCASACOMCECILIA e R$ 13,08 com o Pix depois do código. A dose do rótulo dele é de 3 g.",
           "Para escolher o tamanho dentro de cada marca, veja os guias da [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e da [creatina da Max Titanium](/reviews/creatina-max-titanium-qual-pote)."
         ],
@@ -237687,8 +237750,8 @@ const reviewsChunk1: unknown[] = [
           {
             "src": "/images/reviews/max-titanium/creatina-max-titanium-qual-pote-creatina-500g.webp",
             "alt": "Pote de 500 g da Creatine da Max Titanium, suplemento alimentar de creatina em pó",
-            "caption": "Creatina 500 g. Imagem: Max Titanium.",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "caption": "Linha Creatine sem sabor da Max Titanium. Imagem: Max Titanium.",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "objectFit": "contain",
             "aspectRatio": 0.6721,
             "store": "max-titanium"
@@ -237814,7 +237877,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual alternativa à creatina da Growth vale a troca?",
         "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil da Black Skull com o CECILIA10. Para trocar a gummy, eu iria na Monodose da Probiótica; para trocar o comprimido, eu iria nas cápsulas, sem o selo Creapure®.",
         "bullets": [
-          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 10,77 por 100 g com o código) também ficam bem abaixo da Growth.",
+          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 11,75 por 100 g no cartão e R$ 11,40 no Pix com o código) também ficam bem abaixo da Growth.",
           "Gummy: a Creatina Monodose da Probiótica dá a dose pronta, com mais creatina e menos custo por dose (R$ 2,28 contra R$ 3,00 no Pix), mas vai diluída em bebida.",
           "Sabor: a creatina com sabor da Mais Mu tem a mesma dose da gummy por uma fração do preço; a 7Belo e a Turbo trazem 5 g por dose.",
           "Comprimido: as cápsulas da Probiótica custam menos por grama (R$ 34,76 contra R$ 49,92 no Pix), com a mesma dose de creatina, sem o selo Creapure® na embalagem."
@@ -237935,7 +237998,8 @@ const reviewsChunk1: unknown[] = [
         "slug": "alternativas-a-growth-whey"
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 896,
@@ -255543,6 +255607,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "wafer-proteico-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-max-titanium-power-protein-bar"
       }
     ],
     "contentSections": [
@@ -255883,7 +255950,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "postParagraphs": [
           "As regras estão nas páginas de cada cupom. Confira também o frete no resumo do pedido para comparar o total que vai pagar.",
-          "A Max Titanium também vende barras de proteína. As regras do código da marca estão em [cupom Max Titanium](/cupons/max-titanium).",
+          "A Max Titanium também vende [barras](/reviews/barra-de-proteina-max-titanium-power-protein-bar) de proteína. As regras do código da marca estão em [cupom Max Titanium](/cupons/max-titanium).",
           "Se você quer outro formato de lanche, compare também [wafers proteicos](/reviews/wafer-proteico-qual-escolher) e [salgadinhos proteicos](/reviews/salgadinho-proteico-qual-escolher)."
         ]
       },
@@ -255899,7 +255966,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 981,
@@ -276433,8 +276500,12 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "max-titanium-ou-dux"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1066,
@@ -276485,6 +276556,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "alternativas-a-growth-whey"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ],
     "decision": {
@@ -276798,7 +276872,8 @@ const reviewsChunk2: unknown[] = [
           "Gold Whey ou o concentrado da Growth? Pelo rótulo, são parecidos: 21 g de proteína em 30 g, com 115 kcal no Gold e 121 kcal no concentrado da Growth. Por 100 g de proteína, a Growth sai mais barata: R$ 21,15 contra R$ 35,47 do Gold no cartão, ou R$ 31,93 com o CECILIA."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1067,
@@ -310815,7 +310890,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. Kit ou avulso: a conta por item de whey e creatina, o kit de brinde e o frete por região.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-capa-v2.webp",
@@ -310862,6 +310937,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "bcaa-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-max-titanium-power-protein-bar"
       }
     ],
     "contentSections": [
@@ -310926,7 +311004,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "O kit de Whey Pro com Creatina 500 g lidera em reais e em percentual. Ele também custa R$ 10,00 menos que o kit de Whey Pro 1 kg com Creatina 300 g, que sai a R$ 169,80, e traz o pote maior de creatina. O preço riscado do kit, R$ 241,80, mede contra o preço antigo: o que conta é a soma dos avulsos de hoje.",
           "Nos outros cinco kits, a diferença é de R$ 10,00 a R$ 13,39. É um desconto pequeno, que vale se o whey do kit é o que você já ia comprar.",
-          "Os packs do mesmo item também compensam: o Kit 2x Whey Pro 1 kg sai por R$ 189,90 contra R$ 219,80 dos dois avulsos, R$ 29,90 a menos, e o Pack 2x Creatina 500 g, por R$ 119,80 contra R$ 139,80, R$ 20,00 a menos."
+          "Os packs do mesmo item também compensam — especialmente na leitura de 05/12/2026, em que o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) entrou em Promoção Relâmpago até 15/12 por R$ 169,80 contra R$ 252,40 dos dois potes avulsos (que voltaram a R$ 126,20 cada), uma economia de R$ 82,60 antes mesmo do cupom."
         ],
         "image": {
           "src": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-whey-pro-creatina-500g.webp",
@@ -311015,7 +311093,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o kit de Whey Pro 1 kg com Creatina 500 g foi de R$ 159,80 para R$ 156,60, o de Creatina 500 g com Hórus de brinde, de R$ 69,90 para R$ 68,50, o de Creatina 300 g com Shot Dry, de R$ 149,78 para R$ 146,78, e o Kit 2x Whey Pro 1 kg, de R$ 189,90 para R$ 173,08.",
           "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 e a Creatina 500 g, de R$ 69,90 para R$ 68,50. Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso, como o Top Whey 3W + Sabor (de R$ 189,00 para R$ 172,25) e o Whey Blend.",
-          "Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”; o desconto aparece na linha Descontos do resumo. As regras estão em [cupom Max Titanium](/cupons/max-titanium), e o guia de [como usar o cupom](/reviews/cupom-max-titanium-como-usar) explica o carrinho."
+          "No reteste de 05/12/2026, o Kit 2x Whey Pro 1 kg caiu de R$ 169,80 para R$ 166,40 com o MAX10EMCASACOMCECILIA (R$ 83,20 por quilo), e nos avulsos de creatina o pote de [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p) saiu de R$ 119,90 por R$ 117,50 com o código (já que o pote avulso de 500 g saiu da promoção de R$ 69,90 de novembro). Para lanches prontos em caixa fechada, veja também o guia das [barras de proteína da Max Titanium](/reviews/barra-de-proteina-max-titanium-power-protein-bar)."
         ]
       },
       {
@@ -311101,7 +311179,8 @@ const reviewsChunk2: unknown[] = [
           "O kit com Hórus de brinde cobra o Hórus? Não. O carrinho mostrou para o kit o mesmo preço da creatina de 500 g sozinha. Confira o sabor e o total antes de pagar."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1194,
@@ -390494,7 +390573,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Cupom da Max: o que o MAX10EMCASACOMCECILIA muda na conta",
         "paragraphs": [
           "O MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium, vale em todas as formas de pagamento, em conta nova e antiga, e soma com as promoções do site. O código vai no campo \"Cupom de Desconto\" do carrinho; as regras estão na [página da loja](/cupons/max-titanium). A Dark Lab não tem cupom nosso.",
-          "O código encurta a distância, sem inverter a ordem dos quadros. Com 10% sobre o preço do site, o refil da Max iria a R$ 28,06 por 100 g de proteína, e a creatina, a R$ 17,97, R$ 15,76 e R$ 10,79 por 100 g nos potes de 300 g, 500 g e 1 kg, contra R$ 11,63, R$ 9,18 e R$ 8,29 da Dark Lab. É conta sobre o preço do site, não o valor de um carrinho.",
+          "O código encurta a distância, sem inverter a ordem dos quadros. Nos carrinhos reais medidos na Max (até 05/12/2026), o 100% Whey Refil ficou em R$ 192,44 (R$ 30,55 por 100 g de proteína), o 100% Whey Pote caiu de R$ 210,39 para R$ 206,18, a Creatina de 300 g saiu a R$ 58,70 (R$ 19,57 por 100 g) e a Creatina de 1 kg fechou em R$ 117,50 no cartão (R$ 11,75 por 100 g, ou R$ 113,98 no Pix com o código), contra R$ 11,63 e R$ 8,29 por 100 g da Dark Lab na leitura da tabela.",
           "Frete grátis e brinde contam sobre o valor final, depois do cupom. O mínimo do frete grátis vai de R$ 104 na capital de São Paulo a R$ 599 no Norte: num carrinho no limite, confira se o frete e o brinde continuam lá depois de aplicar o código."
         ]
       },
@@ -390545,6 +390624,9 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "kit-max-titanium-quando-compensa"
+      },
+      {
+        "slug": "adaptogen-ou-max-titanium"
       }
     ],
     "decision": {
@@ -390556,7 +390638,9 @@ const reviewsChunk3: unknown[] = [
         "Passe na Dark Lab se o selo Creapure escrito no pote é o que você procura: nenhuma das três creatinas dela cita o selo.",
         "Passe na Max se o menor preço por 100 g é o único critério: nos quadros, ela fica atrás da Dark Lab no whey e nos três potes de creatina, mesmo com os 10% do cupom."
       ]
-    }
+    },
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1634,
