@@ -95,3 +95,7 @@ Coleta completa em `05/12/2026` (`[[toda-up-reforco-fatos-0512]]` e `05_Demanda/
 - **Preços e checkout:** `Sutiã Top Alça Fina SkinUp` subiu para `R$ 209,90` (preço cheio); `MAUAD` confirmado a 10% OFF em `Comfort Up` (`R$ 189,90 → R$ 170,91`), `Fita Up` (`R$ 111,92 → R$ 100,73`), `Kit Comfort Up + Calcinha` (`R$ 205,53 → R$ 184,98`) e `Compre 2 Comfort Up` (`R$ 303,84 → R$ 273,46`, mantendo Botão Mágico + Calcinha e saindo o Protetor do piso de `R$ 299`).
 - **Reclame Aqui (`01/06–30/11/2026`):** Ótima `8,0/10` em 6m (`415` rec., `100%` resp., `85,3%` resolvidas, `68%` recompra, `6,8` consumidor), RA1000 `8,2/10` em 12m e RA1000 `8,4/10` no Geral (`15º` na categoria).
 - **Passada única aplicada nos 25 artigos** + malha da `TU25` (`sutia-sem-costura-toda-up-ou-lupo`, já indexada no GSC) + handoff de `/cupons/toda-up`.
+
+## Teste de 05/12/2026
+
+Handoff colado pelo Bruno, aplicado pela sessão de /cupons: MAUAD 10% no Sutiã Comfort Up R$ 189,90 → R$ 170,91 (−R$ 18,99), na Fita Up em Oferta Relâmpago R$ 111,92 → R$ 100,73 (−R$ 11,19) e no Kit Comfort Up + Calcinha SkinUp R$ 205,53 → R$ 184,98. Depois da Black Week: 10% sobre os preços promocionais da vitrine (Oferta Especial de Natal, Oferta Relâmpago) e nos kits, exceto Black VIP, Todalovers, Influ ou Oferta Exclusiva. Campanha de dezembro: frete grátis para todo o Brasil na modalidade padrão, sem mínimo.
