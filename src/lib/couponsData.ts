@@ -3994,7 +3994,8 @@ const STORE_COUPONS: Coupon[] = [
     longDescription:
       'O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes, limpeza facial, maquiagem e body splash no site oficial, para quem compra pela primeira vez e para quem já é cliente, e entra também nos produtos que já estão em promoção e nos kits. Testado num carrinho com kit, produto em promoção e produto a preço cheio.',
     metaTitle: 'Cupom Simple Organic: S-EMCASACOMCECILIA 5% OFF',
-    metaTitleMonth: true,
+    // Sem o mês: com ele o título ia a 679 px; sem ele, 568 px (exceção, 05/12/2026).
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Simple Organic: S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes e maquiagem para cliente novo ou antigo, inclusive em promoção e nos kits.',
     eligibleCategories: 'Todos os produtos do site oficial da Simple Organic, inclusive os que já estão em promoção e os kits',
@@ -4003,9 +4004,9 @@ const STORE_COUPONS: Coupon[] = [
     shipping:
       'Frete grátis a partir de R$ 149,00 em produtos, contados depois do desconto do cupom; abaixo disso, calculado pelo CEP no checkout, por PAC, Sedex ou JadLog. O pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento',
     combinable:
-      'Nos nossos testes, soma com as promoções do site e vale nos kits: os 5% entraram sobre o preço promocional de um kit e sobre o produto pago do Leve 2, Pague 1 da Linha POP',
+      'Nos nossos testes, soma com as promoções do site e vale nos kits: os 5% entraram sobre o preço promocional de um kit (R$ 128,00 por R$ 121,60), no Leve 2, Pague 1 da Linha POP (até 03/01/2027, segundo a loja) e no desconto progressivo das Soluções, que passou de 15% para 20% em 2 unidades e de 30% para 35% em 3. Confira sempre a linha Descontos no checkout',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'No teste, os 5% entraram sobre o preço promocional de um kit e no produto pago do Leve 2, Pague 1' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Somou no teste com kit em promoção, com o Leve 2, Pague 1 da Linha POP e com o progressivo das Soluções; confira a linha Descontos no checkout' },
       { benefit: 'pix', stacks: 'sim', condition: 'O código vale com qualquer forma de pagamento; no teste, o checkout não mostrou desconto próprio no Pix' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149 em produtos, contados depois do cupom: no teste, R$ 153,00 caíram para R$ 145,35 e o pedido perdeu o frete grátis' },
     ],
@@ -4043,15 +4044,35 @@ const STORE_COUPONS: Coupon[] = [
         type: 'review',
         publishedAt: '2026-11-03',
       },
+      {
+        url: '/reviews/cupom-simple-organic-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
+        url: '/reviews/simple-organic-ou-principia',
+        type: 'review',
+        publishedAt: '2026-11-10',
+      },
+      {
+        url: '/reviews/simple-organic-ou-sallve',
+        type: 'review',
+        publishedAt: '2026-12-03',
+      },
+      {
+        url: '/reviews/solucao-pdrn-simple-organic',
+        type: 'review',
+        publishedAt: '2026-12-03',
+      },
     ],
-    lastVerified: '2026-12-02',
-    testedAt: '2026-12-02',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Testamos o S-EMCASACOMCECILIA no checkout com o kit Rotina pele sensível, em promoção de R$ 182,00 por R$ 128,00. O código tirou R$ 6,40 e o total ficou em R$ 121,60 antes do frete. No mesmo dia, o Ultra Sérum Niacinamida passou de R$ 69,00 para R$ 65,55, e dois Ultra Séruns no Leve 2, Pague 1 da Linha POP, de R$ 138,00, saíram por R$ 65,55.',
+      'No checkout.simpleorganic.com.br, o S-EMCASACOMCECILIA entrou no Leve 2, Pague 1 da Linha POP: o Ultra Sérum Niacinamida com o Ácido Hialurônico caiu de R$ 138,00 para R$ 65,55. Também somou mais 5% sobre o desconto progressivo das Soluções: 2 Soluções de R$ 99 saíram por R$ 158,40, a Solução PDRN com a Gaba, avulsas, por R$ 222,40, e 3 Soluções de R$ 99 por R$ 193,05, todas com frete grátis.',
     codeInstructions: [
       'Copie o código S-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Simple Organic pelo botão indicado e coloque os produtos no carrinho.',
-      'Confira se o desconto aparece no resumo do pedido; se faltar, aplique o S-EMCASACOMCECILIA no campo "Digite seu código de cupom ou gift card" do checkout e clique em "Aplicar".',
+      'Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no checkout. No computador, o campo "Digite seu código de cupom ou gift card" fica à direita; no celular, fica recolhido no topo da tela, em "Exibir resumo da compra: Aplicar cupom/gift card": toque ali, digite S-EMCASACOMCECILIA e clique em "Aplicar".',
       'O checkout abre em checkout.simpleorganic.com.br, endereço da própria loja. Antes de pagar, confira o total com os 5%.',
     ],
     aboutBrand:
@@ -4080,7 +4101,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Somou nos nossos testes. Em 02/12/2026, o kit Rotina pele sensível, em promoção por R$ 128,00, caiu para R$ 121,60 com o cupom, e no Leve 2, Pague 1 da Linha POP os 5% entraram no produto pago. A política geral da loja diz que cupom não vale em kits nem em promoções, então confira o desconto no resumo do pedido antes de pagar.',
+          'Somou nos nossos testes. O kit Rotina pele sensível, em promoção por R$ 128,00, caiu para R$ 121,60 com o cupom; no Leve 2, Pague 1 da Linha POP, os 5% entraram no produto pago; e no progressivo das Soluções o desconto passou de 15% para 20% em 2 unidades e de 30% para 35% em 3. A política geral da loja diz que cupom não vale em kits nem em promoções, então confira o desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'O cupom S-EMCASACOMCECILIA está funcionando hoje?',
@@ -4090,7 +4111,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Onde coloco o cupom na Simple Organic?',
         answer:
-          'No campo "Digite seu código de cupom ou gift card" do checkout, antes de pagar; depois, clique em "Aplicar". Pelo botão desta página o cupom pode já chegar aplicado, mas confira o resumo do pedido: nos nossos testes, um carrinho abriu o checkout com o código e outro, sem.',
+          'No campo "Digite seu código de cupom ou gift card" do checkout, em checkout.simpleorganic.com.br, antes de pagar; depois, clique em "Aplicar". No computador, o campo fica à direita. No celular, ele fica recolhido no topo da tela, em "Exibir resumo da compra: Aplicar cupom/gift card": toque ali para abrir o resumo e digite o código. Pelo botão desta página o cupom pode já chegar aplicado, mas confira o resumo do pedido: nos nossos testes, um carrinho abriu o checkout com o código e outro, sem.',
       },
       {
         question: 'A Simple Organic tem frete grátis?',
@@ -4116,6 +4137,16 @@ const STORE_COUPONS: Coupon[] = [
         question: 'O cupom Simple Organic vale na Black Friday?',
         answer:
           'A regra é a do resto do ano: 5% nos produtos elegíveis. A política geral da loja deixa kits e promoções de fora do cupom, então em campanha vale conferir o desconto no resumo do pedido antes de pagar.',
+      },
+      {
+        question: 'Qual cupom de blogueira ou influenciadora vale na Simple Organic?',
+        answer:
+          'O código de parceria do Em Casa com Cecília é o S-EMCASACOMCECILIA, que dá 5% OFF em simpleorganic.com.br na primeira compra e nas seguintes. Nos nossos testes de checkout, ele somou com o Leve 2, Pague 1 da Linha POP, com kits em promoção e com o progressivo das Soluções.',
+      },
+      {
+        question: 'O cupom vale em loja física, farmácia ou outros sites?',
+        answer:
+          'Não. O S-EMCASACOMCECILIA vale só no site oficial, simpleorganic.com.br. Ele não se aplica nas Lojas Simple físicas, em farmácias nem em marketplaces.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
