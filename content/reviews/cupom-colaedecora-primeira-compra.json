@@ -13,7 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -125,7 +125,7 @@
     {
       "heading": "Frete, prazo e devolução",
       "paragraphs": [
-        "A página de frete da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, mas nos testes de carrinho em 28/11 (em São Paulo e em Salvador) o piso contou sobre o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter o frete grátis. Num pedido de R$ 609,80 que caiu para R$ 548,82 com o cupom, o frete voltou (total entregue de R$ 582,94 em São Paulo, economia de R$ 26,86, e R$ 608,74 em Salvador, economia de R$ 1,06). Veja outras simulações do catálogo em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
+        "A página de frete da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes do CEP. Nos testes de carrinho em 28/11 (em São Paulo e em Salvador), a entrega grátis valeu nas duas capitais, mas o piso contou sobre o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter o frete grátis, e mesmo quando o frete volta perto do piso o total entregue com cupom costuma sair menor: confira pelo seu CEP. Veja outras simulações em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
       ],
       "bullets": [
         "**Prazo.** Se você tem data marcada para montar o quarto, guarde a previsão que o checkout mostra para o seu CEP.",

@@ -57,3 +57,14 @@
 - **Próxima rodada:** a CD11 (estantes montessorianas, baú organizador e prateleiras de livros) fica no estoque. A CD12, de
   penteadeiras, segue como capítulo da CD7. A Biblioteca de Anúncios completa e a divergência de 14 contra 15 cm do colchão
   auxiliar esperam uma nova leitura.
+
+## 2026-12-05 · Segunda passada rápida pós-Black Friday (`Fase 1, #2`)
+
+- **Coletas (`1-bruto/20261205-reforco/FONTE.md`):**
+  1. Vitrine `/live`, `/pagina/frete-gratis.html`, 32 fichas + brinquedos e 2 simulações de carrinho/CEP (`Prateleira + Quadro` `R$ 139,80 → R$ 125,82`; `Mini Cozinha Pocket` `R$ 649,90 → R$ 584,91`, com total entregue de `R$ 620,21` em SP e `R$ 627,50` em Salvador).
+  2. Reclame Aqui na virada `01/06–30/11/2026` (`Boa 7,1/10`, `65` reclamações, `83,1%` respondidas, `21d 18h`, `90%` resolvidas, `45%` voltariam; Geral `Ótima 8,2/10` com `48,7%` de atraso na entrega).
+  3. Search Console (`5` cliques, `1.780` impressões, 6 URLs inspecionadas e indexadas incluindo `CD8`–`CD10` e `NT9`), Bing (`2` cliques) e Meta Ads Library (`~120` resultados perenes, sem rate limit).
+- **Saídas integradas (GO do Bruno com pareceres do ChatGPT e do Claude em `05/12/2026`):**
+  - Banner `colaedecora-black-2026.json` mantido (`1B`, `verifiedAt: "2026-12-05"`, reconferir em `12/12`); `black-friday-colaedecora` encurtado para `564 px` (`Black Friday Cola e Decora 2026: o cupom de 10% soma?`) e removido da `review-title-width-baseline.json`.
+  - Aviso `"* Para as regiões Sul e Sudeste."` alinhado nos 7 artigos de `19–25/11`; `Cama Evolutiva Nina` atualizada linha a linha para `R$ 1.099,00` (de `R$ 1.499,00`); envio em até 15 dias registrado na `Bicama Theo` e `Cama Theo` (`CD8`); conta entregue da `Mini Cozinha Pocket` incluída na `CD10`; Reclame Aqui `jun–nov` atualizado em `CD2` e `CD3`; links contextuais cruzados entre `NT9` e `CD10` (mais `CD7`).
+  - Handoff para `/cupons/colaedecora` registrado em `../../02_Artigos/colaedecora-reforco-fatos-0512.md` (`metaTitleMonth: false`, `545 px`).
