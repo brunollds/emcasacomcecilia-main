@@ -26,7 +26,7 @@
   "imageAspect": "landscape",
   "decision": {
     "takeIf": [
-      "Você quer um hidratante só e escolhe pelo perfil de fragrância — na tabela cheia, os seis custam o mesmo.",
+      "Você quer um hidratante só e escolhe pelo perfil de fragrância: na tabela cheia, os seis custam o mesmo.",
       "Você quer pagar menos por grama em conjunto e confere antes se o Kit Radiante ou o Duo + Creme estão abaixo dos potes avulsos no dia."
     ],
     "skipIf": [
@@ -60,7 +60,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Pelos preços de tabela, os seis hidratantes corporais da Skelt custam o mesmo, então a fragrância se escolhe pelo perfil: cítrico, floral, frutado ou doce. Na lista cheia os conjuntos baixam poucos reais, e em campanha o resultado muda conforme o desconto de cada pote: some sempre os avulsos antes de fechar o kit. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
+        "Os seis hidratantes corporais da Skelt custam o mesmo na tabela, então a escolha é pelo perfil da fragrância: cítrico, floral, frutado ou doce. Os conjuntos baixam poucos reais, e em campanha isso muda conforme o desconto de cada pote: some os avulsos antes de fechar o kit. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
       ]
     },
     {
@@ -223,7 +223,7 @@
       "heading": "Conjuntos: como a conta do hidratante foi feita",
       "paragraphs": [
         "Na tabela cheia, os descontos dos conjuntos são modestos: o Kit Radiante economiza R$ 3,00 frente aos três potes avulsos (R$ 296,70 contra R$ 299,70), os duos com splash economizam R$ 1,90 e os Duo + Creme economizam R$ 3,33.",
-        "É nas promoções de kits que a distância cresce — ou vira ao contrário. Na consulta acima, o Kit Radiante (20% OFF) baixou para R$ 39,56 por 100 g e o Duo + Creme de Amalfi e Hidden Flowers economizou R$ 14,30 frente aos avulsos; já em Velvet Milano e Mystic Bloom, o desconto maior no pote avulso fez a compra separada ganhar dos duos.",
+        "É nas promoções de kits que a distância cresce ou vira ao contrário. Na consulta acima, o Kit Radiante (20% OFF) baixou para R$ 39,56 por 100 g e o Duo + Creme de Amalfi e Hidden Flowers economizou R$ 14,30 frente aos avulsos; já em Velvet Milano e Mystic Bloom, o desconto maior no pote avulso fez a compra separada ganhar dos duos.",
         "A Linha Completa empata na tabela cheia (R$ 312,60) e os combos com perfume para cabelos custam mais que os itens separados tanto na lista quanto na promoção: neles, o hidratante nunca sai mais barato que no avulso."
       ],
       "postParagraphs": [
@@ -240,7 +240,7 @@
     },
     {
       "heading": "Qual escolher",
-      "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis têm a mesma tabela. Para pagar menos por grama em conjunto, eu olharia o Kit Radiante ou o Duo + Creme de Amalfi e Hidden Flowers — sempre conferindo antes se o pote avulso não está com desconto maior no dia.",
+      "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis têm a mesma tabela. Para pagar menos por grama em conjunto, eu olharia o Kit Radiante ou o Duo + Creme de Amalfi e Hidden Flowers, sempre conferindo antes se o pote avulso não está com desconto maior no dia.",
       "paragraphs": [
         "O preço não decide entre as fragrâncias: decide o perfil. O que muda o custo é o formato."
       ],
@@ -268,7 +268,7 @@
         "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Vale nos hidratantes avulsos, nos kits e nos duos; confira o desconto no resumo da sacola antes de pagar.",
         "Qual hidratante corporal Skelt escolher? Pelo perfil da fragrância: Amalfi Sunset e Unexpected Day são os cítricos, Hidden Flowers e Mystic Bloom os florais, Urban Beat o frutado e Velvet Milano o doce. Na tabela cheia os seis custam o mesmo; confira se há promoção específica na loja.",
         "Quanto custa o hidratante corporal Skelt? Na tabela cheia os seis avulsos têm o mesmo valor, e a conta por 100 g está no quadro acima. A ficha avulsa do Velvet Milano não informa o peso.",
-        "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Só com hidratantes, o Kit Radiante com três potes de 200 g. Somando splash e creme de mãos em Amalfi ou Hidden Flowers, o Duo + Creme costuma atribuir menor custo ao pote — a menos que uma fragrância esteja com desconto avulso maior na vitrine.",
+        "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Só com hidratantes, o Kit Radiante com três potes de 200 g. Somando splash e creme de mãos em Amalfi ou Hidden Flowers, o Duo + Creme costuma atribuir menor custo ao pote, a menos que uma fragrância esteja com desconto avulso maior na vitrine.",
         "Compensa o duo de hidratante com body splash? Na tabela cheia, a economia é pequena (R$ 1,90), e em promoção o duo pode até sair mais caro se o pote avulso tiver desconto maior. Some os dois itens na sacola antes de decidir.",
         "O kit com perfume para cabelos barateia o hidratante? Não. A Linha Completa custava a soma dos avulsos e os kits com perfume para cabelos custavam um pouco mais que os itens separados.",
         "Qual o peso do hidratante Velvet Milano? A ficha avulsa não informa. Nos duos Velvet Milano, a Skelt diz que o hidratante tem 200 g."

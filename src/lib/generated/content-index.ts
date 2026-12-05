@@ -142259,7 +142259,7 @@ const reviewsChunk0: unknown[] = [
           "Já no reteste de sacola de 04/12/2026, o SKEMCASACOMCECILIA confirmou os 10% cheios em todas as faixas: Mousse de tabela de R$ 119,90 por R$ 107,91, Kit Iniciante de R$ 104,72 por R$ 94,25, Mousse Dark de R$ 51,96 por R$ 46,76 e Perfume para Cabelos de R$ 67,92 por R$ 61,13."
         ],
         "bullets": [
-          "Pix: a vitrine anuncia 10% adicionais no Pix (eram 5% no começo da parceria); como a sacola só discrimina o Pix na etapa de pagamento, a soma sobre o valor já com cupom fica como simulação — confira sempre antes de concluir.",
+          "Pix: a vitrine anuncia 10% adicionais no Pix (eram 5% no começo da parceria); como a sacola só discrimina o Pix na etapa de pagamento, a soma sobre o valor já com cupom fica como simulação: confira sempre antes de concluir.",
           "Um cupom por pedido: a loja aceita apenas um código por compra; digitar outro cupom da loja substitui o anterior.",
           "Mercado Livre: o cupom não vale lá; vale o preço do anúncio."
         ]
@@ -142267,7 +142267,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Brinde e frete",
         "paragraphs": [
-          "O brinde da campanha de novembro — que seguiu ativo na sacola prorrogada com R$ 310,05 em produtos após o código — é um [Body Cream Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) para compras acima de R$ 249 líquidos. A presença dele na sacola muda quando o cupom reduz o total do pedido. No [Kit Best Sellers 2025](https://www.skelt.com.br/kit-best-sellers-2025/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), vimos três situações:",
+          "O brinde da campanha de novembro, que seguiu ativo na sacola prorrogada com R$ 310,05 em produtos após o código, é um [Body Cream Velvet Milano](https://www.skelt.com.br/hidratante-corporal-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) para compras acima de R$ 249 líquidos. A presença dele na sacola muda quando o cupom reduz o total do pedido. No [Kit Best Sellers 2025](https://www.skelt.com.br/kit-best-sellers-2025/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), vimos três situações:",
           "Sem código, o kit saiu por R$ 263,84, com o brinde. Com o SKEMCASACOMCECILIA, caiu para R$ 237,46 e o brinde saiu da sacola. Com um creme para mãos junto e o cupom, o pedido foi a R$ 261,15 e o brinde voltou: R$ 2,69 abaixo do kit sozinho sem o código. Confira se o presente continua na sacola antes de pagar.",
           "A ação de 48 horas, com dois brindes para quem usava o cupom, já terminou.",
           "Na virada para dezembro, a Skelt também unificou a Política de Frete: a regra publicada exige pedido com valor final a partir de R$ 180,00 para todo o Brasil (substituindo a política regional anterior). Nos testes de sacola:"
@@ -144283,7 +144283,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para quem está começando, o Kit Iniciante traz mousse com cor-guia e luva por menos que as duas peças avulsas. Água e gel são incolores, e a Skelt os indica a quem já tem prática. Nos itens Dark, vale somar os avulsos antes de fechar o kit: na tabela cheia o kit economiza pouco, e em promoção os avulsos saem bem mais baratos. No site oficial, o cupom SKEMCASACOMCECILIA dá 10% OFF."
+          "Para quem está começando, o Kit Iniciante traz mousse com cor-guia e luva por menos que as duas peças avulsas. Água e gel são incolores e ficam para quem já tem prática. Nos itens Dark, some os avulsos antes de fechar o kit: em promoção, eles saem bem mais baratos. O cupom SKEMCASACOMCECILIA dá 10% OFF no site."
         ]
       },
       {
@@ -144467,7 +144467,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Os autobronzeadores avulsos vêm sem luva. Some a [luva aplicadora](https://www.skelt.com.br/luva-aplicadora-skelt-tanning-mitt/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (R$ 34,90 de tabela) apenas se precisar comprar uma.",
           "Pelos preços de tabela, o Kit Iniciante (R$ 130,90 contra R$ 154,80) e o Kit Expert Bifásico (R$ 131,90 contra R$ 154,80) economizam mais de R$ 22, o Kit Expert com Água comum empata em R$ 154,80 e os dois kits Dark ficam só R$ 2,90 abaixo dos avulsos (R$ 161,90 contra R$ 164,80).",
-          "Quando há campanha no ar, o resultado muda bastante: na leitura de 04/12/2026, o Kit Expert também entrou em oferta e passou a economizar R$ 30,96, enquanto o Mousse Dark e a Água Dark avulsos caíram para R$ 51,96 — deixando os avulsos R$ 42,66 mais baratos que os kits Dark."
+          "Quando há campanha no ar, o resultado muda bastante: na leitura de 04/12/2026, o Kit Expert também entrou em oferta e passou a economizar R$ 30,96, enquanto o Mousse Dark e a Água Dark avulsos caíram para R$ 51,96, deixando os avulsos R$ 42,66 mais baratos que os kits Dark."
         ],
         "comparisonTable": {
           "caption": "Leitura promocional no site oficial, antes de cupom e Pix (com o resultado na tabela cheia ao lado, quando difere).",
@@ -145359,7 +145359,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos mousses escuros, nos transparentes e nos kits com luva comparados, a Skelt custa menos — tanto nos preços de tabela quanto na oferta consultada, antes mesmo do cupom SKEMCASACOMCECILIA (10% OFF). Já a Best Bronze declara duração de até 15 dias e reúne formatos próprios, como spray em aerossol, gotas para misturar ao hidratante e lenço para o rosto."
+          "Nos mousses escuros, nos transparentes e nos kits com luva comparados, a Skelt custa menos, tanto na tabela quanto na oferta consultada, antes mesmo do cupom SKEMCASACOMCECILIA (10% OFF). Já a Best Bronze declara duração de até 15 dias e reúne formatos próprios, como spray em aerossol, gotas para misturar ao hidratante e lenço para o rosto."
         ]
       },
       {
@@ -145491,7 +145491,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "Pelos preços de tabela, a Skelt já sai mais barata por 100 ml no mousse escuro (R$ 92,79 contra R$ 114,67) e nos transparentes. Aplicando os 10% do SKEMCASACOMCECILIA sobre a tabela, a Skelt fica em R$ 83,51 por 100 ml no Mousse Dark, R$ 77,08 no Mousse comum e R$ 71,94 na Água comum, além do desconto adicional no Pix anunciado pela loja na etapa de pagamento.",
-          "Na leitura de 04/12/2026, com 60% de desconto na linha Dark da Skelt e o Dark Express Pro a R$ 143,90 na Best Bronze, o Mousse Dark da Skelt custou cerca de 2,6 vezes menos por 100 ml antes mesmo do código — e caiu para R$ 46,76 (R$ 33,40 por 100 ml) na sacola com o cupom. Como promoções mudam a qualquer momento, confira os valores no carrinho."
+          "Na leitura de 04/12/2026, com 60% de desconto na linha Dark da Skelt e o Dark Express Pro a R$ 143,90 na Best Bronze, o Mousse Dark da Skelt custou cerca de 2,6 vezes menos por 100 ml antes mesmo do código, e caiu para R$ 46,76 (R$ 33,40 por 100 ml) na sacola com o cupom. Como promoções mudam a qualquer momento, confira os valores no carrinho."
         ]
       },
       {
@@ -145988,7 +145988,7 @@ const reviewsChunk0: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Leve a fragrância da família de notas que você prefere — cítrica e fresca, floral ou doce e gourmand: na tabela cheia, as dez custam o mesmo.",
+        "Leve a fragrância da família de notas que você prefere (cítrica e fresca, floral ou doce e gourmand): na tabela cheia, as dez custam o mesmo.",
         "Some os itens separados na sacola antes de fechar um kit para presente: alguns conjuntos economizam, mas outros empatam ou saem mais caros que os avulsos."
       ],
       "skipIf": [
@@ -146263,7 +146263,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Kits para presente: a conta contra os avulsos",
         "paragraphs": [
           "Nem todo conjunto sai mais barato que comprar as peças soltas. Na tabela cheia, a maioria dos duos e trios de fragrância economiza de R$ 1,90 a R$ 3,80, a Linha Completa empata e os outros combos com perfume para cabelos custam um pouco mais que os itens separados.",
-          "Em campanhas — como na leitura de 04/12/2026 — descontos maiores nos avulsos fazem vários conjuntos ficarem mais caros que comprar separado. A tabela mostra a diferença na lista cheia, o resultado na oferta lida e o valor do kit com os 10% do SKEMCASACOMCECILIA."
+          "Em campanhas, como na leitura de 04/12/2026, descontos maiores nos avulsos fazem vários conjuntos ficarem mais caros que comprar separado. A tabela mostra a diferença na lista cheia, o resultado na oferta lida e o valor do kit com os 10% do SKEMCASACOMCECILIA."
         ],
         "comparisonTable": {
           "headers": [
@@ -146376,7 +146376,7 @@ const reviewsChunk0: unknown[] = [
           "Quer uma fragrância de dia, cítrica e leve: [Amalfi Sunset](https://www.skelt.com.br/body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Unexpected Day](https://www.skelt.com.br/body-splash-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
           "Quer floral: [Hidden Flowers](https://www.skelt.com.br/body-splash-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Mystic Bloom](https://www.skelt.com.br/body-splash-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
           "Quer doce ou gourmand: [Velvet Milano](https://www.skelt.com.br/body-splash-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), que está entre os mais vendidos do site da Skelt.",
-          "Quer dar de presente com hidratante: compare na sacola o [Duo + Creme para Mãos Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (ou Amalfi Sunset) com as peças soltas — em Velvet Milano e Mystic Bloom, os avulsos saíram mais baratos na oferta consultada.",
+          "Quer dar de presente com hidratante: compare na sacola o [Duo + Creme para Mãos Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (ou Amalfi Sunset) com as peças soltas: em Velvet Milano e Mystic Bloom, os avulsos saíram mais baratos na oferta consultada.",
           "Quer provar antes de levar o frasco grande: o [Kit Miniaturas Sellers Set](https://www.skelt.com.br/kit-miniaturas-sellers-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), com Amalfi Sunset, Velvet Milano e Hidden Flowers de 15 ml cada (R$ 99,90 de tabela)."
         ],
         "postParagraphs": [
@@ -146404,7 +146404,7 @@ const reviewsChunk0: unknown[] = [
           "Dá para usar o body splash Skelt no rosto? A página do Amalfi Sunset diz que o produto não deve ser aplicado na pele do rosto. Nos outros nove, a loja não traz essa frase, e a lista de ingredientes começa por álcool.",
           "Tem hidratante da mesma fragrância do body splash? Sim, para seis delas, e três também têm creme para mãos; Pink Sands, Grand Bahama, Solar Muse e Milos Breeze não têm hidratante avulso.",
           "Qual a diferença entre body splash e perfume mist da Skelt? A loja não explica diferença: o catálogo chama o produto de body splash no nome e de perfume mist em algumas fotos e kits, no mesmo frasco de 100 ml. Este guia usa body splash.",
-          "Qual kit de body splash sai mais barato que os avulsos? Na tabela cheia, o Best Sellers 2025 tem a maior vantagem e os duos economizam poucos reais. Em promoção, o Kit Radiante e os Duo + Creme de Amalfi e Hidden Flowers costumam sair abaixo, enquanto trios sem desconto e kits com perfume capilar ficam mais caros que os itens separados — some sempre na sacola.",
+          "Qual kit de body splash sai mais barato que os avulsos? Na tabela cheia, o Best Sellers 2025 tem a maior vantagem e os duos economizam poucos reais. Em promoção, o Kit Radiante e os Duo + Creme de Amalfi e Hidden Flowers costumam sair abaixo, enquanto trios sem desconto e kits com perfume capilar ficam mais caros que os itens separados: some sempre na sacola.",
           "O cupom vale no kit e soma com o Pix? Sim: o cupom SKEMCASACOMCECILIA vale em kits e em produtos em promoção e soma com o desconto adicional do Pix anunciado pela loja, e a Skelt aceita um cupom por pedido.",
           "Comprei no Mercado Livre, o cupom vale? Não. O cupom SKEMCASACOMCECILIA vale só no site oficial da Skelt.",
           "A Skelt tem body splash masculino? Não. Nenhum dos produtos do catálogo público da Skelt nem as categorias da loja falam em linha masculina ou para homem."
@@ -181342,7 +181342,7 @@ const reviewsChunk1: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Você quer um hidratante só e escolhe pelo perfil de fragrância — na tabela cheia, os seis custam o mesmo.",
+        "Você quer um hidratante só e escolhe pelo perfil de fragrância: na tabela cheia, os seis custam o mesmo.",
         "Você quer pagar menos por grama em conjunto e confere antes se o Kit Radiante ou o Duo + Creme estão abaixo dos potes avulsos no dia."
       ],
       "skipIf": [
@@ -181376,7 +181376,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços de tabela, os seis hidratantes corporais da Skelt custam o mesmo, então a fragrância se escolhe pelo perfil: cítrico, floral, frutado ou doce. Na lista cheia os conjuntos baixam poucos reais, e em campanha o resultado muda conforme o desconto de cada pote: some sempre os avulsos antes de fechar o kit. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
+          "Os seis hidratantes corporais da Skelt custam o mesmo na tabela, então a escolha é pelo perfil da fragrância: cítrico, floral, frutado ou doce. Os conjuntos baixam poucos reais, e em campanha isso muda conforme o desconto de cada pote: some os avulsos antes de fechar o kit. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
         ]
       },
       {
@@ -181539,7 +181539,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Conjuntos: como a conta do hidratante foi feita",
         "paragraphs": [
           "Na tabela cheia, os descontos dos conjuntos são modestos: o Kit Radiante economiza R$ 3,00 frente aos três potes avulsos (R$ 296,70 contra R$ 299,70), os duos com splash economizam R$ 1,90 e os Duo + Creme economizam R$ 3,33.",
-          "É nas promoções de kits que a distância cresce — ou vira ao contrário. Na consulta acima, o Kit Radiante (20% OFF) baixou para R$ 39,56 por 100 g e o Duo + Creme de Amalfi e Hidden Flowers economizou R$ 14,30 frente aos avulsos; já em Velvet Milano e Mystic Bloom, o desconto maior no pote avulso fez a compra separada ganhar dos duos.",
+          "É nas promoções de kits que a distância cresce ou vira ao contrário. Na consulta acima, o Kit Radiante (20% OFF) baixou para R$ 39,56 por 100 g e o Duo + Creme de Amalfi e Hidden Flowers economizou R$ 14,30 frente aos avulsos; já em Velvet Milano e Mystic Bloom, o desconto maior no pote avulso fez a compra separada ganhar dos duos.",
           "A Linha Completa empata na tabela cheia (R$ 312,60) e os combos com perfume para cabelos custam mais que os itens separados tanto na lista quanto na promoção: neles, o hidratante nunca sai mais barato que no avulso."
         ],
         "postParagraphs": [
@@ -181556,7 +181556,7 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "heading": "Qual escolher",
-        "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis têm a mesma tabela. Para pagar menos por grama em conjunto, eu olharia o Kit Radiante ou o Duo + Creme de Amalfi e Hidden Flowers — sempre conferindo antes se o pote avulso não está com desconto maior no dia.",
+        "emphasis": "Para um hidratante só, eu escolheria pelo perfil de fragrância, já que os seis têm a mesma tabela. Para pagar menos por grama em conjunto, eu olharia o Kit Radiante ou o Duo + Creme de Amalfi e Hidden Flowers, sempre conferindo antes se o pote avulso não está com desconto maior no dia.",
         "paragraphs": [
           "O preço não decide entre as fragrâncias: decide o perfil. O que muda o custo é o formato."
         ],
@@ -181584,7 +181584,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Vale nos hidratantes avulsos, nos kits e nos duos; confira o desconto no resumo da sacola antes de pagar.",
           "Qual hidratante corporal Skelt escolher? Pelo perfil da fragrância: Amalfi Sunset e Unexpected Day são os cítricos, Hidden Flowers e Mystic Bloom os florais, Urban Beat o frutado e Velvet Milano o doce. Na tabela cheia os seis custam o mesmo; confira se há promoção específica na loja.",
           "Quanto custa o hidratante corporal Skelt? Na tabela cheia os seis avulsos têm o mesmo valor, e a conta por 100 g está no quadro acima. A ficha avulsa do Velvet Milano não informa o peso.",
-          "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Só com hidratantes, o Kit Radiante com três potes de 200 g. Somando splash e creme de mãos em Amalfi ou Hidden Flowers, o Duo + Creme costuma atribuir menor custo ao pote — a menos que uma fragrância esteja com desconto avulso maior na vitrine.",
+          "Qual é o jeito mais barato de comprar o hidratante Skelt por grama? Só com hidratantes, o Kit Radiante com três potes de 200 g. Somando splash e creme de mãos em Amalfi ou Hidden Flowers, o Duo + Creme costuma atribuir menor custo ao pote, a menos que uma fragrância esteja com desconto avulso maior na vitrine.",
           "Compensa o duo de hidratante com body splash? Na tabela cheia, a economia é pequena (R$ 1,90), e em promoção o duo pode até sair mais caro se o pote avulso tiver desconto maior. Some os dois itens na sacola antes de decidir.",
           "O kit com perfume para cabelos barateia o hidratante? Não. A Linha Completa custava a soma dos avulsos e os kits com perfume para cabelos custavam um pouco mais que os itens separados.",
           "Qual o peso do hidratante Velvet Milano? A ficha avulsa não informa. Nos duos Velvet Milano, a Skelt diz que o hidratante tem 200 g."
@@ -181645,7 +181645,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Body Splash Solar Muse é vendido avulso, em frasco de 100 ml, pelo mesmo preço de tabela dos outros body splash da Skelt — e, se você quer só ele, o avulso basta. Nos oito conjuntos que o levam, a economia na tabela cheia não passa de R$ 2,80 (e os combos com perfume capilar custam mais); em promoção, a maioria sai mais cara que comprar separado. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
+          "Quem quer o Solar Muse leva o frasco avulso de 100 ml, pelo mesmo preço de tabela dos outros body splash da Skelt. Nos conjuntos que o levam, a economia na tabela cheia não passa de R$ 2,80, e em promoção a maioria sai mais cara que comprar separado. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
         ]
       },
       {
@@ -181777,9 +181777,9 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "Na tabela cheia, nenhum conjunto entrega desconto relevante: seis deles economizam entre R$ 1,80 e R$ 2,80 frente aos avulsos, e os dois com o perfume para cabelos Amalfi Sunset já custam R$ 2,40 e R$ 2,50 a mais que comprar separado.",
           "Quando os avulsos entram em promoção, a desvantagem dos combos cresce: na leitura acima, seis conjuntos ficaram sem desconto na vitrine e saíram de R$ 28,06 a R$ 44,44 mais caros que os mesmos itens avulsos; os dois únicos remarcados (com Amalfi Sunset) economizaram menos de R$ 2.",
-          "Some sempre os itens avulsos na sacola antes de fechar qualquer conjunto — e lembre que nos kits o creme ou segundo splash vem em outra fragrância."
+          "Some sempre os itens avulsos na sacola antes de fechar qualquer conjunto, e lembre que nos kits o creme ou segundo splash vem em outra fragrância."
         ],
-        "emphasis": "Se você quer o Solar Muse, eu levaria o frasco avulso — e, mesmo querendo combinar com outra fragrância, eu somaria as peças soltas na sacola, já que os conjuntos economizam menos de R$ 3 na tabela e costumam sair mais caros nas promoções.",
+        "emphasis": "Se você quer o Solar Muse, eu levaria o frasco avulso. Mesmo querendo combinar com outra fragrância, eu somaria as peças soltas na sacola, já que os conjuntos economizam menos de R$ 3 na tabela e costumam sair mais caros nas promoções.",
         "links": [
           {
             "label": "Ir para a Skelt com o cupom",
@@ -181871,7 +181871,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Milos Breeze vem em frasco de 100 ml e também no Trio Exotic Trip, com Grand Bahama e Pink Sands, e no Kit Miniaturas Exotic Set, de 15 ml. Antes de levar o trio, some os três frascos na sacola: na tabela cheia o conjunto economiza só R$ 2, e quando os avulsos entram em promoção eles saem bem mais baratos separados. O SKEMCASACOMCECILIA dá 10% OFF em todo o site da Skelt."
+          "Quem quer só o Milos Breeze leva o frasco de 100 ml; para provar antes, o Kit Miniaturas Exotic Set traz 15 ml. Antes do Trio Exotic Trip, some os três frascos na sacola: na tabela cheia o trio economiza só R$ 2, e em promoção os avulsos saem bem mais baratos. O SKEMCASACOMCECILIA dá 10% OFF no site."
         ]
       },
       {
@@ -181978,9 +181978,9 @@ const reviewsChunk1: unknown[] = [
         "heading": "Trio ou avulso: qual compensa",
         "paragraphs": [
           "Pelos preços de tabela, o trio quase empata com os avulsos: R$ 297,70 contra R$ 299,70 pelos três frascos, diferença de apenas R$ 2,00 (0,7%).",
-          "Quando os frascos entram em promoção avulsa, a conta se inverte: na consulta da tabela acima, Milos Breeze, Grand Bahama e Pink Sands saíram a R$ 59,94 cada — R$ 179,82 pelos três separados antes do cupom e do frete, contra R$ 297,70 no trio. Por isso, some sempre os três avulsos na sacola antes de levar o conjunto; quem ainda não conhece os cheiros começa pelo Exotic Set, de 15 ml."
+          "Quando os frascos entram em promoção avulsa, a conta se inverte: na consulta da tabela acima, Milos Breeze, Grand Bahama e Pink Sands saíram a R$ 59,94 cada, ou R$ 179,82 pelos três separados antes do cupom e do frete, contra R$ 297,70 no trio. Por isso, some sempre os três avulsos na sacola antes de levar o conjunto; quem ainda não conhece os cheiros começa pelo Exotic Set, de 15 ml."
         ],
-        "emphasis": "Se você só quer o Milos Breeze, eu levaria o frasco avulso. Se quiser as três fragrâncias, eu somaria os três avulsos na sacola antes de tocar no trio — na tabela ele economiza só R$ 2, e nas promoções os frascos soltos saem bem mais em conta.",
+        "emphasis": "Se você só quer o Milos Breeze, eu levaria o frasco avulso. Se quiser as três fragrâncias, eu somaria os três avulsos na sacola antes de tocar no trio: na tabela ele economiza só R$ 2, e nas promoções os frascos soltos saem bem mais em conta.",
         "links": [
           {
             "label": "Ir para a Skelt com o cupom",
@@ -204502,7 +204502,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Autobronzeador Skelt: mousse, água, gel ou bifásico",
         "paragraphs": [
-          "Quem nunca usou autobronzeador começa pelo Mousse, e é a própria Skelt que o marca como iniciante: ele tem cor-guia, o tom terroso que mostra onde o produto já passou e sai no banho. A Água e o Gel são incolores. Sem a cor-guia, a marca os indica a quem já sabe aplicar, e diz que a Água tem menos chance de manchar a roupa. As versões Dark, em mousse ou em água, trazem intensidade \"intensa\" e nível expert no rótulo: são para quem já usou e quer mais cor, não para a primeira vez. Entre os mais vendidos da categoria aparecem o Mousse Dark, a Água Dark e o Bifásico — este último traz a fragrância Grand Bahama, de body splash, e não declara cor-guia na página.",
+          "Quem nunca usou autobronzeador começa pelo Mousse, e é a própria Skelt que o marca como iniciante: ele tem cor-guia, o tom terroso que mostra onde o produto já passou e sai no banho. A Água e o Gel são incolores. Sem a cor-guia, a marca os indica a quem já sabe aplicar, e diz que a Água tem menos chance de manchar a roupa. As versões Dark, em mousse ou em água, trazem intensidade \"intensa\" e nível expert no rótulo: são para quem já usou e quer mais cor, não para a primeira vez. Entre os mais vendidos da categoria aparecem o Mousse Dark, a Água Dark e o Bifásico, que traz a fragrância Grand Bahama, de body splash, e não declara cor-guia na página.",
           "A loja informa: a duração é de 7 a 12 dias em todos, e nenhum autobronzeador avulso vem com a luva."
         ],
         "comparisonTable": {
@@ -204767,7 +204767,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Kits e combos: quando o kit vale a soma",
         "paragraphs": [
           "Kit só vale quando você quer todas as peças dele, porque nem todo kit da Skelt sai abaixo da soma dos avulsos. São cerca de 60 kits e combos, de R$ 130,90 a R$ 395,80 de lista, do Kit Iniciante aos conjuntos de fragrância. Para quem nunca usou, o Kit Iniciante é o jeito mais barato de levar o mousse e a luva juntos já na tabela cheia; o Kit Bronze & Glow Água junta a água, a luva e o iluminador por menos que os três separados.",
-          "Nos kits de fragrância vale somar os itens na sacola antes de pagar: na tabela cheia os duos de body splash com hidratante e os trios economizam menos de R$ 4, a Linha Completa empata e os outros conjuntos com perfume para cabelos custam um pouco mais — e, quando os avulsos entram em oferta maior que o kit, comprar separado sai bem abaixo. Os testes de campanha ficam no guia da Black Friday da Skelt."
+          "Nos kits de fragrância vale somar os itens na sacola antes de pagar: na tabela cheia os duos de body splash com hidratante e os trios economizam menos de R$ 4, a Linha Completa empata e os outros conjuntos com perfume para cabelos custam um pouco mais. E, quando os avulsos entram em oferta maior que o kit, comprar separado sai bem abaixo. Os testes de campanha ficam no guia da Black Friday da Skelt."
         ],
         "comparisonTable": {
           "headers": [
@@ -278804,7 +278804,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Skelt oferece bronzeado médio ou mais intenso (versão Dark); a Episol Gold, da Mantecorp, pode ser aplicada com as mãos. As duas marcas anunciam duração de 7 a 12 dias. Pelo preço de tabela, a Episol Gold custa menos que a Água comum da Skelt mesmo após os 10% OFF do cupom SKEMCASACOMCECILIA; a Água Dark só vira o preço quando entra em promoção."
+          "Quem quer escolher a intensidade fica com a Skelt, que tem a versão Dark; quem prefere aplicar com as mãos, com a Episol Gold, da Mantecorp. As duas duram de 7 a 12 dias, segundo as marcas. Na tabela, a Episol Gold custa menos que a Água comum da Skelt mesmo com os 10% do SKEMCASACOMCECILIA."
         ]
       },
       {
@@ -278908,7 +278908,7 @@ const reviewsChunk2: unknown[] = [
           "caption": "Preços lidos nos sites oficiais. Valores dos frascos, antes de frete e luva aplicadora, sem o desconto adicional do Pix."
         },
         "postParagraphs": [
-          "Nos preços de tabela — e também na Água comum durante a leitura acima — a Episol Gold (R$ 99,90) custa menos que a Água tradicional da Skelt (R$ 107,91 com os 10% do código) e que a Água Dark fora de oferta (R$ 116,91 com o código). A Água Dark só ganha no preço quando entra em campanha: em 04/12/2026, caiu para R$ 51,96 (R$ 46,76 com o código), menos da metade da Episol. Confira sempre o valor vigente na sacola.",
+          "Nos preços de tabela, e também na Água comum durante a leitura acima, a Episol Gold (R$ 99,90) custa menos que a Água tradicional da Skelt (R$ 107,91 com os 10% do código) e que a Água Dark fora de oferta (R$ 116,91 com o código). A Água Dark só ganha no preço quando entra em campanha: em 04/12/2026, caiu para R$ 51,96 (R$ 46,76 com o código), menos da metade da Episol. Confira sempre o valor vigente na sacola.",
           "Se você ainda não tem a luva da Skelt (R$ 34,90), some o acessório e o frete antes de fechar. Na Água comum com luva, o [Kit Expert](https://www.skelt.com.br/kitexpert/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) custa R$ 154,80 de tabela (R$ 123,84 na promoção lida, ou R$ 111,46 com o código), acima da Episol Gold. Na Água Dark durante a promoção, somar o frasco avulso e a luva ficou em R$ 86,86 antes do código (R$ 78,17 com 10%), abaixo da Episol e do próprio Kit Expert Água Dark (R$ 129,52)."
         ]
       },
@@ -313395,7 +313395,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços de tabela — e também no mousse durante as ofertas — a Panvel Glow continua sendo a mais barata por 100 ml. A Skelt só virou o preço na água escura por causa da promoção consultada, além de trazer cor-guia confirmada no mousse e cupom SKEMCASACOMCECILIA de 10% OFF no site oficial."
+          "Pelos preços de tabela, e também no mousse durante as ofertas, a Panvel Glow continua sendo a mais barata por 100 ml. A Skelt só virou o preço na água escura por causa da promoção consultada, além de trazer cor-guia confirmada no mousse e cupom SKEMCASACOMCECILIA de 10% OFF no site oficial."
         ]
       },
       {
@@ -313563,8 +313563,8 @@ const reviewsChunk2: unknown[] = [
           "O veredito por perfil, pelos números da tabela."
         ],
         "bullets": [
-          "**O preço por 100 ml manda (na tabela e no mousse):** Panvel Glow — continua mais barata no mousse (R$ 29,99 contra R$ 33,40 por 100 ml mesmo com o Dark da Skelt em promoção) e na água de tom médio.",
-          "**Quer uma água escura:** pelo preço de tabela, a Panvel Glow custa menos (R$ 51,33 por 100 ml). Na promoção consultada, porém, a Água Dark da Skelt virou a conta com o cupom (R$ 31,17 contra R$ 41,99 por 100 ml) — lembre de somar a luva se ainda não tiver uma.",
+          "**O preço por 100 ml manda (na tabela e no mousse):** Panvel Glow, que continua mais barata no mousse (R$ 29,99 contra R$ 33,40 por 100 ml mesmo com o Dark da Skelt em promoção) e na água de tom médio.",
+          "**Quer uma água escura:** pelo preço de tabela, a Panvel Glow custa menos (R$ 51,33 por 100 ml). Na promoção consultada, porém, a Água Dark da Skelt virou a conta com o cupom (R$ 31,17 contra R$ 41,99 por 100 ml). Lembre de somar a luva se ainda não tiver uma.",
           "**Quer enxergar onde passou:** o mousse da Skelt, que declara cor-guia na ficha.",
           "**Luva, removedor e kits na mesma compra:** Skelt, que tem a linha toda no mesmo site."
         ],
