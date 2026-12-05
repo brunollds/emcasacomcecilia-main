@@ -14,5 +14,7 @@
 ## Onde estão os registros
 
 - Fontes, filtros e limitações da coleta de 27/11: `1-bruto/20261127-0915-reforco-enxuto/FONTE.md`.
-- Consolidação factual das leituras e testes: `../../02_Artigos/denavita-reforco-fatos-2711.md` e `../../01_Parceiros/Denavita.md`.
-- Pautas resultantes registradas no estoque único: `../../03_Memoria/Fila-de-Pautas.md` (`DV12`, `DV13`, `DV14` na seção 1; `DV15` na seção 2).
+- Fontes e capturas da segunda passada pós-Black Friday de 04/12: `1-bruto/20261204-reforco/FONTE.md`.
+- Consolidação factual das leituras e testes: `../../02_Artigos/denavita-reforco-fatos-2711.md`, `../../02_Artigos/denavita-reforco-fatos-0412.md` e `../../01_Parceiros/Denavita.md`.
+- Pautas resultantes registradas no estoque único: `../../03_Memoria/Fila-de-Pautas.md` (`DV12` e `DV14` publicadas e indexadas; `DV13`, `DV11` e `DV15` na seção 2).
+- Decisões aprovadas pelo Bruno em 04–05/12: `4-saida/decisoes.json`.

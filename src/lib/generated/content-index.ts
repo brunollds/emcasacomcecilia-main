@@ -288631,10 +288631,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "Nos testes de 19 e 21 de novembro, os quatro carrinhos receberam 10% de desconto sobre o preço exibido no checkout. No pedido com dois kits, o desconto de R$ 39,98 se manteve quando foi escolhido Pix."
+          "No reteste pós-Black Friday em 04/12, o código EMCASA confirmou os 10% OFF regulares tanto no pote avulso quanto na opção de 3 meses do Laranja Moro e no kit Trio de Favoritos. No teste anterior com dois kits, o desconto de R$ 39,98 também se manteve ao selecionar Pix."
         ],
         "comparisonTable": {
-          "caption": "Quatro carrinhos testados no site oficial, antes do frete.",
+          "caption": "Carrinhos testados no checkout oficial seguro.denavita.com.br (leituras de 04/12 nas três primeiras linhas e teste no Pix na quarta), antes do frete.",
           "headers": [
             "Carrinho",
             "Produtos",
@@ -288643,28 +288643,28 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps) (Morosil, Picolinato de Cromo e Café Verde)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 1 unidade (30 cápsulas)",
               "R$ 76,90",
               "R$ 7,69",
               "R$ 69,21"
             ],
             [
-              "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 218,70",
-              "R$ 21,87",
-              "R$ 196,83"
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC e Trio Magnésio)",
+              "R$ 138,90",
+              "R$ 13,89",
+              "R$ 125,01"
             ],
             [
-              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
+              "R$ 153,80",
+              "R$ 15,38",
+              "R$ 138,42"
+            ],
+            [
+              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (teste no Pix, print abaixo)",
               "R$ 399,80",
               "R$ 39,98",
               "R$ 359,82"
-            ],
-            [
-              "[Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
-              "R$ 659,70",
-              "R$ 65,97",
-              "R$ 593,73"
             ]
           ]
         },
@@ -288684,14 +288684,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Soma com promoção, kits e Pix?",
         "paragraphs": [
-          "O desconto entrou no avulso em promoção, no carrinho com [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) e no de três kits, e se manteve no Pix.",
-          "As opções por quantidade são variantes na página de cada produto: Compre 2 Leve 3 e Compre 3 Leve 5 no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio). Testamos o EMCASA em avulsos e em kits; nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar. Veja [as ofertas que a Denavita anuncia](/reviews/black-friday-denavita)."
+          "O desconto entrou no avulso já remarcado, no pacote [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), na combinação de [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) com [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) e também no pagamento via Pix.",
+          "Nas opções por quantidade na página de cada produto, como 3 meses (90 cápsulas) do [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 do [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps) e Leve 3 e Pague 2 do [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) —, o reteste confirmou os 10% sobre o Laranja Moro de 90 cápsulas; nas demais variantes, confira sempre a linha “Cupom de desconto” no resumo antes de pagar. Veja o [histórico das ofertas da Denavita](/reviews/black-friday-denavita)."
         ]
       },
       {
         "heading": "Frete, prazo e parcelamento",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
+          "A faixa do topo da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
           "O pagamento pode ser em até 12x no cartão ou no Pix, com o EMCASA aplicado nos dois. Mais sobre entrega e atendimento em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
@@ -288721,13 +288721,13 @@ const reviewsChunk2: unknown[] = [
           "Onde coloco o cupom na Denavita? No checkout, abra “Tem um cupom?”, cole EMCASA e clique em “Adicionar”. Confira na linha “Cupom de desconto” se os 10% entraram.",
           "O cupom EMCASA vale no Pix? No nosso teste, o desconto de 10% se manteve quando selecionamos Pix no pedido com Kit Vida Fit e Turbo Metabolismo.",
           "Dá para parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
-          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 199,90, com asterisco. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 139, com regras regionais. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "O cupom vale no Mercado Livre? O EMCASA é do site oficial da Denavita: é no checkout da loja, em seguro.denavita.com.br, que o código entra.",
           "O cupom vale no Laranja Moro? Vale: no nosso teste, o [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps) em promoção ganhou os 10%. A conta está no quadro acima, e o produto tem guia próprio: [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1114,
@@ -288744,7 +288744,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "campanha",
@@ -288755,10 +288755,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Guia de Black Friday",
-    "title": "Black Friday Denavita 2026: preços dos kits, Trio de Favoritos e cupom EMCASA",
-    "seoTitle": "Black Friday Denavita 2026: até 40% + cupom EMCASA",
-    "description": "Compare o preço por pote nas ofertas da Denavita, veja os carrinhos onde o EMCASA aplicou 10% no aquecimento e 15% OFF na sexta de Black Friday, além do Trio de Favoritos.",
-    "metaDescription": "Na Black Friday Denavita 2026 (até 40% OFF), o cupom EMCASA deu 15% OFF no teste da campanha. Veja o Trio de Favoritos, os kits e o preço por pote.",
+    "title": "Black Friday Denavita 2026: o que valeu a pena?",
+    "seoTitle": "Black Friday Denavita 2026: o que valeu com EMCASA",
+    "description": "Veja o que valeu a pena na Black Friday Denavita 2026, quando o cupom EMCASA subiu de 10% para 15% OFF, e como ficaram os preços e os 10% OFF após a campanha.",
+    "metaDescription": "A Black Friday Denavita 2026 encerrou, mas o cupom EMCASA segue dando 10% OFF no site oficial (chegou a 15% na campanha). Veja kits e preços por pote.",
     "image": "/images/reviews/denavita/black-friday-denavita-hero-pt-v2.webp",
     "imageAlt": "Pó caindo acima do pacote vermelho de Jejoom, entre laranjas em foto do catálogo Denavita. A capa traz «Black Friday: kits e ofertas» e o cupom EMCASA.",
     "cta": {
@@ -288789,19 +288789,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Denavita anuncia até 40% OFF no site. Nos testes iniciais da campanha o EMCASA deu 10% OFF (inclusive no Pix) e, em 27/11, passou a aplicar 15% OFF nos avulsos e kits simulados, sem prazo divulgado pela marca. Confira abaixo o Trio de Favoritos e a conta por pote."
+          "A Black Friday da Denavita acabou, e o EMCASA voltou aos 10% OFF depois de chegar a 15% na campanha. Para quem vai comprar agora, a vitrine segue com descontos de até 40% e frete grátis anunciado a partir de R$ 139, e o código tira mais 10% por cima."
         ]
       },
       {
-        "heading": "O que a Denavita colocou em oferta",
+        "heading": "O que entrou na campanha e o que segue na vitrine",
         "paragraphs": [
-          "A faixa da loja anuncia até 40% OFF em todo o site. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) mostra descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Os preços deste artigo são os da página em 21 de novembro de 2026 e mudam com a campanha. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
+          "Durante novembro, a vitrine da Denavita anunciou até 40% OFF em todo o site, faixa que permaneceu como política padrão após o fim da Black Friday. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) combina descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
         ],
         "bullets": [
-          "**Avulsos em promoção.** [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), [Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo) e [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) estão entre os que testamos.",
-          "**Kits prontos.** [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC + Polivitamínico e Trio Magnésio), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã e Laranja Moro), [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) e [Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita) (Laranja Moro, Jejoom e Coenzima Q10).",
-          "**Compra por quantidade.** Compre 2 Leve 3 e Compre 3 Leve 5 no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e as opções de 2, 3 e 5 unidades de outros produtos são variantes na página de cada um.",
-          "**Oferta 24H.** Quando houver um contador no item, confira a oferta atual na vitrine."
+          "**Avulsos em promoção.** [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), [Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo) e [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) estiveram entre os itens acompanhados antes e depois da campanha.",
+          "**Kits prontos.** [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC + Polivitamínico e Trio Magnésio), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã e Laranja Moro), [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) e [Kit Queridinho do Consumidor](https://www.denavita.com.br/products/kit-queridinho-consumidor) seguem ativos na vitrine de combos (o antigo Kit Queridinhos Denavita de novembro saiu do ar).",
+          "**Compra por quantidade.** Opções de 3 e 5 meses no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 no [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e pacotes de 2, 3 e 5 unidades em outros itens.",
+          "**Contadores da vitrine.** Quando houver aviso de oferta limitada no item ou no checkout, confira o preço vigente na hora do pedido."
         ],
         "images": [
           {
@@ -288814,42 +288814,42 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Onde os 10% e os 15% entraram no checkout",
+        "heading": "Histórico do EMCASA no checkout: 10% na abertura, 15% no pico e volta aos 10%",
         "paragraphs": [
-          "Em 19/11, o resumo registrou 10% de desconto do EMCASA nos quatro pedidos da tabela abaixo, mantendo o abatimento também no Pix. Já na sexta de Black Friday (27/11), novos testes no checkout seguro.denavita.com.br mostraram o código aplicando 15% OFF (como em R$ 538,70 → R$ 457,89, −R$ 80,81, sem data de fim informada pela loja e com reconferência prevista para 28/11)."
+          "Em 19/11, o resumo do checkout registrou 10% de desconto do EMCASA em quatro pedidos simulados, inclusive no Pix. Na sexta de Black Friday (27/11), o mesmo código subiu temporariamente para 15% OFF em seguro.denavita.com.br (como em R$ 538,70 → R$ 457,89, −R$ 80,81). Já na releitura pós-campanha de 04/12, o EMCASA voltou aos 10% OFF regulares e confirmou acúmulo no pote avulso, na opção de 90 cápsulas do Laranja Moro e no Trio de Favoritos."
         ],
         "comparisonTable": {
-          "caption": "Primeira bateria de carrinhos testados no checkout (com o EMCASA a 10% na ocasião), antes da entrega.",
+          "caption": "Carrinhos testados em seguro.denavita.com.br em 04/12 (pós-campanha, com EMCASA de volta a 10% OFF) e registro histórico do teste no Pix, antes do frete.",
           "headers": [
-            "Carrinho",
+            "Carrinho testado",
             "Produtos",
-            "EMCASA: 10% OFF",
+            "EMCASA (10% OFF)",
             "Produtos com o cupom"
           ],
           "rows": [
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 1 unidade",
               "R$ 76,90",
-              "R$ 7,69",
+              "-R$ 7,69",
               "R$ 69,21"
             ],
             [
-              "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 218,70",
-              "R$ 21,87",
-              "R$ 196,83"
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
+              "R$ 153,80",
+              "-R$ 15,38",
+              "R$ 138,42"
             ],
             [
-              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro + NAC + Trio Magnésio)",
+              "R$ 138,90",
+              "-R$ 13,89",
+              "R$ 125,01"
+            ],
+            [
+              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (teste de abertura no Pix)",
               "R$ 399,80",
-              "R$ 39,98",
+              "-R$ 39,98",
               "R$ 359,82"
-            ],
-            [
-              "[Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
-              "R$ 659,70",
-              "R$ 65,97",
-              "R$ 593,73"
             ]
           ]
         },
@@ -288874,42 +288874,42 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Trio de Favoritos ou os três potes separados na Black Friday",
+        "heading": "Trio de Favoritos ou os três potes separados: pico da Black Friday vs. pós-campanha",
         "paragraphs": [
-          "No destaque principal da vitrine de 27/11 entrou o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que reúne um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas), anunciado por R$ 138,90 (de R$ 306,10).",
-          "Ao colocar os três potes avulsos equivalentes na gaveta da loja (R$ 89,90 + R$ 49,90 + R$ 44,90 = R$ 184,70), apareceu o aviso de produto grátis na próxima etapa, mas o desconto de Leve 3, Pague 2 não apareceu no resumo antes da identificação naquele carrinho com três produtos diferentes. Pelos totais registrados no resumo com os 15% do EMCASA na sexta da campanha, o kit pronto economizou R$ 38,93 antes do frete."
+          "O [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas), manteve o preço de vitrine de R$ 138,90 após a campanha (de R$ 306,10).",
+          "No pico da Black Friday, com o EMCASA a 15% OFF, o kit desceu a R$ 118,07 contra R$ 157,00 dos três avulsos na ocasião (R$ 184,70 antes do código). Fora da campanha, como o Trio Magnésio avulso subiu para R$ 69,90 (enquanto a Laranja Moro voltou a R$ 76,90 e o NAC seguiu a R$ 49,90, somando R$ 196,70 nos três potes), o pacote pronto seguiu economizando R$ 52,02 já com os 10% OFF atuais do EMCASA."
         ],
         "comparisonTable": {
-          "caption": "Resumo lido em seguro.denavita.com.br na sexta de Black Friday antes da identificação e do frete, com EMCASA a 15%.",
+          "caption": "Comparação do Trio de Favoritos no pico da campanha (EMCASA a 15%) e na releitura pós-campanha (EMCASA a 10%), antes do frete.",
           "headers": [
             "Carrinho simulado",
-            "Produtos",
-            "EMCASA (15% na campanha)",
-            "Total antes do frete"
+            "Na Black Friday (c/ 15% OFF)",
+            "Pós-campanha (produtos)",
+            "Pós-campanha com EMCASA (10%)"
           ],
           "rows": [
             [
-              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro + NAC + Trio Magnésio)",
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (kit pronto)",
+              "R$ 118,07 (de R$ 138,90)",
               "R$ 138,90",
-              "-R$ 20,84",
-              "R$ 118,07"
+              "R$ 125,01 (-R$ 13,89)"
             ],
             [
               "Os 3 potes avulsos no mesmo carrinho",
-              "R$ 184,70",
-              "-R$ 27,71",
-              "R$ 157,00"
+              "R$ 157,00 (de R$ 184,70)",
+              "R$ 196,70",
+              "R$ 177,03 (-R$ 19,67)"
             ]
           ]
         }
       },
       {
-        "heading": "Quanto sai cada pote nas ofertas por quantidade",
+        "heading": "Quanto sai cada pote após a Black Friday",
         "paragraphs": [
-          "Testamos o EMCASA em avulsos e em kits. Nas opções por quantidade, que são variantes na página de cada produto, ainda não testamos o cupom: o valor com EMCASA abaixo é a conta do desconto de 10% sobre o preço da página, e vale conferir a linha Cupom de desconto no resumo antes de pagar."
+          "Na releitura pós-campanha, o Laranja Moro avulso recuou de R$ 89,90 para R$ 76,90, o kit de 3 unidades do Tons caiu para R$ 151,80 e os combos do Bio Magnésio baixaram para R$ 119,80 e R$ 179,70, enquanto o Trio Magnésio e o Jejoom subiram frente a novembro. Na opção de 90 cápsulas do Laranja Moro confirmamos os 10% no checkout; nas demais variantes por quantidade, a última coluna é cálculo de 10% sobre o preço da página, então confira a linha Cupom de desconto antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Preços da página em 21 de novembro de 2026, sem frete. A última coluna é o cálculo de 10% sobre o total.",
+          "caption": "Preços da vitrine em 04/12, sem frete. A última coluna aplica 10% sobre o total (testado no Laranja Moro de 1 e 3 meses; cálculo nas demais opções).",
           "headers": [
             "Opção",
             "Total",
@@ -288924,52 +288924,70 @@ const reviewsChunk2: unknown[] = [
               "R$ 69,21 (R$ 69,21)"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
               "R$ 153,80",
               "R$ 51,27",
               "R$ 138,42 (R$ 46,14)"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 3 Leve 5",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 5 meses (150 cápsulas)",
               "R$ 230,70",
               "R$ 46,14",
               "R$ 207,63 (R$ 41,53)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 1 unidade",
-              "R$ 79,90",
-              "R$ 79,90",
-              "R$ 71,91 (R$ 71,91)"
+              "R$ 75,90",
+              "R$ 75,90",
+              "R$ 68,31 (R$ 68,31)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 2 unidades",
-              "R$ 149,90",
-              "R$ 74,95",
-              "R$ 134,91 (R$ 67,46)"
+              "R$ 141,90",
+              "R$ 70,95",
+              "R$ 127,71 (R$ 63,86)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 3 unidades",
-              "R$ 219,90",
-              "R$ 73,30",
-              "R$ 197,91 (R$ 65,97)"
+              "R$ 151,80",
+              "R$ 50,60",
+              "R$ 136,62 (R$ 45,54)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 1 unidade",
+              "R$ 59,90",
+              "R$ 59,90",
+              "R$ 53,91 (R$ 53,91)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 2 Leve 3",
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 107,82 (R$ 35,94)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 3 Leve 5",
+              "R$ 179,70",
+              "R$ 35,94",
+              "R$ 161,73 (R$ 32,35)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 1 unidade",
-              "R$ 46,90",
-              "R$ 46,90",
-              "R$ 42,21 (R$ 42,21)"
+              "R$ 69,90",
+              "R$ 69,90",
+              "R$ 62,91 (R$ 62,91)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 2 unidades",
-              "R$ 89,90",
-              "R$ 44,95",
-              "R$ 80,91 (R$ 40,46)"
+              "R$ 114,90",
+              "R$ 57,45",
+              "R$ 103,41 (R$ 51,71)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), Leve 3 e Pague 2",
-              "R$ 93,80",
-              "R$ 31,27",
-              "R$ 84,42 (R$ 28,14)"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 134,91 (R$ 44,97)"
             ],
             [
               "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico), 1 unidade",
@@ -288991,27 +289009,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 1 unidade",
-              "R$ 65,90",
-              "R$ 65,90",
-              "R$ 59,31 (R$ 59,31)"
+              "R$ 89,90",
+              "R$ 89,90",
+              "R$ 80,91 (R$ 80,91)"
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), Compre 2 Leve 3",
-              "R$ 131,80",
-              "R$ 43,93",
-              "R$ 118,62 (R$ 39,54)"
+              "R$ 179,90",
+              "R$ 59,97",
+              "R$ 161,91 (R$ 53,97)"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 1 unidade",
               "R$ 98,90",
               "R$ 98,90",
               "R$ 89,01 (R$ 89,01)"
-            ],
-            [
-              "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 3 unidades",
-              "R$ 249,90",
-              "R$ 83,30",
-              "R$ 224,91 (R$ 74,97)"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 5 unidades",
@@ -289021,21 +289033,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 1 unidade",
-              "R$ 94,90",
-              "R$ 94,90",
-              "R$ 85,41 (R$ 85,41)"
+              "R$ 119,90",
+              "R$ 119,90",
+              "R$ 107,91 (R$ 107,91)"
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 2 unidades",
-              "R$ 165,90",
-              "R$ 82,95",
-              "R$ 149,31 (R$ 74,66)"
+              "R$ 209,90",
+              "R$ 104,95",
+              "R$ 188,91 (R$ 94,46)"
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 3 unidades",
-              "R$ 236,90",
-              "R$ 78,97",
-              "R$ 213,21 (R$ 71,07)"
+              "R$ 299,90",
+              "R$ 99,97",
+              "R$ 269,91 (R$ 89,97)"
             ]
           ]
         },
@@ -289046,17 +289058,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "Em 27/11, a faixa de Black Friday passou a anunciar frete grátis a partir de R$ 139*, abaixo dos R$ 199,90 exibidos na abertura da campanha, conforme as regras da loja. A regra de incidência do piso (antes ou depois do cupom) segue pendente: nos resumos sem identificação, o kit Trio de Favoritos ficou abaixo de R$ 139 nos dois momentos (R$ 138,90 → R$ 118,07) e os três avulsos ficaram acima nos dois momentos (R$ 184,70 → R$ 157,00). Informe o CEP no checkout para ver o prazo e o frete antes de pagar, em até 12x no cartão ou no Pix.",
-          "A página do Laranja Moro também sinaliza frete grátis na opção Compre 3 Leve 5. Dúvidas sobre quem vende e como funciona a entrega estão em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
+          "Na sexta da Black Friday, a faixa do topo baixou o aviso de frete grátis de R$ 199,90 para R$ 139, patamar que seguiu anunciado após o encerramento da campanha, conforme as regras da loja. A incidência do piso (antes ou depois do cupom) deve ser conferida ao preencher o CEP no checkout, onde também aparecem o parcelamento em até 12x no cartão e o Pix.",
+          "Algumas variantes de múltiplos potes (como 5 meses de Laranja Moro, 5 unidades de Creatina e 2 ou 3 unidades de Jejoom) também exibem selo próprio de Frete Grátis na página do produto. Dúvidas sobre quem vende e como funciona a entrega estão em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Denavita tem Black Friday? A loja anuncia até 40% OFF em todo o site, com kits como o Trio de Favoritos e ofertas por quantidade. Consulte a página da loja para ver o que está disponível no dia.",
-          "Quanto o cupom EMCASA tira e ele soma com o Leve 3, Pague 2? O código aplicou 10% OFF na abertura da temporada e subiu para 15% OFF nos testes da sexta de Black Friday, em avulsos e kits, sem prazo divulgado pela marca. No carrinho com três avulsos diferentes, o Leve 3, Pague 2 não apareceu no resumo antes da identificação; nas opções por quantidade do mesmo item, confira a linha de desconto antes de pagar. Veja o [cupom Denavita](/cupons/denavita).",
-          "Até quando vai a promoção? A loja não informou o fim da campanha nem por quanto tempo mantém os 15% OFF no código. Confira a faixa do site e o resumo do pedido na hora da compra.",
-          "Tem frete grátis na Black Friday da Denavita? Na sexta da campanha a faixa passou a anunciar frete grátis a partir de R$ 139* (ante R$ 199,90 nos dias anteriores), conforme as regras da loja. Preencha a identificação e o CEP no checkout para confirmar o valor da entrega depois de aplicar o cupom."
+          "A Black Friday da Denavita já acabou? Sim: os avisos sazonais de Black Friday saíram da vitrine e dos anúncios da marca, mas a loja manteve descontos de até 40% OFF em kits e ofertas por quantidade.",
+          "Quanto o cupom EMCASA tira hoje e quanto deu na Black Friday? O código aplica 10% OFF regulares no site oficial (inclusive em avulso promocional, na opção de 90 cápsulas do Laranja Moro, no Trio de Favoritos e no Pix) e chegou temporariamente a 15% OFF no pico da Black Friday. Veja as condições vigentes na página do [cupom Denavita](/cupons/denavita).",
+          "O EMCASA soma com combos de vários potes? Na opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos testados, os 10% OFF entraram normalmente no resumo; nas demais opções por quantidade, confira sempre a linha Cupom de desconto antes de pagar.",
+          "Qual é o frete grátis atual da Denavita? A faixa do site segue anunciando frete grátis a partir de R$ 139, sujeito às regras da loja e ao CEP. Preencha a identificação e o endereço no checkout para confirmar o valor da entrega após aplicar o cupom."
         ]
       }
     ]
@@ -289192,7 +289204,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como comparar um suplemento de laranja moro",
         "paragraphs": [
-          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
+          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. Se estiver em dúvida entre cápsula e chá solúvel/infusão, veja também [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha). A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
         ],
         "comparisonTable": {
           "caption": "O que conferir no rótulo de um suplemento de laranja moro e o que a ficha da Denavita informa.",
@@ -289248,7 +289260,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço por dia no avulso e nos kits",
         "paragraphs": [
-          "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços são os da página em 23 de novembro de 2026. O código foi testado no checkout aberto pelo botão Finalizar compra, num carrinho com o Laranja Moro e outros produtos, e tirou 10% do total. Na coluna do cupom, a conta é de 10% sobre o preço da página."
+          "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços abaixo foram lidos na página em 04/12, quando também testamos o código EMCASA no checkout tanto em 1 unidade quanto na opção de 3 meses (90 cápsulas), confirmando 10% OFF nos dois casos; na opção de 5 meses, o valor com cupom é o cálculo de 10% sobre o preço da página."
         ],
         "comparisonTable": {
           "caption": "Preços à vista da página, sem frete. Conta pela porção de uma cápsula por dia informada pela loja.",
@@ -289260,19 +289272,19 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[1 unidade](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 89,90",
-              "R$ 3,00",
-              "R$ 2,70 (total de R$ 80,91, conta de 10%)"
+              "[1 unidade (30 cápsulas)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "R$ 76,90",
+              "R$ 2,56",
+              "R$ 2,31 (total de R$ 69,21 no teste)"
             ],
             [
-              "[Compre 2 Leve 3](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[3 meses / 90 cápsulas (Compre 2 Leve 3)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "R$ 153,80",
               "R$ 1,71",
-              "R$ 1,54 (total de R$ 138,42, conta de 10%)"
+              "R$ 1,54 (total de R$ 138,42 no teste)"
             ],
             [
-              "[Compre 3 Leve 5](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[5 meses / 150 cápsulas (Compre 3 Leve 5)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "R$ 230,70",
               "R$ 1,54",
               "R$ 1,38 (total de R$ 207,63, conta de 10%)"
@@ -289280,7 +289292,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O EMCASA também foi testado em kits: o Kit Vida Fit com o Turbo Metabolismo passou de R$ 399,80 para R$ 359,82 no Pix. Nas opções de três ou cinco potes, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e confira a validade de todos os potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
+          "O EMCASA também foi testado em kits prontos (como o Trio de Favoritos, de R$ 138,90 por R$ 125,01, e o par Kit Vida Fit + Turbo Metabolismo no Pix). Na opção de cinco meses, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e verifique a validade dos potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
         ],
         "images": [
           {
@@ -289296,7 +289308,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que conferir antes de comprar",
         "paragraphs": [
           "Se você já escolheu esse suplemento, compare o custo e a quantidade com a validade de todos os potes. Para decidir se deve usar, para dúvidas sobre dose ou para conciliar com medicamentos, fale com médico ou nutricionista.",
-          "A loja anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
+          "A loja anuncia frete grátis a partir de R$ 139 na faixa do topo (além do selo de Frete Grátis na variante de 5 meses), conforme as regras do site. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
         ]
       },
       {
@@ -289319,7 +289331,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1116,
@@ -289347,8 +289359,8 @@ const reviewsChunk2: unknown[] = [
     "type": "Guia de Marca",
     "title": "Denavita é boa? Quanto custa cada suplemento por dia",
     "seoTitle": "Denavita é boa? Laranja Moro, Trio Magnésio e kits",
-    "description": "Veja para quem a Denavita compensa: compare tamanho do pote, porção diária, economia dos kits e o custo por dia de seis suplementos com o cupom EMCASA da Denavita.",
-    "metaDescription": "EMCASA dá 10% OFF na Denavita. Compare o preço por dia de seis suplementos e veja a diferença entre avulsos e kits.",
+    "description": "Veja para quem a Denavita compensa: compare tamanho do pote, porção diária, economia dos kits e o custo por dia de sete suplementos com o cupom EMCASA da Denavita.",
+    "metaDescription": "EMCASA dá 10% OFF na Denavita. Compare o preço por dia dos principais suplementos e veja a diferença entre potes avulsos e kits.",
     "image": "/images/reviews/denavita/denavita-e-boa-hero-pt-v2.webp",
     "imageAlt": "Pote inclinado de NAC + Polivitamínico da Denavita com cápsulas ao redor, em foto com fundo lilás. A capa pergunta «É boa?», cita rótulo e preço e mostra o cupom EMCASA.",
     "cta": {
@@ -289417,10 +289429,10 @@ const reviewsChunk2: unknown[] = [
           "A loja informa: as porções, as concentrações e os alergênicos vêm das fichas da Denavita; confira na embalagem recebida se o rótulo bate com a versão escolhida."
         ],
         "bullets": [
-          "**Laranja Moro.** A ficha lista Morosil®, extrato de café verde e picolinato de cromo. A quantidade de cafeína não aparece. Veja a [composição do Laranja Moro](/reviews/laranja-moro-denavita).",
+          "**Laranja Moro.** A ficha lista Morosil®, extrato de café verde e picolinato de cromo. A quantidade de cafeína não aparece. Veja a [composição do Laranja Moro](/reviews/laranja-moro-denavita) e o duelo [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha).",
           "**Tons Equilíbrio.** A página lista coenzima Q10, pinho marítimo e vitamina A. A cápsula é de gelatina. Veja o [Tons pelo rótulo](/reviews/denavita-tons).",
-          "**Trio Magnésio.** A ficha lista bisglicinato, taurato e malato. O aviso “pode conter” cita soja, peixe, crustáceos, pinoli e ovo.",
-          "**NAC + Polivitamínico.** A ficha informa 300 mg de N-acetil L-cisteína por cápsula, 600 mg nas duas cápsulas diárias, junto com vitaminas e minerais. A cápsula é de gelatina, e o aviso “pode conter” cita soja, peixe, crustáceos, pinoli e ovo. Depois de aberto, o frasco deve ser consumido em até 60 dias."
+          "**Trio Magnésio e Bio Magnésio.** O Trio reúne bisglicinato, taurato e malato em 2 cápsulas de gelatina (com aviso “pode conter” soja, peixe, crustáceos, pinoli e ovo), enquanto o Bio traz bisglicinato em 1 cápsula vegana. Compare os dois em [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita).",
+          "**NAC + Polivitamínico.** A ficha informa 300 mg de N-acetil L-cisteína na tabela por porção de duas cápsulas diárias (com divergência entre 500 mg no frasco e 600 mg no texto), junto com vitaminas e minerais em cápsula de gelatina. Depois de aberto, consumir em até 60 dias."
         ],
         "images": [
           {
@@ -289438,7 +289450,7 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: dividimos o preço anunciado de cada pote pelos dias de rendimento conforme a porção diária declarada na ficha e simulamos os 10% OFF do cupom EMCASA da Denavita para estimar o custo por dia antes do frete."
         ],
         "comparisonTable": {
-          "caption": "Preços da página da Denavita em 21/11, no cartão e antes do frete, com estimativa do cupom EMCASA da Denavita. Porções das fichas da loja.",
+          "caption": "Preços da página da Denavita em 04/12, antes do frete, com os 10% OFF do cupom EMCASA da Denavita (testado no Laranja Moro e calculado nos demais). Porções das fichas da loja.",
           "headers": [
             "Produto e dias por pote",
             "Preço anunciado",
@@ -289454,15 +289466,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 30 cápsulas · 30 dias",
-              "R$ 79,90",
-              "R$ 71,91",
-              "R$ 2,66 → R$ 2,40"
+              "R$ 75,90",
+              "R$ 68,31",
+              "R$ 2,53 → R$ 2,28"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 30 cápsulas · 30 dias",
+              "R$ 59,90",
+              "R$ 53,91",
+              "R$ 2,00 → R$ 1,80"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 60 cápsulas · 30 dias",
-              "R$ 46,90",
-              "R$ 42,21",
-              "R$ 1,56 → R$ 1,41"
+              "R$ 69,90",
+              "R$ 62,91",
+              "R$ 2,33 → R$ 2,10"
             ],
             [
               "[NAC + Polivitamínico](https://www.denavita.com.br/products/nac-polivitaminico), 60 cápsulas · 30 dias",
@@ -289472,9 +289490,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 30 cápsulas · 30 dias",
-              "R$ 65,90",
-              "R$ 59,31",
-              "R$ 2,20 → R$ 1,98"
+              "R$ 89,90",
+              "R$ 80,91",
+              "R$ 3,00 → R$ 2,70"
             ],
             [
               "[Creatina 100% Pura](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 250 g (83 doses) · 83 dias",
@@ -289500,7 +289518,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Avulso ou kit do mesmo produto",
         "paragraphs": [
-          "Compare o kit com o mesmo suplemento avulso. O valor por pote ajuda a ver a diferença. Antes de comprar mais unidades, confira a validade de cada uma. Os kits que juntam produtos diferentes não entram na conta por pote: o [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã com Ácido Fólico e Laranja Moro) e o [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) saem pelo preço do kit, e o [Kit Queridinhos](https://www.denavita.com.br/products/kit-queridinhos-denavita) soma Laranja Moro, Jejoom e Coenzima Q10."
+          "Compare o combo de múltiplos potes com o mesmo suplemento avulso para ver a queda no valor unitário, conferindo antes a validade de cada frasco. Os pacotes que misturam fórmulas diferentes saem pelo preço fechado do kit: na vitrine atual figuram o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (R$ 138,90), o [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã com Ácido Fólico e Laranja Moro, R$ 159,90), o [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (R$ 199,90) e o [Kit Queridinho do Consumidor](https://www.denavita.com.br/products/kit-queridinho-consumidor) (R$ 249,90)."
         ],
         "comparisonTable": {
           "caption": "Preços da página, no cartão, antes do frete e do cupom. Conta diária pela porção declarada nas fichas.",
@@ -289518,22 +289536,34 @@ const reviewsChunk2: unknown[] = [
               "R$ 2,56"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
               "R$ 153,80",
               "R$ 51,27",
               "R$ 1,71"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 3 Leve 5",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 5 meses (150 cápsulas)",
               "R$ 230,70",
               "R$ 46,14",
               "R$ 1,54"
             ],
             [
+              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 3 unidades",
+              "R$ 151,80",
+              "R$ 50,60",
+              "R$ 1,69"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 2 Leve 3",
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 1,33"
+            ],
+            [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), Leve 3 e Pague 2",
-              "R$ 93,80",
-              "R$ 31,27",
-              "R$ 1,04"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 1,67"
             ],
             [
               "[NAC + Polivitamínico](https://www.denavita.com.br/products/nac-polivitaminico), Compre 2 Leve 3",
@@ -289543,15 +289573,15 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), Compre 2 Leve 3",
-              "R$ 131,80",
-              "R$ 43,93",
-              "R$ 1,46"
+              "R$ 179,90",
+              "R$ 59,97",
+              "R$ 2,00"
             ]
           ]
         },
         "postParagraphs": [
           "A validade do pote fechado e o prazo depois de abrir são informações diferentes. Confira as duas na embalagem.",
-          "O [cupom Denavita](/cupons/denavita) EMCASA deu 10% OFF nos produtos avulsos e nos kits que testamos. No teste do Bruno, o Kit Queridinhos, o Kit Vida Fit e o Turbo Metabolismo somavam R$ 659,70 no carrinho e saíram por R$ 593,73 com o cupom EMCASA da Denavita. Nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O [cupom Denavita](/cupons/denavita) EMCASA aplicou 10% OFF nos produtos avulsos, na opção de 90 cápsulas do Laranja Moro (R$ 153,80 → R$ 138,42) e nos kits que testamos. Nas demais opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
         ],
         "images": [
           {
@@ -289567,40 +289597,40 @@ const reviewsChunk2: unknown[] = [
         "heading": "Trio de Favoritos ou os três potes separados?",
         "paragraphs": [
           "Na vitrine de mais vendidos e nos anúncios da marca, o principal pacote misto é o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta três suplementos para 30 dias cada: um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas).",
-          "Na simulação feita em 27/11 no checkout seguro.denavita.com.br (quando o EMCASA aplicou 15% OFF na campanha de Black Friday, acima dos 10% regulares), colocar os três potes avulsos na gaveta acendeu o aviso de produto grátis na etapa seguinte, mas o desconto de Leve 3, Pague 2 não apareceu naquele carrinho antes da identificação. Pelos totais registrados no resumo, o kit economizou R$ 38,93 com o código antes do frete (R$ 45,80 sem o código)."
+          "No reteste de 04/12 em seguro.denavita.com.br, o kit pronto de R$ 138,90 caiu para R$ 125,01 com os 10% OFF do EMCASA. Somando os três potes avulsos equivalentes pelos preços da vitrine (R$ 76,90 + R$ 49,90 + R$ 69,90 = R$ 196,70, ou R$ 177,03 calculando 10% OFF), o pacote fechado economiza R$ 52,02 antes do frete, além de na simulação anterior com três avulsos diferentes o desconto de Leve 3, Pague 2 da gaveta não ter aparecido no resumo antes da identificação."
         ],
         "comparisonTable": {
-          "caption": "Resumo lido em seguro.denavita.com.br antes da identificação e do frete, na campanha da Black Friday (fora da data promocional, confira o preço vigente e os 10% regulares do EMCASA).",
+          "caption": "Comparação entre o kit Trio de Favoritos testado em seguro.denavita.com.br e a soma dos três potes avulsos equivalentes, antes do frete.",
           "headers": [
             "Formato no carrinho",
             "O que entra (30 dias cada)",
-            "Produtos na ocasião",
-            "Com EMCASA no teste (15% na campanha)"
+            "Produtos na vitrine",
+            "Com EMCASA (10% OFF)"
           ],
           "rows": [
             [
               "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (kit pronto)",
               "Laranja Moro + NAC + Trio Magnésio",
               "R$ 138,90",
-              "R$ 118,07 (-R$ 20,84)"
+              "R$ 125,01 (-R$ 13,89 no teste)"
             ],
             [
-              "Os 3 potes avulsos no mesmo carrinho",
-              "Laranja Moro (R$ 89,90) + NAC (R$ 49,90) + Trio Magnésio (R$ 44,90)",
-              "R$ 184,70",
-              "R$ 157,00 (-R$ 27,71)"
+              "Os 3 potes avulsos separados",
+              "Laranja Moro (R$ 76,90) + NAC (R$ 49,90) + Trio Magnésio (R$ 69,90)",
+              "R$ 196,70",
+              "R$ 177,03 (-R$ 19,67 calculado)"
             ]
           ]
         },
         "postParagraphs": [
-          "A regra de incidência do piso do frete grátis (antes ou depois do código) segue para conferir no checkout ao preencher o CEP: nessa leitura, o kit ficou abaixo do piso promocional de R$ 139 nos dois momentos (R$ 138,90 → R$ 118,07) e os três avulsos ficaram acima nas duas leituras (R$ 184,70 → R$ 157,00)."
+          "A regra de incidência do piso do frete grátis (antes ou depois do código) deve ser conferida no checkout ao preencher o CEP: o Trio de Favoritos fica logo abaixo de R$ 139 tanto antes quanto depois do cupom (R$ 138,90 → R$ 125,01)."
         ]
       },
       {
         "heading": "Onde aplicar o cupom, entrega e devolução",
         "paragraphs": [
           "Para usar o código, finalize o carrinho até o checkout em seguro.denavita.com.br, digite o cupom EMCASA da Denavita no campo “Tem um cupom?” e clique em “Adicionar”; o abatimento de 10% aparece na linha “Cupom de desconto” do resumo, funcionando para clientes novos e antigos no cartão em até 12x e também no Pix. Veja o passo a passo de tela em [como usar o cupom Denavita](/reviews/cupom-denavita-como-usar).",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
         ]
       },
       {
@@ -289624,11 +289654,11 @@ const reviewsChunk2: unknown[] = [
           "Qual é o cupom da Denavita? É o cupom EMCASA da Denavita, com 10% OFF no site oficial para clientes novos e antigos, no cartão em até 12x ou no Pix. Cole no campo “Tem um cupom?” do checkout e clique em “Adicionar”; veja as regras na página do [cupom Denavita](/cupons/denavita).",
           "Vale mais a pena comprar pote avulso ou kit na Denavita? Para uso contínuo do mesmo suplemento, as ofertas por quantidade reduzem o valor por pote na tabela acima; já para testar um item pela primeira vez, o pote avulso evita estoque parado antes de conferir a validade.",
           "A Denavita é confiável? Sim: a loja oficial pertence à Vitalita, possui política de trocas publicada e tem reputação Ótima no Reclame Aqui; veja todos os dados em [Denavita é confiável?](/reviews/denavita-e-confiavel) e [Denavita no Reclame Aqui](/reviews/denavita-reclame-aqui-nota-reputacao).",
-          "O cupom EMCASA da Denavita funciona em kits e no Pix? Sim: nos testes feitos no checkout, o cupom EMCASA da Denavita aplicou 10% OFF sobre produtos avulsos, kits combinados e no pagamento via Pix; nas ofertas por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O cupom EMCASA da Denavita funciona em kits e no Pix? Sim: nos testes feitos no checkout, o cupom EMCASA da Denavita aplicou 10% OFF sobre produtos avulsos, sobre a opção de 90 cápsulas do Laranja Moro, sobre kits combinados e no pagamento via Pix; nas demais ofertas por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1117,
@@ -289718,7 +289748,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Como conferir a entrega pelo CEP",
         "paragraphs": [
           "Informe o CEP no checkout antes de pagar e guarde a previsão mostrada para o seu pedido. Se estiver comprando para uma data marcada, compare o prazo com o dia em que precisa receber.",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, com asterisco. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
         ]
       },
       {
@@ -289769,7 +289799,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1118,
@@ -290022,7 +290052,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que conferir antes de fechar o primeiro pedido",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
+          "A faixa da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
         ],
         "bullets": [
           "**Pagamento.** Até 12x no cartão ou Pix, com o EMCASA aplicado nos dois.",
@@ -290042,7 +290072,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como escolher entre pote avulso e kit",
         "paragraphs": [
-          "Estes são os suplementos de entrada que mais buscam na Denavita, com o preço da página em 21 de novembro de 2026 e o valor com o EMCASA (10% sobre o preço atual). Confira o frete no checkout.",
+          "Estes são os suplementos de entrada mais buscados na Denavita, com o preço do pote avulso lido em 04/12 e o valor calculado com os 10% OFF do EMCASA (no Laranja Moro, confirmado direto no resumo do checkout). Confira o frete no carrinho.",
           "Para comparar o preço por dia de cada um, veja o [guia Denavita é boa?](/reviews/denavita-e-boa). Se veio pelo Morosil®, o [guia do Laranja Moro da Denavita](/reviews/laranja-moro-denavita) reúne a composição e as opções por quantidade."
         ],
         "comparisonTable": {
@@ -290059,24 +290089,29 @@ const reviewsChunk2: unknown[] = [
               "R$ 69,21"
             ],
             [
-              "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio)",
-              "R$ 46,90",
-              "R$ 42,21"
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 30 cápsulas",
+              "R$ 59,90",
+              "R$ 53,91"
             ],
             [
-              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons)",
-              "R$ 79,90",
-              "R$ 71,91"
+              "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 60 cápsulas",
+              "R$ 69,90",
+              "R$ 62,91"
             ],
             [
-              "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico)",
+              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 30 cápsulas",
+              "R$ 75,90",
+              "R$ 68,31"
+            ],
+            [
+              "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico), 60 cápsulas",
               "R$ 49,90",
               "R$ 44,91"
             ],
             [
-              "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps)",
-              "R$ 65,90",
-              "R$ 59,31"
+              "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 30 cápsulas",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita)",
@@ -290094,7 +290129,7 @@ const reviewsChunk2: unknown[] = [
           "Veja a linha “Cupom de desconto” com o valor abatido e só então siga para a identificação."
         ],
         "postParagraphs": [
-          "No nosso teste com três kits ([Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)), o carrinho de R$ 659,70 saiu por R$ 593,73 com o EMCASA. O [guia de como usar o cupom Denavita](/reviews/cupom-denavita-como-usar) mostra a tela e os valores dos carrinhos testados."
+          "No reteste de 04/12 com o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), o kit de R$ 138,90 saiu por R$ 125,01 com o EMCASA; já no teste anterior no Pix com [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (print abaixo), o pedido de R$ 399,80 caiu para R$ 359,82. O [guia de como usar o cupom Denavita](/reviews/cupom-denavita-como-usar) mostra os valores de cada carrinho testado."
         ],
         "images": [
           {
@@ -290111,13 +290146,13 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o desconto na primeira compra da Denavita? Use EMCASA para ter 10% OFF no site oficial. Aplique o código em “Tem um cupom?” no resumo do checkout e clique em “Adicionar”.",
           "O cupom Denavita vale para quem já comprou? O EMCASA dá 10% OFF também para quem já é cliente.",
-          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 139, conforme as regras regionais do site. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "Posso parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
-          "O cupom soma com o Leve 3, Pague 2? Testamos o EMCASA em avulsos e em kits. Nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O cupom soma com combos de vários potes? No teste com a opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos, os 10% OFF entraram no resumo; nas demais opções por quantidade, confira a linha “Cupom de desconto” antes de pagar."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1120,
@@ -336155,7 +336190,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No magnésio, a Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina; a Rituária, 152 mg no frasco atual, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
+          "No magnésio, o Trio Magnésio da Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina (a marca também vende o Bio Magnésio em cápsula vegana a R$ 59,90; veja [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita)); a Rituária traz 152 mg no frasco atual do 4Mag, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
           "No NAC, as fórmulas não são equivalentes: a da Denavita é um polivitamínico com NAC; a da Rituária, NAC com dois minerais. A ficha da Denavita imprime “150 mg” de iodo, mas a unidade deve ser conferida no rótulo. A página também traz valores diferentes de NAC: 600 mg por cápsula no texto e 300 mg de L-cisteína na fórmula."
         ],
         "images": [
@@ -336292,7 +336327,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Ômega 3",
-              "[Denavita, Ômega 3 com EPA + DHA](https://www.denavita.com.br/products/omega-3-com-epa-dha), 60 cápsulas · 30 dias",
+              "Denavita, Ômega 3 com EPA + DHA, 60 cápsulas · 30 dias",
               "R$ 68,90",
               "R$ 2,30",
               "R$ 2,07"
@@ -336315,7 +336350,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 109,90 (R$ 1,65); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
-          "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
+          "Nota sobre catálogo: na conferência noturna do mesmo dia, o link individual do Ômega 3 puro no menu da Denavita passou a retornar página não encontrada, então confirme a disponibilidade na vitrine na hora da compra. Também não montamos par para itens lidos de um só lado: [Laranja Moro Denavita](/reviews/laranja-moro-denavita) (comparado à parte em [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha)), [Denavita Tons](/reviews/denavita-tons) e [Rituária Brain+](/reviews/rituaria-brain-para-que-serve)."
         ]
       },
       {
@@ -336401,7 +336436,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Frete grátis",
-              "A partir de R$ 199,90, conforme a faixa da loja",
+              "A partir de R$ 139, conforme a faixa da loja",
               "De R$ 159,90 a R$ 189,90, conforme a região do CEP"
             ],
             [
@@ -336488,7 +336523,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1313,
@@ -336619,7 +336654,7 @@ const reviewsChunk2: unknown[] = [
           "Com uma cápsula ao dia, o pote de 30 dura 30 dias. O selo “Frete Grátis” aparece na opção de 3 unidades."
         ],
         "comparisonTable": {
-          "caption": "Preços à vista da página em 23/11, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código é 10% sobre o preço da página.",
+          "caption": "Preços à vista da página em 04/12, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código calcula 10% sobre o preço da página.",
           "headers": [
             "Opção",
             "Total",
@@ -336641,9 +336676,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[3 unidades](https://www.denavita.com.br/products/tons)",
-              "R$ 208,90",
-              "R$ 2,32",
-              "R$ 2,09 (total de R$ 188,01)"
+              "R$ 151,80",
+              "R$ 1,69",
+              "R$ 1,52 (total de R$ 136,62)"
             ]
           ]
         },
@@ -336653,7 +336688,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "heading": "Tons: o que a ficha permite concluir",
-        "emphasis": "Na conta por dia, a opção de 3 unidades é a mais baixa para quem já escolheu o Tons, porque o pote sai por R$ 69,63 contra R$ 75,90 do avulso, desde que a validade dos potes permita usar um por mês.",
+        "emphasis": "Na conta por dia, a opção de 3 unidades ficou bem abaixo do avulso para quem já escolheu o Tons, porque o pote sai por R$ 50,60 antes do cupom (R$ 45,54 na estimativa com EMCASA) contra R$ 75,90 do frasco único, desde que a validade permita usar um por mês.",
         "paragraphs": [
           "A ficha dá a composição e a dose de uma cápsula por dia; não dá indicação de uso nem prazo de resultado. Quem ainda não escolheu o suplemento tem na tabela apenas os três componentes e as quantidades, e a decisão fica fora do que este guia afirma."
         ]
@@ -336661,7 +336696,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Antes de comprar",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ],
         "checklist": {
           "title": "Antes de pagar",
@@ -336685,7 +336720,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1314,
@@ -359621,10 +359656,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por dia: tabela cheia, oferta e código EMCASA na Denavita",
         "paragraphs": [
-          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, a última coluna simula os 10% OFF regulares do código EMCASA na Denavita sobre o preço da página — na campanha de Black Friday, o mesmo código chegou a aplicar 15% OFF em carrinhos testados, então confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto no resumo de cada variante antes de pagar. Não temos parceria nem cupom para a Desinchá."
+          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, aplicamos os 10% OFF regulares do código EMCASA na Denavita (confirmados no checkout em 04/12 para 1 pote e para a opção de 3 meses, e calculados para a de 5 meses: confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto antes de pagar). Não temos parceria nem cupom para a Desinchá."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela e valores à vista nas lojas oficiais em 27/11, antes do frete. Na Denavita, a coluna final é estimativa de 10% sobre o preço da página (confira o abatimento no checkout).",
+          "caption": "Preços de tabela e valores à vista nas lojas oficiais em 04/12, antes do frete (Desinchá ainda em campanha prorrogada). Na Denavita, a coluna final traz os 10% do EMCASA.",
           "headers": [
             "Produto e opção",
             "Duração",
@@ -359638,25 +359673,25 @@ const reviewsChunk2: unknown[] = [
               "[Denavita Laranja Moro, 1 pote](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "30 dias (1 cáps./dia)",
               "R$ 129,90",
-              "R$ 89,90",
-              "R$ 4,33 → R$ 3,00",
-              "R$ 2,70/dia (R$ 80,91)"
+              "R$ 76,90",
+              "R$ 4,33 → R$ 2,56",
+              "R$ 2,31/dia (R$ 69,21 no teste)"
             ],
             [
-              "[Denavita Laranja Moro, Compre 2 Leve 3](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "90 dias (3 potes)",
+              "[Denavita Laranja Moro, 3 meses (Compre 2 Leve 3)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "90 dias (90 cápsulas)",
               "R$ 311,40",
-              "R$ 179,80",
-              "R$ 3,46 → R$ 2,00",
-              "R$ 1,80/dia (R$ 161,82)"
+              "R$ 153,80",
+              "R$ 3,46 → R$ 1,71",
+              "R$ 1,54/dia (R$ 138,42 no teste)"
             ],
             [
-              "[Denavita Laranja Moro, Compre 3 Leve 5](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "150 dias (5 potes)",
+              "[Denavita Laranja Moro, 5 meses (Compre 3 Leve 5)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "150 dias (150 cápsulas)",
               "R$ 519,00",
-              "R$ 269,70",
-              "R$ 3,46 → R$ 1,80",
-              "R$ 1,62/dia (R$ 242,73)"
+              "R$ 230,70",
+              "R$ 3,46 → R$ 1,54",
+              "R$ 1,38/dia (R$ 207,63 calculado)"
             ],
             [
               "Desinchá sachê, 1 caixa (1 sachê/dia · 200 mg)",
@@ -359701,8 +359736,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,70 contra R$ 3,81 do Moro HD) e amplia a diferença nos combos de 3 e 5 potes (R$ 1,80 e R$ 1,62 contra R$ 3,11), além de sinalizar frete grátis no Compre 3 Leve 5 enquanto a Desinchá exige acima de R$ 299.",
-          "Contra o chá em sachê, 1 unidade diária da Desinchá (200 mg de extrato, a R$ 1,87 por dia no avulso) custa menos que 1 pote isolado da Denavita, mas fica acima dos combos de 3 e 5 potes da parceira. Com 2 sachês ao dia (que somam 400 mg de extrato, segundo a Desinchá), a caixa avulsa sobe para R$ 3,75 por dia e só baixa para R$ 2,33 no combo promocional Compre 1 Leve 2. Se você também cogita juntar o Laranja Moro com NAC e Trio Magnésio, veja a conta do kit Trio de Favoritos em [Denavita é boa?](/reviews/denavita-e-boa)."
+          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,31 contra R$ 3,81 do Moro HD) e amplia a diferença nas opções de 3 e 5 meses (R$ 1,54 e R$ 1,38 contra R$ 3,11), além de anunciar frete grátis a partir de R$ 139 na faixa da loja (e selo de Frete Grátis na opção de 5 meses), enquanto a Desinchá exige acima de R$ 299.",
+          "Contra o chá em sachê, 1 unidade diária da Desinchá em oferta (200 mg de extrato, a R$ 1,87 por dia no avulso) custa menos que 1 pote isolado da Denavita, mas fica acima das opções de 3 e 5 meses da parceira com o EMCASA (R$ 1,54 e R$ 1,38). Com 2 sachês ao dia (que somam 400 mg de extrato, segundo a Desinchá), a caixa avulsa sobe para R$ 3,75 por dia e baixa para R$ 2,33 no combo promocional Compre 1 Leve 2. Se você também cogita juntar o Laranja Moro com NAC e Trio Magnésio, veja a conta do kit Trio de Favoritos em [Denavita é boa?](/reviews/denavita-e-boa)."
         ]
       },
       {
@@ -359750,7 +359785,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1492,
@@ -359808,13 +359843,13 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Trio Magnésio: você quer gastar menos por pote ou no combo Leve 3 e Pague 2 e prefere a combinação de bisglicinato, taurato e dimagnésio malato com tabela nutricional publicada na página.",
-        "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco e bisglicinato na lista de ingredientes.",
+        "Trio Magnésio: você quer a combinação de três sais (bisglicinato, taurato e dimagnésio malato, 210 mg em 2 cápsulas) com tabela nutricional e alerta de alergênicos publicados na página, ou pretende comprar o pacote de 2 unidades ou o kit misto Trio de Favoritos.",
+        "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco, bisglicinato nos ingredientes e menor preço tanto no pote avulso quanto nos combos de 3 e 5 potes na leitura atual.",
         "Qualquer um dos dois: você já alinhou a suplementação com médico ou nutricionista e vai conferir o código EMCASA na Denavita no checkout."
       ],
       "skipIf": [
         "Você tem alergia a soja, peixe, crustáceos, pinoli ou ovo: o Trio Magnésio traz esse alerta de pode conter na página, e o Bio Magnésio exige conferir o rótulo físico antes do uso.",
-        "Você pretende levar os combos de 3 ou 5 potes do Bio Magnésio sem comparar o total entregue com potes avulsos, já que o valor unitário dos kits ficou acima do avulso antes do frete.",
+        "Você vai comprar combos de 3 ou 5 potes sem verificar a validade e o prazo de consumo após aberto (60 dias no Trio Magnésio e preferencialmente 30 dias no Bio Magnésio).",
         "Você busca indicação clínica para sono, cãibras ou ansiedade: o comparativo lê apenas composição, cápsula e preço."
       ]
     },
@@ -359822,7 +359857,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Os dois frascos rendem 30 dias, mas mudam na fórmula e na cápsula. O Trio Magnésio junta três sais (210 mg em 2 cápsulas de gelatina) pelo menor preço, enquanto o Bio Magnésio traz bisglicinato em 1 cápsula vegana (270 mg de magnésio no frasco). Compare abaixo alergênicos, combos e o código EMCASA na Denavita."
+          "Quem quer uma cápsula só por dia, vegana, fica com o Bio Magnésio: 270 mg de bisglicinato no rótulo, e ele custou menos em 04/12. Quem prefere a mistura de três sais fica com o Trio Magnésio, com 210 mg em 2 cápsulas de gelatina. Os dois rendem 30 dias, e o EMCASA dá 10% OFF."
         ]
       },
       {
@@ -359901,12 +359936,12 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Preço por dia, por 100 mg e o cuidado nos combos de múltiplos potes",
+        "heading": "Preço por dia, por 100 mg e a diferença nos combos de múltiplos potes",
         "paragraphs": [
-          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e simulamos os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Na campanha de Black Friday, o código chegou a aplicar 15% OFF em carrinhos testados; confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a base de preço e abatimento de cada opção no resumo do checkout."
+          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e calculamos a estimativa com os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Como não testamos esses combos específicos de magnésio no checkout, os valores com cupom abaixo são cálculo: confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a linha “Cupom de desconto” no resumo antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela e valores à vista em denavita.com.br em 27/11, antes do frete. A coluna final é estimativa de 10% sobre o preço da página (confira o abatimento no checkout).",
+          "caption": "Preços de tabela e valores à vista em denavita.com.br em 04/12, antes do frete. A coluna final é cálculo de 10% sobre o preço da página (confira o abatimento no checkout).",
           "headers": [
             "Suplemento e variante",
             "Duração",
@@ -359920,25 +359955,25 @@ const reviewsChunk2: unknown[] = [
               "[Trio Magnésio, 1 unidade](https://www.denavita.com.br/products/trio-magnesio)",
               "30 dias",
               "R$ 89,90",
-              "R$ 44,90",
-              "R$ 44,90",
-              "R$ 1,50 → R$ 1,35 (R$ 40,41)"
+              "R$ 69,90",
+              "R$ 69,90",
+              "R$ 2,33 → R$ 2,10 (R$ 62,91)"
             ],
             [
               "[Trio Magnésio, 2 unidades](https://www.denavita.com.br/products/trio-magnesio)",
               "60 dias",
               "R$ 179,80",
-              "R$ 85,90",
-              "R$ 42,95",
-              "R$ 1,43 → R$ 1,29 (R$ 77,31)"
+              "R$ 114,90",
+              "R$ 57,45",
+              "R$ 1,92 → R$ 1,72 (R$ 103,41)"
             ],
             [
               "[Trio Magnésio, Leve 3 e Pague 2](https://www.denavita.com.br/products/trio-magnesio)",
               "90 dias",
               "R$ 269,70",
-              "R$ 89,80",
-              "R$ 29,93",
-              "R$ 1,00 → R$ 0,90 (R$ 80,82)"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 1,67 → R$ 1,50 (R$ 134,91)"
             ],
             [
               "[Bio Magnésio, 1 unidade](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
@@ -359952,35 +359987,35 @@ const reviewsChunk2: unknown[] = [
               "[Bio Magnésio, Compre 2 Leve 3](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
               "90 dias",
               "R$ 251,70",
-              "R$ 219,90",
-              "R$ 73,30",
-              "R$ 2,44 → R$ 2,20 (R$ 197,91)"
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 1,33 → R$ 1,20 (R$ 107,82)"
             ],
             [
               "[Bio Magnésio, Compre 3 Leve 5](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
               "150 dias",
               "R$ 419,50",
-              "R$ 329,90",
-              "R$ 65,98",
-              "R$ 2,20 → R$ 1,98 (R$ 296,91)"
+              "R$ 179,70",
+              "R$ 35,94",
+              "R$ 1,20 → R$ 1,08 (R$ 161,73)"
             ]
           ]
         },
         "postParagraphs": [
-          "Dois cálculos ajudam a enxergar além do preço de vitrine. Primeiro, no pote avulso, o Trio Magnésio custa R$ 15 a menos que o Bio Magnésio; porém, dividindo a diária estimada com 10% OFF pelos miligramas declarados na porção (210 mg contra 270 mg), cada 100 mg de magnésio ficam quase empatados: R$ 0,64 no Trio Magnésio contra R$ 0,67 no Bio Magnésio (conta nossa).",
-          "Segundo, repare que os dois combos do Bio Magnésio saíram mais caros por pote que o avulso antes do frete: na tabela acima, são R$ 73,30 por unidade no Compre 2 Leve 3 e R$ 65,98 no Compre 3 Leve 5, contra R$ 59,90 no pote único (enquanto no Trio Magnésio o Leve 3 e Pague 2 derrubou o pote para R$ 29,93). Como a loja sinaliza Frete Grátis nos dois combos do Bio Magnésio, simule com o seu CEP no checkout e compare o total entregue dos potes avulsos contra o kit.",
-          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos — veja a simulação de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
+          "Dois pontos se destacam nos números atuais. Primeiro, o Bio Magnésio ficou R$ 10 abaixo do Trio Magnésio no pote avulso (R$ 59,90 contra R$ 69,90) e, dividindo a diária calculada com 10% OFF pelos miligramas declarados na porção (270 mg no frasco do Bio contra 210 mg na tabela do Trio), cada 100 mg de magnésio saem por R$ 0,67 no Bio Magnésio contra R$ 1,00 no Trio Magnésio (conta nossa).",
+          "Segundo, os combos do Bio Magnésio passaram a dar desconto progressivo real sobre o avulso (R$ 39,93 por pote no Compre 2 Leve 3 e R$ 35,94 no Compre 3 Leve 5, abaixo dos R$ 49,97 por pote do Leve 3 e Pague 2 do Trio Magnésio), enquanto apenas o Trio Magnésio oferece opção intermediária de 2 unidades (R$ 114,90). Como os preços oscilam entre campanhas, simule com o seu CEP no checkout (a faixa da loja anuncia frete grátis a partir de R$ 139) e confira a validade antes de estocar vários potes.",
+          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos; veja o teste de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
         ]
       },
       {
         "heading": "Trio Magnésio ou Bio Magnésio: qual escolher por perfil",
-        "emphasis": "Para gastar menos por frasco ou aproveitar o Leve 3 e Pague 2 com três sais na fórmula, escolha o Trio Magnésio; para tomar apenas uma cápsula vegetal (vegana) ao dia com 270 mg de magnésio declarados no frasco e bisglicinato na fórmula, escolha o Bio Magnésio comparando o total entregue entre pote avulso e combos.",
+        "emphasis": "A escolha passa primeiro pela fórmula e pela cápsula: escolha o Bio Magnésio se você prefere 1 cápsula vegana ao dia com bisglicinato (270 mg no rótulo frontal) e menor preço por pote e nos combos de 3 e 5 unidades; escolha o Trio Magnésio se você busca o blend de três sais (210 mg em 2 cápsulas de gelatina) com tabela nutricional publicada na página, opção de 2 potes ou o kit Trio de Favoritos.",
         "paragraphs": [
           "Como decidir de acordo com a sua prioridade:"
         ],
         "bullets": [
-          "**Quer menor desembolso por pote ou estoque de 90 dias mais barato:** vá de Trio Magnésio, em que tanto o avulso quanto o Leve 3 e Pague 2 entregam o menor valor por unidade, com 210 mg em 2 cápsulas de gelatina.",
-          "**Prefere 1 cápsula vegana ao dia sem dióxido de titânio:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes), conferindo no carrinho se somar potes avulsos com frete compensa mais que os combos com Frete Grátis.",
+          "**Prefere 1 cápsula vegana ao dia e menor custo por pote na leitura atual:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes e sem dióxido de titânio), conferindo tabela nutricional e alergênicos na embalagem ao receber.",
+          "**Quer o blend de três sais com tabela nutricional na página ou 2 potes:** vá de Trio Magnésio (bisglicinato, taurato e dimagnésio malato somando 210 mg em 2 cápsulas de gelatina), que também participa do kit Trio de Favoritos.",
           "**Tem alergia alimentar ou condição clínica:** não feche sem ler a embalagem física e alinhar forma e dosagem com médico ou nutricionista, sobretudo gestantes, lactantes, idosos e pessoas com restrição renal."
         ],
         "postParagraphs": [
@@ -359990,7 +360025,7 @@ const reviewsChunk2: unknown[] = [
           "title": "Antes de fechar a compra",
           "items": [
             "Confirme se você prefere 2 cápsulas de gelatina (Trio Magnésio, 210 mg) ou 1 cápsula vegana HPMC (Bio Magnésio, 270 mg).",
-            "Compare o total já com frete entre potes avulsos e combos antes de pagar, especialmente no Bio Magnésio.",
+            "Compare o total já com frete e o cálculo com cupom entre potes avulsos e combos antes de pagar.",
             "Ao receber o pedido, confira a tabela nutricional, a validade e a linha de alergênicos impressas na embalagem.",
             "Aplique o código EMCASA na Denavita no checkout e verifique o abatimento no resumo."
           ]
@@ -360017,7 +360052,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1493,

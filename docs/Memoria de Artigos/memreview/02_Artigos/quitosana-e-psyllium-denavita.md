@@ -34,7 +34,7 @@ Guia de produto pelo rótulo originado da rodada de reforço de 27/11/2026 ([[de
     1. **a que porção exata os miligramas (`350 mg / 250 mg / 250 mg`) se referem** (note que `350 + 250 + 250 = 850 mg`, acima de 1 cápsula de `700 mg`, indicando provável referência à porção de 2 cápsulas de `1.400 mg` — só afirmar como fato com a tabela nutricional lida);
     2. **a origem da quitosana** declarada na embalagem (crustáceos ou fonte fúngica/vegetal);
     3. **a advertência oficial de alergênicos** impressa no rótulo físico;
-    4. **preços regulares fora da Black Friday** e percentual vigente do `EMCASA` no dia da redação.
+    4. **preços regulares fora da Black Friday** e percentual vigente do `EMCASA` no dia da redação *(conferido em `04/12/2026` em [[denavita-reforco-fatos-0412]]: `1 un.` R$ 59,90, `Compre 2 Leve 3` R$ 119,80, `Compre 3 Leve 5` R$ 179,70, com `EMCASA` de volta a `10% OFF`; os 5 slides da galeria seguem sem foto da tabela nutricional traseira nem linha `ALÉRGICOS:`, mantendo a pauta bloqueada na seção 2 da Fila)*.
 - [x] **2. Portão regulatório eliminatório (rigor máximo):**
   - **Zero promessa de emagrecimento, bloqueio de gordura ou controle de compulsão** e **zero associação a medicamentos GLP-1**. Responder `"para que serve"` estritamente pelo que o rótulo e as normas da Anvisa permitem, com orientação expressa de médico ou nutricionista.
   - **Cuidado para alérgicos e não veganos:** destacar que a cápsula usa gelatina e que, enquanto o rótulo traseiro não confirmar a origem da quitosana e a linha de alérgicos, pessoas com alergia a crustáceos/frutos do mar não devem consumir sem ler o frasco físico e consultar o médico.

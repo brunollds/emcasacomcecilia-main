@@ -181,26 +181,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "denavita-black-friday-2026",
-    "affiliate": "denavita",
-    "slot": "top",
-    "href": "https://denavita.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "40%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Denavita: até 40% OFF em todo o site",
-        "text": "Campanha da própria Denavita. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 139\") e banner Black Friday da home, com um \"somente hoje\" sem data, lidos no navegador em 01/12/2026, sem data de fim publicada",
-    "verifiedAt": "2026-12-01"
-  },
-  {
     "id": "dolce-gusto-maquinas-30-capsulas",
     "affiliate": "dolce-gusto",
     "slot": "mid",
