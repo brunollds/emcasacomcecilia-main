@@ -8,9 +8,7 @@ revisao_geral_ate: "2027-02-16"
 
 # Dossiê Factual: L'Amazonie
 
-Parceria iniciada em 16/11/2026, com a página `/cupons/lamazonie`, na prateleira Beleza de `/cupons`. Ainda sem
-artigo: o pacote inicial LZ1 a LZ6 tem briefing desde 16/11 (regras em [[cupom-lamazonie-como-usar]], fatos em
-[[lamazonie-fatos-1611]]). **Sem experiência de uso dos cosméticos** (Bruno, 16/11); o teste nosso é o do cupom no
+Parceria iniciada em 16/11/2026, com a página `/cupons/lamazonie`, na prateleira Beleza de `/cupons`. 8 artigos no ar (`LZ1 a LZ6`, `LZ9` [[serum-vitamina-c20-lamazonie]] e `CS2` [[creamy-simple-organic-ou-lamazonie]]; reforço de 05/12 em [[lamazonie-reforco-fatos-0512]]). **Sem experiência de uso dos cosméticos** (Bruno, 16/11); o teste nosso é o do cupom no
 checkout. A parceria não tem link próprio nem UTM: o `offerUrl` é o site oficial.
 
 ---
@@ -19,7 +17,7 @@ checkout. A parceria não tem link próprio nem UTM: o `offerUrl` é o site ofic
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `CECILIA`: 5% OFF no site oficial | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `lamazonie`); Bruno, 16/11/2026 | 2026-11-16 | 2026-12-16 | Sem leitura de valor mínimo nem de limite de usos: não afirmar "sem mínimo". O mesmo código `CECILIA` também é o da La Ganexa | Alta |
+| Cupom `CECILIA`: **12% OFF** no site oficial (subiu de 5% para 12% em 05/12/2026) | condicao_comercial_volatil | `seguro.lamazonie.com.br` (3 testes em 05/12/2026) e Bruno, 05/12/2026 | 2026-12-05 | 2027-01-05 | Sem leitura de valor mínimo nem de limite de usos: não afirmar "sem mínimo". Soma com kits em promoção (ex.: R$ 219 -> R$ 192,72); brinde automático do Gel de Limpeza no checkout acompanhou o total pós-cupom acima de R$ 199. O mesmo código `CECILIA` também é o da La Ganexa | Alta |
 | O cupom soma com as promoções do site: entra sobre o preço promocional | condicao_comercial_volatil | Checkout da sessão de cupons, 16/11/2026 | 2026-11-16 | 2026-12-16 | Testado no Kit 2 Protetores Solares de Tratamento FPS 99, de R$ 278,00 por R$ 249,00 | Alta |
 | O cupom vale na oferta de Black Friday "Sérum para Crescimento de Cílios e Sobrancelhas + Protetor Solar Incolor FPS 99 Grátis" (`/products/bf-serum-sobrancelhas-protetor-gratis`) | condicao_comercial_volatil | Checkout próprio, teste da sessão de pautas em 17/11/2026 (`05_Demanda/parceiros/lamazonie/1-bruto/20261117-1848-checkout-oferta-bf`) | 2026-11-17 | 2026-11-27 | R$ 159,00 → R$ 151,05 (- R$ 7,95), "Cupom adicionado.". Uma unidade; as outras sete ofertas `bf-` não foram testadas. A loja anunciava essa oferta no Google com "Até 26/11"; a página não mostra data | Alta |
 | Pix: 3% de desconto no pagamento, que soma com o cupom | condicao_comercial_volatil | Página do sérum ("3% OFF", R$ 154,23 no Pix sobre R$ 159,00) e selo "3% de desconto" no pagamento do checkout (print do Bruno, 16/11/2026); regra geral do Bruno: o cupom soma com o Pix | 2026-11-16 | 2026-12-16 | O pagamento com cupom e Pix não foi aberto (pede dados pessoais): não somar os dois num percentual só | Média |
@@ -60,7 +58,7 @@ para a primeira compra ("Você ganhou um cupom para sua 1a compra!"): não entra
 | Garantia Mais Fios, releitura do Job 1: "2 frascos: o kit de 60 dias, ou o 2º frasco comprado no site antes de acabar o primeiro"; foto do dia 1 em até 3 dias do recebimento e do dia 60 entre o 60º e o 70º dia; análise em até 5 dias úteis e reembolso em até 10 dias úteis, do valor dos frascos usados, sem o frete; no kit de 90 dias, o 3º frasco lacrado pode ser devolvido; não vale em marketplace, salão ou revendedora, nem com henna, micropigmentação, lápis permanente ou depilação da região | fato_oficial | lamazonie.com.br/pages/garantia | 2026-11-16 | 2026-12-16 | Quem compra 1 frasco entra se comprar o 2º no site antes de o 1º acabar |
 | Processo na Anvisa 25351.021744/2026-56: "SÉRUM CÍLIOS E SOBRANCELHAS L'AMAZONIE", notificado (isento de registro), empresa detentora CTEC INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME, CNPJ 03.830.222/0001-20, vencimento 03/02/2036. A base traz outras seis linhas com o nome da marca, uma delas um segundo sérum de sobrancelhas (25351.420409/2024-75, JUA) | fato_oficial | Dados abertos da Anvisa (`TA_CONSULTA_COSMETICOS.CSV`), base de 15/11/2026 | 2026-11-16 | 2026-12-16 | Não escrever "registrado" nem "grau 2"; a palavra "ATIVO" só com a consulta do portal; qual processo está no frasco, só o rótulo diz ([[lamazonie-fatos-1611]], 9.4) |
 | Arrependimento: o Guia de Comércio Eletrônico do Procon-SP (p. 19) diz que o fornecedor não pode exigir embalagem inviolada nem cobrar frete de devolução; a política da loja pede caixa lacrada e frete do cliente | fonte_oficial_externa | procon.sp.gov.br (PDF); CDC, art. 49 | 2026-11-16 | 2027-02-16 | Mostrar as duas coisas, cada uma com a fonte, sem chamar a política de ilegal |
-| Composição e volume do sérum: a página oficial não publica a lista INCI nem o volume; "4 mL" vem do título do anúncio da loja oficial no Mercado Livre | pendente | Página do sérum, 16/11/2026 | 2026-11-16 | 2026-12-16 | Pendente do rótulo |
+| Composição e volume do sérum de sobrancelhas: 4 ml na foto oficial da caixa; INCI completo publicado em `Ver composição completa` na ficha oficial (`Copper Tripeptide-1`, `SH-Oligopeptide-2`, `SH-Polypeptide-9`, jaborandi, biotina, cafeína, pantenol, óleo de jojoba, sem `Parfum` nem parabenos, conservante `DMDM Hydantoin`, e declaração da marca `Sem prostaglandina e sem bimatoprosta`) | fato_oficial | `/products/serum-fortalecedor-de-sobrancelhas`, 05/12/2026 | 2026-12-05 | 2027-03-05 | Incorporado na `lamazonie-e-boa` (05/12) |
 | Loja Oficial no Mercado Livre: existe (`mercadolivre.com.br/loja/lamazonie`); preços não lidos (os anúncios pedem login) | fato_oficial | Página "LAmazonie \| Loja Oficial", 16/11/2026 | 2026-11-16 | 2026-12-16 | O código, a garantia e o cashback são só do site |
 | Black Friday: página da campanha vazia; seis páginas de produto com oferta de Black Friday fora do menu (brinde no preço de tabela), uma delas "Black Friday Creators" | condicao_comercial_volatil | `products.json` e páginas `bf-`, 16/11/2026 | 2026-11-16 | 2026-11-27 | Sem data nem regulamento; sem teste do cupom nelas |
 | Atendimento: WhatsApp (92) 98560-6293 e sac@lamazonie.com.br; consultora da garantia no (92) 98614-5476 | fato_oficial | lamazonie.com.br/pages/perguntas-frequentes; /pages/garantia | 2026-11-16 | 2027-02-16 | — |
@@ -76,8 +74,7 @@ para a primeira compra ("Você ganhou um cupom para sua 1a compra!"): não entra
 - Cosmético com promessa de resultado (crescimento de fios, clareamento): citar a promessa como da marca, com
   atribuição, nunca como fato nosso.
 - Não escrever "sem valor mínimo" nem um percentual único de cupom mais Pix; não dizer que o cupom soma com o cashback.
-- Outras criadoras divulgam códigos com percentual maior na mesma loja (topo do Google, 16/11): nunca "o maior" ou
-  "o melhor" cupom, e nenhum código alheio nos textos.
+- Desde 05/12/2026 o `CECILIA` dá **12% OFF** (antes 5%): continuar sem escrever "o maior" ou "o melhor" cupom e sem citar códigos alheios ou da própria loja.
 - A caixa lacrada e o frete da devolução por conta do cliente são condições da política da loja, não do art. 49 do CDC.
 - Três empresas aparecem nas fontes (rodapé, Reclame Aqui e Anvisa): cada CNPJ com a sua fonte, sem explicar a relação.
 - Não sugerir comprar 1 frasco "para testar" nem recomendar o kit maior só pelo preço por unidade.
@@ -122,5 +119,4 @@ estão no briefing [[clareador-lamazonie-o-que-diz-o-rotulo]].
   `https://www.lamazonie.com.br/cdn/shop/files/logo-lamazonie-new-verde-live-amazon.png`, baixado em 16/11/2026;
   ajuste: só a palavra L'AMAZONIE, sem o "live amazon", em branco, 420 px de largura num quadro transparente de 512.
 - Marca-d'água: `/images/logos/watermarks/lamazonie.webp`, do mesmo logo, na cor das marcas-d'água (#0F1D3A).
-- Print do resumo com o cupom: `/images/reviews/lamazonie/cupom-lamazonie-checkout-com-cupom.webp` (do teste de
-  16/11; demonstração visual, sem data).
+- Print do resumo com o cupom (12% OFF, 05/12): `/images/reviews/lamazonie/cupom-lamazonie-checkout-12off-0512.webp` (R$ 258,00 -> R$ 227,04, `- R$ 30,96`).

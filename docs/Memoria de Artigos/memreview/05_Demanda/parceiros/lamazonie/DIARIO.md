@@ -18,6 +18,7 @@ arquivo, o `COMO-REFAZER.md` e o `LICOES.md`. O detalhe de cada etapa está em `
 | 2026-11-17 | Revisão | Revisão independente | 11:58 | 12:02 | Segunda passada: as 9 linhas em revisão ficam prontas (#1086). 3 min | nenhuma | — |
 | 2026-11-17 | Saída | Pesquisa de pautas (coordenação) | @nao-se-aplica | @nao-se-aplica | Estados aplicados na matriz e `recomendacoes.md` gerado: 17 com ação e 12 de manter | nenhuma | Decisão do Bruno em cada recomendação |
 | 2026-11-17 | Teste | Pesquisa de pautas (coordenação) | 18:48 | 18:52 | `op-lamazonie-0027`: o `CECILIA` entrou na oferta de Black Friday anunciada (R$ 159,00 para R$ 151,05). 4 min | `20261117-1848-checkout-oferta-bf` | Levar o resultado ao guia de Black Friday (`op-lamazonie-0007`) e à página de cupom |
+| 2026-12-05 | Reforço | Segunda passada pós-BF | @nao-se-aplica | @nao-se-aplica | CECILIA confirmado em 12% OFF (3 testes), virada Natal, INCI do sérum incorporado na LZ5, RA jun–nov (Boa 7,1), GSC 28d (10 clq / 925 impr.), LZ8 segurada (cremes esgotados/sem INCI) | `20261205-reforco` | Handoff de `/cupons/lamazonie` (12% OFF) no mesmo deploy; INCI dos clareadores/C20 |
 
 ## Estado por etapa
 
