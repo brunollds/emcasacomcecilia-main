@@ -4077,7 +4077,9 @@ for (const broken of brokenHomes) {
 // não pode acusar nada pelo nome dela.
 for (const slug of ['yesstyle', 'shein', 'nestle-nutre']) {
   const tab = homeExpected.tabs.find((item) => item.slug === slug);
-  if (!tab) continue;
+  // A aba que abre com a página não entra: pausada de verdade, a seguinte abriria com as imagens, e apagar o
+  // painel no HTML não reproduz isso (a loja do artigo mais novo vira a primeira, como a YesStyle com a KB1).
+  if (!tab || tab === homeExpected.tabs[0]) continue;
   const paused = inPanel(tab, () => '');
   assert.notEqual(paused, homeBody, `a loja ${slug} pausada: o autoteste não achou o painel`);
   assert.deepEqual(

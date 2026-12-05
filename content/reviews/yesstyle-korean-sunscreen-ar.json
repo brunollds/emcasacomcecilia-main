@@ -1,0 +1,193 @@
+{
+  "id": 1676,
+  "slug": "yesstyle-korean-sunscreen-ar",
+  "locale": "ar",
+  "translationKey": "yesstyle-korean-sunscreen",
+  "title": "الواقي الشمسي الكوري: أيّها تختار وأين تشتريه؟",
+  "seoTitle": "الواقي الشمسي الكوري: أيّها تختار وأين تشتريه؟",
+  "type": "دليل المنتج",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "كل واقٍ شمسي كوري يناسب نوعًا من البشرة، وليست كل نسخة تصل إلى كل بلد. تعرّف على ما يميّز الأكثر مبيعًا في YesStyle ومتى يجدي الطلب من الخارج.",
+  "metaDescription": "رمز المكافأة CECILIA010 يمنح 5% على أول طلب من YesStyle. تعرّف على الواقي الشمسي الكوري الذي يناسب بشرتك.",
+  "publishedAt": "5 ديسمبر 2026",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/protetor-solar-coreano-qual-escolher-hero-ar.webp",
+  "imageAlt": "عبوتا Relief Sun وRelief Sun Aqua-fresh من Beauty of Joseon في صور من YesStyle. يحمل اللوح الأخضر الجانبي شعار YesStyle وسؤال الغلاف «الواقي الشمسي الكوري: أيّها تختار؟» ورمز المكافأة CECILIA010.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "راجع سعر كل منتج وتوصيله في حقيبة التسوق، واحسب تكلفة الشحن إلى عنوانك، ثم ألصق رمز المكافأة CECILIA010 في حقل Reward Code.",
+    "label": "اذهب إلى YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "اعتمادًا على المصادر الرسمية دون شراء شخصي. قد نحصل على عمولة عبر الروابط ومن رمز المكافأة CECILIA010.",
+  "relatedArticles": [
+    {
+      "slug": "yesstyle-kbeauty-guide-ar"
+    },
+    {
+      "slug": "yesstyle-shipping-by-country-ar"
+    },
+    {
+      "slug": "yesstyle-reward-code-cecilia010-ar"
+    },
+    {
+      "slug": "yesstyle-worth-it-ar"
+    },
+    {
+      "slug": "yesstyle-trust-guide-ar"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "تريد تركيبة كورية بعينها وستضيف منتجات أخرى إلى الطلب نفسه، فيقلّ أثر الشحن والرسوم.",
+      "تعرف نوع بشرتك وتريد قوامًا مختارًا بعناية: صفحة كل منتج توضح لمن يُوصى به."
+    ],
+    "skipIf": [
+      "تريد واقيًا شمسيًا واحدًا فقط، وسيرفع الشحن سعره بوضوح.",
+      "تحتاج إلى الواقي هذا الأسبوع، فالتوصيل الدولي يستغرق من أيام إلى أسابيع بحسب البلد."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "الإجابة السريعة",
+      "paragraphs": [
+        "للبشرة الجافة، تُرشّح YesStyle واقي Beauty of Joseon Relief Sun. وللبشرة الدهنية أو المختلطة، واقي Relief Sun Aqua-fresh من العلامة نفسها. ولإعادة الوضع خلال اليوم فوق المكياج، ستيك TOCOBO Cotton Soft. المنتجات الثلاثة في YesStyle، حيث يمنحك رمز المكافأة CECILIA010 خصم 5% على أول طلب و2% على الطلبات التالية."
+      ]
+    },
+    {
+      "heading": "الستة جنبًا إلى جنب",
+      "paragraphs": [
+        "هناك ستة واقيات شمسية كورية في YesStyle، وتذكر صفحة كل منها SPF 50+ وPA++++. يعتمد الجدول سعر القائمة مرجعًا ويعرض العرض الذي قرأناه في الصفحة، وهو يتغير مع الوقت. جميع الأسعار بوجهة التوصيل الولايات المتحدة؛ فالسعر يتغير بحسب بلد التوصيل، وتعرض حقيبة التسوق المبلغ لبلدك."
+      ],
+      "comparisonTable": {
+        "caption": "عرض خاطف: قد يتغير السعر، وسعر القائمة هو المرجع. يُحسب السعر لكل مل أو غرام على سعر القائمة.",
+        "headers": [
+          "المنتج",
+          "الحجم",
+          "سعر القائمة",
+          "لكل مل أو غرام (القائمة)",
+          "العرض المقروء في 5/12",
+          "لمن تُوصي به الصفحة"
+        ],
+        "rows": [
+          ["Beauty of Joseon Relief Sun (إصدار 2026، Rice + Niacinamide)", "50 مل", "18.00 دولار أمريكي", "0.36 دولار أمريكي", "12.60 دولار أمريكي (خصم 30%)", "جميع أنواع البشرة، وبخاصة الجافة والمفتقرة إلى الترطيب والحساسة؛ قوام كريمي"],
+          ["Beauty of Joseon Relief Sun Aqua-fresh", "50 مل", "18.00 دولار أمريكي", "0.36 دولار أمريكي", "12.60 دولار أمريكي (خصم 30%)", "جميع أنواع البشرة، وبخاصة الدهنية والمختلطة؛ قوام بين المطفي واللامع"],
+          ["SKIN1004 Hyalu-Cica Water-Fit Sun Serum", "50 مل", "15.60 دولار أمريكي", "0.31 دولار أمريكي", "9.70 دولار أمريكي (خصم 38%)", "الجافة والمفتقرة إلى الترطيب والعادية والحساسة؛ قوام سيروم"],
+          ["ROUND LAB Birch Juice Moisturizing Sunscreen", "50 مل", "28.00 دولار أمريكي", "0.56 دولار أمريكي", "19.60 دولار أمريكي (خصم 30%)", "الجافة والمفتقرة إلى الترطيب والمختلطة والحساسة؛ قوام مائي"],
+          ["TOCOBO Cotton Soft Sun Stick", "19 غ", "20.00 دولار أمريكي", "1.05 دولار أمريكي", "16.00 دولار أمريكي (خصم 20%)", "جميع أنواع البشرة بما فيها الدهنية؛ مطفي، لإعادة الوضع فوق المكياج"],
+          ["Beauty of Joseon Matte Sun Stick", "18 غ", "18.00 دولار أمريكي", "1.00 دولار أمريكي", "12.60 دولار أمريكي (خصم 30%)", "لا تحدد الصفحة نوع بشرة؛ مطفي"]
+        ]
+      },
+      "postParagraphs": [
+        "لكل مل، الأرخص في القائمة هو SKIN1004 بسعر 0.31 دولار أمريكي. أما الستيكان فيبلغ سعر الغرام فيهما نحو دولار أمريكي أو أكثر.",
+        "قبل الشراء، افتح رابط Shopping Notes في أسفل صفحة المنتج: هناك يسرد المتجر الدول التي لا تستقبل المنتج. وللأساسيات قبل الاختيار، اقرأ [ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟](/ar/reviews/yesstyle-kbeauty-guide-ar). وتجد طريقة عمل رمز المكافأة في [صفحة YesStyle](/ar/coupons/yesstyle)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
+          "alt": "عبوة Beauty of Joseon Relief Sun بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "Beauty of Joseon Relief Sun (إصدار 2026)، 50 مل. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
+          "alt": "عبوة Beauty of Joseon Relief Sun Aqua-fresh بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "Beauty of Joseon Relief Sun Aqua-fresh، 50 مل. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
+          "alt": "عبوة SKIN1004 Hyalu-Cica Water-Fit Sun Serum بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum، 50 مل. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+        },
+        {
+          "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
+          "alt": "عبوة ROUND LAB Birch Juice Moisturizing Sunscreen بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen، 50 مل. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+        },
+        {
+          "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
+          "alt": "ستيك TOCOBO Cotton Soft Sun Stick بوزن 19 غ في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "TOCOBO Cotton Soft Sun Stick، 19 غ. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
+          "alt": "ستيك Beauty of Joseon Matte Sun Stick بوزن 18 غ في صفحة YesStyle. الصورة: YesStyle.",
+          "caption": "Beauty of Joseon Matte Sun Stick، 18 غ. الصورة: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+        }
+      ]
+    },
+    {
+      "heading": "كريم أم سيروم أم جل: أيّها يناسب بشرتك؟",
+      "paragraphs": [
+        "من يبحث عن واقٍ شمسي كوري يختار عادةً الأشهر. لكن واقيَي Relief Sun مخصصان لبشرتين مختلفتين. فإصدار 2026 قوامه كريمي، وتوصي به الصفحة لجميع أنواع البشرة، وبخاصة الجافة والمفتقرة إلى الترطيب والحساسة. أما Aqua-fresh فقوامه بين المطفي واللامع، وتوصي به الصفحة لجميع أنواع البشرة، وبخاصة الدهنية والمختلطة.",
+        "قوام السيروم من SKIN1004 يظهر في الصفحة مع توصية للبشرة الجافة والمفتقرة إلى الترطيب والعادية والحساسة. والقوام المائي من ROUND LAB للجافة والمفتقرة إلى الترطيب والمختلطة والحساسة. ولا تذكر أي منهما البشرة الدهنية.",
+        "إن كانت بشرتك دهنية، فالصفحة ترشّح Aqua-fresh أو ستيك TOCOBO Cotton Soft الموجه إلى جميع أنواع البشرة بما فيها الدهنية. وإن ساورك شك في نوع بشرتك، فاستشر طبيب الجلدية."
+      ]
+    },
+    {
+      "heading": "لماذا الستيك؟",
+      "paragraphs": [
+        "الستيك مخصص لإعادة الوضع خلال اليوم. وتقول صفحة TOCOBO Cotton Soft إنه مطفي ويمكن إعادة وضعه فوق المكياج.",
+        "وستيك Matte Sun Stick من Beauty of Joseon مطفي أيضًا. ولا تحدد الصفحة له نوع بشرة، فيعتمد الاختيار على بشرتك، وعند الشك على طبيب الجلدية."
+      ]
+    },
+    {
+      "heading": "الاسم نفسه، نسخة مختلفة",
+      "paragraphs": [
+        "Relief Sun: نسخة 2026 بتركيبة Rice + Niacinamide تأتي بعبوة مختلفة. وتقول صفحة YesStyle إن التركيبة هي نفسها في Rice + Probiotics، فالذي تغيّر هو العبوة.",
+        "ROUND LAB Birch Juice: النسخة المباعة في YesStyle هي النسخة الأوروبية. وتقول الصفحة إن العبوة وحدها تتغير.",
+        "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: توجد صفحتان بالاسم نفسه. إحداهما النسخة العادية، والأخرى UV OTC منتج مستقل وسعره أعلى: 22.00 دولارًا أمريكيًا سعر القائمة (17.60 دولارًا في العرض) مقابل 15.60 دولارًا للنسخة العادية. ووفق قوائم المكونات، فإن الفلاتر الشمسية ليست هي نفسها. تحتوي النسخة العادية على Ethylhexyl Triazone وDiethylamino Hydroxybenzoyl Hexyl Benzoate. وتحتوي UV OTC على Homosalate وOctocrylene والأفوبنزون (Butyl Methoxydibenzoylmethane). وكلتاهما تذكر SPF 50+ وPA++++.",
+        "قبل اختيار السيروم، راجع قائمة المكونات في الصفحة التي ستشتري منها. فإن كانت التركيبة تهمّ روتينك، فالقائمة هي التي تحسم."
+      ]
+    },
+    {
+      "heading": "هل يصل هذا الواقي الشمسي إلى بلدك؟",
+      "paragraphs": [
+        "افتح رابط Shopping Notes في أسفل صفحة المنتج: هناك يُذكر أي الدول لا يشحن إليها المتجر المنتج. قرأنا القوائم الخاصة بالمنتجات الستة في 4 ديسمبر. واقيا Relief Sun وAqua-fresh وستيك Matte Sun Stick من Beauty of Joseon لا تُشحن إلى كندا وماليزيا ومنغوليا وتايلاند وتركيا وفيتنام. وSKIN1004 لا يُشحن إلى البوسنة والهرسك وكندا وكرواتيا وتركيا وفيتنام. وROUND LAB لا يُشحن إلى كندا وتركيا وأوكرانيا. وTOCOBO لا يُشحن إلى كندا وتركيا. ولا تظهر أي دولة عربية في القوائم الست. أما كندا وتركيا فتظهران في القوائم الست كلها.",
+        "عن المدة والتكلفة: الحد الأدنى للشحن المجاني ومدة التوصيل يختلفان من بلد إلى آخر ويظهران في حقيبة التسوق. للمقارنة، الشحن القياسي إلى الولايات المتحدة مجاني ابتداءً من 35 دولارًا أمريكيًا ويستغرق من 7 إلى 11 يوم عمل. وتجد مدد بقية الدول وحدودها في [هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟](/ar/reviews/yesstyle-shipping-by-country-ar).",
+        "عن الرسوم: تعيد YesStyle الضرائب والرسوم الجمركية المفروضة عند التسليم للطلبات التي تقل عن 1,000 دولار أمريكي على شكل رصيد في المتجر، إذا وصل الإيصال خلال 30 يومًا. والتفاصيل في المقال المذكور أعلاه.",
+        "تقديرنا: الواقي الشمسي الواحد يثقل كاهل الطلب بسبب الشحن. والطلب مجدٍ حين تضيف إليه منتجات أخرى، أو حين تريد هذه التركيبة بالذات."
+      ]
+    },
+    {
+      "heading": "الأسئلة الشائعة",
+      "bullets": [
+        "أي واقٍ شمسي كوري يناسب البشرة الدهنية؟ صفحة Relief Sun Aqua-fresh توصي به لجميع أنواع البشرة، وبخاصة الدهنية والمختلطة. وصفحة ستيك TOCOBO Cotton Soft تذكر البشرة الدهنية أيضًا.",
+        "أيّها يناسب البشرة الجافة؟ صفحة Relief Sun إصدار 2026 توصي به لجميع أنواع البشرة، وبخاصة الجافة والمفتقرة إلى الترطيب والحساسة. وسيروم SKIN1004 يظهر كذلك للبشرة الجافة والحساسة.",
+        "ما هو PA++++؟ هو مقياس الحماية من الأشعة فوق البنفسجية UVA المستخدم في الواقيات الكورية، وتدل علاماته الأربع على أعلى مستوى.",
+        "هل تغيّرت تركيبة Relief Sun؟ تقول صفحة إصدار 2026 إن التركيبة هي نفسها في Rice + Probiotics، وإن العبوة وحدها تغيّرت.",
+        "هل تشحن YesStyle إلى بلدي؟ يعتمد ذلك على البلد. افتح Shopping Notes في أسفل صفحة المنتج: القائمة تعرض الدول التي لا تستقبل ذلك المنتج. ولا تظهر أي دولة عربية في القوائم الست، بينما تظهر كندا وتركيا في جميعها.",
+        "كيف أستخدم CECILIA010؟ عند الدفع، ألصق رمز المكافأة في حقل Reward Code. يمنح 5% على أول طلب و2% على الطلبات التالية للمنتجات المؤهلة. اقرأ المزيد في [شرح استخدام CECILIA010](/ar/reviews/yesstyle-reward-code-cecilia010-ar) وفي [صفحة YesStyle](/ar/coupons/yesstyle)."
+      ]
+    }
+  ]
+}

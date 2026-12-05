@@ -1,0 +1,236 @@
+{
+  "id": 1675,
+  "slug": "yesstyle-korean-sunscreen-zh-hans",
+  "locale": "zh-hans",
+  "translationKey": "yesstyle-korean-sunscreen",
+  "title": "韩国防晒怎么选？YesStyle 六款热卖防晒对比",
+  "seoTitle": "韩国防晒怎么选？YesStyle 六款热卖防晒对比",
+  "type": "产品指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "每款韩国防晒适合的肤质不同，也不是每个地区都能寄到。对比 YesStyle 热卖的六款，看看哪款适合你，以及什么时候值得从国外下单。",
+  "metaDescription": "奖励码 CECILIA010 可在 YesStyle 首单享 5% 折扣。对比六款韩国防晒，看哪一款适合你的肤质与使用场景。",
+  "publishedAt": "2026年12月5日",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/protetor-solar-coreano-qual-escolher-hero-zh-hans.webp",
+  "imageAlt": "YesStyle 页面上的 Beauty of Joseon Relief Sun 与 Relief Sun Aqua-fresh 瓶身。绿色面板上有 YesStyle 标志、封面问题“韩国防晒怎么选？”与奖励码 CECILIA010。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "在购物车核对每件商品的价格与配送，试算寄到你所在地的运费后，在 Reward Code 栏位粘贴奖励码 CECILIA010。",
+    "label": "前往 YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "依据官方页面资料整理，非个人实购评测。我们可能通过链接与奖励码 CECILIA010 获得联盟佣金。",
+  "relatedArticles": [
+    {
+      "slug": "yesstyle-kbeauty-guide-zh-hans"
+    },
+    {
+      "slug": "yesstyle-shipping-singapore-malaysia-zh-hans"
+    },
+    {
+      "slug": "yesstyle-reward-code-cecilia010-zh-hans"
+    },
+    {
+      "slug": "yesstyle-worth-it-zh-hans"
+    },
+    {
+      "slug": "yesstyle-trust-guide-zh-hans"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "你想要某一款指定的韩国配方，并且会把其他商品放进同一笔订单，让运费与可能的税费分摊得更轻。",
+      "你已经知道自己的肤质，想挑好质地：每件商品的页面都会写明适合哪些肤质。"
+    ],
+    "skipIf": [
+      "你只想买一支防晒，又不想为运费多花一笔，单买一支很难划算。",
+      "你这周就需要防晒，因为国际配送视地区需要数天到数周。"
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "快速解答",
+      "paragraphs": [
+        "干性肌，YesStyle 页面推荐 Beauty of Joseon Relief Sun；油性或混合肌，选同品牌的 Relief Sun Aqua-fresh；想在白天补涂、叠在妆上，选 TOCOBO Cotton Soft 防晒棒。这三款都在 YesStyle，奖励码 CECILIA010 首单享 5%、复购享 2%。"
+      ]
+    },
+    {
+      "heading": "六款并排对比",
+      "paragraphs": [
+        "YesStyle 上的这六款韩国防晒，商品页都标示 SPF 50+ 与 PA++++。表格以定价作为参考，并列出页面上读到的特价，特价会随时间变动。价格以寄往美国为准，实际价格与运费会因收件国家而不同。"
+      ],
+      "comparisonTable": {
+        "caption": "限时特价：价格可能变动，以定价为参考。每毫升或每克按定价计算。",
+        "headers": [
+          "商品",
+          "容量",
+          "定价",
+          "每毫升或每克（定价）",
+          "12/05 读到的特价",
+          "页面推荐的人群"
+        ],
+        "rows": [
+          [
+            "Beauty of Joseon Relief Sun（2026，Rice + Niacinamide）",
+            "50 ml",
+            "US$18.00",
+            "US$0.36",
+            "US$12.60（30% off）",
+            "所有肤质，尤其干性、缺水与敏感肌；质地偏乳霜"
+          ],
+          [
+            "Beauty of Joseon Relief Sun Aqua-fresh",
+            "50 ml",
+            "US$18.00",
+            "US$0.36",
+            "US$12.60（30% off）",
+            "所有肤质，尤其油性与混合肌；质地介于哑光与光泽之间"
+          ],
+          [
+            "SKIN1004 Hyalu-Cica Water-Fit Sun Serum",
+            "50 ml",
+            "US$15.60",
+            "US$0.31",
+            "US$9.70（38% off）",
+            "干性、缺水、中性与敏感肌；精华质地"
+          ],
+          [
+            "ROUND LAB Birch Juice Moisturizing Sunscreen",
+            "50 ml",
+            "US$28.00",
+            "US$0.56",
+            "US$19.60（30% off）",
+            "干性、缺水、混合与敏感肌；水感质地"
+          ],
+          [
+            "TOCOBO Cotton Soft Sun Stick",
+            "19 g",
+            "US$20.00",
+            "US$1.05",
+            "US$16.00（20% off）",
+            "所有肤质，包括油性；哑光，可叠在妆上补涂"
+          ],
+          [
+            "Beauty of Joseon Matte Sun Stick",
+            "18 g",
+            "US$18.00",
+            "US$1.00",
+            "US$12.60（30% off）",
+            "页面未标示适合肤质；哑光"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "按每毫升计算，定价最低的是 SKIN1004，US$0.31。两款防晒棒每克约 US$1.00 至 1.05。",
+        "下单前，请打开商品页底部的 Shopping Notes：商店会在那里列出不寄送该商品的国家。想先了解 K-beauty 的基础，可以读 [K-Beauty 是什么？为什么会成为全球潮流？](/zh-hans/reviews/yesstyle-kbeauty-guide-zh-hans)。"
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
+          "alt": "YesStyle 页面上的 Beauty of Joseon Relief Sun 瓶身，50 ml。照片：YesStyle。",
+          "caption": "Beauty of Joseon Relief Sun（2026），50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
+          "alt": "YesStyle 页面上的 Beauty of Joseon Relief Sun Aqua-fresh 瓶身，50 ml。照片：YesStyle。",
+          "caption": "Beauty of Joseon Relief Sun Aqua-fresh，50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
+          "alt": "YesStyle 页面上的 SKIN1004 Hyalu-Cica Water-Fit Sun Serum 瓶身，50 ml。照片：YesStyle。",
+          "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum，50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+        },
+        {
+          "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
+          "alt": "YesStyle 页面上的 ROUND LAB Birch Juice Moisturizing Sunscreen 瓶身，50 ml。照片：YesStyle。",
+          "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen，50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+        },
+        {
+          "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
+          "alt": "YesStyle 页面上的 TOCOBO Cotton Soft Sun Stick 防晒棒，19 g。照片：YesStyle。",
+          "caption": "TOCOBO Cotton Soft Sun Stick，19 g。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
+          "alt": "YesStyle 页面上的 Beauty of Joseon Matte Sun Stick 防晒棒，18 g。照片：YesStyle。",
+          "caption": "Beauty of Joseon Matte Sun Stick，18 g。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+        }
+      ]
+    },
+    {
+      "heading": "乳霜、精华还是凝胶：哪一款适合你的肤质？",
+      "paragraphs": [
+        "想买韩国防晒的人，常常直接选最有名的那一款。但两款 Relief Sun 适合的肤质并不一样。2026 版质地偏乳霜，页面推荐所有肤质使用，尤其是干性、缺水与敏感肌。Aqua-fresh 的质地介于哑光与光泽之间，页面推荐所有肤质使用，尤其是油性与混合肌。",
+        "SKIN1004 的精华质地，页面标示适合干性、缺水、中性与敏感肌。ROUND LAB 的水感质地，则标示适合干性、缺水、混合与敏感肌。两款都没有提到油性肌。",
+        "如果你是油性肌，页面推荐的是 Aqua-fresh，或是适合所有肤质（包括油性）的 TOCOBO Cotton Soft 防晒棒。不确定自己的肤质时，请咨询皮肤科医生。"
+      ]
+    },
+    {
+      "heading": "防晒棒有什么用？",
+      "paragraphs": [
+        "防晒棒适合白天补涂。TOCOBO Cotton Soft 的页面写明它是哑光质地，可以叠在妆上重复涂抹。",
+        "Beauty of Joseon 的 Matte Sun Stick 同样是哑光。页面没有标示它适合的肤质，所以要不要选它取决于你的肤质；不确定时，请咨询皮肤科医生。"
+      ]
+    },
+    {
+      "heading": "名称相同，版本不同",
+      "paragraphs": [
+        "Relief Sun：2026 版含 Rice + Niacinamide，包装不同。YesStyle 页面说配方与 Rice + Probiotics 版相同，所以变化的是包装。",
+        "ROUND LAB Birch Juice：YesStyle 销售的是欧洲版。页面说只有包装不同。",
+        "SKIN1004 Hyalu-Cica Water-Fit Sun Serum：有两个同名页面。一个是普通版；另一个是 UV OTC 版，是独立商品，价格也不同：定价 US$22.00（特价 US$17.60），普通版为 US$15.60。从成分表看，两者的防晒成分并不一样。普通版含 Ethylhexyl Triazone 与 Diethylamino Hydroxybenzoyl Hexyl Benzoate。UV OTC 版含 Homosalate、Octocrylene 与 avobenzone（Butyl Methoxydibenzoylmethane）。两者都标示 SPF 50+ 与 PA++++。",
+        "选精华之前，请先核对你要买的那个页面上的成分表。如果配方对你的护肤流程很重要，成分表才是依据。"
+      ]
+    },
+    {
+      "heading": "这款防晒会寄到你所在的地区吗？",
+      "paragraphs": [
+        "打开商品页底部的 Shopping Notes，商店会在那里列出不寄送该商品的国家。我们在 12 月 4 日读到的名单如下：Relief Sun、Aqua-fresh 与 Matte Sun Stick（Beauty of Joseon）不寄往加拿大、马来西亚、蒙古、泰国、土耳其与越南。SKIN1004 不寄往波斯尼亚和黑塞哥维那、加拿大、克罗地亚、土耳其与越南。ROUND LAB 不寄往加拿大、土耳其与乌克兰。TOCOBO 不寄往加拿大、土耳其。",
+        "对马来西亚的读者要特别留意：三款 Beauty of Joseon 商品不寄往马来西亚，SKIN1004、ROUND LAB 与 TOCOBO 则不在马来西亚的限制名单中。新加坡不在这些名单里。",
+        "免运费门槛与送达时间因国家而异，会在购物车里显示。美国的 Standard 满 US$35 免运费，约 7 至 11 个工作日。新加坡 Express 为 3 至 5 个工作日，满 US$50 免运费；马来西亚 Standard 为 10 至 16 个工作日，满 US$35 免运费。完整资料请见 [YesStyle 寄到新加坡和马来西亚要多久？](/zh-hans/reviews/yesstyle-shipping-singapore-malaysia-zh-hans)。",
+        "税费方面，新加坡 9% 的 GST 已含在价格里，马来西亚 10% 的销售税在结账时另加。到货时若被收取符合条件的海关税费，未满 US$1,000 的订单可在 30 天内发送收据申请退款，退为商店额度；结账时已收的税费不在退款范围内。",
+        "我们的看法：单买一支防晒，运费占比偏高。把它和其他商品放进同一笔订单，或你就是想要那一款配方时，从国外下单才比较划算。"
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "bullets": [
+        "哪一款韩国防晒适合油性肌？Relief Sun Aqua-fresh 的页面推荐所有肤质，尤其是油性与混合肌。TOCOBO Cotton Soft 防晒棒的页面也标示适合油性肌。",
+        "哪一款适合干性肌？2026 版 Relief Sun 的页面推荐所有肤质，尤其是干性、缺水与敏感肌。SKIN1004 精华也标示适合干性与敏感肌。",
+        "PA++++ 是什么？这是韩国防晒使用的 UVA 防护等级标示，四个 + 代表最高等级。",
+        "Relief Sun 换配方了吗？2026 版的页面说，配方与 Rice + Probiotics 版相同，只有包装改变。",
+        "YesStyle 会寄到我所在的地区吗？要看国家。请打开商品页底部的 Shopping Notes，名单会列出不寄送该商品的国家。这六款都不寄往加拿大；三款 Beauty of Joseon 商品不寄往马来西亚。新加坡不在这些名单中。",
+        "怎么使用 CECILIA010？结账时，把奖励码粘贴到 Reward Code 栏位。符合条件的商品首单享 5%、复购享 2%。详见 [CECILIA010 使用步骤](/zh-hans/reviews/yesstyle-reward-code-cecilia010-zh-hans)与 [YesStyle 页面](/zh-hans/coupons/yesstyle)。"
+      ]
+    }
+  ]
+}
