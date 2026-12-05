@@ -307371,6 +307371,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -307502,7 +307505,7 @@ const reviewsChunk2: unknown[] = [
           "Criança ou dia de água: [Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50).",
           "Cor cremosa e acabamento mate: [base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), com o [guia da base](/reviews/base-biobio-bastao-cores).",
           "Lábios e bochechas: [BBS (blush, batom e sombra) FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63).",
-          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)."
+          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42), com o guia em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "images": [
           {
@@ -351659,6 +351662,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -351689,7 +351695,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Bastões de cuidado facial:** Bastão Antimarcas, Bastão Anti Inchaço e Bastão Antioleosidade, vendidos avulsos ou juntos no Trio Anti.",
           "**Proteção solar Sunnature:** o Sunnature Facial tem FPS 30, UVA 16 e 99,01% de ingredientes de origem natural.",
-          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e Pó Translúcido Sunnature FPS 42."
+          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e [Pó Translúcido Sunnature FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "postParagraphs": [
           "Para ler os detalhes técnicos dos filtros solares e a comparação com concorrentes, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom), [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo) e [BioBio ou Ollie](/reviews/biobio-ou-ollie). Já as nuances de cor estão nos guias da [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
@@ -369167,6 +369173,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-biobio-como-usar"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -369189,7 +369198,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os protetores faciais da BioBio e da Ollie lado a lado",
         "paragraphs": [
-          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto, o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
+          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto (comparado com o pó da BioBio em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)), o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
           "A tabela traz o que cada ficha declara, com os nomes dos filtros escritos como cada loja escreve."
         ],
         "comparisonTable": {
@@ -400196,17 +400205,17 @@ const reviewsChunk3: unknown[] = [
     "type": "Guia de Produto",
     "title": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
     "seoTitle": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
-    "description": "O pó translúcido BioBio FPS 42 tem 4 g de filtro mineral não nano para retocar a proteção. Ele não substitui o protetor da manhã e custa mais por grama que os pós da Ollie.",
+    "description": "O pó translúcido BioBio FPS 42 tem 4 g de pó solto com filtros minerais não nano, para retocar. Não substitui o protetor da manhã e custa mais por grama que os da Ollie.",
     "metaDescription": "EMCASABIOBIO dá 10% OFF no Pó Translúcido BioBio FPS 42. Ele reforça o protetor da manhã, não substitui, e custa mais por grama que os pós da Ollie.",
     "image": "/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp",
     "imageAlt": "Pote do pó translúcido BioBio no centro de uma foto da marca, entre um bastão de BBS e a base em bastão. O painel verde traz o logo da BioBio, a pergunta «Pó com FPS substitui o protetor?» e o cupom EMCASABIOBIO.",
     "cta": {
-      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e a linha Cupom de desconto confirma os 10%.",
+      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e o resumo mostra os 10% abatidos.",
       "label": "Ver o pó na BioBio",
       "url": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
       "sponsored": true
     },
-    "editorialNote": "Feito com as informações do site oficial da BioBio e dos sites da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
+    "editorialNote": "Feito com as informações do site oficial da BioBio e do site da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
     "relatedArticles": [
       {
         "slug": "protetor-solar-biobio-e-bom"
@@ -400242,7 +400251,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para retocar a proteção por cima da maquiagem, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. São 4 g de pó mineral não nano a R$ 32,48 o grama na tabela, mais caro que os dois pós da Ollie. O EMCASABIOBIO dá 10% OFF."
+          "Para retocar a maquiagem e complementar a proteção, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. O pote tem 4 g de pó solto com filtros minerais não nano, e os dois pós da Ollie custam menos por grama. Na BioBio, o EMCASABIOBIO dá 10% OFF."
         ]
       },
       {
@@ -400250,10 +400259,10 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "A página do pó responde a dúvida com a frase da própria marca: o pó é um reforço para reaplicar a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
           "Por isso, o pó entra depois do protetor, não no lugar dele. Se você ainda não escolheu o seu, veja [protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom) e [protetor mineral ou químico: como ler o rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo).",
-          "A BioBio também fala em reaplicação. A orientação geral para protetor é a cada 2 horas, e o pó só reforça o que já está na pele. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
+          "A BioBio também fala em reaplicação: a página lembra que a orientação geral é reaplicar o protetor a cada 2 horas. Use o pó para retocar a maquiagem; para reaplicar o protetor solar, siga o rótulo do protetor. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
           "Um detalhe pesa mais que o resto: a página não declara resistência à água nem ao suor. Para praia, piscina ou treino, o pó não é a escolha."
         ],
-        "emphasis": "A proteção do dia vem do protetor que você passa de manhã; o pó não substitui esse passo."
+        "emphasis": "Pense no pó como item de bolsa: o protetor vai de manhã, antes de sair, e o pó fica para retocar a zona T no meio do dia, sem desmanchar a maquiagem."
       },
       {
         "heading": "Pote, esponja, composição e o cuidado com o excesso",
@@ -400313,13 +400322,13 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O pó da BioBio tem o FPS mais alto dos três e filtro mineral, como o translúcido da Ollie. O compacto da Ollie é químico, com talco e cor. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
+          "Entre os dois pós translúcidos, a BioBio declara FPS 42 e a Ollie, FPS 30, ambos com filtro mineral. O compacto com cor da Ollie declara FPS 50, com filtro químico e talco. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
         ]
       },
       {
         "heading": "Preço por grama: os dois pós da Ollie custam menos",
         "paragraphs": [
-          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, então o preço por grama é a conta que importa. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
+          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, e o preço por grama ajuda a comparar quanto você paga pela mesma quantidade de pó. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
         ],
         "comparisonTable": {
           "caption": "Preço de tabela de cada página e o preço que ela mostrava em 4 de dezembro. O código só vale na BioBio.",

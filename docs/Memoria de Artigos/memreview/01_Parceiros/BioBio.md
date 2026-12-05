@@ -55,5 +55,6 @@ de origem natural e veganos (BioBio Cosméticos Naturais LTDA, CNPJ 50.300.951/0
 | `/images/logos/bolinhas/biobio.png` | O mesmo letreiro em branco, 440 px de largura em 512 × 512 transparente, sobre o `background` #F09604, com `round: true` | Bolinha da vitrine e de /reviews | Idem |
 | `/images/logos/watermarks/biobio.webp` | O mesmo letreiro em #F09604, 480 px de largura | Marca-d'água da página e dos cards | Idem |
 | `/images/reviews/biobio/cupom-biobio-checkout-com-cupom.webp` | Print do Bruno do Resumo da compra com o cupom (20/11/2026) | `cartPrint` da página | Print próprio |
+| `/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp` | Capa da BI11 (lote `docs/auditoria-capas/lote-20261204-biobio-bi11`): recorte da foto oficial da base, do BBS e do pó, com o logo da BioBio; aprovada pelo Bruno em 04/12/2026 | Capa de `po-translucido-biobio-fps-42` (#1778) | Foto oficial da loja |
 
 Para trocar um logo, criar arquivo com nome novo, conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
