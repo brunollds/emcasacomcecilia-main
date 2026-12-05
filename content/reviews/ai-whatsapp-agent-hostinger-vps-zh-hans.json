@@ -1,0 +1,460 @@
+{
+  "id": 1710,
+  "slug": "ai-whatsapp-agent-hostinger-vps-zh-hans",
+  "locale": "zh-hans",
+  "translationKey": "hostinger-agente-ia-whatsapp-vps",
+  "title": "用 Hostinger VPS 搭一个 WhatsApp AI 智能体：我是怎么做的",
+  "seoTitle": "Hostinger VPS 上的 WhatsApp AI 智能体：我的做法",
+  "type": "编辑专题",
+  "category": "produtos-experiencias",
+  "reviewKind": "editorial",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "编辑与分析",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    }
+  ],
+  "description": "我在 Hostinger 的 VPS KVM 2 上搭了一个在 WhatsApp 里接待用户的 AI 智能体。讲讲我装了什么、哪里出过错、它占多少服务器资源，以及号码被封的风险。",
+  "metaDescription": "SONAR20 为 Hostinger VPS 提供 20% 折扣，我的 WhatsApp 智能体就跑在上面（WAHA）。看看我装了什么、哪里出错，以及封号风险。",
+  "publishedAt": "2026年12月5日",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/agente-ia-whatsapp-vps-hostinger-capa-zh-hans.webp",
+  "imageAlt": "封面上有 Hostinger 标志、“WhatsApp AI 智能体 跑在 VPS 上”字样、SONAR20 代码，以及一幅插图：云服务器连着一个绿色对话气泡，旁边有个小机器人在看平板。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "快速回答",
+      "paragraphs": [
+        "能跑：Sonar de Ofertas 的助手从 8 月起就跑在 Hostinger 的 VPS KVM 2 上，在 WhatsApp 里接待用户。加上 SONAR20 的 20% 折扣，24 个月的总额估算约为 ¥1,247.81（估算值，按 20% 套在总额上）。WAHA 的连接方式不是 WhatsApp 官方的，号码可能被封：“会被封号吗？”那一章会权衡这个风险。"
+      ]
+    },
+    {
+      "heading": "与智能体的一段对话",
+      "paragraphs": [
+        "在一次测试对话里，我输入了“Tem air fryer até 300 reais?”（意思是：“有 300 reais 以内的空气炸锅吗？”），智能体列出了十个预算内的选项，并附上各自的店铺和折扣。我回复“1”，就收到了第一个选项的卡片，有照片、价格和链接。"
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/hostinger/agente-ia-whatsapp-vps-hostinger-print-lista.webp",
+          "alt": "葡萄牙语的 WhatsApp 对话：助手用一份带价格的选项清单回答了对空气炸锅的询问",
+          "caption": "与 Sonar de Ofertas 助手的测试对话（对话为葡萄牙语）。价格是测试当时的价格。",
+          "objectFit": "portrait"
+        },
+        {
+          "src": "/images/reviews/hostinger/agente-ia-whatsapp-vps-hostinger-print-card.webp",
+          "alt": "葡萄牙语的 WhatsApp 对话里的商品卡片，有商品照片、价格和链接，优惠码名称已打码",
+          "caption": "选择第 1 个选项后收到的卡片（对话为葡萄牙语）。",
+          "objectFit": "portrait"
+        }
+      ],
+      "postParagraphs": [
+        "回答的是 Sonar de Ofertas 的购物助手，也就是我自己的优惠与优惠码网站。它是我搭的 AI 智能体，跑在 Hostinger 的 VPS 上。VPS 是租来的虚拟服务器，处理器和内存都专门留给我，和 n8n（网站的自动化工具）放在一起。"
+      ]
+    },
+    {
+      "heading": "智能体能做什么",
+      "paragraphs": [
+        "网站在搜索里做的事，智能体在 WhatsApp 里做：找到优惠、显示优惠码、价格下降时通知。一共 25 个功能，主要有："
+      ],
+      "bullets": [
+        "按价格上限搜索优惠，并显示所选商品的卡片；",
+        "显示某个商品的价格历史；",
+        "创建降价提醒和心愿单；",
+        "显示某家店的优惠码和最新优惠码；",
+        "把店铺链接（Amazon、Mercado Livre、KaBuM、Shopee、Magalu 等）转成联盟链接，短链接也行；",
+        "听懂语音：用户说话，它转成文字，再像回复文字一样回答。"
+      ]
+    },
+    {
+      "image": {
+        "src": "/images/reviews/hostinger/agente-ia-whatsapp-vps-hostinger-print-cupom.webp",
+        "alt": "在 WhatsApp 里询问 Amazon 优惠码，以及带优惠码页面链接的回复，优惠码名称已打码（对话为葡萄牙语）",
+        "caption": "优惠码功能会回复该店铺优惠码页面的链接。",
+        "objectFit": "contain",
+        "aspectRatio": 1.554
+      },
+      "postParagraphs": [
+        "AI 负责理解请求，代码则去网站的商品目录里查价格和链接。有人写“quero uma air fryer até 300 reais”（我想要 300 reais 以内的空气炸锅）时，AI 只拆出商品和价格上限；回复里的价格、链接和库存都来自商品目录。",
+        "代码和自动化测试是用编程 AI 智能体写的（Claude Code、Codex 和 Muse），再由第二个智能体审查改动。留给我的是决定：智能体能做什么、每个部件按什么顺序加入，以及每个版本上线前的点头。真实 WhatsApp 里的测试也是我做的。将近四个月里，代码一共保存了 709 次改动（commit），约 7 万行，没有用任何 npm 库，还有 356 个测试文件。如果你也这样搭，最后那一步请在自己的 WhatsApp 上亲自测试。"
+      ]
+    },
+    {
+      "heading": "一条消息如何来回",
+      "paragraphs": [
+        "一共四步，只有 WAHA 会和 WhatsApp 对话。WAHA 是免费的程序，把一个 WhatsApp 号码连到你的代码上。"
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/agente-ia-whatsapp-vps-hostinger-fluxo-zh-hans.webp",
+        "alt": "一条消息的路径图：用户在 WhatsApp 发消息，WAHA 通过签名 Webhook 通知智能体，智能体查询 AI 和网站商品目录，回复沿原路返回。",
+        "caption": "智能体里一条消息的路径。",
+        "objectFit": "contain",
+        "aspectRatio": 2.057
+      },
+      "bullets": [
+        "**号码。** 一个 WhatsApp Business 号码，WAHA 作为“已关联设备”接入，和 WhatsApp 网页版接入你的账号一样。",
+        "**WAHA。** 收到消息，通过 Webhook（两个程序之间的自动通知）告诉智能体，带签名，走服务器内部网络。",
+        "**智能体。** 先核对通知确实来自 WAHA，再过各道安全检查（机器人对机器人、同意、“cancelar”（取消）和“menu”（菜单）这类命令），遇到自由输入的句子，就问 AI 用户想要什么。AI 按固定格式返回字段，由 schema（规定回复必须包含哪些字段的模板）检查。然后代码才去做搜索、查优惠码或设提醒，并组装带文字和卡片的回复。",
+        "**返回。** WAHA 把回复发给用户。"
+      ],
+      "postParagraphs": [
+        "你不用自己写的部件是 WAHA 和 AI。其余都是你的：安全检查、与 AI 的对话，以及智能体拿到回复后做什么。"
+      ]
+    },
+    {
+      "heading": "我用的 VPS，以及它能承受多少",
+      "paragraphs": [
+        "在我的 KVM 2 上，连着一个 WhatsApp 会话时，智能体和 WAHA 加起来占用的内存不到 8 GB 里的 1 GB。",
+        "我自己在用：这台 VPS 我从 2 月起就有，智能体从 8 月起在上面跑。我创建机器时选的是带 n8n 的 Ubuntu 24.04 模板，里面已有 Docker，也就是让每个服务各跑在一个独立“盒子”（容器）里的程序。除了智能体和 WAHA，上面还跑着 n8n、一个面板和优惠采集程序。"
+      ],
+      "metrics": {
+        "items": [
+          {
+            "label": "VPS KVM 2",
+            "value": "8",
+            "unit": " GB",
+            "note": "内存，2 vCPU 和 100 GB 硬盘"
+          },
+          {
+            "label": "智能体",
+            "value": "70",
+            "unit": " MB",
+            "note": "大约这么多，上限 256 MB"
+          },
+          {
+            "label": "WAHA",
+            "value": "800",
+            "unit": " MB",
+            "note": "大约这么多，上限 1 GB"
+          },
+          {
+            "label": "WAHA 推荐的最低配置",
+            "value": "4",
+            "unit": " GB",
+            "note": "和 2 个 CPU"
+          }
+        ],
+        "summary": {
+          "text": "内存是在连着一个 WhatsApp 会话时测的，与读取价格是同一天。"
+        }
+      },
+      "postParagraphs": [
+        "吃资源的是 WAHA：智能体用的内存不到它的十分之一。按 WAHA 自己推荐的最低配置，只有 1 vCPU 的 KVM 1 不够；KVM 2 是第一个达标的套餐。如果你的自动化要放在 n8n 里，[Hostinger 上的 n8n](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans) 比较了托管套餐和 VPS。"
+      ]
+    },
+    {
+      "comparisonTable": {
+        "caption": "Hostinger VPS，24 个月",
+        "headers": [
+          "套餐",
+          "规格",
+          "折合月价",
+          "24 个月总额",
+          "续费（每月）"
+        ],
+        "rows": [
+          [
+            "KVM 1",
+            "1 vCPU、4 GB、50 GB",
+            "¥47.99",
+            "¥1,151.76",
+            "¥87.99"
+          ],
+          [
+            "KVM 2",
+            "2 vCPU、8 GB、100 GB",
+            "¥64.99",
+            "¥1,559.76",
+            "¥109.99"
+          ],
+          [
+            "KVM 4",
+            "4 vCPU、16 GB、200 GB",
+            "¥94.99",
+            "¥2,279.76",
+            "¥211.99"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "这是 Hostinger 简体中文站（/hk）2026年12月5日读取的橱窗价，货币为人民币，未使用优惠码。SONAR20 的 20% 对 KVM 2 的 24 个月总额是估算：约减 ¥311.95，总额约为 ¥1,247.81（按 20% 套在总额上估算，不是购物车读数）。这些是首期的促销价格。"
+      ]
+    },
+    {
+      "links": [
+        {
+          "label": "用 SONAR20 查看 VPS 套餐",
+          "href": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+          "sponsored": true
+        }
+      ],
+      "postParagraphs": [
+        "我选 VPS，是因为 WAHA、智能体和 n8n 可以放在同一台机器上。在 Hostinger 的托管应用里，一个套餐只能跑一个应用，而且 SONAR20 没能加进购物车。如果你还在服务器和普通虚拟主机之间犹豫，[VPS 还是共享主机](/zh-hans/reviews/vps-or-shared-hosting-zh-hans)会按场景帮你算这笔账。"
+      ]
+    },
+    {
+      "heading": "Evolution API 还是 WAHA：我试过什么",
+      "paragraphs": [
+        "我先用 Evolution API，最后落在 WAHA 上，它一直跑到现在。",
+        "7 月的计划是在 VPS 上用 Docker 跑 Evolution API。我做了准备，还固定了版本，但没有继续。8 月，我测试了两个版本的 Evolution Go。一个会让连接一直留在数据库里不释放。上一个版本稳定了 15 分钟，但在配对号码时出现客户端过期的错误，没有生成二维码。同一天，我换成了 WAHA 的 Core 版，它是免费的，用 GOWS 引擎（引擎是 WAHA 里和 WhatsApp 对话的部分，GOWS 是其中最轻的）。",
+        "Hostinger 在 VPS 的应用目录里提供这两条路，一键安装：WAHA 用 NOWEB 引擎，以及 Evolution API，它自带数据库和缓存，也能和 n8n 对话。我是手动装的 WAHA，用 GOWS。如果现在才开始，现成模板能省下安装；我这个案例的教训是：写智能体的第一行代码之前，先用测试号码配对。"
+      ]
+    },
+    {
+      "heading": "安装步骤，按我做的顺序",
+      "paragraphs": [
+        "我一次装一个部件，看到上一个正常了才装下一个，然后才把智能体开放给公众。"
+      ],
+      "bullets": [
+        "**VPS，** 选已带 Docker 和 HTTPS Proxy 的模板。Proxy 是唯一向互联网开放的网络服务；WAHA 和智能体只留在服务器内部。",
+        "**WAHA，先不挂号码。** 一个容器，用 GOWS 引擎，镜像固定版本，端口只在服务器内部开放，内存上限 1 GB，自动重启。没有任何会话，也跑了一个多小时。",
+        "**WAHA 的配置。** 变量名在下面的框里。",
+        "**配对。** 只扫一次二维码，会话（号码与 WAHA 的连接）保持半小时，没有发出任何消息。",
+        "**第一次发送，** 发到测试群：一张带图片的卡片，在手机上核对。",
+        "**智能体，** 放在自己的容器里，不开放端口。WAHA 通过带签名的 Webhook 通知智能体，智能体只接受来自服务器内部的通知。把智能体接上 WhatsApp 之前，我先模拟了消息往来。",
+        "**逐步开放：** 先是测试群和一个用户，然后是所有人。"
+      ],
+      "accordionBlock": {
+        "heading": "我用的 WAHA 配置",
+        "paragraphs": [
+          "**WHATSAPP_DEFAULT_ENGINE：** WhatsApp 引擎。我的是 GOWS。没有这一行，WAHA 会用 WEBJS，它会打开浏览器，更吃资源。",
+          "**WAHA_API_KEY：** 保护 WAHA API 的密钥。",
+          "**WAHA_WORKER_RESTART_SESSIONS：** WAHA 重启时，重新启动原来在运行的会话。默认已开启。",
+          "**WHATSAPP_RESTART_ALL_SESSIONS：** 容器恢复时，连原来已停止的会话也一起启动。默认关闭；我那次重启就是靠它解决的。",
+          "**WAHA_PRINT_QR、WAHA_DASHBOARD_ENABLED 和 WHATSAPP_SWAGGER_ENABLED：** 分别开关日志里的二维码、面板和 API 文档。这三个我都关着。",
+          "**TZ：** 容器的时区。没有它就用 UTC。"
+        ]
+      },
+      "postParagraphs": [
+        "现在，智能体的每个新版本都直接在 VPS 上构建。一个脚本保存配置、切换版本、确认它已经启动，出问题就自动退回上一个版本。智能体大约有 10 秒不在线。"
+      ]
+    },
+    {
+      "paragraphs": [
+        "把智能体开放给公众之前，先核对这几项，任何安装都适用："
+      ],
+      "checklist": {
+        "title": "开放智能体之前的最低安全检查",
+        "items": [
+          "WAHA 的 API 只在服务器内部响应吗？",
+          "WAHA 的 API 密钥是按文档建议，以已加密（SHA-512）的形式保存的吗？",
+          "WAHA 和智能体之间的 Webhook 带签名吗？",
+          "Docker 镜像固定了版本吗？",
+          "代码里没有留下任何密钥吗？"
+        ]
+      }
+    },
+    {
+      "heading": "我如何连接号码",
+      "paragraphs": [
+        "给智能体专用一个号码：万一它被封，你日常用的 WhatsApp 还在。",
+        "我用的是手机上的 WhatsApp Business。WAHA 作为这个号码的又一台已关联设备接入，手机上的号码必须保持启用。现在我用配对码，而不是二维码：换号码那次，二维码在我扫之前就过期了，8 位配对码一次就成功了。在手机上操作：“已关联的设备”，“关联新设备”，然后在相机界面里选“改用电话号码关联”。配对码通过 API 向 WAHA 申请，开着面板的话也可以在面板里申请。",
+        "登出和服务器重启都会让连接断开。现在只有重启能自动恢复。"
+      ],
+      "bullets": [
+        "**登出。** 我换手机时，会话断了，只有重新配对才解决。仅仅重新启动 WAHA 没用。",
+        "**服务器重启。** Hostinger 在一次维护中重启了机器，WAHA 回来后会话是停止的：1 小时 53 分钟没有响应，直到有人发现。修复是一行配置，**WHATSAPP_RESTART_ALL_SESSIONS**，服务器恢复时它会重新启动会话。"
+      ],
+      "postParagraphs": [
+        "从那以后，一个监控程序每分钟检查一次会话，会话在没有登出的情况下断开，就自动重启它，每天最多三次。登出仍然需要人来处理。"
+      ]
+    },
+    {
+      "heading": "哪个 AI 来理解消息：从免费到 Claude Haiku",
+      "paragraphs": [
+        "现在，每句自由输入的话先由付费模型 Claude Haiku 5.5 来读。免费模型留作备用，继续做较小的任务，比如给搜索结果排序和转写语音。我一开始只用免费模型，在我的测试里，它们不是撞上额度，就是返回智能体用不了的格式。",
+        "每次测试我看的是：回复是否以代码能懂的格式返回。智能体始终需要这一点，因为代码只执行通过检查的内容。Mistral 和 Cloudflare 跑的是同一批 47 个请求。"
+      ],
+      "comparisonTable": {
+        "caption": "我测试过的模型",
+        "headers": [
+          "模型",
+          "类型",
+          "结果",
+          "最后的位置"
+        ],
+        "rows": [
+          [
+            "Gemini（Google）",
+            "免费",
+            "因每分钟请求数限制，连续失败 30 次；每个账号每个模型每天上限 500 次请求",
+            "备用，并转写语音"
+          ],
+          [
+            "Mistral",
+            "免费",
+            "47 个请求全部因额度出错；用 Ministral 3B 时，47 个回复里有 15 个格式不对；之后余额两次用完",
+            "备用"
+          ],
+          [
+            "Cloudflare Workers AI",
+            "免费",
+            "用 Granite 模型时，47 个回复里有 39 个格式不对",
+            "备用，用 Llama 3.1 8B"
+          ],
+          [
+            "Claude Haiku 5.5（Anthropic）",
+            "付费",
+            "在一次商品分类测试中，全部 85 个回复格式正确，74 个里有 72 个类别正确",
+            "队列第一位"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Haiku 的测试是商品分类，不是对话。放在这里有参考价值，因为它同样检查格式。所以免费模型成了备用：付费模型失败时才轮到它们。OpenRouter 和 Groq 我也在免费档测试过，因为不稳定被排除，OpenRouter 大模型的免费额度在 7 月用完了。",
+        "我给付费模型设了上限：每分钟 30 个请求，每天 900 个。Anthropic 的 API 与 Claude 订阅分开计费。我的套餐 Ultra 包含每月一份 API 额度，智能体的用量从里面扣，和其他项目共用。没有这份额度的话，API 就按用量付费，在 Anthropic 的 Console 里计费。",
+        "对话会经过 AI 提供方：Anthropic 负责理解每条消息，Google 负责转写语音并帮忙给搜索排序。Mistral 和 Cloudflare 作为备用。对话的文字不会进入智能体的日志，日志里联系人只以打乱后的哈希值（hash）出现。智能体的数据库保存每个人的 WhatsApp 标识符（之后价格提醒就靠它送达）和资料名称。这些数据只在用户同意之后才保存，在对话里发一条命令就能全部删除。",
+        "可以先用免费档来测试。要服务公众，就得让付费模型排在前面，并给它设一个每日上限。"
+      ]
+    },
+    {
+      "heading": "出过什么错，我改了什么",
+      "paragraphs": [
+        "出的错几乎都来自三件事：以为没测过真实数据也能行、服务器重启，以及两个部件同时往同一个地方写。"
+      ],
+      "comparisonTable": {
+        "caption": "出过的错",
+        "headers": [
+          "发生了什么",
+          "我改了什么"
+        ],
+        "rows": [
+          [
+            "语音坏了：容器里没有 ffmpeg，也就是转换音频的程序",
+            "镜像里加入 ffmpeg，并固定版本"
+          ],
+          [
+            "WAHA 已经送出消息，但确认花了 30 多秒，系统以为失败，停掉了发送",
+            "延迟算“不确定”，而不是“失败”"
+          ],
+          [
+            "Docker 的自动清理删掉了备用版本，也就是用来回退的那个",
+            "清理会保留本项目的镜像"
+          ],
+          [
+            "两个部分同时写数据库，一行被锁住，触发了一次误报警",
+            "数据库等另一次写入完成"
+          ],
+          [
+            "另一个机器人开始和我的机器人聊天：一天 210 条消息",
+            "按联系人设限：5 分钟内 20 条回复，或 10 分钟内同样文字 3 次，对该联系人静默 2 小时"
+          ],
+          [
+            "Anthropic 的 API 拒绝了回复模板，每次对话都悄悄落到备用模型上",
+            "修正模板"
+          ],
+          [
+            "在短词测试里，“tv lg” 找到 21 条优惠却只显示 2 条：搜索没把“tv”和“Smart TV”联系起来",
+            "“tv” 现在也匹配“Smart TV”"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "备用列表看起来在工作，是因为第一个 AI 掩盖了其他几个的缺陷；只有让每一个单独用真实消息测试，问题才显现。向公众开放之前，先重启服务器，看智能体能不能自己回来。"
+      ]
+    },
+    {
+      "heading": "会被封号吗？风险与官方渠道",
+      "paragraphs": [
+        "有可能：WAHA 走的是和 WhatsApp 网页版相同的连接方式，而 WhatsApp 的条款不允许这种用法。",
+        "WAHA 自己就说明，它与 WhatsApp 没有关联，也不保证号码不被封（[WAHA 文档](https://waha.devlike.pro/docs/overview/introduction/)）。[WhatsApp 条款](https://www.whatsapp.com/legal/terms-of-service)禁止未经授权以自动方式访问该服务。Evolution 和其他同类工具走的是同一条路。",
+        "对任何这类智能体都适用的注意事项："
+      ],
+      "bullets": [
+        "号码专用于智能体，号码出事时有备用方案；",
+        "号码先养一养，正常使用；",
+        "绝不给没有先写信给你的人发消息；",
+        "变换消息的文字和间隔。"
+      ],
+      "postParagraphs": [
+        "最后两条是 WAHA 自己推荐的。",
+        "官方渠道是 Meta 的 WhatsApp Business Platform，按消息计费，费率随国家和消息类型而变。如果这个号码是公司的主号码，每天接待客户，我会选它。"
+      ]
+    },
+    {
+      "heading": "谁适合搭这样的智能体",
+      "paragraphs": [
+        "如果你想要自己的助手，并且愿意照看服务器，就值得；如果 WhatsApp 是你公司的主要渠道，就不值得。",
+        "**有网站或频道，想要自己的助手：** 合适，KVM 2 就是我用的套餐。",
+        "**只想要现成的个人助手：** OpenClaw，这是 Hostinger 在托管套餐里预装好的 AI 助手，不用照看服务器就能解决。",
+        "**用公司主号码接待客户：** 留在官方渠道。",
+        "第一次发送只是开始。让这类智能体垮掉的是重启（服务器或容器的）、手机上的登出，以及高峰时段的免费 AI：对外公布号码之前，把这三项都测一遍。"
+      ],
+      "emphasis": "对我来说值得。哪里出问题，我知道该动哪里，这是现成服务给不了我的。代价是维护归我，丢号码的风险也归我。"
+    },
+    {
+      "heading": "SONAR20 优惠码与续费",
+      "paragraphs": [
+        "SONAR20 为新购 VPS 的首期提供 20% 折扣。在购物车的“Have a coupon code?”栏输入代码，或者从套餐链接进入，付款前确认总额。",
+        "续费按定价计算，见上面的表格，在 KVM 2 的购物车里，续费是每 24 个月扣一次。[Hostinger 优惠码](/zh-hans/coupons/hostinger)页面有代码的使用步骤，[Hostinger 续费](/zh-hans/reviews/hostinger-renewal-sonar20-zh-hans)解释套餐到期时会发生什么。"
+      ],
+      "links": [
+        {
+          "label": "前往使用 SONAR20 的 VPS 套餐",
+          "href": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "bullets": [
+        "需要 VPS，还是普通主机就能跑？需要 VPS：WAHA 跑在 Docker 容器里，需要服务器的管理员权限。VPS 那一章显示了它占多少资源。",
+        "WhatsApp 智能体用哪个 VPS 套餐就够？KVM 2 达到 WAHA 推荐的最低配置，也是我用的套餐；VPS 那一章比较了各个套餐。",
+        "能免费做一个 WhatsApp AI 智能体吗？WAHA 免费，VPS 要花钱。我的情况是，付费的 Haiku 先读消息，免费模型留作备用。",
+        "需要单独的 WhatsApp 号码吗？不是必须，但我建议这样做：号码可能被封，而智能体是作为一部手机的已关联设备接入，手机上的号码保持启用。",
+        "Hostinger 的优惠码是什么？是 SONAR20，新购首期享 20% 折扣，VPS 也适用。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "你想要自己的 WhatsApp 助手，并愿意照看服务器。",
+      "你给智能体专用一个号码，并接受它可能被封。"
+    ],
+    "skipIf": [
+      "这个号码是你业务的主号码：那就该走 WhatsApp 的官方渠道。",
+      "你不想做维护：登出要有人在旁边处理，服务器要更新和看管。"
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "在 VPS 购物车使用 SONAR20：新购首期享 20% 折扣。续费按定价计算。",
+    "label": "用 SONAR20 查看 VPS 套餐",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "我从 2 月起使用 Hostinger 的 VPS。使用 SONAR20 或通过链接购买，我可能获得佣金，不会增加你的费用。",
+  "relatedArticles": [
+    {
+      "slug": "n8n-hostinger-managed-or-vps-zh-hans"
+    },
+    {
+      "slug": "vps-or-shared-hosting-zh-hans"
+    },
+    {
+      "slug": "hostinger-renewal-sonar20-zh-hans"
+    },
+    {
+      "slug": "hostinger-referral-code-zh-hans"
+    },
+    {
+      "slug": "best-vps-for-openclaw-zh-hans"
+    }
+  ]
+}
