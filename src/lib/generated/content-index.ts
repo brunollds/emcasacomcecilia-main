@@ -400919,7 +400919,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Nesta simulação, que é nossa e não da loja, a YesStyle fica fora do Remessa Conforme e o ICMS é de 20%. Com o Relief Sun em oferta, a R$ 94,12, e o frete Standard de R$ 90, que a loja cobra em pedidos abaixo de R$ 445, o pedido de um item soma R$ 184,12. O Imposto de Importação de 60% dá R$ 110,47, e o ICMS de 20% soma mais R$ 73,65. Total: R$ 368,24. A alíquota do ICMS vai de 17% a 20%, conforme o estado de destino.",
           "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 448,93. Com ICMS de 20%, o que se paga na chegada é igual ao produto e ao frete juntos: o pedido dobra.",
-          "A política da YesStyle diz que o Imposto de Importação volta em crédito na loja, com comprovante enviado em até 30 dias. Ela não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
+          "Pela política da YesStyle, você pode pedir crédito na loja pelas cobranças alfandegárias elegíveis, com o comprovante enviado em até 30 dias. A política não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
           "Leitura nossa: um protetor sozinho não compensa essa conta. Vale pedir de fora num pedido com outros itens, ou quando você quer exatamente aquela fórmula.",
           "Prefere comprar com envio nacional? Estas três marcas têm protetor com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 04/12. Nenhuma é melhor que as outras; escolha pelo que você procura."
         ],
@@ -403587,7 +403587,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Alguns nomes trazem um número, e ele soa como promessa. Vale ler o que o número quer dizer em cada página, porque ele nem sempre se refere à mesma coisa.",
           "O JUMISO Niacinamide 20 leva 20% de niacinamida, e a página diz isso.",
-          "O SKIN1004 Centella Asiatica 100 traz o número 100 no nome, e a página fala em 100% de extrato de centella como ingrediente principal. O 100 faz parte do nome: a lista tem sete ingredientes, começa por água e traz o extrato de centella depois dela.",
+          "O SKIN1004 Centella Asiatica 100 traz o número 100 no nome, e a página fala em 100% de extrato de centella como ingrediente principal. O 100 faz parte do nome: a lista tem sete ingredientes, começa por água, glicerina e butilenoglicol, e o extrato de centella vem em quarto lugar.",
           "O celimax Retinal Shot traz retinal a 0,1%, e esse número está impresso na lista de ingredientes, não só no nome.",
           "O NIDA traz 10.000 ppm de PDRN de salmão, no rótulo e no site da marca. Ppm quer dizer partes por milhão."
         ]
@@ -403605,8 +403605,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "A conta a seguir é uma simulação nossa, não da loja. Com o IUNIK de 50 ml pelo preço de tabela, R$ 142,56, e o frete Standard de R$ 90, que a loja cobra em pedidos abaixo de R$ 445, o pedido de um item soma R$ 232,56.",
           "A YesStyle fica fora do Remessa Conforme. O Imposto de Importação de 60% dá R$ 139,54, e o ICMS, que é cobrado por dentro, dá R$ 93,03 com alíquota de 20%. Total: R$ 465,13. Nesse caso, o que se paga na chegada é igual ao produto e ao frete juntos, e o pedido dobra. Com 17% de ICMS, a alíquota mais baixa, o ICMS cai para R$ 76,21 e o total para R$ 448,31. A alíquota vai de 17% a 20%, dependendo do estado de destino.",
-          "A política da YesStyle diz que o Imposto de Importação volta em crédito na loja, com comprovante enviado em até 30 dias. Ela não cita o ICMS. Nesta simulação, um frasco de R$ 142,56 chega a R$ 465,13. Para um sérum só, compare esse total com uma opção de envio nacional; pedir de fora compensa mais num pedido com outros itens, ou quando a fórmula é exatamente a que você quer. Para prazo e frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
-          "Prefere comprar com envio nacional? Estas três marcas têm sérum com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 05/12. Nenhuma é melhor que as outras; escolha pelo ingrediente que procura."
+          "Pela política da YesStyle, você pode pedir crédito na loja pelas cobranças alfandegárias elegíveis, com o comprovante enviado em até 30 dias. A política não cita o ICMS. Nesta simulação, um frasco de R$ 142,56 chega a R$ 465,13. Para um sérum só, compare esse total com uma opção de envio nacional; pedir de fora compensa mais num pedido com outros itens, ou quando a fórmula é exatamente a que você quer. Para prazo e frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
+          "Prefere comprar com envio nacional? Estas três marcas têm sérum com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 05/12. Compare as três pelo ingrediente que procura."
         ],
         "bullets": [
           "[Simple Organic Ultra Sérum Niacinamida, 30 ml](/cupons/simple-organic): para quem busca niacinamida. R$ 69,00, ou R$ 65,55 com o código S-EMCASACOMCECILIA (5%).",
@@ -403840,7 +403840,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Some names carry a number, and it sounds like a promise. It is worth reading what the number means on each page, because it does not always refer to the same thing.",
           "The JUMISO Niacinamide 20 contains 20% niacinamide, and the page says so.",
-          "The SKIN1004 Centella Asiatica 100 has the number 100 in its name, and the page talks about 100% centella extract as the main ingredient. The 100 is part of the name: the list has seven ingredients, starts with water and has the centella extract after it.",
+          "The SKIN1004 Centella Asiatica 100 has the number 100 in its name, and the page talks about 100% centella extract as the main ingredient. The 100 is part of the name: the list has seven ingredients, starts with water, glycerin and butylene glycol, and the centella extract comes fourth.",
           "The celimax Retinal Shot has 0.1% retinal, and that number is printed in the ingredient list, not only in the name.",
           "The NIDA has 10,000 ppm of salmon PDRN, on the label and on the brand’s site. Ppm means parts per million."
         ]
@@ -404085,7 +404085,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Algunos nombres traen un número, y suena a promesa. Conviene leer qué significa ese número en cada página, porque no siempre se refiere a lo mismo.",
           "El JUMISO Niacinamide 20 lleva 20% de niacinamida, y la página lo dice.",
-          "El SKIN1004 Centella Asiatica 100 lleva el número 100 en el nombre, y la página habla de 100% de extracto de centella como ingrediente principal. El 100 forma parte del nombre: la lista tiene siete ingredientes, empieza por agua y trae el extracto de centella después de ella.",
+          "El SKIN1004 Centella Asiatica 100 lleva el número 100 en el nombre, y la página habla de 100% de extracto de centella como ingrediente principal. El 100 forma parte del nombre: la lista tiene siete ingredientes, empieza por agua, glicerina y butilenglicol, y el extracto de centella va en cuarto lugar.",
           "El celimax Retinal Shot trae retinal al 0,1%, y ese número está impreso en la lista de ingredientes, no solo en el nombre.",
           "El NIDA trae 10.000 ppm de PDRN de salmón, en la etiqueta y en el sitio de la marca. Ppm significa partes por millón."
         ]
@@ -404329,7 +404329,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Certains noms portent un chiffre, qui sonne comme une promesse. Il vaut la peine de lire ce que le chiffre signifie sur chaque fiche, car il ne renvoie pas toujours à la même chose.",
           "Le JUMISO Niacinamide 20 contient 20 % de niacinamide, et la fiche le dit.",
-          "Le SKIN1004 Centella Asiatica 100 porte le chiffre 100 dans son nom, et la fiche parle de 100 % d'extrait de centella comme ingrédient principal. Le 100 fait partie du nom : la liste compte sept ingrédients, commence par l'eau et place l'extrait de centella ensuite.",
+          "Le SKIN1004 Centella Asiatica 100 porte le chiffre 100 dans son nom, et la fiche parle de 100 % d'extrait de centella comme ingrédient principal. Le 100 fait partie du nom : la liste compte sept ingrédients, commence par l'eau, la glycérine et le butylène glycol, et l'extrait de centella arrive en quatrième position.",
           "Le celimax Retinal Shot contient 0,1 % de rétinal, et ce chiffre est imprimé dans la liste d'ingrédients, pas seulement dans le nom.",
           "Le NIDA contient 10 000 ppm de PDRN de saumon, sur l'étiquette et sur le site de la marque. Ppm veut dire parties par million."
         ]
@@ -404574,7 +404574,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Manche Namen enthalten eine Zahl, und sie klingt wie ein Versprechen. Es lohnt sich zu lesen, was die Zahl auf der jeweiligen Seite bedeutet, denn sie bezieht sich nicht immer auf dasselbe.",
           "Das JUMISO Niacinamide 20 enthält 20% Niacinamid, und die Seite sagt das.",
-          "Das SKIN1004 Centella Asiatica 100 trägt die Zahl 100 im Namen, und die Seite spricht von 100% Centella-Extrakt als Hauptbestandteil. Die 100 gehört zum Namen: Die Liste hat sieben Inhaltsstoffe, beginnt mit Wasser, und der Centella-Extrakt folgt danach.",
+          "Das SKIN1004 Centella Asiatica 100 trägt die Zahl 100 im Namen, und die Seite spricht von 100% Centella-Extrakt als Hauptbestandteil. Die 100 gehört zum Namen: Die Liste hat sieben Inhaltsstoffe, beginnt mit Wasser, Glycerin und Butylenglykol, und der Centella-Extrakt steht an vierter Stelle.",
           "Das celimax Retinal Shot enthält 0,1% Retinal, und diese Zahl steht in der Inhaltsstoffliste, nicht nur im Namen.",
           "Das NIDA enthält 10.000 ppm Lachs-PDRN, laut Etikett und Website der Marke. ppm steht für „parts per million“, also Teile pro Million."
         ]
@@ -404626,7 +404626,7 @@ const reviewsChunk3: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Idratare, calmare, uniformare il tono o usare il retinolo: ogni siero coreano risponde a un'esigenza. Sei dei più venduti su YesStyle a confronto e cosa cambia ordinando.",
+    "description": "Idratare, calmare, uniformare il tono o usare il retinale: ogni siero coreano risponde a un'esigenza. Sei dei più venduti su YesStyle a confronto e cosa cambia ordinando.",
     "metaDescription": "Il Codice ricompensa CECILIA010 dà il 5% sul primo ordine YesStyle. Scopri quale siero coreano è adatto a ciò che chiede la tua pelle.",
     "publishedAt": "5 dicembre 2026",
     "publishedAtISO": "2026-12-05",
@@ -404819,7 +404819,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Alcuni nomi riportano un numero, e quel numero suona come una promessa. Vale la pena leggere cosa significa in ogni pagina, perché non si riferisce sempre alla stessa cosa.",
           "Il JUMISO Niacinamide 20 contiene il 20% di niacinamide, e la pagina lo dice.",
-          "Lo SKIN1004 Centella Asiatica 100 ha il numero 100 nel nome, e la pagina parla di 100% di estratto di centella come ingrediente principale. Il 100 fa parte del nome: la lista ha sette ingredienti, comincia con l'acqua e l'estratto di centella viene dopo.",
+          "Lo SKIN1004 Centella Asiatica 100 ha il numero 100 nel nome, e la pagina parla di 100% di estratto di centella come ingrediente principale. Il 100 fa parte del nome: la lista ha sette ingredienti, comincia con acqua, glicerina e butilenglicole, e l'estratto di centella è al quarto posto.",
           "Il celimax Retinal Shot contiene retinale allo 0,1%, e quel numero è stampato nella lista degli ingredienti, non solo nel nome.",
           "Il NIDA contiene 10.000 ppm di PDRN di salmone, sull'etichetta e sul sito della marca. Ppm significa parti per milione."
         ]
@@ -405063,7 +405063,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "이름에 숫자가 붙은 제품은 그 숫자가 약속처럼 들립니다. 하지만 숫자가 늘 같은 것을 뜻하지는 않으니, 각 페이지에서 무슨 뜻인지 읽어 보는 것이 좋습니다.",
           "JUMISO Niacinamide 20에는 나이아신아마이드 20%가 들어 있고, 페이지에도 그렇게 적혀 있습니다.",
-          "SKIN1004 Centella Asiatica 100은 이름에 100이 있고, 페이지는 병풀 추출물을 주성분으로 100% 사용한다고 설명합니다. 100은 이름의 일부입니다. 성분은 일곱 가지이고, 정제수로 시작해 그다음에 병풀 추출물이 나옵니다.",
+          "SKIN1004 Centella Asiatica 100은 이름에 100이 있고, 페이지는 병풀 추출물을 주성분으로 100% 사용한다고 설명합니다. 100은 이름의 일부입니다. 성분은 일곱 가지이고, 정제수, 글리세린, 부틸렌글라이콜 다음 네 번째로 병풀 추출물이 나옵니다.",
           "celimax Retinal Shot에는 레티날 0.1%가 들어 있고, 이 수치는 이름뿐 아니라 성분 목록에도 적혀 있습니다.",
           "NIDA에는 연어 PDRN 10,000 ppm이 들어 있으며, 제품 라벨과 브랜드 사이트에 표시되어 있습니다. ppm은 100만분율입니다."
         ]
@@ -405114,7 +405114,7 @@ const reviewsChunk3: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "うるおい、鎮静、トーンケア、レチノールまで、韓国の美容液は製品ごとに役割が違います。YesStyleの人気6製品を比べ、海外から1本だけ取り寄せるときの送料も整理しました。",
+    "description": "うるおい、鎮静、トーンケア、レチナールまで、韓国の美容液は製品ごとに役割が違います。YesStyleの人気6製品を比べ、海外から1本だけ取り寄せるときの送料も整理しました。",
     "metaDescription": "リワードコードCECILIA010でYesStyleの初回購入が5%お得に。肌が求めるものに合う韓国の美容液の選び方を、人気6製品の比較でまとめました。",
     "publishedAt": "2026年12月5日",
     "publishedAtISO": "2026-12-05",
@@ -405169,7 +405169,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "簡単に答えると",
         "paragraphs": [
-          "乾燥肌や敏感肌のうるおいケアにはIUNIKのBeta-Glucan、脂性肌にはJUMISOのNiacinamide 20がおすすめです。レチノールを探す人には、15mlで0.1%、夜に使うcelimaxのRetinal Shotがあります。3つともYesStyleで買えて、リワードコードCECILIA010は初回購入で5%、2回目以降は2%になります。"
+          "乾燥肌や敏感肌のうるおいケアにはIUNIKのBeta-Glucan、脂性肌にはJUMISOのNiacinamide 20がおすすめです。レチナールを探す人には、15mlで0.1%、夜に使うcelimaxのRetinal Shotがあります。3つともYesStyleで買えて、リワードコードCECILIA010は初回購入で5%、2回目以降は2%になります。"
         ]
       },
       {
@@ -405307,7 +405307,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "名前に数字が入っている製品があり、その数字は約束のように聞こえます。ただ、数字が指すものは製品ごとに違うので、各ページでどういう意味なのかを読んでおく価値があります。",
           "JUMISO Niacinamide 20は、ナイアシンアミドを20%配合していて、ページにもそう書かれています。",
-          "SKIN1004 Centella Asiatica 100は、名前に100がありますが、ページは主成分のツボクサエキスを100%と説明しています。この100は名前の一部です。成分表は7種類で、最初が水、そのあとにツボクサエキスが出てきます。",
+          "SKIN1004 Centella Asiatica 100は、名前に100がありますが、ページは主成分のツボクサエキスを100%と説明しています。この100は名前の一部です。成分表は7種類で、水、グリセリン、BGの次、4番目にツボクサエキスが出てきます。",
           "celimax Retinal Shotは、レチナール0.1%を配合していて、この数字は名前だけでなく成分表にも載っています。",
           "NIDAはサーモン由来のPDRNを10,000ppm配合していて、ラベルにもブランドのサイトにも書かれています。ppmは100万分の1を表す単位です。"
         ]
@@ -405552,7 +405552,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "有些商品名稱帶著數字，聽起來像一種承諾。建議到每個商品頁看清楚這個數字指的是什麼，因為它代表的意思並不一定相同。",
           "JUMISO Niacinamide 20 含 20% 的菸鹼醯胺，頁面也是這樣寫的。",
-          "SKIN1004 Centella Asiatica 100 的名稱裡有數字 100，頁面提到以 100% 的積雪草萃取作為主要成分。這個 100 是名稱的一部分：成分表共七種，第一位是水，積雪草萃取排在它後面。",
+          "SKIN1004 Centella Asiatica 100 的名稱裡有數字 100，頁面提到以 100% 的積雪草萃取作為主要成分。這個 100 是名稱的一部分：成分表共七種，依序是水、甘油、丁二醇，積雪草萃取排在第四位。",
           "celimax Retinal Shot 含 0.1% 視黃醛，這個數字印在成分表裡，不只是出現在名稱上。",
           "NIDA 含 10,000 ppm 的鮭魚 PDRN，標示在包裝與品牌官網上。ppm 是百萬分之一的意思。"
         ]
@@ -405797,7 +405797,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "有些名称带着数字，听起来像一种承诺。值得在每个商品页上看清这个数字指的是什么，因为它们并不总是指同一件事。",
           "JUMISO Niacinamide 20 含 20% 的烟酰胺，页面上这么写。",
-          "SKIN1004 Centella Asiatica 100 的名称里有数字 100，页面写的是以 100% 的积雪草提取物作为主要成分。这个 100 是名称的一部分：成分表共有七种成分，第一位是水，积雪草提取物排在水之后。",
+          "SKIN1004 Centella Asiatica 100 的名称里有数字 100，页面写的是以 100% 的积雪草提取物作为主要成分。这个 100 是名称的一部分：成分表共有七种成分，依次是水、甘油、丁二醇，积雪草提取物排在第四位。",
           "celimax Retinal Shot 含 0.1% 视黄醛，这个数字印在成分表里，不只是在名称上。",
           "NIDA 含 10,000 ppm 的三文鱼 PDRN，标示在包装与品牌网站上。ppm 是百万分之一。"
         ]
@@ -406042,7 +406042,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "تحمل بعض الأسماء رقمًا يبدو كأنه وعد. من المفيد أن تقرأ ما يعنيه الرقم في كل صفحة، فهو لا يشير دائمًا إلى الشيء نفسه.",
           "يحتوي JUMISO Niacinamide 20 على 20% نياسيناميد، وتذكر الصفحة ذلك.",
-          "يحمل SKIN1004 Centella Asiatica 100 الرقم 100 في اسمه، وتتحدث الصفحة عن مستخلص السنتيلا بنسبة 100% مكوّنًا رئيسيًا. الرقم 100 جزء من الاسم: القائمة تضم سبعة مكونات، تبدأ بالماء ثم يأتي بعده مستخلص السنتيلا.",
+          "يحمل SKIN1004 Centella Asiatica 100 الرقم 100 في اسمه، وتتحدث الصفحة عن مستخلص السنتيلا بنسبة 100% مكوّنًا رئيسيًا. الرقم 100 جزء من الاسم: القائمة تضم سبعة مكونات، تبدأ بالماء والجلسرين والبيوتيلين جلايكول، ويأتي مستخلص السنتيلا في المرتبة الرابعة.",
           "يحتوي celimax Retinal Shot على ريتينال بتركيز 0.1%، وهذا الرقم مطبوع في قائمة المكونات، لا في الاسم فقط.",
           "يحمل NIDA ما قيمته 10,000 ppm من PDRN السلمون، على الملصق وفي موقع العلامة. وppm تعني جزءًا في المليون."
         ]
