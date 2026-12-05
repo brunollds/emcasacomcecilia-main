@@ -97695,7 +97695,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido, já encerrada na leitura de 05/12. Em dezembro, o [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA continua ativo com até 10% OFF, somando com ofertas pontuais como o Kit 2x Whey Pro 1 kg por R$ 169,80 (R$ 166,40 com o código até 15/12) e o Top Whey 3W + Sabor por R$ 189,00 (R$ 172,25 com o código)."
+          "O Max November acabou, e a home ainda não mostra campanha de Natal. Quem vai comprar agora tem a Promoção Relâmpago do Kit 2x Whey Pro 1 kg até 15/12 e o [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA, que dá até 10% OFF: no Top Whey 3W + Sabor, o preço caiu de R$ 189,00 para R$ 172,25."
         ]
       },
       {
@@ -167989,7 +167989,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços da tabela, o pote de 1 kg tem o menor custo por grama e por porção de 5 g: R$ 119,90 no site e R$ 117,50 no carrinho com o código (R$ 0,59 por dose). A Creapure de 250 g, a única com o selo alemão, custa 4,7 vezes o valor por grama do pote de 1 kg. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+          "Para o uso diário, fique com o pote de 1 kg: é o menor custo por grama e por dose, R$ 0,59 com o código no carrinho. A Creapure de 250 g, a única com o selo alemão, custa 4,7 vezes o valor por grama do pote de 1 kg. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
@@ -168590,7 +168590,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No whey concentrado, a Max sai mais barata por 100 g de proteína: o 100% Whey Refil lidera na compra avulsa e o Kit 2x Whey Pro 1 kg derruba ainda mais o custo na promoção até 15/12. Na creatina, a Max ganha em 150 g, no pote de 1 kg (menor preço por grama de toda a comparação) e na Creapure, enquanto a Integralmédica leva em 300 g e em 500 g. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+          "No whey, fique com a Max, mais barata por proteína do 100% Whey Refil ao Kit 2x Whey Pro 1 kg da promoção até 15/12. Na creatina, depende do tamanho: a Max ganha em 150 g, em 1 kg e na Creapure, e a Integralmédica em 300 g e 500 g. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
@@ -168743,7 +168743,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços no cartão lidos nos dois sites em 05/12/2026, sem frete nem cupom (na Integralmédica, o pote de 500 g custava R$ 79,00 ou R$ 15,80/100 g)."
         },
         "postParagraphs": [
-          "O resultado se divide pela faixa de tamanho: em 150 g, a Max sai mais barata no cartão (R$ 25,93 contra R$ 27,33 por 100 g, caindo para R$ 25,41 com o código, e empatando no Pix em R$ 36,97 contra R$ 36,90). Em 300 g e em 500 g, a Integralmédica leva vantagem (R$ 17,67 por 100 g no pote de 300 g e R$ 14,00 no pouch de 500 g, já que o pote de 500 g da Max saiu da oferta de novembro). Já em 1 kg, o pote da Max em estoque por R$ 119,90 (R$ 11,99 por 100 g, e R$ 117,50 ou R$ 11,75 por 100 g com o MAX10EMCASACOMCECILIA no carrinho) entrega o menor custo por grama de toda a comparação — abaixo até do pouch de 500 g da Integralmédica.",
+          "O resultado se divide pela faixa de tamanho: em 150 g, a Max sai mais barata no cartão (R$ 25,93 contra R$ 27,33 por 100 g, caindo para R$ 25,41 com o código, e empatando no Pix em R$ 36,97 contra R$ 36,90). Em 300 g e em 500 g, a Integralmédica leva vantagem (R$ 17,67 por 100 g no pote de 300 g e R$ 14,00 no pouch de 500 g, já que o pote de 500 g da Max saiu da oferta de novembro). Já em 1 kg, o pote da Max em estoque por R$ 119,90 (R$ 11,99 por 100 g, e R$ 117,50 ou R$ 11,75 por 100 g com o MAX10EMCASACOMCECILIA no carrinho) entrega o menor custo por grama de toda a comparação, abaixo até do pouch de 500 g da Integralmédica.",
           "Nas Creapure, a [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) custava R$ 139,89 (R$ 55,96 por 100 g, e R$ 137,09 ou R$ 54,84 por 100 g com o código no carrinho), contra R$ 195,00 (R$ 65,00 por 100 g no cartão; R$ 175,50 ou R$ 58,50 por 100 g no Pix) da Creatina Creapure de 300 g da Integralmédica."
         ],
         "links": [
@@ -216393,7 +216393,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na compra de uma embalagem avulsa, o 100% Whey Refil e o Top Whey 3W + Sabor com o código têm os menores custos por proteína declarada (e, levando dois quilos até 15/12, o Kit 2x Whey Pro 1 kg cai ainda mais). O Top Whey 3W reúne três proteínas do soro, o IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
+          "Para pagar menos por proteína, fique com o 100% Whey Refil ou o Top Whey 3W + Sabor com o código; quem leva dois quilos até 15/12 paga ainda menos no Kit 2x Whey Pro 1 kg. O IsoWhey é isolado e o Super Whey leva carboidrato. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF."
         ]
       },
       {
@@ -216496,7 +216496,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "Nos avulsos, o 100% Whey Refil (R$ 30,55 por 100 g de proteína com o código) e o Top Whey 3W + Sabor (que cai de R$ 189,00 para R$ 172,25 no carrinho com o código, R$ 30,62 por 100 g de proteína) empatam no menor custo por proteína, à frente do 100% Whey Pote (R$ 32,73) e do Whey Pro avulso a R$ 126,20 (R$ 32,98).",
-          "Já quem leva duas unidades no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) (em Promoção Relâmpago até 15/12 por R$ 169,80, caindo para R$ 166,40 com o código no carrinho de 05/12) paga R$ 83,20 por quilo, derrubando a conta para R$ 22,19 por 100 g de proteína — com a ressalva de que a dose de 40 g entrega 15 g de proteína e 19 g de carboidrato."
+          "Já quem leva duas unidades no [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) (em Promoção Relâmpago até 15/12 por R$ 169,80, caindo para R$ 166,40 com o código no carrinho de 05/12) paga R$ 83,20 por quilo, derrubando a conta para R$ 22,19 por 100 g de proteína. A ressalva é que a dose de 40 g entrega 15 g de proteína e 19 g de carboidrato."
         ],
         "links": [
           {
@@ -311004,7 +311004,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "O kit de Whey Pro com Creatina 500 g lidera em reais e em percentual. Ele também custa R$ 10,00 menos que o kit de Whey Pro 1 kg com Creatina 300 g, que sai a R$ 169,80, e traz o pote maior de creatina. O preço riscado do kit, R$ 241,80, mede contra o preço antigo: o que conta é a soma dos avulsos de hoje.",
           "Nos outros cinco kits, a diferença é de R$ 10,00 a R$ 13,39. É um desconto pequeno, que vale se o whey do kit é o que você já ia comprar.",
-          "Os packs do mesmo item também compensam — especialmente na leitura de 05/12/2026, em que o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) entrou em Promoção Relâmpago até 15/12 por R$ 169,80 contra R$ 252,40 dos dois potes avulsos (que voltaram a R$ 126,20 cada), uma economia de R$ 82,60 antes mesmo do cupom."
+          "Os packs do mesmo item também compensam, como na leitura de 05/12/2026, em que o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) entrou em Promoção Relâmpago até 15/12 por R$ 169,80 contra R$ 252,40 dos dois potes avulsos (que voltaram a R$ 126,20 cada), uma economia de R$ 82,60 antes mesmo do cupom."
         ],
         "image": {
           "src": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-whey-pro-creatina-500g.webp",
