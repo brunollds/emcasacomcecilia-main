@@ -247029,6 +247029,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cabelo-fino-e-fraco-qual-linha-prohall"
+      },
+      {
+        "slug": "absolut-one-prohall-para-que-serve"
+      },
+      {
+        "slug": "prohall-ou-borabella"
       }
     ],
     "contentSections": [
@@ -247123,7 +247129,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os tratamentos de rotina",
         "paragraphs": [
-          "Para cuidados sem passo térmico profissional, a marca separa o catálogo entre limpeza diária, cronograma de máscaras e atenção ao couro cabeludo. A Absolut One é a linha de lavagem com shampoo, condicionador e máscara, que a loja indica para hidratação, maciez e brilho, enquanto os cronogramas reúnem três máscaras voltadas para hidratação, nutrição e reconstrução.",
+          "Para cuidados sem passo térmico profissional, a marca separa o catálogo entre limpeza diária, cronograma de máscaras e atenção ao couro cabeludo. A [Absolut One](/reviews/absolut-one-prohall-para-que-serve) é a linha de lavagem com shampoo, condicionador e máscara, que a loja indica para hidratação, maciez e brilho, enquanto os cronogramas reúnem três máscaras voltadas para hidratação, nutrição e reconstrução.",
           "A Force Hair reúne shampoo, máscara e tônico, descrito pela Prohall como produto de uso diário no couro cabeludo, sem enxágue. Veja os itens e o modo de uso no [guia Force Hair](/reviews/force-hair-prohall-para-que-serve)."
         ]
       },
@@ -312403,6 +312409,12 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-prohall"
+      },
+      {
+        "slug": "prohall-tem-formol"
+      },
+      {
+        "slug": "prohall-ou-borabella"
       }
     ],
     "contentSections": [
@@ -312559,7 +312571,7 @@ const reviewsChunk2: unknown[] = [
           "Qual é o cupom da Prohall? O cupom da Prohall da nossa parceria é CECILIAMC, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Vale nos frascos da Select One e da Burix One.",
           "Qual alisa mais, Select One ou Burix One? A Prohall não compara as duas. A página da Select One diz que o resultado depende da curvatura, do diagnóstico do profissional e do calor.",
           "Qual a melhor, Select One ou Burix One? A loja não publica comparação de resultado entre as duas, e os preços mudam conforme a campanha. Quem define qual usar é o cabeleireiro que avalia o seu fio e faz o teste de mecha.",
-          "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. A página da Burix One de 300 ml também traz a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar.",
+          "O que a Prohall declara sobre formol na Select One e na Burix One? A página da Select One diz que ela não é formulada com formol. A página da Burix One de 300 ml também traz a declaração “sem formol”. São declarações da loja. Confira o rótulo do frasco que você vai comprar. Veja o que cada linha diz em [Progressiva Prohall tem formol?](/reviews/prohall-tem-formol).",
           "Select One e Burix One são para usar em casa? As páginas trazem a indicação de uso profissional, e a da Select One diz que a aplicação deve ser feita por cabeleireiro habilitado."
         ]
       }
@@ -399396,6 +399408,741 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1662,
+    "slug": "absolut-one-prohall-para-que-serve",
+    "locale": "pt",
+    "title": "Absolut One Prohall: para que serve e como usar?",
+    "seoTitle": "Absolut One Prohall: para que serve, como usar e preço",
+    "type": "Guia Prático",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O que a Prohall declara para a máscara em spray Absolut One e para a linha inteira, o passo a passo sem enxágue e a conta dos kits contra os itens comprados separados.",
+    "metaDescription": "Com o CECILIAMC, até 10% OFF na Prohall. Veja o que a marca declara para o spray Absolut One, como usar nos fios úmidos e a conta dos kits.",
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
+    "imageAlt": "Capa do guia sobre a máscara em spray Absolut One da Prohall, com a pergunta para que serve.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você quer um leave-in sem enxágue para fios úmidos e aceita que a marca não publica a temperatura máxima da proteção térmica nem a lista completa de ingredientes.",
+        "Você pretende montar a rotina com a linha e vai somar os itens avulsos antes de escolher um kit."
+      ],
+      "skipIf": [
+        "Você procura uma temperatura máxima de prancha em graus para o spray: a página não traz esse número.",
+        "Você quer o Kit Completo de seis itens: nos preços lidos, ele sai mais caro que os seis avulsos."
+      ]
+    },
+    "cta": {
+      "text": "Se algum item da Absolut One faz sentido para você, abra o site oficial pelo botão e digite CECILIAMC em “Código de desconto”, no checkout.",
+      "label": "Ir para a Prohall",
+      "url": "https://lojaprohall.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIAMC",
+    "affiliate": "prohall",
+    "editorialNote": "Podemos receber comissão pelo cupom da Prohall. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "secar-sem-frizz-prohall"
+      },
+      {
+        "slug": "biomask-prohall-para-que-serve"
+      },
+      {
+        "slug": "prohall-e-boa"
+      },
+      {
+        "slug": "cupom-prohall-como-usar"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Absolut One é a linha da Prohall para fios limpos e úmidos, e o spray de 200 ml é um leave-in sem enxágue. Antes de comprar kit, some os avulsos: o Kit Diário e o de cinco itens saem abaixo da soma, e o de seis itens sai acima. Com o CECILIAMC, até 10% OFF na Prohall."
+        ]
+      },
+      {
+        "heading": "O que a Prohall declara para o spray Absolut One",
+        "paragraphs": [
+          "Na loja, o spray de 200 ml aparece como “Máscara em Spray”, mas a página pede aplicação sem enxágue, nos fios úmidos. O nome “12 em 1” vem da lista de benefícios que a própria marca publica. A lista é dela:"
+        ],
+        "bullets": [
+          "Reparação da fibra.",
+          "Brilho e toque sedoso.",
+          "Redução do frizz.",
+          "Proteção térmica contra secador, prancha e modeladores.",
+          "Proteção UVA e UVB.",
+          "Preservação da cor.",
+          "Prevenção de pontas duplas.",
+          "Hidratação.",
+          "Desembaraço.",
+          "Penteado duradouro.",
+          "Controle de volume sem pesar.",
+          "Ação antioxidante."
+        ],
+        "postParagraphs": [
+          "Dois pontos ficam de fora da página: a temperatura máxima da proteção térmica, em graus Celsius, e a lista completa de ingredientes. Ela cita dois ativos, ácido lático e pantenol (vitamina B5), sem concentração.",
+          "A página também traz o selo “Uso profissional — Fórmula desenvolvida para salão” e as precauções de cosmético de uso externo. Antes de usar, leia o rótulo do frasco que chegar à sua casa."
+        ]
+      },
+      {
+        "heading": "Como usar: fios limpos e úmidos, sem enxágue",
+        "paragraphs": [
+          "A marca descreve três etapas:"
+        ],
+        "bullets": [
+          "1. Com os cabelos limpos e úmidos, borrife do comprimento às pontas.",
+          "2. Evite a raiz, para não pesar os fios.",
+          "3. Finalize com secador ou prancha, que ativam a proteção térmica, ou deixe o cabelo secar ao natural."
+        ],
+        "postParagraphs": [
+          "A diferença para o [Secar sem Frizz](/reviews/secar-sem-frizz-prohall) está no calor. A Secar sem Frizz é voltada a quem deixa o cabelo secar ao natural; o spray Absolut One, pela página, também entra antes de secador e prancha."
+        ]
+      },
+      {
+        "heading": "O restante da linha: shampoo, condicionador, máscara, sérum e óleo",
+        "paragraphs": [
+          "Fora o spray, a linha tem lavagem, tratamento e óleo. A tabela traz o que a página de cada item diz, o volume e o preço lido nesta conta."
+        ],
+        "comparisonTable": {
+          "caption": "Preço na Prohall, sem cupom, na leitura desta conta.",
+          "headers": [
+            "Item",
+            "O que a página diz",
+            "Volume",
+            "Preço"
+          ],
+          "rows": [
+            [
+              "Shampoo Absolut One",
+              "Tecnologia HNR, pantenol, biotina, ceramidas e aminoácidos vegetais; lava com enxágue",
+              "250 ml",
+              "R$ 44,90"
+            ],
+            [
+              "Condicionador Absolut One",
+              "Tecnologia HNR, ácido lático, óleo de argan, pantenol e biotina; vai do comprimento às pontas e enxágua",
+              "250 ml",
+              "R$ 44,90"
+            ],
+            [
+              "Máscara Capilar Absolut One",
+              "Os ativos do condicionador; pausa de 5 a 10 minutos e enxágue",
+              "250 ml",
+              "R$ 49,90"
+            ],
+            [
+              "Sérum Noturno Absolut One",
+              "Os ativos do condicionador, mais óleo de coco e Proquinoa HQ; uso à noite, sem enxágue",
+              "Não informado no texto",
+              "R$ 29,90"
+            ],
+            [
+              "Absolut Oil",
+              "Óleo de argan e blend de silicones aminofuncionais; finaliza as pontas e pode ir antes de secador ou prancha",
+              "60 ml (há versão de 7 ml)",
+              "R$ 79,90"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O Absolut Oil de 7 ml sai a R$ 6,99, e o de 60 ml a R$ 79,90. Por mililitro, o pequeno custa R$ 1,00 e o grande, R$ 1,33: o de 7 ml serve para testar o óleo antes de levar o de 60 ml."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/prohall/prohall-e-boa-kit-absolut-one.webp",
+            "alt": "Kit Absolut One da Prohall com shampoo, condicionador e máscara em embalagens vermelhas, em foto oficial da loja",
+            "caption": "Kit Cuidado Capilar Diário Absolut One: shampoo, condicionador e máscara. Foto: Prohall.",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "href": "https://lojaprohall.com.br/products/shampoo-condicionador-mascara-absolut-one-prohall-limpeza-hidratacao-e-reconstrucao-para-fios-macios-e-brilhantes"
+          }
+        ]
+      },
+      {
+        "heading": "Avulso ou kit: onde a conta fecha",
+        "paragraphs": [
+          "Os preços desta conta são os lidos no dia da consulta e podem mudar. Refaça a soma no carrinho antes de pagar. Na tabela, o Kit Diário e o de cinco itens saem abaixo da soma dos avulsos; o de seis itens e o combo de spray com Absolut Oil saem acima."
+        ],
+        "comparisonTable": {
+          "caption": "Kit contra a soma dos itens comprados separados, sem cupom e antes do frete.",
+          "headers": [
+            "Kit",
+            "Preço do kit",
+            "Soma avulsa",
+            "Conta"
+          ],
+          "rows": [
+            [
+              "Kit Cuidado Capilar Diário (shampoo, condicionador e máscara)",
+              "R$ 99,90",
+              "R$ 139,70",
+              "R$ 39,80 a menos no kit"
+            ],
+            [
+              "Kit Tratamento Completo (cinco itens, com sérum e spray)",
+              "R$ 159,90",
+              "R$ 209,50",
+              "R$ 49,60 a menos no kit"
+            ],
+            [
+              "Kit Completo (seis itens, com o Absolut Oil de 60 ml)",
+              "R$ 349,90",
+              "R$ 289,40",
+              "R$ 60,50 a mais no kit"
+            ],
+            [
+              "Shampoo + Condicionador",
+              "R$ 89,90",
+              "R$ 89,80",
+              "R$ 0,10 a mais: praticamente o mesmo preço"
+            ],
+            [
+              "Kit Absolut One 200 ml + Absolut Oil 60 ml",
+              "R$ 179,90",
+              "R$ 119,80",
+              "R$ 60,10 a mais no kit"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A página do spray mostra, no seletor de quantidade, 2 unidades por R$ 75,82 e 3 unidades por R$ 111,33, contra R$ 79,80 e R$ 119,70 avulsas. Na coleção, porém, os anúncios separados de Kit 2x200ml e Kit 3x200ml estão a R$ 199,90 e R$ 299,90: é o mesmo spray, por um preço bem acima do seletor. Antes de clicar num kit de dois ou três sprays, compare com o seletor da página."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/prohall/cupom-prohall-como-usar-shampoo-condicionador-absolut-one.webp",
+            "alt": "Shampoo e condicionador Absolut One da Prohall, dois frascos vermelhos de tampa preta, em foto oficial da loja",
+            "caption": "Shampoo + Condicionador Absolut One, dois frascos da linha. Foto: Prohall.",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "href": "https://lojaprohall.com.br/products/shampoo-condicionador-absolut-one-prohall-limpeza-hidratacao-e-maciez-para-cabelos-saudaveis-e-brilhantes"
+          }
+        ]
+      },
+      {
+        "heading": "Como pagar menos com o CECILIAMC e o frete grátis",
+        "paragraphs": [
+          "O CECILIAMC dá até 10% OFF na Prohall, e o carrinho mostra o valor exato antes de pagar. Nos nossos testes, a conta deu 7%, e é esse o número dos cálculos abaixo. Digite o código no campo “Código de desconto” do checkout.",
+          "O frete grátis começa em R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste, e o mínimo conta depois do cupom."
+        ],
+        "simulator": {
+          "title": "Três carrinhos com o CECILIAMC, a 7% nos nossos testes",
+          "scenarios": [
+            {
+              "label": "Só o spray",
+              "lines": [
+                {
+                  "label": "Absolut One 12 em 1, 200 ml",
+                  "value": "R$ 39,90"
+                },
+                {
+                  "label": "CECILIAMC (7%)",
+                  "value": "− R$ 2,79",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o cupom",
+              "totalValue": "R$ 37,11",
+              "note": "Abaixo do frete grátis em todas as regiões."
+            },
+            {
+              "label": "Kit Cuidado Capilar Diário",
+              "lines": [
+                {
+                  "label": "Shampoo, condicionador e máscara",
+                  "value": "R$ 99,90"
+                },
+                {
+                  "label": "CECILIAMC (7%)",
+                  "value": "− R$ 6,99",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o cupom",
+              "totalValue": "R$ 92,91",
+              "note": "Os três itens avulsos somam R$ 139,70 e, com o cupom, R$ 129,92."
+            },
+            {
+              "label": "Kit Tratamento Completo",
+              "lines": [
+                {
+                  "label": "Cinco itens, com sérum e spray",
+                  "value": "R$ 159,90"
+                },
+                {
+                  "label": "CECILIAMC (7%)",
+                  "value": "− R$ 11,19",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o cupom",
+              "totalValue": "R$ 148,71",
+              "note": "Os cinco avulsos somam R$ 209,50 e, com o cupom, R$ 194,83."
+            }
+          ]
+        },
+        "postParagraphs": [
+          "O Kit Diário, depois do cupom, fica R$ 6,09 abaixo do frete grátis no Sudeste: quem mora lá e quer o kit precisa completar a sacola. O spray sozinho não chega ao mínimo de nenhuma região."
+        ]
+      },
+      {
+        "heading": "Qual item da Absolut One levar",
+        "paragraphs": [
+          "Quem quer um item só começa pelo spray de 200 ml, sem enxágue e por R$ 39,90. Quem já usa shampoo e condicionador e quer um passo a mais olha a máscara ou o Absolut Oil; o de 7 ml, a R$ 6,99, é a forma de testar o óleo antes do de 60 ml."
+        ],
+        "emphasis": "Antes de fechar um kit, some os avulsos no carrinho. Se a soma ficar abaixo do kit, leve os avulsos.",
+        "links": [
+          {
+            "label": "Ir para a Prohall com o CECILIAMC",
+            "href": "https://lojaprohall.com.br/",
+            "sponsored": true
+          },
+          {
+            "label": "Ver o cupom Prohall",
+            "href": "/cupons/prohall"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Prohall? O CECILIAMC, com até 10% OFF no site oficial, digitado no campo “Código de desconto” do checkout.",
+          "Precisa enxaguar a máscara em spray? Não. A página pede a aplicação nos fios úmidos, sem enxágue.",
+          "Pode usar no cabelo seco ou na raiz? A página descreve a aplicação em fios limpos e úmidos, do comprimento às pontas, e pede que se evite a raiz.",
+          "Protege até quantos graus? A página não informa a temperatura máxima da proteção térmica em °C. Ela diz só que protege contra secador, prancha e modeladores.",
+          "Qual é a composição completa? A página não publica a lista completa de ingredientes. Cita ácido lático e pantenol, sem concentração."
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": 1663,
+    "slug": "prohall-tem-formol",
+    "locale": "pt",
+    "title": "Progressiva Prohall tem formol?",
+    "seoTitle": "Progressiva Prohall tem formol? Veja o que a marca diz",
+    "type": "Guia Prático",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O que a Prohall diz sobre formol na Select One, na Burix One e no BTX, o que as páginas deixam de fora e como conferir os ativos no rótulo do frasco que chega.",
+    "metaDescription": "Com o CECILIAMC, até 10% OFF na Prohall. A marca diz que Select One, Burix One e BTX não têm formol; veja o que cada página diz.",
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/prohall/prohall-tem-formol-capa.webp",
+    "imageAlt": "Capa do guia “Progressiva Prohall tem formol?”, com o logo da Prohall e a pergunta em destaque.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você quer saber o que cada página da Prohall diz sobre formol e como conferir o rótulo antes de aplicar.",
+        "Você já tem um cabeleireiro e quer levar a pergunta pronta para a conversa."
+      ],
+      "skipIf": [
+        "Você espera uma resposta completa: nenhuma página da Prohall publica a lista de ingredientes inteira.",
+        "Você pretende aplicar em casa sem ler o rótulo e sem fazer o teste antes."
+      ]
+    },
+    "cta": {
+      "text": "Se você já escolheu a linha, abra o site oficial da Prohall pelo botão e digite CECILIAMC em “Código de desconto”, no checkout.",
+      "label": "Ir para a Prohall",
+      "url": "https://lojaprohall.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIAMC",
+    "affiliate": "prohall",
+    "editorialNote": "Podemos receber comissão pelo cupom da Prohall. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "select-one-como-usar"
+      },
+      {
+        "slug": "select-one-ou-burix-one"
+      },
+      {
+        "slug": "btx-blend-repair-prohall-como-usar"
+      },
+      {
+        "slug": "prohall-e-boa"
+      },
+      {
+        "slug": "prohall-ou-borabella"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Prohall diz que a Select One, a Burix One e o BTX Blend Repair não têm formol, e a página da Select Blond não fala do assunto. Nenhuma página publica a composição completa, e a declaração da marca não substitui a conferência. Antes de aplicar, leia a linha de ativos no rótulo do frasco ou pergunte à loja."
+        ]
+      },
+      {
+        "heading": "O que cada linha declara sobre formol",
+        "paragraphs": [
+          "Estas são as frases das páginas dos produtos, lidas em 4 de dezembro de 2026. Aspas são da loja."
+        ],
+        "comparisonTable": {
+          "caption": "O que a página de cada produto diz sobre formol.",
+          "headers": [
+            "Produto",
+            "O que a página diz"
+          ],
+          "rows": [
+            [
+              "Select One, em 120 ml, 300 ml e 1 L",
+              "Na pergunta “Tem formol na fórmula?”, a página responde: “Não. A Select One não é formulada com formol (formaldeído).”"
+            ],
+            [
+              "Burix One, em 120 ml, 300 ml e 1 L",
+              "A descrição diz “Liso real sem formol”. As perguntas frequentes não falam do assunto."
+            ],
+            [
+              "BTX Blend Repair, em 300 g e 1 kg",
+              "A descrição diz “fibra reparada sem formol”, e os selos trazem “Sem formol”. Na pergunta sobre ativos, a página diz “sem ativos nocivos”, sem dizer quais."
+            ],
+            [
+              "Select Blond, em 120 ml",
+              "A página não fala de formol."
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Nenhuma dessas frases é nossa. Não analisamos a fórmula de nenhum desses produtos."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/prohall/prohall-e-boa-select-one-1l.webp",
+            "alt": "Frasco branco de 1 litro do Select One da Prohall, com rótulo azul e a indicação de uso profissional, em foto oficial da loja",
+            "caption": "Select One Um Só Passo 1 L. O rótulo traz a indicação de uso profissional. Foto: Prohall.",
+            "objectFit": "square",
+            "href": "https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850"
+          }
+        ]
+      },
+      {
+        "heading": "O que a página não mostra",
+        "paragraphs": [
+          "Nenhuma das páginas traz a lista completa de ingredientes. Cada uma cita alguns ativos e nada mais: a Burix One fala de buriti, Lumini System, ácido tanino e biotina; o BTX, de colágeno hidrolisado, ácido lático, óleo de coco e Lumini System; a Select One, de Lumini System, colágeno, ácido lático e óleo de coco.",
+          "Um ativo citado não mostra o resto da fórmula. Por isso a frase “sem formol” diz o que a marca escreveu, e nada além disso. Para a composição do produto que você tem em mãos, o caminho é o rótulo do frasco."
+        ]
+      },
+      {
+        "heading": "Progressiva ou selagem?",
+        "paragraphs": [
+          "As páginas respondem a pergunta de jeitos diferentes. Na Select One, a Prohall diz que o produto é “um alinhamento antifrizz de um passo só”, e que o alisamento “vem do conjunto”: a máscara, a escova e a prancha. A mesma página diz que o resultado depende da sua curvatura, do diagnóstico do profissional e da quantidade de calor.",
+          "Do BTX Blend Repair, a página diz que ele “sela as cutículas” e deixa os fios alinhados. O uso também muda: a Select One pede aplicação por cabeleireiro habilitado, e o BTX se lava com shampoo de limpeza profunda, entra mecha a mecha, age de 40 a 60 minutos e sai no enxágue."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/prohall/black-friday-prohall-btx-blend-repair-300g.webp",
+            "alt": "Pote branco de 300 gramas do Btx Blend Repair da Prohall, com rótulo verde, em foto oficial da loja",
+            "caption": "Btx Capilar Orgânico Blend Repair 300 g, da Prohall. Foto: Prohall.",
+            "objectFit": "square",
+            "href": "https://lojaprohall.com.br/products/btx-capilar-organico-blend-repair-300g"
+          }
+        ]
+      },
+      {
+        "heading": "Como conferir no rótulo do frasco",
+        "paragraphs": [
+          "A página ajuda a escolher, mas o frasco é o que vai para o seu cabelo. Ao receber o produto, confira:"
+        ],
+        "bullets": [
+          "O nome e o tamanho: o rótulo precisa bater com a linha que você escolheu.",
+          "A linha de ativos ou a lista de ingredientes. Procure os ativos que a página cita e veja se estão lá.",
+          "A indicação de uso profissional e as advertências.",
+          "O modo de uso. Select One, Burix One e Select Blond pedem pausa de 60 a 90 minutos e prancha de até 230 °C, ou 180 °C no cabelo descolorido. O BTX pede de 40 a 60 minutos.",
+          "Se a linha de ativos não estiver no rótulo, ou se algo não bater com a página, pergunte à loja antes de aplicar."
+        ]
+      },
+      {
+        "heading": "Teste de mecha e de alergia antes",
+        "paragraphs": [
+          "A maioria das páginas pede algum teste antes da aplicação. A Select One pede o teste de mecha e o de sensibilidade, e a página diz que o produto não é hipoalergênico. A Select Blond pede o teste de alergia e o de mechas.",
+          "A Burix One descreve o teste de contato: aplique um pouco no antebraço ou atrás da orelha e espere 20 minutos antes de seguir.",
+          "Se você está grávida ou amamentando, fale com o seu médico antes de aplicar."
+        ]
+      },
+      {
+        "heading": "Como pagar menos com o CECILIAMC",
+        "paragraphs": [
+          "O CECILIAMC dá até 10% OFF na Prohall. Nos nossos testes, o código deu 7%. Digite-o no checkout, em “Código de desconto”, e confira o desconto no resumo do pedido."
+        ],
+        "links": [
+          {
+            "label": "Ver o cupom Prohall",
+            "href": "/cupons/prohall"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A Prohall tem formol? A Prohall diz que a Select One, a Burix One e o BTX Blend Repair não têm formol, em frases das próprias páginas. A página da Select Blond não fala do assunto, e nenhuma publica a composição completa.",
+          "O botox ou BTX da Prohall tem formol? A página do BTX Blend Repair diz “fibra reparada sem formol” e “sem ativos nocivos”, sem listar os ativos. Confira a linha de ativos no rótulo do frasco.",
+          "A Burix One tem formol? A descrição diz “Liso real sem formol”, em todos os tamanhos. As perguntas frequentes não falam do assunto, e a lista completa não está na página.",
+          "A Select Blond tem formol? A página não fala de formol. Ela pede teste de alergia e de mechas antes de aplicar, e a linha de ativos do rótulo é o lugar para conferir.",
+          "A Select One é progressiva ou selagem? A Prohall diz que a Select One é “um alinhamento antifrizz de um passo só”, e diz que o BTX Blend Repair “sela as cutículas”.",
+          "Grávida pode usar? Fale com o seu médico antes de aplicar. As páginas da Select One e da Burix One pedem a mesma coisa."
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": 1664,
+    "slug": "prohall-ou-borabella",
+    "locale": "pt",
+    "title": "Prohall ou Borabella: Select One ou Não Chore Mais?",
+    "seoTitle": "Prohall ou Borabella: Select One ou Não Chore Mais?",
+    "type": "Comparativo",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "A Select One, da Prohall, e a Não Chore Mais, da Borabella, lado a lado: para qual cor de cabelo, quanto tempo de pausa, a temperatura da prancha e quanto custa.",
+    "metaDescription": "Com o CECILIAMC, até 10% OFF na Prohall. Select One ou Não Chore Mais, da Borabella: a cor do cabelo decide, e a Borabella custa menos.",
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
+    "imageAlt": "Capa do comparativo entre a Select One, da Prohall, e a Não Chore Mais, da Borabella, com a pergunta “Prohall ou Borabella?”.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Seu cabelo é descolorido ou platinado e um cabeleireiro vai aplicar a Select One."
+      ],
+      "skipIf": [
+        "Você quer pagar menos e o cabelo é escuro ou loiro até o tom 8.",
+        "Você pretende aplicar sozinha: a Select One não é para uso em casa, e a Não Chore Mais também tem protocolo profissional."
+      ]
+    },
+    "cta": {
+      "text": "Se a comparação ajudou, abra o site oficial da Prohall pelo botão e digite CECILIAMC em “Código de desconto”, no checkout.",
+      "label": "Ir para a Prohall",
+      "url": "https://lojaprohall.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIAMC",
+    "affiliate": "prohall",
+    "editorialNote": "Podemos receber comissão pelo cupom da Prohall. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "select-one-como-usar"
+      },
+      {
+        "slug": "select-one-ou-burix-one"
+      },
+      {
+        "slug": "prohall-tem-formol"
+      },
+      {
+        "slug": "prohall-ou-forever-liss"
+      },
+      {
+        "slug": "prohall-ou-cadiveu"
+      },
+      {
+        "slug": "prohall-e-boa"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Se o seu cabelo é platinado ou muito claro, leve a Select One ao cabeleireiro, porque a Prohall orienta esse uso. Para cabelo escuro ou loiro até o tom 8, a Não Chore Mais também serve e custa menos. O CECILIAMC dá até 10% OFF na Prohall."
+        ]
+      },
+      {
+        "heading": "A cor do cabelo decide primeiro",
+        "paragraphs": [
+          "A pergunta que mais aparece é qual das duas alisa mais. Só que a resposta começa antes, na cor do fio e na química que ele já levou. Cabelo platinado, mecha clareada ou fio que já passou por descoloração pedem um produto que a marca indique para isso.",
+          "A Select One diz que combina com cabelo com química, mechas ou descolorido, e pede que quem vai colorir ou descolorir faça isso antes e espere de 15 a 30 dias. A Não Chore Mais atende todas as cores, mas no loiro e nas mechas só até o tom 8. É esse limite que separa as duas na prática."
+        ]
+      },
+      {
+        "heading": "O que muda na aplicação",
+        "paragraphs": [
+          "A tabela mostra o que cada página declara. Dois pontos pesam no salão: a Borabella não informa a temperatura da prancha, e a Select One dá o teto de calor por tipo de cabelo. Quem aplica precisa desse dado antes de encostar a prancha."
+        ],
+        "comparisonTable": {
+          "caption": "O que cada página declara sobre a aplicação.",
+          "headers": [
+            "Item",
+            "Select One (Prohall)",
+            "Não Chore Mais (Borabella)"
+          ],
+          "rows": [
+            [
+              "Como a marca descreve",
+              "Alinhamento antifrizz de um passo só",
+              "Progressiva alisante"
+            ],
+            [
+              "Cabelo loiro",
+              "Serve para descolorido e platinado, com prancha até 180 °C",
+              "Todas as cores; no loiro e nas mechas, só até o tom 8"
+            ],
+            [
+              "Pausa",
+              "60 a 90 minutos",
+              "40 a 70 minutos"
+            ],
+            [
+              "Prancha",
+              "10 a 15 passadas; até 230 °C no cabelo resistente",
+              "10 a 20 passadas; a página não dá a temperatura"
+            ],
+            [
+              "Duração que a marca informa",
+              "3 a 5 meses",
+              "Até 4 meses"
+            ],
+            [
+              "Formol",
+              "A Prohall diz que não tem",
+              "A marca diz “sem formol”"
+            ],
+            [
+              "Ativos citados",
+              "Lumini System, colágeno, ácido lático e óleo de coco",
+              "BioComplex (ácido hialurônico, glutâmico e aspártico), 19 aminoácidos, proteína da seda, óleos de coco e de ojon"
+            ],
+            [
+              "Quem aplica",
+              "Cabeleireiro habilitado; a marca diz que não é para uso em casa",
+              "Protocolo profissional"
+            ],
+            [
+              "Depois da prancha",
+              "Equalize Mask",
+              "NeutraQuimic"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Qual alisa mais?",
+        "paragraphs": [
+          "Nenhuma das duas marcas compara o próprio resultado com o do concorrente, e nenhuma página traz dado que diga qual deixa o fio mais liso. Quem decide é o cabelo. Na Select One, a Prohall diz que o resultado depende da curvatura, do calor (temperatura e número de passadas) e do conjunto de máscara, escova e prancha.",
+          "Por isso, a conta prática é o teste de mecha. Um teste feito pelo cabeleireiro, no seu fio, mostra mais que qualquer tabela."
+        ]
+      },
+      {
+        "heading": "Quanto custa cada uma",
+        "paragraphs": [
+          "Os preços da Prohall são de campanha e foram lidos em 4 de dezembro de 2026. Com o CECILIAMC, a conta usa 7%, o desconto que apareceu nos nossos testes de checkout. O cupom diz até 10% OFF, e o valor exato aparece no resumo do seu pedido.",
+          "A Borabella custa menos em todos os tamanhos. Os preços dela são da revenda que o site oficial indica no botão “Quero comprar”, sem cupom. Os tamanhos não são iguais (120 ml contra 90 ml, 300 ml contra 350 ml), por isso a tabela traz também o preço por ml."
+        ],
+        "comparisonTable": {
+          "caption": "Select One com o CECILIAMC (7%, nos nossos testes) e Não Chore Mais na revenda. Sem frete.",
+          "headers": [
+            "Tamanho",
+            "Select One, com 7%",
+            "Por ml da Select One",
+            "Não Chore Mais (passo 2)",
+            "Por ml da Não Chore Mais"
+          ],
+          "rows": [
+            [
+              "Pequeno",
+              "120 ml: R$ 51,06 (de R$ 54,90)",
+              "R$ 0,43",
+              "90 ml: R$ 23,45",
+              "R$ 0,26"
+            ],
+            [
+              "Médio",
+              "300 ml: R$ 102,21 (de R$ 109,90)",
+              "R$ 0,34",
+              "350 ml: R$ 56,18",
+              "R$ 0,16"
+            ],
+            [
+              "Grande",
+              "1 L: R$ 251,01 (de R$ 269,90)",
+              "R$ 0,25",
+              "1 L: R$ 153,81",
+              "R$ 0,15"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/prohall/black-friday-prohall-select-one-1l.webp",
+            "alt": "Pote de 1 litro da Select One, da Prohall, em foto oficial da loja",
+            "caption": "Select One de 1 L, da Prohall. Foto: Prohall.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://lojaprohall.com.br/products/select-one-um-so-passo-1l-344426850"
+          }
+        ],
+        "postParagraphs": [
+          "A tabela compara só o passo 2, que é o tratamento. O shampoo antirresíduos do passo 1 vem à parte, ou no kit de 2 × 350 ml com os dois, que custa R$ 89,58. Frete não entra na conta: na Prohall, o grátis começa em R$ 99 no Sudeste e em R$ 199 no Norte e no Nordeste."
+        ]
+      },
+      {
+        "heading": "Tem formol?",
+        "paragraphs": [
+          "As duas marcas dizem que não têm formol. A Prohall escreve nas perguntas frequentes da Select One que a fórmula não é feita com formol (formaldeído), e a Borabella diz “sem formol” na página. Nenhuma das duas páginas publica a lista completa de ingredientes: o que aparece são os ativos citados na tabela.",
+          "Dizer que não tem formol não basta para decidir. A Select One pede teste de mecha e de sensibilidade antes de aplicar, por ser de uso profissional e não hipoalergênico. Leia também a linha de ativos e as advertências do frasco que chegar, e veja o que as páginas dizem em [Prohall tem formol?](/reviews/prohall-tem-formol)."
+        ]
+      },
+      {
+        "heading": "Quem vai aplicar decide",
+        "paragraphs": [
+          "As duas marcas indicam aplicação profissional. Quando o cabelo vai ao salão, a pergunta mais útil é qual dos dois produtos o profissional sabe usar bem."
+        ],
+        "emphasis": "Vai fazer no salão? Pergunte antes com qual das duas o cabeleireiro trabalha. A prática dele com o produto pesa mais que a diferença entre os frascos."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual alisa mais? Nenhuma das duas páginas compara resultado. O que decide é a curvatura do fio, o calor usado e o teste de mecha feito pelo cabeleireiro.",
+          "Qual dura mais? A Select One tem 3 a 5 meses, e a Não Chore Mais, até 4 meses. Os dois números vêm das marcas, e não há comparação entre eles.",
+          "Posso passar em cabelo descolorido? A Select One serve para descolorido e platinado, com prancha de no máximo 180 °C nesse caso. Pela página da Não Chore Mais, o loiro vai só até o tom 8: descolorido mais claro que isso fica fora dela.",
+          "Posso aplicar em casa? Não, pela indicação das duas. A Prohall diz que a Select One não é para uso em casa, e a Borabella indica protocolo profissional.",
+          "Grávida pode usar? Se estiver grávida ou amamentando, fale com o seu médico antes."
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
   }
 ];
 
