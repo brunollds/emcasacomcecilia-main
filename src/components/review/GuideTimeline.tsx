@@ -17,6 +17,7 @@ export interface GuideTimelineProps {
   affiliate?: string;
   storeBrand?: string;
   multiStores?: MultiStores;
+  emphasisAuthor?: string;
   locale?: Locale;
 }
 
@@ -56,6 +57,7 @@ export function GuideTimeline({
   affiliate,
   storeBrand,
   multiStores,
+  emphasisAuthor,
   locale = 'pt',
 }: GuideTimelineProps): React.ReactElement | null {
   const [activeIndex, setActiveIndex] = useState<number>(0);
@@ -172,6 +174,7 @@ export function GuideTimeline({
                 affiliate={affiliate}
                 storeBrand={storeBrand}
                 multiStores={multiStores}
+                emphasisAuthor={emphasisAuthor}
                 locale={locale}
               />
             </section>
