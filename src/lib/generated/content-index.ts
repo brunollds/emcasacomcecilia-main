@@ -257986,6 +257986,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "baw-clothing-e-confiavel"
+      },
+      {
+        "slug": "baw-clothing-e-boa"
+      },
+      {
+        "slug": "tabela-medidas-baw"
       }
     ],
     "contentSections": [
@@ -258022,8 +258028,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do nosso teste",
         "paragraphs": [
-          "Em 16 de novembro de 2026, montamos um carrinho com duas camisetas. A [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) estava pelo preço cheio de R$ 89,00, e a [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), em promoção, de R$ 89,00 por R$ 59,00. O código tirou R$ 14,80 dos R$ 148,00 em produtos, deixando R$ 133,20 antes do frete.",
-          "São 10% sobre os produtos do carrinho, inclusive sobre a camiseta que já estava em promoção. O código vale em todo o site, e o valor descontado aparece na linha Cupom antes do pagamento."
+          "Em 05/12, testamos o código em dois carrinhos no site oficial. Com uma única [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220) em promoção de R$ 89,00 por R$ 69,00, o BAWEMCASACOMCECILIA tirou R$ 6,90 (10%) e reduziu o pedido a R$ 62,10 antes do frete. Em seguida, num carrinho da Cyber Week com uma baby look de R$ 99,00 e a Goth 3.0 (que caiu de R$ 69,00 para R$ 48,30 pelos 30% OFF na segunda peça, subtotal de R$ 147,30), a linha Cupom abateu mais R$ 16,80 e deixou R$ 130,50.",
+          "Na leitura anterior, de 16/11 (reproduzida no print e na tabela abaixo), o carrinho tinha a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) a R$ 89,00 e a Goth 3.0 a R$ 59,00: os R$ 148,00 caíram para R$ 133,20 (- R$ 14,80, 10%). O valor descontado aparece sempre na linha Cupom antes do pagamento."
         ],
         "images": [
           {
@@ -258081,9 +258087,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Frete e pagamento",
         "paragraphs": [
-          "O cupom não dá frete grátis. O frete sai pelo CEP, à parte do desconto: no teste, para um CEP da cidade de São Paulo, ficou em R$ 10,62. Segundo a página de entrega da loja, o prazo conta a partir do faturamento do pedido.",
-          "Para comparar com outra loja, olhe o total entregue: produtos, já com o cupom, mais o frete do seu CEP.",
-          "No cartão, a BAW parcela em até 10 vezes sem juros, com parcela mínima de R$ 50. O cupom vale em todas as formas de pagamento."
+          "O cupom não dá frete grátis. Embora a faixa da vitrine anuncie frete grátis a partir de R$ 399, a página de entrega não publica condições e, nos nossos testes para São Paulo em 05/12, a Loggi cobrou R$ 10,58 num pedido de R$ 130,50 e R$ 17,60 mesmo num carrinho de R$ 486,90 após o cupom. Segundo a política da loja, o prazo conta a partir do faturamento.",
+          "Para comparar com outra loja, olhe o total entregue: produtos, já com o cupom, mais o frete cotado pelo seu CEP no carrinho.",
+          "No cartão, a BAW parcela em até 10 vezes sem juros, com parcela mínima de R$ 50, e oferece 5% OFF no Pix. As fichas também exibem o programa BAWPOINTS (10% de cashback em pontos para compras futuras, sem confirmação na página sobre acumular o resgate com cupom)."
         ]
       },
       {
@@ -258110,11 +258116,13 @@ const reviewsChunk1: unknown[] = [
           "Onde coloco o cupom na BAW? No carrinho do site oficial, no campo “Cupom de desconto”, ao lado do resumo do pedido. Digite BAWEMCASACOMCECILIA e confirme pela seta.",
           "O cupom BAW vale para quem já é cliente? Vale. O BAWEMCASACOMCECILIA serve para a primeira compra e para as seguintes.",
           "O cupom soma com peça em promoção? Sim. No nosso teste, os 10% entraram também sobre uma camiseta que já estava em promoção.",
-          "O cupom dá frete grátis? Não. O frete sai pelo CEP, à parte do desconto.",
+          "O cupom dá frete grátis? Não. A vitrine anuncia frete grátis a partir de R$ 399, mas no nosso teste acima desse valor o carrinho seguiu cobrando a transportadora; confira sempre pelo CEP.",
           "O cupom vale no Mercado Livre? Não. O código vale no site oficial e no aplicativo da BAW; em marketplace, vale o preço do anúncio."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 987,
@@ -258131,7 +258139,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -258143,8 +258151,8 @@ const reviewsChunk1: unknown[] = [
     "title": "Black Friday BAW 2026: o que vale a pena e como o cupom entra",
     "seoTitle": "Black Friday BAW 2026: o que comprar e cupom de 10%",
     "type": "Guia de Black Friday",
-    "description": "A campanha já está no site da BAW Clothing, sem data de fim publicada. Sete peças, o preço de cada uma com o código e o que conferir antes de fechar o carrinho.",
-    "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW e soma com a Black Friday 2026: no teste, entrou em peça já em promoção. Veja sete peças e o que conferir.",
+    "description": "A campanha segue no site da BAW Clothing em ritmo de Cyber Week, sem data de fim publicada. Cinco peças, o preço com o código e o que conferir no carrinho.",
+    "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW e soma com a Cyber Week e a Black Friday 2026. Veja cinco peças em estoque, o teste do código e o frete.",
     "image": "/images/reviews/baw/black-friday-baw-capa-v2.webp",
     "imageAlt": "Modelo com a calça Track BAW Tag amarelo-lima, recortada de imagem oficial da BAW e montada em uma cena urbana ilustrativa. A capa traz o logo BAW Clothing, a chamada “Black Friday — O que vale?” e o cupom BAWEMCASACOMCECILIA.",
     "decision": {
@@ -258173,44 +258181,56 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "baw-clothing-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "baw-clothing-e-boa"
+      },
+      {
+        "slug": "tabela-medidas-baw"
+      },
+      {
+        "slug": "tenis-baw-e-bom"
+      },
+      {
+        "slug": "baw-ou-carnan"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Vale, sim: a Black Friday da BAW Clothing compensa quando a peça traz medidas na descrição e está no seu tamanho, com vitrine até 80% OFF e “pague 3, leve 4” no site todo, sem data de fim. O [cupom BAW](/cupons/baw) BAWEMCASACOMCECILIA dá 10% OFF em cima das promoções, entra junto com o leve 4 e soma com os 5% do Pix; veja sete peças abaixo."
+          "Vale, sim, para quem acha a peça com as medidas na descrição e no seu tamanho. Em 05/12, a BAW seguia na Cyber Week, com até 80% OFF e mais 30% na segunda peça. O [cupom BAW](/cupons/baw) BAWEMCASACOMCECILIA tira mais 10%, somou com o desconto da segunda peça no nosso teste e vale junto com os 5% do Pix."
         ]
       },
       {
         "heading": "A Black Friday da BAW já começou?",
         "paragraphs": [
-          "Já. O menu do site tem o item Black Friday, e o banner da home anuncia “Black Friday até 80% OFF”, com camisetas, moletons e outras peças em preço promocional. Os moletons aparecem com até 50% de desconto na vitrine. Na semana da Black Friday, o banner da campanha passou a anunciar “Black Week, até 80% OFF, pague 3, leve 4, no site todo”.",
-          "A loja não publica regulamento nem datas de início e de fim. Como a campanha pode mudar sem aviso, o preço que vale é o da página no dia da compra.",
-          "A faixa do site informa frete grátis a partir de R$ 399, 5% OFF no Pix e parcelamento em até 10x sem juros."
+          "Sim, e em dezembro emendou na Cyber Week. Na leitura da vitrine, o menu principal do site continuava destacando o item Black Friday (que leva à coleção “A última Black Friday da BAW”), enquanto o banner principal anunciava “Cyber Week: até 80% OFF + 30% OFF na segunda peça”. Na semana de 25/11, a vitrine havia passado pelo formato “Black Week, até 80% OFF, pague 3, leve 4”.",
+          "A loja não publica regulamento nem datas de início e de fim. Como a mecânica muda sem aviso, o preço e o desconto automático que valem são os do seu carrinho no momento da compra.",
+          "A faixa da vitrine anuncia frete grátis a partir de R$ 399, primeira troca grátis, 5% OFF no Pix e parcelamento em até 10x sem juros (parcela mínima de R$ 50). Porém, a política de entrega não traz regra para essa gratuidade e, no nosso teste com R$ 486,90 após o cupom para São Paulo, o carrinho cobrou R$ 17,60 de frete pela Loggi."
         ]
       },
       {
         "heading": "O cupom soma com a Black Friday?",
         "paragraphs": [
-          "Soma. Em 16 de novembro de 2026, montamos um carrinho com a [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), que estava na campanha de R$ 89,00 por R$ 59,00, e a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255), a R$ 89,00. O BAWEMCASACOMCECILIA tirou R$ 14,80 dos R$ 148,00 em produtos, deixando R$ 133,20 antes do frete: os 10% entraram também sobre a peça em promoção.",
-          "Com o “pague 3, leve 4” no ar, repetimos o teste com quatro camisetas BR Regular, uma de R$ 69,00 e três de R$ 79,00: R$ 306,00 na vitrine. O total ficou em R$ 213,30 antes do frete: a de R$ 69,00 saiu de graça e o código tirou 10% das outras três, R$ 23,70 sobre R$ 237,00. Na tela, a peça grátis aparece a R$ 6,90 e a linha do cupom mostra R$ 30,60; o total é o mesmo. Com três camisetas, sem peça grátis, o código tirou os 10% exatos: R$ 22,70 sobre R$ 227,00.",
-          "No Pix, a BAW dá 5% de desconto, que soma com o código. São dois descontos separados. O passo a passo do campo está em [como usar o cupom BAW](/reviews/cupom-baw-como-usar), e as condições do código, na página do cupom BAW Clothing."
+          "Soma. Em 05/12, testamos o BAWEMCASACOMCECILIA em dois cenários da Cyber Week. Sozinha no carrinho, a [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), em promoção de R$ 89,00 por R$ 69,00, caiu para R$ 62,10 (- R$ 6,90, 10% exatos). Já num carrinho com uma baby look de R$ 99,00 e a Goth 3.0 (reduzida automaticamente de R$ 69,00 para R$ 48,30 pelos 30% OFF na segunda peça, subtotal de R$ 147,30), o código tirou mais R$ 16,80 (10% calculados sobre os R$ 168,00 antes do abatimento da segunda peça) e deixou R$ 130,50 antes do frete.",
+          "Em novembro, o código também havia entrado nas fases anteriores da campanha: em 16/11 reduziu um carrinho de R$ 148,00 para R$ 133,20 (- R$ 14,80) e, em 25/11, acumulou com o “pague 3, leve 4” (quatro camisetas de R$ 306,00 na vitrine saíram por R$ 213,30 com a quarta peça grátis e os 10% sobre as outras três).",
+          "No Pix, a BAW anuncia 5% de desconto, separado do cupom. O passo a passo do campo está em [como usar o cupom BAW](/reviews/cupom-baw-como-usar), e as condições atualizadas, na [página do cupom BAW Clothing](/cupons/baw)."
         ]
       },
       {
-        "heading": "O que vale a pena: sete peças",
+        "heading": "O que vale a pena: cinco peças",
         "paragraphs": [
-          "Escolhemos sete peças, uma por tipo de compra, com uma alternativa quando a loja tem. As camisetas e os moletons estão na página da campanha; a calça, o infantil e o tênis estavam com preço promocional nas categorias da loja.",
-          "O quadro no fim do capítulo traz três preços de cada uma: o da vitrine, o com o código e o só com o Pix. Os dois últimos são contas nossas sobre o preço lido, 10% a menos e 5% a menos. O valor com os dois descontos juntos sai do seu carrinho.",
+          "Selecionamos cinco peças em estoque na leitura de 05/12, cobrindo camiseta regular, camiseta oversized, moletom e calça, com alternativas da própria loja quando faz sentido.",
+          "O quadro no fim do capítulo traz três preços de cada uma: o da vitrine nessa leitura, o cálculo com os 10% do código e o cálculo só com os 5% do Pix. Se você levar duas ou mais peças elegíveis aos 30% na segunda peça, o resumo do carrinho mostra os descontos combinados.",
           "O que está aqui vem da página de cada peça: composição e medidas quando a loja publica, e o aviso quando a descrição está vazia."
         ]
       },
       {
         "heading": "Camiseta Regular Goth 3.0",
         "paragraphs": [
-          "É uma das peças do nosso teste e a camiseta estampada de menor preço entre as que lemos: R$ 59,00, de R$ 89,00, na cor preta.",
-          "A descrição mostrava “Não há descrição para este produto”, sem composição nem medidas. Se você quer conferir o tamanho antes da primeira compra, a [Regular Selfie Logo](https://www.bawclothing.com.br/produto/camiseta-regular-selfie-logo-153490) publica as medidas de cada tamanho. Na cor off white desta seleção, ela fica R$ 27 a mais com o cupom."
+          "É a camiseta estampada do nosso teste de carrinho: na leitura da Cyber Week saía por R$ 69,00 (de R$ 89,00) nas cores branca e preta.",
+          "A descrição continuava vazia (“Não há descrição para este produto”), sem composição nem medidas. Se você quer conferir o tamanho em centímetros antes da primeira compra, a [Regular Selfie Logo](https://www.bawclothing.com.br/produto/camiseta-regular-selfie-logo-153490) publica a tabela da peça e estava pelo mesmo valor de R$ 69,00 na mesma leitura."
         ],
         "images": [
           {
@@ -258226,9 +258246,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Camiseta Regular Selfie Logo",
         "paragraphs": [
-          "Na cor off white, estava a R$ 89,00, de R$ 129,00. Outra cor aparecia a R$ 79,00.",
+          "Na cor off white, caiu para R$ 69,00 (de R$ 129,00) na leitura da Cyber Week.",
           "A loja descreve “camiseta regular de algodão com modelagem reta” e publica as medidas de cada tamanho: no M, 70 cm de comprimento e 54 cm de tórax. Para a primeira compra na marca, é a regular em que dá para conferir a medida antes.",
-          "A [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255), a outra peça do nosso teste, estava a preço cheio, R$ 89,00 na cor testada, e com a descrição vazia. Nela, o único desconto foi o do código: R$ 80,10."
+          "Outra opção regular em oferta nessa leitura era a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255), de R$ 109,00 por R$ 79,00 (R$ 71,10 com o código), mas com descrição vazia."
         ],
         "images": [
           {
@@ -258244,7 +258264,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Camiseta Oversized BAW Subscript",
         "paragraphs": [
-          "Na cor off white, estava pelo mesmo preço de uma regular em oferta: R$ 89,00, de R$ 159,00.",
+          "Na cor off white, estava a R$ 99,00, de R$ 159,00, na leitura da Cyber Week.",
           "A página diz “camiseta oversized de algodão com modelagem reta” e traz as medidas. No M, são 72 cm de comprimento e 61 cm de tórax, contra 70 cm e 54 cm da Regular Selfie Logo. Quer camiseta larga? Compare essas medidas com uma camiseta sua, sem deduzir pela palavra oversized."
         ],
         "images": [
@@ -258261,9 +258281,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Moletom Basic Label",
         "paragraphs": [
-          "Na cor azul-escuro, estava a R$ 139,00, de R$ 249,00. Outras cores apareciam a R$ 179,00, então o preço depende da cor.",
+          "Na cor azul-escuro (e na verde), estava a R$ 199,00, de R$ 249,00, na leitura da Cyber Week.",
           "A loja descreve “capuz forrado com ajuste por cordões”, bolso canguru e punhos em tecido canelado, em 50% algodão e 50% poliéster. No M, 74 cm de comprimento e 61 cm de tórax.",
-          "O [Moletom Hoodie BAW Subscript](https://www.bawclothing.com.br/produto/moletom-hoodie-baw-subscript-151918) estava a R$ 179,00, de R$ 349,00, na cor preta: R$ 161,10 com o código ou R$ 170,05 só com o Pix. A descrição informa 100% algodão e, no M, as mesmas medidas de comprimento e tórax do Basic Label. Com o cupom, custa R$ 36 a mais. O Basic Label pede um gasto menor; o Hoodie é a opção para quem procura essa composição."
+          "Na mesma leitura, o [Moletom Hoodie BAW Subscript](https://www.bawclothing.com.br/produto/moletom-hoodie-baw-subscript-151918) também saía a R$ 199,00 (de R$ 349,00) na cor preta: R$ 179,10 com o código ou R$ 189,05 só com o Pix. A descrição informa 100% algodão e, no M, as mesmas medidas de comprimento e tórax do Basic Label. Pelo mesmo preço promocional do dia, o Hoodie entrega tecido 100% algodão."
         ],
         "images": [
           {
@@ -258279,7 +258299,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Calça Track BAW Tag",
         "paragraphs": [
-          "Na cor amarelo flúor, estava a R$ 149,00, de R$ 349,00. Outras cores apareciam a R$ 199,00 e a R$ 219,00.",
+          "Na cor amarelo flúor, seguia a R$ 149,00, de R$ 349,00, na leitura da Cyber Week (na cor preta, saía a R$ 199,00).",
           "É uma jogger de moletom flanelado, 50% algodão e 50% poliéster, com cós de elástico e cordão. A loja fala em moletom “encorpado”, com “proteção térmica para os dias mais frios”: é peça de frio.",
           "Para o calor, a loja tem a [Bermuda Jeans Regular Logo](https://www.bawclothing.com.br/produto/bermuda-jeans-regular-logo-153450), a R$ 129,00, de R$ 199,00 (R$ 116,10 com o código, R$ 122,55 só com o Pix). É 100% algodão, de modelagem reta e comprimento perto do joelho, na numeração 34 a 52.",
           "A calça informa 40 cm de cintura no M, e a bermuda, 68 cm no 34. Como as páginas não explicam como a medida foi tirada, esses números não se comparam. Antes de usar a tabela para escolher o tamanho, confirme com o atendimento da BAW como cada peça foi medida."
@@ -258296,45 +258316,9 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Shorts Reverse Kids",
-        "paragraphs": [
-          "Na linha infantil, estava a R$ 39,00, de R$ 129,00, na cor azul.",
-          "A loja descreve “shorts infantil de algodão e elástico na cintura” e traz as medidas do 04 ao 14. No 04, são 31 cm de comprimento. Criança muda de tamanho rápido: meça um short que serve hoje e compare com a tabela da peça.",
-          "As camisetas BR Kids, como a [Camiseta BR Kids BAW Classic Colors](https://www.bawclothing.com.br/produto/camiseta-br-kids-baw-classic-colors-154188) e a [Camiseta BR Kids Flaming BAW](https://www.bawclothing.com.br/produto/camiseta-br-kids-flaming-baw-154189), estavam pelo mesmo preço, R$ 39,00, sem preço “de”, e com a descrição vazia."
-        ],
-        "images": [
-          {
-            "src": "/images/reviews/baw/black-friday-baw-shorts-reverse-kids.webp",
-            "alt": "Criança com o Shorts Reverse Kids azul-claro da BAW Clothing, da cintura para baixo, em foto oficial da loja",
-            "caption": "Shorts Reverse Kids, na cor azul. Foto: BAW Clothing.",
-            "objectFit": "contain",
-            "aspectRatio": 0.667,
-            "href": "https://www.bawclothing.com.br/produto/shorts-reverse-kids-151314"
-          }
-        ]
-      },
-      {
-        "heading": "Tênis BAW Thunder",
-        "paragraphs": [
-          "Era o tênis de menor preço entre os que lemos: R$ 169,00, de R$ 399,00, no modelo branco da foto.",
-          "A descrição não informa material nem medidas para escolher o número. Antes de comprar, peça à BAW a orientação de tamanho desse modelo, principalmente se você ainda não usa o Thunder. O [guia dos tênis BAW](/reviews/tenis-baw-e-bom) mostra a numeração e o que a ficha de cada modelo informa. A troca é feita por crédito para uma nova compra, e a disponibilidade do número pode mudar.",
-          "Se a sua busca é por um calçado aberto, a [Sandália Linus](https://www.bawclothing.com.br/produto/sandalia-linus-153608), da parceria BAW + Linus, estava a R$ 169,00, de R$ 229,00, na cor amarelo flúor: R$ 152,10 com o código ou R$ 160,55 só com o Pix. A página informa “100% de PVC microexpandido” e traz uma tabela de pé por numeração dupla. É uma opção de sandália e não substitui o Thunder para quem precisa de tênis fechado."
-        ],
-        "images": [
-          {
-            "src": "/images/reviews/baw/black-friday-baw-tenis-thunder.webp",
-            "alt": "Tênis BAW Thunder branco, calçado com meia branca da BAW, em foto oficial da loja",
-            "caption": "Tênis BAW Thunder, na cor branca. Foto: BAW Clothing.",
-            "objectFit": "contain",
-            "aspectRatio": 0.667,
-            "href": "https://www.bawclothing.com.br/produto/tenis-baw-thunder-151236"
-          }
-        ]
-      },
-      {
-        "heading": "As sete peças lado a lado",
+        "heading": "As cinco peças lado a lado",
         "comparisonTable": {
-          "caption": "Preços da cor indicada, sem frete. A coluna do BAWEMCASACOMCECILIA foi calculada com 10% de desconto; a do Pix mostra só os 5% dessa forma de pagamento. O total com cupom e Pix juntos se confere no carrinho.",
+          "caption": "Preços da cor indicada lidos em 05/12/2026, sem frete. A coluna do BAWEMCASACOMCECILIA mostra 10% de desconto e a do Pix, 5% separados.",
           "headers": [
             "Peça",
             "Na vitrine",
@@ -258343,52 +258327,40 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "Camiseta Regular Goth 3.0 (preta)",
-              "R$ 59,00",
-              "R$ 53,10",
-              "R$ 56,05"
+              "Camiseta Regular Goth 3.0 (branca ou preta)",
+              "R$ 69,00",
+              "R$ 62,10",
+              "R$ 65,55"
             ],
             [
               "Camiseta Regular Selfie Logo (off white)",
-              "R$ 89,00",
-              "R$ 80,10",
-              "R$ 84,55"
+              "R$ 69,00",
+              "R$ 62,10",
+              "R$ 65,55"
             ],
             [
               "Camiseta Oversized BAW Subscript (off white)",
-              "R$ 89,00",
-              "R$ 80,10",
-              "R$ 84,55"
+              "R$ 99,00",
+              "R$ 89,10",
+              "R$ 94,05"
             ],
             [
               "Moletom Basic Label (azul-escuro)",
-              "R$ 139,00",
-              "R$ 125,10",
-              "R$ 132,05"
+              "R$ 199,00",
+              "R$ 179,10",
+              "R$ 189,05"
             ],
             [
               "Calça Track BAW Tag (amarelo flúor)",
               "R$ 149,00",
               "R$ 134,10",
               "R$ 141,55"
-            ],
-            [
-              "Shorts Reverse Kids (azul)",
-              "R$ 39,00",
-              "R$ 35,10",
-              "R$ 37,05"
-            ],
-            [
-              "Tênis BAW Thunder (branco)",
-              "R$ 169,00",
-              "R$ 152,10",
-              "R$ 160,55"
             ]
           ]
         },
         "postParagraphs": [
-          "Para a primeira compra na marca, a Regular Selfie Logo e a Oversized BAW Subscript trazem as medidas, e as medidas por tamanho estão na [tabela de medidas BAW](/reviews/tabela-medidas-baw). A Goth 3.0 tem o menor preço entre as camisetas, mas a loja não publica as medidas dela. Para o frio, o Basic Label e a Calça Track. No tênis, peça a orientação de tamanho antes de comprar.",
-          "Os preços mudam durante a campanha e de uma cor para outra. Antes de comprar, compare o da página com o do quadro."
+          "Para a primeira compra na marca, a Regular Selfie Logo e a Oversized BAW Subscript trazem as medidas, e as medidas completas por tamanho estão na [tabela de medidas BAW](/reviews/tabela-medidas-baw). Para o frio, compare a composição do Basic Label com a do Hoodie Subscript. Se procura calçado da marca, veja o que cada ficha informa no [guia dos tênis BAW](/reviews/tenis-baw-e-bom) e no [guia da Sandália Linus + BAW](/reviews/sandalia-linus-baw).",
+          "Os preços e os tamanhos disponíveis mudam ao longo da campanha e de uma cor para outra. Antes de comprar, compare o valor e a grade da página com o quadro."
         ]
       },
       {
@@ -258396,15 +258368,15 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Tamanho.** As medidas ficam na aba “Descrição” de cada peça, quando a loja publica, com o aviso de variação de até 3%. A loja não tem um guia de tamanhos único.",
           "**Cor.** O preço e os tamanhos disponíveis mudam por cor. Confira o seu tamanho na página, na cor que você quer.",
-          "**Total entregue.** O cupom não dá frete grátis: o frete sai pelo CEP. A faixa do site anuncia frete grátis a partir de R$ 399; confira no carrinho se o seu pedido entra. O que se compara é o total, com os produtos já com o desconto e o frete.",
-          "**Pague 3, leve 4.** Nem toda peça entra: no nosso carrinho, uma camiseta de outra linha ficou de fora, e o site não lista quais participam. O carrinho mostra qual peça saiu de graça antes de você pagar.",
+          "**Total entregue.** O cupom não dá frete grátis: o frete sai pelo CEP. Embora a faixa da vitrine anuncie frete grátis a partir de R$ 399, a política de entrega não detalha regras e o nosso teste com R$ 486,90 após o cupom cobrou R$ 17,60 pela Loggi em São Paulo; confira sempre o total entregue no carrinho.",
+          "**Promoção por quantidade.** Na Cyber Week, o carrinho aplicou 30% OFF na segunda peça (em substituição ao “pague 3, leve 4” da semana anterior) e aceitou os 10% do código por cima. Confira o subtotal e a linha Cupom antes de pagar.",
           "**Prazo.** A página de entrega diz que o prazo conta a partir do faturamento e que, “em períodos promocionais, os prazos de envio podem sofrer alterações”."
         ]
       },
       {
         "heading": "Troca ou devolução de compra da campanha",
         "paragraphs": [
-          "Pela política de trocas e devoluções da BAW, lida em 16 de novembro de 2026, você escolhe entre crédito para uma nova compra e devolução com reembolso. A loja não publica uma regra separada para a campanha:"
+          "Pela política de trocas e devoluções da BAW, você escolhe entre crédito para uma nova compra e devolução com reembolso. A loja não publica uma regra separada para a campanha:"
         ],
         "bullets": [
           "**Prazo.** Até 7 dias corridos depois do recebimento, com a peça sem uso, com etiqueta e na embalagem original. Por defeito, até 90 dias corridos.",
@@ -258420,22 +258392,23 @@ const reviewsChunk1: unknown[] = [
         "heading": "E no Mercado Livre?",
         "paragraphs": [
           "O BAWEMCASACOMCECILIA vale no site oficial e no aplicativo da BAW, e é lá que entram os 10% OFF. Em marketplace, como o Mercado Livre, vale o preço do anúncio, sem o código, e não conferimos o preço de nenhuma peça da BAW por lá.",
-          "O frete e a troca que descrevemos neste guia são os do site da BAW: frete pelo CEP, com frete grátis anunciado a partir de R$ 399, e troca ou devolução pela política da loja. Se for comparar com um anúncio, confira a regra de troca dele e some o frete.",
+          "O frete e a troca que descrevemos neste guia são os do site da BAW: frete calculado pelo CEP (mesmo acima dos R$ 399 anunciados na faixa da vitrine, o carrinho cobrou entrega no nosso teste) e troca ou devolução pela política da loja. Se for comparar com um anúncio, confira a regra de troca dele e some o frete.",
           "Para decidir, olhe o total entregue nos dois lugares: no site, o carrinho já mostra o cupom e o frete antes de pagar."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da BAW Clothing? É o BAWEMCASACOMCECILIA, com 10% OFF no site oficial e no aplicativo da marca, somando com os preços promocionais da Black Friday e com os 5% do Pix.",
+          "Qual é o cupom da BAW Clothing? É o BAWEMCASACOMCECILIA, com 10% OFF no site oficial e no aplicativo da marca, somando com os preços promocionais da Black Friday e da Cyber Week e com os 5% do Pix.",
           "O cupom soma com a Black Friday da BAW? Soma. O BAWEMCASACOMCECILIA dá 10% OFF em cima do preço da campanha; no nosso teste, entrou numa camiseta que já estava em promoção.",
-          "O cupom vale no pague 3, leve 4 da BAW? Vale. No nosso teste com quatro camisetas, uma saiu de graça e o BAWEMCASACOMCECILIA tirou 10% das outras três. Nem toda peça entra na promoção: o carrinho mostra qual saiu de graça.",
+          "O cupom soma com os 30% na segunda peça ou combos de campanha? Soma. Na Cyber Week, a segunda peça recebeu 30% OFF automáticos no carrinho e o BAWEMCASACOMCECILIA tirou mais 10% no mesmo pedido, assim como já havia somado no antigo “pague 3, leve 4”. Confira a linha Cupom no resumo antes de pagar.",
           "Quando acaba a Black Friday da BAW? A loja não publica data de fim nem regulamento. Vale o preço da página no dia da compra.",
           "O cupom da Black Friday vale no app? Sim. O código vale no site oficial e no aplicativo da BAW, e entrou nos dois nos nossos testes.",
           "Posso trocar uma peça comprada na Black Friday? Pela política da loja, pode, em até 7 dias corridos do recebimento. A troca vira crédito na loja; para receber o dinheiro de volta, o pedido é de devolução."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 988,
@@ -258453,7 +258426,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -258463,9 +258436,9 @@ const reviewsChunk1: unknown[] = [
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
     "title": "BAW Clothing no Reclame Aqui: quanto tempo a loja leva para responder?",
-    "seoTitle": "BAW Clothing no Reclame Aqui: nota 7,3 e reclamações",
+    "seoTitle": "BAW Clothing no Reclame Aqui: nota 7,1 e reclamações",
     "type": "Análise de Reputação",
-    "description": "A nota 7,3 da BAW Clothing no Reclame Aqui, os pontos positivos, as queixas mais citadas e o que conferir sobre entrega, troca e devolução antes de comprar.",
+    "description": "A nota 7,1 da BAW Clothing no Reclame Aqui em 6 meses (7,3 em 12 meses), as queixas mais citadas e o que conferir sobre entrega, troca e devolução.",
     "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na BAW Clothing. Veja a nota no Reclame Aqui, as queixas mais citadas e o que conferir sobre entrega e devolução.",
     "image": "/images/reviews/baw/baw-clothing-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Modelo com o moletom BAW All Stars e, ao lado, detalhe ampliado da estampa de estrelas da mesma peça. Fotos oficiais. A capa traz o logo BAW e a chamada “Reclame Aqui — Nota e queixas”, com o cupom BAWEMCASACOMCECILIA.",
@@ -258485,19 +258458,25 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-baw"
+      },
+      {
+        "slug": "baw-clothing-e-boa"
+      },
+      {
+        "slug": "tabela-medidas-baw"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BAW Clothing tem reputação Boa e nota 7,3 no Reclame Aqui, tanto em seis quanto em doze meses, com 100% das reclamações respondidas e 83,7% resolvidas entre as avaliadas. O ponto de atenção é o tempo de resposta, de mais de oito dias, e produto não recebido na aba geral. O código BAWEMCASACOMCECILIA dá 10% OFF."
+          "A BAW Clothing tem reputação Boa no Reclame Aqui, com nota 7,1 nos últimos seis meses e 7,3 em doze meses, 99,7% das reclamações do semestre respondidas e 81,8% resolvidas. Os pontos de atenção são o tempo médio de resposta acima de oito dias e produto não recebido liderando a aba geral. O código BAWEMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "Consultamos o [perfil Baw Clothing no Reclame Aqui](https://www.reclameaqui.com.br/empresa/baw-clothing/) em 21 de novembro de 2026, nas abas de seis e de doze meses. As duas janelas se sobrepõem: a de doze meses inclui os seis meses da outra. Na aba de seis meses, nenhuma reclamação aguardava resposta."
+          "Consultamos o [perfil Baw Clothing no Reclame Aqui](https://www.reclameaqui.com.br/empresa/baw-clothing/) em 5 de dezembro de 2026, nas abas de seis meses (junho a novembro de 2026) e de doze meses. As duas janelas se sobrepõem: a de doze meses inclui o semestre mais recente. Na leitura, três reclamações aguardavam resposta em cada recorte."
         ],
         "comparisonTable": {
           "caption": "Perfil “Baw Clothing” no Reclame Aqui, abas de 6 e de 12 meses. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
@@ -258514,43 +258493,43 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
-              "7,3",
+              "7,1",
               "7,3"
             ],
             [
               "Reclamações recebidas",
-              "843",
-              "1.442"
+              "899",
+              "1.475"
             ],
             [
               "Respondidas",
-              "100%",
-              "100%"
+              "99,7%",
+              "99,8%"
             ],
             [
               "Avaliadas",
-              "350",
-              "624"
+              "351",
+              "620"
             ],
             [
               "Problema resolvido, entre as avaliadas",
-              "83,7%",
-              "81,7%"
+              "81,8%",
+              "81,9%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "56,6%",
+              "53%",
               "59,5%"
             ],
             [
               "Nota média do consumidor",
-              "5,38",
-              "5,65"
+              "5,25",
+              "5,66"
             ],
             [
               "Tempo médio de resposta",
-              "8 dias e 18 horas",
-              "8 dias e 16 horas"
+              "8 dias e 9 horas",
+              "8 dias"
             ]
           ]
         }
@@ -258559,7 +258538,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade das peças, o caimento nem a durabilidade, e muda conforme novas reclamações entram e são avaliadas.",
-          "Há duas notas diferentes no perfil. A de 7,3 é a nota geral, calculada pela plataforma, e define a reputação Boa. A de 5,38 (seis meses) e 5,65 (doze meses) é a média que os próprios consumidores deram ao atendimento depois de encerrar a reclamação. Pela [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), o índice de solução e a intenção de voltar a comprar são calculados sobre as reclamações avaliadas, que aqui são menos da metade das recebidas.",
+          "Há duas notas diferentes no perfil. A de 7,1 (seis meses) e 7,3 (doze meses) é a nota calculada pela plataforma e define a reputação Boa. Já a de 5,25 (seis meses) e 5,66 (doze meses) é a média que os próprios consumidores deram ao atendimento depois de encerrar a reclamação. Pela [metodologia da plataforma](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), o índice de solução e a intenção de voltar a comprar são calculados sobre as reclamações avaliadas, que aqui são menos da metade das recebidas.",
           "O selo Empresa Verificada reconhece as empresas aprovadas na verificação mensal do Reclame Aqui de que existem de fato. Na nossa consulta, o perfil da BAW não mostrava esse selo. Isso é só uma informação do perfil, e não diz nada sobre a qualidade da loja."
         ]
       },
@@ -258569,20 +258548,20 @@ const reviewsChunk1: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostrava:"
         ],
         "bullets": [
-          "**Reputação.** Boa, com nota 7,3, tanto na aba de seis meses quanto na de doze.",
-          "**Resposta.** 100% das 843 reclamações de seis meses e das 1.442 de doze meses tiveram resposta, e nenhuma aguardava resposta na aba de seis meses.",
-          "**Solução, entre as avaliadas.** Das 350 reclamações avaliadas em seis meses, 83,7% foram consideradas resolvidas. Em doze meses, 81,7% das 624 avaliadas.",
+          "**Reputação.** Boa nos recortes de seis meses (7,1), de doze meses (7,3) e também na aba Geral (7,2).",
+          "**Resposta.** 99,7% das 899 reclamações de seis meses e 99,8% das 1.475 de doze meses tiveram resposta (com 3 aguardando na leitura).",
+          "**Solução, entre as avaliadas.** Das 351 reclamações avaliadas em seis meses, 81,8% foram consideradas resolvidas. Em doze meses, 81,9% das 620 avaliadas.",
           "**Tempo de casa.** O perfil está no Reclame Aqui há 11 anos."
         ],
         "postParagraphs": [
-          "As 843 reclamações do semestre são um número absoluto. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
+          "As 899 reclamações do semestre são um número absoluto. Sem o total de pedidos da loja no mesmo período, esse número não vira proporção, então não dá para dizer se são muitas ou poucas para o tamanho da operação."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Dois números da aba de seis meses pedem atenção. O tempo médio de resposta é de 8 dias e 18 horas. E, entre as avaliadas, 56,6% dizem que voltariam a fazer negócio com a loja, o índice mais baixo da tabela (59,5% em doze meses).",
-          "Os motivos de reclamação ficam na aba geral do perfil, que soma até três anos, e não nas janelas da tabela. Nessa aba, o problema mais citado é “Produto não recebido”, com 25,93%. Camisetas são o produto mais citado, com 43,96%, e Moda Masculina é a categoria mais citada, com 40,21%.",
+          "Dois números da aba de seis meses pedem atenção. O tempo médio de resposta é de 8 dias e 9 horas. E, entre as avaliadas, 53% dizem que voltariam a fazer negócio com a loja, abaixo dos 59,5% do recorte de doze meses.",
+          "Os motivos de reclamação ficam na aba geral do perfil, que soma até três anos (8.243 reclamações, 99,9% respondidas), e não nas janelas da tabela. Nessa aba, o problema mais citado é “Produto não recebido”, com 25,76%. Camisetas são o produto mais citado, com 42,73%, e Moda Masculina é a categoria mais citada, com 38,52%.",
           "As reclamações recentes que consultamos repetem alguns temas:"
         ],
         "bullets": [
@@ -258607,7 +258586,7 @@ const reviewsChunk1: unknown[] = [
           "**Promoção.** A política avisa que, em períodos promocionais, os prazos de envio podem mudar. Isso vale para a [Black Friday da BAW](/reviews/black-friday-baw).",
           "**Rastreio.** O código de rastreamento chega por e-mail quando o pedido é enviado.",
           "**Endereço e cancelamento.** Para endereço errado, a central de ajuda orienta falar com o atendimento imediatamente. Ela informa que o cancelamento do pedido só é aceito antes da expedição. Se o pedido já foi enviado, consulte o procedimento de devolução descrito abaixo.",
-          "**Tamanho.** As medidas ficam na descrição de cada peça, quando a loja publica, e algumas descrições estão vazias. A loja não troca peça por peça, nem mesmo por tamanho, e a troca vira crédito no valor pago.",
+          "**Tamanho.** As medidas ficam na descrição de cada peça, quando a loja publica (veja a [tabela de medidas BAW](/reviews/tabela-medidas-baw)), e algumas descrições estão vazias. A loja não troca peça por peça, nem mesmo por tamanho, e a troca vira crédito no valor pago.",
           "**Dinheiro de volta.** Quem quer o reembolso pede a devolução, em até 7 dias corridos do recebimento, com a peça sem uso, com etiqueta e na embalagem original. A primeira troca ou devolução tem frete grátis, e nas seguintes o frete é do cliente.",
           "**Depois da devolução.** Recebida a peça, a loja faz a análise em até 10 dias úteis e segue com a opção escolhida, reembolso ou crédito. No Pix, o reembolso costuma sair em até 10 dias úteis depois da confirmação da devolução. No cartão, o prazo do estorno depende da administradora."
         ],
@@ -258629,16 +258608,16 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na BAW Clothing?",
         "paragraphs": [
-          "Pelo Reclame Aqui, a BAW responde todas as reclamações e a maioria das avaliadas é resolvida, com reputação Boa nos dois recortes. Os pontos fracos são a demora média de mais de oito dias para responder, o produto não recebido no topo da aba geral e o índice de pouco mais da metade que voltaria a comprar. Simule o prazo pelo CEP e acompanhe o rastreio.",
+          "Pelo Reclame Aqui, a BAW responde mais de 99% das reclamações e resolve cerca de 82% das avaliadas, com reputação Boa nos recortes de seis e doze meses. Os pontos fracos são a demora média de mais de oito dias para responder, o produto não recebido no topo da aba geral e o índice de 53% que voltaria a comprar no semestre. Simule o prazo pelo CEP e acompanhe o rastreio.",
           "Se decidir comprar, o [código BAW](/cupons/baw) BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo. O passo a passo do carrinho está em [como usar o código da BAW](/reviews/cupom-baw-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da BAW Clothing no Reclame Aqui? A reputação é Boa, com nota 7,3 nas abas de seis e de doze meses. A média que os consumidores deram ao atendimento é 5,38 em seis meses e 5,65 em doze.",
-          "A BAW Clothing tem o selo Empresa Verificada? Na nossa consulta, o perfil não mostrava o selo. A reputação Boa e a nota 7,3 vêm dos indicadores da plataforma e não dependem dele.",
-          "A BAW responde e resolve as reclamações? Respondeu 100% das reclamações nas abas de seis e de doze meses, em cerca de oito dias, em média. Entre as avaliadas, 83,7% (seis meses) e 81,7% (doze meses) foram consideradas resolvidas.",
+          "Qual a nota da BAW Clothing no Reclame Aqui? A reputação é Boa, com nota 7,1 na aba de seis meses e 7,3 na de doze meses. A média que os consumidores deram ao atendimento é 5,25 em seis meses e 5,66 em doze.",
+          "A BAW Clothing tem o selo Empresa Verificada? Na nossa consulta, o perfil não mostrava o selo. A reputação Boa e a nota vêm dos indicadores da plataforma e não dependem dele.",
+          "A BAW responde e resolve as reclamações? Respondeu 99,7% das reclamações em seis meses e 99,8% em doze meses, em cerca de oito dias, em média. Entre as avaliadas, 81,8% (seis meses) e 81,9% (doze meses) foram consideradas resolvidas.",
           "O que fazer se o pedido da BAW não chegou? Confira o rastreio enviado por e-mail e o prazo, que conta do faturamento. Depois, fale com o atendimento da loja pelo WhatsApp, em dias úteis, com o número do pedido.",
           "Tem código de desconto na BAW Clothing? Tem. O BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo."
         ]
@@ -258660,7 +258639,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -258692,6 +258671,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-baw"
+      },
+      {
+        "slug": "baw-clothing-e-boa"
+      },
+      {
+        "slug": "tabela-medidas-baw"
       }
     ],
     "contentSections": [
@@ -258758,7 +258743,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "A reputação em resumo",
         "paragraphs": [
-          "No Reclame Aqui, a BAW tem reputação Boa e nota 7,3 no recorte de seis meses. Todas as reclamações do período receberam resposta. Entre as avaliadas, 83,7% tiveram o problema considerado resolvido e 56,6% dos consumidores voltariam a comprar. Os números completos, o histórico e as queixas mais comuns estão em [BAW Clothing no Reclame Aqui](/reviews/baw-clothing-reclame-aqui-nota-reputacao)."
+          "No Reclame Aqui, a BAW tem reputação Boa e nota 7,1 no recorte de seis meses (e 7,3 em doze meses). No semestre, 99,7% das 899 reclamações receberam resposta, em média de 8 dias e 9 horas. Entre as 351 avaliadas, 81,8% tiveram o problema considerado resolvido e 53% dos consumidores voltariam a comprar. Os números completos, o histórico e as queixas mais comuns estão em [BAW Clothing no Reclame Aqui](/reviews/baw-clothing-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -258771,7 +258756,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Troca vira crédito, devolução devolve o dinheiro",
         "paragraphs": [
-          "Pela [política de trocas e devoluções da BAW](https://www.bawclothing.com.br/trocas-e-devolucoes), lida em 16 de novembro de 2026, a troca e a devolução têm o mesmo prazo e resultados diferentes:"
+          "Pela [política de trocas e devoluções da BAW](https://www.bawclothing.com.br/trocas-e-devolucoes), a troca e a devolução têm o mesmo prazo e resultados diferentes:"
         ],
         "bullets": [
           "**Prazo.** Até 7 dias corridos do recebimento, para troca ou devolução. A página cita o Código de Defesa do Consumidor, que garante o direito de arrependimento nas compras feitas pela internet.",
@@ -258817,7 +258802,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "A BAW Clothing tem loja física?",
         "paragraphs": [
           "A página “Nossas Lojas” do site estava sem nenhum endereço na nossa leitura. Por isso, este artigo trata só da compra no site e no aplicativo, que é onde a BAW publica as condições.",
-          "A faixa do site informa frete grátis a partir de R$ 399, primeira troca grátis, 5% de desconto no Pix e parcelamento em até 10x sem juros. O frete e o prazo de cada pedido saem pelo CEP, no carrinho, e a política de entrega diz que o prazo conta do faturamento.",
+          "A faixa do site anuncia frete grátis a partir de R$ 399, primeira troca grátis, 5% de desconto no Pix e parcelamento em até 10x sem juros, mas a página de entrega não detalha regras dessa gratuidade e, no teste de carrinho de 05/12 com R$ 486,90 após o cupom para São Paulo, o resumo seguiu cobrando o envio pela transportadora Loggi (R$ 17,60). Confira sempre o valor e o prazo pelo CEP no carrinho, lembrando que o prazo conta do faturamento.",
           "Na troca ou na devolução, o pedido pede o código de postagem dos Correios, e a primeira é gratuita. Nas seguintes, o frete é do cliente. A política de trocas e devoluções cita o prazo de 7 dias corridos do recebimento, e as regras completas estão no capítulo sobre crédito e devolução, acima.",
           "No pagamento, vale a regra do site: Pix com 5% de desconto, mostrado na página de cada produto, ou cartão em até 10 vezes sem juros, com parcela mínima de R$ 50."
         ]
@@ -258825,7 +258810,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale comprar na BAW Clothing?",
         "paragraphs": [
-          "A BAW tem uma trajetória documentada e reputação Boa no Reclame Aqui. Todas as reclamações dos recortes analisados receberam resposta, mas isso não garante uma compra sem problemas: produto não recebido lidera as queixas no histórico geral, e pouco mais da metade de quem avaliou em seis meses voltaria a comprar. Se decidir fazer o pedido, confira o prazo para seu CEP e as medidas da peça; se precisar devolver, escolha entre crédito e reembolso conforme a política.",
+          "A BAW tem uma trajetória documentada e reputação Boa no Reclame Aqui. Mais de 99% das reclamações dos recortes analisados receberam resposta, mas isso não garante uma compra sem problemas: produto não recebido lidera as queixas no histórico geral, e 53% de quem avaliou em seis meses voltaria a comprar. Se decidir fazer o pedido, confira o prazo para seu CEP e as medidas na [tabela de medidas BAW](/reviews/tabela-medidas-baw); se precisar devolver, escolha entre crédito e reembolso conforme a política.",
           "Se decidir comprar, o código BAWEMCASACOMCECILIA dá 10% OFF no site oficial e no aplicativo. As condições estão na página do código da BAW, e o passo a passo, em [como usar o cupom da BAW](/reviews/cupom-baw-como-usar)."
         ]
       },
@@ -258888,6 +258873,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "baw-clothing-e-confiavel"
+      },
+      {
+        "slug": "baw-clothing-e-boa"
+      },
+      {
+        "slug": "tabela-medidas-baw"
       }
     ],
     "contentSections": [
@@ -258907,8 +258898,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto o cupom tira na primeira compra",
         "paragraphs": [
-          "No teste de 16 de novembro de 2026, o carrinho tinha duas camisetas. A [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) custava R$ 89,00, sem promoção. A [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220) estava de R$ 89,00 por R$ 59,00.",
-          "Com o código, os R$ 148,00 em produtos viraram R$ 133,20, antes do frete. A linha Cupom do resumo mostrou R$ 14,80 de desconto. Os 10% entraram também sobre a camiseta que já estava em promoção."
+          "Em 05/12, testamos uma compra pequena com apenas uma [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), em promoção de R$ 89,00 por R$ 69,00: o código tirou R$ 6,90 (10%) e deixou R$ 62,10 antes do frete. No mesmo dia, num carrinho com duas peças elegíveis aos 30% OFF na segunda peça (subtotal de R$ 147,30), o código tirou mais R$ 16,80 e baixou o total para R$ 130,50.",
+          "No teste anterior, de 16/11 (mostrado no print abaixo), um carrinho de R$ 148,00 com a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) e a Goth 3.0 caiu para R$ 133,20 (- R$ 14,80, 10%)."
         ],
         "images": [
           {
@@ -258961,7 +258952,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Um carrinho só com a Camiseta BR Regular Logo Clothing, de R$ 69,00, não aceitou o código. Se a linha Cupom não aparecer no resumo, não pague e confira o carrinho."
+          "Naquele teste de 17/11, um carrinho só com a Camiseta BR Regular Logo Clothing (R$ 69,00) não havia aceitado nenhum dos dois códigos; já em 05/12, uma camiseta única de R$ 69,00 (Goth 3.0) aceitou os 10% normalmente. Por isso, confira sempre se a linha Cupom apareceu no resumo antes de pagar."
         ]
       },
       {
@@ -259005,7 +258996,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Medidas.** A BAW não tem um guia de tamanhos único. As medidas ficam na aba “Descrição” de cada peça, e algumas descrições estão vazias. As que lemos estão na [tabela de medidas BAW](/reviews/tabela-medidas-baw).",
           "**Troca.** Pela política da loja, a troca vira crédito no valor pago, sem troca direta por outro tamanho. Quem prefere o dinheiro de volta pede a devolução, em até 7 dias corridos do recebimento.",
-          "**Frete.** O cupom não dá frete grátis. O frete sai pelo CEP, então compare o total com a entrega.",
+          "**Frete.** O cupom não dá frete grátis: o site anuncia gratuidade a partir de R$ 399 na faixa da vitrine, mas cobrou entrega (R$ 17,60 pela Loggi em São Paulo) mesmo num teste de R$ 486,90 após o cupom em 05/12. Confira sempre pelo CEP no carrinho.",
           "**Onde vale.** No site oficial e no aplicativo. Em marketplace, como o Mercado Livre, vale o preço do anúncio."
         ],
         "postParagraphs": [
@@ -259022,7 +259013,9 @@ const reviewsChunk1: unknown[] = [
           "O cupom soma com peça em promoção? Sim. No nosso teste, os 10% entraram também sobre uma camiseta que já estava com preço promocional."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 991,
@@ -259039,7 +259032,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "16 de novembro de 2026",
     "publishedAtISO": "2026-11-16",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -259229,7 +259222,7 @@ const reviewsChunk1: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços das peças e cores indicadas lidos em 16/11/2026. Valores com o código calculados sobre o preço da página, sem frete.",
+          "caption": "Preços promocionais das peças e cores indicadas lidos em 05/12/2026. Valores com o código calculados sobre o preço da página, sem frete.",
           "headers": [
             "Peça",
             "Cor",
@@ -259239,33 +259232,33 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220)",
-              "Preta",
-              "R$ 59,00",
-              "R$ 53,10"
+              "Branca ou preta",
+              "R$ 69,00",
+              "R$ 62,10"
             ],
             [
               "[Regular Selfie Logo](https://www.bawclothing.com.br/produto/camiseta-regular-selfie-logo-153490)",
               "Off white",
-              "R$ 89,00",
-              "R$ 80,10"
+              "R$ 69,00",
+              "R$ 62,10"
             ],
             [
               "[Oversized BAW Subscript](https://www.bawclothing.com.br/produto/camiseta-oversized-baw-subscript-151896)",
               "Off white",
-              "R$ 89,00",
-              "R$ 80,10"
+              "R$ 99,00",
+              "R$ 89,10"
             ],
             [
               "[Moletom Basic Label](https://www.bawclothing.com.br/produto/moletom-basic-label-153706)",
-              "Azul-escuro",
-              "R$ 139,00",
-              "R$ 125,10"
+              "Azul-escuro ou verde",
+              "R$ 199,00",
+              "R$ 179,10"
             ],
             [
               "[Moletom Hoodie BAW Subscript](https://www.bawclothing.com.br/produto/moletom-hoodie-baw-subscript-151918)",
               "Preta",
-              "R$ 179,00",
-              "R$ 161,10"
+              "R$ 199,00",
+              "R$ 179,10"
             ],
             [
               "[Calça Track BAW Tag](https://www.bawclothing.com.br/produto/calca-track-baw-tag-151973)",
@@ -259416,7 +259409,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "O cupom soma com kit, promoção e Pix?",
         "paragraphs": [
           "Com kit em promoção, somou no nosso teste: os 12% saíram do preço promocional do kit de dois desodorantes (de R$ 258,00 por R$ 219,00, caindo para R$ 192,72), e em novembro já tinham entrado sobre o [Kit 2 Protetores Solares de Tratamento FPS 99](https://www.lamazonie.com.br/products/kit-2-protetores-solar-facial-stick). Confira sempre a linha Descontos no seu carrinho.",
-          "Atenção aos brindes automáticos do checkout: em 05/12, o brinde do Gel de Limpeza de Vitamina C apareceu nos pedidos a partir de R$ 199 já com o desconto aplicado (como no carrinho de R$ 258,00 por R$ 227,04), mas saiu do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 após o cupom.",
+          "Atenção aos brindes automáticos do checkout: na vitrine, a loja divulga a promoção de Natal por quantidade de itens; no checkout em 05/12, o brinde do Gel de Limpeza de Vitamina C permaneceu no carrinho de R$ 227,04 (após os 12% sobre R$ 258,00), mas saiu automaticamente do resumo quando o kit de R$ 219,00 caiu para R$ 192,72 com o cupom.",
           "Sobre o Pix, o que sabemos é o que a loja anuncia: o checkout mostra “Você ganhou 3% de desconto pagando com Pix”. Não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não trate os dois percentuais como um número só: o desconto do código é o da linha Descontos, e o efeito do Pix aparece na etapa do pagamento."
         ]
       },
@@ -259461,7 +259454,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Onde coloco o cupom na L'Amazonie? No checkout aberto pelo botão “Finalizar compra”, no campo “Tem um cupom?” do resumo. Clique em “Adicionar” e confira a linha Descontos.",
           "Por que aparece “Insira um código de desconto válido”? No nosso teste, a mensagem apareceu quando digitamos o código na página lamazonie.com.br/checkout, no campo “Código de desconto”. Volte ao carrinho, clique em “Finalizar compra” e use o campo “Tem um cupom?”.",
-          "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira se ele permanece no resumo caso o total com desconto fique abaixo de R$ 199.",
+          "O cupom vale nos kits em promoção? No nosso teste, valeu: os 12% entraram sobre o preço promocional do kit de dois desodorantes. Se houver brinde automático no checkout, confira antes de pagar se ele permaneceu no resumo após aplicar o desconto.",
           "O cupom soma com o Pix? A loja anuncia 3% de desconto no Pix, mas não testamos o Pix junto com o cupom. Confira o total do resumo na etapa do pagamento.",
           "O cupom vale no Mercado Livre? Não. O código vale no site oficial da L'Amazonie. Em marketplace, vale o preço do anúncio.",
           "O cupom CECILIA vale para quem já é cliente? Vale, no primeiro pedido e nos seguintes."
@@ -260485,7 +260478,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Black Friday da L’Amazonie ainda está no ar? Não na vitrine principal: a loja trocou a home para a campanha de Natal, embora algumas páginas avulsas da promoção ainda estivessem abertas fora do menu na nossa última leitura.",
-          "Qual é o desconto atual do cupom CECILIA na L’Amazonie? Hoje o código dá 12% OFF no site oficial (acima dos 5% praticados na época da Black Friday) e entra no campo “Tem um cupom?” do checkout seguro.lamazonie.com.br, inclusive sobre kits em promoção.",
+          "O cupom CECILIA valeu na Black Friday da L’Amazonie e quanto dá hoje? Na oferta de Black Friday que testamos em novembro, o CECILIA aplicou 5% OFF. Hoje, o código dá 12% OFF no site oficial, no campo “Tem um cupom?” do checkout seguro.lamazonie.com.br, inclusive sobre kits em promoção.",
           "Vale mais comprar 1, 2 ou 3 séruns? Depende do tempo de uso que você planeja. O preço por frasco cai nos kits da tabela regular, e a garantia de 60 dias exige dois frascos e uso contínuo.",
           "O cupom soma com o Pix? A loja anuncia 3% no Pix, mas não testamos o Pix junto com o cupom, porque paramos antes do pagamento. Não somamos os dois percentuais: confira o total do resumo antes de pagar.",
           "Como fica o frete grátis? Na regra geral da loja, o frete é grátis acima de R$ 199 na maior parte do país e acima de R$ 500 no Acre, no Piauí, em Rondônia e em Roraima. Simule com o seu CEP."

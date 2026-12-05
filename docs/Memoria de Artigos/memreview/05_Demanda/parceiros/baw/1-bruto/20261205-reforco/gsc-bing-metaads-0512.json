@@ -1,0 +1,57 @@
+{
+  "collectedAt": "2026-12-05",
+  "gsc28dTotal": {
+    "clicks": 13,
+    "impressions": 2103,
+    "ctrPct": 0.6,
+    "avgPos": 9.4
+  },
+  "topPages": [
+    {
+      "url": "/reviews/tabela-medidas-baw",
+      "clicks": 11,
+      "impressions": 280,
+      "avgPos": 4.6
+    },
+    {
+      "url": "/reviews/baw-clothing-e-boa",
+      "clicks": 2,
+      "impressions": 269,
+      "avgPos": 11.3
+    },
+    {
+      "url": "/reviews/cupom-baw-primeira-compra",
+      "clicks": 0,
+      "impressions": 327,
+      "avgPos": 8.8
+    },
+    {
+      "url": "/reviews/baw-clothing-e-confiavel",
+      "clicks": 0,
+      "impressions": 293,
+      "avgPos": 10.1
+    },
+    {
+      "url": "/reviews/black-friday-baw",
+      "clicks": 0,
+      "impressions": 282,
+      "avgPos": 7.7
+    },
+    {
+      "url": "/cupons/baw",
+      "clicks": 0,
+      "impressions": 90,
+      "avgPos": 10.7
+    }
+  ],
+  "bing3m": {
+    "clicks": 0,
+    "impressions": 0,
+    "copilotCitations": 0
+  },
+  "metaAdsActive": {
+    "count": 17,
+    "blackFridayAds": 0,
+    "physicalStoreAd": "BAW Retiro Store (1989081478461613, Rua Três Rios, 72 — Bom Retiro/SP)"
+  }
+}

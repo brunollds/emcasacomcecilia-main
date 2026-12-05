@@ -44,6 +44,12 @@
     },
     {
       "slug": "baw-clothing-e-confiavel"
+    },
+    {
+      "slug": "baw-clothing-e-boa"
+    },
+    {
+      "slug": "tabela-medidas-baw"
     }
   ],
   "contentSections": [
@@ -63,8 +69,8 @@
     {
       "heading": "Quanto o cupom tira na primeira compra",
       "paragraphs": [
-        "No teste de 16 de novembro de 2026, o carrinho tinha duas camisetas. A [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) custava R$ 89,00, sem promoção. A [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220) estava de R$ 89,00 por R$ 59,00.",
-        "Com o código, os R$ 148,00 em produtos viraram R$ 133,20, antes do frete. A linha Cupom do resumo mostrou R$ 14,80 de desconto. Os 10% entraram também sobre a camiseta que já estava em promoção."
+        "Em 05/12, testamos uma compra pequena com apenas uma [Camiseta Regular Goth 3.0](https://www.bawclothing.com.br/produto/camiseta-regular-goth-3-0-151220), em promoção de R$ 89,00 por R$ 69,00: o código tirou R$ 6,90 (10%) e deixou R$ 62,10 antes do frete. No mesmo dia, num carrinho com duas peças elegíveis aos 30% OFF na segunda peça (subtotal de R$ 147,30), o código tirou mais R$ 16,80 e baixou o total para R$ 130,50.",
+        "No teste anterior, de 16/11 (mostrado no print abaixo), um carrinho de R$ 148,00 com a [Camiseta BR Regular Locally Grown](https://www.bawclothing.com.br/produto/camiseta-br-regular-locally-grown-154255) e a Goth 3.0 caiu para R$ 133,20 (- R$ 14,80, 10%)."
       ],
       "images": [
         {
@@ -117,7 +123,7 @@
         ]
       },
       "postParagraphs": [
-        "Um carrinho só com a Camiseta BR Regular Logo Clothing, de R$ 69,00, não aceitou o código. Se a linha Cupom não aparecer no resumo, não pague e confira o carrinho."
+        "Naquele teste de 17/11, um carrinho só com a Camiseta BR Regular Logo Clothing (R$ 69,00) não havia aceitado nenhum dos dois códigos; já em 05/12, uma camiseta única de R$ 69,00 (Goth 3.0) aceitou os 10% normalmente. Por isso, confira sempre se a linha Cupom apareceu no resumo antes de pagar."
       ]
     },
     {
@@ -161,7 +167,7 @@
       "bullets": [
         "**Medidas.** A BAW não tem um guia de tamanhos único. As medidas ficam na aba “Descrição” de cada peça, e algumas descrições estão vazias. As que lemos estão na [tabela de medidas BAW](/reviews/tabela-medidas-baw).",
         "**Troca.** Pela política da loja, a troca vira crédito no valor pago, sem troca direta por outro tamanho. Quem prefere o dinheiro de volta pede a devolução, em até 7 dias corridos do recebimento.",
-        "**Frete.** O cupom não dá frete grátis. O frete sai pelo CEP, então compare o total com a entrega.",
+        "**Frete.** O cupom não dá frete grátis: o site anuncia gratuidade a partir de R$ 399 na faixa da vitrine, mas cobrou entrega (R$ 17,60 pela Loggi em São Paulo) mesmo num teste de R$ 486,90 após o cupom em 05/12. Confira sempre pelo CEP no carrinho.",
         "**Onde vale.** No site oficial e no aplicativo. Em marketplace, como o Mercado Livre, vale o preço do anúncio."
       ],
       "postParagraphs": [
@@ -178,5 +184,7 @@
         "O cupom soma com peça em promoção? Sim. No nosso teste, os 10% entraram também sobre uma camiseta que já estava com preço promocional."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

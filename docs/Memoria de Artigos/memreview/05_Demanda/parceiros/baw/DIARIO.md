@@ -145,6 +145,8 @@ etapa 3 (7h17) e os seis dias entre a última coleta (18/11) e o fechamento de i
   - o resumo da Pipeline na busca, que cita o fechamento de três lojas físicas. Este vai para a `op-baw-0009` (loja
     física): ler a reportagem entra nas dependências dela.
 
+- **2026-12-05:** segunda passada pós-BF (`20261205-reforco`): banner atualizado para Cyber Week até 80% OFF (a reconferir antes do deploy por dizer "Last Call"), `BW6` atualizada com `+30% na 2ª peça` + `BAWEMCASACOMCECILIA` e sem os 2 itens esgotados (`Reverse Kids` e `Thunder`), aviso de R$ 399 confrontado com o teste de R$ 486,90 (Loggi R$ 17,60), Reclame Aqui `jun–nov` (`Boa 7,1` em 6m / `7,3` em 12m) em `BW2` e `BW3`, GSC 28d (`13` clq / `2.103` impr., `tabela-medidas-baw` pos 1,0) e pacote #1482/#1483 confirmado no ar.
+
 ## Fechamento de insumos
 
 Feito pela coordenação em 24/11/2026, sobre `origin/main` em `d9748c8c`, num worktree novo e destacado (sem nenhum
