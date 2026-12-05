@@ -12,7 +12,7 @@
   },
   "publishedAt": "8 de novembro de 2026",
   "publishedAtISO": "2026-11-08",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -217,10 +217,10 @@
       "heading": "Preço com o cupom e o que comprar junto",
       "paragraphs": [
         "O preço de cada peça é o mesmo em todos os tamanhos e cores da página. O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento, e entrou em todas as peças que testamos, com uma unidade de cada. Os links deste guia abrem a loja com o código aplicado; entrando por outro caminho, cole MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "A Black Week da loja tem escada própria, e a página informa: 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, com um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. Cada kit conta como um produto. O MAUAD soma com a escada, que entra primeiro: no teste de novembro, a Fita Up foi de R$ 116,90 a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD."
+        "Quando a peça entra em promoção na vitrine, como a Fita Up e o Protetor na Oferta Relâmpago lida em 05/12/2026, o MAUAD aplica os 10% sobre o preço já remarcado no checkout, sem somar percentuais. Na campanha de dezembro, a loja também anuncia frete grátis para todo o Brasil na modalidade padrão (fora de campanha, o valor sai pelo CEP)."
       ],
       "comparisonTable": {
-        "caption": "Leitura de 23/11/2026, com o preço da página antes da escada da Black Week; a coluna do cupom é a conta com 10% OFF.",
+        "caption": "Leitura em 05/12/2026 nas páginas da Toda Up; a coluna do cupom é a conta com 10% OFF sobre o valor exibido.",
         "headers": [
           "Peça",
           "Preço da página",
@@ -229,8 +229,8 @@
         "rows": [
           [
             "[Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-            "R$ 116,90 (de R$ 179,90)",
-            "R$ 105,21"
+            "R$ 111,92 (de R$ 179,90)",
+            "R$ 100,73"
           ],
           [
             "[Sutiã de Silicone Invisível](https://todaup.com/discount/MAUAD?redirect=/products/sutia-de-silicone-invisivel&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -239,8 +239,8 @@
           ],
           [
             "[Protetor de Silicone Ultrafino](https://todaup.com/discount/MAUAD?redirect=/products/protetor-de-silicone-ultrafino&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-            "R$ 59,90 (de R$ 99,90)",
-            "R$ 53,91"
+            "R$ 55,92 (de R$ 69,90)",
+            "R$ 50,33"
           ],
           [
             "[Sutiã Comfort Line](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-line&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -249,8 +249,8 @@
           ],
           [
             "Fita Up + protetor (itens avulsos)",
-            "R$ 176,80 (soma)",
-            "R$ 159,12 (soma dos preços com cupom)"
+            "R$ 167,84 (soma)",
+            "R$ 151,06 (soma dos preços com cupom)"
           ]
         ]
       },

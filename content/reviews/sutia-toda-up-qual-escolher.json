@@ -16,7 +16,7 @@
   },
   "publishedAt": "30 de outubro de 2026",
   "publishedAtISO": "2026-10-30",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "description": "Comfort Up, Comfort Line ou Comfort Slim, da Toda Up: os tamanhos de cada um, a tabela de busto da loja, o que a página diz de cada modelo e o preço.",
@@ -48,6 +48,9 @@
     },
     {
       "slug": "skinup-ou-cotton-up-toda-up"
+    },
+    {
+      "slug": "sutia-sem-costura-toda-up-ou-lupo"
     }
   ],
   "contentSections": [
@@ -89,7 +92,7 @@
             "Preto, Rose, Baunilha, Caramelo e Avelã"
           ]
         ],
-        "caption": "Preços da página em 23/11/2026, sem cupom e sem a Black Week. Frete à parte."
+        "caption": "Preços de referência nas páginas da loja em 05/12/2026, sem cupom (algumas cores aparecem remarcadas na vitrine). Frete à parte."
       }
     },
     {
@@ -332,11 +335,11 @@
       ]
     },
     {
-      "heading": "Cupom, Black Week e frete",
+      "heading": "Cupom e frete",
       "paragraphs": [
         "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, em todas as formas de pagamento, sobre o preço que está no carrinho. Pelo botão Ver na Toda Up o código já entra aplicado; se você abrir o site por fora, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-        "Na Black Week, a página de produto informa a escada: 1 ou 2 produtos levam 25% OFF, 3 ou 4 levam 30% e 5 ou mais levam 35%. Acima de R$ 249,90, depois dos descontos, a loja põe um Protetor de Silicone de brinde, sem troca ou devolução separada. A escada entra primeiro e o MAUAD sai do que sobra: visto no carrinho, uma Fita Up de R$ 116,90 foi a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD. Conta nossa, pela regra da loja: os três Comfort avulsos entram na escada de 3 produtos, a R$ 398,79, e ficam em R$ 358,91 com o MAUAD.",
-        "O frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90 e pagamento em até 3x sem juros. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
+        "No teste de checkout em 05/12/2026, um Sutiã Comfort Up exibido a R$ 189,90 caiu para R$ 170,91 com os 10% do MAUAD (- R$ 18,99). Quem já vai levar os três formatos pode comparar o Kit Comfort (R$ 398,79 na página, ou R$ 358,91 na conta de 10% nos kits elegíveis). Para ver como o Comfort Slim e o Comfort Up se saem diante da linha Curve, leia o [comparativo de sutiã sem costura Toda Up ou Lupo](/reviews/sutia-sem-costura-toda-up-ou-lupo).",
+        "Na campanha vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
       ]
     },
     {

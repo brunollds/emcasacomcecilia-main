@@ -152523,7 +152523,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "26 de outubro de 2026",
     "publishedAtISO": "2026-10-26",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "Quem opera a Toda Up, a ligação com a Fita UP, como conferir o site oficial e o que a loja publica sobre trocas, reembolso e frete, com CNPJ e política.",
@@ -152698,14 +152698,14 @@ const reviewsChunk1: unknown[] = [
         "heading": "Frete e despacho",
         "paragraphs": [
           "Pela política de frete, o valor sai pelo CEP no checkout, com envio por Sedex, Loggi ou Jadlog. A loja despacha em até 3 dias úteis depois da confirmação do pagamento: até 1 dia útil para faturar e até 2 dias úteis para entregar à transportadora. O código de rastreio vai por e-mail depois do despacho.",
-          "Fora da campanha, o valor aparece pelo CEP no checkout. Na Black Week, a faixa do site anuncia frete fixo de R$ 9,90.",
+          "Na campanha vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o valor aparece pelo CEP no checkout.",
           "Dois casos cobram o frete de envio da cliente: quando o carteiro não encontra ninguém em duas tentativas e a encomenda volta ao centro de distribuição, e quando o endereço informado está incorreto e o pedido já foi despachado. Em atraso de transportadora, a loja diz que não se responsabiliza pelo prazo, mas que \"fará de tudo\" para cumpri-lo."
         ]
       },
       {
         "heading": "Pagamento e atendimento",
         "paragraphs": [
-          "O rodapé do site mostra as bandeiras American Express, Elo, Hipercard, Mastercard e Visa, e a faixa da Black Week anuncia até 3x sem juros. As outras formas de pagamento aparecem só no checkout.",
+          "O rodapé do site mostra as bandeiras American Express, Elo, Hipercard, Mastercard e Visa, e a central de ajuda informa pagamento por cartão de crédito (em até 12 vezes), Pix ou boleto bancário, com as opções detalhadas no checkout.",
           "Para falar com a loja, o canal indicado na política de trocas é o e-mail suporte@todaup.com e o WhatsApp, que abre pelo botão flutuante do site. O menu tem a página \"Rastreie seu Pedido\". Em caso de defeito, a loja pede o número do pedido e fotos da peça."
         ]
       },
@@ -152714,7 +152714,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "Do lado da empresa, a Toda Up tem o que um comprador procura: CNPJ ativo no rodapé, o mesmo da consulta pública e do Reclame Aqui, sede em Biguaçu (SC), regras de troca e de frete publicadas, prazo de troca de 30 dias e atendimento por e-mail e WhatsApp. A mudança de nome está explicada no FAQ da loja, e a empresa é a mesma desde 2020.",
           "Os pontos de atenção são dois: a política não fixa o prazo de reembolso, e as frases sobre qualidade e segurança dos produtos são da marca, não de terceiros. Isso vale para a loja; se a peça serve para você, é outra pergunta. Se for comprar, confira o endereço e o CNPJ no rodapé e guarde o número do pedido.",
-          "No Reclame Aqui, o perfil está no mesmo CNPJ, com o selo Empresa Verificada, reputação Ótima e nota 8,2 nos 6 meses e RA1000 nos 12. Os números e as queixas estão no [artigo sobre a Toda Up no Reclame Aqui](/reviews/toda-up-reclame-aqui-nota-reputacao).",
+          "No Reclame Aqui, o perfil está no mesmo CNPJ, com o selo Empresa Verificada, reputação Ótima e nota 8,0 nos 6 meses e RA1000 (nota 8,2) nos 12. Os números e as queixas estão no [artigo sobre a Toda Up no Reclame Aqui](/reviews/toda-up-reclame-aqui-nota-reputacao).",
           "Para comprar, entre pelo link da Toda Up: o site abre com o MAUAD aplicado, 10% OFF em todas as formas de pagamento. Se o campo do código vier vazio, cole o MAUAD em \"Código de desconto ou cartão-presente\" no checkout. O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão na página do [cupom Toda Up](/cupons/toda-up), e o passo a passo, em [como usar o cupom da Toda Up](/reviews/cupom-toda-up-como-usar)."
         ],
         "emphasis": "Dá para comprar no site oficial da Toda Up: a empresa é real, o CNPJ bate e as regras de troca estão escritas, e só o prazo do reembolso fica em aberto.",
@@ -152762,11 +152762,11 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "26 de outubro de 2026",
     "publishedAtISO": "2026-10-26",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
-    "description": "Os números da Toda Up no Reclame Aqui: Ótima nos 6 meses, nota 8,2, RA1000 nos 12 meses, 100% das reclamações respondidas e o principal ponto de atenção.",
-    "metaDescription": "O MAUAD dá 10% OFF na Toda Up. No Reclame Aqui, reputação Ótima (nota 8,2) em 6 meses, RA1000 em 12 e 100% respondidas. Veja os pontos de atenção.",
+    "description": "Os números da Toda Up no Reclame Aqui: Ótima nos 6 meses, nota 8,0, RA1000 nos 12 meses, 100% das reclamações respondidas e o principal ponto de atenção.",
+    "metaDescription": "O MAUAD dá 10% OFF na Toda Up. No Reclame Aqui, reputação Ótima (nota 8,0) em 6 meses, RA1000 em 12 e 100% respondidas. Veja os pontos de atenção.",
     "image": "/images/reviews/toda-up/toda-up-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Modelo adulta com cabelo preso usando o sutiã Comfort Slim marrom, em foto oficial da Toda Up, ao lado da chamada Toda Up no Reclame Aqui e do apoio Antes de comprar.",
     "imageFit": "contain",
@@ -152807,13 +152807,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Toda Up tem reputação Ótima no Reclame Aqui nos últimos 6 meses, com nota 8,2, 100% das reclamações respondidas e 89% resolvidas entre as avaliadas, e RA1000 nos 12 meses. O ponto de atenção é o atraso na entrega, o problema mais citado na aba Geral. No site oficial, o [cupom Toda Up](/cupons/toda-up) MAUAD dá 10% OFF."
+          "A Toda Up tem reputação Ótima no Reclame Aqui nos últimos 6 meses, com nota 8,0, todas as reclamações respondidas e 85,3% resolvidas, e mantém o selo RA1000 nos 12 meses. O ponto de atenção é o atraso na entrega, o problema mais citado na aba Geral. No site oficial, o [cupom Toda Up](/cupons/toda-up) MAUAD dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "Lemos o perfil em 23/11/2026. A aba de 6 meses cobre de 01/05/2026 a 31/10/2026; a de 12 meses, de 01/11/2025 a 31/10/2026; a Geral, de 23/11/2023 a 22/11/2026; e a de 2025 é o ano fechado. Os números mudam todo dia, então abra o perfil de novo no dia da compra."
+          "Lemos o perfil em 05/12/2026. A aba de 6 meses cobre de 01/06/2026 a 30/11/2026; a de 12 meses, de 01/12/2025 a 30/11/2026; a Geral, até 04/12/2026 (três anos); e a de 2025 é o ano fechado. Os números mudam todo dia, então abra o perfil de novo no dia da compra."
         ],
         "comparisonTable": {
           "caption": "Indicadores das quatro abas do perfil da Toda Up no Reclame Aqui. Solução, voltariam a fazer negócio e nota do consumidor valem só para as reclamações avaliadas.",
@@ -152834,17 +152834,17 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
+              "8,0",
               "8,2",
-              "8,3",
               "8,7",
-              "8,5"
+              "8,4"
             ],
             [
               "Reclamações recebidas",
-              "383",
-              "950",
+              "415",
+              "985",
               "486",
-              "1.455"
+              "1.493"
             ],
             [
               "Respondidas",
@@ -152855,58 +152855,51 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Reclamações avaliadas",
-              "228",
-              "538",
+              "231",
+              "540",
               "294",
-              "828"
+              "849"
             ],
             [
               "Resolvidas, nas avaliadas",
-              "89%",
-              "91,1%",
+              "85,3%",
+              "90%",
               "93,2%",
-              "91,5%"
+              "90,8%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "70,2%",
-              "72,5%",
+              "68%",
+              "71,5%",
               "78,6%",
-              "74,8%"
+              "74,4%"
             ],
             [
               "Nota média do consumidor",
-              "6,99",
-              "7,1",
+              "6,8",
+              "7,04",
               "7,81",
-              "7,44"
+              "7,42"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 7 horas",
+              "1 dia e 6 horas",
               "1 dia e 3 horas",
               "4 dias e 9 horas",
-              "5 dias e 22 horas"
+              "5 dias e 19 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A base de avaliadas é grande (228 nos 6 meses), então a porcentagem não balança com poucas reclamações. Já o total de reclamações é número absoluto: sem o total de pedidos da loja, ele não vira taxa de reclamação."
-        ],
-        "image": {
-          "src": "/images/reviews/toda-up/toda-up-reclame-aqui-6-meses-2311.webp",
-          "alt": "Painel do Reclame Aqui da Toda Up nos últimos 6 meses: reputação Ótima, nota 8,2 e 383 reclamações recebidas",
-          "caption": "Reclame Aqui, aba de 6 meses: reputação Ótima e nota 8,2.",
-          "objectFit": "contain",
-          "aspectRatio": 2.5235
-        }
+          "A base de avaliadas é relevante (231 nos 6 meses), então a porcentagem não balança com poucas reclamações. Já o total de reclamações é número absoluto: sem o total de pedidos da loja, ele não vira taxa de reclamação."
+        ]
       },
       {
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede o caimento nem o tecido das peças, e muda quando entram reclamações novas.",
-          "O RA1000 é a reputação mais alta da plataforma. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), a empresa precisa cumprir cinco critérios ao mesmo tempo, na mesma aba: pelo menos 50 avaliações, 90% ou mais de respostas, 90% ou mais de solução, nota do consumidor de 7 ou mais e 70% ou mais de quem voltaria a fazer negócio. A Toda Up passa dos cinco nos 12 meses. Nos 6 meses, a solução (89%) e a nota do consumidor (6,99) ficam um fio abaixo, e a aba mostra Ótima.",
-          "Há duas notas diferentes no perfil. A 8,2 é a nota de reputação, calculada pela plataforma; a 6,99 é a média que os consumidores deram ao atendimento depois de encerrar a reclamação. O selo Empresa Verificada identifica a empresa dona do perfil e não é nota de reputação."
+          "O RA1000 é a reputação mais alta da plataforma. Segundo o [Reclame Aqui](https://blog.reclameaqui.com.br/selo-ra1000-muito-mais-credibilidade-na-reputacao/), a empresa precisa cumprir cinco critérios ao mesmo tempo, na mesma aba: pelo menos 50 avaliações, 90% ou mais de respostas, 90% ou mais de solução, nota do consumidor de 7 ou mais e 70% ou mais de quem voltaria a fazer negócio. A Toda Up cumpre os cinco nos 12 meses. Nos 6 meses, a solução (85,3%), a recompra (68%) e a nota do consumidor (6,8) ficam abaixo desses pisos, e a aba mostra Ótima.",
+          "Há duas notas diferentes no perfil. A 8,0 é a nota de reputação, calculada pela plataforma; a 6,8 é a média que os consumidores deram ao atendimento depois de encerrar a reclamação. O selo Empresa Verificada identifica a empresa dona do perfil e não é nota de reputação."
         ]
       },
       {
@@ -152915,23 +152908,23 @@ const reviewsChunk1: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostra:"
         ],
         "bullets": [
-          "**Reputação.** Ótima nos 6 meses, com nota 8,2, e RA1000 nos 12 meses (8,3), em 2025 (8,7) e na aba Geral (8,5).",
-          "**Resposta.** 100% das reclamações respondidas nos 6 e nos 12 meses, em 1 dia e 7 horas e 1 dia e 3 horas em média, e 99,6% na aba Geral.",
-          "**Solução, nas avaliadas.** Entre as 228 reclamações que os consumidores encerraram e avaliaram nos 6 meses, 89% foram consideradas resolvidas; nos 12 meses, 91,1% de 538. O índice não vale para todos os clientes, só para quem reclamou e avaliou.",
-          "**Empresa Verificada.** O perfil tem o selo, está há 5 anos no Reclame Aqui e aparece em 12º no ranking da categoria Roupas íntimas, Pijamas e Meias.",
+          "**Reputação.** Ótima nos 6 meses, com nota 8,0, e RA1000 nos 12 meses (8,2), em 2025 (8,7) e na aba Geral (8,4).",
+          "**Resposta.** 100% das reclamações respondidas nos 6 e nos 12 meses, em 1 dia e 6 horas e 1 dia e 3 horas em média, e 99,6% na aba Geral.",
+          "**Solução, nas avaliadas.** Entre as 231 reclamações que os consumidores encerraram e avaliaram nos 6 meses, 85,3% foram consideradas resolvidas; nos 12 meses, 90% de 540. O índice não vale para todos os clientes, só para quem reclamou e avaliou.",
+          "**Empresa Verificada.** O perfil tem o selo, está há 5 anos no Reclame Aqui e aparece em 15º no ranking da categoria Moda — Roupas íntimas, Pijamas e Meias.",
           "**Empresa que veio da Fita Up.** O perfil está no CNPJ 40.159.443/0001-44, o mesmo do rodapé do site, e diz que a Toda Up nasceu da Fita Up."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Nos 6 meses, 70,2% das reclamações avaliadas terminaram com o consumidor disposto a voltar a comprar, e a nota média do consumidor foi de 6,99. É a janela mais fraca do perfil nesses dois pontos, e a base são 228 reclamações avaliadas, não todas as compradoras. As 383 reclamações do semestre são número absoluto, sem o total de pedidos para virar proporção.",
+          "Nos 6 meses, 68% das reclamações avaliadas terminaram com o consumidor disposto a voltar a comprar, e a nota média do consumidor foi de 6,8. É a janela mais pressionada do perfil nesses pontos, e a base são 231 reclamações avaliadas, não todas as compradoras. As 415 reclamações do semestre são número absoluto, sem o total de pedidos para virar proporção.",
           "Os motivos ficam na aba Geral, que reúne até três anos, e não no semestre da tabela. Nela, a lista era esta:"
         ],
         "bullets": [
-          "**Problema:** atraso na entrega, com 19,37%.",
-          "**Categoria:** não categorizado, com 13,19%.",
-          "**Produto:** outro tipo, com 10,58%."
+          "**Problema:** atraso na entrega, com 18,93% (283 relatos).",
+          "**Categoria:** não categorizado, com 13,98% (209 relatos).",
+          "**Produto:** outro tipo de produto/serviço, com 11,77% (176 relatos)."
         ],
         "postParagraphs": [
           "As reclamações recentes falam de alça de sutiã que abriu, fita que não colou e devolução recusada, tamanho M menor que o guia da loja, entrega em endereço errado e uma compra feita no Mercado Livre, dentro da loja Fita Up, com devolução difícil. São relatos de consumidores, que a loja pode contestar, e não fato apurado.",
@@ -152949,7 +152942,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na Toda Up?",
         "paragraphs": [
-          "Pelo Reclame Aqui, o atendimento da Toda Up a quem reclama é bom: reputação Ótima no semestre e RA1000 nas outras abas, todas as reclamações respondidas e quase 9 em 10 avaliadas resolvidas. O que pesa contra é a entrega atrasada e a recompra de 70,2% entre as avaliadas do semestre. Acompanhar o rastreio e guardar o número do pedido reduz o risco.",
+          "Pelo Reclame Aqui, o atendimento da Toda Up a quem reclama é consistente: reputação Ótima no semestre e RA1000 nas outras abas, todas as reclamações respondidas no semestre e mais de 85% das avaliadas resolvidas. O que pesa contra é a entrega atrasada e a recompra de 68% entre as avaliadas de 6 meses. Acompanhar o rastreio e guardar o número do pedido reduz o risco.",
           "Se decidir comprar, entre pelo link da Toda Up: o site abre com o MAUAD aplicado, 10% OFF em todas as formas de pagamento. Se o campo do código vier vazio, cole o MAUAD em \"Código de desconto ou cartão-presente\" no checkout. O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão na página do [cupom Toda Up](/cupons/toda-up), e o passo a passo, em [como usar o cupom da Toda Up](/reviews/cupom-toda-up-como-usar)."
         ],
         "image": {
@@ -152976,11 +152969,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Toda Up é confiável segundo o Reclame Aqui? O perfil tem reputação Ótima nos últimos 6 meses, com nota 8,2, 100% das reclamações respondidas e 89% resolvidas entre as avaliadas, e RA1000 nos 12 meses. Esses números decorrem do atendimento pós-venda registrado e não avaliam a modelagem nem o tecido dos sutiãs.",
+          "A Toda Up é confiável segundo o Reclame Aqui? O perfil tem reputação Ótima nos últimos 6 meses, com nota 8,0, 100% das reclamações respondidas e 85,3% resolvidas entre as avaliadas, e RA1000 nos 12 meses (nota 8,2). Esses números decorrem do atendimento pós-venda registrado e não avaliam a modelagem nem o tecido dos sutiãs.",
           "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
           "Qual perfil da Toda Up é o da loja? O perfil Toda Up, na página empresa/toda-up, com o CNPJ 40.159.443/0001-44, o mesmo do rodapé do site todaup.com e da FITA UP LTDA, que o perfil diz ter dado origem à Toda Up.",
-          "A Toda Up tem selo RA1000 ou Empresa Verificada? Tem os dois: o selo de Empresa Verificada no perfil e o RA1000 nas abas de 12 meses, 2025 e Geral. Nos 6 meses a reputação é Ótima, com a solução e a nota do consumidor um fio abaixo do que o RA1000 pede.",
-          "A Toda Up responde e resolve as reclamações? Respondeu 100% nos 6 e nos 12 meses, e 89% das avaliadas do semestre foram consideradas resolvidas (91,1% nos 12 meses). Só 70,2% dessas avaliadas voltariam a fazer negócio no semestre.",
+          "A Toda Up tem selo RA1000 ou Empresa Verificada? Tem os dois: o selo de Empresa Verificada no perfil e o RA1000 nas abas de 12 meses, 2025 e Geral. Nos 6 meses a reputação é Ótima, já que solução, recompra e nota do consumidor ficaram abaixo do piso do RA1000.",
+          "A Toda Up responde e resolve as reclamações? Respondeu 100% nos 6 e nos 12 meses, e 85,3% das avaliadas do semestre foram consideradas resolvidas (90% nos 12 meses). Entre essas avaliadas de 6 meses, 68% voltariam a fazer negócio.",
           "O que fazer se o pedido da Toda Up atrasar? Guarde o número do pedido e o CPF, anote a data em que o prazo venceu e fale com a loja pelo WhatsApp do site ou pelo e-mail suporte@todaup.com. O capítulo \"Como a loja responde e o que conferir antes de comprar\" traz os prazos da política."
         ]
       }
@@ -152990,8 +152983,8 @@ const reviewsChunk1: unknown[] = [
     "id": 618,
     "slug": "cupom-toda-up-como-usar",
     "locale": "pt",
-    "title": "Como usar o cupom da Toda Up e o que ele soma com a Black Week",
-    "seoTitle": "Como usar o cupom da Toda Up: MAUAD e a Black Week",
+    "title": "Como usar o cupom da Toda Up: passo a passo no carrinho",
+    "seoTitle": "Como usar o cupom da Toda Up: passo a passo no site",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -153004,12 +152997,12 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "26 de outubro de 2026",
     "publishedAtISO": "2026-10-26",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": false,
-    "description": "O MAUAD dá 10% OFF no site da Toda Up, em todas as formas de pagamento. Veja onde colar o código e o que ele soma com a Black Week e com produto em promoção.",
-    "metaDescription": "O MAUAD dá 10% OFF em todo o site da Toda Up, em todas as formas de pagamento. Veja onde colar o código e o que ele soma com a Black Week.",
+    "description": "O MAUAD dá 10% OFF no site da Toda Up, em todas as formas de pagamento. Veja onde colar o código e como ele soma com promoções, kits e brindes no checkout.",
+    "metaDescription": "O MAUAD dá 10% OFF em todo o site da Toda Up, em todas as formas de pagamento. Veja onde colar o código e como ele soma com promoções e kits.",
     "image": "/images/reviews/toda-up/cupom-toda-up-como-usar-capa-v2.webp",
     "imageAlt": "Duas modelos adultas com sutiãs Comfort Line rosa e preto da Toda Up, em foto oficial.",
     "imageFit": "contain",
@@ -153037,20 +153030,23 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "kit-toda-up-quando-compensa"
+      },
+      {
+        "slug": "sutia-sem-costura-toda-up-ou-lupo"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial todaup.com, em todas as formas de pagamento. Ele entra sobre o valor já descontado da Black Week e de peças em promoção — inclusive nos kits elegíveis pelo regulamento de 28/11 —, mas não vale nos itens Black VIP, Todalovers, Influ ou Oferta Exclusiva. Veja abaixo onde colar o código, a conta em reais no checkout e o piso do brinde."
+          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Ele entra sobre o preço de peças em promoção e de kits elegíveis, mas não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O código vai no checkout, antes do pagamento."
         ]
       },
       {
         "heading": "O que é o cupom da Toda Up",
         "paragraphs": [
           "MAUAD é o cupom da parceria do Em Casa com Cecília com a Toda Up, marca de moda íntima feminina de Biguaçu (SC): sutiãs Comfort, tops e calcinhas SkinUp e Cotton Up, sutiã de silicone, [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e protetores. A loja se chamava Fita Up: o site é o mesmo, agora com o nome Toda Up. Aqui tratamos exclusivamente do cupom válido no site oficial todaup.com.",
-          "O desconto é de 10% sobre o preço que aparece no carrinho, em todas as formas de pagamento, sem desconto extra anunciado no Pix. Se o produto já está em promoção, os 10% saem do preço promocional; com a Black Week no ar, ela entra primeiro, automática, e os 10% saem do que sobrou, sem somar percentuais. O desconto da campanha pode mudar, então confira a linha do código no seu resumo.",
+          "O desconto é de 10% sobre o preço que aparece no carrinho, em todas as formas de pagamento, sem desconto extra anunciado no Pix. Se o produto ou o kit elegível já está em promoção no site, o desconto da vitrine entra primeiro e os 10% do MAUAD saem do que sobrou, sem somar percentuais. Como as campanhas da loja mudam ao longo do ano, confira sempre a linha do código no resumo antes de pagar.",
           "O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. São cópias de produtos de outros canais da loja, e com uma delas no carrinho o cupom de influenciadora não entra."
         ],
         "image": {
@@ -153085,59 +153081,54 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O teste no carrinho e quanto fica com o cupom",
         "paragraphs": [
-          "Testamos o MAUAD na sacola e no checkout da Toda Up em 28/11, sem finalizar a compra. Diferentemente da consulta anterior, em que a campanha só entrava pelo botão \"Comprar agora\", a escada de 30% OFF disparou automaticamente tanto na sacola lateral quanto no checkout (nas páginas de sutiãs, repare que \"Compre 2\" vem marcado por padrão)."
+          "Testamos o MAUAD na sacola e no checkout da Toda Up em 05/12/2026, já depois do encerramento da Black Week, sem finalizar a compra. Nas páginas do Comfort Up e da Fita Up, repare que a opção \"Compre 2\" vem pré-selecionada por padrão: mude para \"Compre 1\" se quiser apenas uma peça."
         ],
         "comparisonTable": {
-          "caption": "Carrinhos de teste na Toda Up (linha sem campanha de 17/11 e testes da Black Week em 28/11/2026), sem finalizar a compra",
+          "caption": "Carrinhos de teste no checkout da Toda Up em 05/12/2026, sem finalizar a compra",
           "headers": [
             "Carrinho",
-            "Subtotal",
-            "Black Week",
+            "Na vitrine / combo",
             "MAUAD (10%)",
-            "Total"
+            "Total no checkout"
           ],
           "rows": [
             [
-              "Fita Up, sem a campanha (referência)",
-              "R$ 116,90",
-              "Fora da escada",
-              "- R$ 11,69",
-              "R$ 105,21"
+              "1 Sutiã Comfort Up (Rose, M)",
+              "R$ 189,90 (de R$ 199,90)",
+              "- R$ 18,99",
+              "R$ 170,91"
             ],
             [
-              "1 Sutiã Comfort Up",
-              "R$ 189,90",
-              "- R$ 56,97 (30% OFF, R$ 132,93)",
-              "- R$ 13,29",
-              "R$ 119,64"
+              "1 Fita Up avulsa (em Oferta Relâmpago)",
+              "R$ 111,92 (de R$ 179,90)",
+              "- R$ 11,19",
+              "R$ 100,73"
             ],
             [
               "Kit Comfort Up + Calcinha Biquíni SkinUp",
-              "R$ 239,80 (avulsas)",
-              "- R$ 71,94 (30% OFF, R$ 167,86)",
-              "- R$ 16,78",
-              "R$ 151,08"
+              "R$ 205,53 (de R$ 239,80 avulsas)",
+              "- R$ 20,55",
+              "R$ 184,98"
             ],
             [
-              "2 Sutiãs Comfort Up (teste do brinde)",
-              "R$ 379,80",
-              "- R$ 113,94 (30% OFF, R$ 265,86)",
-              "- R$ 26,58",
-              "R$ 239,28 (sem brinde)"
+              "2 Sutiãs Comfort Up (opção Compre 2)",
+              "R$ 303,84 (de R$ 379,80)",
+              "- R$ 30,38",
+              "R$ 273,46"
             ]
           ]
         },
         "postParagraphs": [
-          "No Sutiã Comfort Up, a campanha tirou R$ 56,97 (levando a peça a R$ 132,93) e o MAUAD tirou mais R$ 13,29 (10% sobre R$ 132,93), fechando em R$ 119,64 — economia total de R$ 70,26 em reais, com frete grátis nos CEPs testados em São Paulo (SP) e Salvador (BA). No Kit Comfort Up com Calcinha Biquíni SkinUp, o conjunto entrou pelas duas peças com 30% OFF (R$ 167,86) e aceitou os 10% do MAUAD (- R$ 16,78, total de R$ 151,08), confirmando a regra da campanha para cupons de influenciadoras.",
-          "Pelo regulamento atualizado desde 26/11, a escada da Black Week dá 30% OFF em 1 ou 2 produtos, 35% OFF em 3 ou 4 e 40% OFF em 5 ou mais, e cada kit ou conjunto conta como 1 produto. Acima de R$ 249,90 depois de todos os descontos, vem um Protetor de Silicone Ultrafino de brinde, sem troca ou devolução separada: com dois Comfort Up a R$ 265,86 o brinde entrou na sacola, mas foi removido automaticamente da própria sacola quando o MAUAD baixou o pedido para R$ 239,28. Para manter o brinde usando o código, mire cerca de R$ 278 (R$ 277,67) já descontada a campanha e antes do MAUAD, conferindo se o subtotal final passa de R$ 249,90 e se o Protetor segue listado no checkout.",
-          "Conta nossa, com o preço da página menos 10% e sem a campanha: os sutiãs Comfort Up, Line e Slim (R$ 189,90 cada) ficam em R$ 170,91; o Top Segunda Pele, em R$ 152,91; o Sutiã de Silicone Invisível, em R$ 134,91; o Protetor de Silicone, em R$ 53,91. Os preços do site e dos kits estão no [guia de Black Friday da Toda Up](/reviews/black-friday-toda-up)."
+          "No Sutiã Comfort Up avulso (R$ 189,90), o MAUAD tirou R$ 18,99 (10% exatos) e fechou em R$ 170,91. Na Fita Up remarcada a R$ 111,92 na Oferta Relâmpago, o código acumulou 10% sobre o valor promocional (- R$ 11,19) e baixou a peça para R$ 100,73. Já no Kit Comfort Up com Calcinha Biquíni SkinUp (R$ 205,53 no montador de conjunto), entraram mais R$ 20,55 de desconto, fechando em R$ 184,98.",
+          "Na campanha lida em 05/12, o regulamento oferece Botão Mágico de brinde a partir de R$ 199,00 e Botão Mágico + Protetor de Silicone Ultrafino acima de R$ 299,00 nas peças principais, contados após todos os descontos (ficam fora kits presenteáveis, kits de 3 sutiãs ou conjunto, calcinhas Segunda Pele e itens Black). No teste do Compre 2 do Comfort Up (R$ 303,84), o MAUAD baixou o pedido para R$ 273,46: a sacola manteve o Botão Mágico e a Calcinha Fio Dental do combo, mas retirou o Protetor de Silicone por ficar abaixo dos R$ 299,00 pós-cupom.",
+          "Conta nossa sobre os preços das páginas em 05/12: os sutiãs Comfort Up, Line e Slim na referência de R$ 189,90 ficam em R$ 170,91 com o código; o Top Segunda Pele em oferta (R$ 135,92) sai por R$ 122,33; o Sutiã de Silicone Invisível (R$ 149,90), por R$ 134,91; e o Protetor de Silicone em oferta (R$ 55,92), por R$ 50,33. O panorama das mudanças pós-novembro está no [guia de Black Friday da Toda Up](/reviews/black-friday-toda-up)."
         ]
       },
       {
         "heading": "Códigos anunciados com 25% e 15% deram 10% no teste",
         "paragraphs": [
           "Dois códigos de outras criadoras, MARESSA e BEARAMOS, aparecem anunciados com 25% e 15% na Toda Up. Testamos os dois no checkout, sem finalizar a compra. No mesmo carrinho do MAUAD, com a Fita Up de R$ 116,90, cada um tirou R$ 11,69, os mesmos 10%. Num carrinho de R$ 379,80, cada um tirou R$ 37,98, de novo 10%.",
-          "Se você encontrar um percentual maior anunciado, aplique o código e confira a linha de desconto no resumo antes de pagar. Nos kits elegíveis, o regulamento da Black Week libera cupons de influenciadoras junto com o desconto do kit (nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada). O limite de cupons por pedido a loja não publica: se for testar mais de um código, aplique um por vez e fique com o maior desconto."
+          "Se você encontrar um percentual maior anunciado, aplique o código e confira a linha de desconto no resumo antes de pagar. Nos conjuntos elegíveis, o regulamento vigente libera cupons de influenciadoras sobre o valor promocional. O limite de cupons por pedido a loja não publica: se for testar mais de um código, aplique um por vez e fique com o maior desconto."
         ],
         "images": [
           {
@@ -153166,7 +153157,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Frete, despacho e troca",
         "paragraphs": [
-          "Na leitura de 28/11 da Black Week, a faixa do site e o checkout aplicam frete grátis em todo o site, sem valor mínimo, e pagamento em até 3x sem juros. Fora da campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. Pela política de frete, o pedido é despachado em até 3 dias úteis depois da confirmação do pagamento.",
+          "Na leitura de 05/12, a vitrine e o checkout anunciam frete grátis para todo o Brasil na modalidade padrão, sem valor mínimo, e 5% de cashback (pagamento por cartão em até 12x, Pix ou boleto). Fora de campanhas de frete grátis, o valor é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. Pela política de frete, o pedido é despachado em até 3 dias úteis depois da confirmação do pagamento.",
           "A troca de modelo, tamanho ou cor e a devolução por arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja, com o CPF da titular e o número do pedido."
         ],
         "image": {
@@ -153180,7 +153171,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quando o cupom vale a pena",
         "paragraphs": [
-          "Se você já ia comprar na Toda Up, o MAUAD vale em qualquer carrinho elegível: entra por cima do preço promocional e da Black Week, que fica com a maior parte do desconto. Com 3 produtos ou mais, a escada da campanha sobe para 35% (3 ou 4 itens) ou 40% (5 ou mais), e os 10% do cupom saem do que sobrar.",
+          "Se você já ia comprar na Toda Up, o MAUAD vale em qualquer carrinho elegível: entra por cima do preço promocional da vitrine e dos kits aceitos no checkout, tirando 10% do subtotal já descontado.",
           "O que pode atrapalhar é a peça, não o código: com item Black VIP, Todalovers, Influ ou Oferta Exclusiva no carrinho, o cupom não entra. Monte o pedido com peças comuns e confira a linha do MAUAD antes de pagar."
         ],
         "emphasis": "Quem já decidiu comprar na Toda Up deixa dinheiro na mesa se não aplicar o MAUAD: ele entra por cima da campanha da loja.",
@@ -153200,7 +153191,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "O cupom Toda Up vale em produto em promoção e na Black Week? Vale: a campanha entra primeiro e os 10% saem do que sobra, inclusive nos kits elegíveis. Se o pedido mirar o brinde acima de R$ 249,90, confira se o subtotal final depois do MAUAD continua acima desse piso.",
+          "O cupom Toda Up vale em produto em promoção e em kits? Vale: a oferta da página entra primeiro e os 10% do MAUAD saem do que sobra nos itens e kits elegíveis. Se o pedido mirar uma faixa de brinde do site, confira se o subtotal elegível depois do MAUAD continua acima do piso exigido.",
           "Os cupons MARESSA e BEARAMOS dão 25% e 15% na Toda Up? No nosso teste, os dois deram 10%, o mesmo desconto do MAUAD. Confira a linha de desconto no resumo do pedido antes de pagar.",
           "Onde coloco o cupom na Toda Up? Pelo botão desta página, o site já abre com o cupom aplicado. Se a linha não aparecer no resumo, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout e aplique.",
           "Dá para usar mais de um cupom? A loja não publica o limite. Confira no carrinho, aplicando um código por vez.",
@@ -153210,7 +153201,7 @@ const reviewsChunk1: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você já ia comprar na Toda Up e quer os 10% do MAUAD por cima da campanha ou do preço promocional.",
+        "Você já ia comprar na Toda Up e quer os 10% do MAUAD por cima do preço promocional ou de kits elegíveis.",
         "Você monta o carrinho só com peças comuns do site, sem itens Black VIP, Todalovers, Influ ou Oferta Exclusiva."
       ],
       "skipIf": [
@@ -153223,7 +153214,7 @@ const reviewsChunk1: unknown[] = [
     "id": 619,
     "slug": "black-friday-toda-up",
     "locale": "pt",
-    "title": "Black Friday Toda Up 2026: qual sutiã escolher, quando o kit compensa e o cupom MAUAD",
+    "title": "Black Friday Toda Up 2026 acabou: o que mudou e o cupom MAUAD",
     "seoTitle": "Black Friday Toda Up 2026: kits, sutiãs e cupom MAUAD",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
@@ -153237,12 +153228,12 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "26 de outubro de 2026",
     "publishedAtISO": "2026-10-26",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": false,
-    "description": "A Toda Up está na Black Week. Veja qual peça usar com cada roupa, quando o kit compensa e como o cupom MAUAD soma com a escada de desconto que a loja mostra na página do produto.",
-    "metaDescription": "O MAUAD dá 10% OFF na Toda Up, em todas as formas de pagamento. Black Friday: veja qual sutiã escolher, quando o kit compensa e o que o cupom soma.",
+    "description": "A Black Week da Toda Up encerrou a escada progressiva e deu lugar à oferta de dezembro. Veja o que mudou nos preços, nos kits e nos brindes, e como o cupom MAUAD entra.",
+    "metaDescription": "O MAUAD dá 10% OFF na Toda Up. Com o fim da Black Friday 2026, veja o que mudou nos preços, nos kits, no frete grátis e no uso do cupom.",
     "image": "/images/reviews/toda-up/black-friday-toda-up-capa-v2.webp",
     "imageAlt": "Três modelos vestem o sutiã Comfort Up da Toda Up em cores diferentes, em fotografia oficial da marca.",
     "imageFit": "contain",
@@ -153250,7 +153241,7 @@ const reviewsChunk1: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Veja os preços da Black Week no site da Toda Up pelo botão, com o MAUAD já aplicado, e confira o total no carrinho antes de pagar.",
+      "text": "Veja os preços atuais no site oficial da Toda Up pelo botão, com o MAUAD já aplicado, e confira o total no carrinho antes de pagar.",
       "label": "Ir para a Toda Up",
       "url": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
       "sponsored": true
@@ -153270,29 +153261,32 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "toda-up-e-boa"
+      },
+      {
+        "slug": "sutia-sem-costura-toda-up-ou-lupo"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Toda Up está com a Black Week no ar: desde 26/11, a escada subiu para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais, com frete grátis em todo o site e contador diário até a meia-noite, sem data final publicada. O [cupom Toda Up](/cupons/toda-up), MAUAD, dá mais 10% OFF sobre o valor já descontado, em todas as formas de pagamento. Veja abaixo qual peça escolher, quando o kit compensa e o piso real do brinde."
+          "A Black Week da Toda Up acabou, e a escada de 30% a 40% OFF saiu do ar. Para quem vai comprar agora, a Oferta Especial de Natal tem até 50% OFF em peças selecionadas, frete grátis para todo o Brasil e brindes a partir de R$ 199. O [cupom Toda Up](/cupons/toda-up) MAUAD tira mais 10% do valor no checkout."
         ]
       },
       {
-        "heading": "O que a Black Week da Toda Up mostra",
+        "heading": "O que mudou após a Black Week da Toda Up",
         "paragraphs": [
-          "Na leitura de 28/11, o topo do site anuncia \"no mínimo 30% OFF em todo o site\", \"frete grátis em todo o site\", pagamento em até 3x sem juros e 10% de cashback, com contador diário rodando até a meia-noite. No regulamento oficial da campanha, iniciada em 21/11 sem data de encerramento definida, a escada atualizada vale desde 26/11 às 11h: 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. Cada kit ou conjunto conta como 1 produto.",
-          "Acima de R$ 249,90, depois de todos os descontos, a loja inclui um Protetor de Silicone Ultrafino de brinde, sem troca ou devolução separada. Como os 10% do MAUAD saem depois da escada, a referência para manter o brinde em pedidos com o código é somar cerca de R$ 278 (R$ 277,67) já descontada a campanha e antes do MAUAD, conferindo se o total final permanece acima de R$ 249,90. Nas páginas de sutiãs e tops, a opção \"Compre 2\" vem pré-selecionada: se quiser apenas uma peça, mude para \"Compre 1\" antes de abrir a sacola."
+          "Na leitura de 05/12, o site e o regulamento oficial (vigente desde 03/12, sem data de encerramento definida) substituíram a escada progressiva de novembro (30%, 35% e 40% OFF no carrinho até 28/11) pela Oferta Especial de Natal / Oferta Relâmpago: até 50% OFF já aplicados direto nas peças selecionadas, frete grátis para todo o Brasil na modalidade padrão, 5% de cashback (ante 10% na Black Week) e seis kits presenteáveis de R$ 94,90 a R$ 399,90.",
+          "Os brindes também mudaram de faixa: um Botão Mágico entra nos pedidos a partir de R$ 199,00, e um Botão Mágico mais um Protetor de Silicone Ultrafino entram acima de R$ 299,00, sempre contados após descontos e cupons nas peças principais (ficam fora do cálculo os kits presenteáveis, os kits com desconto próprio de 3 sutiãs ou conjunto, as calcinhas Segunda Pele e os itens marcados como Black). Nas páginas do Comfort Up e da Fita Up, a opção \"Compre 2\" continua vindo pré-selecionada: se quiser apenas uma unidade, mude para \"Compre 1\" antes de abrir a sacola."
         ]
       },
       {
         "heading": "Qual usar com cada roupa",
         "paragraphs": [
-          "Os preços são os da página de cada produto, um item por pedido, antes da escada da Black Week. A coluna do MAUAD é conta nossa: o preço da página menos 10%."
+          "Os preços abaixo são os exibidos na página de cada produto para uma unidade (algumas peças já trazem o desconto da Oferta Relâmpago aplicado). A coluna do MAUAD é conta nossa: o valor exibido menos 10%."
         ],
         "comparisonTable": {
-          "caption": "Preços das páginas da Toda Up em 23/11/2026, antes da Black Week; o MAUAD é conta nossa sobre o preço da página",
+          "caption": "Preços exibidos nas páginas da Toda Up em 05/12/2026 para 1 unidade; a coluna com MAUAD aplica 10% sobre o preço exibido.",
           "headers": [
             "Peça e uso",
             "Na página",
@@ -153316,18 +153310,18 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Top Segunda Pele SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): roupa justa, sem marcar",
-              "R$ 169,90",
-              "R$ 152,91"
+              "R$ 135,92",
+              "R$ 122,33"
             ],
             [
               "[Sutiã Top Alça Fina SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-alca-fina-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): roupa justa, com alça fina e fecho",
-              "R$ 199,90",
-              "R$ 179,91"
+              "R$ 209,90",
+              "R$ 188,91"
             ],
             [
               "[Sutiã Clássico SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): roupa justa, com bojo fixo",
-              "R$ 208,90",
-              "R$ 188,01"
+              "R$ 197,90",
+              "R$ 178,11"
             ],
             [
               "[Top Faixa ou Triangular Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/top-faixa-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): básico de algodão",
@@ -153341,18 +153335,18 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): decote profundo, com levantamento",
-              "R$ 116,90",
-              "R$ 105,21"
+              "R$ 111,92",
+              "R$ 100,73"
             ],
             [
               "[Protetor de Silicone Ultrafino](https://todaup.com/discount/MAUAD?redirect=/products/protetor-de-silicone-ultrafino&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): roupa sem sutiã",
-              "R$ 59,90",
-              "R$ 53,91"
+              "R$ 55,92",
+              "R$ 50,33"
             ]
           ]
         },
         "postParagraphs": [
-          "**Comfort:** o Up é o do dia a dia, com fecho e alças reguláveis. O Line tem faixas internas de silicone e alças que saem ou cruzam. O Slim é o mais discreto. A comparação dos três está em [sutiã Toda Up: qual escolher](/reviews/sutia-toda-up-qual-escolher).",
+          "**Comfort:** o Up é o do dia a dia, com fecho e alças reguláveis. O Line tem faixas internas de silicone e alças que saem ou cruzam. O Slim é o mais discreto. A comparação dos três está em [sutiã Toda Up: qual escolher](/reviews/sutia-toda-up-qual-escolher), e o confronto com a linha Curve está em [sutiã sem costura Toda Up ou Lupo](/reviews/sutia-sem-costura-toda-up-ou-lupo).",
           "**SkinUp e Cotton Up:** a SkinUp é a linha sem costura, para não marcar. O Top Segunda Pele tem alça larga e não tem fecho; o [Clássico](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) é a única peça das duas linhas com bojo fixo. A Cotton Up é o básico de algodão, com o [Top Faixa](https://todaup.com/discount/MAUAD?redirect=/products/top-faixa-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) de decote reto e o [Triangular](https://todaup.com/discount/MAUAD?redirect=/products/top-triangular-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) em V. Veja [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up).",
           "**Adesivos:** cada um pede um jeito de aplicar. Os passos estão em [sutiã de silicone invisível](/reviews/sutia-de-silicone-invisivel-como-usar), [protetor de silicone](/reviews/protetor-de-silicone-mamilo-como-usar) e [Fita Up](/reviews/fita-up-como-usar)."
         ],
@@ -153410,10 +153404,10 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual kit compensa para a quantidade que você quer",
         "paragraphs": [
           "Compare o kit com as peças avulsas dentro da quantidade que você já ia comprar. O kit maior baixa o preço por peça e aumenta o total: só vale para quem vai usar tudo.",
-          "A tabela compara o preço dos kits com a soma das peças avulsas, tudo pelas páginas e antes do cupom e da escada da Black Week. Pelo regulamento da campanha, cupons de influenciadoras podem ser usados junto com o desconto do kit elegível; nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada. No checkout de 28/11, o Kit Comfort Up e Calcinha Biquíni Segunda Pele entrou pelas duas peças com 30% OFF (R$ 132,93 + R$ 34,93 = R$ 167,86) e aceitou os 10% do MAUAD (- R$ 16,78), fechando em R$ 151,08."
+          "A tabela compara o preço de referência dos kits com a soma das peças avulsas fora de oferta relâmpago, antes do cupom. No checkout atual, o MAUAD continua acumulando com o preço dos kits elegíveis: no teste de 05/12, o Kit Comfort Up e Calcinha Biquíni Segunda Pele fechou em R$ 205,53 no montador de conjunto e caiu para R$ 184,98 com os 10% do MAUAD (- R$ 20,55), frente aos R$ 151,08 que havia custado com a escada de novembro."
         ],
         "comparisonTable": {
-          "caption": "Preços das páginas da Toda Up, sem cupom e sem a escada da Black Week. A soma das avulsas é conta nossa com os preços das páginas",
+          "caption": "Preços de referência dos kits na Toda Up, sem cupom, comparados à soma das avulsas fora de oferta relâmpago.",
           "headers": [
             "Kit",
             "Kit, sem cupom",
@@ -153492,9 +153486,9 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "O cupom MAUAD e a Black Week",
+        "heading": "O cupom MAUAD após a Black Friday",
         "paragraphs": [
-          "O cupom MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento, sem desconto extra anunciado no Pix. Ele soma com a Black Week: a escada entra primeiro, e os 10% saem do que sobra, sem somar os percentuais. No checkout de 28/11, um [Sutiã Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) de R$ 189,90 caiu para R$ 132,93 com os 30% da campanha (- R$ 56,97) e fechou em R$ 119,64 com o MAUAD (- R$ 13,29), economia total de R$ 70,26 em reais. Já com dois Sutiãs Comfort Up (R$ 265,86 após os 30%, com o Protetor de Silicone grátis na sacola), aplicar o MAUAD baixou o pedido para R$ 239,28 (- R$ 26,58) e removeu o brinde automaticamente da própria sacola por ficar abaixo de R$ 249,90: para manter o presente usando o código, mire cerca de R$ 278 (R$ 277,67) após a campanha e antes do MAUAD.",
+          "O cupom MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento, sem desconto extra anunciado no Pix. Nos testes de checkout após a Black Week, o código continuou acumulando sobre peças já remarcadas e combos: um [Sutiã Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) de R$ 189,90 caiu para R$ 170,91 (- R$ 18,99; na Black Week havia saído por R$ 119,64 com a escada de 30%), e uma Fita Up em oferta por R$ 111,92 fechou em R$ 100,73 (- R$ 11,19). Já na opção Compre 2 do Comfort Up (R$ 303,84), aplicar o MAUAD baixou o pedido para R$ 273,46 (- R$ 30,38): a sacola manteve o Botão Mágico e a Calcinha Fio Dental do combo, mas retirou o Protetor de Silicone do piso de R$ 299,00 por o total final ficar abaixo desse valor.",
           "O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. São cópias de produtos de outros canais da loja, e com uma delas no carrinho o cupom de influenciadora não entra.",
           "Pelo botão desta página, o site abre com o código aplicado; se a linha não aparecer, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. O passo a passo está em [Cupom Toda Up: como usar](/reviews/cupom-toda-up-como-usar)."
         ],
@@ -153510,8 +153504,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Frete, prazo e troca",
         "paragraphs": [
-          "Na leitura de 28/11, a faixa do topo e o checkout aplicam frete grátis em todo o site, sem valor mínimo — confirmado nos CEPs públicos da Av. Paulista (São Paulo, SP) e do Centro de Salvador (BA), antes e depois do MAUAD. Em etapas anteriores da campanha houve frete fixo de R$ 9,90 e, fora da campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. Confira o valor no resumo antes de pagar.",
-          "Pela política de frete da loja, o pedido é despachado em até 3 dias úteis depois da confirmação do pagamento, e o código de rastreio chega por e-mail. Na semana da Black Friday, conte esse prazo mais o da transportadora para o seu CEP.",
+          "Na campanha vigente de dezembro, a vitrine e o checkout mantêm frete grátis para todo o Brasil na modalidade padrão, sem valor mínimo (opções expressas são cotadas à parte pelo CEP). Em fases anteriores da Black Week houve frete fixo de R$ 9,90 e, fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. Confira o resumo antes de pagar.",
+          "Pela política de frete da loja, o pedido é despachado em até 3 dias úteis depois da confirmação do pagamento, e o código de rastreio chega por e-mail. Para compras de fim de ano, conte esse prazo mais o da transportadora para o seu CEP.",
           "Troca de modelo, tamanho ou cor e devolução por arrependimento valem em até 30 dias corridos depois do recebimento, pelo portal de trocas da loja, com o CPF da titular e o número do pedido. A própria política diz que os 30 dias ampliam os 7 dias da lei."
         ]
       },
@@ -153522,8 +153516,8 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "Confira o tamanho no guia de medidas da página de cada produto: a troca por tamanho é grátis só na primeira vez.",
-          "Nas páginas de sutiãs e tops, repare se \"Compre 2\" veio marcado por padrão e ajuste a quantidade antes de abrir a sacola; veja se a escada de 30%, 35% ou 40% apareceu no carrinho.",
-          "Aplique o MAUAD e confira a linha de desconto e o brinde: ele não entra em item Black VIP, Todalovers, Influ ou Oferta Exclusiva, e se o total final cair abaixo de R$ 249,90 o Protetor grátis sai do pedido.",
+          "Nas páginas do Comfort Up e da Fita Up, repare se \"Compre 2\" veio marcado por padrão e ajuste para \"Compre 1\" se quiser apenas uma peça.",
+          "Aplique o MAUAD e confira a linha de desconto e os brindes: ele não entra em item Black VIP, Todalovers, Influ ou Oferta Exclusiva, e os pisos de R$ 199 e R$ 299 dos brindes valem sobre as peças elegíveis após o cupom.",
           "Confira o frete e o prazo pelo seu CEP.",
           "Compre só pelo site oficial, todaup.com, pelo link da parceria. O rodapé traz o CNPJ da FITA UP LTDA.",
           "Guarde o print do carrinho e o número do pedido; o portal de trocas pede o número e o CPF da titular."
@@ -153532,8 +153526,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Comprar agora ou esperar",
         "paragraphs": [
-          "A loja renova o contador da campanha à meia-noite e não publica data de encerramento nem regra futura. A escada de 30% a 40% e o frete grátis já estão no checkout, e o MAUAD entra por cima: o que aparece no resumo é o que a loja garante agora.",
-          "Se você já escolheu, confira escada, cupom, brinde e frete no checkout. Se preferir esperar, compare a mesma peça e tamanho com a conta atual antes de decidir."
+          "A escada progressiva de 30% a 40% da Black Week encerrou, mas a loja emendou a Oferta Especial de Natal com até 50% OFF em itens selecionados e manteve o frete grátis sem mínimo, sem publicar data de término.",
+          "Se a peça que você procura já está remarcada na página, como a Fita Up ou o Top Segunda Pele, o MAUAD tira mais 10% sobre a oferta. Confira sempre desconto, brindes elegíveis e prazo de entrega no checkout antes de fechar."
         ],
         "emphasis": "Com a peça e o tamanho já escolhidos, vale fechar enquanto a escada de 30% a 40%, o frete grátis e o MAUAD estão ativos juntos, pois a loja não publica quando a campanha termina.",
         "links": [
@@ -153552,17 +153546,17 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Quando começa e quanto dura a Black Friday da Toda Up? A campanha já está no ar, com desconto progressivo por quantidade de produtos no carrinho (30%, 35% e 40%) e contador diário até a meia-noite. A loja não publica a data de fim no regulamento.",
-          "O cupom MAUAD vale na Black Friday? Vale: a escada da campanha entra primeiro e os 10% saem do que sobra, sem somar os percentuais. A conta em reais está no capítulo do cupom.",
-          "Kit ou peça avulsa na Black Friday da Toda Up? Antes do cupom, o kit de sutiã com protetor sai bem abaixo das duas peças. Nos conjuntos elegíveis, o regulamento libera o cupom de influenciadora junto com o desconto do kit, enquanto nos kits de calcinhas vale o maior desconto entre o do kit e o da escada.",
-          "A Black Week da Toda Up tem brinde e frete grátis? Sim nos dois, na campanha vigente: frete grátis em todo o site e um Protetor de Silicone Ultrafino grátis nos pedidos que fecham acima de R$ 249,90 depois de todos os descontos, incluindo o MAUAD. Confira se o brinde segue listado no checkout antes de pagar.",
-          "Vale comprar agora ou esperar? A loja não publica quando a escada termina nem anuncia regra futura. Compare o total atual, já com a campanha, o frete grátis e o MAUAD, com o que encontrar depois."
+          "A Black Friday da Toda Up já acabou? Sim: a escada de 30%, 35% e 40% OFF no carrinho e o contador diário saíram do ar no início de dezembro, dando lugar à Oferta Especial de Natal / Oferta Relâmpago, com descontos aplicados direto em peças selecionadas e sem data de fim publicada.",
+          "O cupom MAUAD continua valendo depois da Black Friday? Sim: o MAUAD segue aplicando 10% OFF no site oficial, inclusive sobre peças em oferta relâmpago e kits elegíveis, como mostramos nos testes do capítulo do cupom.",
+          "Kit ou peça avulsa compensa mais agora? Antes do cupom, o kit de sutiã com protetor e os kits de três conjuntos seguem abaixo da soma das avulsas, e o MAUAD tirou mais 10% no Kit Comfort Up com calcinha. Compare sempre com o preço do dia se uma das peças avulsas estiver em oferta relâmpago.",
+          "Ainda tem brinde e frete grátis na Toda Up? Na campanha de dezembro, o site mantém frete grátis na modalidade padrão e oferece Botão Mágico a partir de R$ 199,00 e Botão Mágico + Protetor de Silicone acima de R$ 299,00 nas peças elegíveis, contados após o desconto do MAUAD.",
+          "Vale comprar agora na oferta de Natal? Para peças remarcadas na Oferta Relâmpago e pedidos que aproveitam o frete grátis sem mínimo, o MAUAD reduz mais 10% no checkout; confira o total final e o prazo de entrega antes de decidir."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "Você já escolheu a peça e o tamanho e quer aproveitar a Black Week com os 10% do MAUAD por cima.",
+        "Você já escolheu a peça e o tamanho e quer somar os 10% do MAUAD sobre a oferta do site e o frete grátis.",
         "Você vai levar sutiã com protetor, ou três conjuntos, e o kit sai abaixo da soma das peças avulsas."
       ],
       "skipIf": [
@@ -153589,7 +153583,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "27 de outubro de 2026",
     "publishedAtISO": "2026-10-27",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "Como colar a Fita Up no tomara que caia e no decote, qual largura escolher, como tirar e por que a Toda Up não recomenda reutilizar, com o preço e o cupom.",
@@ -153740,32 +153734,31 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Preço e cupom da Fita Up",
         "paragraphs": [
-          "A Toda Up está na Black Week: a página informa 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, e cada kit conta como 1 produto. A loja não publica quando a campanha termina. A página também diz que, entre cupom e kit, vale o maior desconto; no carrinho, o MAUAD somou com a escada.",
-          "O que apareceu no carrinho, pelo botão do site:"
+          "Na leitura de 05/12/2026, a Fita Up aparecia remarcada na Oferta Relâmpago da loja, com a opção Leve 2 também disponível na página, e o código MAUAD acumulou 10% OFF no checkout sobre o preço promocional:"
         ],
         "comparisonTable": {
           "headers": [
-            "No carrinho",
-            "Black Week 25% OFF",
-            "Com o MAUAD"
+            "Opção na loja",
+            "Preço na página",
+            "Com o MAUAD (10% OFF)"
           ],
           "rows": [
             [
-              "1 [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) (R$ 116,90 na página)",
-              "R$ 87,68",
-              "R$ 78,92"
+              "1 [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) (de R$ 179,90)",
+              "R$ 111,92",
+              "R$ 100,73 (visto no checkout)"
             ],
             [
-              "2 Fita Up (Leve 2)",
-              "R$ 175,36",
-              "R$ 157,83"
+              "2 Fita Up (opção Leve 2)",
+              "R$ 179,08 (R$ 89,54 cada)",
+              "R$ 161,17 (conta de 10%)"
             ]
           ],
-          "caption": "Visto no carrinho em 23/11/2026, sem finalizar a compra. A escada entra primeiro e os 10% do MAUAD saem do que sobra; os valores mudam com a campanha."
+          "caption": "Leitura em 05/12/2026 na Toda Up. Na página do produto, repare se o seletor Leve 2 veio marcado por padrão."
         },
         "postParagraphs": [
           "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O botão desta página abre o site com o código aplicado; se preferir, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout.",
-          "O frete aparece no checkout pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90. Fora do site, o canal oficial e os cuidados com cópia estão em [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original)."
+          "Na campanha vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout pelo CEP. Fora do site, o canal oficial e os cuidados com cópia estão em [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original)."
         ]
       },
       {
@@ -153828,7 +153821,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "27 de outubro de 2026",
     "publishedAtISO": "2026-10-27",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "Sutiã de silicone invisível da Toda Up: como colar, o tamanho pelo busto, para qual roupa serve, como lavar e a diferença para a Fita Up e para o protetor.",
@@ -154022,9 +154015,9 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Preço",
-              "R$ 116,90 (de R$ 179,90)",
+              "R$ 111,92 (de R$ 179,90)",
               "R$ 149,90 (de R$ 159,90)",
-              "R$ 59,90 (de R$ 99,90)"
+              "R$ 55,92 (de R$ 69,90)"
             ]
           ],
           "caption": "Preços da página em 23/11/2026; mudam com as campanhas da loja."
@@ -154036,9 +154029,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Preço e cupom do sutiã",
         "paragraphs": [
-          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Sobre o preço da página, a conta nossa dá R$ 134,91 no sutiã. No carrinho com o sutiã, o Comfort Up e o Top Segunda Pele, R$ 509,70 sem a Black Week, o MAUAD tirou R$ 50,97 e fechou em R$ 458,73.",
-          "A Black Week é outra camada: a página informa 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, e, acima de R$ 249,90 depois dos descontos, um Protetor de Silicone de brinde. Cada kit conta como 1 produto, e a loja não publica quando a campanha termina. Na Fita Up, a escada entrou primeiro e o MAUAD saiu do que sobrou: de R$ 116,90 para R$ 87,68, e para R$ 78,92 com o código.",
-          "Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O botão desta página abre o site com o código aplicado; se preferir, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. O frete aparece no checkout pelo CEP."
+          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Sobre os R$ 149,90 da página do sutiã em 05/12/2026, a conta nossa dá R$ 134,91 (e os 10% seguem valendo quando você junta mais peças ou aproveita itens em promoção no mesmo carrinho).",
+          "Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O botão desta página abre o site com o código aplicado; se preferir, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Na campanha de dezembro, o site anuncia frete grátis na modalidade padrão; fora dela, o frete aparece no checkout pelo CEP."
         ]
       },
       {
@@ -154101,7 +154093,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "27 de outubro de 2026",
     "publishedAtISO": "2026-10-27",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "O que a Toda Up publica sobre o protetor de silicone para roupa: o tamanho pelo número do sutiã, como colocar, como lavar e quantas vezes dá para usar.",
@@ -154237,7 +154229,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Preço e cupom do protetor",
         "paragraphs": [
-          "O preço com o MAUAD é conta nossa: o preço da página vezes 0,90, antes de qualquer campanha. A Black Week é outra camada: a página informa 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, e, acima de R$ 249,90 depois dos descontos, um Protetor de Silicone de brinde, sem troca ou devolução separada. Cada kit conta como 1 produto, e a loja não publica quando a campanha termina."
+          "Os valores abaixo mostram o preço exibido em cada página na leitura de 05/12/2026 (com Protetor e Case remarcados na Oferta Relâmpago) e a conta de 10% OFF do MAUAD:"
         ],
         "comparisonTable": {
           "headers": [
@@ -154248,13 +154240,13 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Protetor de Silicone Ultrafino](https://todaup.com/discount/MAUAD?redirect=/products/protetor-de-silicone-ultrafino&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 59,90 (de R$ 99,90)",
-              "R$ 53,91"
+              "R$ 55,92 (de R$ 69,90)",
+              "R$ 50,33"
             ],
             [
               "[Case Protetor de Silicone](https://todaup.com/discount/MAUAD?redirect=/products/case-protetor-de-silicone&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 49,90 (de R$ 79,90)",
-              "R$ 44,91"
+              "R$ 39,92 (de R$ 79,90)",
+              "R$ 35,93"
             ],
             [
               "[Kit Sutiã Comfort Up + Protetor](https://todaup.com/discount/MAUAD?redirect=/products/kit-sutia-comfort-up-protetor-de-silicone&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -154262,11 +154254,11 @@ const reviewsChunk1: unknown[] = [
               "R$ 171,81"
             ]
           ],
-          "caption": "Preços da página em 23/11/2026; a coluna do MAUAD é conta nossa, sem a Black Week. Os valores mudam com a campanha."
+          "caption": "Preços exibidos nas páginas da Toda Up em 05/12/2026; a coluna do MAUAD aplica 10% sobre o preço da página."
         },
         "postParagraphs": [
           "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O botão desta página abre o site com o código aplicado; se preferir, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout.",
-          "No carrinho da Fita Up, a escada da Black Week entrou primeiro e o MAUAD saiu do que sobrou; no protetor, vale a mesma ordem pela regra da loja. O frete aparece no checkout pelo CEP."
+          "Quando a peça já está em promoção na vitrine, os 10% do MAUAD saem sobre o valor remarcado. Na oferta vigente de dezembro, o site anuncia frete grátis na modalidade padrão; fora de campanha, o frete aparece no checkout pelo CEP."
         ]
       },
       {
@@ -192649,7 +192641,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "30 de outubro de 2026",
     "publishedAtISO": "2026-10-30",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "Comfort Up, Comfort Line ou Comfort Slim, da Toda Up: os tamanhos de cada um, a tabela de busto da loja, o que a página diz de cada modelo e o preço.",
@@ -192681,6 +192673,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "skinup-ou-cotton-up-toda-up"
+      },
+      {
+        "slug": "sutia-sem-costura-toda-up-ou-lupo"
       }
     ],
     "contentSections": [
@@ -192722,7 +192717,7 @@ const reviewsChunk1: unknown[] = [
               "Preto, Rose, Baunilha, Caramelo e Avelã"
             ]
           ],
-          "caption": "Preços da página em 23/11/2026, sem cupom e sem a Black Week. Frete à parte."
+          "caption": "Preços de referência nas páginas da loja em 05/12/2026, sem cupom (algumas cores aparecem remarcadas na vitrine). Frete à parte."
         }
       },
       {
@@ -192965,11 +192960,11 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Cupom, Black Week e frete",
+        "heading": "Cupom e frete",
         "paragraphs": [
           "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, em todas as formas de pagamento, sobre o preço que está no carrinho. Pelo botão Ver na Toda Up o código já entra aplicado; se você abrir o site por fora, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Na Black Week, a página de produto informa a escada: 1 ou 2 produtos levam 25% OFF, 3 ou 4 levam 30% e 5 ou mais levam 35%. Acima de R$ 249,90, depois dos descontos, a loja põe um Protetor de Silicone de brinde, sem troca ou devolução separada. A escada entra primeiro e o MAUAD sai do que sobra: visto no carrinho, uma Fita Up de R$ 116,90 foi a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD. Conta nossa, pela regra da loja: os três Comfort avulsos entram na escada de 3 produtos, a R$ 398,79, e ficam em R$ 358,91 com o MAUAD.",
-          "O frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90 e pagamento em até 3x sem juros. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
+          "No teste de checkout em 05/12/2026, um Sutiã Comfort Up exibido a R$ 189,90 caiu para R$ 170,91 com os 10% do MAUAD (- R$ 18,99). Quem já vai levar os três formatos pode comparar o Kit Comfort (R$ 398,79 na página, ou R$ 358,91 na conta de 10% nos kits elegíveis). Para ver como o Comfort Slim e o Comfort Up se saem diante da linha Curve, leia o [comparativo de sutiã sem costura Toda Up ou Lupo](/reviews/sutia-sem-costura-toda-up-ou-lupo).",
+          "Na campanha vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
         ]
       },
       {
@@ -199968,8 +199963,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "31 de outubro de 2026",
     "publishedAtISO": "2026-10-31",
-    "updatedAt": "2026-11-29",
-    "bodyDatesReason": "campanha",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "SkinUp (segunda pele, sem costura) ou Cotton Up (algodão), da Toda Up: as dez peças das duas linhas, para qual roupa cada uma serve, as faixas de tamanho, as cores e o preço.",
@@ -200067,7 +200061,7 @@ const reviewsChunk1: unknown[] = [
               "SkinUp",
               "PP (34-36) a GG (44-46)",
               "Baunilha, Rose e Preto",
-              "R$ 199,90"
+              "R$ 209,90"
             ],
             [
               "[Sutiã Clássico SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -200615,12 +200609,12 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Preço, cupom e Black Week",
+        "heading": "Preço, cupom e frete",
         "paragraphs": [
           "A Cotton Up custa menos que a SkinUp em todas as peças que se comparam: tops e calcinha de algodão ficam abaixo dos equivalentes de segunda pele. O Sutiã Top Alça Fina é o único dos dez sem preço riscado na página.",
           "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, nas duas linhas, em todas as formas de pagamento. Pelo botão Ver na Toda Up ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. A escada entra primeiro e o MAUAD sai do que sobra, sem somar percentuais: no checkout de 28/11, um Sutiã Comfort Up de R$ 189,90 caiu para R$ 132,93 na campanha e fechou em R$ 119,64 com o MAUAD. Acima de R$ 249,90 depois de todos os descontos, a loja inclui um Protetor de Silicone de brinde.",
-          "Na campanha lida em 28/11, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento, pelo portal de trocas da loja."
+          "Quando a peça já está remarcada na vitrine, os 10% do MAUAD incidem sobre o valor exibido no carrinho, sem somar percentuais. Na leitura de 05/12, o Top Segunda Pele saía a R$ 135,92 e o Clássico a R$ 197,90 na Oferta Relâmpago, enquanto o Top Alça Fina passou a R$ 209,90.",
+          "Na oferta de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento."
         ]
       },
       {
@@ -200674,7 +200668,8 @@ const reviewsChunk1: unknown[] = [
         "Quem quer sustentação alta no Cotton Up: a loja a classifica como leve.",
         "Quem veste P ou M e procura a Calcinha Biquíni Cotton Up sem conferir a página: na consulta mais recente, ela estava esgotada nesses tamanhos, com o G apenas no cinza e GG e G1 disponíveis."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 774,
@@ -200694,8 +200689,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "31 de outubro de 2026",
     "publishedAtISO": "2026-10-31",
-    "updatedAt": "2026-11-28",
-    "bodyDatesReason": "campanha",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "description": "Kits da Toda Up: o que cada um traz, o preço por conjunto ou por sutiã e a conta contra as peças avulsas, para saber quando o kit compensa.",
@@ -200739,11 +200733,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os kits lado a lado",
         "paragraphs": [
-          "A Toda Up vende as peças avulsas e também em kit: top com calcinha, sutiã com protetor de silicone e combinações de sutiãs. A página de cada kit mostra o preço do kit e um preço riscado, mas não compara com as mesmas peças compradas separadas, e essa é a conta que fizemos aqui: peças avulsas somadas menos o preço do kit, com a porcentagem sobre a soma, não sobre o riscado. Cupom e Black Week ficam fora da conta.",
+          "A Toda Up vende as peças avulsas e também em kit: top com calcinha, sutiã com protetor de silicone e combinações de sutiãs. A página de cada kit mostra o preço do kit e um preço riscado, mas não compara com as mesmas peças compradas separadas, e essa é a conta que fizemos aqui: peças avulsas somadas menos o preço do kit, com a porcentagem sobre a soma, não sobre o riscado. Cupom e promoções relâmpago ficam fora da conta.",
           "A régua de leitura: economia até R$ 20 é \"quase não economiza\"; de R$ 20 a R$ 50, \"economiza pouco\"; acima de R$ 50 e de 20%, \"compensa\". O nome do kit leva à loja."
         ],
         "comparisonTable": {
-          "caption": "Preços das páginas da loja em 23/11/2026, sem cupom e sem a Black Week.",
+          "caption": "Preços de referência das páginas da loja, sem cupom.",
           "headers": [
             "Kit",
             "Peças",
@@ -200977,11 +200971,11 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Cupom e Black Week nos kits",
+        "heading": "Cupom e frete nos kits",
         "paragraphs": [
           "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, em todas as formas de pagamento. Pelo botão Ver na Toda Up ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. A conta da tabela é sem cupom.",
-          "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais (cada kit ou conjunto conta como 1 produto) e libera cupons de influenciadoras junto com o desconto dos kits elegíveis — nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada. No checkout de 28/11, o Kit Comfort Up e Calcinha Biquíni Segunda Pele entrou pelas duas peças com 30% OFF (R$ 167,86) e baixou para R$ 151,08 com os 10% do MAUAD (- R$ 16,78). Para o kit que você escolher, confira a linha de desconto no resumo antes de pagar.",
-          "Acima de R$ 249,90, depois de todos os descontos, a loja inclui um Protetor de Silicone Ultrafino de brinde, sem troca ou devolução separada. Na campanha vigente, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout."
+          "Pelo regulamento vigente da loja, cupons de influenciadoras continuam valendo sobre o preço promocional dos conjuntos elegíveis. No checkout de 05/12/2026, o Kit Comfort Up e Calcinha Biquíni Segunda Pele somou R$ 205,53 no montador de conjunto e baixou para R$ 184,98 com os 10% do MAUAD (- R$ 20,55). Já na opção Compre 2 do Comfort Up (R$ 303,84), o código reduziu o pedido para R$ 273,46 (- R$ 30,38). Para o kit que você escolher, confira a linha de desconto e se alguma das peças avulsas entrou em oferta relâmpago no dia.",
+          "Na campanha de dezembro, o site oferece brindes a partir de R$ 199,00 e R$ 299,00 nas peças principais após os descontos, mas exclui do cálculo os kits presenteáveis e os kits com desconto próprio (3 sutiãs, sutiã com calcinha e top com calcinha). O frete padrão segue anunciado como grátis para todo o Brasil na oferta vigente; fora de campanha, é calculado pelo CEP no checkout."
         ]
       },
       {
@@ -201013,7 +201007,7 @@ const reviewsChunk1: unknown[] = [
           "Quanto custa cada conjunto no kit de 3? A conta por conjunto está no capítulo de cada kit: o Cotton Up sai bem abaixo do SkinUp, e os dois ficam abaixo das peças avulsas.",
           "O Kit Invisible Up ainda existe? Não. A loja saiu dele; a Fita Up, o Sutiã de Silicone Invisível e o Protetor se compram avulsos.",
           "Quantos sutiãs tem o Kit Comfort Up? Três: Comfort Up, Comfort Slim e Comfort Line, na mesma cor, Preto ou Rose.",
-          "O MAUAD vale nos kits? Sim nos conjuntos elegíveis: o regulamento da Black Week libera cupons de influenciadoras junto com o desconto do kit, e o código tirou 10% adicionais no checkout do Kit Comfort Up com calcinha. Nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada; confira a linha de desconto no resumo do pedido."
+          "O MAUAD vale nos kits? Sim nos conjuntos elegíveis: o regulamento libera cupons de influenciadoras junto com o desconto do kit, e o código tirou 10% adicionais no checkout do Kit Comfort Up com calcinha. Confira sempre a linha de desconto no resumo antes de pagar."
         ]
       }
     ],
@@ -201028,7 +201022,8 @@ const reviewsChunk1: unknown[] = [
         "Quem quer um conjunto só para provar: o kit de 1 é o que menos economiza.",
         "Quem usa top e calcinha em tamanhos diferentes: o kit prende os dois no mesmo número."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 776,
@@ -205648,7 +205643,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O MAUAD dá 10% OFF em todo o site da Toda Up. Veja para quem vale, sutiãs Comfort, SkinUp, Cotton Up, Fita Up e quais kits compensam.",
     "publishedAt": "4 de novembro de 2026",
     "publishedAtISO": "2026-11-04",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/toda-up/toda-up-e-boa-capa-v2.webp",
@@ -205704,10 +205699,10 @@ const reviewsChunk1: unknown[] = [
               "R$ 189,90"
             ]
           ],
-          "caption": "Preço da página do produto em 23/11/2026, antes do código e da Black Week."
+          "caption": "Preço de referência na página do produto em 05/12/2026, antes do código (algumas cores entram em oferta pontual)."
         },
         "postParagraphs": [
-          "A mesma letra não tem a mesma medida nos três: o M do Comfort Up vai de 79 a 87 cm de sob busto, e o M do Comfort Line, de 75 a 81. Meça o sob busto e o busto e compare com a coluna do modelo, não com o número que você usa em outra marca; a tabela completa, modelo a modelo, está no [guia dos sutiãs Comfort](/reviews/sutia-toda-up-qual-escolher). Quem veste PP fica fora do Line; quem usa G2 ou G3 só tem o Up."
+          "A mesma letra não tem a mesma medida nos três: o M do Comfort Up vai de 79 a 87 cm de sob busto, e o M do Comfort Line, de 75 a 81. Meça o sob busto e o busto e compare com a coluna do modelo, não com o número que você usa em outra marca; a tabela completa, modelo a modelo, está no [guia dos sutiãs Comfort](/reviews/sutia-toda-up-qual-escolher). Quem veste PP fica fora do Line; quem usa G2 ou G3 só tem o Up. Para comparar os modelos de vestir com a linha Curve da concorrente, veja [sutiã sem costura Toda Up ou Lupo](/reviews/sutia-sem-costura-toda-up-ou-lupo)."
         ],
         "images": [
           {
@@ -205803,7 +205798,7 @@ const reviewsChunk1: unknown[] = [
             [
               "[Sutiã Top Alça Fina SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-alca-fina-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
               "PP (34-36) a GG (44-46)",
-              "R$ 199,90"
+              "R$ 209,90"
             ],
             [
               "[Sutiã Clássico SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -205811,7 +205806,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 208,90"
             ]
           ],
-          "caption": "Preço da página do produto, antes do código e da Black Week."
+          "caption": "Preço de referência na página do produto (em 05/12/2026, Top Segunda Pele e Clássico tinham oferta relâmpago a R$ 135,92 e R$ 197,90)."
         },
         "postParagraphs": [
           "A numeração muda entre as linhas: P é 36–38 na Cotton Up e 38–40 na SkinUp. Confira a tabela do modelo, sem converter o tamanho automaticamente. As medidas em centímetros estão no [guia SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up)."
@@ -205912,7 +205907,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 132,90"
             ]
           ],
-          "caption": "Preço da página do produto, antes do código e da Black Week."
+          "caption": "Preço da página do produto, antes do código."
         },
         "images": [
           {
@@ -206002,7 +205997,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 49,90"
             ]
           ],
-          "caption": "Preço da página do produto, antes do código e da Black Week."
+          "caption": "Preço de referência na página do produto, antes do código (sujeito a ofertas pontuais na vitrine)."
         },
         "images": [
           {
@@ -206123,7 +206118,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 39,90"
             ]
           ],
-          "caption": "Preço da página do produto, antes do código e da Black Week."
+          "caption": "Preço da página do produto, antes do código."
         },
         "postParagraphs": [
           "A escolha é pela roupa: sob legging e vestido de malha, uma SkinUp; para o pijama e a calça larga, a Cotton Up, que também sai mais barata."
@@ -206133,7 +206128,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Kits: quando o conjunto compensa",
         "paragraphs": [
           "Na Toda Up, o kit compensa quando você leva três conjuntos, os três sutiãs Comfort ou um sutiã com protetor; o de um conjunto quase não economiza. Conta nossa, pelos preços das páginas: o kit de três conjuntos SkinUp sai 24% abaixo das peças avulsas, o Kit Comfort Up (os três sutiãs) sai 30% abaixo e o de sutiã com protetor, 24%. O kit de três Cotton Up economiza pouco, porque o top avulso já tem a opção de comprar 2 e levar 3, e o de um conjunto economiza menos de R$ 20. O kit prende top e calcinha no mesmo número: quem usa tamanhos diferentes compra avulso, e quem veste PP fica fora dos kits de três conjuntos e do Kit Comfort Up, que começam no P.",
-          "Os Leve 2 e Leve 3 são outra coisa: a mesma peça repetida com desconto, na página da Fita Up e dos tops Cotton Up. A loja avisa nas páginas de kit que entre cupom e kit vale o maior desconto; no Leve 2 da Fita Up, o MAUAD somou com a Black Week no teste de novembro. A conta kit a kit, com as peças de cada um, está no [guia dos kits](/reviews/kit-toda-up-quando-compensa)."
+          "Os Leve 2 e Leve 3 são outra coisa: a mesma peça repetida com desconto na página do produto, como no Compre 2 do Comfort Up e da Fita Up ou nos tops Cotton Up. Nos testes do checkout, o MAUAD acumulou 10% sobre o Compre 2 do Comfort Up e sobre o Kit Comfort Up com calcinha. A conta kit a kit, com as peças de cada um, está no [guia dos kits](/reviews/kit-toda-up-quando-compensa)."
         ],
         "image": {
           "src": "/images/reviews/toda-up/kit-toda-up-quando-compensa-kit-cotton-faixa-2311.webp",
@@ -206147,9 +206142,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa com o código e onde comprar",
         "paragraphs": [
-          "O código da Toda Up é o MAUAD: 10% OFF no site oficial, em todas as formas de pagamento, inclusive sobre peça em promoção. A Black Week da loja entra primeiro, e os 10% saem do que sobrou: no teste de novembro, uma Fita Up de R$ 116,90 foi a R$ 87,68 com a campanha e a R$ 78,92 com o MAUAD. A escada que a página informa é 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, e cada kit conta como 1 produto.",
+          "O código da Toda Up é o MAUAD: 10% OFF no site oficial, em todas as formas de pagamento, inclusive sobre peça em promoção e kits elegíveis. Quando o item já está remarcado na vitrine, os 10% saem do valor promocional: no teste de checkout, uma Fita Up em oferta por R$ 111,92 caiu para R$ 100,73 com o MAUAD, e um Sutiã Comfort Up de R$ 189,90 fechou em R$ 170,91.",
           "O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. Pelo botão deste artigo, a loja abre com o código aplicado; se a linha não aparecer, cole MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. O passo a passo e as condições estão na página do [cupom Toda Up](/cupons/toda-up). A marca também vende em outros canais; este desconto é do site oficial.",
-          "Na Black Week, a faixa do site anuncia frete fixo de R$ 9,90 e pagamento em até 3x sem juros. Fora da campanha, o frete é informado pelo CEP no checkout."
+          "Na campanha de dezembro, a vitrine anuncia frete grátis para todo o Brasil na modalidade padrão. Fora de campanha, o frete é informado pelo CEP no checkout, por Sedex, Loggi ou Jadlog."
         ]
       },
       {
@@ -206236,6 +206231,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-toda-up"
+      },
+      {
+        "slug": "sutia-sem-costura-toda-up-ou-lupo"
       }
     ]
   },
@@ -215083,7 +215081,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "A Fita Up, da Toda Up, é vendida em mais lugares que o site. Veja quem vende em cada canal, onde sai mais em conta com o cupom e como conferir se é a original.",
@@ -215153,7 +215151,7 @@ const reviewsChunk1: unknown[] = [
             [
               "Mercado Livre",
               "Loja oficial Fita Up (selo de loja oficial)",
-              "R$ 119,90 (de R$ 179,90), na Black Friday do marketplace",
+              "R$ 119,90 (de R$ 179,90), em oferta no marketplace",
               "Três cores e P, M e G, com envio Full. As promoções do dia mudam o preço; há também revendedores \"loja parceira\""
             ],
             [
@@ -215210,8 +215208,8 @@ const reviewsChunk1: unknown[] = [
         "heading": "Cupom MAUAD: só no site oficial",
         "paragraphs": [
           "O MAUAD dá 10% OFF em todas as formas de pagamento e vale só no site oficial; no Mercado Livre, na Amazon e na Drogasil, o preço é o que aparece na tela. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Conta nossa, pelos preços da tabela: com os 10% do MAUAD, a Fita Up no site (R$ 105,21) fica abaixo dos demais canais comparados, antes do frete. Na Black Week, o preço cai mais: no carrinho, a Fita Up foi de R$ 116,90 para R$ 87,68 com os 25% OFF da campanha e para R$ 78,92 com o MAUAD, que soma por cima, sobre o que sobra. A página da campanha dá 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, e um Protetor de Silicone de brinde acima de R$ 249,90. Promoções do Mercado Livre podem mudar a ordem: confira a oferta atual [na loja oficial da Fita Up](https://meli.la/2qNDns1) e compare o total para o seu CEP.",
-          "Os preços da tabela são sem frete. No site, o frete sai pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e na Black Week a faixa do site anuncia frete fixo de R$ 9,90; no Mercado Livre, o anúncio com Full mostra o frete e o dia da entrega. Para duas fitas, a opção Leve 2 do site, pelo botão de compra, ficou em R$ 157,83 com a Black Week e o MAUAD, ou R$ 78,92 cada, visto no carrinho.",
+          "Conta nossa, pelos preços comparados na tabela: com os 10% do MAUAD, a Fita Up no site (R$ 105,21 na referência comparada, e R$ 100,73 sobre os R$ 111,92 da Oferta Relâmpago em 05/12/2026) fica abaixo dos demais canais lidos, antes do frete. Promoções do Mercado Livre podem mudar a ordem: confira a oferta atual [na loja oficial da Fita Up](https://meli.la/2qNDns1) e compare o total para o seu CEP.",
+          "Os preços da tabela são sem frete. No site, a campanha vigente de dezembro anuncia frete grátis para todo o Brasil na modalidade padrão e, fora de campanha, o valor sai pelo CEP no checkout, por Sedex, Loggi ou Jadlog; no Mercado Livre, o anúncio com Full mostra o frete e o dia da entrega. Para duas fitas, a página oficial oferece a opção Leve 2 com desconto próprio.",
           "Para comprar no site com o cupom, [use este link da Toda Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao): o site abre com o MAUAD aplicado. Se o campo do código vier vazio, cole o MAUAD em \"Código de desconto ou cartão-presente\" no checkout. As regras do cupom estão na [página da Toda Up em Cupons](/cupons/toda-up)."
         ],
         "images": [
@@ -215770,7 +215768,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "A Blumi não vende fita: é outra linha da mesma dona da Fita Up, com CNPJ próprio. Compare empresa, formato e tamanho da Fita Up com a Lib e veja onde comprar cada uma.",
@@ -215937,7 +215935,7 @@ const reviewsChunk1: unknown[] = [
           "**Procura sustentação com peça de roupa:** a Blumi, que é outra linha da mesma dona, e não uma fita.",
           "Antes de pagar, confira a marca na caixa. A busca mistura nomes parecidos, e a Lib tem uma fita dupla face para decotes e barras que é outro produto, com outro preço.",
           "O MAUAD dá 10% OFF em todas as formas de pagamento e vale só no site oficial da Toda Up; no Mercado Livre, na Amazon e na Drogasil, o preço é o que aparece na tela. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O link abre o site com o MAUAD aplicado; se o campo do código vier vazio, cole o MAUAD em \"Código de desconto ou cartão-presente\" no checkout.",
-          "Na Black Week, a Fita Up foi no carrinho de R$ 116,90 para R$ 87,68, com os 25% OFF da campanha, e para R$ 78,92 com o MAUAD, que soma por cima. A página da campanha dá 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, e um Protetor de Silicone de brinde acima de R$ 249,90. As regras do código estão na [página de cupons da Toda Up](/cupons/toda-up)."
+          "Em ofertas sazonais do site oficial, os 10% do MAUAD continuam saindo sobre o valor já remarcado da Fita Up (em 05/12/2026, por exemplo, a peça em Oferta Relâmpago por R$ 111,92 fechou em R$ 100,73 no checkout). As regras atualizadas do código e do frete estão na [página de cupons da Toda Up](/cupons/toda-up)."
         ],
         "emphasis": "Eu ficaria com a Fita Up: a largura vem pelo número do sutiã e, comprando no site, a troca fica com a marca, em 30 dias.",
         "links": [
@@ -217148,7 +217146,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "O que a Toda Up diz sobre a Fita Up que descola: pele, alergia, suor e água, quanto tempo ela dura no corpo e quem não deve usar, com o que fazer em cada caso.",
@@ -217279,7 +217277,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Preço e cupom da Fita Up",
         "paragraphs": [
-          "Na Black Week, a página informa 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, sem data de fim publicada. A escada entra primeiro, e os 10% do MAUAD saem do que sobra. Na Fita Up de 1 unidade, o carrinho mostrou:"
+          "Quando a peça está em promoção no site, o desconto da página entra primeiro e os 10% do MAUAD saem do que sobra. Na Fita Up de 1 unidade, o checkout mostrou:"
         ],
         "comparisonTable": {
           "headers": [
@@ -217288,19 +217286,19 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "Preço na página",
-              "R$ 116,90"
+              "Preço cheio riscado",
+              "R$ 179,90"
             ],
             [
-              "Com a Black Week (25% OFF)",
-              "R$ 87,68"
+              "Preço promocional na página",
+              "R$ 111,92"
             ],
             [
-              "Com o MAUAD sobre isso",
-              "R$ 78,92"
+              "Com o MAUAD (10% OFF)",
+              "R$ 100,73"
             ]
           ],
-          "caption": "Visto no carrinho em 23/11/2026, sem finalizar a compra; os valores mudam com a campanha."
+          "caption": "Visto no checkout em 05/12/2026, sem finalizar a compra; os valores mudam conforme a oferta do site."
         },
         "postParagraphs": [
           "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O botão desta página abre o site com o código aplicado; se preferir, cole o MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout.",
@@ -217357,7 +217355,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "O sutiã da Hope tem cobertura de tecido e vai até EG; o da Toda Up é de silicone e vai até G. Veja tamanhos, usos, lavagem e o preço com o cupom MAUAD.",
@@ -217411,7 +217409,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o MAUAD (10% OFF), o sutiã da Toda Up sai abaixo do preço da Hope. A Hope tem EG e declara de 25 a 30 usos, contra até 12 da Toda Up, e não tem fita para seios. O [cupom Toda Up](/cupons/toda-up) e a Black Week estão no capítulo do preço."
+          "Com o MAUAD (10% OFF), o sutiã da Toda Up sai abaixo do preço da Hope. A Hope tem EG e declara de 25 a 30 usos, contra até 12 da Toda Up, e não tem fita para seios. O [cupom Toda Up](/cupons/toda-up) e as condições de compra estão no capítulo do preço."
         ]
       },
       {
@@ -217491,12 +217489,11 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Preço com o MAUAD e a Black Week",
+        "heading": "Preço com o MAUAD e frete",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
           "Conta nossa, pelo preço da página: os 10% do MAUAD baixam o sutiã da Toda Up de R$ 149,90 para R$ 134,91, R$ 14,99 abaixo do preço da Hope, que não tem desconto aplicado. A Hope vende na loja oficial da marca; a Fita Up, no site da Toda Up e nas lojas listadas em [Fita Up original: onde comprar](/reviews/fita-up-onde-comprar-original).",
-          "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+          "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
         ]
       },
       {
@@ -217524,7 +217521,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O sutiã adesivo da Hope é bom? A página descreve cobertura de tecido, adesivo interno de silicone, fecho central, tamanho EG e de 25 a 30 usos. Essas informações ajudam a escolher, mas não bastam para avaliar conforto, aderência ou durabilidade.",
-          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
           "Como lavar o sutiã adesivo da Hope? À mão, com sabão neutro, secando naturalmente.",
           "A Hope tem fita para seios? Não. A Fashion Tape é fita dupla face para prender roupa; para o busto, há a [Fita Up](/reviews/fita-up-como-usar), da Toda Up. Veja o fim do capítulo “As duas lado a lado”.",
           "Qual sai mais barato com cupom? Entre as duas peças e pelos valores da tabela, o sutiã da Toda Up com MAUAD fica abaixo do preço de página da Hope."
@@ -217550,8 +217547,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-28",
-    "bodyDatesReason": "campanha",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "A Lupo tem sutiã aderente com bojo de tecido, até o GG, em preto; a Toda Up tem adesivo de silicone até o G. Veja tamanho, roupa e preço com o cupom MAUAD.",
@@ -217601,6 +217597,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "toda-up-e-boa"
+      },
+      {
+        "slug": "sutia-sem-costura-toda-up-ou-lupo"
       }
     ],
     "contentSections": [
@@ -217661,7 +217660,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A Lupo não tem fita para seios: a loja não lista nenhuma. Quem procura fita encontra a Fita Up, da Toda Up, em P, M e G, com cola de até 12 horas segundo a loja. Veja [Fita Up: como usar](/reviews/fita-up-como-usar) e [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original)."
+          "A Lupo não tem fita para seios: a loja não lista nenhuma. Quem procura fita encontra a Fita Up, da Toda Up, em P, M e G, com cola de até 12 horas segundo a loja. Veja [Fita Up: como usar](/reviews/fita-up-como-usar) e [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original). Se a dúvida entre as duas marcas for em peças de vestir para o dia a dia, compare os seis modelos em [sutiã sem costura Toda Up ou Lupo](/reviews/sutia-sem-costura-toda-up-ou-lupo)."
         ]
       },
       {
@@ -217726,14 +217725,13 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Preço com o MAUAD e a Black Week",
+        "heading": "Preço com o MAUAD e frete",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Na leitura de 28/11 da Black Week, o regulamento da Toda Up atualiza a escada desde 26/11 para 30% OFF para 1 ou 2 produtos, 35% para 3 ou 4 e 40% para 5 ou mais, com cada kit contando como 1 produto e um Protetor de Silicone de brinde acima de R$ 249,90 depois de todos os descontos. A escada entra primeiro e o MAUAD sai do que sobra, sem somar percentuais: no checkout de 28/11, um Sutiã Comfort Up de R$ 189,90 caiu para R$ 132,93 na campanha e fechou em R$ 119,64 com o MAUAD.",
-          "Conta nossa, pelo preço da página antes da campanha: os 10% do MAUAD baixam o sutiã da Toda Up de R$ 149,90 para R$ 134,91, R$ 4,99 abaixo dos R$ 139,90 da Lupo, antes do frete. Confira o total no carrinho antes de comprar. Na campanha lida em 28/11, o site da Toda Up aplica frete grátis em todos os pedidos; fora dela, o frete aparece no checkout, pelo CEP."
+          "Conta nossa, pelos preços publicados na leitura comparativa: os 10% do MAUAD baixam o sutiã da Toda Up de R$ 149,90 para R$ 134,91, R$ 4,99 abaixo dos R$ 139,90 da Lupo, antes do frete. Confira o total no carrinho antes de comprar. Na oferta vigente de dezembro, o site da Toda Up anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
         ],
         "comparisonTable": {
-          "caption": "Preços publicados pelas lojas em 23/11/2026, antes do frete. A coluna com MAUAD aplica 10% de desconto aos valores da Toda Up; o valor da Fita Up na Black Week foi visto no carrinho.",
+          "caption": "Preços publicados pelas lojas em 23/11/2026, antes do frete. A coluna com MAUAD aplica 10% de desconto aos valores da Toda Up.",
           "headers": [
             "",
             "Preço na página",
@@ -217759,11 +217757,6 @@ const reviewsChunk1: unknown[] = [
               "Fita Up, uma unidade",
               "R$ 116,90 (de R$ 179,90)",
               "R$ 105,21"
-            ],
-            [
-              "Fita Up, uma unidade, na Black Week",
-              "R$ 87,68 com os 25% da Black Week",
-              "R$ 78,92"
             ]
           ]
         }
@@ -217789,6 +217782,10 @@ const reviewsChunk1: unknown[] = [
           {
             "label": "Comparar também os sutiãs da Toda Up e da Zee Rucci",
             "href": "/reviews/toda-up-ou-zee-rucci"
+          },
+          {
+            "label": "Comparar os sutiãs sem costura da Toda Up e da Lupo",
+            "href": "/reviews/sutia-sem-costura-toda-up-ou-lupo"
           }
         ],
         "emphasis": "Eu levaria a Toda Up com o MAUAD para vestido de festa e frente única, e a Lupo para quem quer bojo de tecido ou usa 36 ou 50: aí o tamanho decide, e o preço fica em segundo."
@@ -217797,7 +217794,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O sutiã adesivo da Lupo é bom? As informações da página permitem comparar tamanho, construção e roupa indicada, mas não comprovam conforto, aderência ou sustentação no uso.",
-          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
           "Como lavar o sutiã aderente da Lupo? A página não informa. Peça as instruções à Lupo antes de lavar.",
           "A Lupo tem fita para seios? Não. A fita da Toda Up é a Fita Up, em P, M e G; veja o fim do capítulo “As duas lado a lado”.",
           "Qual tamanho escolher? Compare a numeração das marcas: a Lupo vai do 36 ao 50, e a Toda Up do 38/40 ao 44/48. O 48 aparece no GG da Lupo e no G da Toda Up; as letras não são equivalentes.",
@@ -217824,7 +217821,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "Nos preços comparados, a Toda Up com MAUAD custa menos na fita por embalagem e no protetor; a Zee Rucci, no sutiã. Compare tamanhos e limites de reutilização.",
@@ -217886,7 +217883,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Fita Up ou fita da Zee Rucci",
         "paragraphs": [
-          "Conta nossa, pelos preços da tabela: com os 10% do MAUAD, a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) fica em R$ 105,21 por embalagem, abaixo dos R$ 107,26 da Zee Rucci à vista. Com a Black Week no carrinho, chega a R$ 78,92, R$ 28,34 abaixo do preço à vista da Zee Rucci. Os valores não incluem frete."
+          "Conta nossa, pelos preços da tabela: com os 10% do MAUAD, a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) fica em R$ 105,21 por embalagem, abaixo dos R$ 107,26 da Zee Rucci à vista (e caiu para R$ 100,73 com o código na Oferta Relâmpago lida em 05/12/2026). Os valores não incluem frete."
         ],
         "image": {
           "src": "/images/reviews/toda-up/fita-up-embalagem-modelo.webp",
@@ -217901,7 +217898,7 @@ const reviewsChunk1: unknown[] = [
           "Quer os protetores na mesma caixa e a metragem informada: considere a Zee Rucci. Quer escolher entre larguras P, M e G: considere a Fita Up e confira o guia da marca. No maior tamanho, há divergência entre o guia, que indica até 54, e o FAQ, que menciona até 52; confirme com a Toda Up se essa diferença afetar sua escolha. Veja [Fita Up: como usar](/reviews/fita-up-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Preços por embalagem em 23/11/2026, antes do frete. Os valores da Toda Up com MAUAD incluem o desconto de 10%; o da Black Week foi visto no carrinho.",
+          "caption": "Preços por embalagem em 23/11/2026, antes do frete. Os valores da Toda Up com MAUAD incluem o desconto de 10%.",
           "headers": [
             "",
             "Fita Up (Toda Up)",
@@ -217910,7 +217907,7 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "Preço por embalagem",
-              "R$ 116,90 na página; R$ 105,21 com o cupom MAUAD; R$ 78,92 com a Black Week e o MAUAD",
+              "R$ 116,90 na página; R$ 105,21 com o cupom MAUAD",
               "R$ 112,90 na página; R$ 107,26 à vista"
             ],
             [
@@ -218043,11 +218040,10 @@ const reviewsChunk1: unknown[] = [
         }
       },
       {
-        "heading": "Preço com o MAUAD e a Black Week",
+        "heading": "Preço com o MAUAD e frete",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
-          "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+          "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
         ]
       },
       {
@@ -218079,7 +218075,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A fita da Zee Rucci é boa? A composição e o conteúdo da caixa não comprovam aderência, conforto ou sustentação no uso. A página informa 5 metros e 5 pares de protetores, mas não a largura. A Fita Up custa menos por embalagem com MAUAD nos preços comparados; faltam dados para comparar rendimento.",
-          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
           "A fita da Zee Rucci é a Fita Up? Não. A Fita Up é da Toda Up, e a fita da Zee Rucci é a Fita Adesiva Push Up, de outra marca.",
           "O sutiã adesivo da Zee Rucci é bom? Ele tem o menor preço entre os dois sutiãs comparados, mas preço e limite anunciado de até 30 usos não comprovam qualidade ou ajuste.",
           "Qual protetor de mamilo é mais barato? Nos valores comparados, o da Toda Up com MAUAD custa menos, inclusive frente ao preço à vista da Zee Rucci. A conta está no capítulo do protetor."
@@ -218105,7 +218101,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "description": "A Fita Up é da Toda Up, e a Trifil Up é outra linha. Compare a fita e o adesivo de mamilo de cada marca: preço com o cupom MAUAD, tamanhos, cores e o que cada loja informa.",
@@ -218159,7 +218155,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Fita Up é da Toda Up, e a Trifil tem a própria linha Up. A fita da Trifil custa menos, mesmo com o MAUAD e a Black Week, mas vem em tamanho único, até o 48; já o protetor da Toda Up custa menos que o da Trifil. Veja o [cupom Toda Up](/cupons/toda-up)."
+          "A Fita Up é da Toda Up, e a Trifil tem a própria linha Up. A fita da Trifil custa menos, mesmo aplicando o MAUAD na Toda Up, mas vem em tamanho único, até o 48; já o protetor da Toda Up custa menos que o da Trifil. Veja o [cupom Toda Up](/cupons/toda-up)."
         ]
       },
       {
@@ -218174,7 +218170,7 @@ const reviewsChunk1: unknown[] = [
           "A escolha da [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) começa pelo tamanho: são três larguras, escolhidas pelo número do sutiã, e a Trifil vem num tamanho só. As duas páginas anunciam características parecidas: adesivo hipoalergênico, resistência à água e ao suor e uso por até 12 horas. Isso não mostra desempenho igual; a tabela reúne tamanho, conteúdo da caixa e preço."
         ],
         "comparisonTable": {
-          "caption": "Preços das páginas das lojas em 23/11/2026 e cálculo com MAUAD na Toda Up, sem frete. O valor com a Black Week foi visto no carrinho.",
+          "caption": "Preços das páginas das lojas em 23/11/2026 e cálculo com MAUAD na Toda Up, sem frete.",
           "headers": [
             "",
             "Fita Up (Toda Up)",
@@ -218190,11 +218186,6 @@ const reviewsChunk1: unknown[] = [
               "Preço com o cupom MAUAD",
               "R$ 105,21",
               "Não se aplica: o cupom é da Toda Up"
-            ],
-            [
-              "Com a Black Week e o MAUAD",
-              "R$ 78,92",
-              "Não se aplica"
             ],
             [
               "Tamanho",
@@ -218234,9 +218225,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços da tabela: o MAUAD tira 10% da Fita Up e a leva de R$ 116,90 para R$ 105,21; na Trifil o código não vale. Com a Black Week no carrinho, a Fita Up fica em R$ 78,92, e a Trifil ainda custa R$ 17,02 menos, com 10 protetores e uma lata na caixa.",
-          "A Fita Up mostra a largura, mas a Toda Up não publica a metragem do rolo, e a Trifil faz o contrário. Por isso não dá para comparar preço por metro: a conta fica no preço e no que cada caixa traz.",
-          "Para quem usa acima do 48, a Fita Up exige uma confirmação antes da compra: o guia indica G até o 54, mas o FAQ menciona até o 52. Consulte a Toda Up sobre a sua numeração. A Trifil anuncia limite de 48. O passo a passo da Fita Up está em [Fita Up: como usar](/reviews/fita-up-como-usar)."
+          "Conta nossa, pelos preços comparados na tabela: o MAUAD tira 10% da Fita Up e a leva de R$ 116,90 para R$ 105,21 (e, mesmo na Oferta Relâmpago de 05/12/2026 a R$ 100,73 com o código, a Trifil seguiu mais barata, com 10 protetores e lata na caixa)."
         ],
         "image": {
           "src": "/images/reviews/toda-up/fita-up-embalagem-modelo.webp",
@@ -218310,18 +218299,18 @@ const reviewsChunk1: unknown[] = [
         }
       },
       {
-        "heading": "Preço com o MAUAD e a Black Week",
+        "heading": "Preço com o MAUAD e frete",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
-          "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+          "Quando a Fita Up entra em oferta pontual no site oficial, os 10% do MAUAD incidem sobre o preço já descontado no checkout.",
+          "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
         ]
       },
       {
         "heading": "Qual escolher",
         "paragraphs": [
           "**Quer escolher a fita pela largura e ter cor bege, marrom ou preto:** Fita Up. São três larguras, e a Trifil tem um tamanho só, com numeração até o 48.",
-          "**Quer pagar menos entre as duas fitas e usa até o 48:** a Trifil é a de menor preço, mesmo com a Black Week e o MAUAD na Toda Up, com 5 metros e 10 protetores. Confira se o tamanho único anunciado pela marca atende você.",
+          "**Quer pagar menos entre as duas fitas e usa até o 48:** a Trifil é a de menor preço, mesmo com o MAUAD na Toda Up, trazendo 5 metros e 10 protetores. Confira se o tamanho único anunciado pela marca atende você.",
           "**Quer só o adesivo de mamilo pelo menor preço entre os dois:** o Protetor de Silicone Ultrafino da Toda Up custa menos, com o MAUAD aplicado. O FAQ da Toda Up não recomenda o protetor na gestação nem na amamentação.",
           "Quem quer um sutiã com bojo e fecho, e não só o adesivo de mamilo, encontra o modelo da Toda Up em [sutiã de silicone invisível: como usar](/reviews/sutia-de-silicone-invisivel-como-usar)."
         ],
@@ -218342,7 +218331,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Fita Up é da Trifil? Não. A Fita Up é da Toda Up, antiga Fita UP, de Biguaçu (SC). A Trifil tem a própria linha Up, com fita e adesivo de mamilo. Onde comprar a original está em [Fita Up: onde comprar a original](/reviews/fita-up-onde-comprar-original).",
-          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
           "A fita da Trifil é boa? As páginas anunciam as mesmas características da Fita Up, mas isso não mostra conforto nem aderência. Nos preços comparados, ela custa menos, tem tamanho único anunciado até o 48 e um combo com 10 protetores; veja a tabela de “As duas fitas lado a lado”.",
           "Qual fita serve até o tamanho 54? O guia da Fita Up indica a G até o 54, mas o FAQ da Toda Up menciona até o 52. Confirme sua numeração com a marca antes de comprar; a Trifil anuncia até o 48.",
           "O sutiã adesivo da Trifil é um sutiã? A Trifil chama a peça assim, mas ela é um adesivo de mamilo. Por isso a comparação é com o Protetor de Silicone Ultrafino."
@@ -218368,10 +218357,10 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "6 de novembro de 2026",
     "publishedAtISO": "2026-11-06",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
-    "description": "Com o MAUAD, o protetor da Toda Up custa cerca de metade do da Intimissimi. Compare também as copas bege M/G e o preço das fitas, com e sem a Black Week.",
+    "description": "Com o MAUAD, o protetor da Toda Up custa cerca de metade do da Intimissimi. Compare também as copas bege M/G e o preço das fitas nas duas marcas.",
     "metaDescription": "O cupom MAUAD dá 10% OFF na Toda Up. Fita, sutiã adesivo e protetor de mamilo da Toda Up ou da Intimissimi: preço com cupom e tamanhos.",
     "image": "/images/reviews/toda-up/toda-up-ou-intimissimi-capa-v2.webp",
     "imageAlt": "Modelo adulta com tranças curtas usando protetores ultrafinos e segurando a caixa Invisible Up, em foto oficial da Toda Up, ao lado da pergunta Toda Up ou Intimissimi? e do apoio Fitas e adesivos.",
@@ -218382,11 +218371,11 @@ const reviewsChunk1: unknown[] = [
     "decision": {
       "takeIf": [
         "Você quer o protetor de menor preço entre os comparados ou procura diâmetro de 10 ou 12 cm: considere a Toda Up com MAUAD, pelos valores da tabela.",
-        "Você quer pagar menos pela fita enquanto a Black Week estiver no ar: a Fita Up com a Black Week e o MAUAD fica abaixo da fita bege da Intimissimi. Isso não indica maior rendimento."
+        "Você precisa escolher entre três larguras de fita (P, M e G, até o 54 pelo guia da página): a Fita Up oferece grade por tamanho, com 10% OFF do MAUAD."
       ],
       "skipIf": [
         "Você prioriza o menor preço entre os sutiãs comparados: as Copas de Silicone bege em M e G da Intimissimi custam menos que o sutiã da Toda Up com MAUAD.",
-        "Você quer uma fita só, pelo menor desembolso fora da Black Week: a fita bege da Intimissimi custa menos que a Fita Up com MAUAD, pelos valores da tabela."
+        "Você quer uma fita pelo menor desembolso nos preços de página comparados: a fita bege da Intimissimi custa menos que a Fita Up com MAUAD na tabela."
       ]
     },
     "cta": {
@@ -218422,13 +218411,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos valores comparados, o protetor da Toda Up com MAUAD (10% OFF) custa cerca de metade do da Intimissimi, e as copas bege M/G da Intimissimi custam menos que o sutiã da Toda Up. Na fita, a Intimissimi custa menos, a não ser com a Black Week. Veja o [cupom Toda Up](/cupons/toda-up) no capítulo do preço."
+          "Nos valores comparados, o protetor da Toda Up com MAUAD (10% OFF) custa cerca de metade do da Intimissimi, e as copas bege M/G da Intimissimi custam menos que o sutiã da Toda Up. Na fita, a Intimissimi custa menos nos preços de página comparados. Veja o [cupom Toda Up](/cupons/toda-up) no capítulo do preço."
         ]
       },
       {
         "heading": "Fita Up ou fita da Intimissimi",
         "paragraphs": [
-          "Entre as fitas, a da Intimissimi custa menos que a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) com o MAUAD sozinho: R$ 89,00 contra R$ 105,21. Com a Black Week no carrinho, a Fita Up sai por R$ 78,92, R$ 10,08 abaixo. Sem a metragem das fitas, essa diferença não demonstra menor custo por aplicação."
+          "Entre as fitas, a da Intimissimi custa menos que a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) com o MAUAD nos preços comparados da tabela: R$ 89,00 contra R$ 105,21 (em 05/12/2026, com a Fita Up em Oferta Relâmpago a R$ 111,92, o checkout com MAUAD fechou em R$ 100,73, ainda acima dos R$ 89,00). Sem a metragem das fitas, essa diferença não demonstra menor custo por aplicação."
         ],
         "image": {
           "src": "/images/reviews/toda-up/fita-up-embalagem-modelo.webp",
@@ -218443,7 +218432,7 @@ const reviewsChunk1: unknown[] = [
           "A política informada pela Intimissimi exige fita sem sinais de uso e embalagem intacta para devolução por higiene; para defeitos, a loja informa garantia de devolução. O passo a passo da Fita Up está em [Fita Up: como usar](/reviews/fita-up-como-usar), e os cuidados com a pele e a cola, em [Fita Up não cola ou descola?](/reviews/fita-up-cuidados-cola-pele-agua)."
         ],
         "comparisonTable": {
-          "caption": "Preços em 23/11/2026: Toda Up com MAUAD e com a Black Week (vista no carrinho) e Intimissimi na versão bege, sem frete.",
+          "caption": "Preços em 23/11/2026: Toda Up com cálculo de 10% do MAUAD e Intimissimi na versão bege, sem frete.",
           "headers": [
             "",
             "Fita Up (Toda Up)",
@@ -218452,7 +218441,7 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "Preço",
-              "R$ 116,90 na página; R$ 105,21 com MAUAD; R$ 78,92 com a Black Week e o MAUAD",
+              "R$ 116,90 na página; R$ 105,21 com MAUAD",
               "R$ 89,00 na página"
             ],
             [
@@ -218590,18 +218579,17 @@ const reviewsChunk1: unknown[] = [
         }
       },
       {
-        "heading": "Preço com o MAUAD e a Black Week",
+        "heading": "Preço com o MAUAD e frete",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. O botão deste artigo abre a loja com o código aplicado; se o campo vier vazio, cole o MAUAD em “Código de desconto ou cartão-presente” no checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A loja informa que a Black Week tem uma escada: 25% OFF para 1 ou 2 produtos, 30% para 3 ou 4 e 35% para 5 ou mais, com cada kit contando como 1 produto, e um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra primeiro, e o MAUAD sai do que sobra. No carrinho, a Fita Up de R$ 116,90 foi para R$ 87,68 com a Black Week e para R$ 78,92 com o MAUAD por cima.",
-          "O frete aparece no checkout, pelo CEP; na Black Week, a faixa do site anuncia frete fixo de R$ 9,90."
+          "Na campanha vigente de dezembro da Toda Up, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete aparece no checkout, pelo CEP."
         ]
       },
       {
         "heading": "Qual escolher",
         "paragraphs": [
           "Quer o protetor de menor preço entre os comparados ou procura diâmetro de 10 ou 12 cm: considere a Toda Up com MAUAD, pelos valores da tabela.",
-          "Quer uma fita só pelo menor desembolso fora da Black Week: a fita bege da Intimissimi. Com a Black Week no ar, a Fita Up com o MAUAD fica abaixo dela. Veja [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original).",
+          "Quer uma fita pelo menor desembolso nos preços comparados: a fita bege da Intimissimi. Confira no dia se há oferta pontual na Toda Up e veja [onde comprar a Fita Up original](/reviews/fita-up-onde-comprar-original).",
           "Prioriza preço no sutiã adesivo: as Copas de Silicone bege em M e G da Intimissimi custam menos que o sutiã da Toda Up. Procura tamanho P: considere a Toda Up e confira as medidas antes de comprar."
         ],
         "emphasis": "Eu pagaria menos pelo protetor da Toda Up, que custa cerca de metade do da Intimissimi, e deixaria o sutiã adesivo para as copas da Intimissimi, que saem mais baratas.",
@@ -218621,7 +218609,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Intimissimi tem fita para seios? Tem: a Fita Adesiva Tapa-Seio, de tecido e tamanho único. A página não informa metragem, largura nem duração.",
-          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras e a Black Week estão no capítulo “Preço com o MAUAD e a Black Week”.",
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. As regras estão no capítulo “Preço com o MAUAD e frete”.",
           "As copas de silicone da Intimissimi são boas? Adesivo interno, gancho central e instruções de lavagem descrevem a peça, mas não comprovam conforto ou durabilidade. A versão bege em M e G custa menos que o sutiã da Toda Up com MAUAD; a Intimissimi não informa uma quantidade de usos.",
           "Qual protetor de mamilo é mais barato? Pelos valores da tabela, o da Toda Up com MAUAD custa cerca de metade do Protetor de Silicone Opaco da Intimissimi.",
           "Posso devolver a fita ou as copas da Intimissimi? A política informada pela loja exige peças sem sinais de uso e embalagem intacta por higiene; para defeitos, a Intimissimi informa garantia de devolução."
@@ -223920,7 +223908,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "8 de novembro de 2026",
     "publishedAtISO": "2026-11-08",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -224125,10 +224113,10 @@ const reviewsChunk1: unknown[] = [
         "heading": "Preço com o cupom e o que comprar junto",
         "paragraphs": [
           "O preço de cada peça é o mesmo em todos os tamanhos e cores da página. O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento, e entrou em todas as peças que testamos, com uma unidade de cada. Os links deste guia abrem a loja com o código aplicado; entrando por outro caminho, cole MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A Black Week da loja tem escada própria, e a página informa: 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, com um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. Cada kit conta como um produto. O MAUAD soma com a escada, que entra primeiro: no teste de novembro, a Fita Up foi de R$ 116,90 a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD."
+          "Quando a peça entra em promoção na vitrine, como a Fita Up e o Protetor na Oferta Relâmpago lida em 05/12/2026, o MAUAD aplica os 10% sobre o preço já remarcado no checkout, sem somar percentuais. Na campanha de dezembro, a loja também anuncia frete grátis para todo o Brasil na modalidade padrão (fora de campanha, o valor sai pelo CEP)."
         ],
         "comparisonTable": {
-          "caption": "Leitura de 23/11/2026, com o preço da página antes da escada da Black Week; a coluna do cupom é a conta com 10% OFF.",
+          "caption": "Leitura em 05/12/2026 nas páginas da Toda Up; a coluna do cupom é a conta com 10% OFF sobre o valor exibido.",
           "headers": [
             "Peça",
             "Preço da página",
@@ -224137,8 +224125,8 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 116,90 (de R$ 179,90)",
-              "R$ 105,21"
+              "R$ 111,92 (de R$ 179,90)",
+              "R$ 100,73"
             ],
             [
               "[Sutiã de Silicone Invisível](https://todaup.com/discount/MAUAD?redirect=/products/sutia-de-silicone-invisivel&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -224147,8 +224135,8 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Protetor de Silicone Ultrafino](https://todaup.com/discount/MAUAD?redirect=/products/protetor-de-silicone-ultrafino&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 59,90 (de R$ 99,90)",
-              "R$ 53,91"
+              "R$ 55,92 (de R$ 69,90)",
+              "R$ 50,33"
             ],
             [
               "[Sutiã Comfort Line](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-line&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -224157,8 +224145,8 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Fita Up + protetor (itens avulsos)",
-              "R$ 176,80 (soma)",
-              "R$ 159,12 (soma dos preços com cupom)"
+              "R$ 167,84 (soma)",
+              "R$ 151,06 (soma dos preços com cupom)"
             ]
           ]
         },
@@ -224811,7 +224799,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "8 de novembro de 2026",
     "publishedAtISO": "2026-11-08",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -225395,10 +225383,10 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Cupom, Black Week e preço em qualquer tamanho",
+        "heading": "Cupom e preço em qualquer tamanho",
         "paragraphs": [
           "O MAUAD dá 10% OFF no site oficial da Toda Up, em todas as formas de pagamento, e o preço de uma unidade não muda de um tamanho para outro nas páginas que lemos: subir de letra não encarece a compra. Os links deste guia abrem a loja com o código já aplicado; se você entrar por outro caminho, cole MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. O MAUAD não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "A Black Week da loja tem escada própria, e a página informa: 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, com um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. Cada kit conta como um produto. O MAUAD soma com a escada: ela entra primeiro, e os 10% saem do que sobra. No teste de novembro, a Fita Up de R$ 116,90 foi a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD. As regras completas estão no [cupom Toda Up](/cupons/toda-up)."
+          "O MAUAD acumula com as ofertas exibidas na página do produto e nos kits elegíveis: os 10% saem sobre o valor já remarcado no carrinho (no teste de 05/12/2026, um Sutiã Comfort Up de R$ 189,90 fechou em R$ 170,91, e uma Fita Up em oferta por R$ 111,92 caiu para R$ 100,73). As regras atualizadas e o frete estão na página do [cupom Toda Up](/cupons/toda-up)."
         ]
       },
       {
@@ -225476,8 +225464,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "8 de novembro de 2026",
     "publishedAtISO": "2026-11-08",
-    "updatedAt": "2026-11-28",
-    "bodyDatesReason": "campanha",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -225725,12 +225712,12 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Preço, cupom e Black Week",
+        "heading": "Preço, cupom e frete",
         "paragraphs": [
           "Os preços abaixo são os da página, no cartão. A coluna do cupom é conta nossa, o preço da página menos 10%."
         ],
         "comparisonTable": {
-          "caption": "Preços da página em 23/11/2026, sem a Black Week. Conta nossa na última coluna.",
+          "caption": "Preços exibidos nas páginas em 05/12/2026, antes do cupom. Conta nossa na última coluna.",
           "headers": [
             "Peça",
             "Preço da página",
@@ -225739,18 +225726,18 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Top Segunda Pele](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 169,90 (de R$ 179,90)",
-              "R$ 152,91"
+              "R$ 135,92 (de R$ 179,90)",
+              "R$ 122,33"
             ],
             [
               "[Sutiã Top Alça Fina](https://todaup.com/discount/MAUAD?redirect=/products/top-alca-fina-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 199,90",
-              "R$ 179,91"
+              "R$ 209,90",
+              "R$ 188,91"
             ],
             [
               "[Sutiã Clássico](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
-              "R$ 208,90 (de R$ 219,90)",
-              "R$ 188,01"
+              "R$ 197,90 (de R$ 219,90)",
+              "R$ 178,11"
             ],
             [
               "[Calcinha Fio Dental](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), [Fio Dental Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), [Biquíni](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e [Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
@@ -225771,8 +225758,8 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento. Pelo botão do artigo ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. A escada entra primeiro e o MAUAD sai do que sobra, sem somar percentuais: no checkout de 28/11, um Sutiã Comfort Up de R$ 189,90 caiu para R$ 132,93 na campanha e fechou em R$ 119,64 com o MAUAD. Conta nossa pela regra vigente: o Top Segunda Pele sozinho cai de R$ 169,90 para R$ 118,93 com os 30% e fica perto de R$ 107 com o MAUAD. Acima de R$ 249,90 depois de todos os descontos, a loja inclui um Protetor de Silicone de brinde.",
-          "Na campanha lida em 28/11, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout. A comparação completa das duas linhas está em [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up), e o tamanho de cada peça, em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
+          "Quando uma peça entra em Oferta Relâmpago na vitrine, como o Top Segunda Pele e o Clássico na leitura da tabela, os 10% do MAUAD saem sobre o valor já remarcado, sem somar percentuais.",
+          "Na oferta vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout. A comparação completa das duas linhas está em [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up), e o tamanho de cada peça, em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
         ]
       },
       {
@@ -243768,12 +243755,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "O MAUAD dá 10% OFF na Toda Up no primeiro pedido e nos seguintes, em todas as formas de pagamento. Veja onde colar o código, a conta com a Black Week e o frete.",
+    "description": "O MAUAD dá 10% OFF na Toda Up no primeiro pedido e nos seguintes, em todas as formas de pagamento. Veja onde colar o código, a conta em promoção e o frete.",
     "metaDescription": "Na primeira compra na Toda Up, use o MAUAD: 10% OFF em todo o site, em todas as formas de pagamento. Vale também para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-28",
-    "bodyDatesReason": "campanha",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/toda-up/cupom-toda-up-primeira-compra-capa-v2.webp",
@@ -243806,7 +243792,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a primeira compra na Toda Up, use o [cupom Toda Up](/cupons/toda-up) MAUAD: 10% OFF no site oficial, em todas as formas de pagamento. Quem já comprou usa o mesmo código. Itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva ficam de fora, e a conta com a Black Week está no capítulo de preço."
+          "Para a primeira compra na Toda Up, use o [cupom Toda Up](/cupons/toda-up) MAUAD: 10% OFF no site oficial, em todas as formas de pagamento. Quem já comprou usa o mesmo código. Itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva ficam de fora, e a conta em produto promocional está no capítulo de preço."
         ]
       },
       {
@@ -243825,45 +243811,41 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**No checkout.** O código não aparece na página do produto: o desconto entra no resumo do pedido.",
           "**Itens de fora.** Black VIP, Todalovers, Influ e Oferta Exclusiva não aceitam o MAUAD.",
-          "**Frete pelo CEP.** Na leitura de 28/11 da Black Week, a loja aplica frete grátis em todo o site e pagamento em até 3x sem juros. Fora da campanha, o valor é calculado no checkout, por Sedex, Loggi ou Jadlog, e a loja informa que o pedido sai em até 3 dias úteis depois da confirmação do pagamento."
+          "**Frete pelo CEP.** Na oferta vigente de dezembro, a loja anuncia frete grátis para todo o Brasil na modalidade padrão. Fora de campanha, o valor é calculado no checkout, por Sedex, Loggi ou Jadlog, e a loja informa que o pedido sai em até 3 dias úteis depois da confirmação do pagamento."
         ]
       },
       {
         "heading": "Produto em promoção: quanto fica com o MAUAD",
         "paragraphs": [
-          "O MAUAD entra sobre o preço que está no carrinho, sem somar percentuais. Com a Black Week, ela entra primeiro e os 10% saem do que sobrou. Visto no checkout em 28/11, com um [Sutiã Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao):"
+          "O MAUAD entra sobre o preço exibido no carrinho, sem somar percentuais: quando a peça já está em promoção no site, os 10% saem do valor remarcado. Visto no checkout em 05/12/2026 com uma [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) em Oferta Relâmpago:"
         ],
         "comparisonTable": {
-          "caption": "Sutiã Comfort Up: valores vistos no checkout em 28/11/2026, com frete grátis.",
+          "caption": "Fita Up avulsa: valores vistos no checkout da Toda Up, sem finalizar a compra.",
           "headers": [
             "Etapa",
             "Valor"
           ],
           "rows": [
             [
-              "Preço do Sutiã Comfort Up na página",
-              "R$ 189,90"
+              "Preço cheio riscado",
+              "R$ 179,90"
             ],
             [
-              "Black Week, 30% OFF",
-              "- R$ 56,97"
+              "Preço promocional na página",
+              "R$ 111,92"
             ],
             [
-              "Depois da campanha",
-              "R$ 132,93"
+              "Cupom MAUAD (10% OFF)",
+              "- R$ 11,19"
             ],
             [
-              "MAUAD, 10% do que sobrou",
-              "- R$ 13,29"
-            ],
-            [
-              "Total com o código",
-              "R$ 119,64"
+              "Total antes do pagamento",
+              "R$ 100,73"
             ]
           ]
         },
         "postParagraphs": [
-          "Sem a escada da campanha, no teste de referência com a [Fita Up](https://todaup.com/discount/MAUAD?redirect=/products/fita-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), a peça foi de R$ 116,90 a R$ 105,21 com o MAUAD: R$ 11,69 de desconto, os 10% do preço da página. Pelo regulamento atualizado desde 26/11, a escada da Black Week dá 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais. Como a campanha muda sem aviso, confira a linha de desconto no resumo."
+          "No mesmo dia, testamos um [Sutiã Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_source=influs&utm_medium=influs&utm_term=comissao) exibido a R$ 189,90: o MAUAD tirou R$ 18,99 (10%) e reduziu o total para R$ 170,91. Como as promoções da vitrine mudam sem aviso, confira sempre a linha de desconto no resumo."
         ],
         "images": [
           {
@@ -243922,8 +243904,8 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
           "Como conseguir desconto na primeira compra na Toda Up? Use o MAUAD: 10% OFF no site oficial, no primeiro pedido e nos seguintes. Onde colar está no capítulo do código.",
           "Qual cupom Toda Up vale para quem já é cliente? O mesmo MAUAD, com o mesmo desconto, em outra cor ou modelo.",
-          "O cupom Toda Up soma com a Black Week? Soma: a campanha entra primeiro e os 10% saem do que sobra. A conta está no capítulo de preço.",
-          "Quanto custa o frete da Toda Up? Na campanha vigente da Black Week, o site aplica frete grátis em todos os pedidos; fora dela, o valor é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog."
+          "O cupom Toda Up soma com promoções do site? Soma: o desconto da página entra primeiro e os 10% do MAUAD saem do que sobra nos produtos e kits elegíveis. A conta está no capítulo de preço.",
+          "Quanto custa o frete da Toda Up? Na oferta vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o valor é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog."
         ]
       }
     ],
@@ -278061,7 +278043,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Calcinha para academia: Insider com EMCASACOMCECILIA (15%) ou Toda Up com MAUAD (10%). Compare forro, modelos, preço por peça e troca por tamanho.",
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/calcinha-para-academia-capa-v2.webp",
@@ -278241,10 +278223,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por peça",
         "paragraphs": [
-          "A tabela compara a compra avulsa, antes do frete. Na Toda Up, os preços da página já são promocionais: SkinUp de R$ 59,90 por R$ 49,90 e Cotton Up de R$ 59,90 por R$ 39,90. A Black Week da loja tem escada própria, e a página informa: 25% OFF em 1 ou 2 produtos, 30% em 3 ou 4 e 35% em 5 ou mais, com um Protetor de Silicone de brinde acima de R$ 249,90 depois dos descontos. A escada entra antes do MAUAD, e os 10% saem do que sobra: no teste de novembro, a Fita Up foi de R$ 116,90 a R$ 87,68 com a Black Week e a R$ 78,92 com o MAUAD. A tabela mostra o preço da página, sem a escada."
+          "A tabela compara a compra avulsa, antes do frete. Na Toda Up, os preços da página já aparecem remarcados: SkinUp de R$ 59,90 por R$ 49,90 e Cotton Up de R$ 59,90 por R$ 39,90, e os 10% do MAUAD saem sobre o valor exibido no carrinho."
         ],
         "comparisonTable": {
-          "caption": "Leitura de 23/11/2026. Os valores com código são conta nossa sobre o preço da página (15% na Insider, 10% na Toda Up), antes do frete e da escada da Black Week. Algumas cores da Insider custam menos.",
+          "caption": "Leitura de 23/11/2026. Os valores com código são conta nossa sobre o preço da página (15% na Insider, 10% na Toda Up), antes do frete. Algumas cores da Insider custam menos.",
           "headers": [
             "Modelo",
             "Preço da página",
@@ -278319,7 +278301,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frete e lavagem",
         "bullets": [
           "Insider: frete grátis em compras acima de R$ 399, considerando o valor depois do cupom. Confira o total na sacola.",
-          "Toda Up: o frete sai pelo CEP no checkout, por Sedex, Loggi ou Jadlog. Na Black Week, a faixa do site anuncia frete fixo de R$ 9,90. A loja despacha em até 3 dias úteis depois da confirmação do pagamento.",
+          "Toda Up: na campanha vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete sai pelo CEP no checkout, por Sedex, Loggi ou Jadlog. A loja despacha em até 3 dias úteis depois da confirmação do pagamento.",
           "Lavagem da Insider a laser: à mão, com sabão neutro e água fria, ou na máquina em saco protetor e ciclo delicado, sem amaciante.",
           "Lavagem do SkinUp: água fria, ciclo delicado, saquinho de lavagem e secagem à sombra, longe de fonte de calor."
         ]
@@ -278374,7 +278356,7 @@ const reviewsChunk2: unknown[] = [
           "Calcinha sem costura é a mesma coisa que corte a laser? Não trate os nomes como sinônimos. Neste guia, corte a laser identifica o acabamento das bordas de linhas específicas; a expressão sem costura não basta para descrever todas as junções da peça. A NakedFeel, por exemplo, anuncia borda selada.",
           "Calcinha de algodão serve para academia? Se você prefere algodão, a Cotton Up é a opção deste guia, com 95% de algodão e 5% de elastano. Não comparamos a secagem ou o conforto dela durante o treino com os das linhas de poliamida.",
           "Dá para trocar se o tamanho não servir? A Toda Up informa até 30 dias para pedir troca de tamanho, com frete grátis na primeira troca e as condições de conservação descritas no capítulo de tamanho e troca. A política da Insider restringe a troca de underwear a defeito comprovado; confira as medidas antes de comprar.",
-          "O MAUAD soma com a Black Week da Toda Up? Soma: a escada da Black Week entra primeiro, e os 10% saem do que sobra, como o teste com a Fita Up mostrou. A conta está no capítulo de preço."
+          "O MAUAD soma com promoções da Toda Up? Soma: o desconto exibido na página entra primeiro, e os 10% do MAUAD saem do que sobra nos itens elegíveis. A conta está no capítulo de preço."
         ]
       }
     ],
@@ -278436,7 +278418,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Alternativas à Donna Carioca: Insider, Toda Up, SHEIN e Arm Fitness. Onde a legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
@@ -278621,7 +278603,7 @@ const reviewsChunk2: unknown[] = [
           "As peças de entrada da Insider declaram 77% de poliamida e 23% de elastano, e o Top Segunda Pele SkinUp da Toda Up, 76,5% e 23,5%. Nas mais vendidas da Donna Carioca, a ficha diz 84% e 16%. A ficha não mostra qual segura mais no treino: use o número para comparar com a etiqueta de uma peça que você já tem."
         ],
         "comparisonTable": {
-          "caption": "Antes do frete. Legging Easy, Top Action e Top Segunda Pele com o código aplicado no carrinho de teste; no Short Motion, é a conta de 15% sobre o preço da página, sem teste no carrinho. Os preços da Insider e da Toda Up são os da Black Week, com preços de promoção.",
+          "caption": "Antes do frete. Legging Easy, Top Action e Top Segunda Pele com o código aplicado no carrinho de teste; no Short Motion, é a conta de 15% sobre o preço da página, sem teste no carrinho. Os preços da Insider e da Toda Up na tabela foram lidos na Black Week de novembro, em promoção.",
           "headers": [
             "Peça",
             "Preço de tabela",

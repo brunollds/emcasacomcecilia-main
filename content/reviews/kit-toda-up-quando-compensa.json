@@ -16,8 +16,7 @@
   },
   "publishedAt": "31 de outubro de 2026",
   "publishedAtISO": "2026-10-31",
-  "updatedAt": "2026-11-28",
-  "bodyDatesReason": "campanha",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "description": "Kits da Toda Up: o que cada um traz, o preço por conjunto ou por sutiã e a conta contra as peças avulsas, para saber quando o kit compensa.",
@@ -61,11 +60,11 @@
     {
       "heading": "Os kits lado a lado",
       "paragraphs": [
-        "A Toda Up vende as peças avulsas e também em kit: top com calcinha, sutiã com protetor de silicone e combinações de sutiãs. A página de cada kit mostra o preço do kit e um preço riscado, mas não compara com as mesmas peças compradas separadas, e essa é a conta que fizemos aqui: peças avulsas somadas menos o preço do kit, com a porcentagem sobre a soma, não sobre o riscado. Cupom e Black Week ficam fora da conta.",
+        "A Toda Up vende as peças avulsas e também em kit: top com calcinha, sutiã com protetor de silicone e combinações de sutiãs. A página de cada kit mostra o preço do kit e um preço riscado, mas não compara com as mesmas peças compradas separadas, e essa é a conta que fizemos aqui: peças avulsas somadas menos o preço do kit, com a porcentagem sobre a soma, não sobre o riscado. Cupom e promoções relâmpago ficam fora da conta.",
         "A régua de leitura: economia até R$ 20 é \"quase não economiza\"; de R$ 20 a R$ 50, \"economiza pouco\"; acima de R$ 50 e de 20%, \"compensa\". O nome do kit leva à loja."
       ],
       "comparisonTable": {
-        "caption": "Preços das páginas da loja em 23/11/2026, sem cupom e sem a Black Week.",
+        "caption": "Preços de referência das páginas da loja, sem cupom.",
         "headers": [
           "Kit",
           "Peças",
@@ -299,11 +298,11 @@
       ]
     },
     {
-      "heading": "Cupom e Black Week nos kits",
+      "heading": "Cupom e frete nos kits",
       "paragraphs": [
         "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, em todas as formas de pagamento. Pelo botão Ver na Toda Up ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. A conta da tabela é sem cupom.",
-        "Na leitura de 28/11 da Black Week, o regulamento atualiza a escada desde 26/11 para 30% OFF em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais (cada kit ou conjunto conta como 1 produto) e libera cupons de influenciadoras junto com o desconto dos kits elegíveis — nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada. No checkout de 28/11, o Kit Comfort Up e Calcinha Biquíni Segunda Pele entrou pelas duas peças com 30% OFF (R$ 167,86) e baixou para R$ 151,08 com os 10% do MAUAD (- R$ 16,78). Para o kit que você escolher, confira a linha de desconto no resumo antes de pagar.",
-        "Acima de R$ 249,90, depois de todos os descontos, a loja inclui um Protetor de Silicone Ultrafino de brinde, sem troca ou devolução separada. Na campanha vigente, o site aplica frete grátis em todo o site; fora dela, o frete é calculado pelo CEP no checkout."
+        "Pelo regulamento vigente da loja, cupons de influenciadoras continuam valendo sobre o preço promocional dos conjuntos elegíveis. No checkout de 05/12/2026, o Kit Comfort Up e Calcinha Biquíni Segunda Pele somou R$ 205,53 no montador de conjunto e baixou para R$ 184,98 com os 10% do MAUAD (- R$ 20,55). Já na opção Compre 2 do Comfort Up (R$ 303,84), o código reduziu o pedido para R$ 273,46 (- R$ 30,38). Para o kit que você escolher, confira a linha de desconto e se alguma das peças avulsas entrou em oferta relâmpago no dia.",
+        "Na campanha de dezembro, o site oferece brindes a partir de R$ 199,00 e R$ 299,00 nas peças principais após os descontos, mas exclui do cálculo os kits presenteáveis e os kits com desconto próprio (3 sutiãs, sutiã com calcinha e top com calcinha). O frete padrão segue anunciado como grátis para todo o Brasil na oferta vigente; fora de campanha, é calculado pelo CEP no checkout."
       ]
     },
     {
@@ -335,7 +334,7 @@
         "Quanto custa cada conjunto no kit de 3? A conta por conjunto está no capítulo de cada kit: o Cotton Up sai bem abaixo do SkinUp, e os dois ficam abaixo das peças avulsas.",
         "O Kit Invisible Up ainda existe? Não. A loja saiu dele; a Fita Up, o Sutiã de Silicone Invisível e o Protetor se compram avulsos.",
         "Quantos sutiãs tem o Kit Comfort Up? Três: Comfort Up, Comfort Slim e Comfort Line, na mesma cor, Preto ou Rose.",
-        "O MAUAD vale nos kits? Sim nos conjuntos elegíveis: o regulamento da Black Week libera cupons de influenciadoras junto com o desconto do kit, e o código tirou 10% adicionais no checkout do Kit Comfort Up com calcinha. Nos kits de calcinhas, vale o maior desconto entre o do kit e o da escada; confira a linha de desconto no resumo do pedido."
+        "O MAUAD vale nos kits? Sim nos conjuntos elegíveis: o regulamento libera cupons de influenciadoras junto com o desconto do kit, e o código tirou 10% adicionais no checkout do Kit Comfort Up com calcinha. Confira sempre a linha de desconto no resumo antes de pagar."
       ]
     }
   ],
@@ -350,5 +349,6 @@
       "Quem quer um conjunto só para provar: o kit de 1 é o que menos economiza.",
       "Quem usa top e calcinha em tamanhos diferentes: o kit prende os dois no mesmo número."
     ]
-  }
+  },
+  "bodyDatesReason": "campanha"
 }
