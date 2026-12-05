@@ -60,3 +60,7 @@ não tem link próprio: o `offerUrl` é o site oficial.
 | `/images/reviews/colaedecora/cupom-colaedecora-carrinho-com-cupom.webp` | Carrinho lateral no teste de 19/11 (os dois produtos e o rodapé com o cupom), sem dado pessoal | `cartPrint` em "Como usar" | Próprio |
 
 Para trocar um logo, criar arquivo com nome novo, conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+## Teste de 05/12/2026
+
+Handoff colado pelo Bruno, aplicado pela sessão de /cupons: no carrinho (Tray), o EMCASACOMCECILIA deu 10% sobre os preços "Por": Luminária Nuvem + Prateleira Nuvem R$ 139,80 → R$ 125,82 antes do frete; Mini Cozinha Pocket R$ 649,90 → R$ 584,91, mais frete: R$ 620,21 (SP) e R$ 627,50 (Salvador). Frete grátis acima de R$ 599 conta depois do cupom (≥ R$ 665,56 antes dos 10%); a página institucional diz "todo o Brasil" e a gaveta do carrinho, "* Para as regiões Sul e Sudeste." Título sem o mês (656 px com ele, 545 px sem), #1677.

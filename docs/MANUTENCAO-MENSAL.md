@@ -215,8 +215,9 @@ Para cada oferta ativa, reconferir:
     `getCouponMetaTitle` põe o `(nov/2026)` no fim só quando o título inteiro fica em até 60 caracteres;
   - com o mês, o título pode passar dos 610 px mesmo dentro dos 60 caracteres: Probiótica, Simple Organic e
     Pink Cheeks levam o mês (58 caracteres), porque no computador o Google omite o parêntese e mantém o resto;
-  - exceção única do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
-    60 caracteres e cerca de 708 px, e o corte comeria o percentual;
+  - exceções do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
+    60 caracteres e cerca de 708 px, e o corte comeria o percentual; a Cola e Decora também (#1671 -> #1677,
+    05/12/2026): com o mês o título ia a cerca de 656 px, e sem ele fica em 545 px, com o código e os 10% juntos;
   - lojas de mecânica própria (YesStyle, SHEIN, Lejour, Starlink, Magalu, Temu, AliExpress e Proton) têm
     título próprio, fora dessa ordem.
 
