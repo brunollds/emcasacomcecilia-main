@@ -126,3 +126,13 @@ Preços de Black Friday; os 20% saíram do preço que o carrinho já mostrava.
 - Regionais: a moeda sai do cookie `currency_code` (o seletor "Moneda" do /es oferece EUR e USD); visto do Brasil, a linha de impostos ficou em zero. O /es em dólar mostrava o Premium a US$ 100,32, acima do global.
 - Sem site regional para chinês tradicional nem árabe (/tw, /cn e /ae-ar não existem; /ar é a Argentina, em espanhol; /hk existe em chinês simplificado): essas páginas seguem com o dólar do global.
 - `metaTitle` e `metaDescription` não mudam (pedido do Bruno: /en/coupons/hostinger subiu em "hostinger 20% off referral").
+
+## VPS do Bruno e o agente do WhatsApp (Bruno, 05/12/2026)
+
+- **Plano:** VPS KVM 2 (2 vCPU, 8 GB, 100 GB), em uso desde fevereiro de 2026. Nela rodam o n8n e, desde agosto, o agente de IA do WhatsApp do Sonar de Ofertas. Pode ser dito nos artigos, com o nome do Sonar. Sem número de WhatsApp, IP nem print de painel.
+- **Custo da IA:** sem valor nos artigos (o Bruno não tem um gasto separado do agente).
+- **A Hostinger vende WAHA e Evolution API em um clique** (`/br/vps/docker/waha`, com o motor NOWEB, e `/br/vps/docker/evolution-api`; lidos em 05/12). O Bruno instalou o WAHA à mão, com o motor GOWS: nunca dizer que usou o modelo pronto.
+- **Data center de VPS em São Paulo:** blog da Hostinger, texto de 14/12/2022. Só como disponibilidade da região.
+- **WhatsApp não oficial:** todo artigo que cite WAHA ou Evolution diz que a conexão não é a oficial e que o número pode ser bloqueado. A regra da Meta para provedores de IA tem exceção por país (o Brasil entre eles) e fica fora dos artigos até leitura própria.
+- **Cartão de destaque (`emphasis`):** assina "Cecília Mauad" fixo. Em artigo só do Bruno, sem destaque em primeira pessoa até o PR do Redesenho pedido em 05/12.
+- Briefing: [[agente-ia-whatsapp-vps-hostinger]].
