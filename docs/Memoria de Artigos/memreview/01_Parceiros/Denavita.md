@@ -67,3 +67,7 @@ checkout próprio em `seguro.denavita.com.br`, como a Barbour's, também da GoGr
 | `/images/reviews/denavita/cupom-denavita-checkout-com-cupom.webp` | Resumo do checkout do teste 3 de 19/11 (print do Bruno), sem dado pessoal | `cartPrint` em "Como usar" | Próprio |
 
 Para trocar um logo, criar arquivo com nome novo, conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+## Reteste de 04/12/2026
+
+Handoff de outra sessão, colado pelo Bruno e aplicado pela sessão de /cupons: no resumo do checkout `seguro.denavita.com.br`, depois da Black Friday, o EMCASA voltou aos 10%: Laranja Moro avulsa R$ 76,90 → R$ 69,21 (−R$ 7,69), opção de 3 meses / 90 cápsulas R$ 153,80 → R$ 138,42 (−R$ 15,38), Trio de Favoritos R$ 138,90 → R$ 125,01 (−R$ 13,89). O site anuncia frete grátis a partir de R$ 139 (com asterisco e regras próprias; antes, R$ 199,90).
