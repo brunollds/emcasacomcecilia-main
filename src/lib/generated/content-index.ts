@@ -45290,7 +45290,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Nos ingredientes, a fama vem de centella asiática, niacinamida, mucina de caracol (não vegana), PDRN, própolis e fermentados. Nos formatos, de cushion, sheet mask e ampola.",
           "Um termo muito associado à categoria é \"glass skin\": a ideia de uma pele tão uniforme e luminosa que parece vidro. É um ideal estético, não uma promessa literal, mas resume bem o que boa parte das rotinas K-Beauty persegue: uma pele com textura uniforme e aquele brilho que normalmente associamos a pele bem cuidada.",
-          "O protetor solar coreano também ganhou fama, com texturas leves e a escala PA++++ contra os raios UVA. Para escolher o seu, veja [Protetor solar coreano: qual escolher e onde comprar?](/reviews/protetor-solar-coreano-qual-escolher)."
+          "O protetor solar coreano também ganhou fama, com texturas leves e o nível PA++++ de proteção contra os raios UVA. Para escolher o seu, veja [Protetor solar coreano: qual escolher e onde comprar?](/reviews/protetor-solar-coreano-qual-escolher)."
         ]
       },
       {
@@ -400599,11 +400599,11 @@ const reviewsChunk3: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você quer uma fórmula coreana específica e vai juntar outros itens no mesmo pedido, para o frete e o imposto pesarem menos.",
+        "Você quer uma fórmula coreana específica e já ia comprar outros itens: compare quanto fica o pedido completo, com frete e tributos.",
         "Você já sabe o tipo da sua pele e quer uma textura escolhida: a página de cada item diz para quem ele é indicado."
       ],
       "skipIf": [
-        "Você quer um só protetor e não planeja pagar o imposto de importação, que dobra o valor do pedido.",
+        "Você quer um só protetor e não quer pagar o Imposto de Importação e o ICMS na chegada, que somam quase o valor do pedido.",
         "Você precisa de protetor para esta semana, porque a entrega internacional leva de 21 a 25 dias úteis."
       ]
     },
@@ -400730,9 +400730,9 @@ const reviewsChunk3: unknown[] = [
         ]
       },
       {
-        "heading": "Creme, sérum ou gel: qual combina com a sua pele?",
+        "heading": "Qual textura combina com a sua pele?",
         "paragraphs": [
-          "Quem busca protetor coreano costuma pegar o mais famoso. Só que os dois Relief Sun são para peles diferentes. O de 2026 tem textura cremosa, e a página o indica para todas as peles, em especial seca, desidratada e sensível. O Aqua-fresh tem textura entre matte e luminoso, e a página o indica para todas as peles, em especial oleosa e mista.",
+          "Quem busca protetor coreano costuma pegar o mais famoso. Só que os dois Relief Sun têm destaques diferentes. O de 2026 tem textura cremosa, e a página o indica para todas as peles, em especial seca, desidratada e sensível. O Aqua-fresh tem textura entre matte e luminoso, e a página o indica para todas as peles, em especial oleosa e mista.",
           "A textura de sérum da SKIN1004 aparece com indicação para seca, desidratada, normal e sensível. A aquosa, da ROUND LAB, para seca, desidratada, mista e sensível. Nenhuma das duas cita pele oleosa.",
           "Se a sua pele é oleosa, a página indica o Aqua-fresh ou o bastão TOCOBO Cotton Soft, que serve a todas as peles, inclusive a oleosa. Na dúvida sobre a sua pele, procure um dermatologista."
         ]
@@ -400756,8 +400756,8 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Vale pedir do exterior?",
         "paragraphs": [
-          "Conta nossa, não da loja. Com o Relief Sun em oferta, a R$ 94,12, e o frete de US$ 15 convertido pelo câmbio da loja (US$ 80 = R$ 445), que dá R$ 83,44, o pedido de um item soma R$ 177,56. O Imposto de Importação de 60% dá R$ 106,54, e o ICMS de 20% soma mais R$ 71,02. Total: R$ 355,12.",
-          "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 435,80. O imposto dobra o valor do pedido: o que se paga na chegada é igual ao produto e ao frete juntos.",
+          "Nesta simulação, que é nossa e não da loja, a YesStyle fica fora do Remessa Conforme e o ICMS é de 20%. Com o Relief Sun em oferta, a R$ 94,12, e o frete de US$ 15 convertido pelo câmbio da loja (US$ 80 = R$ 445), que dá R$ 83,44, o pedido de um item soma R$ 177,56. O Imposto de Importação de 60% dá R$ 106,54, e o ICMS de 20% soma mais R$ 71,02. Total: R$ 355,12. A alíquota do ICMS vai de 17% a 20%, conforme o estado de destino.",
+          "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 435,80. Com ICMS de 20%, o que se paga na chegada é igual ao produto e ao frete juntos: o pedido dobra.",
           "A política da YesStyle diz que o Imposto de Importação volta em crédito na loja, com comprovante enviado em até 30 dias. Ela não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
           "Leitura nossa: um protetor sozinho não compensa essa conta. Vale pedir de fora num pedido com outros itens, ou quando você quer exatamente aquela fórmula.",
           "Prefere comprar com envio nacional? Estas três marcas têm protetor com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 04/12. Nenhuma é melhor que as outras; escolha pelo que você procura."
@@ -400768,7 +400768,7 @@ const reviewsChunk3: unknown[] = [
           "[Pink Cheeks Clear Stick FPS 70, 12 g](/cupons/pinkcheeks): bastão transparente para retoque. R$ 139,90, ou R$ 125,91 com o código PNK-EMCASACOMCECILIA."
         ],
         "postParagraphs": [
-          "Quem quer comparar as três marcas pode ler o guia de [Creamy, Océane ou Pink Cheeks](/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks)."
+          "Veja também o comparativo entre [Creamy, Océane e Pink Cheeks](/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks)."
         ]
       },
       {
@@ -400861,13 +400861,13 @@ const reviewsChunk3: unknown[] = [
           "Six Korean sunscreens sold on YesStyle, and each page states SPF 50+ and PA++++. The table uses the list price as the reference and shows the offer read on the page, which changes over time. Prices are in US dollars, for delivery to the United States, and they change with the delivery country."
         ],
         "comparisonTable": {
-          "caption": "Flash sale: prices may change, and the list price is the reference. Per ml or g, the calculation uses the list price.",
+          "caption": "Flash sale: prices may change, and the list price is the reference. Per ml or g, the calculation uses the list price. Prices checked for delivery to the United States.",
           "headers": [
             "Product",
             "Size",
             "List price",
             "Per ml or g (list)",
-            "Offer read on Dec 5",
+            "Sale price on Dec 5",
             "Who the page recommends it for"
           ],
           "rows": [
@@ -401101,7 +401101,7 @@ const reviewsChunk3: unknown[] = [
           "Son seis protectores coreanos vendidos en YesStyle, y la página de cada uno declara SPF 50+ y PA++++. La tabla usa el precio de lista como referencia y muestra la oferta leída en la página, que cambia con el tiempo. Los precios son en dólares con destino Estados Unidos: con otro país de entrega pueden variar."
         ],
         "comparisonTable": {
-          "caption": "Oferta relámpago: el precio puede cambiar, y el de lista es la referencia. Por ml o g, el cálculo usa el precio de lista.",
+          "caption": "Oferta relámpago: el precio puede cambiar, y el de lista es la referencia. Por ml o g, el cálculo usa el precio de lista. Precios consultados para entrega en Estados Unidos.",
           "headers": [
             "Producto",
             "Tamaño",
@@ -401239,7 +401239,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Eso se comprueba artículo por artículo. Abre Shopping Notes al final de la página del producto: ahí YesStyle lista los países que no reciben ese artículo. Leímos las listas el 4 de diciembre, y no son iguales para todos.",
           "Para el Relief Sun, el Relief Sun Aqua-fresh y el Matte Sun Stick, los tres de Beauty of Joseon, la lista incluye Canadá, Malasia, Mongolia, Tailandia, Turquía y Vietnam. Para SKIN1004: Bosnia y Herzegovina, Canadá, Croacia, Turquía y Vietnam. Para ROUND LAB: Canadá, Turquía y Ucrania. Para TOCOBO: Canadá y Turquía.",
-          "El mínimo de envío gratis y el plazo cambian según el país y aparecen en la bolsa antes de pagar. Para Estados Unidos, la tienda publica envío Standard gratis desde US$ 35, en 7 a 11 días hábiles. Para España, [la guía de envíos](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia) indica envío gratis desde US$ 45, en 10 a 15 días hábiles, y para México, en 10 a 13. Según esa misma guía, solo en España el IVA ya está en el precio; en los demás países, si la aduana cobra algo, aplica el reembolso de YesStyle.",
+          "El mínimo de envío gratis y el plazo cambian según el país y aparecen en la bolsa antes de pagar. Para Estados Unidos, la tienda publica envío Standard gratis desde US$ 35, en 7 a 11 días hábiles. Para España, [la guía de envíos](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia) indica envío gratis desde US$ 45, en 10 a 15 días hábiles, y para México, en 10 a 13. Según esa misma guía, solo en España el IVA ya está en el precio; en los demás países, YesStyle permite solicitar crédito en la tienda por determinados cargos de aduana.",
           "Nuestra lectura: un protector solo pesa en el envío. Conviene sumar otros artículos al pedido, o pedir cuando quieres exactamente esa fórmula."
         ]
       },
@@ -401333,7 +401333,7 @@ const reviewsChunk3: unknown[] = [
           "Six crèmes solaires coréennes vendues sur YesStyle, et la fiche de chacune affiche SPF 50+ et PA++++. Le tableau prend le prix catalogue comme référence et montre l'offre lue sur la fiche, qui change avec le temps. Les prix sont en dollars américains, pour une livraison aux États-Unis, et ils varient selon le pays de livraison."
         ],
         "comparisonTable": {
-          "caption": "Vente flash : les prix peuvent changer, et le prix catalogue sert de référence. Par ml ou g, le calcul utilise le prix catalogue.",
+          "caption": "Vente flash : les prix peuvent changer, et le prix catalogue sert de référence. Par ml ou g, le calcul utilise le prix catalogue. Prix consultés pour une livraison aux États-Unis.",
           "headers": [
             "Produit",
             "Contenance",
@@ -401576,7 +401576,7 @@ const reviewsChunk3: unknown[] = [
           "Es sind sechs koreanische Sonnenschutzprodukte bei YesStyle, und die Seite jedes Produkts nennt LSF 50+ und PA++++. Die Tabelle nutzt den Listenpreis als Referenz und zeigt das Angebot, das auf der Seite stand und sich mit der Zeit ändert. Alle Preise gelten mit Lieferziel USA; je nach Lieferland ändert sich der Preis, und der Warenkorb zeigt den Betrag für Ihr Land."
         ],
         "comparisonTable": {
-          "caption": "Blitzangebot: Der Preis kann sich ändern, der Listenpreis ist die Referenz. Der Preis pro ml oder g wird mit dem Listenpreis berechnet.",
+          "caption": "Blitzangebot: Der Preis kann sich ändern, der Listenpreis ist die Referenz. Der Preis pro ml oder g wird mit dem Listenpreis berechnet. Preise für die Lieferung in die USA abgefragt.",
           "headers": [
             "Produkt",
             "Größe",
@@ -401808,7 +401808,7 @@ const reviewsChunk3: unknown[] = [
           "Sono sei protezioni solari coreane vendute su YesStyle, e la pagina di ciascuna dichiara SPF 50+ e PA++++. La tabella usa il prezzo di listino come riferimento e mostra l'offerta letta sulla pagina, che cambia nel tempo. I prezzi sono in dollari con destinazione Stati Uniti: con un altro paese di consegna possono variare."
         ],
         "comparisonTable": {
-          "caption": "Offerta lampo: il prezzo può cambiare, e il prezzo di listino è il riferimento. Per ml o g, il calcolo usa il prezzo di listino.",
+          "caption": "Offerta lampo: il prezzo può cambiare, e il prezzo di listino è il riferimento. Per ml o g, il calcolo usa il prezzo di listino. Prezzi consultati per la consegna negli Stati Uniti.",
           "headers": [
             "Prodotto",
             "Formato",
@@ -402040,7 +402040,7 @@ const reviewsChunk3: unknown[] = [
           "YesStyle에서 파는 한국 선크림 여섯 가지이고, 상품 페이지에는 모두 SPF 50+와 PA++++가 적혀 있습니다. 표는 정가를 기준으로 하고, 페이지에서 읽은 할인가를 함께 보여 줍니다. 할인가는 수시로 바뀝니다. 가격은 미국 배송 기준 달러이며, 배송 국가에 따라 달라집니다."
         ],
         "comparisonTable": {
-          "caption": "타임세일 가격은 바뀔 수 있어 정가를 기준으로 삼았습니다. ml 또는 g당 가격도 정가로 계산했습니다.",
+          "caption": "타임세일 가격은 바뀔 수 있어 정가를 기준으로 삼았습니다. ml 또는 g당 가격도 정가로 계산했습니다. 가격은 미국 배송 기준으로 확인했습니다.",
           "headers": [
             "제품",
             "용량",
@@ -402272,7 +402272,7 @@ const reviewsChunk3: unknown[] = [
           "YesStyleで売られている韓国の日焼け止め6製品で、各商品ページにはSPF50+とPA++++が書かれています。表は定価を基準にして、ページで確認したセール価格を並べています。セール価格は時期によって変わります。価格はアメリカ向けのドル表示で、配送先の国によって変わります。"
         ],
         "comparisonTable": {
-          "caption": "タイムセールの価格は変わることがあるため、定価を基準にしています。1mlまたは1gあたりの価格も定価で計算しました。",
+          "caption": "タイムセールの価格は変わることがあるため、定価を基準にしています。1mlまたは1gあたりの価格も定価で計算しました。価格はアメリカへの配送で確認しました。",
           "headers": [
             "製品",
             "容量",
@@ -402507,13 +402507,13 @@ const reviewsChunk3: unknown[] = [
           "YesStyle 上的這六款韓國防曬，商品頁都標示 SPF 50+ 與 PA++++。表格以定價作為參考，並列出頁面上讀到的特價，特價會隨時間變動。價格以寄往美國為準，實際價格與運費會依收件國家而不同。"
         ],
         "comparisonTable": {
-          "caption": "限時特價：價格可能變動，以定價為參考。每毫升或每克以定價計算。",
+          "caption": "限時特價：價格可能變動，以定價為參考。每毫升或每克以定價計算。價格以寄送到美國查詢。",
           "headers": [
             "商品",
             "容量",
             "定價",
             "每毫升或每克（定價）",
-            "12/05 讀到的特價",
+            "12 月 5 日的優惠價",
             "頁面建議的對象"
           ],
           "rows": [
@@ -402743,13 +402743,13 @@ const reviewsChunk3: unknown[] = [
           "YesStyle 上的这六款韩国防晒，商品页都标示 SPF 50+ 与 PA++++。表格以定价作为参考，并列出页面上读到的特价，特价会随时间变动。价格以寄往美国为准，实际价格与运费会因收件国家而不同。"
         ],
         "comparisonTable": {
-          "caption": "限时特价：价格可能变动，以定价为参考。每毫升或每克按定价计算。",
+          "caption": "限时特价：价格可能变动，以定价为参考。每毫升或每克按定价计算。价格按寄送到美国查询。",
           "headers": [
             "商品",
             "容量",
             "定价",
             "每毫升或每克（定价）",
-            "12/05 读到的特价",
+            "12 月 5 日的优惠价",
             "页面推荐的人群"
           ],
           "rows": [
@@ -402979,7 +402979,7 @@ const reviewsChunk3: unknown[] = [
           "هناك ستة واقيات شمسية كورية في YesStyle، وتذكر صفحة كل منها SPF 50+ وPA++++. يعتمد الجدول سعر القائمة مرجعًا ويعرض العرض الذي قرأناه في الصفحة، وهو يتغير مع الوقت. جميع الأسعار بوجهة التوصيل الولايات المتحدة؛ فالسعر يتغير بحسب بلد التوصيل، وتعرض حقيبة التسوق المبلغ لبلدك."
         ],
         "comparisonTable": {
-          "caption": "عرض خاطف: قد يتغير السعر، وسعر القائمة هو المرجع. يُحسب السعر لكل مل أو غرام على سعر القائمة.",
+          "caption": "عرض خاطف: قد يتغير السعر، وسعر القائمة هو المرجع. يُحسب السعر لكل مل أو غرام على سعر القائمة. الأسعار مأخوذة للشحن إلى الولايات المتحدة.",
           "headers": [
             "المنتج",
             "الحجم",
