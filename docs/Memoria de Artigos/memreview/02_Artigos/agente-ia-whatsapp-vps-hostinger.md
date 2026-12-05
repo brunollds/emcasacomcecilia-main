@@ -418,7 +418,7 @@ Texto em português, fonte canônica da família. Revisado em 05/12 pela revisã
 - **metaDescription (143 caracteres):** Com o SONAR20, 20% OFF na VPS da Hostinger onde rodo meu agente no WhatsApp com WAHA. Veja o que instalei, o que falhou e o risco de banimento.
 - **editorialNote:** Uso a VPS da Hostinger desde fevereiro. Compras com o SONAR20 ou pelo link podem me render comissão, sem custo extra para você.
 - **author/authors:** bruno-luiz · **affiliate:** hostinger · **coupon:** SONAR20 · **category:** produtos-experiencias · **reviewKind:** editorial · **type:** Experiência Própria
-- **Sem `emphasis`** até o PR do Redesenho (cartão assinado pelo autor) entrar e ir ao ar. O lugar dele está marcado no capítulo "Vale montar o seu?".
+- **`emphasis`** no capítulo "Vale montar o seu?", em primeira pessoa do Bruno: o #1801 (cartão assinado pelo autor único) está na main desde 05/12 e vai ao ar no próximo deploy, antes deste artigo. Texto proposto pela sessão de artigos; o Bruno aprova.
 
 ---
 
@@ -544,9 +544,9 @@ Antes de abrir o agente para gente de verdade, estes cuidados valem para qualque
 
 Use um número só para o agente: se ele for bloqueado, o seu WhatsApp do dia a dia continua.
 
-O meu é um WhatsApp Business num celular, só para isso. O WAHA entra como mais um aparelho conectado desse número, e o celular precisa continuar com o número ativo. Hoje pareio por código, e não pelo QR: quando troquei de número, o QR venceu antes da leitura, e o código de 8 caracteres funcionou de primeira. No celular: Aparelhos conectados, Conectar um aparelho e, na tela da câmera, Conectar com número de telefone. O código sai do WAHA, pelo painel ou pela API.
+O meu é um WhatsApp Business num celular, só para isso. O WAHA entra como mais um aparelho conectado desse número, e o celular precisa continuar com o número ativo. Hoje pareio por código, e não pelo QR: quando troquei de número, o QR venceu antes da leitura, e o código de 8 caracteres funcionou de primeira. No celular: Aparelhos conectados, Conectar dispositivo e, na tela da câmera, Conectar com número de telefone. O código sai do WAHA, pelo painel ou pela API.
 
-**[BRUNO: conferir no seu celular os nomes dos três botões antes de publicar; a ordem já mudou entre versões do WhatsApp.]**
+**[BRUNO: "Conectar dispositivo" conferido por você em 05/12. Falta conferir o nome do primeiro menu ("Aparelhos conectados" ou "Dispositivos conectados").]**
 
 Duas coisas derrubam a conexão, e só uma se resolve sozinha.
 
@@ -624,7 +624,7 @@ Vale se você quer um assistente próprio e aceita cuidar do servidor; se o What
 
 A armadilha é achar que funcionou porque a primeira mensagem saiu. O que derruba um agente desses é o reinício (do servidor ou do contêiner), o logout no celular e a IA gratuita no horário de pico. Monte o seu contando com os três desde o primeiro dia.
 
-**[Lugar do `emphasis` do Bruno, em primeira pessoa, quando o PR do Redesenho estiver no ar.]**
+**[emphasis]** Para mim valeu: o agente mora na mesma máquina do resto do Sonar, e cada peça ficou na minha mão. O preço é ser eu quem pareia de novo quando o número desconecta.
 
 ## Cupom SONAR20 e renovação
 
@@ -693,7 +693,8 @@ Duas: "05/12" na legenda da tabela de preço e "14/12" no fim da Black Friday (c
 | Os três (QR, painel, Swagger) desligados | Usei: | `docker-waha/.env.example` do agente | ok |
 | Chave da API do WAHA em SHA-512 | O WAHA informa | Documentação do WAHA (revisão técnica); o `.env.example` usa `sha512:` | ok |
 | Número dedicado, código de 8 caracteres, QR venceu na troca de número | Usei: | Referência, seção 5 | ok |
-| Caminho no celular (três botões) | Usei: | Referência corrigida; revisão técnica, item 10 | **Bruno confere no aparelho** |
+| Caminho no celular (três botões) | Usei: | Referência corrigida; revisão técnica, item 10; "Conectar dispositivo" conferido pelo Bruno (05/12) | **falta o nome do primeiro menu** |
+| Destaque: valeu para mim; o preço é parear de novo quando desconecta | Opinião do autor | Proposta da sessão de artigos sobre os fatos do texto | **Bruno aprova** |
 | Logout ao trocar de celular; reboot da Hostinger, 1h53 | Usei: | Referência, seções 5 e 10 | ok |
 | Vigia a cada minuto; religa até 3 vezes por dia; logout pede pessoa | Usei: | Referência corrigida; timer de 60 s | ok |
 | Haiku lê cada mensagem; busca, histórico e áudio nos gratuitos | Usei: | ESTADO-ATUAL-NOTAS (roteamento por capacidade); revisão técnica, item 11 | ok |
