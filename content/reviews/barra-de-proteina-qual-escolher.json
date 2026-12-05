@@ -62,6 +62,9 @@
     },
     {
       "slug": "barra-de-proteina-max-titanium-power-protein-bar"
+    },
+    {
+      "slug": "barra-de-proteina-black-skull-whey-bar"
     }
   ],
   "contentSections": [
@@ -133,7 +136,7 @@
         "Na Mais Mu, esta tabela usa o preço exibido antes da oferta; a oferta vem logo abaixo."
       ],
       "comparisonTable": {
-        "caption": "Conta nossa: o preço da caixa dividido pelas barras e pela proteína de cada uma, arredondado para centavos.",
+        "caption": "Conta nossa com o código de cada loja no cartão (Probiótica, Dr. Peanut e Mais Mu lidas em 14/11/2026; Gourmet Zero da Black Skull relida e testada na sacola em 05/12/2026).",
         "headers": [
           "Barra e caixa",
           "Caixa com o código",
@@ -161,9 +164,9 @@
           ],
           [
             "[Gourmet Zero, Black Skull](https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p), 12 unidades",
-            "R$ 98,91",
-            "R$ 8,24",
-            "R$ 0,69"
+            "R$ 80,91",
+            "R$ 6,74",
+            "R$ 0,56"
           ],
           [
             "[Mukebar, Mais Mu](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-com-avela-720g/), 12 unidades",
@@ -234,7 +237,7 @@
       "heading": "Black Skull: Gourmet Zero e a declaração sem glúten",
       "paragraphs": [
         "A página da Whey Bar Gourmet Zero declara que a barra não contém glúten e que contém lactose. Entre as seis, é a única com essa declaração sobre glúten. Confira a embalagem do sabor escolhido antes de comprar.",
-        "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores. O preço por grama de proteína fica acima do da Creamy; a declaração sobre glúten é a diferença que pesa nesta escolha."
+        "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores: veja a ficha detalhada em [Whey Bar Gourmet Zero da Black Skull](/reviews/barra-de-proteina-black-skull-whey-bar). Na sacola de 05/12/2026 com o CECILIA10 (R$ 80,91 a caixa de 12, ou R$ 0,56 por grama de proteína), ela encostou na Creamy em custo por proteína."
       ],
       "images": [
         {
@@ -418,5 +421,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

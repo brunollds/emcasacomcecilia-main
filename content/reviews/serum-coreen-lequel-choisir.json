@@ -1,0 +1,197 @@
+{
+  "id": 1680,
+  "slug": "serum-coreen-lequel-choisir",
+  "locale": "fr",
+  "translationKey": "yesstyle-korean-serum",
+  "title": "Sérum coréen : lequel choisir et où l'acheter ?",
+  "seoTitle": "Sérum coréen : lequel choisir et où l'acheter ?",
+  "type": "Guide produit",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "Hydrater, apaiser, unifier le teint ou essayer le rétinal : chaque sérum coréen répond à un besoin. Comparez six best-sellers de YesStyle et voyez ce que coûte un envoi.",
+  "metaDescription": "Le code récompense CECILIA010 offre 5 % sur la première commande YesStyle. Voyez quel sérum coréen convient à ce que votre peau demande.",
+  "publishedAt": "5 décembre 2026",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-fr.webp",
+  "imageAlt": "Panneau vert avec le logo YesStyle, la question « Sérum coréen : lequel choisir ? » et le code récompense CECILIA010, à côté des photos des sérums IUNIK et SKIN1004.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Vérifiez le prix et la livraison de chaque article dans le panier, estimez les frais pour votre adresse et collez le code récompense CECILIA010 dans le champ Reward Code.",
+    "label": "Aller sur YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "Sources officielles, sans achat personnel. Commission possible via les liens et le code récompense CECILIA010.",
+  "relatedArticles": [
+    {
+      "slug": "creme-solaire-coreenne-laquelle-choisir"
+    },
+    {
+      "slug": "k-beauty-tendance-beaute-coreenne"
+    },
+    {
+      "slug": "yesstyle-livraison-france-belgique-canada"
+    },
+    {
+      "slug": "code-recompense-yesstyle-cecilia010"
+    },
+    {
+      "slug": "yesstyle-vaut-il-le-coup"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Vous avez déjà choisi votre sérum et vous ajoutez d'autres articles à la même commande : vérifiez dans le panier ce que les frais de port et les éventuels frais de douane ajoutent.",
+      "Vous avez déjà choisi l'ingrédient que vous cherchez et la fiche du produit confirme qu'il est livré dans votre pays."
+    ],
+    "skipIf": [
+      "Vous voulez un seul sérum et vous ne voulez payer ni les frais de port sous le minimum de livraison gratuite, ni d'éventuels frais d'importation dans votre pays.",
+      "Vous voulez traiter un problème de peau : dans ce cas, parlez-en à un dermatologue avant de choisir.",
+      "Il vous faut le sérum cette semaine, car la livraison internationale prend de quelques jours à plusieurs semaines selon le pays."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "Réponse rapide",
+      "paragraphs": [
+        "Pour hydrater une peau sèche ou sensible, l'IUNIK Beta-Glucan. Pour une peau grasse, le JUMISO Niacinamide 20. Pour qui cherche du rétinal, le celimax Retinal Shot, de 15 ml, à 0,1 %, à utiliser le soir. Les trois sont sur YesStyle, où le code récompense CECILIA010 donne 5 % sur la première commande et 2 % sur les suivantes."
+      ]
+    },
+    {
+      "heading": "Les six côte à côte",
+      "paragraphs": [
+        "Voici six sérums coréens de la liste des meilleures ventes de sérums de YesStyle, avec l'indication d'usage que donne la fiche de chacun. Le tableau montre le prix catalogue, le prix par ml calculé sur ce prix et la vente flash affichée sur la fiche. Les prix sont en dollars américains, pour une livraison aux États-Unis : ils varient selon le pays de livraison."
+      ],
+      "comparisonTable": {
+        "caption": "Le prix par ml utilise le prix catalogue. La vente flash peut changer à tout moment. Prix consultés pour une livraison aux États-Unis.",
+        "headers": [
+          "Produit",
+          "Contenance",
+          "Prix catalogue",
+          "Par ml (catalogue)",
+          "Offre lue le 5 déc.",
+          "Ingrédient principal",
+          "Pour qui la fiche l'indique"
+        ],
+        "rows": [
+          ["IUNIK Beta-Glucan Power Moisture Serum (2024)", "50 ml", "US$ 21,00", "US$ 0,42", "US$ 15,00", "Bêta-glucane ; dix ingrédients, sans parfum ni alcool", "Tous types de peau, y compris sèche, sensible et grasse"],
+          ["SKIN1004 Madagascar Centella Asiatica 100 Ampoule", "100 ml", "US$ 23,90", "US$ 0,24", "US$ 14,50", "Extrait de centella ; sept ingrédients", "Tous types de peau, surtout sèche et sensible"],
+          ["JUMISO Niacinamide 20 Serum", "40 ml", "US$ 24,00", "US$ 0,60", "US$ 21,60", "Niacinamide à 20 % et acide tranexamique", "Tous types de peau, y compris grasse et mixte"],
+          ["Dr. Althea Vitamin C Boosting Serum (2024)", "30 ml", "US$ 27,35", "US$ 0,91", "US$ 23,25", "Eau d'argousier, niacinamide et acide tranexamique ; la vitamine C vient plus loin dans la liste", "Tous types de peau, y compris sensible"],
+          ["NIDA Salmon PDRN Peptide Serum", "50 ml", "US$ 18,30", "US$ 0,37", "US$ 16,47", "PDRN de saumon, six peptides et caféine", "Tous types de peau, d'après la marque"],
+          ["celimax The Vita-A Retinal Shot Tightening Booster", "15 ml", "US$ 24,00", "US$ 1,60", "US$ 19,20", "Rétinal à 0,1 %, peptides et panthénol", "Usage le soir ; la fiche demande une crème solaire le matin"]
+        ]
+      },
+      "postParagraphs": [
+        "Par ml, le moins cher est le SKIN1004 Madagascar Centella, à US$ 0,24, mais le flacon fait 100 ml et coûte US$ 23,90 au prix catalogue. Le celimax a le prix par ml le plus élevé de la liste, US$ 1,60, et aussi le plus petit flacon, de 15 ml.",
+        "Dans les listes de pays non livrés, aucun des principaux pays des langues de ce site n'apparaît pour ces six sérums. La Turquie figure sur toutes. Avant d'acheter, ouvrez le lien Shopping Notes en bas de la fiche du produit. Pour les bases de la K-beauty avant de choisir, lisez [K-Beauty : ce que c'est et où acheter](/fr/reviews/k-beauty-tendance-beaute-coreenne)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+          "alt": "Flacon de l'IUNIK Beta-Glucan Power Moisture Serum, 50 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/92VKK"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+          "alt": "Flacon du SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/xxarL"
+        },
+        {
+          "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+          "alt": "Flacon du JUMISO Niacinamide 20 Serum, 40 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/XCrW6"
+        },
+        {
+          "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+          "alt": "Flacon du Dr. Althea Vitamin C Boosting Serum, 30 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/BPHkd"
+        },
+        {
+          "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+          "alt": "Flacon du NIDA Salmon PDRN Peptide Serum, 50 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/uu2KT"
+        },
+        {
+          "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+          "alt": "Flacon du celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, sur la page YesStyle. Photo : YesStyle.",
+          "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Photo : YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/QAksa"
+        }
+      ]
+    },
+    {
+      "heading": "Quel sérum pour quel besoin ?",
+      "paragraphs": [
+        "Dans l'IUNIK, l'ingrédient mis en avant est la bêta-glucane, et la fiche l'indique pour les peaux sèches, sensibles et grasses. La centella du SKIN1004 est indiquée surtout pour les peaux sèches et sensibles. Le JUMISO contient 20 % de niacinamide avec de l'acide tranexamique, et la fiche l'indique pour les peaux grasses et mixtes.",
+        "Le Dr. Althea a de l'eau d'argousier, de la niacinamide et de l'acide tranexamique en tête de liste, et la vitamine C vient ensuite. Le NIDA contient du PDRN de saumon et six peptides, et la marque l'indique pour tous les types de peau. Le celimax est le seul de la liste avec du rétinal, et la fiche demande de l'utiliser le soir.",
+        "Si votre peau est sèche ou sensible, le plus direct est de commencer par la bêta-glucane ou la centella. Si elle est grasse, par la niacinamide. Le rétinal vient après, et demande plus de précautions, comme l'explique la section sur la routine."
+      ]
+    },
+    {
+      "heading": "Le chiffre dans le nom : ce qu'il veut dire",
+      "paragraphs": [
+        "Certains noms portent un chiffre, qui sonne comme une promesse. Il vaut la peine de lire ce que le chiffre signifie sur chaque fiche, car il ne renvoie pas toujours à la même chose.",
+        "Le JUMISO Niacinamide 20 contient 20 % de niacinamide, et la fiche le dit.",
+        "Le SKIN1004 Centella Asiatica 100 porte le chiffre 100 dans son nom, et la fiche parle de 100 % d'extrait de centella comme ingrédient principal. Le 100 fait partie du nom : la liste compte sept ingrédients, commence par l'eau, la glycérine et le butylène glycol, et l'extrait de centella arrive en quatrième position.",
+        "Le celimax Retinal Shot contient 0,1 % de rétinal, et ce chiffre est imprimé dans la liste d'ingrédients, pas seulement dans le nom.",
+        "Le NIDA contient 10 000 ppm de PDRN de saumon, sur l'étiquette et sur le site de la marque. Ppm veut dire parties par million."
+      ]
+    },
+    {
+      "heading": "Comment l'intégrer à la routine",
+      "paragraphs": [
+        "Le sérum vient après le nettoyage et la lotion, et avant la crème hydratante, l'ordre que les fiches indiquent. Commencez par un seul : si vous en mélangez trois d'un coup, il devient difficile de savoir ce qui a provoqué une réaction.",
+        "Le celimax s'utilise le soir, et la fiche demande une crème solaire le matin. Pour choisir la crème solaire, voyez [notre guide de la crème solaire coréenne](/fr/reviews/creme-solaire-coreenne-laquelle-choisir).",
+        "Le rétinal n'est pas pour tout le monde. Pendant la grossesse, l'allaitement ou avec une peau sensible, parlez-en à votre médecin ou à un dermatologue avant de l'utiliser. En cas de doute sur votre peau, consultez un dermatologue."
+      ]
+    },
+    {
+      "heading": "Ce sérum est-il livré dans votre pays ?",
+      "paragraphs": [
+        "À vérifier avant de remplir le panier. En bas de chaque fiche produit, ouvrez Shopping Notes : la boutique y liste les pays qui ne reçoivent pas l'article. La Turquie figure sur la liste de ces six sérums.",
+        "Les frais de port et le délai dépendent du pays et s'affichent dans le panier. À titre d'exemple, pour les États-Unis, la livraison Standard coûte US$ 6 sous US$ 35, est gratuite dès US$ 35 et prend 7 à 11 jours. Pour la France et la Belgique, la livraison Standard prend 10 à 15 jours ouvrés, coûte US$ 5 sous le minimum et devient gratuite dès US$ 45 ; au Canada, la livraison Premium Standard prend 7 à 14 jours ouvrés, coûte US$ 6 sous le minimum et devient gratuite dès US$ 50.",
+        "Côté taxes, la TVA est déjà dans le prix en France et en Belgique, et la boutique dit rembourser, en crédit en boutique, les taxes et frais de douane perçus à la livraison sur les commandes de moins de US$ 1 000. Le détail est dans [YesStyle livre-t-il en France, en Belgique et au Canada ?](/fr/reviews/yesstyle-livraison-france-belgique-canada)",
+        "Notre lecture : un sérum seul pèse lourd sur les frais de port. Mieux vaut commander à l'étranger dans une commande avec d'autres articles, ou quand vous voulez exactement cette formule."
+      ]
+    },
+    {
+      "heading": "Questions fréquentes",
+      "bullets": [
+        "Quel sérum coréen convient à une peau grasse ? La fiche du JUMISO Niacinamide 20 l'indique pour tous les types de peau, y compris grasse et mixte.",
+        "Lequel convient à une peau sèche ou sensible ? La fiche de l'IUNIK Beta-Glucan l'indique pour les peaux sèches, sensibles et grasses. Celle du SKIN1004 Centella l'indique surtout pour les peaux sèches et sensibles.",
+        "Puis-je utiliser deux sérums ensemble ? Commencez par un seul, pour savoir ce que votre peau tolère. Si vous voulez en combiner deux, un dermatologue peut vous aider à choisir.",
+        "Rétinal et vitamine C dans la même routine ? Nous ne recommandons pas de combiner les deux sans l'avis d'un dermatologue. Pendant la grossesse, l'allaitement ou avec une peau sensible, parlez-en à votre médecin avant le rétinal.",
+        "Qu'est-ce que le PDRN ? C'est le sigle de polydésoxyribonucléotide, un fragment d'ADN. Pour le NIDA, la fiche indique qu'il provient du saumon.",
+        "Comment utiliser CECILIA010 ? Au paiement, collez le code récompense dans le champ Reward Code. Il donne 5 % sur la première commande et 2 % sur les suivantes, sur les articles éligibles. Voyez [le pas à pas du code CECILIA010](/fr/reviews/code-recompense-yesstyle-cecilia010) et la [page YesStyle](/fr/coupons/yesstyle)."
+      ]
+    }
+  ]
+}

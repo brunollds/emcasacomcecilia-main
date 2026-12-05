@@ -1,0 +1,197 @@
+{
+  "id": 1684,
+  "slug": "yesstyle-korean-serum-ja",
+  "locale": "ja",
+  "translationKey": "yesstyle-korean-serum",
+  "title": "韓国の美容液、どれを選ぶ？買える場所も解説",
+  "seoTitle": "韓国の美容液、どれを選ぶ？買える場所も解説",
+  "type": "製品ガイド",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "うるおい、鎮静、トーンケア、レチナールまで、韓国の美容液は製品ごとに役割が違います。YesStyleの人気6製品を比べ、海外から1本だけ取り寄せるときの送料も整理しました。",
+  "metaDescription": "リワードコードCECILIA010でYesStyleの初回購入が5%お得に。肌が求めるものに合う韓国の美容液の選び方を、人気6製品の比較でまとめました。",
+  "publishedAt": "2026年12月5日",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-ja.webp",
+  "imageAlt": "緑のパネルにYesStyleのロゴ、「韓国の美容液 どれを選ぶ？」の文字、リワードコードCECILIA010が入っています。横にはIUNIKとSKIN1004の美容液の写真が並んでいます。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "カートで各商品の価格と配送条件を確認し、送料を自分の住所で計算してから、Reward Code欄にリワードコードCECILIA010を入力してください。",
+    "label": "YesStyleへ進む",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "公式情報に基づく解説で、個人の購入レビューではありません。リンクおよびリワードコードCECILIA010を通じて報酬を受け取る場合があります。",
+  "relatedArticles": [
+    {
+      "slug": "yesstyle-korean-sunscreen-ja"
+    },
+    {
+      "slug": "yesstyle-kbeauty-guide-ja"
+    },
+    {
+      "slug": "yesstyle-shipping-japan-ja"
+    },
+    {
+      "slug": "yesstyle-reward-code-cecilia010-ja"
+    },
+    {
+      "slug": "yesstyle-worth-it-ja"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "美容液はもう決まっていて、ほかの商品も同じ注文に入れる予定のとき。送料と税金が注文にどれだけ上乗せされるかを確認しておきましょう。",
+      "探している成分がはっきりしていて、商品ページで自分の国に届くことを確認できたとき"
+    ],
+    "skipIf": [
+      "美容液を1本だけ買いたくて、最低額に満たない送料も、国によっては輸入時にかかる税金や手数料も払いたくないとき",
+      "肌のトラブルを治したいとき。その場合は、選ぶ前に皮膚科医に相談してください。",
+      "今週使う美容液が必要なとき。海外配送は、国によって数日から数週間かかります。"
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "簡単に答えると",
+      "paragraphs": [
+        "乾燥肌や敏感肌のうるおいケアにはIUNIKのBeta-Glucan、脂性肌にはJUMISOのNiacinamide 20がおすすめです。レチナールを探す人には、15mlで0.1%、夜に使うcelimaxのRetinal Shotがあります。3つともYesStyleで買えて、リワードコードCECILIA010は初回購入で5%、2回目以降は2%になります。"
+      ]
+    },
+    {
+      "heading": "6製品を並べて比較",
+      "paragraphs": [
+        "YesStyleの美容液ベストセラーから、韓国の美容液6製品を選びました。各商品ページにある使い方の案内に沿って整理しています。表には、定価、定価で計算した1mlあたりの価格、ページに出ていたタイムセール価格を並べました。価格はアメリカ向けのドル表示で、配送先の国によって変わります。"
+      ],
+      "comparisonTable": {
+        "caption": "1mlあたりの価格は定価で計算しています。タイムセールの価格は、いつでも変わることがあります。",
+        "headers": [
+          "製品",
+          "容量",
+          "定価",
+          "1mlあたり（定価）",
+          "12月5日に確認したセール価格",
+          "主な成分",
+          "ページが向くとしている肌"
+        ],
+        "rows": [
+          ["IUNIK Beta-Glucan Power Moisture Serum (2024)", "50 ml", "US$21.00", "US$0.42", "US$15.00", "ベータグルカン。成分は10種類で、香料もアルコールも不使用", "すべての肌、乾燥・敏感・脂性肌を含む"],
+          ["SKIN1004 Madagascar Centella Asiatica 100 Ampoule", "100 ml", "US$23.90", "US$0.24", "US$14.50", "ツボクサエキス。成分は7種類", "すべての肌、とくに乾燥肌と敏感肌"],
+          ["JUMISO Niacinamide 20 Serum", "40 ml", "US$24.00", "US$0.60", "US$21.60", "ナイアシンアミド20%とトラネキサム酸", "すべての肌、脂性肌と混合肌を含む"],
+          ["Dr. Althea Vitamin C Boosting Serum (2024)", "30 ml", "US$27.35", "US$0.91", "US$23.25", "シーバックソーンウォーター、ナイアシンアミド、トラネキサム酸。ビタミンCは成分表で後ろのほう", "すべての肌、敏感肌を含む"],
+          ["NIDA Salmon PDRN Peptide Serum", "50 ml", "US$18.30", "US$0.37", "US$16.47", "サーモンPDRN、6種類のペプチド、カフェイン", "すべての肌（ブランドによる）"],
+          ["celimax The Vita-A Retinal Shot Tightening Booster", "15 ml", "US$24.00", "US$1.60", "US$19.20", "レチナール0.1%、ペプチド、パンテノール", "夜に使用。ページは朝の日焼け止めをすすめています"]
+        ]
+      },
+      "postParagraphs": [
+        "1mlあたりの定価がいちばん安いのはSKIN1004 Madagascar Centellaで、US$0.24です。ただしボトルは100mlあり、定価はUS$23.90です。1mlあたりがいちばん高いのはcelimaxで、US$1.60。ボトルも15mlといちばん小さくなっています。",
+        "配送できない国の一覧に、日本は6製品のどれにも入っていませんでした。トルコは6製品すべての一覧に入っています。買う前に、商品ページの最下部にあるShopping Notesのリンクを開いてください。選ぶ前にK-Beautyの基本を知りたい人は、[K-Beautyとは](/ja/reviews/yesstyle-kbeauty-guide-ja)をどうぞ。"
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+          "alt": "YesStyleのページにあるIUNIK Beta-Glucan Power Moisture Serum 50mlのボトル。写真：YesStyle。",
+          "caption": "IUNIK Beta-Glucan Power Moisture Serum、50ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/92VKK"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+          "alt": "YesStyleのページにあるSKIN1004 Madagascar Centella Asiatica 100 Ampoule 100mlのボトル。写真：YesStyle。",
+          "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule、100ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/xxarL"
+        },
+        {
+          "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+          "alt": "YesStyleのページにあるJUMISO Niacinamide 20 Serum 40mlのボトル。写真：YesStyle。",
+          "caption": "JUMISO Niacinamide 20 Serum、40ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/XCrW6"
+        },
+        {
+          "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+          "alt": "YesStyleのページにあるDr. Althea Vitamin C Boosting Serum 30mlのボトル。写真：YesStyle。",
+          "caption": "Dr. Althea Vitamin C Boosting Serum、30ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/BPHkd"
+        },
+        {
+          "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+          "alt": "YesStyleのページにあるNIDA Salmon PDRN Peptide Serum 50mlのボトル。写真：YesStyle。",
+          "caption": "NIDA Salmon PDRN Peptide Serum、50ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/uu2KT"
+        },
+        {
+          "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+          "alt": "YesStyleのページにあるcelimax The Vita-A Retinal Shot Tightening Booster 15mlのボトル。写真：YesStyle。",
+          "caption": "celimax The Vita-A Retinal Shot Tightening Booster、15ml。写真：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/QAksa"
+        }
+      ]
+    },
+    {
+      "heading": "悩みに合う美容液はどれ？",
+      "paragraphs": [
+        "IUNIKの主役はベータグルカンで、ページは乾燥肌・敏感肌・脂性肌にすすめています。SKIN1004のツボクサ（シカ）は、乾燥肌と敏感肌向けとされています。JUMISOはナイアシンアミド20%にトラネキサム酸を合わせていて、ページは脂性肌と混合肌にすすめています。",
+        "Dr. Altheaは、成分表の最初のほうにシーバックソーンウォーター、ナイアシンアミド、トラネキサム酸が並び、ビタミンCはそのあとに出てきます。NIDAはサーモン由来のPDRNと6種類のペプチドを配合していて、ブランドはすべての肌タイプにすすめています。celimaxはこの中で唯一レチナールを配合していて、ページは夜の使用をすすめています。",
+        "肌が乾燥や敏感に傾いているなら、ベータグルカンかツボクサから始めるのがいちばんわかりやすい選び方です。脂性肌ならナイアシンアミドから。レチナールは後回しにして、使うときはより慎重に。これは、ルーティンの項目で説明します。"
+      ]
+    },
+    {
+      "heading": "名前の数字は何を表している？",
+      "paragraphs": [
+        "名前に数字が入っている製品があり、その数字は約束のように聞こえます。ただ、数字が指すものは製品ごとに違うので、各ページでどういう意味なのかを読んでおく価値があります。",
+        "JUMISO Niacinamide 20は、ナイアシンアミドを20%配合していて、ページにもそう書かれています。",
+        "SKIN1004 Centella Asiatica 100は、名前に100がありますが、ページは主成分のツボクサエキスを100%と説明しています。この100は名前の一部です。成分表は7種類で、水、グリセリン、BGの次、4番目にツボクサエキスが出てきます。",
+        "celimax Retinal Shotは、レチナール0.1%を配合していて、この数字は名前だけでなく成分表にも載っています。",
+        "NIDAはサーモン由来のPDRNを10,000ppm配合していて、ラベルにもブランドのサイトにも書かれています。ppmは100万分の1を表す単位です。"
+      ]
+    },
+    {
+      "heading": "ルーティンへの取り入れ方",
+      "paragraphs": [
+        "美容液は、洗顔と化粧水のあと、保湿クリームの前に使います。ページが案内している順番です。まずは1本だけ始めましょう。3本を一度に重ねると、肌に反応が出たとき、何が原因かわかりにくくなります。",
+        "celimaxは夜に使うもので、ページは朝の日焼け止めをすすめています。日焼け止めを選ぶときは、[韓国の日焼け止めのガイド](/ja/reviews/yesstyle-korean-sunscreen-ja)をご覧ください。",
+        "レチナールは誰にでも向くわけではありません。妊娠中、授乳中、または敏感肌の人は、使う前に医師や皮膚科医に相談してください。自分の肌に迷うときは、皮膚科医に相談しましょう。"
+      ]
+    },
+    {
+      "heading": "この美容液は日本に届く？",
+      "paragraphs": [
+        "商品によって違います。商品ページの最下部にあるShopping Notesを開くと、ストアがその商品を送らない国の一覧が出ます。6製品のどの一覧にも日本は入っていませんでしたが、トルコは6製品すべてに入っています。一覧は変わることがあるので、注文前に自分で確かめてください。",
+        "送料と日数も国によって違い、カートで確認できます。YesStyleの送料表では、日本は注文合計US$50から送料無料で、US$50未満の送料はUS$5、在庫のある商品だけの注文なら5〜8営業日かかります。アメリカ向けのStandardは、US$35未満でUS$6、US$35以上で送料無料、7〜11日です。",
+        "関税などの税金は、国によって扱いが違います。日本は、YesStyleに日本の税金のページがなく、税額は公表されていません。到着時に請求された関税などは返金の対象になる場合があります。詳しい条件は、[YesStyleは日本に届く？何日かかる？](/ja/reviews/yesstyle-shipping-japan-ja)にまとめました。",
+        "まとめると、美容液1本だけの注文は、送料の割合が大きくなります。ほかの商品といっしょに注文するか、どうしてもその処方がほしいときに頼むのが向いています。"
+      ]
+    },
+    {
+      "heading": "よくある質問",
+      "bullets": [
+        "脂性肌には、どの韓国の美容液が合いますか？JUMISO Niacinamide 20のページは、脂性肌と混合肌を含むすべての肌にすすめています。",
+        "乾燥肌や敏感肌にはどれが合いますか？IUNIK Beta-Glucanのページは、乾燥肌・敏感肌・脂性肌にすすめています。SKIN1004 Centellaのページは、とくに乾燥肌と敏感肌を挙げています。",
+        "美容液を2つ同時に使ってもいいですか？まずは1本だけ使って、肌が何に合うかを確かめましょう。2つ組み合わせたいときは、皮膚科医に相談すると選びやすくなります。",
+        "レチナールとビタミンCを同じルーティンで使えますか？皮膚科医の指導なしに、この2つを組み合わせることはすすめません。妊娠中、授乳中、または敏感肌の人は、レチナールの前に医師に相談してください。",
+        "PDRNとは何ですか？ポリデオキシリボヌクレオチドの略で、DNAの断片です。NIDAについては、サーモン由来とページに書かれています。",
+        "CECILIA010はどう使いますか？チェックアウトのReward Code欄にリワードコードを入力してください。対象商品で、初回購入は5%、2回目以降は2%になります。詳しくは[CECILIA010の使い方](/ja/reviews/yesstyle-reward-code-cecilia010-ja)と[YesStyleのページ](/ja/coupons/yesstyle)をご覧ください。"
+      ]
+    }
+  ]
+}

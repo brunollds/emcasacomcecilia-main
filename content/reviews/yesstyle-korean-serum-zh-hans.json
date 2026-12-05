@@ -1,0 +1,197 @@
+{
+  "id": 1686,
+  "slug": "yesstyle-korean-serum-zh-hans",
+  "locale": "zh-hans",
+  "translationKey": "yesstyle-korean-serum",
+  "title": "韩国精华怎么选？YesStyle 六款热卖精华对比",
+  "seoTitle": "韩国精华怎么选？YesStyle 六款热卖精华对比",
+  "type": "产品指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "保湿、舒缓、提亮肤色或使用视黄醛：每款韩国精华针对的需求不同。对比 YesStyle 热卖的六款，并看看从国外买一瓶要花多少运费。",
+  "metaDescription": "奖励码 CECILIA010 可在 YesStyle 首单享 5% 折扣。对比六款韩国精华，看哪一款适合你的肤质与使用需求。",
+  "publishedAt": "2026年12月5日",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-zh-hans.webp",
+  "imageAlt": "绿色面板上有 YesStyle 标志、封面问题“韩国精华 该选哪一款？”与奖励码 CECILIA010，旁边是 IUNIK 与 SKIN1004 精华的瓶身照片。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "在购物车核对每件商品的价格与配送，试算寄到你所在地的运费后，在 Reward Code 栏位粘贴奖励码 CECILIA010。",
+    "label": "前往 YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "依据官方页面资料整理，非个人实购评测。我们可能通过链接与奖励码 CECILIA010 获得联盟佣金。",
+  "relatedArticles": [
+    {
+      "slug": "yesstyle-korean-sunscreen-zh-hans"
+    },
+    {
+      "slug": "yesstyle-kbeauty-guide-zh-hans"
+    },
+    {
+      "slug": "yesstyle-shipping-singapore-malaysia-zh-hans"
+    },
+    {
+      "slug": "yesstyle-reward-code-cecilia010-zh-hans"
+    },
+    {
+      "slug": "yesstyle-worth-it-zh-hans"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "你已经选好精华，并打算在 YesStyle 一起买其他商品：先在购物车看看运费和可能的税费会让订单增加多少。",
+      "你已经确定想要的成分，并且商品页确认会寄到你所在的国家。"
+    ],
+    "skipIf": [
+      "你只想买一瓶精华，不想为未达免运费门槛的订单付运费，也不想承担所在国可能收取的进口税费。",
+      "你想处理的是某种皮肤问题：这种情况下，请先咨询皮肤科医生再选。",
+      "你这周就需要用到精华，因为国际配送视地区需要数天到数周。"
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "快速解答",
+      "paragraphs": [
+        "干性或敏感肌，选 IUNIK Beta-Glucan 保湿精华；油性肌，选 JUMISO Niacinamide 20；想用视黄醛的人，选 celimax Retinal Shot：15 ml，含 0.1%，夜间使用。这三款都在 YesStyle，奖励码 CECILIA010 首单享 5%、复购享 2%。"
+      ]
+    },
+    {
+      "heading": "六款并排对比",
+      "paragraphs": [
+        "这六款韩国精华来自 YesStyle 的精华热卖榜，使用建议均取自各商品页。表格列出每款的定价、按定价计算的每毫升价格，以及页面上读到的限时特价。价格以寄往美国为准，实际价格与运费会因收件国家而不同。"
+      ],
+      "comparisonTable": {
+        "caption": "每毫升价格按定价计算。限时特价随时可能变动。价格按寄送到美国查询。",
+        "headers": [
+          "商品",
+          "容量",
+          "定价",
+          "每毫升（定价）",
+          "12 月 5 日的优惠价",
+          "主要成分",
+          "页面推荐的人群"
+        ],
+        "rows": [
+          ["IUNIK Beta-Glucan Power Moisture Serum（2024）", "50 ml", "US$21.00", "US$0.42", "US$15.00", "β-葡聚糖；十种成分，不含香精与酒精", "所有肤质，包括干性、敏感与油性肌"],
+          ["SKIN1004 Madagascar Centella Asiatica 100 Ampoule", "100 ml", "US$23.90", "US$0.24", "US$14.50", "积雪草提取物；七种成分", "所有肤质，尤其干性与敏感肌"],
+          ["JUMISO Niacinamide 20 Serum", "40 ml", "US$24.00", "US$0.60", "US$21.60", "20% 烟酰胺与传明酸", "所有肤质，包括油性与混合肌"],
+          ["Dr. Althea Vitamin C Boosting Serum（2024）", "30 ml", "US$27.35", "US$0.91", "US$23.25", "沙棘水、烟酰胺与传明酸；维生素 C 在成分表中排在后面", "所有肤质，包括敏感肌"],
+          ["NIDA Salmon PDRN Peptide Serum", "50 ml", "US$18.30", "US$0.37", "US$16.47", "三文鱼 PDRN、六种肽与咖啡因", "所有肤质（品牌标示）"],
+          ["celimax The Vita-A Retinal Shot Tightening Booster", "15 ml", "US$24.00", "US$1.60", "US$19.20", "0.1% 视黄醛、肽与泛醇", "夜间使用；页面提示白天要涂防晒"]
+        ]
+      },
+      "postParagraphs": [
+        "按每毫升计算，定价最低的是 SKIN1004 Madagascar Centella，US$0.24，不过它的瓶身是 100 ml，定价 US$23.90。celimax 的每毫升价格最高，US$1.60，瓶身也是这份名单里最小的，15 ml。",
+        "在不寄送国家的名单里，本站各语言主要对应的国家都没有出现在这六款的名单中；土耳其则每一款都在名单里。下单前，请打开商品页底部的 Shopping Notes。想先了解 K-beauty 的基础，可以读 [K-Beauty 是什么？为什么会成为全球潮流？](/zh-hans/reviews/yesstyle-kbeauty-guide-zh-hans)。"
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+          "alt": "YesStyle 页面上的 IUNIK Beta-Glucan Power Moisture Serum 瓶身，50 ml。照片：YesStyle。",
+          "caption": "IUNIK Beta-Glucan Power Moisture Serum，50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/92VKK"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+          "alt": "YesStyle 页面上的 SKIN1004 Madagascar Centella Asiatica 100 Ampoule 瓶身，100 ml。照片：YesStyle。",
+          "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule，100 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/xxarL"
+        },
+        {
+          "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+          "alt": "YesStyle 页面上的 JUMISO Niacinamide 20 Serum 瓶身，40 ml。照片：YesStyle。",
+          "caption": "JUMISO Niacinamide 20 Serum，40 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/XCrW6"
+        },
+        {
+          "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+          "alt": "YesStyle 页面上的 Dr. Althea Vitamin C Boosting Serum 瓶身，30 ml。照片：YesStyle。",
+          "caption": "Dr. Althea Vitamin C Boosting Serum，30 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/BPHkd"
+        },
+        {
+          "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+          "alt": "YesStyle 页面上的 NIDA Salmon PDRN Peptide Serum 瓶身，50 ml。照片：YesStyle。",
+          "caption": "NIDA Salmon PDRN Peptide Serum，50 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/uu2KT"
+        },
+        {
+          "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+          "alt": "YesStyle 页面上的 celimax The Vita-A Retinal Shot Tightening Booster 瓶身，15 ml。照片：YesStyle。",
+          "caption": "celimax The Vita-A Retinal Shot Tightening Booster，15 ml。照片：YesStyle。",
+          "objectFit": "square",
+          "href": "https://ystyle.co/QAksa"
+        }
+      ]
+    },
+    {
+      "heading": "不同需求，该选哪一款精华？",
+      "paragraphs": [
+        "IUNIK 的重点是 β-葡聚糖，页面推荐干性、敏感与油性肌使用。SKIN1004 的积雪草，页面推荐干性与敏感肌。JUMISO 含 20% 烟酰胺与传明酸，页面推荐油性与混合肌。",
+        "Dr. Althea 的成分表开头是沙棘水、烟酰胺与传明酸，维生素 C 排在后面。NIDA 含三文鱼 PDRN 与六种肽，品牌标示适合所有肤质。celimax 是这份名单里唯一含视黄醛的，页面提示夜间使用。",
+        "如果你是干性或敏感肌，最直接的做法是先从 β-葡聚糖或积雪草开始；油性肌，则从烟酰胺开始。视黄醛放到后面，也需要更谨慎，具体见“怎么放进护肤流程”一节。"
+      ]
+    },
+    {
+      "heading": "名称里的浓度：是什么意思",
+      "paragraphs": [
+        "有些名称带着数字，听起来像一种承诺。值得在每个商品页上看清这个数字指的是什么，因为它们并不总是指同一件事。",
+        "JUMISO Niacinamide 20 含 20% 的烟酰胺，页面上这么写。",
+        "SKIN1004 Centella Asiatica 100 的名称里有数字 100，页面写的是以 100% 的积雪草提取物作为主要成分。这个 100 是名称的一部分：成分表共有七种成分，依次是水、甘油、丁二醇，积雪草提取物排在第四位。",
+        "celimax Retinal Shot 含 0.1% 视黄醛，这个数字印在成分表里，不只是在名称上。",
+        "NIDA 含 10,000 ppm 的三文鱼 PDRN，标示在包装与品牌网站上。ppm 是百万分之一。"
+      ]
+    },
+    {
+      "heading": "怎么放进护肤流程",
+      "paragraphs": [
+        "精华放在洁面和爽肤水之后、保湿霜之前，这是各商品页建议的顺序。先从一款开始：如果一次叠上三款，出现反应时就很难知道是哪一款引起的。",
+        "celimax 建议夜间使用，页面也提示白天要涂防晒。想挑防晒，请看[韩国防晒怎么选？YesStyle 六款热卖防晒对比](/zh-hans/reviews/yesstyle-korean-sunscreen-zh-hans)。",
+        "视黄醛并不适合所有人。怀孕、哺乳期或敏感肌，使用前请咨询医生或皮肤科医生。对自己的皮肤有疑问时，请咨询皮肤科医生。"
+      ]
+    },
+    {
+      "heading": "这款精华会寄到你所在的国家吗？",
+      "paragraphs": [
+        "打开商品页底部的 Shopping Notes，商店会在那里列出不寄送该商品的国家。土耳其在这六款的名单里都有。",
+        "运费与送达时间因国家而异，会在购物车里显示。以美国为例：Standard 未满 US$35 收 US$6，满 US$35 免运费，约 7 至 11 个工作日。新加坡 Express 为 3 至 5 个工作日，满 US$50 免运费；马来西亚 Standard 为 10 至 16 个工作日，满 US$35 免运费。完整资料请见 [YesStyle 寄到新加坡和马来西亚要多久？](/zh-hans/reviews/yesstyle-shipping-singapore-malaysia-zh-hans)。",
+        "税费方面，新加坡 9% 的 GST 已含在价格里，马来西亚 10% 的销售税在结账时另加。到货时若被收取符合条件的海关税费，未满 US$1,000 的订单可在 30 天内发送收据申请退款，退为商店额度；结账时已收的税费不在退款范围内。",
+        "我们的看法：单买一瓶精华，运费占比偏高。把它和其他商品放进同一笔订单，或你就是想要那一款配方时，从国外下单才比较划算。"
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "bullets": [
+        "哪一款韩国精华适合油性肌？JUMISO Niacinamide 20 的页面推荐所有肤质，包括油性与混合肌。",
+        "哪一款适合干性或敏感肌？IUNIK Beta-Glucan 的页面推荐干性、敏感与油性肌。SKIN1004 Centella 的页面尤其推荐干性与敏感肌。",
+        "可以同时用两款精华吗？先从一款开始，看看皮肤能不能接受。想搭配两款时，请皮肤科医生帮你挑选更稳妥。",
+        "视黄醛和维生素 C 可以用在同一套流程里吗？没有皮肤科医生的指导，我们不建议把两者搭配。怀孕、哺乳期或敏感肌，使用视黄醛前请先咨询医生。",
+        "PDRN 是什么？是聚脱氧核糖核苷酸的缩写，一种 DNA 片段。NIDA 的页面写明它来自三文鱼。",
+        "怎么使用 CECILIA010？结账时，把奖励码粘贴到 Reward Code 栏位。符合条件的商品首单享 5%、复购享 2%。详见 [CECILIA010 使用步骤](/zh-hans/reviews/yesstyle-reward-code-cecilia010-zh-hans)与 [YesStyle 页面](/zh-hans/coupons/yesstyle)。"
+      ]
+    }
+  ]
+}

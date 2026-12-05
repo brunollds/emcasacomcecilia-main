@@ -1,0 +1,207 @@
+{
+  "id": 1677,
+  "slug": "serum-coreano-qual-escolher",
+  "locale": "pt",
+  "translationKey": "yesstyle-korean-serum",
+  "title": "Sérum coreano: qual escolher e onde comprar?",
+  "seoTitle": "Sérum coreano: qual escolher e onde comprar?",
+  "type": "Guia de Produto",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "Hidratar, acalmar, uniformizar o tom ou usar retinal: cada sérum coreano serve a uma necessidade. Compare seis mais vendidos da YesStyle e quanto custa importar um frasco.",
+  "metaDescription": "O código de recompensa CECILIA010 dá 5% na primeira compra da YesStyle. Veja qual sérum coreano combina com o que a sua pele pede.",
+  "publishedAt": "5 de dezembro de 2026",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-pt.webp",
+  "imageAlt": "Painel verde com o logo da YesStyle, a pergunta «Sérum coreano: qual escolher?» e o código de recompensa CECILIA010, ao lado de fotos de séruns da YesStyle.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Confira a entrega para o seu endereço e cole o código de recompensa CECILIA010 no campo Reward Code para ver o desconto nos itens elegíveis.",
+    "label": "Ir para a YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "Fontes oficiais, sem compra pessoal. Podemos receber comissão pelos links e pelo código de recompensa CECILIA010.",
+  "relatedArticles": [
+    {
+      "slug": "protetor-solar-coreano-qual-escolher"
+    },
+    {
+      "slug": "k-beauty-o-que-e-onde-comprar"
+    },
+    {
+      "slug": "yesstyle-entrega-no-brasil-e-portugal"
+    },
+    {
+      "slug": "codigo-cecilia010-yesstyle-como-usar"
+    },
+    {
+      "slug": "simple-organic-vitamina-c-ou-niacinamida"
+    },
+    {
+      "slug": "solucao-pdrn-simple-organic"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Você já escolheu o sérum e vai comprar outros itens na YesStyle: confira quanto o frete e os impostos somam ao pedido.",
+      "Você já escolheu o ingrediente que procura e a página do item confirma que ele chega ao seu país."
+    ],
+    "skipIf": [
+      "Você quer um só sérum e não quer pagar o Imposto de Importação e o ICMS na chegada, que somam quase o valor do pedido.",
+      "Você quer tratar uma condição de pele: nesse caso, fale com um dermatologista antes de escolher.",
+      "Você precisa do sérum nesta semana, porque a entrega internacional leva de 21 a 25 dias úteis."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Para hidratar pele seca ou sensível, o IUNIK Beta-Glucan. Para pele oleosa, o JUMISO Niacinamide 20. Para quem procura retinal, o celimax Retinal Shot, de 15 ml, com 0,1% e uso à noite. Os três estão na YesStyle, onde o código de recompensa CECILIA010 dá 5% na primeira compra e 2% nas seguintes."
+      ]
+    },
+    {
+      "heading": "Os seis lado a lado",
+      "paragraphs": [
+        "São seis séruns coreanos da lista de mais vendidos de sérum da YesStyle, com a indicação de uso que cada página traz. A tabela traz o preço de tabela de cada um, o preço por ml calculado sobre ele e a oferta relâmpago que a página mostrava."
+      ],
+      "comparisonTable": {
+        "caption": "O preço por ml usa o preço de tabela. A oferta relâmpago muda a qualquer hora.",
+        "headers": [
+          "Produto",
+          "Tamanho",
+          "Preço de tabela",
+          "Por ml (tabela)",
+          "Oferta lida em 05/12",
+          "Ingrediente principal",
+          "Para quem a página indica"
+        ],
+        "rows": [
+          ["IUNIK Beta-Glucan Power Moisture Serum (2024)", "50 ml", "R$ 142,56", "R$ 2,85", "R$ 128,30", "Betaglucana; dez ingredientes, sem fragrância nem álcool", "Todas as peles, inclusive seca, sensível e oleosa"],
+          ["SKIN1004 Madagascar Centella Asiatica 100 Ampoule", "100 ml", "R$ 193,59", "R$ 1,94", "R$ 174,23", "Extrato de centella; sete ingredientes", "Todas as peles, em especial seca e sensível"],
+          ["JUMISO Niacinamide 20 Serum", "40 ml", "R$ 151,47", "R$ 3,79", "R$ 136,32", "Niacinamida a 20% e ácido tranexâmico", "Todas as peles, inclusive oleosa e mista"],
+          ["Dr. Althea Vitamin C Boosting Serum (2024)", "30 ml", "R$ 158,76", "R$ 5,29", "R$ 134,95", "Água de espinheiro-marítimo, niacinamida e ácido tranexâmico; a vitamina C vem depois na lista", "Todas as peles, inclusive sensível"],
+          ["NIDA Salmon PDRN Peptide Serum", "50 ml", "R$ 120,69", "R$ 2,41", "R$ 108,62", "PDRN de salmão, seis peptídeos e cafeína", "Todas as peles, pela marca"],
+          ["celimax The Vita-A Retinal Shot Tightening Booster", "15 ml", "R$ 128,16", "R$ 8,54", "R$ 102,52", "Retinal a 0,1%, peptídeos e pantenol", "Uso à noite; a página pede protetor solar de manhã"]
+        ]
+      },
+      "postParagraphs": [
+        "Por ml, o mais barato é o SKIN1004 Madagascar Centella, a R$ 1,94, mas o frasco tem 100 ml e custa R$ 193,59 de tabela. O celimax tem o maior preço por ml da lista, R$ 8,54, e também o menor frasco, de 15 ml.",
+        "Nas listas de países sem envio, o Brasil não aparece em nenhum dos seis. A Turquia aparece em todos. Antes de comprar, abra o link Shopping Notes no fim da página do produto. Para o básico de K-beauty antes de escolher, leia [K-Beauty: o que é e onde comprar](/reviews/k-beauty-o-que-e-onde-comprar)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+          "alt": "Frasco do IUNIK Beta-Glucan Power Moisture Serum, 50 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/92VKK"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+          "alt": "Frasco do SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/xxarL"
+        },
+        {
+          "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+          "alt": "Frasco do JUMISO Niacinamide 20 Serum, 40 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/XCrW6"
+        },
+        {
+          "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+          "alt": "Frasco do Dr. Althea Vitamin C Boosting Serum, 30 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/BPHkd"
+        },
+        {
+          "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+          "alt": "Frasco do NIDA Salmon PDRN Peptide Serum, 50 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/uu2KT"
+        },
+        {
+          "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+          "alt": "Frasco do celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, na página da YesStyle. Foto: YesStyle.",
+          "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Foto: YesStyle.",
+          "objectFit": "square",
+          "href": "https://ystyle.co/QAksa"
+        }
+      ]
+    },
+    {
+      "heading": "Qual sérum para cada necessidade?",
+      "paragraphs": [
+        "No IUNIK, o destaque é a betaglucana, e a página o indica para pele seca, sensível e oleosa. A centella do SKIN1004 aparece com indicação para seca e sensível. O JUMISO traz niacinamida a 20% com ácido tranexâmico, e a página indica para pele oleosa e mista.",
+        "O Dr. Althea tem água de espinheiro-marítimo, niacinamida e ácido tranexâmico no começo da lista, e a vitamina C aparece depois. O NIDA tem PDRN de salmão e seis peptídeos, e a marca o indica para todos os tipos de pele. O celimax é o único da lista com retinal, e a página pede uso à noite.",
+        "Se a sua pele é seca ou sensível, o mais direto é começar pela betaglucana ou pela centella. Se é oleosa, pela niacinamida. O retinal fica para depois, e pede mais cuidado, como explica a seção de rotina."
+      ]
+    },
+    {
+      "heading": "Concentração no nome: o que quer dizer",
+      "paragraphs": [
+        "Alguns nomes trazem um número, e ele soa como promessa. Vale ler o que o número quer dizer em cada página, porque ele nem sempre se refere à mesma coisa.",
+        "O JUMISO Niacinamide 20 leva 20% de niacinamida, e a página diz isso.",
+        "O SKIN1004 Centella Asiatica 100 traz o número 100 no nome, e a página fala em 100% de extrato de centella como ingrediente principal. O 100 faz parte do nome: a lista tem sete ingredientes, começa por água, glicerina e butilenoglicol, e o extrato de centella vem em quarto lugar.",
+        "O celimax Retinal Shot traz retinal a 0,1%, e esse número está impresso na lista de ingredientes, não só no nome.",
+        "O NIDA traz 10.000 ppm de PDRN de salmão, no rótulo e no site da marca. Ppm quer dizer partes por milhão."
+      ]
+    },
+    {
+      "heading": "Como encaixar na rotina",
+      "paragraphs": [
+        "O sérum entra depois da limpeza e do tônico, e antes do hidratante, que é a ordem que as páginas indicam. Comece por um só: se você misturar três de uma vez, fica difícil saber o que causou uma reação.",
+        "O celimax pede uso à noite, e a página pede protetor solar de manhã. Para escolher o protetor, veja [o guia de protetor solar coreano](/reviews/protetor-solar-coreano-qual-escolher).",
+        "Retinal não é para todo mundo. Na gravidez, na amamentação ou com pele sensível, fale com o médico ou o dermatologista antes de usar. Na dúvida sobre a sua pele, procure um dermatologista."
+      ]
+    },
+    {
+      "heading": "Vale pedir do exterior?",
+      "paragraphs": [
+        "A conta a seguir é uma simulação nossa, não da loja. Com o IUNIK de 50 ml pelo preço de tabela, R$ 142,56, e o frete Standard de R$ 90, que a loja cobra em pedidos abaixo de R$ 445, o pedido de um item soma R$ 232,56.",
+        "A YesStyle fica fora do Remessa Conforme. O Imposto de Importação de 60% dá R$ 139,54, e o ICMS, que é cobrado por dentro, dá R$ 93,03 com alíquota de 20%. Total: R$ 465,13. Nesse caso, o que se paga na chegada é igual ao produto e ao frete juntos, e o pedido dobra. Com 17% de ICMS, a alíquota mais baixa, o ICMS cai para R$ 76,21 e o total para R$ 448,31. A alíquota vai de 17% a 20%, dependendo do estado de destino.",
+        "Pela política da YesStyle, você pode pedir crédito na loja pelas cobranças alfandegárias elegíveis, com o comprovante enviado em até 30 dias. A política não cita o ICMS. Nesta simulação, um frasco de R$ 142,56 chega a R$ 465,13. Para um sérum só, compare esse total com uma opção de envio nacional; pedir de fora compensa mais num pedido com outros itens, ou quando a fórmula é exatamente a que você quer. Para prazo e frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
+        "Prefere comprar com envio nacional? Estas três marcas têm sérum com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 05/12. Compare as três pelo ingrediente que procura."
+      ],
+      "bullets": [
+        "[Simple Organic Ultra Sérum Niacinamida, 30 ml](/cupons/simple-organic): para quem busca niacinamida. R$ 69,00, ou R$ 65,55 com o código S-EMCASACOMCECILIA (5%).",
+        "[L'Amazonie Sérum Vitamina C20, 30 ml](/cupons/lamazonie): para quem busca vitamina C. R$ 289,00, ou R$ 254,32 com o código CECILIA (12%), na página da loja.",
+        "[Cicatribem Sérum Facial PDRN com Exossomos, 30 ml](/cupons/cicatribem): para quem busca PDRN. R$ 159,90, ou R$ 143,91 com o código EMCASACOMCECILIA (10%)."
+      ],
+      "postParagraphs": [
+        "A L'Amazonie tem também um kit com dois séruns, a R$ 397,00 na página, ou R$ 198,50 cada. Os guias das três marcas estão em [Creamy, Simple Organic ou L'Amazonie](/reviews/creamy-simple-organic-ou-lamazonie), [Simple Organic: vitamina C ou niacinamida](/reviews/simple-organic-vitamina-c-ou-niacinamida), [a solução de PDRN da Simple Organic](/reviews/solucao-pdrn-simple-organic) e [o sérum de vitamina C20 da L'Amazonie](/reviews/serum-vitamina-c20-lamazonie)."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Qual sérum coreano serve para pele oleosa? A página do JUMISO Niacinamide 20 indica todas as peles, inclusive oleosa e mista.",
+        "Qual serve para pele seca ou sensível? A página do IUNIK Beta-Glucan indica seca, sensível e oleosa. A do SKIN1004 Centella indica, em especial, seca e sensível.",
+        "Posso usar dois séruns juntos? Comece por um só, para saber o que a pele aceita. Se quiser combinar dois, um dermatologista ajuda a escolher.",
+        "Retinal e vitamina C na mesma rotina? Não recomendamos combinar os dois sem orientação de um dermatologista. Na gravidez, na amamentação ou com pele sensível, fale com o médico antes do retinal.",
+        "O que é PDRN? É a sigla de polidesoxirribonucleotídeo, um fragmento de DNA. No NIDA, a página diz que ele vem de salmão.",
+        "Como usar o CECILIA010? No checkout, cole o código de recompensa no campo Reward Code. Ele dá 5% na primeira compra e 2% nas seguintes, em itens elegíveis. Veja o [passo a passo do CECILIA010](/reviews/codigo-cecilia010-yesstyle-como-usar) e a [página da YesStyle](/cupons/yesstyle)."
+      ]
+    }
+  ]
+}

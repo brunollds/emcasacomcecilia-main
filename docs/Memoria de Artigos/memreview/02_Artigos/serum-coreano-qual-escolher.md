@@ -11,8 +11,8 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Produto"
 anexo_tipo: "Anexo-Beleza"
-status: "pauta-aprovada"
-proxima_acao: "redacao"
+status: "redigida"
+proxima_acao: "deploy"
 responsavel: "Job-2"
 data_criacao: "2026-12-05"
 lido_em: "2026-12-05"
@@ -21,7 +21,7 @@ translationKey: "yesstyle-korean-serum"
 modo_i18n: "paridade-completa"
 idioma_fonte: "pt"
 idiomas_alvo: [pt, en, es, fr, de, it, ko, ja, zh-hant, zh-hans, ar]
-status_i18n: "pendente"
+status_i18n: "traduzida"
 ---
 
 # Briefing KB3: sérum coreano

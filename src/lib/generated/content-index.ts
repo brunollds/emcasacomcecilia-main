@@ -45290,7 +45290,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Nos ingredientes, a fama vem de centella asiática, niacinamida, mucina de caracol (não vegana), PDRN, própolis e fermentados. Nos formatos, de cushion, sheet mask e ampola.",
           "Um termo muito associado à categoria é \"glass skin\": a ideia de uma pele tão uniforme e luminosa que parece vidro. É um ideal estético, não uma promessa literal, mas resume bem o que boa parte das rotinas K-Beauty persegue: uma pele com textura uniforme e aquele brilho que normalmente associamos a pele bem cuidada.",
-          "O protetor solar coreano também ganhou fama, com texturas leves e o nível PA++++ de proteção contra os raios UVA. Para escolher o seu, veja [Protetor solar coreano: qual escolher e onde comprar?](/reviews/protetor-solar-coreano-qual-escolher)."
+          "O protetor solar coreano também ganhou fama, com texturas leves e o nível PA++++ de proteção contra os raios UVA. Para escolher o seu, veja [Protetor solar coreano: qual escolher e onde comprar?](/reviews/protetor-solar-coreano-qual-escolher).",
+          "O sérum coreano é outro item da rotina que ficou famoso, com um ingrediente principal diferente em cada fórmula. Para escolher o seu, veja [Sérum coreano: qual escolher e onde comprar?](/reviews/serum-coreano-qual-escolher)."
         ]
       },
       {
@@ -45443,7 +45444,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "In ingredients, its fame comes from centella asiatica, niacinamide, snail mucin (not vegan), PDRN, propolis and ferments. In formats, from cushion, sheet mask and ampoule.",
           "One term closely tied to the category is “glass skin”: the idea of skin so even and luminous that it looks like glass. It is an aesthetic ideal, not a literal promise, but it sums up what a good part of K-Beauty routines aim for: skin with an even texture and the glow we usually associate with well-cared-for skin.",
-          "Korean sunscreen has also become famous, with light textures and the PA++++ scale against UVA rays. To choose yours, see [Korean sunscreen: which one to choose and where to buy?](/en/reviews/korean-sunscreen-which-one-to-choose)."
+          "Korean sunscreen has also become famous, with light textures and the PA++++ scale against UVA rays. To choose yours, see [Korean sunscreen: which one to choose and where to buy?](/en/reviews/korean-sunscreen-which-one-to-choose).",
+          "Korean serum is another routine item that became famous, with a different main ingredient in each formula. To choose yours, see [Korean serum: which one to choose and where to buy?](/en/reviews/korean-serum-which-one-to-choose)."
         ]
       },
       {
@@ -45596,7 +45598,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "En ingredientes, su fama viene de la centella asiática, la niacinamida, la mucina de caracol (no vegana), el PDRN, el propóleo y los fermentados. En formatos, del cushion, la sheet mask y la ampolla.",
           "Un término muy asociado a la categoría es «glass skin»: la idea de una piel tan uniforme y luminosa que parece vidrio. Es un ideal estético, no una promesa literal, pero resume bien lo que persigue buena parte de las rutinas K-Beauty: una piel de textura uniforme y ese brillo que solemos asociar con una piel bien cuidada.",
-          "El protector solar coreano también se hizo famoso, con texturas ligeras y la escala PA++++ contra los rayos UVA. Para elegir el tuyo, mira [Protector solar coreano: ¿cuál elegir y dónde comprarlo?](/es/reviews/protector-solar-coreano-cual-elegir)."
+          "El protector solar coreano también se hizo famoso, con texturas ligeras y la escala PA++++ contra los rayos UVA. Para elegir el tuyo, mira [Protector solar coreano: ¿cuál elegir y dónde comprarlo?](/es/reviews/protector-solar-coreano-cual-elegir).",
+          "El sérum coreano es otro producto de la rutina que se hizo famoso, con un ingrediente principal distinto en cada fórmula. Para elegir el tuyo, mira [Sérum coreano: ¿cuál elegir y dónde comprarlo?](/es/reviews/serum-coreano-cual-elegir)."
         ]
       },
       {
@@ -45749,7 +45752,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Côté ingrédients, sa réputation vient de la centella asiatica, de la niacinamide, de la mucine d’escargot (non végane), du PDRN, de la propolis et des ferments. Côté formats, du cushion, du masque en tissu et de l’ampoule.",
           "Un terme très associé à la catégorie est « glass skin » : l’idée d’une peau si uniforme et lumineuse qu’elle ressemble à du verre. C’est un idéal esthétique, pas une promesse littérale, mais il résume bien ce que visent beaucoup de routines K-Beauty : une peau à la texture uniforme et cet éclat que l’on associe d’ordinaire à une peau bien soignée.",
-          "La crème solaire coréenne s'est aussi fait un nom, avec des textures légères et l'échelle PA++++ contre les rayons UVA. Pour choisir la vôtre, voyez [Crème solaire coréenne : laquelle choisir et où l'acheter ?](/fr/reviews/creme-solaire-coreenne-laquelle-choisir)."
+          "La crème solaire coréenne s'est aussi fait un nom, avec des textures légères et l'échelle PA++++ contre les rayons UVA. Pour choisir la vôtre, voyez [Crème solaire coréenne : laquelle choisir et où l'acheter ?](/fr/reviews/creme-solaire-coreenne-laquelle-choisir).",
+          "Le sérum coréen est un autre soin devenu célèbre, avec un ingrédient principal différent selon la formule. Pour choisir le vôtre, voyez [Sérum coréen : lequel choisir et où l'acheter ?](/fr/reviews/serum-coreen-lequel-choisir)."
         ]
       },
       {
@@ -45902,7 +45906,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Bei den Inhaltsstoffen kommt der Ruf von Centella asiatica, Niacinamid, Schneckenmucin (nicht vegan), PDRN, Propolis und Fermenten. Bei den Formaten von Cushion, Sheet Mask und Ampulle.",
           "Ein Begriff, der stark mit der Kategorie verbunden ist, lautet „Glass Skin“: die Vorstellung von Haut, die so ebenmäßig und strahlend ist, dass sie wie Glas wirkt. Es ist ein ästhetisches Ideal, kein wörtliches Versprechen, fasst aber gut zusammen, was ein großer Teil der K-Beauty-Routinen anstrebt: Haut mit gleichmäßiger Textur und jenem Glanz, den wir üblicherweise mit gepflegter Haut verbinden.",
-          "Auch koreanischer Sonnenschutz ist bekannt geworden, mit leichten Texturen und der Skala PA++++ für den Schutz vor UVA-Strahlen. Welcher zu Ihnen passt, lesen Sie in [Koreanischer Sonnenschutz: welcher passt und wo kaufen?](/de/reviews/koreanischer-sonnenschutz-welcher)."
+          "Auch koreanischer Sonnenschutz ist bekannt geworden, mit leichten Texturen und der Skala PA++++ für den Schutz vor UVA-Strahlen. Welcher zu Ihnen passt, lesen Sie in [Koreanischer Sonnenschutz: welcher passt und wo kaufen?](/de/reviews/koreanischer-sonnenschutz-welcher).",
+          "Das koreanische Serum ist ein weiterer bekannt gewordener Schritt der Routine, mit einem anderen Hauptwirkstoff in jeder Formel. Welches zu Ihnen passt, lesen Sie in [Koreanisches Serum: welches passt und wo kaufen?](/de/reviews/koreanisches-serum-welches)."
         ]
       },
       {
@@ -46055,7 +46060,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "성분으로는 병풀(센텔라), 나이아신아마이드, 달팽이 점액(비건 아님), PDRN, 프로폴리스, 발효 성분이 유명합니다. 제형으로는 쿠션, 시트 마스크, 앰플이 대표적입니다.",
           "이 분야와 자주 연결되는 말이 '글라스 스킨'입니다. 유리처럼 고르고 윤기 나는 피부라는 뜻입니다. 미적 이상일 뿐 글자 그대로의 약속은 아니지만, 많은 K-뷰티 루틴이 좇는 것을 잘 요약합니다. 결이 고르고, 흔히 잘 관리된 피부에서 떠올리는 그런 윤기입니다.",
-          "한국 선크림도 유명해졌습니다. 가벼운 제형과 UVA 차단 등급 PA++++가 특징입니다. 내게 맞는 제품을 고르려면 [한국 선크림, 뭘 고를까? 고르는 법과 살 곳](/ko/reviews/yesstyle-korean-sunscreen-ko)을 보세요."
+          "한국 선크림도 유명해졌습니다. 가벼운 제형과 UVA 차단 등급 PA++++가 특징입니다. 내게 맞는 제품을 고르려면 [한국 선크림, 뭘 고를까? 고르는 법과 살 곳](/ko/reviews/yesstyle-korean-sunscreen-ko)을 보세요.",
+          "한국 세럼도 루틴에서 유명해진 품목이고, 제형마다 주성분이 다릅니다. 내게 맞는 세럼을 고르려면 [한국 세럼, 뭘 고를까? 고르는 법과 살 곳](/ko/reviews/yesstyle-korean-serum-ko)을 보세요."
         ]
       },
       {
@@ -46208,7 +46214,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "成分で知られているのは、ツボクサ（シカ）、ナイアシンアミド、カタツムリ粘液（ヴィーガンではありません）、PDRN、プロポリス、発酵成分。製品の形では、クッション、シートマスク、アンプルが代表的です。",
           "この分野でよく聞く言葉に「ガラス肌」があります。ガラスのようにムラがなく、つややかな肌のことです。美の理想像であって、文字どおりの約束ではありませんが、多くのK-Beautyルーティンが目指すものをよく表しています。つまり、キメが整っていて、手入れの行き届いた肌に見える、あのツヤです。",
-          "韓国の日焼け止めも有名になりました。軽いテクスチャーと、UVAを防ぐ度合いを示すPA++++が特徴です。自分に合う1本を選ぶには、[韓国の日焼け止め、どれを選ぶ？買える場所も解説](/ja/reviews/yesstyle-korean-sunscreen-ja)をご覧ください。"
+          "韓国の日焼け止めも有名になりました。軽いテクスチャーと、UVAを防ぐ度合いを示すPA++++が特徴です。自分に合う1本を選ぶには、[韓国の日焼け止め、どれを選ぶ？買える場所も解説](/ja/reviews/yesstyle-korean-sunscreen-ja)をご覧ください。",
+          "韓国の美容液も、定番になったアイテムの一つです。処方ごとに主役になる成分が違います。自分に合う1本は、[韓国の美容液、どれを選ぶ？買える場所も解説](/ja/reviews/yesstyle-korean-serum-ja)で選べます。"
         ]
       },
       {
@@ -46361,7 +46368,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "在成分方面，以積雪草、菸鹼醯胺、蝸牛黏液（非純素）、PDRN、蜂膠和發酵成分聞名。在劑型方面，則有氣墊粉餅、面膜貼片和安瓶。",
           "與這個品類關係很深的一個詞是「glass skin」（玻璃肌）：指均勻、透亮到彷彿玻璃的肌膚。這是一種美感上的理想，而不是字面上的承諾，但它很好地概括了大多數 K-Beauty 流程所追求的：質地均勻，帶著我們通常與保養得宜的肌膚聯想在一起的那種光澤。",
-          "韓國防曬也因輕盈的質地與防禦 UVA 的 PA++++ 等級而走紅。想挑適合自己的一款，請看 [韓國防曬怎麼選？YesStyle 六款熱賣防曬比較](/zh-hant/reviews/yesstyle-korean-sunscreen-zh-hant)。"
+          "韓國防曬也因輕盈的質地與防禦 UVA 的 PA++++ 等級而走紅。想挑適合自己的一款，請看 [韓國防曬怎麼選？YesStyle 六款熱賣防曬比較](/zh-hant/reviews/yesstyle-korean-sunscreen-zh-hant)。",
+          "韓國精華是保養流程中另一個走紅的品項，每款配方的主要成分都不同。想挑適合自己的一款，請看 [韓國精華怎麼選？YesStyle 六款熱賣精華比較](/zh-hant/reviews/yesstyle-korean-serum-zh-hant)。"
         ]
       },
       {
@@ -46514,7 +46522,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "在成分方面，以积雪草、烟酰胺、蜗牛黏液（非纯素）、PDRN、蜂胶和发酵成分闻名。在剂型方面，则有气垫、面膜片和安瓿。",
           "与这个品类关系很深的一个词是“glass skin”（玻璃肌）：指均匀、透亮到仿佛玻璃的肌肤。这是一种审美理想，而不是字面意义上的承诺，但它很好地概括了大多数 K-Beauty 流程所追求的：质地均匀，带着我们通常与护理得当的肌肤联系在一起的那种光泽。",
-          "韩国防晒也因轻盈的质地与防御 UVA 的 PA++++ 等级而走红。想挑适合自己的一款，请看 [韩国防晒怎么选？YesStyle 六款热卖防晒对比](/zh-hans/reviews/yesstyle-korean-sunscreen-zh-hans)。"
+          "韩国防晒也因轻盈的质地与防御 UVA 的 PA++++ 等级而走红。想挑适合自己的一款，请看 [韩国防晒怎么选？YesStyle 六款热卖防晒对比](/zh-hans/reviews/yesstyle-korean-sunscreen-zh-hans)。",
+          "韩国精华是这个品类里另一件走红的单品，每款配方各有不同的主打成分。想挑适合自己的一款，请看 [韩国精华怎么选？YesStyle 六款热卖精华对比](/zh-hans/reviews/yesstyle-korean-serum-zh-hans)。"
         ]
       },
       {
@@ -52520,7 +52529,8 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Negli ingredienti, la fama viene da centella asiatica, niacinamide, mucina di lumaca (non vegana), PDRN, propoli e fermentati. Nei formati, da cushion, sheet mask e fiala.",
           "Un termine molto associato alla categoria è «glass skin»: l’idea di una pelle così uniforme e luminosa da sembrare vetro. È un ideale estetico, non una promessa letterale, ma riassume bene ciò che inseguono buona parte delle routine K-Beauty: una pelle dalla grana uniforme e quella luminosità che di solito associamo a una pelle ben curata.",
-          "Anche la crema solare coreana è diventata famosa, con texture leggere e la scala PA++++ contro i raggi UVA. Per scegliere la tua, leggi [Crema solare coreana: quale scegliere e dove comprarla?](/it/reviews/crema-solare-coreana-quale-scegliere)."
+          "Anche la crema solare coreana è diventata famosa, con texture leggere e la scala PA++++ contro i raggi UVA. Per scegliere la tua, leggi [Crema solare coreana: quale scegliere e dove comprarla?](/it/reviews/crema-solare-coreana-quale-scegliere).",
+          "Il siero coreano è un altro prodotto della routine diventato famoso, con un ingrediente principale diverso in ogni formula. Per scegliere il tuo, leggi [Siero coreano: quale scegliere e dove comprarlo?](/it/reviews/siero-coreano-quale-scegliere)."
         ]
       },
       {
@@ -93298,7 +93308,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. A marca é confiável? Veja de quem ela é, o CNPJ, o site oficial, as regras de troca e o frete grátis.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-e-confiavel-capa-v2.webp",
@@ -93480,7 +93490,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "Veja as faixas de frete grátis da sua região e confira o carrinho depois de aplicar o cupom, porque o mínimo conta o valor já com desconto.",
           "Lembre que a troca comum (por gosto ou por escolher o item errado) tem a postagem e o reenvio por sua conta. Só arrependimento e defeito saem sem custo de postagem para você.",
-          "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas; os indicadores estão na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao). Guarde número do pedido, e-mails e protocolos do SAC."
+          "Reputação no Reclame Aqui: Regular, nota 6,1 nos 6 meses de junho a novembro de 2026 (leitura de 05/12/2026), com 97,8% das reclamações respondidas e 57,1% de solução entre as avaliadas; veja os detalhes na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao) e guarde número do pedido e protocolos."
         ],
         "postParagraphs": [
           "Se você já decidiu comprar, use o código CECILIA10 no carrinho e confira o desconto item por item antes de pagar."
@@ -93502,7 +93512,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Serve na primeira compra e nas seguintes, em conta nova ou antiga.",
-          "A Black Skull é confiável? Sim, do ponto de vista da empresa e das regras de compra. A GDS, responsável pela loja, tem CNPJ ativo desde 2014, e o site publica as políticas de entrega, pagamento, trocas e atendimento. No Reclame Aqui, a reputação é Regular: nota 6,0 nos últimos 6 meses e 6,9 em 12 meses.",
+          "A Black Skull é confiável? Sim, do ponto de vista da empresa e das regras de compra. A GDS, responsável pela loja, tem CNPJ ativo desde 2014, e o site publica as políticas de entrega, pagamento, trocas e atendimento. No Reclame Aqui, a reputação é Regular: nota 6,1 nos últimos 6 meses e 6,9 em 12 meses.",
           "A Black Skull é brasileira? Segundo a própria marca, sim: ela se descreve como uma marca brasileira, inaugurada no Brasil em 2015, com sede em Embu das Artes (SP). O \"Sobre nós\" cita a Grow Dietary Supplements Labs USA (GDS), mas não explica a sigla do nome.",
           "Há ligação entre a Black Skull e a Integralmédica? O CNPJ e o site apontam a GDS, e nenhuma fonte oficial liga a marca à Integralmédica.",
           "O site da Black Skull é seguro? O endereço oficial é blackskullusa.com.br, e o antigo blackskull.com.br redireciona para ele. Confira o domínio na barra do navegador e o CNPJ no rodapé antes de pagar, e lembre que a loja não cobra nenhuma taxa depois que o pedido é feito.",
@@ -93535,7 +93545,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "black-skull-e-boa"
       }
-    ]
+    ],
+    "bodyDatesReason": "reclame-aqui"
   },
   {
     "id": 422,
@@ -93552,11 +93563,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "No Reclame Aqui, a Black Skull tem reputação Regular, nota 6,0 em 6 meses e 6,9 em 12 meses, com 98,9% das reclamações respondidas e solução de 52,6% no semestre.",
-    "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,0 em 6 meses, 98,9% respondidas e solução de 52,6%.",
+    "description": "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 em 6 meses e 6,9 em 12 meses, com 97,8% das reclamações respondidas e 57,1% de solução no semestre.",
+    "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,1 em 6 meses, 97,8% respondidas e solução de 57,1%.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -93569,7 +93580,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,0 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 98,9% das 88 reclamações do semestre, e o ponto de atenção é a solução, de 52,6% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
+          "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 97,8% das 89 reclamações do semestre, e o ponto de atenção segue no índice de solução, de 57,1% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
         ]
       },
       {
@@ -93583,10 +93594,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os números da Black Skull no Reclame Aqui",
         "paragraphs": [
-          "A tabela reúne as abas de 6 meses, 12 meses e 2025, além da aba Geral. Cada coluna cobre só o próprio período: a de 12 meses vai de 01/11/2025 a 31/10/2026, a de 2025 cobre o ano inteiro e a Geral reúne o histórico do perfil."
+          "A tabela reúne as abas de 6 meses (01/06 a 30/11/2026), 12 meses (01/12/2025 a 30/11/2026), 2025 e Geral (em 2024, a marca também fechou Regular com nota 6,6 em 190 queixas e 100% respondidas)."
         ],
         "comparisonTable": {
-          "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 22/11/2026: abas de 6 meses, 12 meses, 2025 e Geral",
+          "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 05/12/2026 (janela de 6 meses: 01/06 a 30/11/2026)",
           "headers": [
             "Indicador",
             "6 meses",
@@ -93597,79 +93608,79 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Reputação",
-              "Regular, nota 6,0",
+              "Regular, nota 6,1",
               "Regular, nota 6,9",
               "Regular, nota 6,6",
               "Regular, nota 6,6"
             ],
             [
               "Reclamações recebidas",
-              "88",
-              "226",
+              "89",
+              "231",
               "293",
-              "704"
+              "705"
             ],
             [
               "Reclamações respondidas",
-              "98,9%",
-              "99,1%",
+              "97,8%",
+              "98,7%",
               "100%",
-              "98,6%"
+              "99,1%"
             ],
             [
               "Aguardando resposta",
-              "1",
-              "1",
+              "2",
+              "2",
               "0",
-              "9"
+              "5"
             ],
             [
               "Índice de solução (finalizadas e avaliadas)",
-              "52,6%",
-              "70,8%",
+              "57,1%",
+              "71,4%",
               "64,4%",
-              "64,6%"
+              "64,5%"
             ],
             [
               "Voltariam a fazer negócio",
-              "44,7%",
+              "48,6%",
               "53,1%",
               "55,7%",
-              "55,3%"
+              "54,9%"
             ],
             [
               "Reclamações avaliadas",
-              "40",
-              "113",
+              "35",
+              "114",
               "155",
-              "362"
+              "364"
             ],
             [
               "Nota média do consumidor",
-              "5,05",
-              "5,64",
+              "5,0",
+              "5,63",
               "5,1",
-              "5,37"
+              "5,38"
             ],
             [
               "Tempo médio de resposta",
-              "6 dias e 4 horas",
-              "7 dias e 11 horas",
+              "6 dias e 9 horas",
+              "7 dias e 13 horas",
               "4 dias e 10 horas",
-              "4 dias e 4 horas"
+              "4 dias e 6 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A resposta é o ponto mais estável: em todas as abas a loja responde a quase todas as reclamações, com 1 aguardando nas abas de 6 e de 12 meses. A solução varia mais: 52,6% nos 6 meses, 64,4% em 2025 e 70,8% em 12 meses. A vontade de voltar a comprar também é menor no semestre, 44,7%, contra 53,1% em 12 meses e 55,7% em 2025.",
-          "Os totais de reclamações (88, 226, 293 e 704) são números absolutos. Sem o total de pedidos da loja, eles não viram proporção, e por isso não dá para dizer se são muitas ou poucas. Já as 40 reclamações avaliadas no semestre são uma base pequena: um caso a mais ou a menos mexe nos índices de solução e de \"voltaria a comprar\"."
+          "A taxa de resposta segue alta em todas as abas (de 97,8% a 100%, com 2 aguardando nos recortes de 6 e de 12 meses). O índice de solução subiu levemente para 57,1% nos 6 meses, frente a 64,4% em 2025 e 71,4% em 12 meses, enquanto 48,6% voltariam a comprar no semestre.",
+          "Os totais de reclamações (89, 231, 293 e 705) são números absolutos sem o denominador de pedidos da loja, e as 35 reclamações avaliadas no semestre formam uma amostra pequena em que poucos casos alteram o percentual."
         ]
       },
       {
         "heading": "O que a nota mede, e o que não mede",
         "paragraphs": [
           "A nota do Reclame Aqui mede o atendimento às reclamações registradas na plataforma: se a empresa respondeu, em quanto tempo, e como o consumidor avaliou a solução. Ela não mede a qualidade do produto nem a experiência de quem comprou e não reclamou.",
-          "A reputação do perfil é a faixa dessa nota: no semestre, 6,0 cai em Regular. A nota média do consumidor é outra coisa, a média que quem reclamou deu ao atendimento (5,05 no semestre). E os dois índices, o de solução e o de \"voltaria a fazer negócio\", valem para as reclamações finalizadas e avaliadas, não para todos os clientes.",
+          "A reputação do perfil é a faixa dessa nota: no semestre, 6,1 cai em Regular. A nota média do consumidor é a média dada ao atendimento por quem avaliou (5,0 no semestre), e os índices de solução e recompra contam apenas as queixas finalizadas e avaliadas.",
           "O perfil não exibe selo de reputação como o RA1000. O que ele mostra é a faixa Regular e os indicadores da tabela."
         ]
       },
@@ -93679,9 +93690,9 @@ const reviewsChunk0: unknown[] = [
           "Do lado positivo, o que o perfil traz:"
         ],
         "bullets": [
-          "Resposta: 98,9% das reclamações respondidas no semestre, 99,1% em 12 meses e 100% em 2025, com só 1 aguardando resposta nas abas de 6 e de 12 meses.",
-          "Solução: 70,8% na aba de 12 meses e 64,6% na Geral, entre as reclamações finalizadas e avaliadas.",
-          "Tempo de resposta: 6 dias e 4 horas no semestre e 4 dias e 4 horas na aba Geral.",
+          "Resposta: 97,8% das reclamações respondidas no semestre, 98,7% em 12 meses e 100% em 2025, com 2 aguardando resposta nas abas de 6 e de 12 meses.",
+          "Solução: 71,4% na aba de 12 meses e 64,5% na Geral, entre as reclamações finalizadas e avaliadas.",
+          "Tempo de resposta: 6 dias e 9 horas no semestre e 4 dias e 6 horas na aba Geral.",
           "Extravio: pela política de entrega da loja, o pedido extraviado ou roubado no transporte é reenviado sem custo."
         ]
       },
@@ -93691,7 +93702,7 @@ const reviewsChunk0: unknown[] = [
           "No quadro \"Principais problemas comentados\", o Reclame Aqui reúne as reclamações de até 3 anos da aba Geral. O quadro mostrava três recortes:"
         ],
         "comparisonTable": {
-          "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 22/11/2026",
+          "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 05/12/2026",
           "headers": [
             "Recorte",
             "Item mais citado",
@@ -93701,17 +93712,17 @@ const reviewsChunk0: unknown[] = [
             [
               "Categoria",
               "Suplementos Alimentares",
-              "65,34%"
+              "64,96% (458)"
             ],
             [
               "Problema",
               "Produto com defeito",
-              "17,47%"
+              "17,45% (123)"
             ],
             [
               "Produto",
               "Whey Protein",
-              "33,95%"
+              "34,33% (242)"
             ]
           ]
         },
@@ -93723,7 +93734,7 @@ const reviewsChunk0: unknown[] = [
           "aspectRatio": 1.425
         },
         "postParagraphs": [
-          "O problema mais citado é produto com defeito, com 17,47%: uma queixa sobre o item recebido, e o quadro não diz de qual produto nem de que período. Como ele cobre até 3 anos, não mostra o que aconteceu no semestre, e a participação do problema mais citado está longe de ser a da maioria das reclamações.",
+          "O problema mais citado na aba Geral é produto com defeito, com 17,45% (123 registros), seguido de perto por produto não recebido (120) e atraso na entrega (94). Como o quadro soma até 3 anos, serve para indicar o que conferir ao abrir a caixa e no rastreamento.",
           "O Whey Protein é o produto mais citado, o que não quer dizer que seja pior do que os outros itens. Nenhum desses números vira prova de golpe nem de que está tudo certo. Servem para saber onde prestar atenção no seu pedido: o estado do produto ao abrir e o prazo de entrega."
         ]
       },
@@ -93767,7 +93778,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Black Skull?",
         "paragraphs": [
-          "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 70,8% de solução em 12 meses, mas o índice cai para 52,6% no semestre e só 44,7% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático, mas não impede a compra.",
+          "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 71,4% de solução em 12 meses, mas no semestre o índice fica em 57,1% e 48,6% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático com rastreio e protocolos, sem impedir a compra.",
           "Se você decidir comprar, o [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom CECILIA10 na Black Skull](/reviews/cupom-black-skull-como-usar).",
           "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras com o código. A parceria não muda os números deste artigo, que vêm do perfil público da loja."
         ],
@@ -93779,7 +93790,7 @@ const reviewsChunk0: unknown[] = [
           "aspectRatio": 1,
           "href": "https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p"
         },
-        "emphasis": "Com solução de 52,6% no semestre, eu compraria na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato, e conferiria o rastreio antes de o prazo vencer. Para pagar menos, eu usaria o CECILIA10 no site oficial.",
+        "emphasis": "Com solução de 57,1% no semestre, vale comprar na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato e acompanhando o rastreio. Para pagar 10% menos, use o CECILIA10 no site oficial.",
         "links": [
           {
             "label": "Ver a Black Skull com o CECILIA10",
@@ -93796,9 +93807,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-          "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,0 nos últimos 6 meses, 6,9 em 12 meses, 6,6 em 2025 e 6,6 na aba Geral. A nota média do consumidor no semestre é 5,05.",
-          "A Black Skull responde às reclamações? Quase todas: 98,9% no semestre, 99,1% em 12 meses e 100% em 2025. O tempo médio de resposta no semestre é de 6 dias e 4 horas.",
-          "O índice de solução de 52,6% quer dizer que a loja resolve metade dos pedidos? Não. O índice vale só para as reclamações finalizadas e avaliadas no semestre, que são 40, e não para todos os clientes nem para todos os pedidos da loja.",
+          "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,1 nos últimos 6 meses, 6,9 em 12 meses e 6,6 tanto no ano fechado anterior quanto na aba Geral. A nota média do consumidor no semestre é 5,0.",
+          "A Black Skull responde às reclamações? Quase todas: 97,8% no semestre, 98,7% em 12 meses e 99,1% no geral. O tempo médio de resposta no semestre é de 6 dias e 9 horas.",
+          "O índice de solução de 57,1% quer dizer que a loja só resolve metade dos pedidos? Não. O índice vale apenas para as reclamações finalizadas e avaliadas no semestre (35 casos), e não para todos os pedidos enviados pela loja.",
           "O que fazer se o pedido da Black Skull não chegar? Guarde o número do pedido, fale com o SAC (0800-770 4260) ou pelo e-mail sac@blackskullusa.com e peça o protocolo. Em caso de extravio, a loja reenvia o pedido sem custo, e uma entrega que você não reconhece deve ser contestada em até 10 dias."
         ]
       }
@@ -93900,7 +93911,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "3. Confira a linha \"Descontos\" antes de finalizar",
         "paragraphs": [
           "Depois do \"Adicionar\", o quadro à direita passa a mostrar três valores: \"Subtotal\", \"Descontos\" e \"Total\". O desconto do cupom aparece como valor negativo na linha \"Descontos\", e o total já vem abatido. No print, o subtotal de R$ 364,33 teve R$ 36,44 de desconto e o total ficou em R$ 327,89, os 10% do cupom.",
-          "No teste mais recente, de 30/11/2026, seis itens (Whey 100% HD em refil, creatina Creator, pré-treino Bone Crusher, combo de whey com creatina, camiseta e coqueteleira) somaram R$ 434,81 na sacola. O CECILIA10 tirou R$ 43,48 na linha \"Descontos\" e o total ficou em R$ 391,33, com frete grátis em São Paulo.",
+          "No reteste de 05/12/2026, quatro itens (Whey 100% HD Refil 900 g, Creator Refil 500 g, caixa de 12 da Whey Bar Gourmet Zero e Thermo Flame 120 tabletes) somaram R$ 354,60 na sacola; o CECILIA10 abateu R$ 35,46 (10% exatos) na linha \"Descontos\" e o total fechou em R$ 319,14, com entrega grátis pela Mandaê em São Paulo.",
           "Antes de clicar em \"Finalizar Compra\", confira que a linha \"Descontos\" existe e que o total é o que você espera pagar. Depois, siga para Identificação, Entrega e Pagamento."
         ],
         "image": "/images/reviews/black-skull/black-skull-cupom-03-desconto-aplicado.webp",
@@ -93939,7 +93950,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja considera o valor dos produtos já com o desconto do cupom. Na nossa simulação na capital paulista, uma sacola de R$ 213,60 tinha frete grátis antes do código; com o CECILIA10, os produtos caíram para R$ 192,24, entrou o frete de R$ 13,26 e o total a pagar ficou em R$ 205,50, ainda R$ 8,10 abaixo do pedido sem cupom. Confira o total com o código aplicado antes de finalizar."
+          "A loja considera o valor dos produtos já com o desconto do cupom. Em 05/12/2026 na capital paulista (CEP 01310-100), uma sacola com Whey 100% HD Refil + Creator 500 g somava R$ 219,80 (acima de R$ 199,90); com o CECILIA10, os produtos caíram para R$ 197,82, entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Confira sempre o resumo antes de finalizar."
         ]
       },
       {
@@ -93959,8 +93970,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual produto levar com o cupom da Black Skull?",
         "paragraphs": [
-          "O CECILIA10 vale em todo o site, então a escolha é do produto. Três pontos de partida: o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), a [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
-          "Para comparar antes de comprar, veja o [guia de whey da Black Skull](/reviews/whey-black-skull-qual-escolher), o [guia de creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e a [avaliação de se a Black Skull é boa](/reviews/black-skull-e-boa)."
+          "O CECILIA10 vale em todo o site, então a escolha vai pelo custo do rótulo: o [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou o [80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) para WPC puro), a [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) / [Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
+          "Compare antes nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher), [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher), [Thermo Flame](/reviews/thermo-flame-black-skull-e-bom), [BCAA 2400 ou 9EAA](/reviews/bcaa-black-skull-qual-escolher), [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar) e [se a Black Skull é boa](/reviews/black-skull-e-boa)."
         ],
         "images": [
           {
@@ -94029,9 +94040,18 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
     ],
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "decision": {
       "takeIf": [
         "Quer 10% de desconto em todo o site oficial, em todas as formas de pagamento e somando com as promoções.",
@@ -94041,7 +94061,8 @@ const reviewsChunk0: unknown[] = [
         "Vai comprar pelo Mercado Livre: o CECILIA10 não vale lá.",
         "Precisa de frete grátis garantido: o mínimo muda por região e conta o valor já com o desconto."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 424,
@@ -97219,7 +97240,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. Black Friday 2026: qual whey, creatina e pré-treino comprar e a conta com o código.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-friday-black-skull-capa-v2.webp",
@@ -97232,13 +97253,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na reta final da campanha, a home da Black Skull anuncia Cyber Week com até 40% OFF em produtos selecionados. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site e somou com os preços promocionais na nossa sacola. Entre os wheys conferidos, o Whey 80% HD Refil segue com o menor custo por proteína."
+          "A Black Skull ainda mostra a Cyber Week com até 40% OFF, mas a maior parte dos wheys voltou a subir. As melhores quedas ficaram na creatina Creator 300 g, na Glutamine 300 g e no Whey 100% HD 1,8 kg, que cai de R$ 259,90 para R$ 233,91 com o [cupom Black Skull](/cupons/black-skull) CECILIA10."
         ]
       },
       {
         "heading": "O que está no ar na Black Friday da Black Skull?",
         "paragraphs": [
-          "Em 30/11/2026, a home do site oficial passou a anunciar a Cyber Week (\"A Black Friday ainda não acabou. Produtos com até 40% OFF\") e leva à página [/blackfriday](https://www.blackskullusa.com.br/blackfriday), que reúne produtos com selo de desconto sobre o preço riscado. A loja informa apenas que a oferta vale por tempo limitado ou enquanto durarem os estoques, sem data de encerramento.",
+          "No fim de novembro, a home do site oficial passou a anunciar a Cyber Week (\"Últimas oportunidades Cyber Week. Produtos com até 40% OFF\") e leva à página [/blackfriday](https://www.blackskullusa.com.br/blackfriday), que reúne produtos com selo de desconto sobre o preço riscado, sem data publicada de encerramento.",
           "A página /blackfriday2026 continua anunciando um desconto progressivo \"aplicado automaticamente no carrinho\" (2 produtos dariam 15%, 3 dariam 20% e 4 ou mais, 25%), sem listar produtos na página. Nos nossos testes de sacola com 2, 4 e 6 itens, ele não entrou. Por isso não contamos com o progressivo: vale o preço da página de cada produto.",
           "O CECILIA10 entra por cima desse preço. As três seções seguintes mostram o que escolher em whey, creatina e pré-treino, com o preço que vimos na sacola."
         ]
@@ -97249,7 +97270,7 @@ const reviewsChunk0: unknown[] = [
           "A embalagem de 900 g não entrega a mesma quantidade de proteína em todos os wheys da marca: o número de porções e a proteína por porção mudam de um rótulo para o outro. Por isso a tabela abaixo compara o custo por 100 g de proteína total declarada (porções do rótulo × proteína por porção), sempre com o preço testado na sacola já com o CECILIA10."
         ],
         "comparisonTable": {
-          "caption": "Wheys da Black Skull na leitura de 30/11/2026: preço do site, valor observado na sacola com o CECILIA10 e custo por 100 g de proteína total declarada no rótulo.",
+          "caption": "Preços em blackskullusa.com.br em 05/12/2026 → valor na sacola com o CECILIA10 (10% OFF).",
           "headers": [
             "Whey, porções e proteína por porção",
             "No site → com o código",
@@ -97258,39 +97279,39 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 30 porções (23 g em 30 g; 690 g no pacote)",
-              "R$ 139,90 → R$ 125,91",
-              "R$ 4,20",
-              "R$ 18,25"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 50 porções (21 g em 35 g; 1.050 g no pote)",
+              "R$ 259,90 → R$ 233,91",
+              "R$ 4,68",
+              "R$ 22,28"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pacote)",
-              "R$ 109,90 → R$ 98,91",
-              "R$ 3,96",
-              "R$ 18,84"
+              "R$ 169,90 → R$ 152,91",
+              "R$ 6,12",
+              "R$ 29,13"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 50 porções (21 g em 35 g; 1.050 g no pote)",
-              "R$ 219,90 → R$ 197,91",
-              "R$ 3,96",
-              "R$ 18,85"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 30 porções (23 g em 30 g; 690 g no pacote)",
+              "R$ 229,90 → R$ 206,91",
+              "R$ 6,90",
+              "R$ 29,99"
             ],
             [
               "[Whey 100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pote)",
-              "R$ 119,90 → R$ 107,91",
-              "R$ 4,32",
-              "R$ 20,55"
+              "R$ 184,90 → R$ 166,41",
+              "R$ 6,66",
+              "R$ 31,70"
             ]
           ]
         },
         "bullets": [
-          "[Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): a escolha principal. Tem a maior concentração de proteína da tabela e o menor custo por 100 g de proteína declarada. Em outubro custava R$ 159,90; o preço melhorou.",
-          "[Whey 100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): a alternativa de menor desembolso inicial. Caiu de R$ 139,90 em outubro para R$ 109,90 na Cyber Week (R$ 98,91 na sacola com o código), encostando no custo por proteína do 80% HD.",
-          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): para quem já usa esse whey e quer o dobro de porções pelo mesmo custo proporcional do refil. Atenção ao frete: a R$ 219,90 ele tem frete grátis em São Paulo antes do cupom, mas com o CECILIA10 cai para R$ 197,91, abaixo do mínimo de R$ 199,90, e pagou R$ 13,32 de entrega. O total de R$ 211,23 ainda ficou R$ 8,67 abaixo do pedido sem cupom.",
-          "**Pote ou refil:** o conteúdo é o mesmo. O pote de 900 g custa R$ 10 a mais no site (R$ 9 a mais com o código) e faz sentido para quem não tem onde guardar o refil."
+          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): a escolha principal pelo custo da proteína (R$ 22,28 por 100 g com o código) e o único whey avulso da tabela que já fecha acima de R$ 199,90 após o cupom (R$ 233,91), garantindo frete grátis no Sul e Sudeste.",
+          "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): o menor desembolso inicial entre os pacotes de 900 g (R$ 152,91 com o CECILIA10, ou R$ 29,13 por 100 g de proteína), embora já tenha subido frente ao piso de novembro.",
+          "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): indicado para quem faz questão de whey só concentrado (WPC puro, com 23 g de proteína em 30 g), mas subiu para R$ 229,90 (R$ 206,91 com o código) após a Black Friday.",
+          "**Pote ou refil:** o conteúdo do 100% HD é o mesmo. O pote rígido de 900 g custa R$ 15 a mais no site (R$ 13,50 a mais com o código) e faz sentido para quem não tem onde guardar o refil."
         ],
         "postParagraphs": [
-          "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 89,90 no refil de 900 g (R$ 80,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 54,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
+          "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 99,90 no refil de 900 g (R$ 89,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), também a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 79,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
           "Sabores, versões e a tabela completa estão em [Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?](/reviews/whey-black-skull-qual-escolher)."
         ]
       },
@@ -97300,7 +97321,7 @@ const reviewsChunk0: unknown[] = [
           "A marca vende três creatinas em pó, e a diferença que pesa na compra está na porção. A Creator e a Creatine têm porção de 5 g de creatina monohidratada. A Creatine Turbo tem porção de 10 g: 5 g de creatina e 5 g de carboidrato (maltodextrina), o que reduz o número de porções do pote pela metade."
         ],
         "comparisonTable": {
-          "caption": "Creatinas da Black Skull na leitura da Cyber Week: preço do site, valor observado na sacola com o CECILIA10 e custo por porção do rótulo.",
+          "caption": "Creatinas na leitura atual da Cyber Week → valor na sacola com o CECILIA10.",
           "headers": [
             "Creatina e porções",
             "No site → com o código",
@@ -97308,32 +97329,32 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): 100 porções de 5 g",
-              "R$ 39,90 → R$ 35,91",
-              "R$ 0,36"
-            ],
-            [
               "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): 60 porções de 5 g",
               "R$ 29,90 → R$ 26,91",
               "R$ 0,45"
             ],
             [
+              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): 100 porções de 5 g",
+              "R$ 49,90 → R$ 44,91",
+              "R$ 0,45"
+            ],
+            [
               "[Creatine Pote 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): 60 porções de 5 g",
-              "R$ 42,30 → R$ 38,07",
-              "R$ 0,63"
+              "R$ 49,90 → R$ 44,91",
+              "R$ 0,75"
             ],
             [
               "[Creatine Turbo Pote 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p): 30 porções de 10 g",
-              "R$ 31,90 → R$ 28,71",
-              "R$ 0,96"
+              "R$ 29,90 → R$ 26,91",
+              "R$ 0,90"
             ]
           ]
         },
         "bullets": [
-          "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): a escolha principal, com o menor custo por porção. O refil vem sem dosador: quem não tem a colher medida de um pote anterior precisa de uma balança de cozinha.",
-          "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): para quem está começando e quer o pote com dosador. O preço é o mesmo de outubro.",
-          "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): mesma porção de 5 g, por um preço maior. Estava a R$ 41,90 em outubro e está a R$ 42,30.",
-          "[Creatine Turbo](https://www.blackskullusa.com.br/creatine-turbo--300g/p): só para quem quer a creatina já misturada com carboidrato. Cada porção custa cerca de 2,7 vezes a porção do refil da Creator."
+          "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): a escolha mais prática agora. Manteve os 40% OFF sobre R$ 49,90, saindo a R$ 26,91 com o código (R$ 0,45 por dose) já em pote rígido com medidor.",
+          "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): empata a R$ 0,45 por dose (R$ 44,91 com o código) para quem prefere 100 porções, lembrando que o refil vem sem colher dosadora (em 1 kg, o Combo 2x 500 g baixa para R$ 85,33 com o código).",
+          "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): mesma porção de 5 g, por um preço maior (R$ 49,90 no site, ou R$ 44,91 com o código).",
+          "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p): caiu de R$ 39,90 para R$ 29,90 (R$ 26,91 com o código), indicada apenas para quem quer creatina já misturada com carboidrato (R$ 0,90 por dose de 10 g)."
         ],
         "postParagraphs": [
           "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?](/reviews/creatina-black-skull-qual-escolher)."
@@ -97345,7 +97366,7 @@ const reviewsChunk0: unknown[] = [
           "Os três pré-treinos têm cafeína, e a marca não vende versão sem ela. O que muda é a quantidade de cada ingrediente por porção e o tamanho da porção: 7,5 g no BOPE e no Bone Crusher, 10 g no Legacy."
         ],
         "comparisonTable": {
-          "caption": "Pré-treinos da Black Skull pela tabela do rótulo de cada um e pelo preço com o CECILIA10 na sacola (BOPE e Bone Crusher na Cyber Week; Legacy no registro histórico de 22/11/2026).",
+          "caption": "Pré-treinos da Black Skull pela tabela do rótulo e pelo preço com o CECILIA10 na sacola (Legacy na última cotação em estoque em novembro).",
           "headers": [
             "Pré-treino de 300 g",
             "Cafeína e beta-alanina por porção",
@@ -97356,19 +97377,19 @@ const reviewsChunk0: unknown[] = [
             [
               "[BOPE](https://www.blackskullusa.com.br/pre-treino-bope-300g/p): 40 porções de 7,5 g",
               "135 mg e 750 mg",
-              "R$ 39,90 → R$ 35,91",
-              "R$ 0,90"
+              "R$ 44,90 → R$ 40,41",
+              "R$ 1,01"
             ],
             [
               "[Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p): 40 porções de 7,5 g",
               "140 mg e 2 g",
-              "R$ 48,90 → R$ 44,01",
-              "R$ 1,10"
+              "R$ 59,90 → R$ 53,91",
+              "R$ 1,35"
             ],
             [
               "[Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p): 30 porções de 10 g",
               "200 mg e 2 g",
-              "R$ 35,65 → R$ 32,09 (em 22/11)",
+              "R$ 35,65 → R$ 32,09 (em nov.)",
               "R$ 1,07"
             ]
           ]
@@ -97377,7 +97398,7 @@ const reviewsChunk0: unknown[] = [
           "[BOPE](https://www.blackskullusa.com.br/pre-treino-bope-300g/p): o menor custo por porção e a menor dose de beta-alanina dos três. Tem também 3 g de creatina por porção.",
           "[Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p): cafeína quase igual à do BOPE, com 2 g de beta-alanina e 3 g de creatina. Está mais barato que em outubro.",
           "[Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p): a maior dose de cafeína por porção, com a porção de 10 g e 2 g de creatina. A porção custa quase o mesmo que a do Bone Crusher.",
-          "**Potes de 150 g:** o [BOPE](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) sai por R$ 21,51 e o [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p) por R$ 32,31 com o código. São a quantidade para provar um sabor, com a porção mais cara que no pote de 300 g."
+          "**Potes de 150 g:** o [BOPE](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) sai por R$ 22,41 e o [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p) por R$ 31,41 com o código. Servem para testar um sabor, com a porção mais cara que no pote de 300 g."
         ],
         "postParagraphs": [
           "O BOPE e o Bone Crusher já levam 3 g de creatina por porção: quem usa creatina à parte deve somar as duas fontes na conta do dia. A tabela completa dos rótulos está em [Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?](/reviews/pre-treino-black-skull-bope-ou-bone-crusher)."
@@ -97386,81 +97407,69 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os preços melhoraram desde outubro?",
         "paragraphs": [
-          "O jeito mais seguro de avaliar a oferta é comparar o preço da campanha com o registrado em outubro. A primeira coluna de preço traz o que o catálogo da loja mostrava em outubro, e a segunda, o valor lido em 30/11/2026 na Cyber Week, exceto no Legacy 300 g, que mantém o preço histórico registrado em 22/11/2026. Os dois números são anteriores ao cupom CECILIA10."
+          "O jeito mais seguro de avaliar a oferta é comparar o preço atual com o registrado antes da temporada. A primeira coluna mostra o catálogo de outubro, e a segunda, a leitura de 05/12/2026 ainda sob o banner da Cyber Week, ambos antes do cupom CECILIA10."
         ],
         "comparisonTable": {
           "caption": "Preços da Black Skull em outubro e na leitura da Cyber Week, antes do cupom CECILIA10. Não é cotação em tempo real.",
           "headers": [
             "Produto",
-            "Em outubro",
-            "Na Cyber Week",
-            "Resultado"
+            "Outubro",
+            "Leitura atual",
+            "Situação"
           ],
           "rows": [
             [
               "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "R$ 279,90",
-              "R$ 219,90",
-              "Melhorou"
+              "R$ 259,90",
+              "Melhorou (no pico de novembro bateu R$ 219,90)"
             ],
             [
               "[Whey 100% HD refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "R$ 139,90",
-              "R$ 109,90",
-              "Melhorou"
+              "R$ 169,90",
+              "Subiu após novembro (bateu R$ 109,90)"
             ],
             [
-              "[Whey Turbo refil 907 g](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p)",
-              "R$ 79,90",
-              "R$ 54,90",
-              "Melhorou"
-            ],
-            [
-              "[Kit com 2 Whey Turbo 907 g](https://www.blackskullusa.com.br/kit-2-unidades-whey-protein-907g-whey-turbo/p)",
-              "R$ 132,81",
-              "R$ 104,31",
-              "Melhorou"
+              "[Whey 80% HD refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "R$ 159,90",
+              "R$ 229,90",
+              "Subiu após novembro (bateu R$ 139,90)"
             ],
             [
               "[Creatina Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "R$ 29,90",
               "R$ 29,90",
-              "Igual"
+              "Igual (-40% sobre R$ 49,90)"
             ],
             [
               "[Creatina Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
               "R$ 39,90",
-              "R$ 39,90",
-              "Igual"
+              "R$ 49,90",
+              "Subiu R$ 10 após novembro"
             ],
             [
-              "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "R$ 41,90",
-              "R$ 42,30",
-              "Subiu"
+              "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
+              "R$ 39,90",
+              "R$ 29,90",
+              "Melhorou (-25%)"
             ],
             [
               "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "R$ 69,90",
-              "R$ 48,90",
-              "Melhorou"
+              "R$ 59,90",
+              "Melhorou (em novembro bateu R$ 48,90)"
             ],
             [
-              "[Pré-treino Bone Crusher 150 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p)",
-              "R$ 44,90",
-              "R$ 35,90",
-              "Melhorou"
-            ],
-            [
-              "[Pré-treino Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
-              "R$ 71,30",
-              "R$ 35,65 (em 22/11)",
+              "[Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
+              "R$ 59,90",
+              "R$ 49,90",
               "Melhorou"
             ]
           ]
         },
         "postParagraphs": [
-          "Os wheys, o Bone Crusher e o Legacy ficaram mais baratos que em outubro. As creatinas Creator seguem no mesmo preço, e a Creatine de 300 g subiu pouco. Fora da tabela, o [whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) está a R$ 224,90 (de R$ 279,90) e a [Glutamine de 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p), a R$ 59,90 (de R$ 79,90).",
+          "Em 05/12/2026, embora o banner Cyber Week continuasse ativo, os wheys de 900 g e o Creator de 500 g já haviam encerrado os descontos mais fundos de novembro, enquanto o Creator 300 g (R$ 29,90), a Creatine Turbo 300 g (R$ 29,90), a Glutamine 300 g (R$ 49,90), o Whey 100% HD 1,8 kg (R$ 259,90) e a [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar) (R$ 89,90 → R$ 80,91) seguiam em promoção.",
           "Compare o mesmo produto, sabor, peso e quantidade, com a mesma forma de pagamento, cupom e frete. Selo de desconto sozinho não basta: o número que importa é o preço do dia contra o da tabela."
         ]
       },
@@ -97468,7 +97477,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O CECILIA10 vale em produto em promoção?",
         "paragraphs": [
           "Vale. O **CECILIA10** dá 10% de desconto em todo o site da Black Skull, vale com todas as formas de pagamento e soma com as promoções vigentes. O desconto vem em cima do preço já reduzido, sem substituí-lo. Para usar, digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-          "Na nossa sacola mais recente, com seis itens em promoção na Cyber Week (Whey 100% HD Refil, Creator 500 g, Bone Crusher 300 g, combo de whey com creatina, camiseta e coqueteleira), o subtotal foi de R$ 434,81, a linha \"Descontos\" mostrou R$ -43,48 e o total ficou em R$ 391,33: os 10% entraram sobre os preços já remarcados. Sozinho, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) foi de R$ 139,90 para R$ 125,91, e a sacola com esse whey e a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), de R$ 179,80 para R$ 161,82.",
+          "Na nossa sacola de 05/12/2026 com quatro itens já remarcados (Whey 100% HD Refil 900 g, Creator Refil 500 g, caixa de 12 da Whey Bar Gourmet Zero e Thermo Flame 120 tabletes), o subtotal foi de R$ 354,60, a linha \"Descontos\" abateu R$ -35,46 (10% exatos) e o total fechou em **R$ 319,14** com entrega grátis pela Mandaê em São Paulo.",
           "Em outubro, numa sacola com uma regata, um kit de whey, creatina e pré-treino e uma glutamina, dois itens já apareciam com o preço antigo riscado. O subtotal era de R$ 364,33, o cupom tirou R$ 36,44, e o total ficou em **R$ 327,89**."
         ],
         "images": [
@@ -97494,7 +97503,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O frete é grátis e o Pix tem desconto?",
         "paragraphs": [
           "A política de entrega fixa mínimos por região, aplicados ao total depois dos descontos, então o frete grátis não vale para todo pedido.",
-          "Conferimos na sacola, com um CEP da capital paulista. Com o preço da Cyber Week, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) custava R$ 219,90 no site (com frete grátis antes do cupom), mas caiu para R$ 197,91 com o CECILIA10, abaixo do mínimo de R$ 199,90, passou a pagar R$ 13,32 de entrega e fechou em R$ 211,23. Numa sacola de quatro itens em R$ 213,60, o código reduziu os produtos para R$ 192,24, entrou o frete de R$ 13,26 e o total ficou em R$ 205,50 (ainda R$ 8,10 abaixo do pedido sem cupom). Já a dupla [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) e [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) ficou em R$ 161,82 com o código e pagou R$ 11,09 de frete (total de R$ 172,91). Confira sempre o total com o cupom aplicado antes de pagar."
+          "Conferimos na sacola, com um CEP da capital paulista (01310-100). Quando somamos o [Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 169,90) com o [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90), o subtotal de R$ 219,80 tinha frete grátis antes do cupom, mas caiu para R$ 197,82 com o CECILIA10 (abaixo de R$ 199,90), entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Já o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 259,90 → R$ 233,91 com o código) permanece acima do piso e mantém frete grátis no Sul e Sudeste."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Black Skull por região de entrega, conforme a política de entrega, com o mínimo calculado sobre o total após descontos.",
@@ -97566,9 +97575,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual compensa mais na Black Friday da Black Skull?",
         "paragraphs": [
-          "Pela conta desta página, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) leva o menor custo por proteína, a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) leva o menor custo por porção de creatina e o [BOPE de 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p), o menor custo por porção de pré-treino. O CECILIA10 entra por cima do preço da campanha: digite o código no campo \"Cupom de Desconto\" da sacola do site oficial, clique em Adicionar e confira a linha \"Descontos\" antes de pagar."
+          "Nos preços vigentes na reta final da Cyber Week, o [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 233,91 com o código) lidera o custo por proteína, o [Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (R$ 26,91 com o código) empata na dose mais barata de creatina já em pote rígido, e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) (R$ 40,41 com o código) tem a menor dose nos pré-treinos."
         ],
-        "emphasis": "Para gastar menos em cada grupo, eu levaria o Whey 80% HD Refil, a Creator em refil de 500 g e o BOPE de 300 g, e conferiria a linha Descontos da sacola antes de pagar.",
+        "emphasis": "Na fotografia atual da Cyber Week, valem mais a pena o Creator Pote 300 g (R$ 26,91), o Whey 100% HD 1,8 kg (R$ 233,91, já com frete grátis no Sul/Sudeste) e a Glutamine 300 g (R$ 44,91) aplicando o CECILIA10.",
         "links": [
           {
             "label": "Ir para a Black Skull com o CECILIA10",
@@ -97588,8 +97597,8 @@ const reviewsChunk0: unknown[] = [
           "Quando começa e quanto dura a Black Friday da Black Skull? A campanha entrou na fase Cyber Week, com até 40% OFF anunciado na home e produtos remarcados em /blackfriday. A loja informa apenas validade por tempo limitado ou enquanto durarem os estoques, sem data de fim.",
           "A Black Skull tem desconto progressivo na Black Friday? A página /blackfriday2026 anuncia 15%, 20% e 25% para 2, 3 e 4 produtos ou mais, mas não lista produtos e, nas nossas sacolas com 2, 4 e 6 itens da campanha, nenhum desconto automático entrou. Vale o preço da página de cada produto, com o CECILIA10 por cima.",
           "O cupom CECILIA10 vale na Black Friday e na Cyber Week? Vale. O código CECILIA10 deu 10% sobre o preço promocional em todos os wheys, creatinas, pré-treinos, combos e acessórios que testamos na sacola.",
-          "Qual whey da Black Skull compensa mais na Black Friday? Pelo custo da proteína, o Whey 80% HD Refil de 900 g: é o de menor custo por 100 g de proteína com o CECILIA10. O Whey 100% HD Refil custa menos por pacote, mas rende menos proteína por real.",
-          "Qual creatina da Black Skull compensa mais? A Creator em refil de 500 g tem o menor custo por porção de 5 g. O refil vem sem dosador. A Creatine Turbo tem porção de 10 g, metade creatina e metade carboidrato.",
+          "Qual whey da Black Skull compensa mais agora? Pelo custo da proteína, o Whey 100% HD de 1,8 kg (e, em 900 g, o 100% HD Refil). O 80% HD Refil entrega mais proteína por colher (23 g em 30 g), mas subiu após a Black Friday.",
+          "Qual creatina da Black Skull compensa mais? O Creator Pote de 300 g e o Creator Refil de 500 g empatam no custo por dose de 5 g com o CECILIA10, além do Combo 2x 500 g para quem compra 1 kg.",
           "O CECILIA10 vale em qualquer forma de pagamento? Vale em todas as formas de pagamento da loja: cartão em até 8 vezes sem juros, Pix, Pix parcelado em 4 vezes sem juros e boleto à vista. O Pix não tem desconto próprio: o total foi o mesmo do cartão.",
           "O frete da Black Skull é grátis? Depende da região. O frete grátis vale acima de um mínimo por região, contado sobre o total já com o desconto do cupom; os valores estão na tabela de frete do guia.",
           "Dá para trocar um produto comprado na Black Friday? Dá. O arrependimento vale 7 dias corridos depois do recebimento, com a loja pagando a postagem. A troca comum pode ser pedida em até 30 dias corridos da entrega, com frete pago por você e produto lacrado, o que serve também para presente de Natal: o prazo conta da entrega, não da compra. Defeito fica por conta da loja.",
@@ -97621,6 +97630,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "decision": {
@@ -100574,11 +100592,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Veja quem escolhe o quê.",
+    "description": "Na creatina e no pote de 1,8 kg de whey, a Black Skull sai mais barata; em 900 g as duas encostam, e a Max tem Creapure e desconto extra no Pix.",
     "metaDescription": "CECILIA10 dá 10% OFF na Black Skull e MAX10EMCASACOMCECILIA, até 10% OFF na Max. Whey e creatina comparados pelo rótulo e pelo preço por dose.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-max-titanium-capa-v2.webp",
@@ -100589,16 +100607,16 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Os códigos são CECILIA10, com 10% OFF no [cupom Black Skull](/cupons/black-skull), e MAX10EMCASACOMCECILIA, com até 10% OFF no [cupom Max Titanium](/cupons/max-titanium)."
+          "Para creatina e whey grande, fique com a Black Skull: a Creator sai a R$ 0,45 por dose e o 100% HD 1,8 kg a R$ 22,28 por 100 g de proteína com o código. A Max Titanium ganha no Kit 2x Whey Pro, no desconto do Pix e na Creapure. Use CECILIA10 ([Black Skull](/cupons/black-skull)) e MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium))."
         ]
       },
       {
         "heading": "Whey: proteína, porção e preço por dose",
         "paragraphs": [
-          "Oito opções das duas lojas, comparadas pelo preço por 100 g de proteína. Essa é a régua que iguala os potes: o Whey 100% HD da Black Skull dá 21 g de proteína em 35 g de pó, e o 100% Whey da Max Titanium dá os mesmos 21 g em 30 g, então o preço do pote sozinho não mostra quanto custa a proteína. Preços do site oficial em novembro, antes do cupom."
+          "Oito opções das duas lojas, lidas no mesmo dia (05/12/2026) e comparadas pelo preço por 100 g de proteína antes do cupom e do Pix. Essa régua iguala porções diferentes (como os 21 g em 35 g do 100% HD da Black Skull contra os 21 g em 30 g do 100% Whey da Max)."
         ],
         "comparisonTable": {
-          "caption": "Oito opções das duas lojas, pela mesma régua. Preços do site oficial em novembro, antes do cupom e do Pix; porções e proteína vêm da tabela nutricional de cada produto. Por dose é o preço ÷ porções; por 100 g de proteína é o preço ÷ (porções × proteína por porção) × 100. As contas são nossas.",
+          "caption": "Preços lidos nos sites oficiais em 05/12/2026, no cartão, antes do cupom e do Pix.",
           "headers": [
             "Marca e produto",
             "Tipo de proteína (ingredientes)",
@@ -100610,49 +100628,40 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
+              "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "WPC, peptídeos hidrolisados, proteína do leite, WPI e WPH",
+              "21 g em 35 g",
+              "50",
+              "R$ 259,90 (de R$ 279,00)",
+              "R$ 5,20",
+              "R$ 24,75"
+            ],
+            [
+              "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
+              "os mesmos do 1,8 kg",
+              "21 g em 35 g",
+              "25",
+              "R$ 184,90 / R$ 169,90",
+              "R$ 7,40 / R$ 6,80",
+              "R$ 35,22 / R$ 32,36"
+            ],
+            [
               "Black Skull [Whey 80% HD refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
               "WPC",
               "23 g em 30 g",
               "30",
-              "R$ 139,90 (de R$ 159,90)",
-              "R$ 4,66",
-              "R$ 20,28"
-            ],
-            [
-              "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "WPC, peptídeos hidrolisados, proteína concentrada de leite, WPI e WPH",
-              "21 g em 35 g",
-              "25",
-              "R$ 133,22 / R$ 122,11",
-              "R$ 5,33 / R$ 4,88",
-              "R$ 25,37 / R$ 23,26"
-            ],
-            [
-              "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "os mesmos do 900 g",
-              "21 g em 35 g",
-              "50",
-              "R$ 244,33 (de R$ 279,00)",
-              "R$ 4,89",
-              "R$ 23,27"
+              "R$ 229,90",
+              "R$ 7,66",
+              "R$ 33,32"
             ],
             [
               "Black Skull [Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "WPC, WPI e WPH",
               "31 g em 40 g",
               "22",
-              "R$ 224,90 (de R$ 279,90)",
-              "R$ 10,22",
-              "R$ 32,98"
-            ],
-            [
-              "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
-              "WPC, com 20 g de carboidrato por porção",
-              "15 g em 40 g",
-              "25",
-              "R$ 109,90 (de R$ 126,20)",
-              "R$ 4,40",
-              "R$ 29,31"
+              "R$ 269,90 (de R$ 299,90)",
+              "R$ 12,27",
+              "R$ 39,57"
             ],
             [
               "Max Titanium 100% Whey 900 g: [pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p) / [refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p)",
@@ -100665,12 +100674,21 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Max Titanium [Top Whey 3W Mais Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p)",
-              "WPC, WPI e WPH, com granulado em alguns sabores",
+              "WPC, WPI e WPH",
               "25 g em 40 g",
               "22,5 (nossa conta)",
               "R$ 189,00 (de R$ 273,55)",
               "R$ 8,40",
               "R$ 33,60"
+            ],
+            [
+              "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
+              "WPC, com 19 g de carboidrato por porção",
+              "15 g em 40 g",
+              "25",
+              "R$ 126,20",
+              "R$ 5,05",
+              "R$ 33,65"
             ],
             [
               "Max Titanium [Top Whey 3W + Performance 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p)",
@@ -100763,9 +100781,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Menor preço por 100 g de proteína",
         "paragraphs": [
-          "O [Whey 80% HD](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) da Black Skull é o mais barato por 100 g de proteína na tabela, a R$ 20,28.",
-          "Logo atrás vem o [Whey 100% HD](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull: R$ 23,26 no refil de 900 g e R$ 23,27 no pote de 1,8 kg, contra R$ 25,37 no pote de 900 g.",
-          "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) da Max Titanium aparece depois, a R$ 29,31 por 100 g de proteína e R$ 4,40 por dose, a dose mais barata da tabela. A diferença está no rótulo: a porção de 40 g dá 15 g de proteína e 20 g de carboidrato, menos proteína e mais carboidrato por dose que qualquer outro whey da tabela. O [100% Whey](https://www.maxtitanium.com.br/100-whey-pote-900g/p) da Max Titanium fica em R$ 33,40 no pote e R$ 31,17 no refil, e o [3W Core](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull, em R$ 32,98."
+          "Sem cupom, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) lidera em R$ 24,75 por 100 g de proteína (já quem aceita 15 g de proteína em 40 g encontra na Max o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) em promoção até 15/12 por R$ 169,80, ou R$ 22,64 por 100 g antes do código).",
+          "Nos pacotes de 900 g, sem cupom o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max sai a R$ 31,17 por 100 g de proteína, ligeiramente abaixo do 100% HD Refil (R$ 32,36) e do 80% HD Refil (R$ 33,32) da Black Skull, mas os 10% cheios do CECILIA10 invertem essa ordem no cartão, levando o 100% HD Refil a R$ 29,13 e o 80% HD Refil a R$ 29,99 contra R$ 30,55 do Refil da Max e R$ 30,62 do Top Whey 3W + Sabor."
         ]
       },
       {
@@ -100835,10 +100852,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Creatina: preço por dose nas duas lojas",
         "paragraphs": [
-          "Na creatina, a régua é a mesma para todos os produtos: cada dose do rótulo tem 5 g de creatina. O que muda é o que vem junto no pote e quanto custa cada dose. Os preços são do site oficial em novembro, antes do cupom."
+          "Na creatina (todas com porção de 5 g de creatina no rótulo), os preços lidos em 05/12/2026 mostram vantagem ampla da Black Skull em todos os tamanhos sem selo:"
         ],
         "comparisonTable": {
-          "caption": "Preços do site oficial em novembro, antes do cupom. Preço por dose: conta nossa, o preço dividido pelas doses do rótulo.",
+          "caption": "Preços nos sites oficiais em 05/12/2026, antes do cupom.",
           "headers": [
             "Marca e produto",
             "Ingredientes",
@@ -100848,13 +100865,6 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "creatina monohidratada (sem dosador)",
-              "100",
-              "R$ 39,90 (de R$ 59,90)",
-              "R$ 0,40"
-            ],
-            [
               "Black Skull [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "creatina monohidratada",
               "60",
@@ -100862,31 +100872,38 @@ const reviewsChunk0: unknown[] = [
               "R$ 0,50"
             ],
             [
+              "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "creatina monohidratada (sem dosador)",
+              "100",
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 0,50"
+            ],
+            [
               "Black Skull [Creatine 300 g sem sabor](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
               "creatina monohidratada",
               "60",
-              "R$ 42,30 (de R$ 49,90)",
-              "R$ 0,71"
+              "R$ 49,90",
+              "R$ 0,83"
             ],
             [
               "Black Skull [Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
               "creatina e maltodextrina (dose de 10 g)",
               "30",
-              "R$ 31,90 (de R$ 39,90)",
-              "R$ 1,06"
+              "R$ 29,90 (de R$ 39,90)",
+              "R$ 1,00"
             ],
             [
-              "Max Titanium [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
+              "Max Titanium [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p)",
               "creatina monohidratada e dióxido de silício",
-              "100",
-              "R$ 69,90 (de R$ 115,60)",
-              "R$ 0,70"
+              "200",
+              "R$ 119,90",
+              "R$ 0,60"
             ],
             [
               "Max Titanium [Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p)",
               "creatina monohidratada e dióxido de silício",
               "60",
-              "R$ 59,90 (de R$ 75,10)",
+              "R$ 59,90",
               "R$ 1,00"
             ],
             [
@@ -100931,8 +100948,8 @@ const reviewsChunk0: unknown[] = [
           {
             "src": "/images/reviews/max-titanium/max-titanium-ou-integralmedica-creatina-500g.webp",
             "alt": "Pote de Creatina de 500 g da Max Titanium, em foto oficial",
-            "caption": "Creatina 500 g. Foto oficial da Max Titanium.",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "caption": "Linha Creatine da Max Titanium. Foto oficial da Max Titanium.",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "objectFit": "contain",
             "aspectRatio": 0.6787,
             "store": "max-titanium"
@@ -100946,8 +100963,8 @@ const reviewsChunk0: unknown[] = [
             "store": "black-skull"
           },
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true,
             "store": "max-titanium"
           }
@@ -100956,10 +100973,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preço depois do cupom",
         "paragraphs": [
-          "O cupom da Black Skull é fixo: 10% em qualquer item. O da Max Titanium dá até 10% OFF, e a tabela usa o preço que o carrinho mostrou em novembro para cada item. Mesmo com o cupom, o Whey 80% HD e o Creator seguem como os menores custos da comparação."
+          "Na sacola de 05/12/2026, o CECILIA10 abateu 10% exatos na Black Skull e o MAX10EMCASACOMCECILIA reduziu os itens da Max aos valores reais abaixo:"
         ],
         "comparisonTable": {
-          "caption": "Preço por 100 g de proteína e por dose depois do cupom. Black Skull: 10% sobre o preço do site. Max Titanium: o preço que o carrinho mostrou com o código em novembro. As contas são nossas.",
+          "caption": "Valores reais medidos nos carrinhos das duas lojas em 05/12/2026, no cartão.",
           "headers": [
             "Produto",
             "Desconto do cupom",
@@ -100968,28 +100985,22 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Black Skull Whey 80% HD refil 900 g",
+              "Black Skull Whey 100% HD 1,8 kg",
               "10%",
-              "R$ 125,91",
-              "R$ 18,25 por 100 g de proteína"
+              "R$ 233,91",
+              "R$ 22,28 por 100 g de proteína"
             ],
             [
               "Black Skull Whey 100% HD refil 900 g",
               "10%",
-              "R$ 109,90",
-              "R$ 20,93 por 100 g de proteína"
+              "R$ 152,91",
+              "R$ 29,13 por 100 g de proteína"
             ],
             [
-              "Max Titanium Whey Pro 1 kg",
-              "até 10% OFF",
-              "R$ 100,17",
-              "R$ 26,71 por 100 g de proteína"
-            ],
-            [
-              "Max Titanium Top Whey 3W Mais Sabor 900 g",
-              "até 10% OFF",
-              "R$ 172,25",
-              "R$ 30,62 por 100 g de proteína"
+              "Black Skull Whey 80% HD refil 900 g",
+              "10%",
+              "R$ 206,91",
+              "R$ 29,99 por 100 g de proteína"
             ],
             [
               "Max Titanium 100% Whey refil 900 g",
@@ -100998,22 +101009,28 @@ const reviewsChunk0: unknown[] = [
               "R$ 30,55 por 100 g de proteína"
             ],
             [
-              "Black Skull Creator refil 500 g",
+              "Max Titanium Top Whey 3W Mais Sabor 900 g",
+              "até 10% OFF",
+              "R$ 172,25",
+              "R$ 30,62 por 100 g de proteína"
+            ],
+            [
+              "Max Titanium Kit 2x Whey Pro 1 kg (até 15/12)",
+              "até 10% OFF",
+              "R$ 166,40",
+              "R$ 22,19 por 100 g de proteína"
+            ],
+            [
+              "Black Skull Creator 300 g / refil 500 g",
               "10%",
-              "R$ 35,91",
-              "R$ 0,36 por dose"
+              "R$ 26,91 / R$ 44,91",
+              "R$ 0,45 por dose"
             ],
             [
-              "Max Titanium Creatina 500 g",
+              "Max Titanium Creatina 1 kg / 300 g",
               "até 10% OFF",
-              "R$ 68,50",
-              "R$ 0,69 por dose"
-            ],
-            [
-              "Max Titanium Creatina 300 g",
-              "até 10% OFF",
-              "R$ 58,70",
-              "R$ 0,98 por dose"
+              "R$ 117,50 / R$ 58,70",
+              "R$ 0,59 / R$ 0,98 por dose"
             ]
           ]
         }
@@ -101081,17 +101098,17 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Quem escolhe o quê",
-        "emphasis": "Pelo preço e pelo cupom, a Black Skull fecha a conta mais barata de whey e de creatina; a Max Titanium só ganha de quem quer Creapure ou o Top Whey 3W com 32 g por dose.",
+        "emphasis": "Na creatina e no pote de 1,8 kg de whey, a Black Skull fecha a conta mais barata; em 900 g as duas marcas ficam próximas, e a Max ganha para quem busca Creapure, desconto extra no Pix ou o Kit 2x Whey Pro em oferta.",
         "paragraphs": [
           "A escolha aqui é por critério de compra, com os números do rótulo e os preços; dúvida sobre dose, horário ou restrição alimentar vai para o médico ou o nutricionista."
         ],
         "bullets": [
-          "**Quer pagar menos por grama de proteína:** Whey 80% HD da Black Skull. O Whey 100% HD, da Black Skull, vem logo atrás; o Whey Pro da Max Titanium, com menos proteína e mais carboidrato por dose, vem depois.",
+          "**Quer pagar menos por grama de proteína:** em pote grande com 21 g por dose, o Whey 100% HD de 1,8 kg da Black Skull (R$ 22,28/100 g com código); em 900 g no cartão, o 100% HD Refil (R$ 29,13) e o 80% HD Refil (R$ 29,99) ficam um pouco abaixo do 100% Whey Refil (R$ 30,55) e do Top Whey 3W + Sabor (R$ 30,62) da Max.",
           "**Quer mais proteína por dose:** Top Whey 3W + Performance da Max Titanium ou Whey 3W Core da Black Skull, os mais caros por dose da comparação.",
           "**Quer whey só de proteína do soro do leite:** Whey 80% HD da Black Skull ou 100% Whey da Max Titanium, os dois só com WPC. O 100% Whey contém soja.",
           "**Quer creatina sem outro ingrediente:** Creator ou Creatine sem sabor, da Black Skull, ou a Creapure da Max Titanium. A Creatine Turbo leva maltodextrina: dose de 10 g para 5 g de creatina.",
           "**Quer Creapure:** só a Max Titanium vende.",
-          "**Quer a creatina mais barata por dose:** Creator refil 500 g da Black Skull, sem dosador.",
+          "**Quer a creatina mais barata por dose:** Creator 300 g (R$ 26,91 com código) ou refil 500 g (R$ 44,91) na Black Skull, ambos a R$ 0,45 por dose.",
           "**Vai pagar no Pix ou no boleto:** na Max Titanium, o cupom soma com o desconto de até 5% da loja. Na Black Skull, o desconto é o mesmo em qualquer forma de pagamento: os 10% do cupom."
         ]
       },
@@ -101099,12 +101116,12 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull e o da Max Titanium? O da Black Skull é o CECILIA10, com 10% OFF em todo o site; o da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo. Os dois valem em todas as formas de pagamento, para conta nova e antiga. No carrinho da Max, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”; os códigos e as regras ficam no [cupom Black Skull](/cupons/black-skull) e no [cupom Max Titanium](/cupons/max-titanium).",
-          "Black Skull ou Max Titanium: qual é melhor? Nos preços de novembro, o Whey 80% HD e o Creator da Black Skull tinham menor custo por grama de proteína e por dose de creatina, com ou sem o cupom. Fórmula, sabor escolhido e preço final atual podem mudar a escolha.",
-          "Qual whey é melhor, Black Skull ou Max Titanium? Depende do critério. Mais proteína por dose é o Top Whey 3W + Performance (32 g) ou o Whey 3W Core (31 g); menor preço por 100 g de proteína é o Whey 80% HD da Black Skull.",
+          "Black Skull ou Max Titanium: qual compensa mais no preço? Na creatina sem selo e no pote de 1,8 kg de whey, a Black Skull sai mais barata; nos pacotes de 900 g as duas ficam próximas após os cupons, com desconto adicional no Pix a favor da Max.",
+          "Qual whey compensa mais, Black Skull ou Max Titanium? Mais proteína por dose está no Top Whey 3W + Performance (32 g) e no 3W Core (31 g); menor custo por 100 g em dose cheia está no Whey 100% HD 1,8 kg da Black Skull (e, em 900 g no cartão, no 100% HD Refil).",
           "Black Skull é brasileira? É da Integralmédica? É brasileira, da GDS Grow Dietary Supplements do Brasil, em Embu das Artes (SP). Nenhuma fonte oficial liga a marca à Integralmédica.",
           "Max Titanium é brasileira? Sim. A marca é do Grupo Supley, o mesmo da Probiótica e da Dr. Peanut.",
           "Whey Max Titanium vale a pena? O 100% Whey dá 21 g de proteína em 30 g, a R$ 7,01 por dose no pote e R$ 6,55 no refil. O cupom de até 10% OFF vale nele, e o Pix soma até 5% a mais; se compensa depende do critério que pesa para você.",
-          "Creatina Max Titanium vale a pena? A de 300 g dá 5 g de creatina por dose a R$ 1,00, e a Creapure, a R$ 2,80. Na Black Skull, o Creator sai a R$ 0,50 a dose, ou R$ 0,40 no refil.",
+          "Creatina Max Titanium ou Black Skull? Na Max, o pote de 1 kg sai a R$ 0,59 por dose com o código e o de 300 g a R$ 0,98 (além da Creapure a R$ 2,74). Na Black Skull, o Creator de 300 g ou de 500 g sai a R$ 0,45 por dose com o CECILIA10.",
           "Qual a melhor creatina da Black Skull? Para quem quer só creatina, o Creator ou a Creatine sem sabor, com um ingrediente só. A Creatine Turbo leva maltodextrina.",
           "Os cupons somam com promoção e com Pix? Os dois somam com as promoções das lojas. Na Max Titanium, o cupom soma também com o desconto de até 5% do Pix e do boleto; a Black Skull não anuncia desconto no Pix.",
           "Vale esperar a Black Friday? Os dois cupons valem hoje, e os preços de novembro da comparação já são de campanha. A espera só compensa se o preço baixar mais; os preços de cada loja estão em [Black Friday Black Skull 2026](/reviews/black-friday-black-skull) e em [Black Friday Max Titanium 2026](/reviews/black-friday-max-titanium)."
@@ -101113,7 +101130,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você decide pelo menor custo por proteína ou por dose de creatina: o Whey 80% HD e o Creator refil, da Black Skull, são os menores custos da tabela, com ou sem cupom."
+        "Você busca a creatina monohidratada mais barata por dose (linha Creator em 300 g ou 500 g) ou o pote de 1,8 kg do Whey 100% HD."
       ],
       "skipIf": [
         "Você quer mais proteína por dose e aceita pagar mais por ela: aí é o Top Whey 3W + Performance, da Max Titanium, com 32 g.",
@@ -101140,8 +101157,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-friday-max-titanium"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 445,
@@ -109769,7 +109793,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Skull ou Growth, com o cupom CECILIA10 e 10% OFF na Black Skull: whey e creatina por 100 g de proteína e de creatina, ingredientes e frete.",
     "publishedAt": "18 de outubro de 2026",
     "publishedAtISO": "2026-10-18",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-growth-capa-v2.webp",
@@ -110014,7 +110038,8 @@ const reviewsChunk0: unknown[] = [
           "**Vai pagar no cartão:** na Growth, o cartão sai cerca de 10% mais caro que o Pix. Na Black Skull, o preço não muda."
         ],
         "postParagraphs": [
-          "Para ver o 80% HD ao lado das opções de outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey), além de [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista."
+          "Para ver o 80% HD ao lado das opções de outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey), além de [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista.",
+          "Para ver a mesma conta por grama contra outra marca de entrada, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "links": [
           {
@@ -125370,7 +125395,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Skull ou Dux, com o cupom CECILIA10 e 10% OFF na Black Skull: whey e creatina por 100 g de proteína e de creatina, Creapure, Pix e frete.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-dux-capa-v2.webp",
@@ -125612,7 +125637,8 @@ const reviewsChunk0: unknown[] = [
           "Quer creatina com o selo Creapure declarado pela Dux: a linha de 300 g da Dux, a R$ 2,75 por dose de 3 g."
         ],
         "postParagraphs": [
-          "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. As outras linhas da marca estão nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher) e de [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher)."
+          "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. As outras linhas da marca estão nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher) e de [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher).",
+          "Para ver a mesma conta por grama contra outra marca de entrada, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "links": [
           {
@@ -145744,7 +145770,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Se você quer só creatina, o Creator refil de 500 g tinha o menor preço por grama entre as avulsas da Black Skull. Creator e Creatine sem sabor listam creatina monohidratada; o Turbo acrescenta maltodextrina. Para 1 kg, compare os kits à parte; o CECILIA10 dá 10% OFF em todo o site."
+          "Para creatina pura, fique com o Creator: o pote de 300 g e o refil de 500 g empatam no menor preço por grama entre os avulsos, R$ 0,45 por dose com o código, e o Combo 2x 500 g baixa ainda mais. A Creatine Turbo leva maltodextrina. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -145769,39 +145795,25 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator refil, 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "100 (5 g)",
-              "R$ 39,90",
-              "R$ 7,98",
-              "R$ 0,40"
-            ],
-            [
-              "[Creatine sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "60 (5 g)",
-              "R$ 41,90",
-              "R$ 13,97",
-              "R$ 0,70"
-            ],
-            [
               "[Creator, 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "60 (5 g)",
-              "R$ 29,90",
+              "R$ 29,90 (de R$ 49,90)",
               "R$ 9,97",
               "R$ 0,50"
             ],
             [
-              "[Creatine Turbo sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
-              "30 (5 g, com 5 g de carboidrato)",
-              "R$ 39,90",
-              "R$ 26,60",
-              "R$ 1,33"
+              "[Creator refil, 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "100 (5 g)",
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 9,98",
+              "R$ 0,50"
             ],
             [
-              "[Creatine Turbo sem sabor, 150 g](https://www.blackskullusa.com.br/creatine-turbo--150g/p)",
-              "15 (5 g, com 5 g de carboidrato)",
-              "R$ 17,94",
-              "R$ 23,92",
-              "R$ 1,20"
+              "[Creatine sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
+              "60 (5 g)",
+              "R$ 49,90",
+              "R$ 16,63",
+              "R$ 0,83"
             ],
             [
               "[Creatine refil, 500 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-refil500g/p)",
@@ -145811,11 +145823,18 @@ const reviewsChunk0: unknown[] = [
               "R$ 0,79"
             ],
             [
-              "[Creatine Caps, 90 cápsulas](https://www.blackskullusa.com.br/creatine-caps-black-skull/p)",
-              "30 (3 g, em 3 cápsulas)",
-              "R$ 59,90",
-              "R$ 66,56",
-              "R$ 2,00"
+              "[Creatine sem sabor, 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p)",
+              "30 (5 g)",
+              "R$ 39,90",
+              "R$ 26,60",
+              "R$ 1,33"
+            ],
+            [
+              "[Creatine Turbo sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
+              "30 (5 g, com 5 g de carboidrato)",
+              "R$ 29,90 (de R$ 39,90)",
+              "R$ 19,93",
+              "R$ 1,00"
             ],
             [
               "[Creatine Turbo refil, 500 g](https://www.blackskullusa.com.br/creatine-turbo-refil--500g/p)",
@@ -145825,14 +145844,14 @@ const reviewsChunk0: unknown[] = [
               "R$ 1,00"
             ],
             [
-              "[Creatine sem sabor, 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p)",
-              "30 (5 g)",
+              "[Creatine Turbo sem sabor, 150 g](https://www.blackskullusa.com.br/creatine-turbo--150g/p)",
+              "15 (5 g, com 5 g de carboidrato)",
               "R$ 39,90",
-              "R$ 26,60",
-              "R$ 1,33"
+              "R$ 53,20",
+              "R$ 2,66"
             ]
           ],
-          "caption": "Preços de venda, sem frete e sem cupom. Custos calculados pela creatina declarada no pote, não pelo peso total de pó. Turbo 150 g: conta pela ficha de 10 g, com divergência de rótulo explicada abaixo."
+          "caption": "Preços lidos em blackskullusa.com.br em 05/12/2026, antes dos 10% OFF do CECILIA10."
         },
         "postParagraphs": [
           "Aplicar os 10% de CECILIA10 aos preços da tabela reduz cada custo na mesma proporção: o Creator refil 500 g cai para R$ 7,18 por 100 g de creatina, e o Turbo refil 500 g, para R$ 17,96. Por dose, o Creator refil passa de R$ 0,40 para R$ 0,36.",
@@ -145889,13 +145908,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual tamanho compensa em cada linha?",
         "paragraphs": [
-          "**Creator: refil de 500 g ou pote de 300 g.** O [refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) sai a R$ 7,98 por 100 g de creatina, contra R$ 9,97 no [pote de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p), 20% menos por grama. São 100 doses de 5 g, e o refil não acompanha dosador. O pote de 300 g só ganha no preço de entrada: R$ 29,90 contra R$ 39,90.",
-          "**Creatine: pote de 300 g.** O pote de 300 g sai a R$ 13,97 por 100 g de creatina, e o refil de 500 g, a R$ 15,78. O [de 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p), a R$ 26,60, é o mais caro por grama das três gramagens.",
-          "**Turbo: refil de 500 g.** O [Creatine Turbo refil de 500 g](https://www.blackskullusa.com.br/creatine-turbo-refil--500g/p) sai a R$ 19,96 por 100 g de creatina, contra R$ 26,60 do pote de 300 g e R$ 23,92 do de 150 g sem sabor, que estava em promoção.",
-          "**Caps: a mais cara por grama.** A Creatine Caps tem 90 cápsulas; a ficha indica 3 cápsulas (3,5 g) por dia, com 3 g de creatina por porção e 30 porções. Sai a R$ 66,56 por 100 g de creatina, mais de oito vezes o Creator refil.",
-          "**E 1 kg?** O kit mais próximo é o [Combo Creatina Creator com 2 refis de 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p), a R$ 75,81 (de R$ 119,80, em promoção). Dá 1.000 g de creatina a R$ 7,58 por 100 g, ou R$ 6,82 com o CECILIA10. Dois refis avulsos custam R$ 79,80, então o kit sai R$ 3,99 mais barato.",
-          "O [kit de 2 refis com coqueteleira](https://www.blackskullusa.com.br/kit-2-unidades-creatina-monohidratada-500g/p), R$ 94,72 (de R$ 139,70, em promoção), leva a coqueteleira no preço e sai a R$ 9,47 por 100 g.",
-          "O [kit com 3 potes de Creatine de 150 g](https://www.blackskullusa.com.br/kit-3-unidades-creatina-150g/p), R$ 113,72 (de R$ 119,70, em promoção), sai a R$ 25,27 por 100 g, com 5 g de creatina por porção pela tabela nutricional. A descrição curta do kit fala em 3.000 mg por dose, o que diverge da tabela."
+          "Na leitura de 05/12/2026, o [Creator de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (em oferta a R$ 29,90) e o [Creator refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90) empataram praticamente no mesmo preço por 100 g (R$ 9,97 contra R$ 9,98), com vantagem prática para o pote de 300 g por exigir menor desembolso e já vir em pote rígido com medidor.",
+          "Para quem compra 1 kg de uma vez, o [Combo Creatina Creator 2x 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) saía a R$ 94,81 (R$ 85,33 com o CECILIA10, ou R$ 8,53 por 100 g). Já na linha Creatine Turbo, o pote de 300 g a R$ 29,90 (tanto sem sabor quanto em laranja, limão e uva) empata com o refil de 500 g por grama de creatina."
         ],
         "images": [
           {
@@ -145919,13 +145933,12 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom CECILIA10 nas creatinas",
         "paragraphs": [
-          "O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% de desconto em todo o site, em todas as formas de pagamento e sobre itens que já estão em promoção. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. O código também vale no app Black Skull USA e não vale no Mercado Livre.",
-          "No Creator refil de 500 g, o cupom leva o preço de R$ 39,90 a R$ 35,91, ou R$ 7,18 por 100 g de creatina. Num teste de sacola de R$ 199,81, o cupom abateu R$ 19,98."
+          "Na sacola testada em 05/12/2026, o **CECILIA10** tirou 10% exatos sobre o preço já remarcado: o Creator refil de 500 g caiu de R$ 49,90 para **R$ 44,91** (R$ 0,45 por dose), e o Creator pote de 300 g fica em **R$ 26,91** (também R$ 0,45 por dose). As condições completas estão em [cupom Black Skull](/cupons/black-skull)."
         ]
       },
       {
         "heading": "Qual creatina da Black Skull escolher?",
-        "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil de 500 g: R$ 7,98 por 100 g. Para comprar 1 kg, eu iria no kit de 2 refis, que sai ainda mais barato por grama.",
+        "emphasis": "Para gastar menos em creatina pura, o Creator pote de 300 g (R$ 26,91 com o CECILIA10) e o refil de 500 g (R$ 44,91 com o código) empatam a R$ 0,45 por dose, e o Combo 2x 500 g baixa para R$ 0,43.",
         "bullets": [
           "**Somente creatina, em compra avulsa:** [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), R$ 7,98 por 100 g de creatina e R$ 0,40 por dose.",
           "**Menor desembolso dentro de Creator:** [pote de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p), R$ 29,90, a R$ 9,97 por 100 g e R$ 0,50 por dose. Custa menos para comprar, embora mais por grama.",
@@ -145943,6 +145956,9 @@ const reviewsChunk0: unknown[] = [
             "label": "Ver o cupom Black Skull",
             "href": "/cupons/black-skull"
           }
+        ],
+        "postParagraphs": [
+          "Para comparar o Creator com outras marcas econômicas, veja [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium)."
         ]
       },
       {
@@ -145962,7 +145978,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Leve o Creator refil de 500 g se você quer só creatina pelo menor preço por grama.",
+        "Leve o Creator pote de 300 g (ou o refil de 500 g / combo de 2x 500 g) se você quer só creatina monohidratada pelo menor preço por grama.",
         "Leve o Turbo refil de 500 g se você já escolheu uma dose com carboidrato junto."
       ],
       "skipIf": [
@@ -145999,9 +146015,16 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "alternativas-a-creatina-da-growth"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 598,
@@ -146782,7 +146805,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Pré-treino Black Skull com o CECILIA10 e 10% OFF: BOPE ou Bone Crusher, com cafeína, beta-alanina e preço por dose comparados pelo rótulo.",
     "publishedAt": "23 de outubro de 2026",
     "publishedAtISO": "2026-10-23",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/pre-treino-black-skull-bope-ou-bone-crusher-capa-v2.webp",
@@ -146872,7 +146895,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto custa cada dose?",
         "paragraphs": [
-          "O BOPE custa menos por dose nos dois tamanhos; o kit de três BOPE de 150 g tem o menor preço por dose. O preço por dose é o preço de venda do site em 23/10/2026 dividido pelas doses do pote. A última coluna aplica o cupom CECILIA10, de 10% em todo o site, sobre esse preço. O cálculo é nosso e está arredondado para o centavo."
+          "O BOPE custa menos por dose nos dois tamanhos. A tabela usa os preços lidos no site oficial em 05/12/2026 divididos pelas doses do pote, e a última coluna aplica os 10% do CECILIA10 (o Legacy 300 g manteve a última cotação registrada antes de esgotar)."
         ],
         "comparisonTable": {
           "headers": [
@@ -146886,52 +146909,43 @@ const reviewsChunk0: unknown[] = [
             [
               "[BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p)",
               "7,5 g, 40 doses",
-              "R$ 64,90",
-              "R$ 1,62",
-              "R$ 1,46"
+              "R$ 44,90 (de R$ 49,90)",
+              "R$ 1,12",
+              "R$ 1,01"
             ],
             [
               "[BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p)",
               "7,5 g, 20 doses",
-              "R$ 34,90",
-              "R$ 1,75",
-              "R$ 1,57"
-            ],
-            [
-              "[Kit BOPE 3 × 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p)",
-              "7,5 g, 60 doses",
-              "R$ 85,22",
-              "R$ 1,42",
-              "R$ 1,28"
+              "R$ 24,90 (de R$ 29,90)",
+              "R$ 1,25",
+              "R$ 1,12"
             ],
             [
               "[Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "7,5 g, 40 doses",
-              "R$ 69,90",
-              "R$ 1,75",
-              "R$ 1,57"
+              "R$ 59,90 (de R$ 69,90)",
+              "R$ 1,50",
+              "R$ 1,35"
             ],
             [
               "[Bone Crusher 150 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p), exceto Uva",
               "7,5 g, 20 doses",
-              "R$ 44,90",
-              "R$ 2,25",
-              "R$ 2,02"
+              "R$ 34,90 (de R$ 39,90)",
+              "R$ 1,75",
+              "R$ 1,57"
             ],
             [
-              "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
+              "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p) (sem estoque em 05/12)",
               "10 g, 30 doses",
-              "R$ 71,30",
+              "R$ 71,30 (tabela)",
               "R$ 2,38",
               "R$ 2,14"
             ]
           ]
         },
         "postParagraphs": [
-          "Dentro de cada linha, o pote maior sai mais barato por dose: o BOPE de 300 g custa R$ 1,62 contra R$ 1,75 do de 150 g, e o Bone Crusher de 300 g, R$ 1,75 contra R$ 2,25. No mesmo tamanho, o BOPE custa menos por dose: R$ 0,13 a menos no 300 g e R$ 0,50 a menos no 150 g.",
-          "O kit de três BOPE de 150 g estava em promoção, de R$ 89,70 por R$ 85,22. Três potes de 150 g comprados avulsos custariam R$ 104,70, ou seja, R$ 19,48 a mais.",
-          "Com o cupom, o BOPE 300 g vai de R$ 64,90 para R$ 58,41, e o Bone Crusher 300 g, de R$ 69,90 para R$ 62,91. O [cupom Black Skull](/cupons/black-skull) CECILIA10 vale também em produto em promoção, em todas as formas de pagamento, e soma com as promoções do site. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. Vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
-          "Edição limitada: a [Promopack](https://www.blackskullusa.com.br/kit-pre-treino-bone-crusher-300g-coqueteleira/p) traz dois potes de Bone Crusher de 300 g e uma coqueteleira de brinde, por R$ 139,90, com 80 doses (dois potes de 40). Ela fica fora da conta por dose, porque a página não traz tabela própria."
+          "Dentro de cada linha, o pote de 300 g sai mais barato por dose que o de 150 g: R$ 1,12 contra R$ 1,25 no BOPE, e R$ 1,50 contra R$ 1,75 no Bone Crusher. Com o [cupom Black Skull](/cupons/black-skull) CECILIA10 na sacola, o BOPE 300 g cai para R$ 40,41 (R$ 1,01 por dose) e o Bone Crusher 300 g para R$ 53,91 (R$ 1,35 por dose). Veja o passo a passo em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
+          "Se o objetivo for apenas cafeína concentrada em tabletes (sem beta-alanina nem creatina), compare também o [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
         ]
       },
       {
@@ -146964,12 +146978,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Qual pré-treino da Black Skull escolher?",
-        "emphasis": "Para gastar menos por dose, eu escolheria o BOPE 300 g: R$ 1,62, contra R$ 1,75 do Bone Crusher 300 g. É comparação de preço, não de efeito.",
+        "emphasis": "Para gastar menos por dose, o BOPE 300 g sai na frente: R$ 1,12 sem cupom e R$ 1,01 com o CECILIA10, contra R$ 1,50 (R$ 1,35 com o código) do Bone Crusher 300 g.",
         "paragraphs": [
           "A escolha segue o que pesa para você no rótulo e no preço por dose."
         ],
         "bullets": [
-          "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,62 por dose (R$ 1,46 com o cupom), e o [kit de três BOPE de 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p), a R$ 1,42 (R$ 1,28 com o cupom).",
+          "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,12 por dose (R$ 1,01 com o cupom), e o [BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) a R$ 1,25 (R$ 1,12 com o cupom).",
           "Mais beta-alanina, mais arginina e menos carboidrato: [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p). Pelo rótulo do 150 g, são 2 g de beta-alanina, 500 mg de arginina e 0,9 g de carboidrato por dose de 7,5 g, contra 750 mg, 150 mg e 2,2 a 2,3 g do BOPE.",
           "Mais cafeína por dose: [Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p), com 200 mg numa dose de 10 g. BOPE tem 135 mg e Bone Crusher 150 g, 140 mg, os dois em 7,5 g.",
           "Sem cafeína: a Black Skull não tem pré-treino sem cafeína."
@@ -147027,8 +147041,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 601,
@@ -147057,13 +147078,13 @@ const reviewsChunk0: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Leve o 80% HD Refil 900 g se você quer o menor custo por grama de proteína.",
-        "Leve o 100% HD de 1,8 kg se você prefere o blend e aceita comprar mais de uma vez.",
+        "Leve o Whey 100% HD de 1,8 kg se você quer o menor custo por grama de proteína entre os wheys principais da marca (ou o Refil de 900 g para gastar menos de uma vez).",
+        "Leve o 80% HD Refil 900 g se você faz questão de whey só concentrado (WPC puro, 23 g em 30 g), sem blend.",
         "Leve o 3W Core se você quer 31 g de proteína por porção e aceita pagar mais por grama."
       ],
       "skipIf": [
-        "Passe na Black Skull se você procura whey isolado ou sem lactose: os wheys da linha declaram \"Contém lactose\".",
-        "Passe no Gourmet e no Turbo se você escolhe pelo nome do pote: eles têm outra dose e outra conta."
+        "Passe na Black Skull se você procura whey isolado puro ou zero lactose: os wheys da linha declaram \"Contém lactose\".",
+        "Passe no Gourmet e no Turbo se você escolhe só pelo preço do pacote: o Gourmet entrega 12 g de proteína por dose e o Turbo é hipercalórico."
       ]
     },
     "pros": [],
@@ -147092,20 +147113,26 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "hipercalorico-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O 80% HD Refil 900 g tem o menor custo por proteína entre as versões comparadas. Na linha 100% HD, que é um blend, compare o refil de 900 g e o pote de 1,8 kg pelo preço do dia. O 3W Core declara 31 g por porção. O CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos por proteína, fique com o Whey 100% HD de 1,8 kg; em 900 g, vêm o 100% HD Refil e o 80% HD Refil, o único só de WPC, com 23 g em 30 g. O 3W Core declara 31 g por porção. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
         "heading": "Preço por 100 g de proteína na linha",
         "paragraphs": [
           "A Black Skull vende 11 wheys e um kit de Turbo. A comparação considera proteína declarada por porção, custo dessa proteína, ingredientes e sabores cadastrados.",
-          "O preço do pote engana porque dois potes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e o preço de venda de 23/10/2026. Exemplo com o 80% HD: o refil de 900 g tem 30 porções de 23 g de proteína, ou seja, 690 g de proteína. R$ 159,90 ÷ 690 × 100 = R$ 23,17 por 100 g de proteína.",
+          "O preço do pote engana porque dois pacotes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e os preços lidos em 05/12/2026. Exemplo com o 100% HD de 1,8 kg: são 50 porções de 21 g (1.050 g de proteína no pote), e R$ 259,90 ÷ 1.050 × 100 = R$ 24,75 por 100 g de proteína (R$ 22,28 com o CECILIA10).",
           "Todos os wheys da linha declaram \"Contém lactose\" no catálogo do site. Algumas fórmulas listam proteína isolada na mistura, o que não equivale a um whey vendido como isolado."
         ]
       },
@@ -147116,7 +147143,7 @@ const reviewsChunk0: unknown[] = [
           "O que muda de um tamanho para o outro é a embalagem e o preço por proteína. O refil de 450 g tem rótulo próprio, com dose de 30 g, e estava sem estoque nos quatro sabores."
         ],
         "comparisonTable": {
-          "caption": "Preços de venda do site oficial, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
+          "caption": "Preços de venda do site oficial em 05/12/2026, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
           "headers": [
             "Tamanho",
             "Proteína por dose",
@@ -147129,22 +147156,22 @@ const reviewsChunk0: unknown[] = [
               "[Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "25",
-              "R$ 159,90",
-              "R$ 30,46"
+              "R$ 169,90",
+              "R$ 32,36"
             ],
             [
               "[Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "25",
-              "R$ 169,90",
-              "R$ 32,36"
+              "R$ 184,90",
+              "R$ 35,22"
             ],
             [
               "[1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "50",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90 (de R$ 279,00)",
+              "R$ 24,75"
             ],
             [
               "[Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -147156,7 +147183,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na linha 100% HD, o pote de 900 g custa mais que o refil com a mesma tabela nutricional. Na tabela, a embalagem de 1,8 kg tinha o menor custo por proteína, mas exige maior desembolso. A tabela acima permite comparar as duas decisões: quanto você paga de uma vez e quanto paga pela proteína."
+          "Na linha 100% HD, o refil de 900 g custa R$ 15,00 menos que o pote rígido com a mesma tabela nutricional (caindo para R$ 152,91 na sacola com o CECILIA10), e o pote de 1,8 kg derruba o custo para R$ 24,75 por 100 g de proteína (R$ 22,28 com o código, já acima do piso de frete grátis de R$ 199,90 no Sul e Sudeste)."
         ],
         "image": {
           "src": "/images/reviews/black-skull/whey-black-skull-100-hd-refil.webp",
@@ -147168,11 +147195,10 @@ const reviewsChunk0: unknown[] = [
         }
       },
       {
-        "heading": "80% HD: o menor custo por proteína, com preço que varia por sabor",
+        "heading": "80% HD: concentrado puro de 23 g em 30 g",
         "paragraphs": [
-          "O [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) declara 23 g de proteína em porção de 30 g, cerca de 77% do pó, com 30 porções. A lista traz WPC, proteína concentrada do soro do leite, e o produto contém lactose. A conta de referência usa o preço de Morango e Cookies; o sabor Banana custa menos, como explicado abaixo.",
-          "Na tabela, era o único whey da linha com preço diferente por sabor: Banana sai a R$ 139,90, ou R$ 20,28 por 100 g de proteína. Morango e Cookies custam R$ 159,90.",
-          "O \"80\" do nome também não é o teor exato do pó: a tabela mostra 23 g em 30 g, cerca de 77%, e é essa conta que vale."
+          "Diferente do 100% HD (que é um blend com dose de 35 g), o [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) traz apenas proteína concentrada do soro do leite (WPC) como fonte proteica, entregando **23 g de proteína em cada dose de 30 g** (690 g de proteína no pacote de 30 porções).",
+          "Na leitura de 05/12/2026, todos os cinco sabores (Morango, Chocolate, Baunilha, Banana e Cookies) saíram das ofertas de R$ 139,90 de novembro e unificaram preço em **R$ 229,90** (R$ 33,32 por 100 g de proteína sem cupom, e R$ 206,91 ou R$ 29,99 por 100 g com o CECILIA10), logo atrás do 100% HD Refil (R$ 29,13 com o código) no preço, mas entregando maior concentração proteica por colher."
         ],
         "postParagraphs": [
           "Com o 100% HD Refil ao mesmo preço, o 80% HD tem menor custo pela proteína declarada. A composição também é diferente: o 80% HD lista só WPC, sem isolado, hidrolisado ou peptídeos. Isso descreve a fórmula, não comprova qualidade superior. Na leitura de novembro, os cinco sabores do 80% HD estavam a R$ 139,90, ou R$ 20,28 por 100 g de proteína, e o 100% HD refil de 900 g e o de 1,8 kg empatavam perto de R$ 23,27. A ordem não muda: o 80% HD segue o mais barato por proteína."
@@ -147219,8 +147245,8 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "Morango, Banana (R$ 139,90) e Cookies",
-              "Chocolate e Baunilha"
+              "Morango, Chocolate, Baunilha, Banana e Cookies",
+              "Nenhum"
             ],
             [
               "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
@@ -147291,7 +147317,7 @@ const reviewsChunk0: unknown[] = [
           "O quadro compara o custo pela proteína declarada, não pelo peso total do pó. Na linha do 80% HD, o preço é o de Morango e Cookies; Banana tem preço menor. Composição, tamanho da porção e quantidade comprada continuam relevantes para decidir."
         ],
         "comparisonTable": {
-          "caption": "Preços de referência, sem frete ou cupom. Custo por 100 g de proteína = preço ÷ (porções × proteína declarada por porção) × 100. 80% HD: preço de Morango/Cookies; Banana é o caso separado. Turbo é hipercalórico, com conta apenas de referência.",
+          "caption": "Preços lidos em blackskullusa.com.br em 05/12/2026, antes dos 10% OFF do CECILIA10.",
           "headers": [
             "Produto",
             "Dose e proteína por dose",
@@ -147301,32 +147327,32 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) (preço de Morango/Cookies)",
+              "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
               "30 g, 23 g de proteína",
               "30",
-              "R$ 159,90",
-              "R$ 23,17"
+              "R$ 229,90",
+              "R$ 33,32"
             ],
             [
               "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "35 g, 21 g",
-              "25",
-              "R$ 159,90",
-              "R$ 30,46"
-            ],
-            [
-              "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
               "35 g, 21 g",
               "25",
               "R$ 169,90",
               "R$ 32,36"
             ],
             [
+              "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
+              "35 g, 21 g",
+              "25",
+              "R$ 184,90",
+              "R$ 35,22"
+            ],
+            [
               "[100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "35 g, 21 g",
               "50",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90",
+              "R$ 24,75"
             ],
             [
               "[100% HD Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -147339,29 +147365,29 @@ const reviewsChunk0: unknown[] = [
               "[Gourmet Pote 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
               "30 g, 12 g",
               "30",
-              "R$ 129,90",
-              "R$ 36,08"
+              "R$ 109,90",
+              "R$ 30,53"
             ],
             [
               "[Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
               "30 g, 12 g",
               "30",
-              "R$ 119,90",
-              "R$ 33,31"
+              "R$ 99,90",
+              "R$ 27,75"
             ],
             [
               "[Gourmet 450 g](https://www.blackskullusa.com.br/whey-100-gourmet-450/p)",
               "30 g, 12 g",
               "15",
-              "R$ 84,90",
-              "R$ 47,17"
+              "R$ 69,90",
+              "R$ 38,83"
             ],
             [
               "[3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "40 g, 31 g",
               "22",
-              "R$ 279,90",
-              "R$ 41,04"
+              "R$ 269,90",
+              "R$ 39,57"
             ],
             [
               "[Whey Protein (WPI, WPC, WPH) Refil 900 g](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p)",
@@ -147376,13 +147402,6 @@ const reviewsChunk0: unknown[] = [
               "7",
               "R$ 79,90",
               "R$ 38,05"
-            ],
-            [
-              "[Kit 2x Turbo 907 g](https://www.blackskullusa.com.br/kit-2-unidades-whey-protein-907g-whey-turbo/p) (hipercalórico)",
-              "120 g, 30 g",
-              "14",
-              "R$ 132,81",
-              "R$ 31,62"
             ]
           ]
         }
@@ -147409,14 +147428,14 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Custo por proteína",
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "Preço do sabor escolhido e rótulo atual"
+              "Menor custo por proteína (dose >= 21 g)",
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou [Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) em 900 g)",
+              "Pote de 1,8 kg cai a R$ 22,28/100 g de proteína com o CECILIA10"
             ],
             [
-              "Mistura do 100% HD",
-              "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) ou [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "Composição, quantidade que quer comprar e custo por proteína"
+              "Concentrado puro (só WPC, 23 g em 30 g)",
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "Maior concentração por grama de pó que o 100% HD"
             ],
             [
               "Porção declarada de 31 g de proteína",
@@ -147431,7 +147450,8 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente."
+          "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente.",
+          "Para comparar o whey da marca contra concorrentes diretas, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium). Se você procura proteína pronta para lanche, veja o guia da [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar)."
         ],
         "links": [
           {
@@ -147449,7 +147469,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Vale em todos os wheys da marca.",
-          "Qual whey da Black Skull é o mais barato por proteína? O Whey 80% HD Refil 900 g, no sabor Banana ou em Morango/Cookies.",
+          "Qual a diferença entre o Whey 80% HD e o 100% HD? O 80% HD traz apenas WPC, com 23 g de proteína em 30 g; o 100% HD é um blend com 21 g em 35 g, que sai mais barato no pote de 1,8 kg e no refil de 900 g.",
           "A Black Skull tem whey isolado ou sem lactose? Não. Nenhum whey da linha é vendido como isolado, e todos declaram \"Contém lactose\"; algumas fórmulas só listam proteína isolada na mistura.",
           "O 100% HD tem colágeno? O texto de venda da loja fala em \"peptídeos hidrolisados de colágeno\", e a lista de ingredientes diz só \"peptídeos hidrolisados\". A quantidade não é publicada.",
           "Qual sabor da Black Skull é o melhor? A loja não publica venda por sabor, então a comparação não escolhe sabor. A tabela mostra as opções e o estoque informado pelo site; confirme o estoque atual da versão que prefere.",
@@ -147457,7 +147477,8 @@ const reviewsChunk0: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 602,
@@ -149134,7 +149155,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. Creatina e whey comparados com a Integralmédica pelo rótulo e pelo preço por 100 g de proteína.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-integralmedica-capa-v2.webp",
@@ -149145,7 +149166,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Skull tem a creatina mais barata por 100 g de produto e o whey 80% HD mais barata por 100 g de proteína, entre os tamanhos comparados, e o menor preço da Integralmédica fica acima nas duas contas. Nas fontes oficiais, são empresas diferentes. Na Black Skull, o CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos, fique com a Black Skull: ela tem a creatina mais barata por 100 g de produto e os wheys (100% HD 1,8 kg, 100% HD Refil e 80% HD Refil) abaixo da Integralmédica por 100 g de proteína. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -149171,7 +149192,7 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 25/10/2026, sem frete e sem desconto de Pix; conta nossa por 100 g de produto.",
+          "caption": "Preços lidos nos dois sites em 05/12/2026, no cartão, sem frete e sem desconto de Pix.",
           "headers": [
             "Produto",
             "Tamanho",
@@ -149180,42 +149201,48 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Kit 2x Creator refil](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p)",
+              "[Black Skull Combo 2x Creator refil](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p)",
               "1 kg (2 x 500 g)",
-              "R$ 75,81",
-              "R$ 7,58"
+              "R$ 94,81 (de R$ 119,80)",
+              "R$ 9,48"
+            ],
+            [
+              "[Black Skull Creator pote](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
+              "300 g",
+              "R$ 29,90 (de R$ 49,90)",
+              "R$ 9,97"
             ],
             [
               "[Black Skull Creator refil](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
               "500 g",
-              "R$ 39,90",
-              "R$ 7,98"
-            ],
-            [
-              "Integralmédica Creatina 100% Pura pouch",
-              "1 kg",
-              "R$ 156,00 (3 x R$ 52,00)",
-              "R$ 15,60"
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 9,98"
             ],
             [
               "Integralmédica Creatina Hardcore pouch",
               "500 g",
-              "R$ 66,00 (de R$ 78,00)",
-              "R$ 13,20"
+              "R$ 70,00 (de R$ 104,90)",
+              "R$ 14,00"
+            ],
+            [
+              "Integralmédica Creatina Hardcore pote",
+              "300 g",
+              "R$ 53,00 (de R$ 79,90)",
+              "R$ 17,67"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, a Black Skull sai por R$ 6,82 por 100 g no kit e R$ 7,18 na Creator refil de 500 g. O cupom é da Black Skull; este texto não traz cupom da Integralmédica. Por dose de 5 g, no cartão, o kit da Black Skull fica em R$ 0,38 e o refil de 500 g em R$ 0,40; o pouch de 1 kg da Integralmédica fica em R$ 0,78 e o Hardcore de 500 g em R$ 0,66. Com o cupom, a dose do kit cai para R$ 0,34 e a do refil para R$ 0,36."
+          "Com o CECILIA10, a Black Skull cai para R$ 8,53 por 100 g no combo de 1 kg, R$ 8,97 no pote de 300 g e R$ 8,98 no refil de 500 g (R$ 0,43 a R$ 0,45 por dose de 5 g). Na Integralmédica (cujo pouch de 1 kg estava sem estoque na data), mesmo aplicando os 10% de Pix da loja sobre o Hardcore pouch de 500 g (R$ 63,00 ou R$ 12,60 por 100 g), o custo segue acima da Black Skull."
         ]
       },
       {
         "heading": "Whey: preço por 100 g de proteína",
         "paragraphs": [
-          "No whey, a Black Skull 80% HD tem o menor preço por 100 g de proteína da tabela, dividindo o preço pela proteína total da embalagem. A Black Skull 80% HD tem sabores com preços diferentes: no site, baunilha, chocolate, morango e cookies custavam R$ 159,90, e banana, R$ 139,90. A conta usa R$ 159,90; no sabor banana, ela cai para R$ 20,28 por 100 g de proteína. A 100% HD de 1,8 kg custava R$ 279,90 em todos os sabores. O refil de 900 g da 100% HD e os outros wheys da marca estão em [Whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher). Ficam de fora o pote de 900 g da Integralmédica, que tem o mesmo rótulo do pouch de 900 g em outra embalagem, e o Whey Turbo da Black Skull, que é hipercalórico."
+          "No whey, os preços lidos em 05/12/2026 mantêm a Black Skull à frente tanto em 1,8 kg quanto em 900 g (todos os cinco sabores do 80% HD estavam em R$ 229,90 na data, enquanto o 100% HD Refil de 900 g saía a R$ 169,90 e o pote de 1,8 kg a R$ 259,90; veja todas as versões em [Whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher))."
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 25/10/2026, sem frete e sem desconto de Pix; conta nossa por 100 g de proteína.",
+          "caption": "Preços lidos nos dois sites em 05/12/2026, no cartão, sem frete e sem desconto de Pix.",
           "headers": [
             "Produto",
             "Tamanho",
@@ -149225,37 +149252,44 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Whey 80% HD refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "900 g",
-              "30 g, 23 g de proteína, 30 porções",
-              "R$ 159,90",
-              "R$ 23,17"
-            ],
-            [
               "[Black Skull Whey 100% HD](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "1,8 kg",
               "35 g, 21 g de proteína, 50 porções",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90",
+              "R$ 24,75"
+            ],
+            [
+              "[Black Skull Whey 100% HD refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
+              "900 g",
+              "35 g, 21 g de proteína, 25 porções",
+              "R$ 169,90",
+              "R$ 32,36"
+            ],
+            [
+              "[Black Skull Whey 80% HD refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "900 g",
+              "30 g, 23 g de proteína, 30 porções",
+              "R$ 229,90",
+              "R$ 33,32"
             ],
             [
               "Integralmédica Whey Protein Concentrado pouch",
               "900 g",
               "30 g, 21 g de proteína, 30 porções",
-              "R$ 227,00",
-              "R$ 36,03"
+              "R$ 218,00",
+              "R$ 34,60"
             ],
             [
-              "Integralmédica Whey Protein Concentrado pouch",
-              "1,8 kg",
-              "30 g, 21 g de proteína, 60 porções",
-              "R$ 404,00",
-              "R$ 32,06"
+              "Integralmédica Whey Protein Concentrado pote",
+              "900 g",
+              "30 g, 21 g de proteína, 30 porções",
+              "R$ 229,00",
+              "R$ 36,35"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, a Black Skull 80% HD sai por R$ 20,86 por 100 g de proteína e a 100% HD de 1,8 kg por R$ 23,99. Este texto não traz cupom da Integralmédica. Por dose, no cartão, a 80% HD fica em R$ 5,33 e a 100% HD de 1,8 kg em R$ 5,60; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg). Com o cupom, a dose da Black Skull cai para R$ 4,80 e R$ 5,04."
+          "Com os 10% do CECILIA10 na sacola, a Black Skull cai para **R$ 22,28** por 100 g de proteína no pote de 1,8 kg (R$ 233,91), **R$ 29,13** no 100% HD Refil de 900 g (R$ 152,91) e **R$ 29,99** no 80% HD Refil (R$ 206,91), abaixo inclusive do preço à vista no Pix do pouch de 900 g da Integralmédica (R$ 196,20, ou R$ 31,14 por 100 g de proteína)."
         ]
       },
       {
@@ -149284,14 +149318,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual escolher",
         "paragraphs": [
-          "**Creatina: a Black Skull.** O [kit com dois refis de 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) sai por R$ 7,58 por 100 g no cartão, ou R$ 6,82 com o CECILIA10. A Integralmédica fica acima em todos os tamanhos da tabela; o menor preço dela é R$ 13,20 por 100 g, no Hardcore de 500 g.",
-          "**Whey: depende do que você compara.**"
+          "**Creatina: a Black Skull.** O [Combo 2x Creator 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) (R$ 8,53/100 g com o CECILIA10) e o [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (R$ 8,97/100 g com o código) custam bem menos que o menor valor da Integralmédica (R$ 14,00/100 g no cartão no pouch de 500 g).",
+          "**Whey: também a Black Skull pelo preço.**"
         ],
-        "emphasis": "Para gastar menos por grama de proteína e de creatina, eu escolheria a Black Skull: o 80% HD no whey e o kit com dois refis de Creator na creatina.",
+        "emphasis": "Para gastar menos por grama de proteína e de creatina, a Black Skull vence nas duas contas com o CECILIA10: Whey 100% HD (1,8 kg ou Refil 900 g) e Creator (300 g ou Combo 2x 500 g).",
         "bullets": [
-          "Para o menor preço por grama de proteína, o [Whey 80% HD da Black Skull](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): R$ 23,17 por 100 g no cartão, ou R$ 20,86 com o CECILIA10.",
-          "Para o tamanho de 1,8 kg, o [Whey 100% HD da Black Skull](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) sai por R$ 26,66 por 100 g no cartão, ou R$ 23,99 com o cupom, contra R$ 32,06 do pouch de mesmo tamanho da Integralmédica.",
-          "O pouch de 900 g da Integralmédica sai por R$ 36,03 por 100 g de proteína, o maior valor da tabela."
+          "No pote grande, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) sai a R$ 22,28 por 100 g de proteína com o código.",
+          "Em 900 g, o [100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 29,13 com o código) e o [80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) (R$ 29,99 com o código, só WPC) batem o pouch de 900 g da Integralmédica (R$ 34,60 no cartão).",
+          "Para ver outra comparação direta, confira também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "postParagraphs": [
           "Sabor e qualidade geral ficam de fora: o texto compara rótulo e preço. Quem tem condição de saúde ou dúvida sobre usar suplemento deve falar antes com o médico ou o nutricionista."
@@ -149314,20 +149348,19 @@ const reviewsChunk0: unknown[] = [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Na comparação com a Integralmédica, o código vale só na Black Skull.",
           "Black Skull é da Integralmédica? Nas fontes oficiais, são empresas diferentes. O site da Integralmédica lista as marcas do grupo dela, e a Black Skull não está entre elas. A Black Skull diz que é uma marca brasileira, desenvolvida através da GDS.",
           "Creatina Black Skull ou Integralmédica, qual compensa? Nos produtos e preços da tabela, a Black Skull ficou abaixo por 100 g de produto. O kit de dois refis teve o menor custo dessa comparação, e o CECILIA10 reduz o preço na Black Skull. Confira a cotação atual antes de decidir.",
-          "Whey Integralmédica ou Black Skull, qual é melhor? Pelo custo por 100 g de proteína entre os produtos comparados, a Black Skull 80% HD ficou abaixo. Isso não é um ranking de sabor ou de qualidade geral.",
+          "Whey Integralmédica ou Black Skull, qual compensa mais? Pelo custo por 100 g de proteína com o CECILIA10, tanto o Whey 100% HD (1,8 kg e Refil 900 g) quanto o 80% HD Refil da Black Skull ficam abaixo do pouch e do pote de 900 g da Integralmédica.",
           "Black Skull é brasileira? A própria marca diz que sim: sede em Embu das Artes (SP) e presença no Brasil desde 2015. O CNPJ da GDS Grow Dietary Supplements do Brasil S/A, 19.897.687/0001-38, está ativo desde 2014, segundo a BrasilAPI."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve o Whey 80% HD da Black Skull se você quer o menor preço por grama de proteína.",
-        "Leve o kit com dois refis de Creator se você quer a creatina mais barata por 100 g.",
-        "Leve o 100% HD de 1,8 kg se você compra pote grande: ele sai abaixo do pouch da Integralmédica."
+        "Leve o Whey 100% HD de 1,8 kg (ou o 100% HD Refil / 80% HD Refil em 900 g) da Black Skull para pagar menos por grama de proteína.",
+        "Leve o Combo 2x Creator 500 g ou o Creator 300 g da Black Skull para a creatina mais barata por 100 g."
       ],
       "skipIf": [
-        "Passe na Black Skull se você quer whey isolado ou zero lactose: a marca não vende.",
-        "Passe no pouch de 900 g da Integralmédica se o preço por proteína decide: foi o maior da tabela."
+        "Passe na Black Skull se você quer whey isolado puro ou zero lactose: a marca não vende.",
+        "Passe nos pouches de whey da Integralmédica no cartão se o preço por proteína decide."
       ]
     },
     "pros": [],
@@ -149354,7 +149387,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "whey-black-skull-qual-escolher"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   }
 ];
 
@@ -193572,7 +193606,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Glutamina: Black Skull, Max ou Probiótica? Rótulo, preço por 100 g e por dose, e o cupom de cada loja.",
     "publishedAt": "30 de outubro de 2026",
     "publishedAtISO": "2026-10-30",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/glutamina-qual-escolher-black-skull-max-probiotica-capa-v2.webp",
@@ -193583,7 +193617,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços de novembro, o pote de 300 g da Black Skull é o mais barato por grama de glutamina, à frente dos de 300 g da Max Titanium e da Probiótica; os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
+          "Fique com o pote de 300 g da Black Skull: é o mais barato por grama de glutamina pura, R$ 44,91 com o código, à frente dos potes de 300 g da Max Titanium e da Probiótica. Os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
         ]
       },
       {
@@ -193592,7 +193626,7 @@ const reviewsChunk1: unknown[] = [
           "Preços do site oficial em novembro, no cartão. Peso, doses e glutamina são do rótulo; as contas por 100 g e por dose são nossas."
         ],
         "comparisonTable": {
-          "caption": "Seis potes comparados pelo preço no cartão, por 100 g de produto (preço ÷ peso do pote × 100) e por dose (preço ÷ doses do rótulo); as contas são nossas. Na Turbo, a célula também mostra o custo por 100 g de glutamina.",
+          "caption": "Seis potes comparados pelo preço no cartão (Max e Probiótica lidas em novembro; Black Skull Glutamine 300 g relida em 05/12/2026).",
           "headers": [
             "Produto",
             "Peso",
@@ -193606,9 +193640,9 @@ const reviewsChunk1: unknown[] = [
               "[Black Skull Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
               "300 g",
               "60",
-              "R$ 59,90 (de R$ 79,90)",
-              "R$ 19,97",
-              "R$ 1,00"
+              "R$ 49,90 (de R$ 79,90)",
+              "R$ 16,63",
+              "R$ 0,83"
             ],
             [
               "[Max Titanium L-G 300 g](https://www.maxtitanium.com.br/glutamina-l-g-pote-300g/p)",
@@ -193731,7 +193765,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Pote de 300 g ou menor",
         "paragraphs": [
-          "Os três potes de 300 g têm 60 doses. O da Black Skull sai a R$ 59,90, e os da Max e da Probiótica empatam em R$ 69,90. A matéria-prima da L-G é de fonte vegetal, diz a Max.",
+          "Os três potes de 300 g têm 60 doses. Na leitura de 05/12/2026, o da Black Skull baixou para R$ 49,90 (R$ 44,91 com o CECILIA10), contra R$ 69,90 da Max e da Probiótica. A matéria-prima da L-G é de fonte vegetal, diz a Max.",
           "Os potes menores saem mais caros por grama. O de 120 g da Probiótica tem 24 doses e o de 150 g da Max tem 30, ambos a R$ 32,8 por 100 g, cerca de 40% mais que o de 300 g da mesma marca."
         ],
         "image": {
@@ -193745,11 +193779,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quem escolhe o quê",
         "bullets": [
-          "**Menor preço por grama de glutamina pura:** Black Skull, pote de 300 g, R$ 19,97 por 100 g.",
+          "**Menor preço por grama de glutamina pura:** Black Skull, pote de 300 g, R$ 16,63 por 100 g (R$ 14,97 com o CECILIA10).",
           "**Entre Max Titanium e Probiótica:** os potes de 300 g empatam, R$ 23,30 por 100 g.",
           "**Quer testar antes de comprar o pote grande:** o de 120 g da Probiótica ou o de 150 g da Max, com o preço por grama mais alto."
         ],
-        "emphasis": "Entre os potes com L-glutamina como único ingrediente, a escolha para pagar menos por grama é o pote de 300 g da Black Skull: R$ 19,97 por 100 g, contra R$ 23,30 da Max e da Probiótica."
+        "emphasis": "Entre os potes com L-glutamina como único ingrediente, a escolha para pagar menos por grama é o pote de 300 g da Black Skull: R$ 16,63 por 100 g (R$ 14,97 com o código), contra R$ 23,30 da Max e da Probiótica."
       },
       {
         "heading": "Cupom de cada loja",
@@ -193776,7 +193810,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom de cada loja? Na Black Skull, o CECILIA10, com 10% OFF em todo o site; na Max Titanium, o MAX10EMCASACOMCECILIA, com até 10% OFF; na Probiótica, o PRO10EMCASACOMCECILIA, com até 10% OFF. Os três valem em todas as formas de pagamento, e os códigos e as regras ficam no [cupom Black Skull](/cupons/black-skull), no [cupom Max Titanium](/cupons/max-titanium) e no [cupom Probiótica](/cupons/probiotica).",
-          "Qual glutamina é mais barata por grama? O pote de 300 g da Black Skull, a R$ 19,97 por 100 g. Os de 300 g da Max e da Probiótica empatam em R$ 23,30.",
+          "Qual glutamina é mais barata por grama? O pote de 300 g da Black Skull, a R$ 16,63 por 100 g sem cupom (R$ 14,97 com o CECILIA10), abaixo dos potes de 300 g da Max e da Probiótica.",
           "A glutamina da Black Skull é pura? A lista de ingredientes diz só L-Glutamina, e a Turbo é a exceção, porque leva maltodextrina.",
           "A Turbo tem glutamina? Tem: 2.500 mg por dose de 5 g, junto com 2,5 g de maltodextrina. Ela está esgotada no site.",
           "A Black Skull tem pote de 500 g? Não no catálogo de novembro, que traz só o de 300 g e a Turbo.",
@@ -193815,13 +193849,17 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-probiotica-como-usar"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "affiliate": [
       "black-skull",
       "max-titanium",
       "probiotica"
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 759,
@@ -201093,7 +201131,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Com o CECILIA10, 10% OFF na Black Skull: whey, creatina e pré-treino pelo rótulo. O whey 80% HD tem mais proteína por dose que o 100% HD.",
     "publishedAt": "2 de novembro de 2026",
     "publishedAtISO": "2026-11-02",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/black-skull/black-skull-e-boa-capa-v2.webp",
@@ -201106,7 +201144,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "É boa, sim, para quem busca suplemento de qualidade: o whey 80% HD declara 23 g de proteína em cada dose de 30 g e teve o menor custo por proteína entre os cinco comparados. O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
+          "Sim, principalmente na creatina Creator e nos wheys 100% HD de 1,8 kg, o menor custo por proteína da linha, e 80% HD, concentrado puro com 23 g de proteína em 30 g. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
         ]
       },
       {
@@ -201115,12 +201153,11 @@ const reviewsChunk1: unknown[] = [
           "A Black Skull é uma marca de suplementos para treino, com loja própria no site e uma loja oficial no Mercado Livre. O que mais se procura é o whey e, depois dele, a creatina. Cada linha tem um guia com a conta completa."
         ],
         "bullets": [
-          "**Whey:** 80% HD, 100% HD, 3W Core, Gourmet e a linha Turbo. O guia dos wheys está em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).",
-          "**Creatina:** Creator, Creatine e Creatine Turbo, em pote e em refil. A conta por pote está em [creatina Black Skull: qual escolher](/reviews/creatina-black-skull-qual-escolher).",
-          "**Pré-treino:** BOPE, Bone Crusher e Legacy, comparados em [pré-treino Black Skull: BOPE ou Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher).",
-          "**Hipercalórico:** Masstodon e Monstrous, comparados em [hipercalórico Black Skull: qual escolher](/reviews/hipercalorico-black-skull-qual-escolher).",
-          "**Glutamina:** Glutamine e Glutamine Turbo, avaliadas ao lado de duas marcas parceiras em [glutamina: Black Skull, Max Titanium ou Probiótica](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).",
-          "**Roupas:** regatas e camisas da marca, que ficam fora deste artigo."
+          "**Whey protein:** [80% HD](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), [100% HD](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (pote, refil e 1,8 kg), [3W Core](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) e [Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p), detalhados em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).",
+          "**Creatina:** linhas Creator, Creatine e Creatine Turbo, comparadas em [creatina Black Skull: qual escolher](/reviews/creatina-black-skull-qual-escolher).",
+          "**Pré-treinos e termogênico:** [BOPE e Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher), além do [Thermo Flame (60 e 120 tabletes)](/reviews/thermo-flame-black-skull-e-bom) com 360 mg de cafeína na porção de 2 tabletes.",
+          "**Aminoácidos e glutamina:** [BCAA 2400 e 9EAA](/reviews/bcaa-black-skull-qual-escolher), e [Glutamine 300 g](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).",
+          "**Hipercalóricos e barras:** [Masstodon e Monstrous](/reviews/hipercalorico-black-skull-qual-escolher), e a caixa com 12 unidades da [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar)."
         ]
       },
       {
@@ -201131,7 +201168,7 @@ const reviewsChunk1: unknown[] = [
           "Conta nossa: com a tabela nutricional de cada rótulo e o preço do site, que está no capítulo do cupom, a proteína do pote é o número de porções do rótulo × a proteína por porção, e o preço por 100 g de proteína é o preço ÷ a proteína do pote × 100."
         ],
         "comparisonTable": {
-          "caption": "Proteína e porções declaradas nos rótulos. Proteína no pote e custo por 100 g de proteína: conta nossa, com o preço do site de 22/11, antes do cupom.",
+          "caption": "Preços lidos em 05/12/2026 no site oficial, antes dos 10% OFF do CECILIA10.",
           "headers": [
             "Whey",
             "Proteína por dose",
@@ -201140,34 +201177,34 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "23 g em 30 g",
-              "690 g (30 × 23 g)",
-              "R$ 20,28"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "21 g em 35 g",
+              "1.050 g (50 × 21 g)",
+              "R$ 24,75"
+            ],
+            [
+              "[Whey 100% HD Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
+              "12 g em 30 g",
+              "360 g (30 × 12 g)",
+              "R$ 27,75"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "525 g (25 × 21 g)",
-              "R$ 23,26"
+              "R$ 32,36"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "21 g em 35 g",
-              "1.050 g (50 × 21 g)",
-              "R$ 23,27"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "23 g em 30 g",
+              "690 g (30 × 23 g)",
+              "R$ 33,32"
             ],
             [
               "[Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "31 g em 40 g",
               "682 g (22 × 31 g)",
-              "R$ 32,98"
-            ],
-            [
-              "[Whey 100% HD Gourmet 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
-              "12 g em 30 g",
-              "360 g (30 × 12 g)",
-              "R$ 30,83"
+              "R$ 39,57"
             ]
           ]
         },
@@ -201219,19 +201256,19 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "100 de 5 g",
-              "R$ 7,98"
+              "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) / [Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "60 / 100 de 5 g",
+              "R$ 9,97 / R$ 9,98"
             ],
             [
               "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
               "60 de 5 g",
-              "R$ 14,10"
+              "R$ 16,63"
             ],
             [
               "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
               "30 de 10 g, com 5 g de carboidrato",
-              "R$ 21,27"
+              "R$ 19,93"
             ]
           ]
         },
@@ -201268,14 +201305,14 @@ const reviewsChunk1: unknown[] = [
               "135 mg",
               "750 mg",
               "2,2 a 2,3 g",
-              "R$ 1,00"
+              "R$ 1,12"
             ],
             [
               "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "140 mg",
               "2 g",
               "0,9 g",
-              "R$ 1,22"
+              "R$ 1,50"
             ]
           ]
         },
@@ -201314,7 +201351,7 @@ const reviewsChunk1: unknown[] = [
           "O CECILIA10 dá 10% de desconto em todo o site da Black Skull, soma com as promoções do site e vale em todas as formas de pagamento. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. O código vale também no app Black Skull USA e não vale no Mercado Livre. O frete fica fora do cupom e a loja calcula no carrinho. O passo a passo está no botão abaixo."
         ],
         "comparisonTable": {
-          "caption": "Preço no site, 22/11. Com o cupom: conta nossa, 10% sobre o preço do site.",
+          "caption": "Preços em blackskullusa.com.br em 05/12/2026 e valor com os 10% OFF do CECILIA10.",
           "headers": [
             "Produto",
             "Preço no site",
@@ -201322,64 +201359,64 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "R$ 139,90",
-              "R$ 125,91"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "R$ 259,90",
+              "R$ 233,91"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "R$ 122,11",
-              "R$ 109,90"
+              "R$ 169,90",
+              "R$ 152,91"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "R$ 244,33",
-              "R$ 219,90"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "R$ 229,90",
+              "R$ 206,91"
             ],
             [
               "[Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
-              "R$ 224,90",
-              "R$ 202,41"
+              "R$ 269,90",
+              "R$ 242,91"
             ],
             [
-              "[Whey 100% HD Gourmet 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
-              "R$ 111,00",
-              "R$ 99,90"
+              "[Whey 100% HD Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
+              "R$ 99,90",
+              "R$ 89,91"
+            ],
+            [
+              "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
+              "R$ 29,90",
+              "R$ 26,91"
             ],
             [
               "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "R$ 39,90",
-              "R$ 35,91"
-            ],
-            [
-              "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "R$ 42,30",
-              "R$ 38,07"
+              "R$ 49,90",
+              "R$ 44,91"
             ],
             [
               "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
-              "R$ 31,90",
-              "R$ 28,71"
+              "R$ 29,90",
+              "R$ 26,91"
             ],
             [
               "[Pré-treino BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p)",
-              "R$ 39,90",
-              "R$ 35,91"
+              "R$ 44,90",
+              "R$ 40,41"
             ],
             [
-              "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
-              "R$ 48,90",
-              "R$ 44,01"
+              "[Thermo Flame 120 tabletes](https://www.blackskullusa.com.br/termogenico-thermo-flame--120-tabletes/p)",
+              "R$ 44,90",
+              "R$ 40,41"
             ],
             [
-              "[Hipercalórico Masstodon Refil 3 kg](https://www.blackskullusa.com.br/hipercalorico-masstodon--3kg--refil/p)",
+              "[Whey Bar Gourmet Zero 12 un.](https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p)",
               "R$ 89,90",
               "R$ 80,91"
             ],
             [
               "[Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
-              "R$ 59,90",
-              "R$ 53,91"
+              "R$ 49,90",
+              "R$ 44,91"
             ]
           ]
         },
@@ -201413,6 +201450,9 @@ const reviewsChunk1: unknown[] = [
         ],
         "paragraphs": [
           "A marca compensa para quem compra pela tabela nutricional: o 80% HD no whey e o Creator em refil de 500 g na creatina têm o menor preço por grama. Quem precisa de whey isolado ou sem lactose não encontra na loja."
+        ],
+        "postParagraphs": [
+          "Se a dúvida é entre marcas de entrada e custo-benefício, veja também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium)."
         ]
       },
       {
@@ -201465,8 +201505,21 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 777,
@@ -237703,7 +237756,7 @@ const reviewsChunk1: unknown[] = [
           "Na Growth, o pote de 250 g custava R$ 39,90 no Pix e R$ 44,33 no cartão (cerca de 11% acima): R$ 15,96 e R$ 17,73 por 100 g de creatina. O refil de 500 g ficava no mesmo nível, com R$ 15,98 por 100 g no Pix. As três opções da tabela abaixo custam menos com o código."
         ],
         "comparisonTable": {
-          "caption": "Preços no cartão, sem frete, com o código de cada loja (Black Skull, Probiótica, Mais Mu e Growth lidas em 10/11/2026; Max Titanium Creatina 1 kg relida e testada no carrinho em 05/12/2026). Conta: preço ÷ creatina total declarada no rótulo.",
+          "caption": "Preços no cartão, sem frete, com o código de cada loja (Probiótica, Mais Mu e Growth lidas em 10/11/2026; Black Skull Creator e Max Titanium Creatina 1 kg relidas e testadas no carrinho em 05/12/2026).",
           "headers": [
             "Produto e preço com o código",
             "Dose do rótulo",
@@ -237712,10 +237765,10 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): R$ 35,91 com CECILIA10",
+              "[Black Skull Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): R$ 44,91 com CECILIA10",
               "5 g, 100 doses",
-              "R$ 7,18",
-              "R$ 0,36"
+              "R$ 8,98",
+              "R$ 0,45"
             ],
             [
               "[Black Skull Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): R$ 26,91 com CECILIA10",
@@ -237732,7 +237785,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, o Creator refil custa 55% menos por grama que o pote de 250 g da Growth no Pix, e cerca de 60% menos no cartão. Na Black Skull, o CECILIA10 vale em todas as formas de pagamento.",
+          "Com o CECILIA10 na sacola de 05/12/2026, tanto o Creator pote de 300 g (R$ 26,91, ou R$ 8,97 por 100 g) quanto o Creator refil de 500 g (R$ 44,91, ou R$ 8,98 por 100 g) custam cerca de 44% menos por grama que o pote de 250 g da Growth no Pix (R$ 15,96) e 49% menos no cartão (R$ 17,73).",
           "O MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho de 05/12/2026, o pote de 1 kg da Max saiu a R$ 117,50 no cartão (R$ 11,75 por 100 g) e R$ 113,98 no Pix com o código (R$ 11,40 por 100 g), ambos abaixo da Growth no Pix (R$ 15,96 no pote de 250 g), já que o pote de 500 g da Max encerrou a oferta de novembro.",
           "O [refil sem sabor de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/) também fica abaixo da Growth: R$ 13,48 por 100 g de creatina com o MMEMCASACOMCECILIA e R$ 13,08 com o Pix depois do código. A dose do rótulo dele é de 3 g.",
           "Para escolher o tamanho dentro de cada marca, veja os guias da [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e da [creatina da Max Titanium](/reviews/creatina-max-titanium-qual-pote)."
@@ -237877,7 +237930,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual alternativa à creatina da Growth vale a troca?",
         "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil da Black Skull com o CECILIA10. Para trocar a gummy, eu iria na Monodose da Probiótica; para trocar o comprimido, eu iria nas cápsulas, sem o selo Creapure®.",
         "bullets": [
-          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 11,75 por 100 g no cartão e R$ 11,40 no Pix com o código) também ficam bem abaixo da Growth.",
+          "Pó sem sabor: o Creator 300 g e o Creator refil 500 g da Black Skull com o CECILIA10 (R$ 8,97 e R$ 8,98 por 100 g) custam quase metade do grama da Growth, e a creatina de 1 kg da Max (R$ 11,75 por 100 g no cartão e R$ 11,40 no Pix com o código) também fica bem abaixo.",
           "Gummy: a Creatina Monodose da Probiótica dá a dose pronta, com mais creatina e menos custo por dose (R$ 2,28 contra R$ 3,00 no Pix), mas vai diluída em bebida.",
           "Sabor: a creatina com sabor da Mais Mu tem a mesma dose da gummy por uma fração do preço; a 7Belo e a Turbo trazem 5 g por dose.",
           "Comprimido: as cápsulas da Probiótica custam menos por grama (R$ 34,76 contra R$ 49,92 no Pix), com a mesma dose de creatina, sem o selo Creapure® na embalagem."
@@ -255610,6 +255663,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "barra-de-proteina-max-titanium-power-protein-bar"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
     ],
     "contentSections": [
@@ -255681,7 +255737,7 @@ const reviewsChunk1: unknown[] = [
           "Na Mais Mu, esta tabela usa o preço exibido antes da oferta; a oferta vem logo abaixo."
         ],
         "comparisonTable": {
-          "caption": "Conta nossa: o preço da caixa dividido pelas barras e pela proteína de cada uma, arredondado para centavos.",
+          "caption": "Conta nossa com o código de cada loja no cartão (Probiótica, Dr. Peanut e Mais Mu lidas em 14/11/2026; Gourmet Zero da Black Skull relida e testada na sacola em 05/12/2026).",
           "headers": [
             "Barra e caixa",
             "Caixa com o código",
@@ -255709,9 +255765,9 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Gourmet Zero, Black Skull](https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p), 12 unidades",
-              "R$ 98,91",
-              "R$ 8,24",
-              "R$ 0,69"
+              "R$ 80,91",
+              "R$ 6,74",
+              "R$ 0,56"
             ],
             [
               "[Mukebar, Mais Mu](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-com-avela-720g/), 12 unidades",
@@ -255782,7 +255838,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Black Skull: Gourmet Zero e a declaração sem glúten",
         "paragraphs": [
           "A página da Whey Bar Gourmet Zero declara que a barra não contém glúten e que contém lactose. Entre as seis, é a única com essa declaração sobre glúten. Confira a embalagem do sabor escolhido antes de comprar.",
-          "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores. O preço por grama de proteína fica acima do da Creamy; a declaração sobre glúten é a diferença que pesa nesta escolha."
+          "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores: veja a ficha detalhada em [Whey Bar Gourmet Zero da Black Skull](/reviews/barra-de-proteina-black-skull-whey-bar). Na sacola de 05/12/2026 com o CECILIA10 (R$ 80,91 a caixa de 12, ou R$ 0,56 por grama de proteína), ela encostou na Creamy em custo por proteína."
         ],
         "images": [
           {
@@ -255966,7 +256022,8 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 981,
@@ -310667,7 +310724,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o código MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. 2Hot e Shot Dry comparados pela cafeína do rótulo e pelo preço por porção.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/termogenico-max-titanium-qual-escolher-capa-v2.webp",
@@ -310833,6 +310890,9 @@ const reviewsChunk2: unknown[] = [
             "href": "https://www.maxtitanium.com.br/shot-dry-150g-/p",
             "sponsored": true
           }
+        ],
+        "postParagraphs": [
+          "Se você prefere cafeína em tabletes em vez de pó, compare a concentração e o preço por porção no guia do [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
         ]
       },
       {
@@ -310867,6 +310927,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
       }
     ]
   },
@@ -311202,7 +311265,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. BCAA 2400 em cápsulas e 4:1:1 em pó comparados pelo rótulo e pelo preço por dose.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-capa-v2.webp",
@@ -311245,6 +311308,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "max-titanium-e-boa"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "contentSections": [
@@ -311374,6 +311440,9 @@ const reviewsChunk2: unknown[] = [
             "href": "https://www.maxtitanium.com.br/411-bcaa-drink-280g-max-titanium/p",
             "sponsored": true
           }
+        ],
+        "postParagraphs": [
+          "Para ver outra linha de aminoácidos em tabletes e em pó com os nove essenciais, compare também [BCAA 2400 ou 9EAA da Black Skull](/reviews/bcaa-black-skull-qual-escolher)."
         ]
       },
       {
@@ -329313,7 +329382,8 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "في المكونات، تأتي شهرتها من السنتيلا آسياتيكا والنياسيناميد ومخاط القواقع (غير نباتي) وPDRN والبروبوليس والمكونات المخمّرة. وفي الصيغ، من الكوشن والقناع الورقي والأمبول.",
           "ومن المصطلحات الوثيقة الصلة بهذه الفئة «glass skin» (البشرة الزجاجية): فكرة بشرة موحّدة ومشرقة إلى حد أنها تبدو كالزجاج. وهي مثال جمالي وليست وعدًا حرفيًا، لكنها تلخّص ما تسعى إليه معظم روتينات K-Beauty: بشرة بملمس موحّد وذلك التوهج الذي نربطه عادةً بالبشرة المعتنى بها.",
-          "اشتهر أيضًا الواقي الشمسي الكوري بقوامه الخفيف ومقياس PA++++ للحماية من أشعة UVA. وللاختيار بينها، اقرأ [الواقي الشمسي الكوري: أيّها تختار وأين تشتريه؟](/ar/reviews/yesstyle-korean-sunscreen-ar)."
+          "اشتهر أيضًا الواقي الشمسي الكوري بقوامه الخفيف ومقياس PA++++ للحماية من أشعة UVA. وللاختيار بينها، اقرأ [الواقي الشمسي الكوري: أيّها تختار وأين تشتريه؟](/ar/reviews/yesstyle-korean-sunscreen-ar).",
+          "السيروم الكوري عنصر آخر في الروتين اشتهر، بمكوّن رئيسي مختلف في كل تركيبة. وللاختيار بينها، اقرأ [السيروم الكوري: أيّها تختار وأين تشتريه؟](/ar/reviews/yesstyle-korean-serum-ar)."
         ]
       },
       {
@@ -388649,7 +388719,7 @@ const reviewsChunk3: unknown[] = [
           "A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.",
+          "caption": "Preço da caixa em blackskullusa.com.br e valor real medido na sacola com o CECILIA10 em 05/12/2026.",
           "headers": [
             "Preço",
             "Caixa de 12",
@@ -388658,16 +388728,16 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Preço do site",
-              "R$ 79,90",
-              "R$ 6,66",
-              "R$ 0,55"
+              "Preço do site (de R$ 99,90)",
+              "R$ 89,90",
+              "R$ 7,49",
+              "R$ 0,62"
             ],
             [
-              "Com o código CECILIA10",
-              "R$ 71,91",
-              "R$ 5,99",
-              "R$ 0,50"
+              "Na sacola com CECILIA10",
+              "R$ 80,91",
+              "R$ 6,74",
+              "R$ 0,56"
             ]
           ]
         },
@@ -388699,7 +388769,9 @@ const reviewsChunk3: unknown[] = [
           "A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1628,
@@ -388992,6 +389064,9 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      },
+      {
+        "slug": "black-skull-e-boa"
       }
     ],
     "contentSections": [
@@ -389036,7 +389111,7 @@ const reviewsChunk3: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 01/12, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo.",
+          "caption": "Preços do site em 05/12/2026, sem frete. Por porção e por tablete: preço dividido pelas porções e pelos tabletes do rótulo.",
           "headers": [
             "Item",
             "Pote de 60 tabletes",
@@ -389071,17 +389146,17 @@ const reviewsChunk3: unknown[] = [
             [
               "Preço de venda",
               "R$ 34,90",
-              "R$ 39,90"
+              "R$ 44,90 (de R$ 49,90)"
             ],
             [
               "Preço por porção",
               "R$ 1,16",
-              "R$ 0,67"
+              "R$ 0,75"
             ],
             [
               "Preço por tablete",
               "R$ 0,58",
-              "R$ 0,33"
+              "R$ 0,37"
             ]
           ]
         },
@@ -389126,7 +389201,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Preço com o código CECILIA10",
         "paragraphs": [
-          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 31,41, ou R$ 1,05 por porção; o de 120, a R$ 35,91, ou R$ 0,60 por porção; e o kit, a R$ 61,31, ou R$ 0,68 por porção. É conta feita sobre o preço da loja, não um carrinho testado.",
+          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Na sacola testada em 05/12/2026, o pote de 120 tabletes caiu de R$ 44,90 para **R$ 40,41** (R$ 0,67 por porção de 2 tabletes); pela mesma regra de 10%, o pote de 60 sai a R$ 31,41 (R$ 1,05 por porção) e o kit de três potes de 60 a R$ 61,31 (R$ 0,68 por porção).",
           "Para usar, digite CECILIA10 no campo “Cupom de Desconto” da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull)."
         ]
       },
@@ -389148,7 +389223,9 @@ const reviewsChunk3: unknown[] = [
           "Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1630,
@@ -400876,7 +400953,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Quem busca protetor coreano costuma pegar o mais famoso. Só que os dois Relief Sun têm destaques diferentes. O de 2026 tem textura cremosa, e a página o indica para todas as peles, em especial seca, desidratada e sensível. O Aqua-fresh tem textura entre matte e luminoso, e a página o indica para todas as peles, em especial oleosa e mista.",
           "A textura de sérum da SKIN1004 aparece com indicação para seca, desidratada, normal e sensível. A aquosa, da ROUND LAB, para seca, desidratada, mista e sensível. Nenhuma das duas cita pele oleosa.",
-          "Se a sua pele é oleosa, a página indica o Aqua-fresh ou o bastão TOCOBO Cotton Soft, que serve a todas as peles, inclusive a oleosa. Na dúvida sobre a sua pele, procure um dermatologista."
+          "Se a sua pele é oleosa, a página indica o Aqua-fresh ou o bastão TOCOBO Cotton Soft, que serve a todas as peles, inclusive a oleosa. Na dúvida sobre a sua pele, procure um dermatologista.",
+          "O protetor fecha a rotina da manhã. Antes dele vem o sérum: para escolher o seu, veja [Sérum coreano: qual escolher e onde comprar?](/reviews/serum-coreano-qual-escolher)."
         ]
       },
       {
@@ -400905,9 +400983,9 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Vale pedir do exterior?",
         "paragraphs": [
-          "Nesta simulação, que é nossa e não da loja, a YesStyle fica fora do Remessa Conforme e o ICMS é de 20%. Com o Relief Sun em oferta, a R$ 94,12, e o frete de US$ 15 convertido pelo câmbio da loja (US$ 80 = R$ 445), que dá R$ 83,44, o pedido de um item soma R$ 177,56. O Imposto de Importação de 60% dá R$ 106,54, e o ICMS de 20% soma mais R$ 71,02. Total: R$ 355,12. A alíquota do ICMS vai de 17% a 20%, conforme o estado de destino.",
-          "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 435,80. Com ICMS de 20%, o que se paga na chegada é igual ao produto e ao frete juntos: o pedido dobra.",
-          "A política da YesStyle diz que o Imposto de Importação volta em crédito na loja, com comprovante enviado em até 30 dias. Ela não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
+          "Nesta simulação, que é nossa e não da loja, a YesStyle fica fora do Remessa Conforme e o ICMS é de 20%. Com o Relief Sun em oferta, a R$ 94,12, e o frete Standard de R$ 90, que a loja cobra em pedidos abaixo de R$ 445, o pedido de um item soma R$ 184,12. O Imposto de Importação de 60% dá R$ 110,47, e o ICMS de 20% soma mais R$ 73,65. Total: R$ 368,24. A alíquota do ICMS vai de 17% a 20%, conforme o estado de destino.",
+          "Com o Relief Sun de tabela, a R$ 134,46, o total sobe para R$ 448,93. Com ICMS de 20%, o que se paga na chegada é igual ao produto e ao frete juntos: o pedido dobra.",
+          "Pela política da YesStyle, você pode pedir crédito na loja pelas cobranças alfandegárias elegíveis, com o comprovante enviado em até 30 dias. A política não cita o ICMS. Para o prazo e o frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
           "Leitura nossa: um protetor sozinho não compensa essa conta. Vale pedir de fora num pedido com outros itens, ou quando você quer exatamente aquela fórmula.",
           "Prefere comprar com envio nacional? Estas três marcas têm protetor com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 04/12. Nenhuma é melhor que as outras; escolha pelo que você procura."
         ],
@@ -401124,7 +401202,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "People looking for a Korean sunscreen tend to grab the most famous one. But the two Relief Suns are for different skin types. The 2026 version has a creamy texture, and the page recommends it for all skin types, especially dry, dehydrated and sensitive. The Aqua-fresh has a texture between matte and dewy, and the page recommends it for all skin types, especially oily and combination.",
           "The SKIN1004 serum texture is listed for dry, dehydrated, normal and sensitive skin. The watery ROUND LAB one is listed for dry, dehydrated, combination and sensitive. Neither mentions oily skin.",
-          "If your skin is oily, the page points to the Aqua-fresh or the TOCOBO Cotton Soft stick, which is listed for all skin types, oily included. If you are unsure about your skin, see a dermatologist."
+          "If your skin is oily, the page points to the Aqua-fresh or the TOCOBO Cotton Soft stick, which is listed for all skin types, oily included. If you are unsure about your skin, see a dermatologist.",
+          "Sunscreen closes the morning routine. Before it comes serum: to choose yours, see [Korean serum: which one to choose and where to buy?](/en/reviews/korean-serum-which-one-to-choose)."
         ]
       },
       {
@@ -401371,7 +401450,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Quien busca protector coreano suele elegir el más famoso. Pero los dos Relief Sun son para pieles distintas. El de 2026 tiene textura cremosa, y la página lo indica para todo tipo de piel, en especial seca, deshidratada y sensible. El Aqua-fresh tiene textura entre matte y luminosa, y la página lo indica para todo tipo de piel, en especial grasa y mixta.",
           "La textura de sérum de SKIN1004 aparece con indicación para piel seca, deshidratada, normal y sensible. La acuosa, de ROUND LAB, para seca, deshidratada, mixta y sensible. Ninguna de las dos menciona la piel grasa.",
-          "Si tu piel es grasa, la página indica el Aqua-fresh o el stick TOCOBO Cotton Soft, que sirve para todo tipo de piel, incluida la grasa. Si tienes dudas sobre tu piel, consulta a un dermatólogo."
+          "Si tu piel es grasa, la página indica el Aqua-fresh o el stick TOCOBO Cotton Soft, que sirve para todo tipo de piel, incluida la grasa. Si tienes dudas sobre tu piel, consulta a un dermatólogo.",
+          "El protector cierra la rutina de la mañana. Antes va el sérum: para elegir el tuyo, mira [Sérum coreano: ¿cuál elegir y dónde comprarlo?](/es/reviews/serum-coreano-cual-elegir)."
         ]
       },
       {
@@ -401610,7 +401690,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Quand on cherche une crème solaire coréenne, on prend souvent la plus célèbre. Mais les deux Relief Sun ne sont pas pour les mêmes peaux. Celui de 2026 a une texture crémeuse, et la fiche l'indique pour tous les types de peau, surtout sèche, déshydratée et sensible. L'Aqua-fresh a une texture entre mate et lumineuse, et la fiche l'indique pour tous les types de peau, surtout grasse et mixte.",
           "La texture de sérum de SKIN1004 est indiquée pour les peaux sèches, déshydratées, normales et sensibles. L'aqueuse, de ROUND LAB, pour les peaux sèches, déshydratées, mixtes et sensibles. Aucune des deux ne cite la peau grasse.",
-          "Si votre peau est grasse, la fiche oriente vers l'Aqua-fresh ou le stick TOCOBO Cotton Soft, indiqué pour tous les types de peau, y compris grasse. En cas de doute sur votre peau, consultez un dermatologue."
+          "Si votre peau est grasse, la fiche oriente vers l'Aqua-fresh ou le stick TOCOBO Cotton Soft, indiqué pour tous les types de peau, y compris grasse. En cas de doute sur votre peau, consultez un dermatologue.",
+          "La crème solaire clôt la routine du matin. Avant elle vient le sérum : pour choisir le vôtre, voyez [Sérum coréen : lequel choisir et où l'acheter ?](/fr/reviews/serum-coreen-lequel-choisir)."
         ]
       },
       {
@@ -401860,7 +401941,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Wer koreanischen Sonnenschutz sucht, greift meist zum bekanntesten. Nur sind die beiden Relief Sun für unterschiedliche Haut gedacht. Die Version von 2026 hat eine cremige Textur, und die Seite nennt sie für alle Hauttypen, besonders für trockene, dehydrierte und empfindliche Haut. Der Aqua-fresh hat eine Textur zwischen matt und leuchtend, und die Seite nennt ihn für alle Hauttypen, besonders für fettige und Mischhaut.",
           "Die Serum-Textur von SKIN1004 steht mit der Angabe für trockene, dehydrierte, normale und empfindliche Haut auf der Seite. Die wässrige von ROUND LAB für trockene, dehydrierte, Misch- und empfindliche Haut. Keine der beiden nennt fettige Haut.",
-          "Bei fettiger Haut nennt die Seite den Aqua-fresh oder den Stick TOCOBO Cotton Soft, der für alle Hauttypen gedacht ist, auch für fettige. Bei Unsicherheit über Ihre Haut fragen Sie eine Hautärztin oder einen Hautarzt."
+          "Bei fettiger Haut nennt die Seite den Aqua-fresh oder den Stick TOCOBO Cotton Soft, der für alle Hauttypen gedacht ist, auch für fettige. Bei Unsicherheit über Ihre Haut fragen Sie eine Hautärztin oder einen Hautarzt.",
+          "Der Sonnenschutz beschließt die Morgenroutine. Davor kommt das Serum: Welches zu Ihnen passt, lesen Sie in [Koreanisches Serum: welches passt und wo kaufen?](/de/reviews/koreanisches-serum-welches)."
         ]
       },
       {
@@ -402099,7 +402181,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Chi cerca una protezione solare coreana di solito prende la più famosa. Ma i due Relief Sun sono per pelli diverse. Quello del 2026 ha una texture cremosa, e la pagina lo indica per tutti i tipi di pelle, soprattutto secca, disidratata e sensibile. L'Aqua-fresh ha una texture tra opaca e luminosa, e la pagina lo indica per tutti i tipi di pelle, soprattutto grassa e mista.",
           "La texture da siero di SKIN1004 compare con indicazione per pelle secca, disidratata, normale e sensibile. Quella acquosa, di ROUND LAB, per secca, disidratata, mista e sensibile. Nessuna delle due cita la pelle grassa.",
-          "Se la tua pelle è grassa, la pagina indica l'Aqua-fresh o lo stick TOCOBO Cotton Soft, adatto a tutti i tipi di pelle, anche grassa. Se hai dubbi sulla tua pelle, rivolgiti a un dermatologo."
+          "Se la tua pelle è grassa, la pagina indica l'Aqua-fresh o lo stick TOCOBO Cotton Soft, adatto a tutti i tipi di pelle, anche grassa. Se hai dubbi sulla tua pelle, rivolgiti a un dermatologo.",
+          "La protezione solare chiude la routine del mattino. Prima viene il siero: per scegliere il tuo, leggi [Siero coreano: quale scegliere e dove comprarlo?](/it/reviews/siero-coreano-quale-scegliere)."
         ]
       },
       {
@@ -402338,7 +402421,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "한국 선크림을 찾는 사람은 보통 가장 유명한 제품부터 집습니다. 그런데 Relief Sun 두 가지는 맞는 피부가 다릅니다. 2026년 버전은 크림 제형이고, 페이지는 모든 피부에 권하며 특히 건성, 수분 부족, 민감성 피부를 꼽습니다. Aqua-fresh는 매트와 윤기의 중간 제형이고, 모든 피부에 권하며 특히 지성과 복합성 피부를 꼽습니다.",
           "SKIN1004의 세럼 제형은 건성, 수분 부족, 보통, 민감성 피부에 표시되어 있습니다. ROUND LAB의 물 같은 제형은 건성, 수분 부족, 복합성, 민감성 피부입니다. 두 제품 모두 지성 피부는 언급하지 않습니다.",
-          "피부가 지성이라면 페이지가 권하는 쪽은 Aqua-fresh, 또는 지성을 포함한 모든 피부에 맞는다는 TOCOBO Cotton Soft 선스틱입니다. 내 피부가 어떤지 헷갈린다면 피부과 전문의와 상담하세요."
+          "피부가 지성이라면 페이지가 권하는 쪽은 Aqua-fresh, 또는 지성을 포함한 모든 피부에 맞는다는 TOCOBO Cotton Soft 선스틱입니다. 내 피부가 어떤지 헷갈린다면 피부과 전문의와 상담하세요.",
+          "선크림은 아침 루틴의 마지막 단계입니다. 그 앞에는 세럼이 옵니다. 내게 맞는 세럼을 고르려면 [한국 세럼, 뭘 고를까? 고르는 법과 살 곳](/ko/reviews/yesstyle-korean-serum-ko)을 보세요."
         ]
       },
       {
@@ -402577,7 +402661,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "韓国の日焼け止めを探す人は、たいていいちばん有名なものを選びます。ただ、2つのRelief Sunは向く肌が違います。2026年版はクリームタイプで、ページはすべての肌にすすめたうえで、とくに乾燥・水分不足・敏感肌を挙げています。Aqua-freshはマットとツヤの中間のテクスチャーで、すべての肌にすすめたうえで、とくに脂性肌と混合肌を挙げています。",
           "SKIN1004の美容液タイプは、乾燥・水分不足・普通・敏感肌と書かれています。ROUND LABの水のようなタイプは、乾燥・水分不足・混合・敏感肌です。どちらも脂性肌には触れていません。",
-          "肌が脂性なら、ページがすすめているのはAqua-freshか、脂性肌を含むすべての肌に合うとされるTOCOBO Cotton Softのスティックです。自分の肌に迷うときは、皮膚科医に相談してください。"
+          "肌が脂性なら、ページがすすめているのはAqua-freshか、脂性肌を含むすべての肌に合うとされるTOCOBO Cotton Softのスティックです。自分の肌に迷うときは、皮膚科医に相談してください。",
+          "日焼け止めは朝のルーティンの仕上げです。その前に使うのが美容液で、自分に合う1本は[韓国の美容液、どれを選ぶ？買える場所も解説](/ja/reviews/yesstyle-korean-serum-ja)で選べます。"
         ]
       },
       {
@@ -402819,7 +402904,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "想買韓國防曬的人，常常直接選最有名的那一款。但兩款 Relief Sun 適合的膚質並不一樣。2026 版質地偏乳霜，頁面建議所有膚質使用，尤其是乾性、缺水與敏感肌。Aqua-fresh 的質地介於霧面與光澤之間，頁面建議所有膚質使用，尤其是油性與混合肌。",
           "SKIN1004 的精華質地，頁面標示適合乾性、缺水、中性與敏感肌。ROUND LAB 的水感質地，則標示適合乾性、缺水、混合與敏感肌。兩款都沒有提到油性肌。",
-          "如果你是油性肌，頁面建議的是 Aqua-fresh，或是適合所有膚質（包括油性）的 TOCOBO Cotton Soft 防曬棒。不確定自己的膚質時，請諮詢皮膚科醫師。"
+          "如果你是油性肌，頁面建議的是 Aqua-fresh，或是適合所有膚質（包括油性）的 TOCOBO Cotton Soft 防曬棒。不確定自己的膚質時，請諮詢皮膚科醫師。",
+          "防曬為早晨的保養流程收尾。在它之前是精華：想挑適合自己的一款，請看 [韓國精華怎麼選？YesStyle 六款熱賣精華比較](/zh-hant/reviews/yesstyle-korean-serum-zh-hant)。"
         ]
       },
       {
@@ -403062,7 +403148,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "想买韩国防晒的人，常常直接选最有名的那一款。但两款 Relief Sun 适合的肤质并不一样。2026 版质地偏乳霜，页面推荐所有肤质使用，尤其是干性、缺水与敏感肌。Aqua-fresh 的质地介于哑光与光泽之间，页面推荐所有肤质使用，尤其是油性与混合肌。",
           "SKIN1004 的精华质地，页面标示适合干性、缺水、中性与敏感肌。ROUND LAB 的水感质地，则标示适合干性、缺水、混合与敏感肌。两款都没有提到油性肌。",
-          "如果你是油性肌，页面推荐的是 Aqua-fresh，或是适合所有肤质（包括油性）的 TOCOBO Cotton Soft 防晒棒。不确定自己的肤质时，请咨询皮肤科医生。"
+          "如果你是油性肌，页面推荐的是 Aqua-fresh，或是适合所有肤质（包括油性）的 TOCOBO Cotton Soft 防晒棒。不确定自己的肤质时，请咨询皮肤科医生。",
+          "防晒是早晨护肤的最后一步。在它之前先涂精华：想挑适合自己的那一款，请看[韩国精华怎么选？YesStyle 六款热卖精华对比](/zh-hans/reviews/yesstyle-korean-serum-zh-hans)。"
         ]
       },
       {
@@ -403305,7 +403392,8 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "من يبحث عن واقٍ شمسي كوري يختار عادةً الأشهر. لكن واقيَي Relief Sun مخصصان لبشرتين مختلفتين. فإصدار 2026 قوامه كريمي، وتوصي به الصفحة لجميع أنواع البشرة، وبخاصة الجافة والمفتقرة إلى الترطيب والحساسة. أما Aqua-fresh فقوامه بين المطفي واللامع، وتوصي به الصفحة لجميع أنواع البشرة، وبخاصة الدهنية والمختلطة.",
           "قوام السيروم من SKIN1004 يظهر في الصفحة مع توصية للبشرة الجافة والمفتقرة إلى الترطيب والعادية والحساسة. والقوام المائي من ROUND LAB للجافة والمفتقرة إلى الترطيب والمختلطة والحساسة. ولا تذكر أي منهما البشرة الدهنية.",
-          "إن كانت بشرتك دهنية، فالصفحة ترشّح Aqua-fresh أو ستيك TOCOBO Cotton Soft الموجه إلى جميع أنواع البشرة بما فيها الدهنية. وإن ساورك شك في نوع بشرتك، فاستشر طبيب الجلدية."
+          "إن كانت بشرتك دهنية، فالصفحة ترشّح Aqua-fresh أو ستيك TOCOBO Cotton Soft الموجه إلى جميع أنواع البشرة بما فيها الدهنية. وإن ساورك شك في نوع بشرتك، فاستشر طبيب الجلدية.",
+          "الواقي الشمسي يختم روتين الصباح. وقبله يأتي السيروم: للاختيار بينها، اقرأ [السيروم الكوري: أيّها تختار وأين تشتريه؟](/ar/reviews/yesstyle-korean-serum-ar)."
         ]
       },
       {
@@ -403348,6 +403436,2708 @@ const reviewsChunk3: unknown[] = [
           "ما هو PA++++؟ هو مقياس الحماية من الأشعة فوق البنفسجية UVA المستخدم في الواقيات الكورية، وتدل علاماته الأربع على أعلى مستوى.",
           "هل تغيّرت تركيبة Relief Sun؟ تقول صفحة إصدار 2026 إن التركيبة هي نفسها في Rice + Probiotics، وإن العبوة وحدها تغيّرت.",
           "هل تشحن YesStyle إلى بلدي؟ يعتمد ذلك على البلد. افتح Shopping Notes في أسفل صفحة المنتج: القائمة تعرض الدول التي لا تستقبل ذلك المنتج. ولا تظهر أي دولة عربية في القوائم الست، بينما تظهر كندا وتركيا في جميعها.",
+          "كيف أستخدم CECILIA010؟ عند الدفع، ألصق رمز المكافأة في حقل Reward Code. يمنح 5% على أول طلب و2% على الطلبات التالية للمنتجات المؤهلة. اقرأ المزيد في [شرح استخدام CECILIA010](/ar/reviews/yesstyle-reward-code-cecilia010-ar) وفي [صفحة YesStyle](/ar/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1677,
+    "slug": "serum-coreano-qual-escolher",
+    "locale": "pt",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Sérum coreano: qual escolher e onde comprar?",
+    "seoTitle": "Sérum coreano: qual escolher e onde comprar?",
+    "type": "Guia de Produto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Hidratar, acalmar, uniformizar o tom ou usar retinal: cada sérum coreano serve a uma necessidade. Compare seis mais vendidos da YesStyle e quanto custa importar um frasco.",
+    "metaDescription": "O código de recompensa CECILIA010 dá 5% na primeira compra da YesStyle. Veja qual sérum coreano combina com o que a sua pele pede.",
+    "publishedAt": "5 de dezembro de 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-pt.webp",
+    "imageAlt": "Painel verde com o logo da YesStyle, a pergunta «Sérum coreano: qual escolher?» e o código de recompensa CECILIA010, ao lado de fotos de séruns da YesStyle.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Confira a entrega para o seu endereço e cole o código de recompensa CECILIA010 no campo Reward Code para ver o desconto nos itens elegíveis.",
+      "label": "Ir para a YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Fontes oficiais, sem compra pessoal. Podemos receber comissão pelos links e pelo código de recompensa CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "protetor-solar-coreano-qual-escolher"
+      },
+      {
+        "slug": "k-beauty-o-que-e-onde-comprar"
+      },
+      {
+        "slug": "yesstyle-entrega-no-brasil-e-portugal"
+      },
+      {
+        "slug": "codigo-cecilia010-yesstyle-como-usar"
+      },
+      {
+        "slug": "simple-organic-vitamina-c-ou-niacinamida"
+      },
+      {
+        "slug": "solucao-pdrn-simple-organic"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você já escolheu o sérum e vai comprar outros itens na YesStyle: confira quanto o frete e os impostos somam ao pedido.",
+        "Você já escolheu o ingrediente que procura e a página do item confirma que ele chega ao seu país."
+      ],
+      "skipIf": [
+        "Você quer um só sérum e não quer pagar o Imposto de Importação e o ICMS na chegada, que somam quase o valor do pedido.",
+        "Você quer tratar uma condição de pele: nesse caso, fale com um dermatologista antes de escolher.",
+        "Você precisa do sérum nesta semana, porque a entrega internacional leva de 21 a 25 dias úteis."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para hidratar pele seca ou sensível, o IUNIK Beta-Glucan. Para pele oleosa, o JUMISO Niacinamide 20. Para quem procura retinal, o celimax Retinal Shot, de 15 ml, com 0,1% e uso à noite. Os três estão na YesStyle, onde o código de recompensa CECILIA010 dá 5% na primeira compra e 2% nas seguintes."
+        ]
+      },
+      {
+        "heading": "Os seis lado a lado",
+        "paragraphs": [
+          "São seis séruns coreanos da lista de mais vendidos de sérum da YesStyle, com a indicação de uso que cada página traz. A tabela traz o preço de tabela de cada um, o preço por ml calculado sobre ele e a oferta relâmpago que a página mostrava."
+        ],
+        "comparisonTable": {
+          "caption": "O preço por ml usa o preço de tabela. A oferta relâmpago muda a qualquer hora.",
+          "headers": [
+            "Produto",
+            "Tamanho",
+            "Preço de tabela",
+            "Por ml (tabela)",
+            "Oferta lida em 05/12",
+            "Ingrediente principal",
+            "Para quem a página indica"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "R$ 142,56",
+              "R$ 2,85",
+              "R$ 128,30",
+              "Betaglucana; dez ingredientes, sem fragrância nem álcool",
+              "Todas as peles, inclusive seca, sensível e oleosa"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "R$ 193,59",
+              "R$ 1,94",
+              "R$ 174,23",
+              "Extrato de centella; sete ingredientes",
+              "Todas as peles, em especial seca e sensível"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "R$ 151,47",
+              "R$ 3,79",
+              "R$ 136,32",
+              "Niacinamida a 20% e ácido tranexâmico",
+              "Todas as peles, inclusive oleosa e mista"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "R$ 158,76",
+              "R$ 5,29",
+              "R$ 134,95",
+              "Água de espinheiro-marítimo, niacinamida e ácido tranexâmico; a vitamina C vem depois na lista",
+              "Todas as peles, inclusive sensível"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "R$ 120,69",
+              "R$ 2,41",
+              "R$ 108,62",
+              "PDRN de salmão, seis peptídeos e cafeína",
+              "Todas as peles, pela marca"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "R$ 128,16",
+              "R$ 8,54",
+              "R$ 102,52",
+              "Retinal a 0,1%, peptídeos e pantenol",
+              "Uso à noite; a página pede protetor solar de manhã"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Por ml, o mais barato é o SKIN1004 Madagascar Centella, a R$ 1,94, mas o frasco tem 100 ml e custa R$ 193,59 de tabela. O celimax tem o maior preço por ml da lista, R$ 8,54, e também o menor frasco, de 15 ml.",
+          "Nas listas de países sem envio, o Brasil não aparece em nenhum dos seis. A Turquia aparece em todos. Antes de comprar, abra o link Shopping Notes no fim da página do produto. Para o básico de K-beauty antes de escolher, leia [K-Beauty: o que é e onde comprar](/reviews/k-beauty-o-que-e-onde-comprar)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "Frasco do IUNIK Beta-Glucan Power Moisture Serum, 50 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "Frasco do SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "Frasco do JUMISO Niacinamide 20 Serum, 40 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Frasco do Dr. Althea Vitamin C Boosting Serum, 30 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "Frasco do NIDA Salmon PDRN Peptide Serum, 50 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "Frasco do celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, na página da YesStyle. Foto: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Foto: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "Qual sérum para cada necessidade?",
+        "paragraphs": [
+          "No IUNIK, o destaque é a betaglucana, e a página o indica para pele seca, sensível e oleosa. A centella do SKIN1004 aparece com indicação para seca e sensível. O JUMISO traz niacinamida a 20% com ácido tranexâmico, e a página indica para pele oleosa e mista.",
+          "O Dr. Althea tem água de espinheiro-marítimo, niacinamida e ácido tranexâmico no começo da lista, e a vitamina C aparece depois. O NIDA tem PDRN de salmão e seis peptídeos, e a marca o indica para todos os tipos de pele. O celimax é o único da lista com retinal, e a página pede uso à noite.",
+          "Se a sua pele é seca ou sensível, o mais direto é começar pela betaglucana ou pela centella. Se é oleosa, pela niacinamida. O retinal fica para depois, e pede mais cuidado, como explica a seção de rotina."
+        ]
+      },
+      {
+        "heading": "Concentração no nome: o que quer dizer",
+        "paragraphs": [
+          "Alguns nomes trazem um número, e ele soa como promessa. Vale ler o que o número quer dizer em cada página, porque ele nem sempre se refere à mesma coisa.",
+          "O JUMISO Niacinamide 20 leva 20% de niacinamida, e a página diz isso.",
+          "O SKIN1004 Centella Asiatica 100 traz o número 100 no nome, e a página fala em 100% de extrato de centella como ingrediente principal. O 100 faz parte do nome: a lista tem sete ingredientes, começa por água, glicerina e butilenoglicol, e o extrato de centella vem em quarto lugar.",
+          "O celimax Retinal Shot traz retinal a 0,1%, e esse número está impresso na lista de ingredientes, não só no nome.",
+          "O NIDA traz 10.000 ppm de PDRN de salmão, no rótulo e no site da marca. Ppm quer dizer partes por milhão."
+        ]
+      },
+      {
+        "heading": "Como encaixar na rotina",
+        "paragraphs": [
+          "O sérum entra depois da limpeza e do tônico, e antes do hidratante, que é a ordem que as páginas indicam. Comece por um só: se você misturar três de uma vez, fica difícil saber o que causou uma reação.",
+          "O celimax pede uso à noite, e a página pede protetor solar de manhã. Para escolher o protetor, veja [o guia de protetor solar coreano](/reviews/protetor-solar-coreano-qual-escolher).",
+          "Retinal não é para todo mundo. Na gravidez, na amamentação ou com pele sensível, fale com o médico ou o dermatologista antes de usar. Na dúvida sobre a sua pele, procure um dermatologista."
+        ]
+      },
+      {
+        "heading": "Vale pedir do exterior?",
+        "paragraphs": [
+          "A conta a seguir é uma simulação nossa, não da loja. Com o IUNIK de 50 ml pelo preço de tabela, R$ 142,56, e o frete Standard de R$ 90, que a loja cobra em pedidos abaixo de R$ 445, o pedido de um item soma R$ 232,56.",
+          "A YesStyle fica fora do Remessa Conforme. O Imposto de Importação de 60% dá R$ 139,54, e o ICMS, que é cobrado por dentro, dá R$ 93,03 com alíquota de 20%. Total: R$ 465,13. Nesse caso, o que se paga na chegada é igual ao produto e ao frete juntos, e o pedido dobra. Com 17% de ICMS, a alíquota mais baixa, o ICMS cai para R$ 76,21 e o total para R$ 448,31. A alíquota vai de 17% a 20%, dependendo do estado de destino.",
+          "Pela política da YesStyle, você pode pedir crédito na loja pelas cobranças alfandegárias elegíveis, com o comprovante enviado em até 30 dias. A política não cita o ICMS. Nesta simulação, um frasco de R$ 142,56 chega a R$ 465,13. Para um sérum só, compare esse total com uma opção de envio nacional; pedir de fora compensa mais num pedido com outros itens, ou quando a fórmula é exatamente a que você quer. Para prazo e frete de cada país, leia [YesStyle: entrega no Brasil e em Portugal](/reviews/yesstyle-entrega-no-brasil-e-portugal).",
+          "Prefere comprar com envio nacional? Estas três marcas têm sérum com entrega no Brasil. Os preços são os das páginas de cada marca, lidos em 05/12. Compare as três pelo ingrediente que procura."
+        ],
+        "bullets": [
+          "[Simple Organic Ultra Sérum Niacinamida, 30 ml](/cupons/simple-organic): para quem busca niacinamida. R$ 69,00, ou R$ 65,55 com o código S-EMCASACOMCECILIA (5%).",
+          "[L'Amazonie Sérum Vitamina C20, 30 ml](/cupons/lamazonie): para quem busca vitamina C. R$ 289,00, ou R$ 254,32 com o código CECILIA (12%), na página da loja.",
+          "[Cicatribem Sérum Facial PDRN com Exossomos, 30 ml](/cupons/cicatribem): para quem busca PDRN. R$ 159,90, ou R$ 143,91 com o código EMCASACOMCECILIA (10%)."
+        ],
+        "postParagraphs": [
+          "A L'Amazonie tem também um kit com dois séruns, a R$ 397,00 na página, ou R$ 198,50 cada. Os guias das três marcas estão em [Creamy, Simple Organic ou L'Amazonie](/reviews/creamy-simple-organic-ou-lamazonie), [Simple Organic: vitamina C ou niacinamida](/reviews/simple-organic-vitamina-c-ou-niacinamida), [a solução de PDRN da Simple Organic](/reviews/solucao-pdrn-simple-organic) e [o sérum de vitamina C20 da L'Amazonie](/reviews/serum-vitamina-c20-lamazonie)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual sérum coreano serve para pele oleosa? A página do JUMISO Niacinamide 20 indica todas as peles, inclusive oleosa e mista.",
+          "Qual serve para pele seca ou sensível? A página do IUNIK Beta-Glucan indica seca, sensível e oleosa. A do SKIN1004 Centella indica, em especial, seca e sensível.",
+          "Posso usar dois séruns juntos? Comece por um só, para saber o que a pele aceita. Se quiser combinar dois, um dermatologista ajuda a escolher.",
+          "Retinal e vitamina C na mesma rotina? Não recomendamos combinar os dois sem orientação de um dermatologista. Na gravidez, na amamentação ou com pele sensível, fale com o médico antes do retinal.",
+          "O que é PDRN? É a sigla de polidesoxirribonucleotídeo, um fragmento de DNA. No NIDA, a página diz que ele vem de salmão.",
+          "Como usar o CECILIA010? No checkout, cole o código de recompensa no campo Reward Code. Ele dá 5% na primeira compra e 2% nas seguintes, em itens elegíveis. Veja o [passo a passo do CECILIA010](/reviews/codigo-cecilia010-yesstyle-como-usar) e a [página da YesStyle](/cupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1678,
+    "slug": "korean-serum-which-one-to-choose",
+    "locale": "en",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Korean serum: which one to choose and where to buy?",
+    "seoTitle": "Korean serum: which one to choose and where to buy?",
+    "type": "Product Guide",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Hydrate, soothe, even out tone or try retinal: each Korean serum does a different job. Compare six YesStyle bestsellers and see what ordering a single bottle abroad costs.",
+    "metaDescription": "Reward Code CECILIA010 gives 5% off your first YesStyle order. See which Korean serum matches what your skin needs.",
+    "publishedAt": "December 5, 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-en.webp",
+    "imageAlt": "Green panel with the YesStyle logo, the question “Korean serum: which one?” and Reward Code CECILIA010, next to photos of the IUNIK and SKIN1004 serums.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Check the price and delivery of each item in your bag, estimate shipping for your address and paste Reward Code CECILIA010 in the Reward Code field.",
+      "label": "Go to YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Official sources, no personal purchase. We may earn a commission via links and Reward Code CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "korean-sunscreen-which-one-to-choose"
+      },
+      {
+        "slug": "k-beauty-trend-explained-where-to-buy"
+      },
+      {
+        "slug": "yesstyle-shipping-us-uk-canada-australia"
+      },
+      {
+        "slug": "yesstyle-reward-code-coupon-cecilia010"
+      },
+      {
+        "slug": "is-yesstyle-worth-it"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "You have already picked your serum and will add other items to the same YesStyle order, so shipping and any customs fees weigh less.",
+        "You know which ingredient you want, and the item page confirms it ships to your country."
+      ],
+      "skipIf": [
+        "You want a single serum and do not want to pay for shipping below the free-shipping minimum or any import fees in your country.",
+        "You want to treat a skin condition: in that case, talk to a dermatologist before choosing.",
+        "You need the serum this week, because international delivery takes days or weeks depending on the country."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Quick answer",
+        "paragraphs": [
+          "For dry or sensitive skin, the IUNIK Beta-Glucan serum. For oily skin, the JUMISO Niacinamide 20. For anyone looking for retinal, the celimax Retinal Shot, 15 ml, with 0.1% and night use. All three are on YesStyle, where Reward Code CECILIA010 gives 5% off your first purchase and 2% off later ones."
+        ]
+      },
+      {
+        "heading": "The six side by side",
+        "paragraphs": [
+          "Six Korean serums from YesStyle’s serum bestseller list, with the use each page recommends. The table shows each one’s list price, the price per ml calculated from it, and the flash-sale price the page showed. Prices are in US dollars, for delivery to the United States, and they change with the delivery country."
+        ],
+        "comparisonTable": {
+          "caption": "Price per ml uses the list price. The flash-sale price can change at any time. Prices checked for delivery to the United States.",
+          "headers": [
+            "Product",
+            "Size",
+            "List price",
+            "Per ml (list)",
+            "Sale price on Dec 5",
+            "Main ingredient",
+            "Who the page recommends it for"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21.00",
+              "US$ 0.42",
+              "US$ 15.00",
+              "Beta-glucan; ten ingredients, no fragrance or alcohol",
+              "All skin types, including dry, sensitive and oily"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23.90",
+              "US$ 0.24",
+              "US$ 14.50",
+              "Centella extract; seven ingredients",
+              "All skin types, especially dry and sensitive"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24.00",
+              "US$ 0.60",
+              "US$ 21.60",
+              "20% niacinamide and tranexamic acid",
+              "All skin types, including oily and combination"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27.35",
+              "US$ 0.91",
+              "US$ 23.25",
+              "Sea buckthorn water, niacinamide and tranexamic acid; vitamin C comes later in the list",
+              "All skin types, including sensitive"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18.30",
+              "US$ 0.37",
+              "US$ 16.47",
+              "Salmon PDRN, six peptides and caffeine",
+              "All skin types, according to the brand"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24.00",
+              "US$ 1.60",
+              "US$ 19.20",
+              "0.1% retinal, peptides and panthenol",
+              "Night use; the page asks for sunscreen in the morning"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Per ml, the cheapest is the SKIN1004 Madagascar Centella, at US$ 0.24, though the bottle holds 100 ml and costs US$ 23.90 at list price. The celimax has the highest price per ml on the list, US$ 1.60, and also the smallest bottle, 15 ml.",
+          "In the lists of countries without shipping, none of the main countries this site covers appears for any of the six. Turkey appears on all of them. Before buying, open the Shopping Notes link at the bottom of the product page. For K-beauty basics before choosing, read [K-Beauty: what it is and where to buy](/en/reviews/k-beauty-trend-explained-where-to-buy)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "IUNIK Beta-Glucan Power Moisture Serum bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule bottle, 100 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "JUMISO Niacinamide 20 Serum bottle, 40 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Dr. Althea Vitamin C Boosting Serum bottle, 30 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "NIDA Salmon PDRN Peptide Serum bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "celimax The Vita-A Retinal Shot Tightening Booster bottle, 15 ml, on the YesStyle page. Photo: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Photo: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "Which serum for which need?",
+        "paragraphs": [
+          "With the IUNIK, the highlight is beta-glucan, and the page recommends it for dry, sensitive and oily skin. The SKIN1004 centella is listed for dry and sensitive skin. The JUMISO has 20% niacinamide with tranexamic acid, and the page recommends it for oily and combination skin.",
+          "The Dr. Althea lists sea buckthorn water, niacinamide and tranexamic acid at the start, with vitamin C coming later. The NIDA has salmon PDRN and six peptides, and the brand says it suits all skin types. The celimax is the only one on the list with retinal, and the page asks for night use.",
+          "If your skin is dry or sensitive, the most direct route is to start with beta-glucan or centella. If it is oily, with niacinamide. Retinal can wait, and it calls for more care, as the routine section explains."
+        ]
+      },
+      {
+        "heading": "The number in the name: what it means",
+        "paragraphs": [
+          "Some names carry a number, and it sounds like a promise. It is worth reading what the number means on each page, because it does not always refer to the same thing.",
+          "The JUMISO Niacinamide 20 contains 20% niacinamide, and the page says so.",
+          "The SKIN1004 Centella Asiatica 100 has the number 100 in its name, and the page talks about 100% centella extract as the main ingredient. The 100 is part of the name: the list has seven ingredients, starts with water, glycerin and butylene glycol, and the centella extract comes fourth.",
+          "The celimax Retinal Shot has 0.1% retinal, and that number is printed in the ingredient list, not only in the name.",
+          "The NIDA has 10,000 ppm of salmon PDRN, on the label and on the brand’s site. Ppm means parts per million."
+        ]
+      },
+      {
+        "heading": "How to fit it into your routine",
+        "paragraphs": [
+          "Serum goes after cleansing and toner, and before moisturizer, which is the order the pages indicate. Start with just one: if you mix three at once, it is hard to tell what caused a reaction.",
+          "The celimax calls for night use, and the page asks for sunscreen in the morning. To choose a sunscreen, see [the Korean sunscreen guide](/en/reviews/korean-sunscreen-which-one-to-choose).",
+          "Retinal is not for everyone. During pregnancy or breastfeeding, or with sensitive skin, talk to your doctor or dermatologist before using it. If you are unsure about your skin, see a dermatologist."
+        ]
+      },
+      {
+        "heading": "Does this serum ship to your country?",
+        "paragraphs": [
+          "Check this before you fill the cart. At the bottom of each product page, open Shopping Notes: the store lists there the countries that do not receive the item. Turkey is on the list for all six serums.",
+          "Shipping cost and delivery time depend on the country and show in your bag. For the United States, Standard shipping costs US$ 6 below US$ 35, is free from US$ 35 and takes 7 to 11 business days. According to our [shipping guide](/en/reviews/yesstyle-shipping-us-uk-canada-australia), Standard takes 5 to 12 business days in the United Kingdom (free from US$ 50, US$ 5 below), 7 to 14 in Canada (free from US$ 50, US$ 6 below) and 6 to 8 in Australia (free from US$ 35, US$ 5.50 below).",
+          "On taxes, the same guide explains that in the United Kingdom and Australia the VAT or GST is already in the price, that in the United States sales tax and Import Fees are added at checkout, and that in Canada only Saskatchewan has a tax added at checkout. YesStyle also says it refunds the taxes and customs fees charged on delivery for orders under US$ 1,000, as store credit; the details are in that guide.",
+          "Our reading: a single serum weighs heavily on shipping. It is worth ordering abroad as part of an order with other items, or when you want exactly that formula."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions",
+        "bullets": [
+          "Which Korean serum suits oily skin? The JUMISO Niacinamide 20 page recommends all skin types, including oily and combination.",
+          "Which one suits dry or sensitive skin? The IUNIK Beta-Glucan page recommends dry, sensitive and oily skin. The SKIN1004 Centella page recommends it especially for dry and sensitive skin.",
+          "Can I use two serums together? Start with just one, to see what your skin tolerates. If you want to combine two, a dermatologist can help you choose.",
+          "Retinal and vitamin C in the same routine? We do not recommend combining the two without a dermatologist’s guidance. During pregnancy or breastfeeding, or with sensitive skin, talk to your doctor before using retinal.",
+          "What is PDRN? It stands for polydeoxyribonucleotide, a DNA fragment. For the NIDA, the page says it comes from salmon.",
+          "How do I use CECILIA010? At checkout, paste the Reward Code in the Reward Code field. It gives 5% off your first purchase and 2% off later ones, on eligible items. See the [CECILIA010 step-by-step](/en/reviews/yesstyle-reward-code-coupon-cecilia010) and the [YesStyle page](/en/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1679,
+    "slug": "serum-coreano-cual-elegir",
+    "locale": "es",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Sérum coreano: ¿cuál elegir y dónde comprarlo?",
+    "seoTitle": "Sérum coreano: ¿cuál elegir y dónde comprarlo?",
+    "type": "Guía de producto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Hidratar, calmar, unificar el tono o usar retinal: cada sérum coreano va con una necesidad. Compara seis de los más vendidos de YesStyle y mira cuándo conviene pedir fuera.",
+    "metaDescription": "El código de recompensa CECILIA010 da 5% en tu primera compra en YesStyle. Mira qué sérum coreano va con lo que pide tu piel.",
+    "publishedAt": "5 de diciembre de 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-es.webp",
+    "imageAlt": "Panel verde con el logotipo de YesStyle, la pregunta «Sérum coreano: ¿cuál elegir?» y el código de recompensa CECILIA010, junto a fotos de los séruns IUNIK y SKIN1004 de YesStyle.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Revisa el precio y el envío de cada artículo en tu bolsa, calcula el envío para tu dirección y pega el código de recompensa CECILIA010 en el campo Reward Code.",
+      "label": "Ir a YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Fuentes oficiales, sin compra personal. Comisión posible por enlaces y código de recompensa CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "protector-solar-coreano-cual-elegir"
+      },
+      {
+        "slug": "k-beauty-marcas-coreanas-tendencia-mundial"
+      },
+      {
+        "slug": "yesstyle-envios-espana-mexico-chile-peru-argentina-colombia"
+      },
+      {
+        "slug": "codigo-de-recompensa-yesstyle-cupon-cecilia010"
+      },
+      {
+        "slug": "yesstyle-vale-la-pena"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Ya elegiste el sérum y vas a sumar otros productos al mismo pedido en YesStyle, para que el envío pese menos.",
+        "Ya elegiste el ingrediente que buscas y la página del producto confirma que llega a tu país."
+      ],
+      "skipIf": [
+        "Quieres un solo sérum y no quieres pagar el envío por debajo del mínimo ni posibles tasas de importación de tu país.",
+        "Quieres tratar una condición de la piel: en ese caso, habla con un dermatólogo antes de elegir.",
+        "Necesitas el sérum esta semana, porque el envío internacional tarda días o semanas según el país."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Respuesta rápida",
+        "paragraphs": [
+          "Para hidratar piel seca o sensible, el IUNIK Beta-Glucan. Para piel grasa, el JUMISO Niacinamide 20. Para quien busca retinal, el celimax Retinal Shot, de 15 ml, con 0,1% y uso nocturno. Los tres están en YesStyle, donde el código de recompensa CECILIA010 da 5% en la primera compra y 2% en las siguientes."
+        ]
+      },
+      {
+        "heading": "Los seis, lado a lado",
+        "paragraphs": [
+          "Son seis séruns coreanos de la lista de más vendidos de sérum de YesStyle, con la indicación de uso que trae cada página. La tabla muestra el precio de lista de cada uno, el precio por ml calculado sobre él y la oferta relámpago que la página mostraba. Los precios son en dólares con destino Estados Unidos: con otro país de entrega pueden variar."
+        ],
+        "comparisonTable": {
+          "caption": "El precio por ml usa el precio de lista. La oferta relámpago cambia a cualquier hora. Precios consultados para entrega en Estados Unidos.",
+          "headers": [
+            "Producto",
+            "Tamaño",
+            "Precio de lista",
+            "Por ml (lista)",
+            "Oferta leída el 05/12",
+            "Ingrediente principal",
+            "Para quién la página lo indica"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21,00",
+              "US$ 0,42",
+              "US$ 15,00",
+              "Betaglucano; diez ingredientes, sin fragancia ni alcohol",
+              "Todo tipo de piel, incluida la seca, sensible y grasa"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23,90",
+              "US$ 0,24",
+              "US$ 14,50",
+              "Extracto de centella; siete ingredientes",
+              "Todo tipo de piel, en especial seca y sensible"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24,00",
+              "US$ 0,60",
+              "US$ 21,60",
+              "Niacinamida al 20% y ácido tranexámico",
+              "Todo tipo de piel, incluida la grasa y mixta"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27,35",
+              "US$ 0,91",
+              "US$ 23,25",
+              "Agua de espino amarillo, niacinamida y ácido tranexámico; la vitamina C viene después en la lista",
+              "Todo tipo de piel, incluida la sensible"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18,30",
+              "US$ 0,37",
+              "US$ 16,47",
+              "PDRN de salmón, seis péptidos y cafeína",
+              "Todo tipo de piel, según la marca"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24,00",
+              "US$ 1,60",
+              "US$ 19,20",
+              "Retinal al 0,1%, péptidos y pantenol",
+              "Uso nocturno; la página pide protector solar por la mañana"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Por ml, el más barato es el SKIN1004 Madagascar Centella, a US$ 0,24, pero el frasco es de 100 ml y cuesta US$ 23,90 de lista. El celimax tiene el mayor precio por ml de la lista, US$ 1,60, y también el frasco más pequeño, de 15 ml.",
+          "Ninguno de los países principales de los idiomas del sitio aparece en las listas de países sin envío de los seis. Turquía aparece en todas. Antes de comprar, abre el enlace Shopping Notes al final de la página del producto. Para ver lo básico del K-beauty antes de elegir, lee [K-Beauty: qué es y por qué se volvió tendencia](/es/reviews/k-beauty-marcas-coreanas-tendencia-mundial)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "Frasco del IUNIK Beta-Glucan Power Moisture Serum, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "Frasco del SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "Frasco del JUMISO Niacinamide 20 Serum, 40 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Frasco del Dr. Althea Vitamin C Boosting Serum, 30 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "Frasco del NIDA Salmon PDRN Peptide Serum, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "Frasco del celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, en la página de YesStyle. Imagen: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Imagen: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué sérum para cada necesidad?",
+        "paragraphs": [
+          "En el IUNIK, lo que destaca es el betaglucano, y la página lo indica para piel seca, sensible y grasa. La centella del SKIN1004 aparece con indicación para seca y sensible. El JUMISO trae niacinamida al 20% con ácido tranexámico, y la página lo indica para piel grasa y mixta.",
+          "El Dr. Althea lleva agua de espino amarillo, niacinamida y ácido tranexámico al comienzo de la lista, y la vitamina C aparece después. El NIDA tiene PDRN de salmón y seis péptidos, y la marca lo indica para todo tipo de piel. El celimax es el único de la lista con retinal, y la página pide usarlo por la noche.",
+          "Si tu piel es seca o sensible, lo más directo es empezar por el betaglucano o por la centella. Si es grasa, por la niacinamida. El retinal queda para después y pide más cuidado, como explica la sección de rutina."
+        ]
+      },
+      {
+        "heading": "La concentración en el nombre: qué significa",
+        "paragraphs": [
+          "Algunos nombres traen un número, y suena a promesa. Conviene leer qué significa ese número en cada página, porque no siempre se refiere a lo mismo.",
+          "El JUMISO Niacinamide 20 lleva 20% de niacinamida, y la página lo dice.",
+          "El SKIN1004 Centella Asiatica 100 lleva el número 100 en el nombre, y la página habla de 100% de extracto de centella como ingrediente principal. El 100 forma parte del nombre: la lista tiene siete ingredientes, empieza por agua, glicerina y butilenglicol, y el extracto de centella va en cuarto lugar.",
+          "El celimax Retinal Shot trae retinal al 0,1%, y ese número está impreso en la lista de ingredientes, no solo en el nombre.",
+          "El NIDA trae 10.000 ppm de PDRN de salmón, en la etiqueta y en el sitio de la marca. Ppm significa partes por millón."
+        ]
+      },
+      {
+        "heading": "Cómo encajarlo en la rutina",
+        "paragraphs": [
+          "El sérum va después de la limpieza y del tónico, y antes de la hidratante, que es el orden que indican las páginas. Empieza por uno solo: si mezclas tres a la vez, es difícil saber qué causó una reacción.",
+          "El celimax pide uso nocturno, y la página pide protector solar por la mañana. Para elegir el protector, mira [la guía de protector solar coreano](/es/reviews/protector-solar-coreano-cual-elegir).",
+          "El retinal no es para todo el mundo. En el embarazo, en la lactancia o con piel sensible, habla con el médico o el dermatólogo antes de usarlo. Si tienes dudas sobre tu piel, consulta a un dermatólogo."
+        ]
+      },
+      {
+        "heading": "¿Llega este sérum a tu país?",
+        "paragraphs": [
+          "Eso se comprueba artículo por artículo. Abre Shopping Notes al final de la página del producto: ahí YesStyle lista los países que no reciben ese artículo. Turquía figura en las listas de los seis.",
+          "El envío y el plazo cambian según el país y aparecen en la bolsa antes de pagar. Para Estados Unidos, la tienda publica envío Standard de US$ 6 por debajo de US$ 35 y gratis desde US$ 35, en 7 a 11 días. Para España, [la guía de envíos](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia) indica envío gratis desde US$ 45, en 10 a 15 días hábiles, y para México, en 10 a 13. Según esa misma guía, solo en España el IVA ya está en el precio; en los demás países, si la aduana cobra algo al entregar el paquete, YesStyle permite pedir un crédito en la tienda por los cargos aduaneros elegibles.",
+          "Nuestra lectura: un sérum solo pesa en el envío. Conviene sumar otros artículos al pedido, o pedir cuando quieres exactamente esa fórmula."
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "bullets": [
+          "¿Qué sérum coreano sirve para piel grasa? La página del JUMISO Niacinamide 20 lo indica para todo tipo de piel, incluida la grasa y mixta.",
+          "¿Cuál sirve para piel seca o sensible? La página del IUNIK Beta-Glucan lo indica para piel seca, sensible y grasa. La del SKIN1004 Centella lo indica, en especial, para seca y sensible.",
+          "¿Puedo usar dos séruns juntos? Empieza por uno solo, para saber qué acepta tu piel. Si quieres combinar dos, un dermatólogo te ayuda a elegir.",
+          "¿Retinal y vitamina C en la misma rutina? No recomendamos combinar los dos sin la orientación de un dermatólogo. En el embarazo, en la lactancia o con piel sensible, habla con el médico antes del retinal.",
+          "¿Qué es el PDRN? Es la sigla de polidesoxirribonucleótido, un fragmento de ADN. En el NIDA, la página dice que viene del salmón.",
+          "¿Cómo uso CECILIA010? En el checkout, pega el código de recompensa en el campo Reward Code. Da 5% en la primera compra y 2% en las siguientes, en artículos elegibles. Mira el [paso a paso de CECILIA010](/es/reviews/codigo-de-recompensa-yesstyle-cupon-cecilia010) y la [página de YesStyle](/es/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1680,
+    "slug": "serum-coreen-lequel-choisir",
+    "locale": "fr",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Sérum coréen : lequel choisir et où l'acheter ?",
+    "seoTitle": "Sérum coréen : lequel choisir et où l'acheter ?",
+    "type": "Guide produit",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Hydrater, apaiser, unifier le teint ou essayer le rétinal : chaque sérum coréen répond à un besoin. Comparez six best-sellers de YesStyle et voyez ce que coûte un envoi.",
+    "metaDescription": "Le code récompense CECILIA010 offre 5 % sur la première commande YesStyle. Voyez quel sérum coréen convient à ce que votre peau demande.",
+    "publishedAt": "5 décembre 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-fr.webp",
+    "imageAlt": "Panneau vert avec le logo YesStyle, la question « Sérum coréen : lequel choisir ? » et le code récompense CECILIA010, à côté des photos des sérums IUNIK et SKIN1004.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Vérifiez le prix et la livraison de chaque article dans le panier, estimez les frais pour votre adresse et collez le code récompense CECILIA010 dans le champ Reward Code.",
+      "label": "Aller sur YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Sources officielles, sans achat personnel. Commission possible via les liens et le code récompense CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "creme-solaire-coreenne-laquelle-choisir"
+      },
+      {
+        "slug": "k-beauty-tendance-beaute-coreenne"
+      },
+      {
+        "slug": "yesstyle-livraison-france-belgique-canada"
+      },
+      {
+        "slug": "code-recompense-yesstyle-cecilia010"
+      },
+      {
+        "slug": "yesstyle-vaut-il-le-coup"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Vous avez déjà choisi votre sérum et vous ajoutez d'autres articles à la même commande : vérifiez dans le panier ce que les frais de port et les éventuels frais de douane ajoutent.",
+        "Vous avez déjà choisi l'ingrédient que vous cherchez et la fiche du produit confirme qu'il est livré dans votre pays."
+      ],
+      "skipIf": [
+        "Vous voulez un seul sérum et vous ne voulez payer ni les frais de port sous le minimum de livraison gratuite, ni d'éventuels frais d'importation dans votre pays.",
+        "Vous voulez traiter un problème de peau : dans ce cas, parlez-en à un dermatologue avant de choisir.",
+        "Il vous faut le sérum cette semaine, car la livraison internationale prend de quelques jours à plusieurs semaines selon le pays."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Réponse rapide",
+        "paragraphs": [
+          "Pour hydrater une peau sèche ou sensible, l'IUNIK Beta-Glucan. Pour une peau grasse, le JUMISO Niacinamide 20. Pour qui cherche du rétinal, le celimax Retinal Shot, de 15 ml, à 0,1 %, à utiliser le soir. Les trois sont sur YesStyle, où le code récompense CECILIA010 donne 5 % sur la première commande et 2 % sur les suivantes."
+        ]
+      },
+      {
+        "heading": "Les six côte à côte",
+        "paragraphs": [
+          "Voici six sérums coréens de la liste des meilleures ventes de sérums de YesStyle, avec l'indication d'usage que donne la fiche de chacun. Le tableau montre le prix catalogue, le prix par ml calculé sur ce prix et la vente flash affichée sur la fiche. Les prix sont en dollars américains, pour une livraison aux États-Unis : ils varient selon le pays de livraison."
+        ],
+        "comparisonTable": {
+          "caption": "Le prix par ml utilise le prix catalogue. La vente flash peut changer à tout moment. Prix consultés pour une livraison aux États-Unis.",
+          "headers": [
+            "Produit",
+            "Contenance",
+            "Prix catalogue",
+            "Par ml (catalogue)",
+            "Offre lue le 5 déc.",
+            "Ingrédient principal",
+            "Pour qui la fiche l'indique"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21,00",
+              "US$ 0,42",
+              "US$ 15,00",
+              "Bêta-glucane ; dix ingrédients, sans parfum ni alcool",
+              "Tous types de peau, y compris sèche, sensible et grasse"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23,90",
+              "US$ 0,24",
+              "US$ 14,50",
+              "Extrait de centella ; sept ingrédients",
+              "Tous types de peau, surtout sèche et sensible"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24,00",
+              "US$ 0,60",
+              "US$ 21,60",
+              "Niacinamide à 20 % et acide tranexamique",
+              "Tous types de peau, y compris grasse et mixte"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27,35",
+              "US$ 0,91",
+              "US$ 23,25",
+              "Eau d'argousier, niacinamide et acide tranexamique ; la vitamine C vient plus loin dans la liste",
+              "Tous types de peau, y compris sensible"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18,30",
+              "US$ 0,37",
+              "US$ 16,47",
+              "PDRN de saumon, six peptides et caféine",
+              "Tous types de peau, d'après la marque"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24,00",
+              "US$ 1,60",
+              "US$ 19,20",
+              "Rétinal à 0,1 %, peptides et panthénol",
+              "Usage le soir ; la fiche demande une crème solaire le matin"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Par ml, le moins cher est le SKIN1004 Madagascar Centella, à US$ 0,24, mais le flacon fait 100 ml et coûte US$ 23,90 au prix catalogue. Le celimax a le prix par ml le plus élevé de la liste, US$ 1,60, et aussi le plus petit flacon, de 15 ml.",
+          "Dans les listes de pays non livrés, aucun des principaux pays des langues de ce site n'apparaît pour ces six sérums. La Turquie figure sur toutes. Avant d'acheter, ouvrez le lien Shopping Notes en bas de la fiche du produit. Pour les bases de la K-beauty avant de choisir, lisez [K-Beauty : ce que c'est et où acheter](/fr/reviews/k-beauty-tendance-beaute-coreenne)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "Flacon de l'IUNIK Beta-Glucan Power Moisture Serum, 50 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "Flacon du SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "Flacon du JUMISO Niacinamide 20 Serum, 40 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Flacon du Dr. Althea Vitamin C Boosting Serum, 30 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "Flacon du NIDA Salmon PDRN Peptide Serum, 50 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "Flacon du celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, sur la page YesStyle. Photo : YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Photo : YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "Quel sérum pour quel besoin ?",
+        "paragraphs": [
+          "Dans l'IUNIK, l'ingrédient mis en avant est la bêta-glucane, et la fiche l'indique pour les peaux sèches, sensibles et grasses. La centella du SKIN1004 est indiquée surtout pour les peaux sèches et sensibles. Le JUMISO contient 20 % de niacinamide avec de l'acide tranexamique, et la fiche l'indique pour les peaux grasses et mixtes.",
+          "Le Dr. Althea a de l'eau d'argousier, de la niacinamide et de l'acide tranexamique en tête de liste, et la vitamine C vient ensuite. Le NIDA contient du PDRN de saumon et six peptides, et la marque l'indique pour tous les types de peau. Le celimax est le seul de la liste avec du rétinal, et la fiche demande de l'utiliser le soir.",
+          "Si votre peau est sèche ou sensible, le plus direct est de commencer par la bêta-glucane ou la centella. Si elle est grasse, par la niacinamide. Le rétinal vient après, et demande plus de précautions, comme l'explique la section sur la routine."
+        ]
+      },
+      {
+        "heading": "Le chiffre dans le nom : ce qu'il veut dire",
+        "paragraphs": [
+          "Certains noms portent un chiffre, qui sonne comme une promesse. Il vaut la peine de lire ce que le chiffre signifie sur chaque fiche, car il ne renvoie pas toujours à la même chose.",
+          "Le JUMISO Niacinamide 20 contient 20 % de niacinamide, et la fiche le dit.",
+          "Le SKIN1004 Centella Asiatica 100 porte le chiffre 100 dans son nom, et la fiche parle de 100 % d'extrait de centella comme ingrédient principal. Le 100 fait partie du nom : la liste compte sept ingrédients, commence par l'eau, la glycérine et le butylène glycol, et l'extrait de centella arrive en quatrième position.",
+          "Le celimax Retinal Shot contient 0,1 % de rétinal, et ce chiffre est imprimé dans la liste d'ingrédients, pas seulement dans le nom.",
+          "Le NIDA contient 10 000 ppm de PDRN de saumon, sur l'étiquette et sur le site de la marque. Ppm veut dire parties par million."
+        ]
+      },
+      {
+        "heading": "Comment l'intégrer à la routine",
+        "paragraphs": [
+          "Le sérum vient après le nettoyage et la lotion, et avant la crème hydratante, l'ordre que les fiches indiquent. Commencez par un seul : si vous en mélangez trois d'un coup, il devient difficile de savoir ce qui a provoqué une réaction.",
+          "Le celimax s'utilise le soir, et la fiche demande une crème solaire le matin. Pour choisir la crème solaire, voyez [notre guide de la crème solaire coréenne](/fr/reviews/creme-solaire-coreenne-laquelle-choisir).",
+          "Le rétinal n'est pas pour tout le monde. Pendant la grossesse, l'allaitement ou avec une peau sensible, parlez-en à votre médecin ou à un dermatologue avant de l'utiliser. En cas de doute sur votre peau, consultez un dermatologue."
+        ]
+      },
+      {
+        "heading": "Ce sérum est-il livré dans votre pays ?",
+        "paragraphs": [
+          "À vérifier avant de remplir le panier. En bas de chaque fiche produit, ouvrez Shopping Notes : la boutique y liste les pays qui ne reçoivent pas l'article. La Turquie figure sur la liste de ces six sérums.",
+          "Les frais de port et le délai dépendent du pays et s'affichent dans le panier. À titre d'exemple, pour les États-Unis, la livraison Standard coûte US$ 6 sous US$ 35, est gratuite dès US$ 35 et prend 7 à 11 jours. Pour la France et la Belgique, la livraison Standard prend 10 à 15 jours ouvrés, coûte US$ 5 sous le minimum et devient gratuite dès US$ 45 ; au Canada, la livraison Premium Standard prend 7 à 14 jours ouvrés, coûte US$ 6 sous le minimum et devient gratuite dès US$ 50.",
+          "Côté taxes, la TVA est déjà dans le prix en France et en Belgique, et la boutique dit rembourser, en crédit en boutique, les taxes et frais de douane perçus à la livraison sur les commandes de moins de US$ 1 000. Le détail est dans [YesStyle livre-t-il en France, en Belgique et au Canada ?](/fr/reviews/yesstyle-livraison-france-belgique-canada)",
+          "Notre lecture : un sérum seul pèse lourd sur les frais de port. Mieux vaut commander à l'étranger dans une commande avec d'autres articles, ou quand vous voulez exactement cette formule."
+        ]
+      },
+      {
+        "heading": "Questions fréquentes",
+        "bullets": [
+          "Quel sérum coréen convient à une peau grasse ? La fiche du JUMISO Niacinamide 20 l'indique pour tous les types de peau, y compris grasse et mixte.",
+          "Lequel convient à une peau sèche ou sensible ? La fiche de l'IUNIK Beta-Glucan l'indique pour les peaux sèches, sensibles et grasses. Celle du SKIN1004 Centella l'indique surtout pour les peaux sèches et sensibles.",
+          "Puis-je utiliser deux sérums ensemble ? Commencez par un seul, pour savoir ce que votre peau tolère. Si vous voulez en combiner deux, un dermatologue peut vous aider à choisir.",
+          "Rétinal et vitamine C dans la même routine ? Nous ne recommandons pas de combiner les deux sans l'avis d'un dermatologue. Pendant la grossesse, l'allaitement ou avec une peau sensible, parlez-en à votre médecin avant le rétinal.",
+          "Qu'est-ce que le PDRN ? C'est le sigle de polydésoxyribonucléotide, un fragment d'ADN. Pour le NIDA, la fiche indique qu'il provient du saumon.",
+          "Comment utiliser CECILIA010 ? Au paiement, collez le code récompense dans le champ Reward Code. Il donne 5 % sur la première commande et 2 % sur les suivantes, sur les articles éligibles. Voyez [le pas à pas du code CECILIA010](/fr/reviews/code-recompense-yesstyle-cecilia010) et la [page YesStyle](/fr/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1681,
+    "slug": "koreanisches-serum-welches",
+    "locale": "de",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Koreanisches Serum: welches passt und wo kaufen?",
+    "seoTitle": "Koreanisches Serum: welches passt und wo kaufen?",
+    "type": "Produktratgeber",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Feuchtigkeit, Beruhigung, ebenmäßiger Teint oder Retinal: Jedes koreanische Serum hat einen anderen Schwerpunkt. Sechs Bestseller von YesStyle im Vergleich, plus Versandkosten.",
+    "metaDescription": "Mit dem Reward Code CECILIA010 5% bei der ersten YesStyle-Bestellung sparen. Welches koreanische Serum zu dem passt, was Ihre Haut braucht, steht hier.",
+    "publishedAt": "5. Dezember 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-de.webp",
+    "imageAlt": "Grünes Seitenpanel mit dem YesStyle-Logo, der Frage „Koreanisches Serum: welches?“ und dem Reward Code CECILIA010, daneben Fotos der Seren von IUNIK und SKIN1004.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Prüfen Sie Preis und Lieferung jedes Artikels im Warenkorb, lassen Sie die Versandkosten für Ihre Adresse berechnen und geben Sie den Reward Code CECILIA010 im Feld Reward Code ein.",
+      "label": "Zu YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Offizielle Quellen, kein Privatkauf. Provision über Links und den Reward Code CECILIA010 möglich.",
+    "relatedArticles": [
+      {
+        "slug": "koreanischer-sonnenschutz-welcher"
+      },
+      {
+        "slug": "k-beauty-trend-koreanische-marken-kaufen"
+      },
+      {
+        "slug": "yesstyle-versand-deutschland-oesterreich-schweiz"
+      },
+      {
+        "slug": "yesstyle-reward-code-rabatt-cecilia010"
+      },
+      {
+        "slug": "lohnt-sich-yesstyle"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Sie haben Ihr Serum schon gewählt und legen weitere Artikel in dieselbe Bestellung: Prüfen Sie im Warenkorb, was Versand und Abgaben ausmachen.",
+        "Sie wissen, welchen Wirkstoff Sie suchen, und die Produktseite bestätigt, dass der Artikel in Ihr Land geliefert wird."
+      ],
+      "skipIf": [
+        "Sie möchten nur ein einziges Serum und weder Versandkosten unter dem Mindestbestellwert noch mögliche Einfuhrabgaben Ihres Landes zahlen.",
+        "Sie möchten eine Hautproblematik behandeln: Sprechen Sie dann vor der Wahl mit einer Hautärztin oder einem Hautarzt.",
+        "Sie brauchen das Serum schon diese Woche, denn die internationale Lieferung dauert je nach Land mehrere Tage bis Wochen."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Kurze Antwort",
+        "paragraphs": [
+          "Für trockene oder empfindliche Haut nennt YesStyle das IUNIK Beta-Glucan. Für fettige Haut das JUMISO Niacinamide 20. Wer Retinal sucht, findet es im celimax Retinal Shot mit 15 ml, 0,1% und Anwendung am Abend. Alle drei gibt es bei YesStyle, wo der Reward Code CECILIA010 5% bei der ersten Bestellung und 2% bei den folgenden bringt."
+        ]
+      },
+      {
+        "heading": "Die sechs im Vergleich",
+        "paragraphs": [
+          "Es sind sechs koreanische Seren aus der Bestsellerliste für Seren bei YesStyle, mit der Verwendungsangabe, die die jeweilige Seite nennt. Die Tabelle zeigt den Listenpreis, den daraus berechneten Preis pro ml und das Blitzangebot, das auf der Seite stand. Alle Preise gelten mit Lieferziel USA; je nach Lieferland ändert sich der Preis, und der Warenkorb zeigt den Betrag für Ihr Land."
+        ],
+        "comparisonTable": {
+          "caption": "Der Preis pro ml wird mit dem Listenpreis berechnet. Das Blitzangebot kann sich jederzeit ändern. Preise für die Lieferung in die USA abgefragt.",
+          "headers": [
+            "Produkt",
+            "Größe",
+            "Listenpreis",
+            "Pro ml (Liste)",
+            "Angebot am 5.12. gelesen",
+            "Hauptwirkstoff",
+            "Laut Seite geeignet für"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21,00",
+              "US$ 0,42",
+              "US$ 15,00",
+              "Beta-Glucan; zehn Inhaltsstoffe, ohne Duftstoffe und Alkohol",
+              "Alle Hauttypen, auch trockene, empfindliche und fettige Haut"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23,90",
+              "US$ 0,24",
+              "US$ 14,50",
+              "Centella-Extrakt; sieben Inhaltsstoffe",
+              "Alle Hauttypen, besonders trockene und empfindliche Haut"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24,00",
+              "US$ 0,60",
+              "US$ 21,60",
+              "20% Niacinamid und Tranexamsäure",
+              "Alle Hauttypen, auch fettige und Mischhaut"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27,35",
+              "US$ 0,91",
+              "US$ 23,25",
+              "Sanddornwasser, Niacinamid und Tranexamsäure; Vitamin C steht weiter hinten in der Liste",
+              "Alle Hauttypen, auch empfindliche Haut"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18,30",
+              "US$ 0,37",
+              "US$ 16,47",
+              "Lachs-PDRN, sechs Peptide und Koffein",
+              "Alle Hauttypen, laut Marke"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24,00",
+              "US$ 1,60",
+              "US$ 19,20",
+              "0,1% Retinal, Peptide und Panthenol",
+              "Anwendung am Abend; die Seite empfiehlt morgens Sonnenschutz"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Pro ml ist laut Liste das SKIN1004 Madagascar Centella am günstigsten, mit US$ 0,24, doch der Flakon fasst 100 ml und kostet US$ 23,90 Listenpreis. Das celimax hat mit US$ 1,60 den höchsten Preis pro ml der Liste und auch den kleinsten Flakon, mit 15 ml.",
+          "Auf den Listen der Länder ohne Lieferung steht Deutschland, Österreich oder die Schweiz bei keinem der sechs, die Türkei dagegen bei allen. Öffnen Sie vor dem Kauf den Link Shopping Notes am Ende der Produktseite. Für die Grundlagen von K-Beauty vor der Auswahl lesen Sie [Was ist K-Beauty, und warum wurde sie zum Trend?](/de/reviews/k-beauty-trend-koreanische-marken-kaufen)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "Flasche des IUNIK Beta-Glucan Power Moisture Serum, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "Flasche des SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "Flasche des JUMISO Niacinamide 20 Serum, 40 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Flasche des Dr. Althea Vitamin C Boosting Serum, 30 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "Flasche des NIDA Salmon PDRN Peptide Serum, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "Flasche des celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Bild: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "Welches Serum für welchen Bedarf?",
+        "paragraphs": [
+          "Beim IUNIK steht das Beta-Glucan im Vordergrund, und die Seite nennt es für trockene, empfindliche und fettige Haut. Die Centella von SKIN1004 steht mit der Angabe für trockene und empfindliche Haut. Das JUMISO enthält 20% Niacinamid mit Tranexamsäure, und die Seite nennt es für fettige und Mischhaut.",
+          "Das Dr. Althea führt Sanddornwasser, Niacinamid und Tranexamsäure am Anfang der Liste, Vitamin C folgt erst danach. Das NIDA enthält Lachs-PDRN und sechs Peptide, und die Marke nennt es für alle Hauttypen. Das celimax ist das einzige der Liste mit Retinal, und die Seite empfiehlt die Anwendung am Abend.",
+          "Bei trockener oder empfindlicher Haut ist der direkteste Weg, mit Beta-Glucan oder Centella zu beginnen. Bei fettiger Haut mit Niacinamid. Retinal kommt später und verlangt mehr Vorsicht, wie der Abschnitt zur Routine erklärt."
+        ]
+      },
+      {
+        "heading": "Die Zahl im Namen: was sie bedeutet",
+        "paragraphs": [
+          "Manche Namen enthalten eine Zahl, und sie klingt wie ein Versprechen. Es lohnt sich zu lesen, was die Zahl auf der jeweiligen Seite bedeutet, denn sie bezieht sich nicht immer auf dasselbe.",
+          "Das JUMISO Niacinamide 20 enthält 20% Niacinamid, und die Seite sagt das.",
+          "Das SKIN1004 Centella Asiatica 100 trägt die Zahl 100 im Namen, und die Seite spricht von 100% Centella-Extrakt als Hauptbestandteil. Die 100 gehört zum Namen: Die Liste hat sieben Inhaltsstoffe, beginnt mit Wasser, Glycerin und Butylenglykol, und der Centella-Extrakt steht an vierter Stelle.",
+          "Das celimax Retinal Shot enthält 0,1% Retinal, und diese Zahl steht in der Inhaltsstoffliste, nicht nur im Namen.",
+          "Das NIDA enthält 10.000 ppm Lachs-PDRN, laut Etikett und Website der Marke. ppm steht für „parts per million“, also Teile pro Million."
+        ]
+      },
+      {
+        "heading": "So passt es in die Routine",
+        "paragraphs": [
+          "Das Serum kommt nach der Reinigung und dem Toner und vor der Feuchtigkeitspflege, in der Reihenfolge, die die Seiten nennen. Beginnen Sie mit nur einem: Wenn Sie drei auf einmal mischen, lässt sich kaum erkennen, was eine Reaktion ausgelöst hat.",
+          "Das celimax ist für den Abend gedacht, und die Seite empfiehlt morgens Sonnenschutz. Welcher passt, steht im [Ratgeber zu koreanischem Sonnenschutz](/de/reviews/koreanischer-sonnenschutz-welcher).",
+          "Retinal ist nicht für jeden. In Schwangerschaft und Stillzeit oder bei empfindlicher Haut sprechen Sie vor der Anwendung mit Ihrer Ärztin oder Ihrem Arzt oder mit einer Hautärztin oder einem Hautarzt. Bei Unsicherheit über Ihre Haut fragen Sie eine Hautärztin oder einen Hautarzt."
+        ]
+      },
+      {
+        "heading": "Kommt dieses Serum in Ihrem Land an?",
+        "paragraphs": [
+          "Öffnen Sie am Ende der Produktseite den Link Shopping Notes: Dort listet der Shop die Länder auf, in die der Artikel nicht geliefert wird. Die Türkei steht bei allen sechs Seren auf der Liste. Deutschland, Österreich und die Schweiz stehen auf keiner der sechs Listen.",
+          "Versandkosten und Lieferzeit hängen vom Land ab und erscheinen im Warenkorb. Zum Vergleich: In die USA ist der Standardversand ab US$ 35 kostenlos, darunter kostet er US$ 6, und er dauert 7 bis 11 Werktage. In Deutschland, Österreich und der Schweiz dauert er 10 bis 15 Werktage, ist ab US$ 45 kostenlos und kostet darunter US$ 5.",
+          "Zu Abgaben: Die Mehrwertsteuer steckt in Deutschland, Österreich und der Schweiz schon im Preis. Bei Bestellungen unter US$ 1.000 erstattet YesStyle Steuern und Zollgebühren, die bei der Lieferung erhoben werden, als Shop-Guthaben, wenn der Beleg innerhalb von 30 Tagen eingeht. Die Einzelheiten stehen in [Liefert YesStyle nach Deutschland, Österreich und in die Schweiz?](/de/reviews/yesstyle-versand-deutschland-oesterreich-schweiz).",
+          "Unsere Einschätzung: Ein einzelnes Serum fällt beim Versand stark ins Gewicht. Sinnvoll ist die Bestellung, wenn Sie weitere Artikel dazulegen oder genau diese Formel möchten."
+        ]
+      },
+      {
+        "heading": "Häufige Fragen",
+        "bullets": [
+          "Welches koreanische Serum passt zu fettiger Haut? Die Seite des JUMISO Niacinamide 20 nennt alle Hauttypen, auch fettige und Mischhaut.",
+          "Welches passt zu trockener oder empfindlicher Haut? Die Seite des IUNIK Beta-Glucan nennt trockene, empfindliche und fettige Haut. Die des SKIN1004 Centella nennt besonders trockene und empfindliche Haut.",
+          "Kann ich zwei Seren zusammen verwenden? Beginnen Sie mit nur einem, um zu sehen, was Ihre Haut verträgt. Wenn Sie zwei kombinieren möchten, hilft eine Hautärztin oder ein Hautarzt bei der Auswahl.",
+          "Retinal und Vitamin C in derselben Routine? Wir empfehlen nicht, beide ohne Rat einer Hautärztin oder eines Hautarztes zu kombinieren. In Schwangerschaft und Stillzeit oder bei empfindlicher Haut sprechen Sie vor dem Retinal mit Ihrer Ärztin oder Ihrem Arzt.",
+          "Was ist PDRN? Die Abkürzung steht für Polydesoxyribonukleotid, ein DNA-Fragment. Beim NIDA sagt die Seite, dass es vom Lachs stammt.",
+          "Wie nutze ich CECILIA010? Fügen Sie den Reward Code an der Kasse im Feld Reward Code ein. Er gibt 5% bei der ersten Bestellung und 2% bei den folgenden, bei berechtigten Artikeln. Mehr dazu in [der Anleitung zu CECILIA010](/de/reviews/yesstyle-reward-code-rabatt-cecilia010) und auf der [YesStyle-Seite](/de/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1682,
+    "slug": "siero-coreano-quale-scegliere",
+    "locale": "it",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "Siero coreano: quale scegliere e dove comprarlo?",
+    "seoTitle": "Siero coreano: quale scegliere e dove comprarlo?",
+    "type": "Guida al prodotto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Idratare, calmare, uniformare il tono o usare il retinale: ogni siero coreano risponde a un'esigenza. Sei dei più venduti su YesStyle a confronto e cosa cambia ordinando.",
+    "metaDescription": "Il Codice ricompensa CECILIA010 dà il 5% sul primo ordine YesStyle. Scopri quale siero coreano è adatto a ciò che chiede la tua pelle.",
+    "publishedAt": "5 dicembre 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-it.webp",
+    "imageAlt": "Pannello verde con il logo YesStyle, la domanda «Siero coreano: quale scegliere?» e il Codice ricompensa CECILIA010, accanto alle foto dei sieri IUNIK e SKIN1004.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Controlla la spedizione per il tuo indirizzo e inserisci il Codice ricompensa CECILIA010 nel campo Reward Code per vedere lo sconto sugli articoli idonei.",
+      "label": "Vai su YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "Fonti ufficiali, senza acquisto personale. Commissione possibile dai link e dal Codice ricompensa CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "crema-solare-coreana-quale-scegliere"
+      },
+      {
+        "slug": "k-beauty-tendenza-bellezza-coreana"
+      },
+      {
+        "slug": "yesstyle-spedizione-italia-tempi-costi-dogana"
+      },
+      {
+        "slug": "codice-ricompensa-yesstyle-cecilia010"
+      },
+      {
+        "slug": "yesstyle-conviene"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Hai già scelto il siero e aggiungi altri articoli allo stesso ordine su YesStyle: controlla nel carrello quanto pesano spedizione ed eventuali imposte.",
+        "Hai già scelto l'ingrediente che cerchi e la pagina del prodotto conferma che arriva nel tuo paese."
+      ],
+      "skipIf": [
+        "Vuoi un solo siero e non vuoi pagare la spedizione sotto la soglia minima né eventuali spese di importazione del tuo paese.",
+        "Vuoi trattare una condizione della pelle: in quel caso parlane con un dermatologo prima di scegliere.",
+        "Ti serve il siero entro questa settimana, perché la spedizione internazionale richiede giorni o settimane a seconda del paese."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Risposta rapida",
+        "paragraphs": [
+          "Per idratare la pelle secca o sensibile, l'IUNIK Beta-Glucan. Per la pelle grassa, il JUMISO Niacinamide 20. Per chi cerca il retinale, il celimax Retinal Shot, da 15 ml, con lo 0,1% e da usare la sera. Tutti e tre sono su YesStyle, dove il Codice ricompensa CECILIA010 dà il 5% sul primo ordine e il 2% su quelli successivi."
+        ]
+      },
+      {
+        "heading": "I sei a confronto",
+        "paragraphs": [
+          "Sono sei sieri coreani della classifica dei più venduti di YesStyle, con l'indicazione d'uso riportata dalla pagina di ciascuno. La tabella mostra il prezzo di listino, il prezzo per ml calcolato su di esso e l'offerta lampo che la pagina mostrava. I prezzi sono in dollari con destinazione Stati Uniti: con un altro paese di consegna possono variare."
+        ],
+        "comparisonTable": {
+          "caption": "Il prezzo per ml usa il prezzo di listino. L'offerta lampo può cambiare in qualsiasi momento. Prezzi consultati per la consegna negli Stati Uniti.",
+          "headers": [
+            "Prodotto",
+            "Formato",
+            "Prezzo di listino",
+            "Per ml (listino)",
+            "Offerta letta il 05/12",
+            "Ingrediente principale",
+            "Per chi la pagina lo indica"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21,00",
+              "US$ 0,42",
+              "US$ 15,00",
+              "Betaglucano; dieci ingredienti, senza profumo né alcol",
+              "Tutti i tipi di pelle, anche secca, sensibile e grassa"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23,90",
+              "US$ 0,24",
+              "US$ 14,50",
+              "Estratto di centella; sette ingredienti",
+              "Tutti i tipi di pelle, soprattutto secca e sensibile"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24,00",
+              "US$ 0,60",
+              "US$ 21,60",
+              "Niacinamide al 20% e acido tranexamico",
+              "Tutti i tipi di pelle, anche grassa e mista"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27,35",
+              "US$ 0,91",
+              "US$ 23,25",
+              "Acqua di olivello spinoso, niacinamide e acido tranexamico; la vitamina C viene dopo nella lista",
+              "Tutti i tipi di pelle, anche sensibile"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18,30",
+              "US$ 0,37",
+              "US$ 16,47",
+              "PDRN di salmone, sei peptidi e caffeina",
+              "Tutti i tipi di pelle, secondo la marca"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24,00",
+              "US$ 1,60",
+              "US$ 19,20",
+              "Retinale allo 0,1%, peptidi e pantenolo",
+              "Uso serale; la pagina chiede la protezione solare al mattino"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Per ml, il più economico è lo SKIN1004 Madagascar Centella, a US$ 0,24, ma il flacone è da 100 ml e costa US$ 23,90 di listino. Il celimax ha il prezzo per ml più alto della lista, US$ 1,60, e anche il flacone più piccolo, da 15 ml.",
+          "Nelle liste dei paesi senza spedizione, nessuno dei paesi principali delle lingue del sito compare per i sei sieri. La Turchia compare in tutti. Prima di comprare, apri il link Shopping Notes in fondo alla pagina del prodotto. Per le basi della K-beauty prima di scegliere, leggi [K-Beauty: cos'è e perché è diventata una tendenza](/it/reviews/k-beauty-tendenza-bellezza-coreana)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "Flacone dell'IUNIK Beta-Glucan Power Moisture Serum, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "Flacone dello SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "Flacone del JUMISO Niacinamide 20 Serum, 40 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "Flacone del Dr. Althea Vitamin C Boosting Serum, 30 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "Flacone del NIDA Salmon PDRN Peptide Serum, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "Flacone del celimax The Vita-A Retinal Shot Tightening Booster, 15 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. Immagine: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "Quale siero per quale esigenza?",
+        "paragraphs": [
+          "Nell'IUNIK il punto forte è il betaglucano, e la pagina lo indica per pelle secca, sensibile e grassa. La centella dello SKIN1004 compare con indicazione per pelle secca e sensibile. Il JUMISO ha niacinamide al 20% con acido tranexamico, e la pagina lo indica per pelle grassa e mista.",
+          "Il Dr. Althea ha acqua di olivello spinoso, niacinamide e acido tranexamico all'inizio della lista, e la vitamina C compare dopo. Il NIDA ha PDRN di salmone e sei peptidi, e la marca lo indica per tutti i tipi di pelle. Il celimax è l'unico della lista con il retinale, e la pagina chiede di usarlo la sera.",
+          "Se la tua pelle è secca o sensibile, la strada più diretta è partire dal betaglucano o dalla centella. Se è grassa, dalla niacinamide. Il retinale viene dopo e richiede più attenzione, come spiega la sezione sulla routine."
+        ]
+      },
+      {
+        "heading": "La concentrazione nel nome: cosa significa",
+        "paragraphs": [
+          "Alcuni nomi riportano un numero, e quel numero suona come una promessa. Vale la pena leggere cosa significa in ogni pagina, perché non si riferisce sempre alla stessa cosa.",
+          "Il JUMISO Niacinamide 20 contiene il 20% di niacinamide, e la pagina lo dice.",
+          "Lo SKIN1004 Centella Asiatica 100 ha il numero 100 nel nome, e la pagina parla di 100% di estratto di centella come ingrediente principale. Il 100 fa parte del nome: la lista ha sette ingredienti, comincia con acqua, glicerina e butilenglicole, e l'estratto di centella è al quarto posto.",
+          "Il celimax Retinal Shot contiene retinale allo 0,1%, e quel numero è stampato nella lista degli ingredienti, non solo nel nome.",
+          "Il NIDA contiene 10.000 ppm di PDRN di salmone, sull'etichetta e sul sito della marca. Ppm significa parti per milione."
+        ]
+      },
+      {
+        "heading": "Come inserirlo nella routine",
+        "paragraphs": [
+          "Il siero va dopo la detersione e il tonico, e prima della crema idratante, che è l'ordine indicato dalle pagine. Comincia con uno solo: se ne mescoli tre insieme, è difficile capire cosa ha causato una reazione.",
+          "Il celimax va usato la sera, e la pagina chiede la protezione solare al mattino. Per scegliere la protezione, leggi [la guida alla crema solare coreana](/it/reviews/crema-solare-coreana-quale-scegliere).",
+          "Il retinale non è per tutti. In gravidanza, durante l'allattamento o con la pelle sensibile, parlane con il medico o il dermatologo prima di usarlo. Se hai dubbi sulla tua pelle, rivolgiti a un dermatologo."
+        ]
+      },
+      {
+        "heading": "Questo siero arriva nel tuo paese?",
+        "paragraphs": [
+          "Si controlla articolo per articolo. Apri Shopping Notes in fondo alla pagina del prodotto: lì YesStyle elenca i paesi che non ricevono quell'articolo. La Turchia compare nella lista di tutti e sei.",
+          "Spedizione e tempi cambiano da paese a paese e compaiono nel carrello prima di pagare. Per gli Stati Uniti, la spedizione Standard costa US$ 6 sotto US$ 35 ed è gratuita da US$ 35, in 7-11 giorni lavorativi. Per l'Italia, [la nostra guida alla spedizione](/it/reviews/yesstyle-spedizione-italia-tempi-costi-dogana) indica spedizione gratuita da US$ 45, in 10-15 giorni lavorativi, con l'IVA del 22% già nel prezzo. Per i costi doganali, YesStyle rimborsa dazi e spese doganali ammissibili sugli ordini sotto US$ 1.000, come credito nel negozio con la ricevuta inviata entro 30 giorni; i dettagli sono in quella guida.",
+          "La nostra lettura: un siero da solo pesa sulla spedizione. Conviene aggiungere altri articoli all'ordine, oppure ordinare quando vuoi esattamente quella formula."
+        ]
+      },
+      {
+        "heading": "Domande frequenti",
+        "bullets": [
+          "Quale siero coreano va bene per la pelle grassa? La pagina del JUMISO Niacinamide 20 indica tutti i tipi di pelle, anche grassa e mista.",
+          "Quale va bene per la pelle secca o sensibile? La pagina dell'IUNIK Beta-Glucan indica pelle secca, sensibile e grassa. Quella dello SKIN1004 Centella indica, soprattutto, secca e sensibile.",
+          "Posso usare due sieri insieme? Comincia con uno solo, per capire cosa tollera la pelle. Se vuoi combinarne due, un dermatologo ti aiuta a scegliere.",
+          "Retinale e vitamina C nella stessa routine? Non consigliamo di combinarli senza il parere di un dermatologo. In gravidanza, durante l'allattamento o con la pelle sensibile, parla con il medico prima del retinale.",
+          "Cos'è il PDRN? È la sigla di polidesossiribonucleotide, un frammento di DNA. Nel NIDA, la pagina dice che proviene dal salmone.",
+          "Come si usa il CECILIA010? Al checkout, inserisci il Codice ricompensa nel campo Reward Code. Dà il 5% sul primo ordine e il 2% sui successivi, sugli articoli idonei. Scopri di più nella [guida passo passo al CECILIA010](/it/reviews/codice-ricompensa-yesstyle-cecilia010) e nella [pagina di YesStyle](/it/coupons/yesstyle)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1683,
+    "slug": "yesstyle-korean-serum-ko",
+    "locale": "ko",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "한국 세럼, 뭘 고를까? 고르는 법과 살 곳",
+    "seoTitle": "한국 세럼, 뭘 고를까? 고르는 법과 살 곳",
+    "type": "제품 가이드",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "보습, 진정, 피부 톤 정리, 레티날까지 한국 세럼은 제품마다 쓰임이 다릅니다. YesStyle 인기 세럼 여섯 가지를 비교하고, 해외 직구가 맞는 경우를 정리했습니다.",
+    "metaDescription": "리워드 코드 CECILIA010으로 YesStyle 첫 구매 5% 혜택. 내 피부에 맞는 한국 세럼 고르는 법과 여섯 가지 비교를 정리했습니다.",
+    "publishedAt": "2026년 12월 5일",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-ko.webp",
+    "imageAlt": "초록색 패널에 YesStyle 로고, 질문 「한국 세럼, 뭘 고를까?」, 리워드 코드 CECILIA010이 들어 있고, 옆에 IUNIK과 SKIN1004 세럼 사진이 놓여 있습니다.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "장바구니에서 각 상품의 가격과 배송 조건을 확인하고, 내 주소로 배송비를 계산한 뒤 Reward Code 칸에 리워드 코드 CECILIA010을 입력하세요.",
+      "label": "YesStyle로 이동",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "공식 페이지 기준 정리이며 직접 구매 후기는 아닙니다. 링크와 리워드 코드 CECILIA010을 통해 제휴 수수료를 받을 수 있습니다.",
+    "relatedArticles": [
+      {
+        "slug": "yesstyle-korean-sunscreen-ko"
+      },
+      {
+        "slug": "yesstyle-kbeauty-guide-ko"
+      },
+      {
+        "slug": "yesstyle-shipping-korea-ko"
+      },
+      {
+        "slug": "yesstyle-reward-code-cecilia010-ko"
+      },
+      {
+        "slug": "yesstyle-worth-it-ko"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "세럼을 이미 정했고 YesStyle에서 다른 상품도 함께 살 예정일 때: 한 주문에 담으면 US$ 50 무료배송 기준을 채우기 쉽습니다.",
+        "찾는 성분이 정해져 있고, 상품 페이지에서 그 세럼이 내 나라로 배송되는 것을 확인했을 때"
+      ],
+      "skipIf": [
+        "세럼 하나만 필요하고, 무료배송 기준에 못 미치는 배송비와 혹시 붙을 수 있는 세관 부과금을 내고 싶지 않을 때",
+        "피부 질환을 관리하려는 경우: 세럼을 고르기 전에 피부과 전문의와 상담하세요.",
+        "이번 주에 쓸 세럼이 필요할 때. 해외 배송은 국가에 따라 며칠에서 몇 주까지 걸립니다."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "간단히 답하면",
+        "paragraphs": [
+          "건성이나 민감성 피부의 보습에는 IUNIK Beta-Glucan, 지성 피부에는 JUMISO Niacinamide 20, 레티날을 찾는다면 0.1%가 들어 있고 밤에 쓰는 15 ml짜리 celimax Retinal Shot입니다. 세 제품 모두 YesStyle에서 살 수 있고, 리워드 코드 CECILIA010을 쓰면 첫 구매 5%, 이후 구매 2%를 받습니다."
+        ]
+      },
+      {
+        "heading": "여섯 제품 한눈에 비교",
+        "paragraphs": [
+          "YesStyle 세럼 인기 순위에 오른 한국 세럼 여섯 가지이고, 각 상품 페이지가 안내하는 사용 대상을 함께 적었습니다. 표는 정가와 정가 기준 ml당 가격, 페이지에서 읽은 타임세일 가격을 보여 줍니다. 가격은 미국 배송 기준 달러이며, 배송 국가에 따라 달라집니다."
+        ],
+        "comparisonTable": {
+          "caption": "ml당 가격은 정가로 계산했습니다. 타임세일 가격은 수시로 바뀝니다.",
+          "headers": [
+            "제품",
+            "용량",
+            "정가",
+            "ml당(정가)",
+            "12월 5일 확인 할인가",
+            "주요 성분",
+            "페이지가 권하는 대상"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$ 21.00",
+              "US$ 0.42",
+              "US$ 15.00",
+              "베타글루칸. 성분 열 가지, 향료와 알코올 없음",
+              "건성, 민감성, 지성을 포함한 모든 피부"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$ 23.90",
+              "US$ 0.24",
+              "US$ 14.50",
+              "병풀 추출물. 성분 일곱 가지",
+              "모든 피부, 특히 건성과 민감성"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$ 24.00",
+              "US$ 0.60",
+              "US$ 21.60",
+              "나이아신아마이드 20%와 트라넥삼산",
+              "지성과 복합성을 포함한 모든 피부"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$ 27.35",
+              "US$ 0.91",
+              "US$ 23.25",
+              "산자나무 열매수, 나이아신아마이드, 트라넥삼산. 비타민 C는 목록에서 그 뒤에 나옴",
+              "민감성을 포함한 모든 피부"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$ 18.30",
+              "US$ 0.37",
+              "US$ 16.47",
+              "연어 PDRN, 펩타이드 여섯 가지, 카페인",
+              "모든 피부(브랜드 안내)"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$ 24.00",
+              "US$ 1.60",
+              "US$ 19.20",
+              "레티날 0.1%, 펩타이드, 판테놀",
+              "밤에 사용. 페이지는 아침에 선크림을 바르라고 안내"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "ml당 정가가 가장 낮은 것은 SKIN1004 Madagascar Centella로 US$ 0.24이지만, 용량이 100 ml라 정가는 US$ 23.90입니다. ml당 가격이 가장 높은 것은 celimax로 US$ 1.60이고, 목록에서 용량도 15 ml로 가장 작습니다.",
+          "여섯 제품의 배송 제외 국가 목록에는 우리 사이트가 다루는 언어권의 주요 국가가 나오지 않았고, 튀르키예는 여섯 제품 모두에 나옵니다. 주문하기 전에 상품 페이지 맨 아래의 Shopping Notes 링크를 여세요. 고르기 전에 K-뷰티 기본기가 필요하다면 [K-뷰티란? 왜 세계적인 트렌드가 됐을까?](/ko/reviews/yesstyle-kbeauty-guide-ko)를 읽어 보세요."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 IUNIK Beta-Glucan Power Moisture Serum 50 ml 용기. 사진: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum, 50 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 SKIN1004 Madagascar Centella Asiatica 100 Ampoule 100 ml 용기. 사진: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 100 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 JUMISO Niacinamide 20 Serum 40 ml 용기. 사진: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum, 40 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 Dr. Althea Vitamin C Boosting Serum 30 ml 용기. 사진: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum, 30 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 NIDA Salmon PDRN Peptide Serum 50 ml 용기. 사진: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum, 50 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "YesStyle 페이지에 나온 celimax The Vita-A Retinal Shot Tightening Booster 15 ml 용기. 사진: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster, 15 ml. 사진: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "어떤 세럼이 어떤 필요에 맞을까?",
+        "paragraphs": [
+          "IUNIK의 핵심은 베타글루칸이고, 페이지는 건성, 민감성, 지성 피부에 권합니다. SKIN1004의 병풀은 건성과 민감성 피부에 권하는 것으로 나옵니다. JUMISO는 나이아신아마이드 20%에 트라넥삼산을 더했고, 페이지는 지성과 복합성 피부에 권합니다.",
+          "Dr. Althea는 성분 목록 앞쪽에 산자나무 열매수, 나이아신아마이드, 트라넥삼산이 있고, 비타민 C는 그 뒤에 나옵니다. NIDA는 연어 PDRN과 펩타이드 여섯 가지가 들어 있으며, 브랜드는 모든 피부 타입에 권한다고 밝힙니다. celimax는 이 목록에서 유일하게 레티날이 들어 있고, 페이지는 밤에 쓰라고 안내합니다.",
+          "피부가 건조하거나 민감하다면 베타글루칸이나 병풀부터 시작하는 것이 가장 무난합니다. 지성이라면 나이아신아마이드부터 보세요. 레티날은 나중으로 미루고, 루틴 항목에서 설명하듯 더 신중하게 접근해야 합니다."
+        ]
+      },
+      {
+        "heading": "이름 속 숫자는 무슨 뜻일까?",
+        "paragraphs": [
+          "이름에 숫자가 붙은 제품은 그 숫자가 약속처럼 들립니다. 하지만 숫자가 늘 같은 것을 뜻하지는 않으니, 각 페이지에서 무슨 뜻인지 읽어 보는 것이 좋습니다.",
+          "JUMISO Niacinamide 20에는 나이아신아마이드 20%가 들어 있고, 페이지에도 그렇게 적혀 있습니다.",
+          "SKIN1004 Centella Asiatica 100은 이름에 100이 있고, 페이지는 병풀 추출물을 주성분으로 100% 사용한다고 설명합니다. 100은 이름의 일부입니다. 성분은 일곱 가지이고, 정제수, 글리세린, 부틸렌글라이콜 다음 네 번째로 병풀 추출물이 나옵니다.",
+          "celimax Retinal Shot에는 레티날 0.1%가 들어 있고, 이 수치는 이름뿐 아니라 성분 목록에도 적혀 있습니다.",
+          "NIDA에는 연어 PDRN 10,000 ppm이 들어 있으며, 제품 라벨과 브랜드 사이트에 표시되어 있습니다. ppm은 100만분율입니다."
+        ]
+      },
+      {
+        "heading": "루틴에 넣는 방법",
+        "paragraphs": [
+          "세럼은 세안과 토너 다음, 보습제 앞에 바릅니다. 상품 페이지들이 안내하는 순서입니다. 한 가지부터 시작하세요. 세 가지를 한꺼번에 쓰면 반응이 생겼을 때 무엇이 원인인지 알기 어렵습니다.",
+          "celimax는 밤에 쓰는 제품이고, 페이지는 아침에 선크림을 바르라고 안내합니다. 선크림을 고르려면 [한국 선크림 가이드](/ko/reviews/yesstyle-korean-sunscreen-ko)를 보세요.",
+          "레티날은 모두에게 맞는 성분이 아닙니다. 임신 중이거나 수유 중이거나 피부가 민감하다면 사용하기 전에 의사나 피부과 전문의와 상담하세요. 내 피부가 어떤지 확신이 없다면 피부과 전문의를 찾으세요."
+        ]
+      },
+      {
+        "heading": "이 세럼은 우리나라까지 배송될까?",
+        "paragraphs": [
+          "상품마다 다릅니다. 상품 페이지 맨 아래의 Shopping Notes를 열면 YesStyle이 그 상품을 보내지 않는 국가 목록이 나옵니다. 여섯 제품 모두 튀르키예가 그 목록에 있습니다.",
+          "배송비와 기간도 국가마다 다르고 장바구니에서 확인됩니다. 미국을 예로 들면 Standard 배송은 US$ 35 미만 주문에 US$ 6이고, US$ 35부터 무료이며 7~11일이 걸립니다. 한국은 YesStyle 배송표 기준으로 Express 배송이고, 주문 합계 US$ 50부터 무료이며, 재고가 있는 상품만 주문하면 영업일 4~8일이 걸립니다. 세관이 부과한 세금과 관세의 환급 정책을 포함한 자세한 내용은 [YesStyle 한국 배송 기간과 비용](/ko/reviews/yesstyle-shipping-korea-ko)에서 볼 수 있습니다.",
+          "정리하면, 세럼 하나만 주문하면 배송비 부담이 큽니다. 다른 상품과 함께 주문하거나, 꼭 그 제형이 필요할 때 주문하는 편이 낫습니다."
+        ]
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "bullets": [
+          "지성 피부에는 어떤 한국 세럼이 맞나요? JUMISO Niacinamide 20 페이지는 지성과 복합성을 포함한 모든 피부에 권합니다.",
+          "건성이나 민감성 피부에는 어떤 제품이 맞나요? IUNIK Beta-Glucan 페이지는 건성, 민감성, 지성 피부에 권합니다. SKIN1004 Centella 페이지는 특히 건성과 민감성 피부에 권합니다.",
+          "세럼 두 개를 함께 써도 되나요? 한 가지부터 시작해서 내 피부가 무엇을 받아들이는지 확인하세요. 두 가지를 겹쳐 쓰고 싶다면 피부과 전문의와 상담하는 것이 좋습니다.",
+          "레티날과 비타민 C를 한 루틴에 써도 되나요? 피부과 전문의의 안내 없이 둘을 함께 쓰는 것은 권하지 않습니다. 임신 중이거나 수유 중이거나 피부가 민감하다면 레티날 전에 의사와 상담하세요.",
+          "PDRN이 무엇인가요? 폴리디옥시리보뉴클레오티드의 약자로, DNA 조각입니다. NIDA 페이지는 이것이 연어에서 얻은 것이라고 밝힙니다.",
+          "CECILIA010은 어떻게 쓰나요? 결제 화면의 Reward Code 칸에 리워드 코드를 입력하세요. 대상 상품에서 첫 구매 5%, 이후 구매 2%가 적용됩니다. 자세한 방법은 [CECILIA010 사용 방법](/ko/reviews/yesstyle-reward-code-cecilia010-ko)과 [YesStyle 페이지](/ko/coupons/yesstyle)에서 볼 수 있습니다."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1684,
+    "slug": "yesstyle-korean-serum-ja",
+    "locale": "ja",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "韓国の美容液、どれを選ぶ？買える場所も解説",
+    "seoTitle": "韓国の美容液、どれを選ぶ？買える場所も解説",
+    "type": "製品ガイド",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "うるおい、鎮静、トーンケア、レチナールまで、韓国の美容液は製品ごとに役割が違います。YesStyleの人気6製品を比べ、海外から1本だけ取り寄せるときの送料も整理しました。",
+    "metaDescription": "リワードコードCECILIA010でYesStyleの初回購入が5%お得に。肌が求めるものに合う韓国の美容液の選び方を、人気6製品の比較でまとめました。",
+    "publishedAt": "2026年12月5日",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-ja.webp",
+    "imageAlt": "緑のパネルにYesStyleのロゴ、「韓国の美容液 どれを選ぶ？」の文字、リワードコードCECILIA010が入っています。横にはIUNIKとSKIN1004の美容液の写真が並んでいます。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "カートで各商品の価格と配送条件を確認し、送料を自分の住所で計算してから、Reward Code欄にリワードコードCECILIA010を入力してください。",
+      "label": "YesStyleへ進む",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "公式情報に基づく解説で、個人の購入レビューではありません。リンクおよびリワードコードCECILIA010を通じて報酬を受け取る場合があります。",
+    "relatedArticles": [
+      {
+        "slug": "yesstyle-korean-sunscreen-ja"
+      },
+      {
+        "slug": "yesstyle-kbeauty-guide-ja"
+      },
+      {
+        "slug": "yesstyle-shipping-japan-ja"
+      },
+      {
+        "slug": "yesstyle-reward-code-cecilia010-ja"
+      },
+      {
+        "slug": "yesstyle-worth-it-ja"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "美容液はもう決まっていて、ほかの商品も同じ注文に入れる予定のとき。送料と税金が注文にどれだけ上乗せされるかを確認しておきましょう。",
+        "探している成分がはっきりしていて、商品ページで自分の国に届くことを確認できたとき"
+      ],
+      "skipIf": [
+        "美容液を1本だけ買いたくて、最低額に満たない送料も、国によっては輸入時にかかる税金や手数料も払いたくないとき",
+        "肌のトラブルを治したいとき。その場合は、選ぶ前に皮膚科医に相談してください。",
+        "今週使う美容液が必要なとき。海外配送は、国によって数日から数週間かかります。"
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "簡単に答えると",
+        "paragraphs": [
+          "乾燥肌や敏感肌のうるおいケアにはIUNIKのBeta-Glucan、脂性肌にはJUMISOのNiacinamide 20がおすすめです。レチナールを探す人には、15mlで0.1%、夜に使うcelimaxのRetinal Shotがあります。3つともYesStyleで買えて、リワードコードCECILIA010は初回購入で5%、2回目以降は2%になります。"
+        ]
+      },
+      {
+        "heading": "6製品を並べて比較",
+        "paragraphs": [
+          "YesStyleの美容液ベストセラーから、韓国の美容液6製品を選びました。各商品ページにある使い方の案内に沿って整理しています。表には、定価、定価で計算した1mlあたりの価格、ページに出ていたタイムセール価格を並べました。価格はアメリカ向けのドル表示で、配送先の国によって変わります。"
+        ],
+        "comparisonTable": {
+          "caption": "1mlあたりの価格は定価で計算しています。タイムセールの価格は、いつでも変わることがあります。",
+          "headers": [
+            "製品",
+            "容量",
+            "定価",
+            "1mlあたり（定価）",
+            "12月5日に確認したセール価格",
+            "主な成分",
+            "ページが向くとしている肌"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (2024)",
+              "50 ml",
+              "US$21.00",
+              "US$0.42",
+              "US$15.00",
+              "ベータグルカン。成分は10種類で、香料もアルコールも不使用",
+              "すべての肌、乾燥・敏感・脂性肌を含む"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$23.90",
+              "US$0.24",
+              "US$14.50",
+              "ツボクサエキス。成分は7種類",
+              "すべての肌、とくに乾燥肌と敏感肌"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$24.00",
+              "US$0.60",
+              "US$21.60",
+              "ナイアシンアミド20%とトラネキサム酸",
+              "すべての肌、脂性肌と混合肌を含む"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (2024)",
+              "30 ml",
+              "US$27.35",
+              "US$0.91",
+              "US$23.25",
+              "シーバックソーンウォーター、ナイアシンアミド、トラネキサム酸。ビタミンCは成分表で後ろのほう",
+              "すべての肌、敏感肌を含む"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$18.30",
+              "US$0.37",
+              "US$16.47",
+              "サーモンPDRN、6種類のペプチド、カフェイン",
+              "すべての肌（ブランドによる）"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$24.00",
+              "US$1.60",
+              "US$19.20",
+              "レチナール0.1%、ペプチド、パンテノール",
+              "夜に使用。ページは朝の日焼け止めをすすめています"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "1mlあたりの定価がいちばん安いのはSKIN1004 Madagascar Centellaで、US$0.24です。ただしボトルは100mlあり、定価はUS$23.90です。1mlあたりがいちばん高いのはcelimaxで、US$1.60。ボトルも15mlといちばん小さくなっています。",
+          "配送できない国の一覧に、日本は6製品のどれにも入っていませんでした。トルコは6製品すべての一覧に入っています。買う前に、商品ページの最下部にあるShopping Notesのリンクを開いてください。選ぶ前にK-Beautyの基本を知りたい人は、[K-Beautyとは](/ja/reviews/yesstyle-kbeauty-guide-ja)をどうぞ。"
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "YesStyleのページにあるIUNIK Beta-Glucan Power Moisture Serum 50mlのボトル。写真：YesStyle。",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum、50ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "YesStyleのページにあるSKIN1004 Madagascar Centella Asiatica 100 Ampoule 100mlのボトル。写真：YesStyle。",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule、100ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "YesStyleのページにあるJUMISO Niacinamide 20 Serum 40mlのボトル。写真：YesStyle。",
+            "caption": "JUMISO Niacinamide 20 Serum、40ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "YesStyleのページにあるDr. Althea Vitamin C Boosting Serum 30mlのボトル。写真：YesStyle。",
+            "caption": "Dr. Althea Vitamin C Boosting Serum、30ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "YesStyleのページにあるNIDA Salmon PDRN Peptide Serum 50mlのボトル。写真：YesStyle。",
+            "caption": "NIDA Salmon PDRN Peptide Serum、50ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "YesStyleのページにあるcelimax The Vita-A Retinal Shot Tightening Booster 15mlのボトル。写真：YesStyle。",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster、15ml。写真：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "悩みに合う美容液はどれ？",
+        "paragraphs": [
+          "IUNIKの主役はベータグルカンで、ページは乾燥肌・敏感肌・脂性肌にすすめています。SKIN1004のツボクサ（シカ）は、乾燥肌と敏感肌向けとされています。JUMISOはナイアシンアミド20%にトラネキサム酸を合わせていて、ページは脂性肌と混合肌にすすめています。",
+          "Dr. Altheaは、成分表の最初のほうにシーバックソーンウォーター、ナイアシンアミド、トラネキサム酸が並び、ビタミンCはそのあとに出てきます。NIDAはサーモン由来のPDRNと6種類のペプチドを配合していて、ブランドはすべての肌タイプにすすめています。celimaxはこの中で唯一レチナールを配合していて、ページは夜の使用をすすめています。",
+          "肌が乾燥や敏感に傾いているなら、ベータグルカンかツボクサから始めるのがいちばんわかりやすい選び方です。脂性肌ならナイアシンアミドから。レチナールは後回しにして、使うときはより慎重に。これは、ルーティンの項目で説明します。"
+        ]
+      },
+      {
+        "heading": "名前の数字は何を表している？",
+        "paragraphs": [
+          "名前に数字が入っている製品があり、その数字は約束のように聞こえます。ただ、数字が指すものは製品ごとに違うので、各ページでどういう意味なのかを読んでおく価値があります。",
+          "JUMISO Niacinamide 20は、ナイアシンアミドを20%配合していて、ページにもそう書かれています。",
+          "SKIN1004 Centella Asiatica 100は、名前に100がありますが、ページは主成分のツボクサエキスを100%と説明しています。この100は名前の一部です。成分表は7種類で、水、グリセリン、BGの次、4番目にツボクサエキスが出てきます。",
+          "celimax Retinal Shotは、レチナール0.1%を配合していて、この数字は名前だけでなく成分表にも載っています。",
+          "NIDAはサーモン由来のPDRNを10,000ppm配合していて、ラベルにもブランドのサイトにも書かれています。ppmは100万分の1を表す単位です。"
+        ]
+      },
+      {
+        "heading": "ルーティンへの取り入れ方",
+        "paragraphs": [
+          "美容液は、洗顔と化粧水のあと、保湿クリームの前に使います。ページが案内している順番です。まずは1本だけ始めましょう。3本を一度に重ねると、肌に反応が出たとき、何が原因かわかりにくくなります。",
+          "celimaxは夜に使うもので、ページは朝の日焼け止めをすすめています。日焼け止めを選ぶときは、[韓国の日焼け止めのガイド](/ja/reviews/yesstyle-korean-sunscreen-ja)をご覧ください。",
+          "レチナールは誰にでも向くわけではありません。妊娠中、授乳中、または敏感肌の人は、使う前に医師や皮膚科医に相談してください。自分の肌に迷うときは、皮膚科医に相談しましょう。"
+        ]
+      },
+      {
+        "heading": "この美容液は日本に届く？",
+        "paragraphs": [
+          "商品によって違います。商品ページの最下部にあるShopping Notesを開くと、ストアがその商品を送らない国の一覧が出ます。6製品のどの一覧にも日本は入っていませんでしたが、トルコは6製品すべてに入っています。一覧は変わることがあるので、注文前に自分で確かめてください。",
+          "送料と日数も国によって違い、カートで確認できます。YesStyleの送料表では、日本は注文合計US$50から送料無料で、US$50未満の送料はUS$5、在庫のある商品だけの注文なら5〜8営業日かかります。アメリカ向けのStandardは、US$35未満でUS$6、US$35以上で送料無料、7〜11日です。",
+          "関税などの税金は、国によって扱いが違います。日本は、YesStyleに日本の税金のページがなく、税額は公表されていません。到着時に請求された関税などは返金の対象になる場合があります。詳しい条件は、[YesStyleは日本に届く？何日かかる？](/ja/reviews/yesstyle-shipping-japan-ja)にまとめました。",
+          "まとめると、美容液1本だけの注文は、送料の割合が大きくなります。ほかの商品といっしょに注文するか、どうしてもその処方がほしいときに頼むのが向いています。"
+        ]
+      },
+      {
+        "heading": "よくある質問",
+        "bullets": [
+          "脂性肌には、どの韓国の美容液が合いますか？JUMISO Niacinamide 20のページは、脂性肌と混合肌を含むすべての肌にすすめています。",
+          "乾燥肌や敏感肌にはどれが合いますか？IUNIK Beta-Glucanのページは、乾燥肌・敏感肌・脂性肌にすすめています。SKIN1004 Centellaのページは、とくに乾燥肌と敏感肌を挙げています。",
+          "美容液を2つ同時に使ってもいいですか？まずは1本だけ使って、肌が何に合うかを確かめましょう。2つ組み合わせたいときは、皮膚科医に相談すると選びやすくなります。",
+          "レチナールとビタミンCを同じルーティンで使えますか？皮膚科医の指導なしに、この2つを組み合わせることはすすめません。妊娠中、授乳中、または敏感肌の人は、レチナールの前に医師に相談してください。",
+          "PDRNとは何ですか？ポリデオキシリボヌクレオチドの略で、DNAの断片です。NIDAについては、サーモン由来とページに書かれています。",
+          "CECILIA010はどう使いますか？チェックアウトのReward Code欄にリワードコードを入力してください。対象商品で、初回購入は5%、2回目以降は2%になります。詳しくは[CECILIA010の使い方](/ja/reviews/yesstyle-reward-code-cecilia010-ja)と[YesStyleのページ](/ja/coupons/yesstyle)をご覧ください。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1685,
+    "slug": "yesstyle-korean-serum-zh-hant",
+    "locale": "zh-hant",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "韓國精華怎麼選？YesStyle 六款熱賣精華比較",
+    "seoTitle": "韓國精華怎麼選？YesStyle 六款熱賣精華比較",
+    "type": "產品指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "保濕、舒緩、均勻膚色或使用視黃醛，每款韓國精華各有訴求。比較 YesStyle 熱賣的六款，並看看從國外買一瓶要多花多少運費。",
+    "metaDescription": "獎勵碼 CECILIA010 可在 YesStyle 首購享 5% 折扣。比較六款韓國精華，看哪一款符合你的肌膚需求。",
+    "publishedAt": "2026年12月5日",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-zh-hant.webp",
+    "imageAlt": "綠色面板上有 YesStyle 標誌、封面問題「韓國精華 該選哪一款？」與獎勵碼 CECILIA010，旁邊是 IUNIK 與 SKIN1004 的精華瓶身照片。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在購物車核對每件商品的價格與運送，試算寄到你所在地的運費後，於 Reward Code 欄位貼上獎勵碼 CECILIA010，查看符合條件商品的折扣。",
+      "label": "前往 YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "依據官方頁面資料整理，非個人實購評測。我們可能透過連結與獎勵碼 CECILIA010 獲得聯盟佣金。",
+    "relatedArticles": [
+      {
+        "slug": "yesstyle-korean-sunscreen-zh-hant"
+      },
+      {
+        "slug": "yesstyle-kbeauty-guide-zh-hant"
+      },
+      {
+        "slug": "yesstyle-shipping-taiwan-hong-kong-zh-hant"
+      },
+      {
+        "slug": "yesstyle-reward-code-cecilia010-zh-hant"
+      },
+      {
+        "slug": "yesstyle-worth-it-zh-hant"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "你已經選好精華，還會在 YesStyle 一併買其他商品：先看看運費與可能的稅費分攤到整筆訂單是多少。",
+        "你已經知道自己要找哪種成分，而且商品頁確認它會寄到你所在的地區。"
+      ],
+      "skipIf": [
+        "你只想買一瓶精華，又不想為了低於免運門檻的運費，或你所在地可能收取的進口稅費多花一筆。",
+        "你想改善某種肌膚狀況：這種情況請先諮詢皮膚科醫師，再決定要用哪一款。",
+        "你這週就需要用到精華，因為國際運送依地區需要數天到數週。"
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "快速解答",
+        "paragraphs": [
+          "乾性或敏感肌想保濕，選 IUNIK Beta-Glucan；油性肌選 JUMISO Niacinamide 20；想找視黃醛的人，選 celimax Retinal Shot：15 ml、含 0.1%，建議晚上使用。這三款都在 YesStyle，獎勵碼 CECILIA010 首購享 5%、回購享 2%。"
+        ]
+      },
+      {
+        "heading": "六款並排比較",
+        "paragraphs": [
+          "這六款韓國精華來自 YesStyle 的精華熱賣榜，每款都附上商品頁標示的使用建議。表格列出各款的定價、以定價計算的每毫升價格，以及頁面上讀到的限時特價。價格以寄往美國為準，實際價格與運費會依收件國家而不同。"
+        ],
+        "comparisonTable": {
+          "caption": "每毫升價格以定價計算。限時特價可能隨時變動。價格以寄送到美國查詢。",
+          "headers": [
+            "商品",
+            "容量",
+            "定價",
+            "每毫升（定價）",
+            "12 月 5 日的優惠價",
+            "主要成分",
+            "頁面建議的對象"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum（2024）",
+              "50 ml",
+              "US$21.00",
+              "US$0.42",
+              "US$15.00",
+              "β-葡聚醣；成分共十種，不含香精與酒精",
+              "所有膚質，包括乾性、敏感與油性肌"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$23.90",
+              "US$0.24",
+              "US$14.50",
+              "積雪草萃取；成分共七種",
+              "所有膚質，尤其乾性與敏感肌"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$24.00",
+              "US$0.60",
+              "US$21.60",
+              "20% 菸鹼醯胺與傳明酸",
+              "所有膚質，包括油性與混合肌"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum（2024）",
+              "30 ml",
+              "US$27.35",
+              "US$0.91",
+              "US$23.25",
+              "沙棘水、菸鹼醯胺與傳明酸；維他命 C 排在成分表後段",
+              "所有膚質，包括敏感肌"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$18.30",
+              "US$0.37",
+              "US$16.47",
+              "鮭魚 PDRN、六種胜肽與咖啡因",
+              "所有膚質（品牌標示）"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$24.00",
+              "US$1.60",
+              "US$19.20",
+              "0.1% 視黃醛、胜肽與泛醇",
+              "建議晚上使用；頁面提醒白天要擦防曬"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "以每毫升計算，定價最低的是 SKIN1004 Madagascar Centella，US$0.24，不過那是 100 ml 的大瓶，定價 US$23.90。每毫升最貴的是 celimax，US$1.60，同時也是容量最小的一瓶，15 ml。",
+          "本站各語言的主要地區都不在這六款的不寄送名單上，土耳其則六款都在名單中。下單前，請打開商品頁底部的 Shopping Notes 再確認一次。想先了解 K-beauty 的基礎，可以讀 [K-Beauty 是什麼？為什麼會成為全球潮流？](/zh-hant/reviews/yesstyle-kbeauty-guide-zh-hant)。"
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 IUNIK Beta-Glucan Power Moisture Serum 瓶身，50 ml。照片：YesStyle。",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum，50 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 SKIN1004 Madagascar Centella Asiatica 100 Ampoule 瓶身，100 ml。照片：YesStyle。",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule，100 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 JUMISO Niacinamide 20 Serum 瓶身，40 ml。照片：YesStyle。",
+            "caption": "JUMISO Niacinamide 20 Serum，40 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 Dr. Althea Vitamin C Boosting Serum 瓶身，30 ml。照片：YesStyle。",
+            "caption": "Dr. Althea Vitamin C Boosting Serum，30 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 NIDA Salmon PDRN Peptide Serum 瓶身，50 ml。照片：YesStyle。",
+            "caption": "NIDA Salmon PDRN Peptide Serum，50 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "YesStyle 頁面上的 celimax The Vita-A Retinal Shot Tightening Booster 瓶身，15 ml。照片：YesStyle。",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster，15 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "哪款精華適合哪種需求？",
+        "paragraphs": [
+          "IUNIK 的重點是 β-葡聚醣，頁面建議乾性、敏感與油性肌使用。SKIN1004 的積雪草，頁面標示適合乾性與敏感肌。JUMISO 含 20% 菸鹼醯胺與傳明酸，頁面建議油性與混合肌使用。",
+          "Dr. Althea 的成分表前段是沙棘水、菸鹼醯胺與傳明酸，維他命 C 排在後面。NIDA 含鮭魚 PDRN 與六種胜肽，品牌標示適合所有膚質。celimax 是這份名單中唯一含視黃醛的一款，頁面建議晚上使用。",
+          "如果你是乾性或敏感肌，最直接的做法是先從 β-葡聚醣或積雪草開始；油性肌則從菸鹼醯胺開始。視黃醛留到後面，使用上要更小心，細節見下方的使用流程。"
+        ]
+      },
+      {
+        "heading": "名稱裡的濃度：數字代表什麼",
+        "paragraphs": [
+          "有些商品名稱帶著數字，聽起來像一種承諾。建議到每個商品頁看清楚這個數字指的是什麼，因為它代表的意思並不一定相同。",
+          "JUMISO Niacinamide 20 含 20% 的菸鹼醯胺，頁面也是這樣寫的。",
+          "SKIN1004 Centella Asiatica 100 的名稱裡有數字 100，頁面提到以 100% 的積雪草萃取作為主要成分。這個 100 是名稱的一部分：成分表共七種，依序是水、甘油、丁二醇，積雪草萃取排在第四位。",
+          "celimax Retinal Shot 含 0.1% 視黃醛，這個數字印在成分表裡，不只是出現在名稱上。",
+          "NIDA 含 10,000 ppm 的鮭魚 PDRN，標示在包裝與品牌官網上。ppm 是百萬分之一的意思。"
+        ]
+      },
+      {
+        "heading": "怎麼放進保養流程",
+        "paragraphs": [
+          "精華放在清潔與化妝水之後、乳液或面霜之前，這是商品頁建議的順序。一次先試一款：如果三款同時用，出現反應時就很難知道是哪一款造成的。",
+          "celimax 建議晚上使用，頁面也提醒白天要擦防曬。想挑防曬，請看[韓國防曬怎麼選？YesStyle 六款熱賣防曬比較](/zh-hant/reviews/yesstyle-korean-sunscreen-zh-hant)。",
+          "視黃醛不適合每個人。懷孕、哺乳或肌膚敏感時，使用前請先詢問醫師或皮膚科醫師。對自己的膚況不確定時，請諮詢皮膚科醫師。"
+        ]
+      },
+      {
+        "heading": "這款精華會寄到你的地區嗎？",
+        "paragraphs": [
+          "打開商品頁底部的 Shopping Notes，商店會在那裡列出不寄送該商品的國家。這六款的名單都包含土耳其。",
+          "運費與送達時間依國家而不同，會在購物車裡顯示。以美國為例，Standard 未滿 US$35 運費 US$6，滿 US$35 免運，約 7 至 11 個工作天。台灣的 Express 為 3 至 6 個工作天，未滿 US$50 運費 US$3，滿 US$50 免運；香港的順豐為 1 至 3 個工作天，未滿 US$35 運費 US$4，滿 US$35 免運。完整資料請見 [YesStyle 寄到台灣、香港與澳門要等多久？](/zh-hant/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant)。",
+          "稅費方面，YesStyle 沒有公布台灣、香港與澳門的稅費；送達時若被收取符合條件的海關稅費，未滿 US$1,000 的訂單可在 30 天內寄交收據申請退款，退為商店額度。",
+          "我們的看法：單買一瓶精華，運費佔比偏高。把它和其他商品放進同一筆訂單，或你就是想要那一款配方時，從國外下單才比較划算。"
+        ]
+      },
+      {
+        "heading": "常見問題",
+        "bullets": [
+          "哪一款韓國精華適合油性肌？JUMISO Niacinamide 20 的頁面建議所有膚質，包括油性與混合肌。",
+          "哪一款適合乾性或敏感肌？IUNIK Beta-Glucan 的頁面建議乾性、敏感與油性肌。SKIN1004 Centella 的頁面則特別標示適合乾性與敏感肌。",
+          "可以同時用兩款精華嗎？建議先從一款開始，看看肌膚能不能接受。如果想搭配兩款，請皮膚科醫師協助挑選。",
+          "視黃醛和維他命 C 可以放在同一套流程嗎？我們不建議在沒有皮膚科醫師指導的情況下合用。懷孕、哺乳或肌膚敏感時，使用視黃醛前請先詢問醫師。",
+          "PDRN 是什麼？它是多聚去氧核糖核苷酸（polydeoxyribonucleotide）的縮寫，是一種 DNA 片段。NIDA 的頁面寫明它來自鮭魚。",
+          "怎麼使用 CECILIA010？結帳時，把獎勵碼貼到 Reward Code 欄位。符合條件的商品首購享 5%、回購享 2%。詳見 [CECILIA010 使用步驟](/zh-hant/reviews/yesstyle-reward-code-cecilia010-zh-hant)與 [YesStyle 頁面](/zh-hant/coupons/yesstyle)。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1686,
+    "slug": "yesstyle-korean-serum-zh-hans",
+    "locale": "zh-hans",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "韩国精华怎么选？YesStyle 六款热卖精华对比",
+    "seoTitle": "韩国精华怎么选？YesStyle 六款热卖精华对比",
+    "type": "产品指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "保湿、舒缓、提亮肤色或使用视黄醛：每款韩国精华针对的需求不同。对比 YesStyle 热卖的六款，并看看从国外买一瓶要花多少运费。",
+    "metaDescription": "奖励码 CECILIA010 可在 YesStyle 首单享 5% 折扣。对比六款韩国精华，看哪一款适合你的肤质与使用需求。",
+    "publishedAt": "2026年12月5日",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-zh-hans.webp",
+    "imageAlt": "绿色面板上有 YesStyle 标志、封面问题“韩国精华 该选哪一款？”与奖励码 CECILIA010，旁边是 IUNIK 与 SKIN1004 精华的瓶身照片。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在购物车核对每件商品的价格与配送，试算寄到你所在地的运费后，在 Reward Code 栏位粘贴奖励码 CECILIA010。",
+      "label": "前往 YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "依据官方页面资料整理，非个人实购评测。我们可能通过链接与奖励码 CECILIA010 获得联盟佣金。",
+    "relatedArticles": [
+      {
+        "slug": "yesstyle-korean-sunscreen-zh-hans"
+      },
+      {
+        "slug": "yesstyle-kbeauty-guide-zh-hans"
+      },
+      {
+        "slug": "yesstyle-shipping-singapore-malaysia-zh-hans"
+      },
+      {
+        "slug": "yesstyle-reward-code-cecilia010-zh-hans"
+      },
+      {
+        "slug": "yesstyle-worth-it-zh-hans"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "你已经选好精华，并打算在 YesStyle 一起买其他商品：先在购物车看看运费和可能的税费会让订单增加多少。",
+        "你已经确定想要的成分，并且商品页确认会寄到你所在的国家。"
+      ],
+      "skipIf": [
+        "你只想买一瓶精华，不想为未达免运费门槛的订单付运费，也不想承担所在国可能收取的进口税费。",
+        "你想处理的是某种皮肤问题：这种情况下，请先咨询皮肤科医生再选。",
+        "你这周就需要用到精华，因为国际配送视地区需要数天到数周。"
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "快速解答",
+        "paragraphs": [
+          "干性或敏感肌，选 IUNIK Beta-Glucan 保湿精华；油性肌，选 JUMISO Niacinamide 20；想用视黄醛的人，选 celimax Retinal Shot：15 ml，含 0.1%，夜间使用。这三款都在 YesStyle，奖励码 CECILIA010 首单享 5%、复购享 2%。"
+        ]
+      },
+      {
+        "heading": "六款并排对比",
+        "paragraphs": [
+          "这六款韩国精华来自 YesStyle 的精华热卖榜，使用建议均取自各商品页。表格列出每款的定价、按定价计算的每毫升价格，以及页面上读到的限时特价。价格以寄往美国为准，实际价格与运费会因收件国家而不同。"
+        ],
+        "comparisonTable": {
+          "caption": "每毫升价格按定价计算。限时特价随时可能变动。价格按寄送到美国查询。",
+          "headers": [
+            "商品",
+            "容量",
+            "定价",
+            "每毫升（定价）",
+            "12 月 5 日的优惠价",
+            "主要成分",
+            "页面推荐的人群"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum（2024）",
+              "50 ml",
+              "US$21.00",
+              "US$0.42",
+              "US$15.00",
+              "β-葡聚糖；十种成分，不含香精与酒精",
+              "所有肤质，包括干性、敏感与油性肌"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 ml",
+              "US$23.90",
+              "US$0.24",
+              "US$14.50",
+              "积雪草提取物；七种成分",
+              "所有肤质，尤其干性与敏感肌"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 ml",
+              "US$24.00",
+              "US$0.60",
+              "US$21.60",
+              "20% 烟酰胺与传明酸",
+              "所有肤质，包括油性与混合肌"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum（2024）",
+              "30 ml",
+              "US$27.35",
+              "US$0.91",
+              "US$23.25",
+              "沙棘水、烟酰胺与传明酸；维生素 C 在成分表中排在后面",
+              "所有肤质，包括敏感肌"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 ml",
+              "US$18.30",
+              "US$0.37",
+              "US$16.47",
+              "三文鱼 PDRN、六种肽与咖啡因",
+              "所有肤质（品牌标示）"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 ml",
+              "US$24.00",
+              "US$1.60",
+              "US$19.20",
+              "0.1% 视黄醛、肽与泛醇",
+              "夜间使用；页面提示白天要涂防晒"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "按每毫升计算，定价最低的是 SKIN1004 Madagascar Centella，US$0.24，不过它的瓶身是 100 ml，定价 US$23.90。celimax 的每毫升价格最高，US$1.60，瓶身也是这份名单里最小的，15 ml。",
+          "在不寄送国家的名单里，本站各语言主要对应的国家都没有出现在这六款的名单中；土耳其则每一款都在名单里。下单前，请打开商品页底部的 Shopping Notes。想先了解 K-beauty 的基础，可以读 [K-Beauty 是什么？为什么会成为全球潮流？](/zh-hans/reviews/yesstyle-kbeauty-guide-zh-hans)。"
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "YesStyle 页面上的 IUNIK Beta-Glucan Power Moisture Serum 瓶身，50 ml。照片：YesStyle。",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum，50 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "YesStyle 页面上的 SKIN1004 Madagascar Centella Asiatica 100 Ampoule 瓶身，100 ml。照片：YesStyle。",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule，100 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "YesStyle 页面上的 JUMISO Niacinamide 20 Serum 瓶身，40 ml。照片：YesStyle。",
+            "caption": "JUMISO Niacinamide 20 Serum，40 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "YesStyle 页面上的 Dr. Althea Vitamin C Boosting Serum 瓶身，30 ml。照片：YesStyle。",
+            "caption": "Dr. Althea Vitamin C Boosting Serum，30 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "YesStyle 页面上的 NIDA Salmon PDRN Peptide Serum 瓶身，50 ml。照片：YesStyle。",
+            "caption": "NIDA Salmon PDRN Peptide Serum，50 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "YesStyle 页面上的 celimax The Vita-A Retinal Shot Tightening Booster 瓶身，15 ml。照片：YesStyle。",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster，15 ml。照片：YesStyle。",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "不同需求，该选哪一款精华？",
+        "paragraphs": [
+          "IUNIK 的重点是 β-葡聚糖，页面推荐干性、敏感与油性肌使用。SKIN1004 的积雪草，页面推荐干性与敏感肌。JUMISO 含 20% 烟酰胺与传明酸，页面推荐油性与混合肌。",
+          "Dr. Althea 的成分表开头是沙棘水、烟酰胺与传明酸，维生素 C 排在后面。NIDA 含三文鱼 PDRN 与六种肽，品牌标示适合所有肤质。celimax 是这份名单里唯一含视黄醛的，页面提示夜间使用。",
+          "如果你是干性或敏感肌，最直接的做法是先从 β-葡聚糖或积雪草开始；油性肌，则从烟酰胺开始。视黄醛放到后面，也需要更谨慎，具体见“怎么放进护肤流程”一节。"
+        ]
+      },
+      {
+        "heading": "名称里的浓度：是什么意思",
+        "paragraphs": [
+          "有些名称带着数字，听起来像一种承诺。值得在每个商品页上看清这个数字指的是什么，因为它们并不总是指同一件事。",
+          "JUMISO Niacinamide 20 含 20% 的烟酰胺，页面上这么写。",
+          "SKIN1004 Centella Asiatica 100 的名称里有数字 100，页面写的是以 100% 的积雪草提取物作为主要成分。这个 100 是名称的一部分：成分表共有七种成分，依次是水、甘油、丁二醇，积雪草提取物排在第四位。",
+          "celimax Retinal Shot 含 0.1% 视黄醛，这个数字印在成分表里，不只是在名称上。",
+          "NIDA 含 10,000 ppm 的三文鱼 PDRN，标示在包装与品牌网站上。ppm 是百万分之一。"
+        ]
+      },
+      {
+        "heading": "怎么放进护肤流程",
+        "paragraphs": [
+          "精华放在洁面和爽肤水之后、保湿霜之前，这是各商品页建议的顺序。先从一款开始：如果一次叠上三款，出现反应时就很难知道是哪一款引起的。",
+          "celimax 建议夜间使用，页面也提示白天要涂防晒。想挑防晒，请看[韩国防晒怎么选？YesStyle 六款热卖防晒对比](/zh-hans/reviews/yesstyle-korean-sunscreen-zh-hans)。",
+          "视黄醛并不适合所有人。怀孕、哺乳期或敏感肌，使用前请咨询医生或皮肤科医生。对自己的皮肤有疑问时，请咨询皮肤科医生。"
+        ]
+      },
+      {
+        "heading": "这款精华会寄到你所在的国家吗？",
+        "paragraphs": [
+          "打开商品页底部的 Shopping Notes，商店会在那里列出不寄送该商品的国家。土耳其在这六款的名单里都有。",
+          "运费与送达时间因国家而异，会在购物车里显示。以美国为例：Standard 未满 US$35 收 US$6，满 US$35 免运费，约 7 至 11 个工作日。新加坡 Express 为 3 至 5 个工作日，满 US$50 免运费；马来西亚 Standard 为 10 至 16 个工作日，满 US$35 免运费。完整资料请见 [YesStyle 寄到新加坡和马来西亚要多久？](/zh-hans/reviews/yesstyle-shipping-singapore-malaysia-zh-hans)。",
+          "税费方面，新加坡 9% 的 GST 已含在价格里，马来西亚 10% 的销售税在结账时另加。到货时若被收取符合条件的海关税费，未满 US$1,000 的订单可在 30 天内发送收据申请退款，退为商店额度；结账时已收的税费不在退款范围内。",
+          "我们的看法：单买一瓶精华，运费占比偏高。把它和其他商品放进同一笔订单，或你就是想要那一款配方时，从国外下单才比较划算。"
+        ]
+      },
+      {
+        "heading": "常见问题",
+        "bullets": [
+          "哪一款韩国精华适合油性肌？JUMISO Niacinamide 20 的页面推荐所有肤质，包括油性与混合肌。",
+          "哪一款适合干性或敏感肌？IUNIK Beta-Glucan 的页面推荐干性、敏感与油性肌。SKIN1004 Centella 的页面尤其推荐干性与敏感肌。",
+          "可以同时用两款精华吗？先从一款开始，看看皮肤能不能接受。想搭配两款时，请皮肤科医生帮你挑选更稳妥。",
+          "视黄醛和维生素 C 可以用在同一套流程里吗？没有皮肤科医生的指导，我们不建议把两者搭配。怀孕、哺乳期或敏感肌，使用视黄醛前请先咨询医生。",
+          "PDRN 是什么？是聚脱氧核糖核苷酸的缩写，一种 DNA 片段。NIDA 的页面写明它来自三文鱼。",
+          "怎么使用 CECILIA010？结账时，把奖励码粘贴到 Reward Code 栏位。符合条件的商品首单享 5%、复购享 2%。详见 [CECILIA010 使用步骤](/zh-hans/reviews/yesstyle-reward-code-cecilia010-zh-hans)与 [YesStyle 页面](/zh-hans/coupons/yesstyle)。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1687,
+    "slug": "yesstyle-korean-serum-ar",
+    "locale": "ar",
+    "translationKey": "yesstyle-korean-serum",
+    "title": "السيروم الكوري: أيّها تختار وأين تشتريه؟",
+    "seoTitle": "السيروم الكوري: أيّها تختار وأين تشتريه؟",
+    "type": "دليل المنتج",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "ترطيب أو تهدئة أو توحيد اللون أو الريتينال: لكل سيروم كوري حاجة يلبّيها. قارن ستة من الأكثر مبيعًا في YesStyle، وتعرّف على ما يعنيه شحن عبوة واحدة من الخارج.",
+    "metaDescription": "رمز المكافأة CECILIA010 يمنح 5% على أول طلب من YesStyle. تعرّف على السيروم الكوري الذي يناسب ما تطلبه بشرتك.",
+    "publishedAt": "5 ديسمبر 2026",
+    "publishedAtISO": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/yesstyle/serum-coreano-qual-escolher-hero-ar.webp",
+    "imageAlt": "لوح أخضر عليه شعار YesStyle وسؤال الغلاف «السيروم الكوري أيّها تختار؟» ورمز المكافأة CECILIA010، إلى جانب صور عبوتي سيروم IUNIK وSKIN1004.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "راجع سعر كل منتج وتوصيله في حقيبة التسوق، واحسب تكلفة الشحن إلى عنوانك، ثم ألصق رمز المكافأة CECILIA010 في حقل Reward Code.",
+      "label": "اذهب إلى YesStyle",
+      "url": "https://ystyle.co/rQYQv",
+      "sponsored": true
+    },
+    "coupon": "CECILIA010",
+    "affiliate": "yesstyle",
+    "editorialNote": "اعتمادًا على المصادر الرسمية دون شراء شخصي. قد نحصل على عمولة عبر الروابط ومن رمز المكافأة CECILIA010.",
+    "relatedArticles": [
+      {
+        "slug": "yesstyle-korean-sunscreen-ar"
+      },
+      {
+        "slug": "yesstyle-kbeauty-guide-ar"
+      },
+      {
+        "slug": "yesstyle-shipping-by-country-ar"
+      },
+      {
+        "slug": "yesstyle-reward-code-cecilia010-ar"
+      },
+      {
+        "slug": "yesstyle-worth-it-ar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "اخترت السيروم وستضيف منتجات أخرى إلى الطلب نفسه في YesStyle، فيقلّ أثر الشحن والرسوم على كل قطعة.",
+        "عرفت المكوّن الذي تبحث عنه، وتؤكد صفحة المنتج أنه يصل إلى بلدك."
+      ],
+      "skipIf": [
+        "تريد سيرومًا واحدًا فقط ولا تريد دفع الشحن إن كان طلبك دون الحد الأدنى للشحن المجاني، ولا رسوم الاستيراد المحتملة في بلدك.",
+        "تريد علاج حالة جلدية: في هذه الحالة استشر طبيب الجلدية قبل الاختيار.",
+        "تحتاج إلى السيروم هذا الأسبوع، فالتوصيل الدولي يستغرق من أيام إلى أسابيع بحسب البلد."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "الإجابة السريعة",
+        "paragraphs": [
+          "للبشرة الجافة أو الحساسة الباحثة عن الترطيب، سيروم IUNIK Beta-Glucan. وللبشرة الدهنية، JUMISO Niacinamide 20. ولمن يبحث عن الريتينال، celimax Retinal Shot بحجم 15 مل وتركيز 0.1% ويُستعمل ليلًا. المنتجات الثلاثة في YesStyle، حيث يمنحك رمز المكافأة CECILIA010 خصم 5% على أول طلب و2% على الطلبات التالية."
+        ]
+      },
+      {
+        "heading": "الستة جنبًا إلى جنب",
+        "paragraphs": [
+          "هذه ستة سيرومات كورية من قائمة الأكثر مبيعًا في فئة السيرومات في YesStyle، مع ما تذكره صفحة كل منها عن الاستخدام. يعرض الجدول سعر القائمة لكل منتج والسعر لكل مل محسوبًا عليه والعرض الخاطف الذي كانت الصفحة تعرضه. جميع الأسعار بوجهة التوصيل الولايات المتحدة؛ فالسعر يتغير بحسب بلد التوصيل، وتعرض حقيبة التسوق المبلغ لبلدك."
+        ],
+        "comparisonTable": {
+          "caption": "يُحسب السعر لكل مل على سعر القائمة. العرض الخاطف يتغير في أي ساعة. الأسعار مأخوذة للشحن إلى الولايات المتحدة.",
+          "headers": [
+            "المنتج",
+            "الحجم",
+            "سعر القائمة",
+            "لكل مل (القائمة)",
+            "العرض المقروء في 5/12",
+            "المكوّن الرئيسي",
+            "لمن تُوصي به الصفحة"
+          ],
+          "rows": [
+            [
+              "IUNIK Beta-Glucan Power Moisture Serum (إصدار 2024)",
+              "50 مل",
+              "21.00 دولار أمريكي",
+              "0.42 دولار أمريكي",
+              "15.00 دولار أمريكي",
+              "البيتا غلوكان؛ عشرة مكونات، بلا عطر ولا كحول",
+              "جميع أنواع البشرة، بما فيها الجافة والحساسة والدهنية"
+            ],
+            [
+              "SKIN1004 Madagascar Centella Asiatica 100 Ampoule",
+              "100 مل",
+              "23.90 دولار أمريكي",
+              "0.24 دولار أمريكي",
+              "14.50 دولار أمريكي",
+              "مستخلص السنتيلا؛ سبعة مكونات",
+              "جميع أنواع البشرة، وبخاصة الجافة والحساسة"
+            ],
+            [
+              "JUMISO Niacinamide 20 Serum",
+              "40 مل",
+              "24.00 دولار أمريكي",
+              "0.60 دولار أمريكي",
+              "21.60 دولار أمريكي",
+              "النياسيناميد بتركيز 20% وحمض الترانيكساميك",
+              "جميع أنواع البشرة، بما فيها الدهنية والمختلطة"
+            ],
+            [
+              "Dr. Althea Vitamin C Boosting Serum (إصدار 2024)",
+              "30 مل",
+              "27.35 دولار أمريكي",
+              "0.91 دولار أمريكي",
+              "23.25 دولار أمريكي",
+              "ماء ثمر الزعرور البحري والنياسيناميد وحمض الترانيكساميك؛ ويأتي فيتامين C بعدها في القائمة",
+              "جميع أنواع البشرة، بما فيها الحساسة"
+            ],
+            [
+              "NIDA Salmon PDRN Peptide Serum",
+              "50 مل",
+              "18.30 دولار أمريكي",
+              "0.37 دولار أمريكي",
+              "16.47 دولار أمريكي",
+              "PDRN السلمون وستة ببتيدات وكافيين",
+              "جميع أنواع البشرة، بحسب العلامة"
+            ],
+            [
+              "celimax The Vita-A Retinal Shot Tightening Booster",
+              "15 مل",
+              "24.00 دولار أمريكي",
+              "1.60 دولار أمريكي",
+              "19.20 دولار أمريكي",
+              "الريتينال بتركيز 0.1% وببتيدات وبانثينول",
+              "للاستخدام ليلًا؛ وتطلب الصفحة واقيًا شمسيًا في الصباح"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "لكل مل، الأرخص في القائمة هو SKIN1004 Madagascar Centella بسعر 0.24 دولار أمريكي، لكن العبوة 100 مل وسعر قائمتها 23.90 دولار أمريكي. أما celimax فله أعلى سعر لكل مل في القائمة، 1.60 دولار أمريكي، وأصغر عبوة أيضًا: 15 مل.",
+          "لا تظهر الدول الرئيسية للغات الموقع في قوائم الدول التي لا يُشحن إليها لأي من المنتجات الستة، أما تركيا فتظهر في كلها. قبل الشراء، افتح رابط Shopping Notes في أسفل صفحة المنتج. وللأساسيات قبل الاختيار، اقرأ [ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟](/ar/reviews/yesstyle-kbeauty-guide-ar)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/yesstyle/iunik-beta-glucan-power-moisture-serum-yesstyle.webp",
+            "alt": "عبوة IUNIK Beta-Glucan Power Moisture Serum بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "IUNIK Beta-Glucan Power Moisture Serum، 50 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/92VKK"
+          },
+          {
+            "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
+            "alt": "عبوة SKIN1004 Madagascar Centella Asiatica 100 Ampoule بحجم 100 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "SKIN1004 Madagascar Centella Asiatica 100 Ampoule، 100 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/xxarL"
+          },
+          {
+            "src": "/images/reviews/yesstyle/jumiso-niacinamide-20-serum-yesstyle.webp",
+            "alt": "عبوة JUMISO Niacinamide 20 Serum بحجم 40 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "JUMISO Niacinamide 20 Serum، 40 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/XCrW6"
+          },
+          {
+            "src": "/images/reviews/yesstyle/dr-althea-vitamin-c-boosting-serum-yesstyle.webp",
+            "alt": "عبوة Dr. Althea Vitamin C Boosting Serum بحجم 30 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "Dr. Althea Vitamin C Boosting Serum، 30 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/BPHkd"
+          },
+          {
+            "src": "/images/reviews/yesstyle/nida-salmon-pdrn-peptide-serum-yesstyle.webp",
+            "alt": "عبوة NIDA Salmon PDRN Peptide Serum بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "NIDA Salmon PDRN Peptide Serum، 50 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/uu2KT"
+          },
+          {
+            "src": "/images/reviews/yesstyle/celimax-retinal-shot-tightening-booster-yesstyle.webp",
+            "alt": "عبوة celimax The Vita-A Retinal Shot Tightening Booster بحجم 15 مل في صفحة YesStyle. الصورة: YesStyle.",
+            "caption": "celimax The Vita-A Retinal Shot Tightening Booster، 15 مل. الصورة: YesStyle.",
+            "objectFit": "square",
+            "href": "https://ystyle.co/QAksa"
+          }
+        ]
+      },
+      {
+        "heading": "أيّ سيروم لكل حاجة؟",
+        "paragraphs": [
+          "في IUNIK يتصدر البيتا غلوكان، وتوصي به الصفحة للبشرة الجافة والحساسة والدهنية. أما سنتيلا SKIN1004 فتظهر مع توصية للبشرة الجافة والحساسة. ويحمل JUMISO نياسيناميد بتركيز 20% مع حمض الترانيكساميك، وتوصي به الصفحة للبشرة الدهنية والمختلطة.",
+          "في Dr. Althea يأتي ماء ثمر الزعرور البحري والنياسيناميد وحمض الترانيكساميك في أول القائمة، ويظهر فيتامين C بعدها. وفي NIDA يوجد PDRN السلمون وستة ببتيدات، وتوصي به العلامة لجميع أنواع البشرة. وcelimax هو الوحيد في القائمة الذي يحتوي على الريتينال، وتطلب صفحته الاستخدام ليلًا.",
+          "إن كانت بشرتك جافة أو حساسة، فالأبسط أن تبدأ بالبيتا غلوكان أو بالسنتيلا. وإن كانت دهنية، فبالنياسيناميد. أما الريتينال فيأتي لاحقًا ويتطلب مزيدًا من الحذر، كما يوضح قسم الروتين."
+        ]
+      },
+      {
+        "heading": "الرقم في الاسم: ماذا يعني",
+        "paragraphs": [
+          "تحمل بعض الأسماء رقمًا يبدو كأنه وعد. من المفيد أن تقرأ ما يعنيه الرقم في كل صفحة، فهو لا يشير دائمًا إلى الشيء نفسه.",
+          "يحتوي JUMISO Niacinamide 20 على 20% نياسيناميد، وتذكر الصفحة ذلك.",
+          "يحمل SKIN1004 Centella Asiatica 100 الرقم 100 في اسمه، وتتحدث الصفحة عن مستخلص السنتيلا بنسبة 100% مكوّنًا رئيسيًا. الرقم 100 جزء من الاسم: القائمة تضم سبعة مكونات، تبدأ بالماء والجلسرين والبيوتيلين جلايكول، ويأتي مستخلص السنتيلا في المرتبة الرابعة.",
+          "يحتوي celimax Retinal Shot على ريتينال بتركيز 0.1%، وهذا الرقم مطبوع في قائمة المكونات، لا في الاسم فقط.",
+          "يحمل NIDA ما قيمته 10,000 ppm من PDRN السلمون، على الملصق وفي موقع العلامة. وppm تعني جزءًا في المليون."
+        ]
+      },
+      {
+        "heading": "كيف يدخل في الروتين",
+        "paragraphs": [
+          "يأتي السيروم بعد التنظيف والتونر وقبل المرطّب، وهذا هو الترتيب الذي تشير إليه الصفحات. ابدأ بواحد فقط: إن خلطت ثلاثة دفعة واحدة، يصعب أن تعرف ما سبّب أي تفاعل.",
+          "يُستعمل celimax ليلًا، وتطلب صفحته واقيًا شمسيًا في الصباح. وللاختيار بين الواقيات، اقرأ [دليل الواقي الشمسي الكوري](/ar/reviews/yesstyle-korean-sunscreen-ar).",
+          "الريتينال ليس للجميع. في الحمل أو الرضاعة أو مع البشرة الحساسة، استشر الطبيب أو طبيب الجلدية قبل استخدامه. وإن ساورك شك في بشرتك، فاستشر طبيب الجلدية."
+        ]
+      },
+      {
+        "heading": "هل يصل هذا السيروم إلى بلدك؟",
+        "paragraphs": [
+          "افتح رابط Shopping Notes في أسفل صفحة المنتج: هناك يسرد المتجر الدول التي لا تستقبل المنتج. لا تظهر الدول الرئيسية للغات الموقع في قوائم المنتجات الستة، أما تركيا فتظهر في القوائم الست كلها. ومع ذلك تحقق من صفحة المنتج الذي ستشتريه.",
+          "الشحن والمدة يختلفان بحسب البلد ويظهران في حقيبة التسوق. للمقارنة، الشحن القياسي إلى الولايات المتحدة مجاني ابتداءً من 35 دولارًا أمريكيًا، وبسعر 6 دولارات أمريكية دون هذا الحد، ويستغرق من 7 إلى 11 يوم عمل. ولا ينشر مقالنا عن الشحن بيانات لدول عربية بعينها، وتجد المدد والحدود التي ينشرها للدول المشمولة فيه في [هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟](/ar/reviews/yesstyle-shipping-by-country-ar).",
+          "عن الرسوم: تعيد YesStyle الضرائب والرسوم الجمركية المفروضة عند التسليم للطلبات التي تقل عن 1,000 دولار أمريكي على شكل رصيد في المتجر، إذا وصل الإيصال خلال 30 يومًا. والتفاصيل في المقال المذكور أعلاه.",
+          "تقديرنا: السيروم الواحد يثقل كاهل الطلب بسبب الشحن. والطلب مجدٍ حين تضيف إليه منتجات أخرى، أو حين تريد هذه التركيبة بالذات."
+        ]
+      },
+      {
+        "heading": "الأسئلة الشائعة",
+        "bullets": [
+          "أي سيروم كوري يناسب البشرة الدهنية؟ صفحة JUMISO Niacinamide 20 توصي به لجميع أنواع البشرة، بما فيها الدهنية والمختلطة.",
+          "أيّها يناسب البشرة الجافة أو الحساسة؟ صفحة IUNIK Beta-Glucan توصي به للبشرة الجافة والحساسة والدهنية. وصفحة SKIN1004 Centella توصي به، وبخاصة، للجافة والحساسة.",
+          "هل أستخدم سيرومين معًا؟ ابدأ بواحد فقط لتعرف ما تتقبله بشرتك. وإن أردت الجمع بين اثنين، فطبيب الجلدية يساعدك على الاختيار.",
+          "الريتينال وفيتامين C في روتين واحد؟ لا ننصح بالجمع بينهما دون توجيه من طبيب الجلدية. وفي الحمل أو الرضاعة أو مع البشرة الحساسة، استشر الطبيب قبل الريتينال.",
+          "ما هو PDRN؟ هو اختصار لـ polydeoxyribonucleotide، وهو جزء من الحمض النووي. وفي NIDA تقول الصفحة إنه مستخرج من السلمون.",
           "كيف أستخدم CECILIA010؟ عند الدفع، ألصق رمز المكافأة في حقل Reward Code. يمنح 5% على أول طلب و2% على الطلبات التالية للمنتجات المؤهلة. اقرأ المزيد في [شرح استخدام CECILIA010](/ar/reviews/yesstyle-reward-code-cecilia010-ar) وفي [صفحة YesStyle](/ar/coupons/yesstyle)."
         ]
       }
