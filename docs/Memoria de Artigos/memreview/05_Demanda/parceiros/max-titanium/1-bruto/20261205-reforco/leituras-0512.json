@@ -1,0 +1,220 @@
+{
+  "collectedAt": "2026-12-05T16:33-16:56-03:00",
+  "partner": "max-titanium",
+  "coupon": "MAX10EMCASACOMCECILIA",
+  "storefront": {
+    "maxNovemberActive": false,
+    "datedCampaignBanner": null,
+    "heroHighlights": [
+      "Fruit Juice Protein Pote 900g (proteína bovina hidrolisada sem lactose)",
+      "LOUD + Max Titanium",
+      "Kit 2x Whey Pro 1kg em Promoção Relâmpago até 15/12 23h59 por R$ 169,80 cartão / R$ 164,71 Pix"
+    ],
+    "freeShippingFloors": {
+      "SP_Capital": 104,
+      "Sudeste": 134,
+      "Centro_Oeste": 204,
+      "Sul": 249,
+      "Nordeste": 299,
+      "Norte": 599
+    },
+    "giftObservedAbove350": "Display Doctor Bar 8un de 62g Avelã (R$ 0,00)",
+    "multimax90CapsInStock": false
+  },
+  "creatineJars": [
+    {
+      "name": "Creatina 100g",
+      "inStock": false,
+      "card": 39.9,
+      "pix": 32.87,
+      "servingG": 5
+    },
+    {
+      "name": "Creatina 150g",
+      "inStock": true,
+      "list": 47.52,
+      "card": 38.89,
+      "withCouponCard": 38.11,
+      "withCouponPix": 36.97,
+      "servingG": 5,
+      "servings": 30
+    },
+    {
+      "name": "Creatina 300g",
+      "inStock": true,
+      "card": 59.9,
+      "withCouponCard": 58.7,
+      "withCouponPix": 54.9,
+      "servingG": 5,
+      "servings": 60
+    },
+    {
+      "name": "Creatina 500g Pote",
+      "inStock": false,
+      "card": 115.6,
+      "pix": 84.9,
+      "servingG": 5
+    },
+    {
+      "name": "Creatina 1kg",
+      "inStock": true,
+      "card": 119.9,
+      "withCouponCard": 117.5,
+      "withCouponPix": 113.98,
+      "servingG": 5,
+      "servings": 200
+    },
+    {
+      "name": "Creatina Creapure 250g",
+      "inStock": true,
+      "list": 147.2,
+      "card": 139.89,
+      "withCouponCard": 137.09,
+      "withCouponPix": 132.98,
+      "servingG": 5,
+      "servings": 50
+    }
+  ],
+  "wheyTests": [
+    {
+      "name": "Top Whey 3W + Sabor 900g",
+      "list": 273.55,
+      "card": 189.0,
+      "withCouponCard": 172.25,
+      "discountR": 16.75
+    },
+    {
+      "name": "100% Whey Pote 900g",
+      "card": 210.39,
+      "withCouponCard": 206.18
+    },
+    {
+      "name": "100% Whey Refil 900g",
+      "card": 196.39,
+      "pix": 190.5
+    },
+    {
+      "name": "Whey Pro 1kg avulso",
+      "card": 126.2,
+      "pix": 122.41
+    },
+    {
+      "name": "Kit 2x Whey Pro 1kg (até 15/12)",
+      "list": 252.4,
+      "card": 169.8,
+      "withCouponCard": 166.4
+    }
+  ],
+  "integralmedicaSameDay": {
+    "creatina150g": {
+      "card": 41.0,
+      "pix": 36.9,
+      "inStock": true
+    },
+    "creatina300g": {
+      "card": 53.0,
+      "pix": 47.7,
+      "inStock": true
+    },
+    "creatina500gPouch": {
+      "card": 70.0,
+      "pix": 63.0,
+      "inStock": true
+    },
+    "creatina500gPote": {
+      "card": 79.0,
+      "pix": 71.1,
+      "inStock": true
+    },
+    "creatina1kgPouch": {
+      "card": 161.0,
+      "pix": 144.9,
+      "inStock": false
+    },
+    "creapure300g": {
+      "card": 195.0,
+      "pix": 175.5,
+      "inStock": true
+    },
+    "wheyPouch900g": {
+      "card": 218.0,
+      "pix": 196.2,
+      "inStock": true
+    },
+    "wheyPote900g": {
+      "card": 229.0,
+      "pix": 206.1,
+      "inStock": true
+    }
+  },
+  "reclameAqui": {
+    "6m_jun_nov_2026": {
+      "status": "Boa",
+      "score": 7.9,
+      "received": 370,
+      "answeredPct": 97.3,
+      "waiting": 9,
+      "evaluated": 194,
+      "solvedPct": 84.5,
+      "wouldReturnPct": 67.0,
+      "consumerGrade": 6.79,
+      "avgReply": "8 dias e 15 horas",
+      "raReviews": "4.8/5 (1706)"
+    },
+    "12m": {
+      "status": "Boa",
+      "score": 7.4,
+      "received": 1040,
+      "answeredPct": 99.0,
+      "evaluated": 526,
+      "solvedPct": 82.1,
+      "wouldReturnPct": 57.4,
+      "consumerGrade": 5.89,
+      "avgReply": "7 dias e 20 horas"
+    },
+    "2025": {
+      "status": "Boa",
+      "score": 7.6,
+      "received": 1975,
+      "answeredPct": 99.8,
+      "evaluated": 985,
+      "solvedPct": 85.1,
+      "wouldReturnPct": 61.1,
+      "consumerGrade": 6.01,
+      "avgReply": "12 dias e 23 horas"
+    },
+    "2024": {
+      "status": "Boa",
+      "score": 7.4,
+      "received": 1603,
+      "answeredPct": 99.4,
+      "evaluated": 818,
+      "solvedPct": 80.9,
+      "wouldReturnPct": 60.6,
+      "consumerGrade": 5.98,
+      "avgReply": "15 dias e 4 horas"
+    },
+    "geral": {
+      "status": "Boa",
+      "score": 7.5,
+      "received": 4671,
+      "answeredPct": 99.2,
+      "evaluated": 2353,
+      "solvedPct": 83.6,
+      "wouldReturnPct": 60.9,
+      "consumerGrade": 6.04,
+      "avgReply": "12 dias e 13 horas",
+      "topProblem": "Atraso na entrega 28,87% (1349)"
+    }
+  },
+  "gsc28d": {
+    "clicks": 49,
+    "impressions": 15942,
+    "avgPos": 7.5,
+    "indexedPages": 25
+  },
+  "metaAds": {
+    "activeAdsApprox": 43,
+    "topProduct": "Fruit Juice Beef Protein 900g (10 ads)"
+  }
+}
