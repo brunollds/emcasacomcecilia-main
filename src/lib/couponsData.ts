@@ -6131,7 +6131,8 @@ const STORE_COUPONS: Coupon[] = [
     longDescription:
       'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF',
-    metaTitleMonth: true,
+    // Sem o mês: com ele o título iria a cerca de 656 px e o corte comeria o percentual (exceção, #1677).
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Cola e Decora: EMCASACOMCECILIA dá 10% OFF em decoração infantil, quadros e móveis e soma com as promoções. Testado no carrinho.',
     eligibleCategories: 'Produtos do site oficial da Cola e Decora, inclusive os que estão em promoção',
@@ -6145,10 +6146,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 em produtos após o desconto do cupom, conforme a região' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, conforme o valor do pedido'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Na Prateleira de Livros 50 cm Rosa – Theo em promoção, o EMCASACOMCECILIA tirou R$ 5,99. O subtotal caiu de R$ 59,90 para R$ 53,91 antes do frete.',
+      'No carrinho do site, o EMCASACOMCECILIA tirou 10% sobre os preços promocionais: a Luminária Nuvem com a Prateleira Nuvem caiu de R$ 139,80 para R$ 125,82 antes do frete, e a Mini Cozinha Pocket, de R$ 649,90 para R$ 584,91. Como os R$ 584,91 ficaram abaixo do mínimo do frete grátis, o pedido da Mini Cozinha fechou em R$ 620,21 com o frete para São Paulo e em R$ 627,50 para Salvador.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Cola e Decora pelo botão indicado e clique em Comprar nos produtos: o carrinho abre ao lado.',
@@ -6214,7 +6215,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom. Para alcançar o mínimo com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. Informe o CEP para conferir se a entrega grátis vale no seu endereço.',
+          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom. Para alcançar o mínimo com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. A página de frete da loja fala em todo o Brasil, mas o carrinho avisa que o frete grátis vale para o Sul e o Sudeste: informe o CEP para conferir se a entrega grátis vale no seu endereço.',
       },
       {
         question: 'Como funciona a troca na Cola e Decora?',
@@ -6276,19 +6277,19 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
-      'O site anuncia frete grátis em compras a partir de R$ 199,90, com regras próprias; o valor do frete e o prazo saem no checkout depois do CEP',
+      'O site anuncia frete grátis em compras a partir de R$ 139, com regras próprias; o valor do frete e o prazo saem no checkout depois do CEP',
     // O "Leve 3, Pague 2" do carrinho não apareceu junto com o cupom em nenhum teste: só os preços em promoção.
     combinable: 'Soma com as promoções de preço do site e vale com todas as formas de pagamento, inclusive o Pix',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a Laranja Moro de R$ 129,90 por R$ 76,90 também ganhou os 10%' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, combos e kits: no teste, abateu 10% na Laranja Moro (R$ 76,90 para R$ 69,21) e no Trio de Favoritos (R$ 138,90 para R$ 125,01)' },
       { benefit: 'pix', stacks: 'sim', condition: 'No teste, o desconto do cupom se manteve com o Pix escolhido' },
-      { benefit: 'frete', stacks: 'depende', condition: 'O site anuncia frete grátis a partir de R$ 199,90; confira a opção no checkout depois do CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'O site anuncia frete grátis a partir de R$ 139; confira a opção no checkout depois do CEP' },
     ],
     paymentPerks: ['Parcelamento em até 12x no cartão de crédito, como mostra o resumo do checkout'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, mais do que os 10% do código, e o resumo exibiu R$ 76,42 antes da entrega.',
+      'Retestamos o EMCASA no resumo do checkout oficial depois da Black Friday, e o código voltou aos 10% OFF de sempre: abateu R$ 7,69 na Laranja Moro avulsa (R$ 76,90 por R$ 69,21), R$ 15,38 na opção de 3 meses, com 90 cápsulas (R$ 153,80 por R$ 138,42), e R$ 13,89 no kit Trio de Favoritos (R$ 138,90 por R$ 125,01), antes da entrega.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Denavita pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6301,17 +6302,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Denavita?',
         answer:
-          '10% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90, mais do que os 10% do código.',
+          '10% OFF nos produtos do site oficial. No nosso teste mais recente, a linha Cupom de desconto abateu R$ 7,69 na Laranja Moro de R$ 76,90, que saiu por R$ 69,21, e R$ 15,38 na opção de 90 cápsulas, de R$ 153,80 por R$ 138,42.',
       },
       {
         question: 'Os cupons de 15% e 20% que aparecem por aí funcionam na Denavita?',
         answer:
-          'O EMCASA é o código da parceria. No nosso teste, ele deu cerca de 15% na Laranja Moro já em promoção. Confira a linha de desconto no resumo do pedido antes de pagar.',
+          'O EMCASA é o código da parceria e dá 10% OFF: no nosso teste mais recente, abateu 10% na Laranja Moro, na opção de 90 cápsulas e no Trio de Favoritos. Confira a linha de desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'O cupom Denavita soma com os produtos em promoção?',
         answer:
-          'Sim. Na Laranja Moro em promoção por R$ 89,90, o checkout mostrou o total de R$ 76,42 com o código.',
+          'Sim. No nosso teste, o código abateu 10% sobre o preço promocional e também no kit: a Laranja Moro de R$ 76,90 saiu por R$ 69,21, e o Trio de Favoritos de R$ 138,90, por R$ 125,01.',
       },
       {
         question: 'O cupom EMCASA vale no Pix?',
@@ -6354,7 +6355,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete. O site da Denavita anuncia frete grátis em compras a partir de R$ 199,90, com regras próprias: confira a opção no checkout, depois de informar o CEP.',
+          'O cupom não mexe no frete. O site da Denavita anuncia frete grátis em compras a partir de R$ 139, com regras próprias: confira a opção no checkout, depois de informar o CEP.',
       },
       {
         question: 'Como funciona a troca na Denavita?',
@@ -6625,7 +6626,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'protetor solar, maquiagem com FPS e skincare da BioBio, inclusive os produtos em promoção',
     longDescription:
       'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num carrinho com protetor solar em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
-    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF + cashback',
+    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BioBio: EMCASABIOBIO dá 10% OFF em protetor solar e maquiagem com FPS, soma com promoção e com o cashback da loja. Testado no checkout.',
@@ -6640,11 +6641,11 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix e nas outras formas de pagamento; desconto próprio no Pix é critério da loja' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis para o Sul e o Sudeste acima de R$ 279, segundo a loja; abaixo disso e nas outras regiões, o frete sai pelo CEP' },
     ],
-    paymentPerks: ['Até 8x sem juros no cartão de crédito'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    paymentPerks: ['Até 3x sem juros no cartão de crédito'],
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Num carrinho com um conjunto de protetores Sunnature FPS 30 e um Bastão Antioleosidade, o EMCASABIOBIO tirou R$ 39,87. O resumo mostrou R$ 398,65 em produtos e total de R$ 358,79 antes do frete. O aviso de 10% de cashback continuou no checkout.',
+      'No checkout do site oficial, o EMCASABIOBIO tirou R$ 29,97 do Trio Essencial BioBio, que passou de R$ 299,70 para R$ 269,73, e R$ 21,98 do Leve 2 do Sunnature Facial FPS 30, que passou de R$ 219,80 para R$ 197,82. Nos dois carrinhos, o aviso de 10% de cashback para a próxima compra continuou no checkout.',
     codeInstructions: [
       'Copie o código EMCASABIOBIO no card acima.',
       'Acesse o site oficial da BioBio pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6657,7 +6658,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASABIOBIO dá na BioBio?',
         answer:
-          '10% OFF nos produtos do site oficial. Num carrinho de R$ 398,65, o resumo da compra mostrou R$ 39,87 na linha Cupom de desconto.',
+          '10% OFF nos produtos do site oficial. No nosso teste mais recente, o Trio Essencial BioBio passou de R$ 299,70 para R$ 269,73, com R$ 29,97 na linha Cupom de desconto.',
       },
       {
         question: 'O cupom BioBio vale na primeira compra?',

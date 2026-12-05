@@ -23,27 +23,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "aliexpress-black-friday-2026",
-    "affiliate": "aliexpress",
-    "slot": "top",
-    "href": "https://s.click.aliexpress.com/e/_c37RSyBR",
-    "art": {
-      "kind": "tag",
-      "value": "90%"
-    },
-    "endsAt": "2026-12-03T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday do AliExpress: até 90% OFF",
-        "text": "Campanha do próprio AliExpress, até 3/12. Os produtos, os cupons da loja e as condições aparecem no site dele.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Home de pt.aliexpress.com (\"Black Friday Sale\", \"Até 90% OFF\", \"Promo termina: 3 dez, 23:59 (BRT)\"), lida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
-  },
-  {
     "id": "bagaggio-black-friday-2026",
     "affiliate": "bagaggio",
     "slot": "top",
@@ -177,8 +156,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Menu \"Black Friday\" (/live) e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, com descontos e a etiqueta \"Só hoje\" sem data, lidos no navegador em 01/12/2026",
-    "verifiedAt": "2026-12-01"
+    "source": "Menu \"Black Friday\" (/live), banner principal \"Black Friday Cola e Decora\" e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, sem data de encerramento publicada, lidos no navegador em 05/12/2026",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
