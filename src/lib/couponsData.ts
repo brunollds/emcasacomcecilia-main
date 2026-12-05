@@ -3844,7 +3844,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'destaque',
     shortDescription: 'todo o site Toda Up, inclusive nos produtos em promoção',
     longDescription:
-      'O cupom Toda Up MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções do site, inclusive com a escada de desconto da Black Week. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
+      'O cupom Toda Up MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções do site: os 10% entram sobre o preço promocional da vitrine, inclusive na Oferta Especial de Natal e na Oferta Relâmpago, e nos kits. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
     metaTitle: 'Cupom Toda Up: MAUAD 10% OFF',
     metaTitleMonth: true,
     metaDescription:
@@ -3853,17 +3853,17 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog; o pedido sai em até 3 dias úteis depois da confirmação do pagamento',
+      'Na campanha de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão, sem valor mínimo. Fora de campanha, o frete sai pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e o pedido sai em até 3 dias úteis depois da confirmação do pagamento',
     combinable:
-      'Soma com as promoções vigentes do site, inclusive com a escada de desconto da Black Week, e vale nos produtos que já estão com desconto; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva',
+      'Soma com as promoções vigentes do site, inclusive a Oferta Especial de Natal e a Oferta Relâmpago, e vale nos produtos que já estão com desconto e nos kits; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva',
     stacking: [
-      { benefit: 'promocoes', stacks: 'depende', condition: 'Entra sobre o preço promocional e sobre a escada da Black Week; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva' },
+      { benefit: 'promocoes', stacks: 'depende', condition: 'Entra sobre o preço promocional da vitrine e nos kits; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Aplicamos o MAUAD num Sutiã Comfort Up que estava a R$ 189,90 no carrinho, já com o desconto do site: o cupom tirou R$ 18,99 e o total caiu para R$ 170,91, os 10%.',
+      'Aplicamos o MAUAD num Sutiã Comfort Up a R$ 189,90, que caiu para R$ 170,91 (menos R$ 18,99), e numa Fita Up em Oferta Relâmpago por R$ 111,92, que caiu para R$ 100,73 (menos R$ 11,19, 10% sobre o preço promocional). No Kit Comfort Up com a Calcinha SkinUp, o total foi de R$ 205,53 para R$ 184,98.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Toda Up pelo botão indicado e coloque os produtos no carrinho.',
@@ -3871,7 +3871,7 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o desconto no resumo do pedido antes de pagar.',
     ],
     aboutBrand:
-      'A Toda Up é uma marca brasileira de moda íntima feminina, de Biguaçu (SC). É a antiga Fita Up (o endereço fitaup.com leva ao todaup.com): começou com as fitas adesivas para decote e hoje vende sutiãs, tops e calcinhas segunda pele, sutiã de silicone, adesivos e acessórios. O cupom MAUAD é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF no site, inclusive na Fita Up comprada no site oficial, e soma com as promoções, inclusive com a escada da Black Week. A recomendação é conferir o resumo do pedido antes de pagar.',
+      'A Toda Up é uma marca brasileira de moda íntima feminina, de Biguaçu (SC). É a antiga Fita Up (o endereço fitaup.com leva ao todaup.com): começou com as fitas adesivas para decote e hoje vende sutiãs, tops e calcinhas segunda pele, sutiã de silicone, adesivos e acessórios. O cupom MAUAD é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF no site, inclusive na Fita Up comprada no site oficial, e soma com as promoções, inclusive nos kits e nas ofertas da vitrine. A recomendação é conferir o resumo do pedido antes de pagar.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Toda Up?',
@@ -3896,7 +3896,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o Sutiã Comfort Up já estava com desconto do site no carrinho, a R$ 189,90, e caiu para R$ 170,91 com os 10% do MAUAD.',
+          'Sim. No nosso teste, a Fita Up em Oferta Relâmpago, por R$ 111,92, caiu para R$ 100,73 com os 10% do MAUAD, e o Kit Comfort Up com a Calcinha SkinUp foi de R$ 205,53 para R$ 184,98.',
       },
       {
         question: 'O cupom MAUAD está funcionando hoje?',
@@ -3921,7 +3921,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto custa o frete da Toda Up?',
         answer:
-          'Na Black Friday, a faixa do site anuncia frete grátis em todo o site. Fora da campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e o pedido sai em até 3 dias úteis depois da confirmação do pagamento.',
+          'Na campanha de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão, sem valor mínimo. Fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e o pedido sai em até 3 dias úteis depois da confirmação do pagamento.',
       },
       {
         question: 'O que fazer se o cupom MAUAD não funcionar?',
@@ -3936,12 +3936,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Toda Up na Black Friday?',
         answer:
-          'Tem. O MAUAD dá 10% OFF em todas as formas de pagamento e soma com a escada da Black Week da loja, que tira 30%, 35% ou 40% conforme o número de produtos.',
+          'Teve. O MAUAD valeu na Black Friday 2026, somando com a escada de desconto da Black Week, e segue ativo em dezembro: 10% OFF sobre as promoções vigentes do site, em todas as formas de pagamento.',
       },
       {
         question: 'O cupom Toda Up vale na Black Friday?',
         answer:
-          'Vale. No nosso teste na campanha, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Ele só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
+          'Valeu. No nosso teste na Black Friday 2026, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Em dezembro, o código segue com 10% OFF sobre as promoções vigentes; só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -3959,6 +3959,9 @@ const STORE_COUPONS: Coupon[] = [
       { url: '/reviews/fita-up-como-usar', type: 'review', publishedAt: '2026-10-27' },
       { url: '/reviews/sutia-de-silicone-invisivel-como-usar', type: 'review', publishedAt: '2026-10-27' },
       { url: '/reviews/toda-up-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-26' },
+      { url: '/reviews/toda-up-e-confiavel', type: 'review', publishedAt: '2026-10-26' },
+      { url: '/reviews/kit-toda-up-quando-compensa', type: 'review', publishedAt: '2026-10-31' },
+      { url: '/reviews/sutia-sem-costura-toda-up-ou-lupo', type: 'review', publishedAt: '2026-11-29' },
     ],
     monthlyHighlight: {
       scope: 'em todo o site',
