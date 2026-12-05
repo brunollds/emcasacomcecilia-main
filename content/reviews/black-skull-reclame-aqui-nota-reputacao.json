@@ -13,11 +13,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "No Reclame Aqui, a Black Skull tem reputação Regular, nota 6,0 em 6 meses e 6,9 em 12 meses, com 98,9% das reclamações respondidas e solução de 52,6% no semestre.",
-  "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,0 em 6 meses, 98,9% respondidas e solução de 52,6%.",
+  "description": "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 em 6 meses e 6,9 em 12 meses, com 97,8% das reclamações respondidas e 57,1% de solução no semestre.",
+  "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,1 em 6 meses, 97,8% respondidas e solução de 57,1%.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/black-skull/black-skull-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -30,7 +30,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,0 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 98,9% das 88 reclamações do semestre, e o ponto de atenção é a solução, de 52,6% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
+        "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 97,8% das 89 reclamações do semestre, e o ponto de atenção segue no índice de solução, de 57,1% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
       ]
     },
     {
@@ -44,10 +44,10 @@
     {
       "heading": "Os números da Black Skull no Reclame Aqui",
       "paragraphs": [
-        "A tabela reúne as abas de 6 meses, 12 meses e 2025, além da aba Geral. Cada coluna cobre só o próprio período: a de 12 meses vai de 01/11/2025 a 31/10/2026, a de 2025 cobre o ano inteiro e a Geral reúne o histórico do perfil."
+        "A tabela reúne as abas de 6 meses (01/06 a 30/11/2026), 12 meses (01/12/2025 a 30/11/2026), 2025 e Geral (em 2024, a marca também fechou Regular com nota 6,6 em 190 queixas e 100% respondidas)."
       ],
       "comparisonTable": {
-        "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 22/11/2026: abas de 6 meses, 12 meses, 2025 e Geral",
+        "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 05/12/2026 (janela de 6 meses: 01/06 a 30/11/2026)",
         "headers": [
           "Indicador",
           "6 meses",
@@ -58,79 +58,79 @@
         "rows": [
           [
             "Reputação",
-            "Regular, nota 6,0",
+            "Regular, nota 6,1",
             "Regular, nota 6,9",
             "Regular, nota 6,6",
             "Regular, nota 6,6"
           ],
           [
             "Reclamações recebidas",
-            "88",
-            "226",
+            "89",
+            "231",
             "293",
-            "704"
+            "705"
           ],
           [
             "Reclamações respondidas",
-            "98,9%",
-            "99,1%",
+            "97,8%",
+            "98,7%",
             "100%",
-            "98,6%"
+            "99,1%"
           ],
           [
             "Aguardando resposta",
-            "1",
-            "1",
+            "2",
+            "2",
             "0",
-            "9"
+            "5"
           ],
           [
             "Índice de solução (finalizadas e avaliadas)",
-            "52,6%",
-            "70,8%",
+            "57,1%",
+            "71,4%",
             "64,4%",
-            "64,6%"
+            "64,5%"
           ],
           [
             "Voltariam a fazer negócio",
-            "44,7%",
+            "48,6%",
             "53,1%",
             "55,7%",
-            "55,3%"
+            "54,9%"
           ],
           [
             "Reclamações avaliadas",
-            "40",
-            "113",
+            "35",
+            "114",
             "155",
-            "362"
+            "364"
           ],
           [
             "Nota média do consumidor",
-            "5,05",
-            "5,64",
+            "5,0",
+            "5,63",
             "5,1",
-            "5,37"
+            "5,38"
           ],
           [
             "Tempo médio de resposta",
-            "6 dias e 4 horas",
-            "7 dias e 11 horas",
+            "6 dias e 9 horas",
+            "7 dias e 13 horas",
             "4 dias e 10 horas",
-            "4 dias e 4 horas"
+            "4 dias e 6 horas"
           ]
         ]
       },
       "postParagraphs": [
-        "A resposta é o ponto mais estável: em todas as abas a loja responde a quase todas as reclamações, com 1 aguardando nas abas de 6 e de 12 meses. A solução varia mais: 52,6% nos 6 meses, 64,4% em 2025 e 70,8% em 12 meses. A vontade de voltar a comprar também é menor no semestre, 44,7%, contra 53,1% em 12 meses e 55,7% em 2025.",
-        "Os totais de reclamações (88, 226, 293 e 704) são números absolutos. Sem o total de pedidos da loja, eles não viram proporção, e por isso não dá para dizer se são muitas ou poucas. Já as 40 reclamações avaliadas no semestre são uma base pequena: um caso a mais ou a menos mexe nos índices de solução e de \"voltaria a comprar\"."
+        "A taxa de resposta segue alta em todas as abas (de 97,8% a 100%, com 2 aguardando nos recortes de 6 e de 12 meses). O índice de solução subiu levemente para 57,1% nos 6 meses, frente a 64,4% em 2025 e 71,4% em 12 meses, enquanto 48,6% voltariam a comprar no semestre.",
+        "Os totais de reclamações (89, 231, 293 e 705) são números absolutos sem o denominador de pedidos da loja, e as 35 reclamações avaliadas no semestre formam uma amostra pequena em que poucos casos alteram o percentual."
       ]
     },
     {
       "heading": "O que a nota mede, e o que não mede",
       "paragraphs": [
         "A nota do Reclame Aqui mede o atendimento às reclamações registradas na plataforma: se a empresa respondeu, em quanto tempo, e como o consumidor avaliou a solução. Ela não mede a qualidade do produto nem a experiência de quem comprou e não reclamou.",
-        "A reputação do perfil é a faixa dessa nota: no semestre, 6,0 cai em Regular. A nota média do consumidor é outra coisa, a média que quem reclamou deu ao atendimento (5,05 no semestre). E os dois índices, o de solução e o de \"voltaria a fazer negócio\", valem para as reclamações finalizadas e avaliadas, não para todos os clientes.",
+        "A reputação do perfil é a faixa dessa nota: no semestre, 6,1 cai em Regular. A nota média do consumidor é a média dada ao atendimento por quem avaliou (5,0 no semestre), e os índices de solução e recompra contam apenas as queixas finalizadas e avaliadas.",
         "O perfil não exibe selo de reputação como o RA1000. O que ele mostra é a faixa Regular e os indicadores da tabela."
       ]
     },
@@ -140,9 +140,9 @@
         "Do lado positivo, o que o perfil traz:"
       ],
       "bullets": [
-        "Resposta: 98,9% das reclamações respondidas no semestre, 99,1% em 12 meses e 100% em 2025, com só 1 aguardando resposta nas abas de 6 e de 12 meses.",
-        "Solução: 70,8% na aba de 12 meses e 64,6% na Geral, entre as reclamações finalizadas e avaliadas.",
-        "Tempo de resposta: 6 dias e 4 horas no semestre e 4 dias e 4 horas na aba Geral.",
+        "Resposta: 97,8% das reclamações respondidas no semestre, 98,7% em 12 meses e 100% em 2025, com 2 aguardando resposta nas abas de 6 e de 12 meses.",
+        "Solução: 71,4% na aba de 12 meses e 64,5% na Geral, entre as reclamações finalizadas e avaliadas.",
+        "Tempo de resposta: 6 dias e 9 horas no semestre e 4 dias e 6 horas na aba Geral.",
         "Extravio: pela política de entrega da loja, o pedido extraviado ou roubado no transporte é reenviado sem custo."
       ]
     },
@@ -152,7 +152,7 @@
         "No quadro \"Principais problemas comentados\", o Reclame Aqui reúne as reclamações de até 3 anos da aba Geral. O quadro mostrava três recortes:"
       ],
       "comparisonTable": {
-        "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 22/11/2026",
+        "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 05/12/2026",
         "headers": [
           "Recorte",
           "Item mais citado",
@@ -162,17 +162,17 @@
           [
             "Categoria",
             "Suplementos Alimentares",
-            "65,34%"
+            "64,96% (458)"
           ],
           [
             "Problema",
             "Produto com defeito",
-            "17,47%"
+            "17,45% (123)"
           ],
           [
             "Produto",
             "Whey Protein",
-            "33,95%"
+            "34,33% (242)"
           ]
         ]
       },
@@ -184,7 +184,7 @@
         "aspectRatio": 1.425
       },
       "postParagraphs": [
-        "O problema mais citado é produto com defeito, com 17,47%: uma queixa sobre o item recebido, e o quadro não diz de qual produto nem de que período. Como ele cobre até 3 anos, não mostra o que aconteceu no semestre, e a participação do problema mais citado está longe de ser a da maioria das reclamações.",
+        "O problema mais citado na aba Geral é produto com defeito, com 17,45% (123 registros), seguido de perto por produto não recebido (120) e atraso na entrega (94). Como o quadro soma até 3 anos, serve para indicar o que conferir ao abrir a caixa e no rastreamento.",
         "O Whey Protein é o produto mais citado, o que não quer dizer que seja pior do que os outros itens. Nenhum desses números vira prova de golpe nem de que está tudo certo. Servem para saber onde prestar atenção no seu pedido: o estado do produto ao abrir e o prazo de entrega."
       ]
     },
@@ -228,7 +228,7 @@
     {
       "heading": "Vale a pena comprar na Black Skull?",
       "paragraphs": [
-        "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 70,8% de solução em 12 meses, mas o índice cai para 52,6% no semestre e só 44,7% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático, mas não impede a compra.",
+        "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 71,4% de solução em 12 meses, mas no semestre o índice fica em 57,1% e 48,6% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático com rastreio e protocolos, sem impedir a compra.",
         "Se você decidir comprar, o [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom CECILIA10 na Black Skull](/reviews/cupom-black-skull-como-usar).",
         "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras com o código. A parceria não muda os números deste artigo, que vêm do perfil público da loja."
       ],
@@ -240,7 +240,7 @@
         "aspectRatio": 1,
         "href": "https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p"
       },
-      "emphasis": "Com solução de 52,6% no semestre, eu compraria na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato, e conferiria o rastreio antes de o prazo vencer. Para pagar menos, eu usaria o CECILIA10 no site oficial.",
+      "emphasis": "Com solução de 57,1% no semestre, vale comprar na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato e acompanhando o rastreio. Para pagar 10% menos, use o CECILIA10 no site oficial.",
       "links": [
         {
           "label": "Ver a Black Skull com o CECILIA10",
@@ -257,9 +257,9 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-        "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,0 nos últimos 6 meses, 6,9 em 12 meses, 6,6 em 2025 e 6,6 na aba Geral. A nota média do consumidor no semestre é 5,05.",
-        "A Black Skull responde às reclamações? Quase todas: 98,9% no semestre, 99,1% em 12 meses e 100% em 2025. O tempo médio de resposta no semestre é de 6 dias e 4 horas.",
-        "O índice de solução de 52,6% quer dizer que a loja resolve metade dos pedidos? Não. O índice vale só para as reclamações finalizadas e avaliadas no semestre, que são 40, e não para todos os clientes nem para todos os pedidos da loja.",
+        "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,1 nos últimos 6 meses, 6,9 em 12 meses e 6,6 tanto no ano fechado anterior quanto na aba Geral. A nota média do consumidor no semestre é 5,0.",
+        "A Black Skull responde às reclamações? Quase todas: 97,8% no semestre, 98,7% em 12 meses e 99,1% no geral. O tempo médio de resposta no semestre é de 6 dias e 9 horas.",
+        "O índice de solução de 57,1% quer dizer que a loja só resolve metade dos pedidos? Não. O índice vale apenas para as reclamações finalizadas e avaliadas no semestre (35 casos), e não para todos os pedidos enviados pela loja.",
         "O que fazer se o pedido da Black Skull não chegar? Guarde o número do pedido, fale com o SAC (0800-770 4260) ou pelo e-mail sac@blackskullusa.com e peça o protocolo. Em caso de extravio, a loja reenvia o pedido sem custo, e uma entrega que você não reconhece deve ser contestada em até 10 dias."
       ]
     }

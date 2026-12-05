@@ -16,9 +16,9 @@ Parceria iniciada em 13/10/2026 com a página `/cupons/black-skull`, ainda sem a
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `CECILIA10`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `black-skull`) | 2026-11-30 | 2026-12-30 | Todas as formas de pagamento; soma com as promoções vigentes (retestado na sacola em 30/11 durante a Cyber Week: 10% em 18 SKUs testados) | Alta |
-| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-11-30 | 2026-12-30 | `blackskull.com.br` redireciona para `blackskullusa.com.br` | Alta |
-| Mercado Livre: loja oficial `mercadolivre.com.br/loja/black-skull`; três shortlinks no código: `https://meli.la/1R7Zwan` (`mercadoLivreUrl` em `couponsData.ts`), `https://meli.la/2knUCTL` (loja em `black-skull-mercado-livre-ou-site.json`) e `https://meli.la/2Sr34hZ` (produto `Whey 100% HD 900 g` baunilha em `black-skull-mercado-livre-ou-site.json`) | condicao_comercial_volatil | Bruno, 27/10/2026; auditoria de 30/11/2026 | 2026-11-30 | 2026-12-30 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio. Conferir com o Bruno/sessão de cupons qual atalho de loja (`1R7Zwan` ou `2knUCTL`) deve ficar unificado | Alta |
+| Cupom `CECILIA10`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `black-skull`) | 2026-12-05 | 2027-01-05 | Todas as formas de pagamento; soma com as promoções vigentes (retestado na sacola em 30/11 e em 05/12/2026: 10% lineares sobre itens remarcados, R$ 354,60 -> R$ 319,14) | Alta |
+| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-12-05 | 2027-01-05 | `blackskull.com.br` redireciona para `blackskullusa.com.br` | Alta |
+| Mercado Livre: loja oficial `mercadolivre.com.br/loja/black-skull`; três shortlinks no código: `https://meli.la/1R7Zwan` (`mercadoLivreUrl` em `couponsData.ts`), `https://meli.la/2knUCTL` (loja em `black-skull-mercado-livre-ou-site.json`) e `https://meli.la/2Sr34hZ` (produto `Whey 100% HD 900 g` baunilha em `black-skull-mercado-livre-ou-site.json`) | condicao_comercial_volatil | Bruno, 27/10/2026; auditoria de 30/11/2026 | 2026-12-05 | 2027-01-05 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio. Conferir com o Bruno/sessão de cupons qual atalho de loja (`1R7Zwan` ou `2knUCTL`) deve ficar unificado | Alta |
 
 Testes de checkout:
 - `2026-10-13` (prints do Bruno): carrinho de R\$ 364,33 com regata, kit de whey, creatina e pré-treino e glutamina → R\$ 327,89 com `CECILIA10` (`-R$ 36,44`).
@@ -80,3 +80,7 @@ Nos artigos deste parceiro, usar `affiliate: "black-skull"` e link relativo para
 
 Os logos estão no CDN e no mapa de entrega. Para trocar um logo, criar arquivo com nome novo,
 conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+- **2026-12-05 (`1-bruto/20261205-reforco/`, `[[black-skull-reforco-fatos-0512]]`):**
+  - Banner `Cyber Week até 40% OFF` mantido com `verifiedAt: 2026-12-05` (reconferir em `~12/12`), mas wheys e `Creator 500 g` já subiram frente a `30/11` (`80% HD Refil` `R$ 229,90`; `100% HD 1,8 kg` `R$ 259,90 -> R$ 233,91` novo menor custo por proteína; `Creator 300 g` `R$ 29,90 -> R$ 26,91` empatado por grama com `Creator 500 g` `R$ 49,90 -> R$ 44,91`; `Whey Bar Gourmet Zero` `R$ 89,90 -> R$ 80,91`; `Glutamine 300 g` `R$ 49,90 -> R$ 44,91`).
+  - Reclame Aqui `01/06 a 30/11/2026`: `Regular 6,1/10` em 6m (`89` rec, `97,8%` resp, `57,1%` sol, `48,6%` voltariam) e `Regular 6,9/10` em 12m (`71,4%` sol).

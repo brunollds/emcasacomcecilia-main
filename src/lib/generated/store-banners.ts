@@ -138,8 +138,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week, produtos com até 40% OFF\") e página /blackfriday, lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week, produtos com até 40% OFF\"), página /blackfriday e Biblioteca de Anúncios da Meta, reconferidos no navegador em 05/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "colaedecora-black-2026",

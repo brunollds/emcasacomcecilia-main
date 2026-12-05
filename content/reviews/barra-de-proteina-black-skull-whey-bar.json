@@ -190,7 +190,7 @@
         "A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela."
       ],
       "comparisonTable": {
-        "caption": "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.",
+        "caption": "Preço da caixa em blackskullusa.com.br e valor real medido na sacola com o CECILIA10 em 05/12/2026.",
         "headers": [
           "Preço",
           "Caixa de 12",
@@ -199,16 +199,16 @@
         ],
         "rows": [
           [
-            "Preço do site",
-            "R$ 79,90",
-            "R$ 6,66",
-            "R$ 0,55"
+            "Preço do site (de R$ 99,90)",
+            "R$ 89,90",
+            "R$ 7,49",
+            "R$ 0,62"
           ],
           [
-            "Com o código CECILIA10",
-            "R$ 71,91",
-            "R$ 5,99",
-            "R$ 0,50"
+            "Na sacola com CECILIA10",
+            "R$ 80,91",
+            "R$ 6,74",
+            "R$ 0,56"
           ]
         ]
       },
@@ -240,5 +240,7 @@
         "A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }
