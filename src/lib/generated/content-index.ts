@@ -203901,7 +203901,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim: a Simple Organic vale a pena para quem busca beleza limpa e vegana com ativos isolados bem identificados no rótulo, como niacinamida a 10% e retinol a 0,3%, desde que não se incomode com fragrância nos séruns. Na loja online, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF e, no teste de 05/12, baixou dois Ultra Séruns no leve 2, pague 1 da linha POP (até 03/01/2027) de R$ 138,00 para R$ 65,55."
+          "Sim, para quem busca beleza limpa e vegana com ativos bem identificados no rótulo, como niacinamida a 10% e retinol a 0,3%, e não se incomoda com fragrância nos séruns. O [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF, e até 03/01/2027 dois Ultra Séruns da linha POP saem por R$ 65,55 com o código."
         ]
       },
       {
@@ -204147,7 +204147,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Quanto custa com o S-EMCASACOMCECILIA na Linha POP e nas Soluções",
         "paragraphs": [
           "Até 03/01/2027, os 13 itens da [linha POP](https://simpleorganic.com.br/collections/linha-pop) (seis Ultra Séruns, dois Géis de Limpeza de 350 g, Balm Antiolheiras, dois hidratantes faciais de 40 g e dois corporais) participam da Simple Week com leve 2, pague 1, zerando o item de menor valor no carrinho.",
-          "Em paralelo, na leitura de 05/12/2026 (sem data de término publicada), a coleção [Soluções](https://simpleorganic.com.br/collections/solucoes) exibia desconto progressivo automático: embora o banner da home anunciasse 20% em 2 unidades e 30% em 3 ou mais, o checkout aplicou 15% em 2 Soluções e 30% em 3, e o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA somou mais 5% por cima — duas Soluções de R$ 99 saíram por R$ 158,40 (R$ 79,20 cada) e três por R$ 193,05 (R$ 64,35 cada), já com frete grátis liberado. Na linha POP, dois Ultra Séruns fecharam em R$ 65,55 com o código, e no kit Rotina pele sensível o valor caiu de R$ 128,00 para R$ 121,60.",
+          "Em paralelo, na leitura de 05/12/2026 (sem data de término publicada), a coleção [Soluções](https://simpleorganic.com.br/collections/solucoes) exibia desconto progressivo automático: embora o banner da home anunciasse 20% em 2 unidades e 30% em 3 ou mais, o checkout aplicou 15% em 2 Soluções e 30% em 3, e o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA somou mais 5% por cima: duas Soluções de R$ 99 saíram por R$ 158,40 (R$ 79,20 cada) e três por R$ 193,05 (R$ 64,35 cada), já com frete grátis liberado. Na linha POP, dois Ultra Séruns fecharam em R$ 65,55 com o código, e no kit Rotina pele sensível o valor caiu de R$ 128,00 para R$ 121,60.",
           "O código funciona tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto em pedidos recorrentes. Como a política geral da marca exclui promoções e kits, abra sempre o resumo em checkout.simpleorganic.com.br (no celular, toque em “Exibir resumo da compra” no topo) e reaplique o S-EMCASACOMCECILIA se faltar. O frete grátis começa em R$ 149,00 pós-cupom, a troca voluntária vale por 7 dias com lacre fechado e os conjuntos prontos estão em [kits de skincare da Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
         ]
       },
@@ -237326,7 +237326,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos três séruns, Simple Organic e Principia declaram a mesma concentração do ativo principal, mas só a Simple Organic traz perfume; nos géis, o Suave da Simple não leva fragrância nem sulfato. Na compra de um frasco avulso, a Principia sai mais barata na niacinamida e nos géis, enquanto a Simple Organic fica abaixo no retinol e na vitamina C com o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF). Já levando dois itens da linha POP até 03/01/2027 (leve 2, pague 1), dois Ultra Séruns saíram por R$ 65,55 com o S-EMCASACOMCECILIA no teste de 05/12 (R$ 32,78 cada)."
+          "Quem não quer perfume no sérum fica com a Principia, que declara a mesma concentração de ativo. No frasco avulso, a Principia sai mais barata na niacinamida e nos géis, e a Simple Organic no retinol e na vitamina C com o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA. Até 03/01/2027, dois Ultra Séruns da linha POP saem por R$ 65,55."
         ]
       },
       {
@@ -237561,7 +237561,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Como a política escrita da Simple Organic exclui promoções do uso de cupom, confira se o desconto aparece no resumo de checkout.simpleorganic.com.br antes de pagar (no celular, toque em “Exibir resumo da compra” no topo do checkout para abrir o campo de cupom) e aplique o S-EMCASACOMCECILIA se faltar — válido tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto nas seguintes. O frete grátis da Simple Organic começa em R$ 149,00 contados depois do cupom, e a Principia costuma oferecer descontos próprios a partir de três itens no site dela."
+          "Como a política escrita da Simple Organic exclui promoções do uso de cupom, confira se o desconto aparece no resumo de checkout.simpleorganic.com.br antes de pagar (no celular, toque em “Exibir resumo da compra” no topo do checkout para abrir o campo de cupom) e aplique o S-EMCASACOMCECILIA se faltar. Ele vale tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto nas seguintes. O frete grátis da Simple Organic começa em R$ 149,00 contados depois do cupom, e a Principia costuma oferecer descontos próprios a partir de três itens no site dela."
         ],
         "links": [
           {
@@ -314123,7 +314123,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Simple Organic vende duas fórmulas de vitamina C e o Ultra Sérum Niacinamida a 10% (o produto mais vendido da marca, ligado na ficha ao controle de oleosidade e ao tom da pele, com perfume na composição). A loja não informa qual aplicar primeiro quando os dois entram juntos. No site oficial, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF — e, até 03/01/2027, levar os dois Ultra Séruns no leve 2, pague 1 da linha POP sai por R$ 65,55 com o código no checkout."
+          "A Simple Organic vende duas fórmulas de vitamina C e o Ultra Sérum Niacinamida a 10%, o mais vendido da marca, que leva perfume. A loja não diz qual aplicar primeiro quando os dois entram juntos. O [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF, e até 03/01/2027 dois Ultra Séruns da linha POP saem por R$ 65,55 com o código."
         ]
       },
       {
