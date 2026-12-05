@@ -110,3 +110,7 @@ Consultas literais, com a fonte. Autocompletar é presença, sem volume. Coleta 
 ## Teste de 25/11/2026 (Black Week)
 
 Carrinho pelo navegador, sem login e sem compra (evidência em `05_Demanda/parceiros/baw/1-bruto/20261125-1617-navegador-carrinho/`). Três camisetas BR Regular em promoção: R$ 227,00 → R$ 204,30 com o BAWEMCASACOMCECILIA (linha Cupom, menos R$ 22,70). Quatro camisetas (R$ 306,00 na vitrine): subtotal R$ 243,90 com o "pague 3, leve 4" (a quarta peça a R$ 6,90), Cupom menos R$ 30,60, total R$ 213,30. Pix: a loja anuncia 5%; a base do cálculo não foi vista (pede login). Frete: a faixa diz grátis a partir de R$ 399, mas o resumo cobrou a Loggi (R$ 11,63 a R$ 13,06, CEP 01001-000) em carrinhos acima disso: frete grátis não confirmado. Fim da Black Week e peças do "pague 3, leve 4": a loja não publica. O teste de 17/11 (R$ 148,00 → R$ 133,20) saiu da página e fica registrado acima.
+
+## Teste de 05/12/2026
+
+Handoff colado pelo Bruno, aplicado pela sessão de /cupons: Camiseta Regular Goth 3.0 em oferta R$ 69,00 (de R$ 89,00) → R$ 62,10 (−R$ 6,90, 10%); carrinho da Cyber Week com duas peças e 30% OFF automáticos na segunda, subtotal R$ 147,30 → R$ 130,50 (−R$ 16,80 na linha Cupom) antes do frete. Frete: a faixa anuncia grátis a partir de R$ 399, mas `/entrega-e-frete` não publica a regra, e um pedido de R$ 486,90 depois do cupom (CEP 01310-100) pagou R$ 17,60 pela Loggi. BAWPOINTS: 10% de volta em pontos (1 ponto por R$ 1,00, trocados por cupom de recompensa). Título sem o mês (613 px com ele, 502 px sem).
