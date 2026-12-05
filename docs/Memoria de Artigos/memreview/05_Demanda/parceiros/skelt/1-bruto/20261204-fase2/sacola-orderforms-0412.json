@@ -1,0 +1,809 @@
+{
+  "capturedAt": "2026-12-04",
+  "checks": {
+    "step_20.json": {
+      "cartText": "Sacola\n\n\n\n\n\n\n\n\nIdentificação\n\n\n\n\n\n\n\n\nEntrega\n\n\n\n\n\n\n\n\nPagamento\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                Produto\t                                Preço\t                Quantidade\t                Total\n\n                                    \t          Mousse Autobronzeador Dark                                                                            \t                      R$ 129,90                                                          R$ 46,76\n\n                R$ 83,14\n              \t                                                                                                                                      \t          R$ 46,76\n\n\n\n\n\n\n\n\n\n\nEntrega\nReceber 1 item em  80010010\nMais econômica\nEm até 13 dias úteis\nR$ 15,19\nMais rápida\nEm até 11 dias úteis\nR$ 72,81\n\n\n\n\n\n\n              Frete Grátis\n\n\n\n\n\n\n\n\n\n\n          Faltam R$ 133,24 para ganhar frete grátis\n\n\n\n\n\n\n\n\n\n                                Cupom de desconto\n\n                                                                                                    SKEMCASACOMCECILIA\n\n\n\n\n\n\n\n\n\n\n                                                                                                                                                            \t                                                                                                R$ 129,90\n\n                                                                                                                                                            Descontos\t                                                                                                R$ -83,14\n\n                            Entrega\t                                                        R$ 15,19\n\n                        Total\t                                                R$ 61,95\n\n\n\n\n\n                        Escolher mais produtos\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                  Não se esqueça deles\n\n\n\n\n\n\n\n\n\n\nMousse Autobronzeador\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n      3x   de   R$ 39,96       R$ 107,91\n\n\n\n\n\n\n\n   Adicionar\n\n\n\n\n\n\nMousse Autobronzeador Dark\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   R$ 129,90\n       60%\n        R$ 46,76\n\n\n\n\n   Adicionar\n\n\n\n\n\n\nBody Splash Amalfi Sunset\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n   R$ 99,90\n       15%\n      2x   de   R$ 42,46       R$ 76,43\n\n\n\n\n   Adicionar\n\n\n\n\n\n\nAutobronzeador Bifásico\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n      3x   de   R$ 39,96       R$ 107,91\n\n\n\n\n\n\n\n   Adicionar\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCompra segura\n\n\n\n\n\n\n\n\n\n\n  4.6",
+      "coupon": "SKEMCASACOMCECILIA",
+      "items": [
+        {
+          "id": "17",
+          "isGift": false,
+          "listPrice": 12990,
+          "name": "Mousse Autobronzeador Dark",
+          "price": 12990,
+          "productId": "17",
+          "qty": 1,
+          "sellingPrice": 4676
+        }
+      ],
+      "orderFormId": "e3acf8093c614744a39b1955564e8712",
+      "paymentSystems": [
+        {
+          "id": 16,
+          "name": "Vale"
+        },
+        {
+          "id": 848,
+          "name": "Pagaleve Pix Mensal Transparente"
+        },
+        {
+          "id": 4,
+          "name": "Mastercard"
+        },
+        {
+          "id": 69,
+          "name": "Apple Pay"
+        },
+        {
+          "id": 125,
+          "name": "Pix"
+        },
+        {
+          "id": 1,
+          "name": "American Express"
+        },
+        {
+          "id": 2,
+          "name": "Visa"
+        },
+        {
+          "id": 3,
+          "name": "Diners"
+        },
+        {
+          "id": 8,
+          "name": "Hipercard"
+        },
+        {
+          "id": 9,
+          "name": "Elo"
+        }
+      ],
+      "ratesAndBenefitsData": {
+        "campaigns": [],
+        "rateAndBenefitsIdentifiers": [
+          {
+            "additionalInfo": null,
+            "description": "",
+            "featured": true,
+            "id": "1e964e23-7c58-474c-ad0e-d70f2dda36bd",
+            "isCupomDiscount": null,
+            "matchedParameters": {},
+            "name": "DEZ/26 - QZ1 - November Glow - Produtos com até 60% OFF",
+            "triggeredBy": null
+          },
+          {
+            "additionalInfo": null,
+            "description": "",
+            "featured": false,
+            "id": "12588f12-18e1-4185-9bac-04ad5f8f7cce",
+            "isCupomDiscount": true,
+            "matchedParameters": {
+              "couponCode@Marketing": "SKEMCASACOMCECILIA"
+            },
+            "name": "10% de desconto INBAZZ",
+            "triggeredBy": null
+          }
+        ],
+        "teaser": [
+          {
+            "conditions": {
+              "minimumQuantity": 0,
+              "parameters": [
+                {
+                  "name": "ContextTotaPriceMinValue",
+                  "value": "180"
+                },
+                {
+                  "name": "ContextTotaPriceMaxValue",
+                  "value": "7.922816251426434E+28"
+                },
+                {
+                  "name": "ContextTotaPriceMatchingMode",
+                  "value": "0"
+                }
+              ]
+            },
+            "effects": {
+              "parameters": [
+                {
+                  "name": "ShippingPercentualDiscount",
+                  "value": "1"
+                }
+              ]
+            },
+            "featured": true,
+            "generalValues": {},
+            "id": "87a358b9-f159-4ce9-861c-e56e8326c47e",
+            "name": "AON | Frete grátis acima de R$ 180 - Para todo Brasil",
+            "teaserType": "UpPrice"
+          }
+        ]
+      },
+      "selectedPayments": [],
+      "totalizers": [
+        {
+          "id": "Items",
+          "name": "Total dos Itens",
+          "value": 12990
+        },
+        {
+          "id": "Discounts",
+          "name": "Total dos Descontos",
+          "value": -8314
+        },
+        {
+          "id": "Shipping",
+          "name": "Total do Frete",
+          "subtotals": [
+            {
+              "id": "Delivery",
+              "name": "Delivery Total",
+              "value": 1519
+            },
+            {
+              "id": "Pickup",
+              "name": "Pickup Total",
+              "value": 0
+            }
+          ],
+          "value": 1519
+        }
+      ],
+      "url": "https://www.skelt.com.br/checkout/#/cart",
+      "value": 6195
+    },
+    "step_22.json": {
+      "coupon": "SKEMCASACOMCECILIA",
+      "items": [
+        {
+          "id": "17",
+          "isGift": false,
+          "listPrice": 12990,
+          "name": "Mousse Autobronzeador Dark",
+          "price": 12990,
+          "qty": 1,
+          "sellingPrice": 4676
+        },
+        {
+          "id": "1",
+          "isGift": false,
+          "listPrice": 11990,
+          "name": "Mousse Autobronzeador",
+          "price": 11990,
+          "qty": 1,
+          "sellingPrice": 10791
+        }
+      ],
+      "pixInstallmentOption": {
+        "bin": null,
+        "installments": [
+          {
+            "count": 1,
+            "hasInterestRate": false,
+            "interestRate": 0,
+            "sellerMerchantInstallments": [
+              {
+                "count": 1,
+                "hasInterestRate": false,
+                "id": "SKELT",
+                "interestRate": 0,
+                "total": 16986,
+                "value": 16986
+              }
+            ],
+            "total": 16986,
+            "value": 16986
+          }
+        ],
+        "paymentGroupName": null,
+        "paymentName": null,
+        "paymentSystem": "125",
+        "value": 16986
+      },
+      "ratesAndBenefitsData": {
+        "campaigns": [],
+        "rateAndBenefitsIdentifiers": [
+          {
+            "additionalInfo": null,
+            "description": "",
+            "featured": true,
+            "id": "1e964e23-7c58-474c-ad0e-d70f2dda36bd",
+            "isCupomDiscount": null,
+            "matchedParameters": {},
+            "name": "DEZ/26 - QZ1 - November Glow - Produtos com até 60% OFF",
+            "triggeredBy": null
+          },
+          {
+            "additionalInfo": null,
+            "description": "",
+            "featured": false,
+            "id": "12588f12-18e1-4185-9bac-04ad5f8f7cce",
+            "isCupomDiscount": true,
+            "matchedParameters": {
+              "couponCode@Marketing": "SKEMCASACOMCECILIA"
+            },
+            "name": "10% de desconto INBAZZ",
+            "triggeredBy": null
+          }
+        ],
+        "teaser": [
+          {
+            "conditions": {
+              "minimumQuantity": 0,
+              "parameters": [
+                {
+                  "name": "ContextTotaPriceMinValue",
+                  "value": "180"
+                },
+                {
+                  "name": "ContextTotaPriceMaxValue",
+                  "value": "7.922816251426434E+28"
+                },
+                {
+                  "name": "ContextTotaPriceMatchingMode",
+                  "value": "0"
+                }
+              ]
+            },
+            "effects": {
+              "parameters": [
+                {
+                  "name": "ShippingPercentualDiscount",
+                  "value": "1"
+                }
+              ]
+            },
+            "featured": true,
+            "generalValues": {},
+            "id": "87a358b9-f159-4ce9-861c-e56e8326c47e",
+            "name": "AON | Frete grátis acima de R$ 180 - Para todo Brasil",
+            "teaserType": "UpPrice"
+          }
+        ]
+      },
+      "shot": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_22_shot_1_skelt_cart_mousse_coupon.png",
+      "totalizers": [
+        {
+          "id": "Items",
+          "name": "Total dos Itens",
+          "value": 24980
+        },
+        {
+          "id": "Discounts",
+          "name": "Total dos Descontos",
+          "value": -9513
+        },
+        {
+          "id": "Shipping",
+          "name": "Total do Frete",
+          "subtotals": [
+            {
+              "id": "Delivery",
+              "name": "Delivery Total",
+              "value": 1519
+            },
+            {
+              "id": "Pickup",
+              "name": "Pickup Total",
+              "value": 0
+            }
+          ],
+          "value": 1519
+        }
+      ],
+      "value": 16986
+    },
+    "step_24.json": {
+      "shot1": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_24_shot_1_skelt_cart_1x_mousse_coupon.png",
+      "test1_mousse_alone": {
+        "coupon": "SKEMCASACOMCECILIA",
+        "items": [
+          {
+            "id": "17",
+            "isGift": false,
+            "listPrice": 12990,
+            "name": "Mousse Autobronzeador Dark",
+            "price": 12990,
+            "qty": 1,
+            "sellingPrice": 4676
+          },
+          {
+            "id": "1",
+            "isGift": false,
+            "listPrice": 11990,
+            "name": "Mousse Autobronzeador",
+            "price": 11990,
+            "qty": 1,
+            "sellingPrice": 10791
+          }
+        ],
+        "totalizers": [
+          {
+            "id": "Items",
+            "name": "Total dos Itens",
+            "value": 24980
+          },
+          {
+            "id": "Discounts",
+            "name": "Total dos Descontos",
+            "value": -9513
+          },
+          {
+            "id": "Shipping",
+            "name": "Total do Frete",
+            "subtotals": [
+              {
+                "id": "Delivery",
+                "name": "Delivery Total",
+                "value": 1519
+              },
+              {
+                "id": "Pickup",
+                "name": "Pickup Total",
+                "value": 0
+              }
+            ],
+            "value": 1519
+          }
+        ],
+        "value": 16986
+      },
+      "test2_with_kit_and_perfume": {
+        "benefits": [
+          {
+            "id": "1e964e23-7c58-474c-ad0e-d70f2dda36bd",
+            "isCupom": null,
+            "name": "DEZ/26 - QZ1 - November Glow - Produtos com até 60% OFF"
+          },
+          {
+            "id": "12588f12-18e1-4185-9bac-04ad5f8f7cce",
+            "isCupom": true,
+            "name": "10% de desconto INBAZZ"
+          },
+          {
+            "id": "5d095927-f549-4691-bb61-d09e000da2f6",
+            "isCupom": null,
+            "name": "DEZ/26 - QZ2 - NOVEMBER GLOW - BRINDE - BODY CREAM VELVET MILANO"
+          },
+          {
+            "id": "87a358b9-f159-4ce9-861c-e56e8326c47e",
+            "isCupom": null,
+            "name": "AON | Frete grátis acima de R$ 180 - Para todo Brasil"
+          },
+          {
+            "id": "639645e8-bfe9-4c62-92fa-4039cb9f09fa",
+            "isCupom": null,
+            "name": "AON | 20% OFF em Kits - NOVEMBER GLOW"
+          },
+          {
+            "id": "65024acf-1ef7-4d0d-bdb1-da382a31dd2b",
+            "isCupom": null,
+            "name": "DEZ/26 - 15% OFF em Perfumaria, Hidratação e Perfume de Cabelo "
+          }
+        ],
+        "coupon": "SKEMCASACOMCECILIA",
+        "items": [
+          {
+            "id": "17",
+            "isGift": false,
+            "listPrice": 12990,
+            "name": "Mousse Autobronzeador Dark",
+            "price": 12990,
+            "qty": 1,
+            "sellingPrice": 4676
+          },
+          {
+            "id": "1",
+            "isGift": false,
+            "listPrice": 11990,
+            "name": "Mousse Autobronzeador",
+            "price": 11990,
+            "qty": 1,
+            "sellingPrice": 10791
+          },
+          {
+            "id": "1983713267",
+            "isGift": false,
+            "listPrice": 13090,
+            "name": "KIT INICIANTE Mousse Autobronzeador",
+            "price": 13090,
+            "qty": 1,
+            "sellingPrice": 9425
+          },
+          {
+            "id": "1983713397",
+            "isGift": false,
+            "listPrice": 7990,
+            "name": "Perfume para Cabelos - Amalfi Sunset",
+            "price": 7990,
+            "qty": 1,
+            "sellingPrice": 6113
+          },
+          {
+            "id": "1983713311",
+            "isGift": true,
+            "listPrice": 9990,
+            "name": "Body Cream Velvet Milano",
+            "price": 9990,
+            "qty": 1,
+            "sellingPrice": 0
+          }
+        ],
+        "selectableGifts": [
+          {
+            "availableGifts": [
+              {
+                "additionalInfo": {
+                  "brandId": "2000000",
+                  "brandName": "Skelt",
+                  "dimension": null,
+                  "offeringInfo": null,
+                  "offeringType": null,
+                  "offeringTypeId": null
+                },
+                "assemblies": [],
+                "attachmentOfferings": [],
+                "attachments": [],
+                "availability": "available",
+                "bundleItems": [],
+                "components": [],
+                "detailUrl": "/hidratante-corporal-velvet-milano/p",
+                "ean": "7908791000878",
+                "id": "1983713311",
+                "imageUrl": "https://skelt.vteximg.com.br/arquivos/ids/157702-200-200/Body-Cream-Velvet-milano-desktop-0.1.png?v=638971918923430000",
+                "isGift": true,
+                "isSelected": true,
+                "listPrice": null,
+                "manualPrice": null,
+                "manualPriceAppliedBy": null,
+                "manufacturerCode": null,
+                "measurementUnit": "un",
+                "modalType": null,
+                "name": "Body Cream Velvet Milano",
+                "offerings": [],
+                "parentAssemblyBinding": null,
+                "parentItemIndex": null,
+                "preSaleDate": null,
+                "price": 0,
+                "priceDefinition": null,
+                "priceTags": [
+                  {
+                    "identifier": "5d095927-f549-4691-bb61-d09e000da2f6",
+                    "isPercentual": true,
+                    "name": "DISCOUNT@GIFT",
+                    "owner": null,
+                    "rawValue": 1,
+                    "sourceSystem": null,
+                    "value": 100
+                  }
+                ],
+                "priceValidUntil": null,
+                "productCategories": {
+                  "1": "Produtos",
+                  "927155214": "Hidratação Corporal"
+                },
+                "productCategoryIds": "/1/927155214/",
+                "productId": "475",
+                "productRefId": "",
+                "quantity": 1,
+                "refId": "SKT.01.01.0011",
+                "rewardValue": 0,
+                "seller": "1",
+                "sellerChain": [
+                  "1"
+                ],
+                "sellingPrice": 0,
+                "skuName": "Body Cream Velvet Milano",
+                "tax": 0,
+                "taxCode": "",
+                "uniqueId": "C766F00B366C440B950B1D0AE4EA96B2",
+                "unitMultiplier": 1
+              }
+            ],
+            "availableQuantity": 1,
+            "id": "5d095927-f549-4691-bb61-d09e000da2f6"
+          }
+        ],
+        "totalizers": [
+          {
+            "id": "Items",
+            "name": "Total dos Itens",
+            "value": 46060
+          },
+          {
+            "id": "Discounts",
+            "name": "Total dos Descontos",
+            "value": -15055
+          },
+          {
+            "alternativeTotals": [
+              {
+                "id": "AlternativeShippingTotal",
+                "name": "Alternative Shipping Total",
+                "value": 2178
+              },
+              {
+                "id": "AlternativeShippingDiscount",
+                "name": "Alternative Shipping Discount",
+                "value": -1966
+              }
+            ],
+            "id": "Shipping",
+            "name": "Total do Frete",
+            "subtotals": [
+              {
+                "id": "Delivery",
+                "name": "Delivery Total",
+                "value": 212
+              },
+              {
+                "id": "Pickup",
+                "name": "Pickup Total",
+                "value": 0
+              }
+            ],
+            "value": 212
+          }
+        ],
+        "value": 31217
+      }
+    },
+    "step_129.json": {
+      "benefits": [
+        {
+          "isCupom": null,
+          "name": "DEZ/26 - 15% OFF em Perfumaria, Hidratação e Perfume de Cabelo "
+        },
+        {
+          "isCupom": true,
+          "name": "10% de desconto INBAZZ"
+        },
+        {
+          "isCupom": null,
+          "name": "DEZ/26 - QZ2 - NOVEMBER GLOW - BRINDE - BODY CREAM VELVET MILANO"
+        },
+        {
+          "isCupom": null,
+          "name": "DEZ/26 - QZ1 - November Glow - Produtos com até 40% OFF"
+        }
+      ],
+      "coupon": "SKEMCASACOMCECILIA",
+      "items": [
+        {
+          "id": "1983713397",
+          "isGift": false,
+          "listPrice": 7990,
+          "name": "Perfume para Cabelos - Amalfi Sunset",
+          "price": 7990,
+          "qty": 1,
+          "sellingPrice": 6113
+        },
+        {
+          "id": "1983713298",
+          "isGift": false,
+          "listPrice": 9990,
+          "name": "Body Splash Amalfi Sunset",
+          "price": 9990,
+          "qty": 1,
+          "sellingPrice": 7643
+        },
+        {
+          "id": "1983713281",
+          "isGift": false,
+          "listPrice": 9990,
+          "name": "Body Cream Amalfi Sunset",
+          "price": 9990,
+          "qty": 1,
+          "sellingPrice": 7643
+        },
+        {
+          "id": "1983713335",
+          "isGift": false,
+          "listPrice": 9990,
+          "name": "Body Splash Milos Breeze",
+          "price": 9990,
+          "qty": 1,
+          "sellingPrice": 5395
+        },
+        {
+          "id": "1983713311",
+          "isGift": true,
+          "listPrice": 9990,
+          "name": "Body Cream Velvet Milano",
+          "price": 9990,
+          "qty": 1,
+          "sellingPrice": 0
+        }
+      ],
+      "shotA": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_129_shot_1_skelt_sf8_check_a_cart.png",
+      "totalizers": [
+        {
+          "id": "Items",
+          "name": "Total dos Itens",
+          "value": 37960
+        },
+        {
+          "id": "Discounts",
+          "name": "Total dos Descontos",
+          "value": -11166
+        },
+        {
+          "id": "Shipping",
+          "name": "Total do Frete",
+          "subtotals": [
+            {
+              "id": "Delivery",
+              "name": "Delivery Total",
+              "value": 903
+            },
+            {
+              "id": "Pickup",
+              "name": "Pickup Total",
+              "value": 0
+            }
+          ],
+          "value": 903
+        }
+      ],
+      "value": 27697
+    },
+    "step_131.json": {
+      "checkB": {
+        "benefits": [
+          {
+            "isCupom": null,
+            "name": "DEZ/26 - 15% OFF em Perfumaria, Hidratação e Perfume de Cabelo "
+          },
+          {
+            "isCupom": true,
+            "name": "10% de desconto INBAZZ"
+          },
+          {
+            "isCupom": null,
+            "name": "DEZ/26 - QZ2 - NOVEMBER GLOW - BRINDE - BODY CREAM VELVET MILANO"
+          },
+          {
+            "isCupom": null,
+            "name": "DEZ/26 - QZ1 - November Glow - Produtos com até 40% OFF"
+          }
+        ],
+        "coupon": "SKEMCASACOMCECILIA",
+        "items": [
+          {
+            "id": "1983713281",
+            "isGift": false,
+            "listPrice": 9990,
+            "name": "Body Cream Amalfi Sunset",
+            "price": 9990,
+            "qty": 1,
+            "sellingPrice": 7643
+          },
+          {
+            "id": "1983713335",
+            "isGift": false,
+            "listPrice": 9990,
+            "name": "Body Splash Milos Breeze",
+            "price": 9990,
+            "qty": 1,
+            "sellingPrice": 5395
+          },
+          {
+            "id": "1983713428",
+            "isGift": false,
+            "listPrice": 28210,
+            "name": "Perfume para Cabelos + Body Splash + Body Cream Amalfi Sunset",
+            "price": 28210,
+            "qty": 1,
+            "sellingPrice": 25389
+          },
+          {
+            "id": "1983713311",
+            "isGift": true,
+            "listPrice": 9990,
+            "name": "Body Cream Velvet Milano",
+            "price": 9990,
+            "qty": 1,
+            "sellingPrice": 0
+          }
+        ],
+        "totalizers": [
+          {
+            "id": "Items",
+            "name": "Total dos Itens",
+            "value": 48190
+          },
+          {
+            "id": "Discounts",
+            "name": "Total dos Descontos",
+            "value": -9763
+          },
+          {
+            "id": "Shipping",
+            "name": "Total do Frete",
+            "subtotals": [
+              {
+                "id": "Delivery",
+                "name": "Delivery Total",
+                "value": 948
+              },
+              {
+                "id": "Pickup",
+                "name": "Pickup Total",
+                "value": 0
+              }
+            ],
+            "value": 948
+          }
+        ],
+        "value": 39375
+      },
+      "shotA_full": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_131_shot_1_skelt_sf8_check_a_complete.png",
+      "shotB": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_131_shot_2_skelt_sf8_check_b_complete.png"
+    },
+    "step_134.json": {
+      "benefits": [
+        {
+          "isCupom": true,
+          "name": "10% de desconto INBAZZ"
+        },
+        {
+          "isCupom": null,
+          "name": "DEZ/26 - QZ2 - NOVEMBER GLOW - BRINDE - BODY CREAM VELVET MILANO"
+        }
+      ],
+      "coupon": "SKEMCASACOMCECILIA",
+      "items": [
+        {
+          "id": "1983713428",
+          "isGift": false,
+          "listPrice": 28210,
+          "name": "Perfume para Cabelos + Body Splash + Body Cream Amalfi Sunset",
+          "price": 28210,
+          "qty": 1,
+          "sellingPrice": 25389
+        },
+        {
+          "id": "1983713311",
+          "isGift": true,
+          "listPrice": 9990,
+          "name": "Body Cream Velvet Milano",
+          "price": 9990,
+          "qty": 1,
+          "sellingPrice": 0
+        }
+      ],
+      "shotB_alone": "C:\\Users\\Bruno\\.gemini\\antigravity\\brain\\5d7b8c17-bdca-484c-8aa6-33799d588cd6\\browser_sandbox\\screenshots/step_134_shot_1_skelt_sf8_check_b_alone.png",
+      "totalizers": [
+        {
+          "id": "Items",
+          "name": "Total dos Itens",
+          "value": 28210
+        },
+        {
+          "id": "Discounts",
+          "name": "Total dos Descontos",
+          "value": -2821
+        },
+        {
+          "id": "Shipping",
+          "name": "Total do Frete",
+          "subtotals": [
+            {
+              "id": "Delivery",
+              "name": "Delivery Total",
+              "value": 801
+            },
+            {
+              "id": "Pickup",
+              "name": "Pickup Total",
+              "value": 0
+            }
+          ],
+          "value": 801
+        }
+      ],
+      "value": 26190
+    }
+  }
+}

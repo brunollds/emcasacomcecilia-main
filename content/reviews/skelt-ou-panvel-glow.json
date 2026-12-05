@@ -14,7 +14,7 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "O mousse e as águas da Panvel Glow saem mais baratos nos pares comparados. Veja os preços por 100 ml e quando a cor-guia do mousse Skelt pesa na escolha.",
+  "description": "Na tabela e no mousse, a Panvel Glow sai mais barata por 100 ml; veja onde a promoção vira a água escura da Skelt e quando a cor-guia pesa na escolha.",
   "metaDescription": "Com SKEMCASACOMCECILIA, 10% OFF na Skelt. Compare os autobronzeadores Skelt e Panvel Glow por 100 ml e veja onde há cor-guia.",
   "publishedAt": "21 de novembro de 2026",
   "publishedAtISO": "2026-11-21",
@@ -28,7 +28,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Nos pares da tabela, a Panvel Glow custa menos por 100 ml. O mousse da Skelt tem cor-guia, que mostra onde você já passou. No site oficial da Skelt, o cupom SKEMCASACOMCECILIA dá 10% OFF."
+        "Pelos preços de tabela, e também no mousse durante as ofertas, a Panvel Glow continua sendo a mais barata por 100 ml. A Skelt só virou o preço na água escura por causa da promoção consultada, além de trazer cor-guia confirmada no mousse e cupom SKEMCASACOMCECILIA de 10% OFF no site oficial."
       ]
     },
     {
@@ -82,7 +82,7 @@
     {
       "heading": "Quanto custa o mousse por 100 ml",
       "paragraphs": [
-        "Os preços por 100 ml partem do valor e do volume de cada frasco. As duas lojas estavam com ofertas. Para a Skelt, o preço com cupom aparece apenas onde o carrinho foi testado."
+        "Os preços por 100 ml partem do valor e do volume de cada frasco nos sites oficiais em 04/12/2026, trazendo o valor de tabela entre parênteses onde havia desconto. Na Skelt, a última coluna aplica os 10% do SKEMCASACOMCECILIA confirmados na sacola."
       ],
       "comparisonTable": {
         "headers": [
@@ -94,34 +94,33 @@
         "rows": [
           [
             "[Skelt Mousse Autobronzeador](https://www.skelt.com.br/autobronzeador-em-mousse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) 140 ml",
-            "R$ 95,92",
-            "R$ 68,51",
-            "R$ 65,09"
+            "R$ 119,90",
+            "R$ 85,64",
+            "R$ 77,08"
           ],
           [
             "Panvel Glow Mousse 150 ml",
-            "R$ 44,99",
-            "R$ 29,99",
+            "R$ 44,99 (de R$ 64,99)",
+            "R$ 29,99 (R$ 43,33 na tabela)",
             "Cupom só na Skelt"
           ],
           [
             "[Skelt Mousse Dark](https://www.skelt.com.br/autobronzeador-dark/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) 140 ml",
-            "R$ 64,95",
-            "R$ 46,39",
-            "R$ 44,07"
+            "R$ 51,96 em promoção (de R$ 129,90)",
+            "R$ 37,11 (R$ 92,79 na tabela)",
+            "R$ 33,40 (R$ 83,51 na tabela)"
           ]
         ],
-        "caption": "Preço de venda no site de cada marca em 20/11, antes de frete e luva. A última coluna usa o valor do carrinho da Skelt, só onde houve teste."
+        "caption": "Preços nos sites oficiais antes de frete e luva. Na Skelt, o código aplicou 10% na sacola."
       },
       "postParagraphs": [
-        "Na leitura registrada na tabela acima, a campanha daquele dia havia limitado os cupons a 5%; nos testes pós-campanha, o SKEMCASACOMCECILIA voltou a aplicar 10% OFF cheios nos mousses e kits.",
-        ""
+        "Mesmo com o Mousse Dark em promoção de 60% e os 10% do cupom na sacola (R$ 46,76 o frasco), o mousse da Panvel seguiu mais barato por 100 ml (R$ 29,99 contra R$ 33,40). Fora da promoção, a diferença a favor da Panvel é ainda maior."
       ]
     },
     {
       "heading": "Quanto custa a água por 100 ml",
       "comparisonTable": {
-        "caption": "Mesma data e base da tabela de mousse. As águas da Skelt ficaram sem teste do cupom.",
+        "caption": "Mesma leitura e base da tabela de mousse, com os 10% do código da Skelt na última coluna.",
         "headers": [
           "Produto",
           "Preço do frasco",
@@ -131,35 +130,38 @@
         "rows": [
           [
             "[Skelt Água Autobronzeadora](https://www.skelt.com.br/agua-bronzeadora/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) 150 ml",
-            "R$ 95,92",
-            "R$ 63,95",
-            "Sem teste nessa data"
+            "R$ 119,90",
+            "R$ 79,93",
+            "R$ 71,94"
           ],
           [
             "Panvel Glow Água Médio 150 ml",
-            "R$ 44,99",
-            "R$ 29,99",
+            "R$ 42,99 (de R$ 59,99)",
+            "R$ 28,66 (R$ 39,99 na tabela)",
             "Cupom só na Skelt"
           ],
           [
             "[Skelt Água Dark](https://www.skelt.com.br/agua-autobronzeadora-dark/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) 150 ml",
-            "R$ 64,95",
-            "R$ 43,30",
-            "Sem teste nessa data"
+            "R$ 51,96 em promoção (de R$ 129,90)",
+            "R$ 34,64 (R$ 86,60 na tabela)",
+            "R$ 31,17 (R$ 77,94 na tabela)"
           ],
           [
             "Panvel Glow Água Escuro 150 ml",
-            "R$ 57,99",
-            "R$ 38,66",
+            "R$ 62,99 (de R$ 76,99)",
+            "R$ 41,99 (R$ 51,33 na tabela)",
             "Cupom só na Skelt"
           ]
         ]
-      }
+      },
+      "postParagraphs": [
+        "Na água de tom médio, a Panvel custa menos na tabela e na oferta. Na água escura, a Panvel ganha na tabela cheia (R$ 51,33 contra R$ 77,94 por 100 ml com o código), mas a oferta de 04/12/2026 inverteu o par: a Água Dark da Skelt saiu a R$ 31,17 por 100 ml com o cupom (R$ 46,76 o frasco) contra R$ 41,99 na Panvel."
+      ]
     },
     {
       "heading": "Onde a Panvel ganha",
       "paragraphs": [
-        "A Panvel Glow tem o menor preço por 100 ml nos pares deste guia. Pela ficha dela, o mousse tem cor média a escura, efeito em 3 a 5 horas, duração de até 7 dias e caramelo na fórmula. A Água Escuro é incolor, vegana, desenvolve a cor em até 24 horas e lista pantenol, ácido hialurônico e aloe vera."
+        "Nos preços de tabela, nos mousses e na água de tom médio, a Panvel Glow tem o menor custo por 100 ml deste comparativo. Pela ficha dela, o mousse tem cor média a escura, efeito em 3 a 5 horas, duração de até 7 dias e caramelo na fórmula. A Água Escuro é incolor, vegana, desenvolve a cor em até 24 horas e lista pantenol, ácido hialurônico e aloe vera."
       ]
     },
     {
@@ -171,7 +173,7 @@
         "**Duração declarada.** A Skelt indica 7 a 12 dias nas fichas comparadas. A Panvel informa até 7 dias para o mousse. São estimativas das duas marcas.",
         "**Duas intensidades.** Mousse e água têm a versão comum e a Dark. A Água Dark traz ácido hialurônico e vitamina C na descrição da Skelt.",
         "**Cor-guia no mousse.** O Mousse Autobronzeador tem cor-guia, e a Skelt o indica para quem está começando.",
-        "**A linha na mesma loja.** Bifásico, removedor, luva aplicadora e kits. O guia [Autobronzeador Skelt: qual escolher](/reviews/autobronzeador-skelt-qual-escolher) mostra cada um."
+        "**A linha na mesma loja.** Bifásico, removedor, luva aplicadora e kits. O guia [Autobronzeador Skelt: qual escolher](/reviews/autobronzeador-skelt-qual-escolher) mostra cada um, e [Skelt ou Australian Gold](/reviews/skelt-ou-australian-gold) compara o mousse com outra opção vendida em farmácia."
       ]
     },
     {
@@ -185,7 +187,7 @@
       "heading": "Onde comprar e como usar o código",
       "paragraphs": [
         "A Skelt se compra no site oficial, pelo botão deste artigo. A Panvel Glow é da Panvel, e o caminho é a página dela: o código da Skelt não vale lá, nem no Mercado Livre, e a Skelt não tem aplicativo.",
-        "Cole o SKEMCASACOMCECILIA no campo de cupom de desconto da sacola ou do checkout do site oficial e aplique; o resumo do pedido mostra o desconto antes de pagar. Vale em todas as formas de pagamento, e o Pix tem 5% da loja depois do código. As condições estão na página do [cupom Skelt](/cupons/skelt), e o passo a passo com imagens, em [como usar o cupom da Skelt](/reviews/cupom-skelt-como-usar)."
+        "Cole o SKEMCASACOMCECILIA no campo de cupom de desconto da sacola ou do checkout do site oficial e aplique; o resumo do pedido mostra o desconto antes de pagar. Vale em todas as formas de pagamento e soma com o desconto adicional do Pix anunciado pela loja no pagamento. As condições estão na página do [cupom Skelt](/cupons/skelt), e o passo a passo com imagens, em [como usar o cupom da Skelt](/reviews/cupom-skelt-como-usar)."
       ]
     },
     {
@@ -194,12 +196,12 @@
         "O veredito por perfil, pelos números da tabela."
       ],
       "bullets": [
-        "**O preço por 100 ml manda:** Panvel Glow, no mousse ou na água.",
-        "**Quer uma água escura:** a Água Escuro da Panvel fica em R$ 38,66 por 100 ml. A Skelt Dark sai a R$ 43,30 antes do cupom, que ficou sem teste nesse produto.",
-        "**Quer enxergar onde passou:** o mousse da Skelt, que tem cor-guia.",
+        "**O preço por 100 ml manda (na tabela e no mousse):** Panvel Glow, que continua mais barata no mousse (R$ 29,99 contra R$ 33,40 por 100 ml mesmo com o Dark da Skelt em promoção) e na água de tom médio.",
+        "**Quer uma água escura:** pelo preço de tabela, a Panvel Glow custa menos (R$ 51,33 por 100 ml). Na promoção consultada, porém, a Água Dark da Skelt virou a conta com o cupom (R$ 31,17 contra R$ 41,99 por 100 ml). Lembre de somar a luva se ainda não tiver uma.",
+        "**Quer enxergar onde passou:** o mousse da Skelt, que declara cor-guia na ficha.",
         "**Luva, removedor e kits na mesma compra:** Skelt, que tem a linha toda no mesmo site."
       ],
-      "emphasis": "Se o preço por 100 ml decide, eu levaria a Panvel Glow. Se é a sua primeira vez e você quer ver onde já passou, eu iria no mousse da Skelt, que tem cor-guia.",
+      "emphasis": "Se o preço por 100 ml decide, eu continuaria na Panvel Glow, mais barata na tabela e nos mousses; a Água Dark da Skelt só vira exceção quando entra em promoção forte. Se é a sua primeira vez e você quer ver onde já passou, eu iria no mousse da Skelt pela cor-guia.",
       "links": [
         {
           "label": "Ir para a Skelt com o cupom",
@@ -215,8 +217,8 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Nos mousses testados, na campanha de novembro, o carrinho aplicou 5%.",
-        "Skelt ou Panvel Glow, qual escolher? Nos pares de mousse e água, a Panvel custa menos por 100 ml. Se você quer cor-guia confirmada na ficha, a Skelt descreve esse recurso no Mousse Autobronzeador.",
+        "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento, somando com as promoções.",
+        "Skelt ou Panvel Glow, qual escolher? Pelos preços de tabela e no mousse, a Panvel Glow custa menos por 100 ml; a Skelt só virou na água escura durante a promoção consultada. Se você quer cor-guia confirmada na ficha para não errar na aplicação, a Skelt descreve esse recurso no Mousse Autobronzeador.",
         "Qual dura mais, Skelt ou Panvel Glow? A Skelt declara de 7 a 12 dias e a Panvel Glow, até 7 dias no mousse comparado. As cifras vêm das respectivas fichas.",
         "A Panvel Glow é marca da Panvel? Sim, é a linha de autobronzeadores da própria farmácia, vendida no site dela.",
         "Qual tem cor-guia? A Skelt tem no Mousse Autobronzeador, e as águas dela são incolores. Na Panvel, a Água Escuro é incolor.",
@@ -226,12 +228,12 @@
   ],
   "decision": {
     "takeIf": [
-      "Leve a Panvel Glow se o preço por 100 ml decide a compra e uma cor média a escura serve.",
-      "Leve a Skelt se você quer escolher entre a intensidade comum e a Dark, ou comprar luva e removedor na mesma loja."
+      "Leve a Panvel Glow se o preço por 100 ml decide a compra: ela segue como a mais barata na tabela cheia, nos mousses e na água média.",
+      "Leve a Skelt se você quer cor-guia confirmada no mousse, comprar luva e kits na mesma loja ou aproveitar a Água Dark quando estiver em promoção."
     ],
     "skipIf": [
       "Passe a água incolor se você nunca aplicou e quer ver onde já passou.",
-      "Passe a Skelt se a conta por 100 ml é o único critério: em todas as comparações da tabela ela custa mais."
+      "Passe a Skelt se a conta por 100 ml é o único critério e os produtos estiverem no preço de tabela."
     ]
   },
   "pros": [],
@@ -250,6 +252,9 @@
       "slug": "autobronzeador-skelt-qual-escolher"
     },
     {
+      "slug": "skelt-ou-australian-gold"
+    },
+    {
       "slug": "skelt-ou-best-bronze"
     },
     {
@@ -260,10 +265,7 @@
     },
     {
       "slug": "autobronzeador-skelt-como-usar"
-    },
-    {
-      "slug": "removedor-autobronzeador-skelt-como-tirar"
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

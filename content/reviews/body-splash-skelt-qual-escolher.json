@@ -13,7 +13,7 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "As 10 fragrâncias de body splash da Skelt lado a lado, com as notas que a loja publica, os hidratantes da mesma fragrância e a conta dos kits com cupom e Pix, em 23/10/2026.",
+  "description": "As 10 fragrâncias de body splash da Skelt lado a lado pelas notas publicadas, os hidratantes da mesma linha e a conta dos kits contra os avulsos.",
   "metaDescription": "Body splash Skelt com o SKEMCASACOMCECILIA e 10% OFF: as 10 fragrâncias por notas, perfil e preço, os hidratantes da linha e a conta dos kits.",
   "publishedAt": "23 de outubro de 2026",
   "publishedAtISO": "2026-10-23",
@@ -25,8 +25,8 @@
   "imageAspect": "landscape",
   "decision": {
     "takeIf": [
-      "Leve a fragrância da família de notas que você prefere, cítrica e fresca, floral ou doce e gourmand: as dez custam o mesmo.",
-      "Leve o Duo Hidden Flowers se você quer dar presente com hidratante da mesma fragrância: os Duos saem abaixo dos avulsos."
+      "Leve a fragrância da família de notas que você prefere (cítrica e fresca, floral ou doce e gourmand): na tabela cheia, as dez custam o mesmo.",
+      "Some os itens separados na sacola antes de fechar um kit para presente: alguns conjuntos economizam, mas outros empatam ou saem mais caros que os avulsos."
     ],
     "skipIf": [
       "Passe no frasco grande se você quer conhecer a fragrância antes: os kits de miniaturas de 15 ml servem para provar.",
@@ -66,96 +66,96 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Para começar pela família de notas: Amalfi Sunset ou Unexpected Day no grupo cítrico e fresco; Hidden Flowers ou Mystic Bloom no floral; Velvet Milano ou Solar Muse no doce. Os dez frascos custam o mesmo, e o cupom SKEMCASACOMCECILIA dá 10% OFF no site."
+        "Para começar pela família de notas: Amalfi Sunset ou Unexpected Day no grupo cítrico e fresco; Hidden Flowers ou Mystic Bloom no floral; Velvet Milano ou Solar Muse no doce. Na tabela cheia os dez frascos custam o mesmo, e o cupom SKEMCASACOMCECILIA dá 10% OFF no site."
       ]
     },
     {
       "heading": "As 10 fragrâncias lado a lado",
       "paragraphs": [
-        "A Skelt vende dez body splash de 100 ml, todos a R$ 99,90. Este guia reúne as notas publicadas e as agrupa em três perfis: cítrico e fresco, floral, e doce e gourmand. O agrupamento é nosso. A escolha é por preferência de notas, não por um ranking de cheiro.",
-        "A tabela traz as notas de topo que a Skelt publica em cada página e o perfil em que o guia encaixou a fragrância. Onde a página não tem a pirâmide de notas, a célula diz isso e traz o que a descrição da loja cita. A posição é a do produto na ordem de mais vendidos do site da Skelt, entre todos os produtos da loja, e não só entre body splash."
+        "A Skelt vende dez body splash de 100 ml, todos com preço de tabela de R$ 99,90 (em campanhas, parte da linha recebe descontos maiores, como mostram os valores lidos em 04/12/2026). Este guia reúne as notas publicadas e as agrupa em três perfis: cítrico e fresco, floral, e doce e gourmand. O agrupamento é nosso; a escolha é por preferência de notas, não por ranking de cheiro.",
+        "A tabela traz as notas de topo de cada página, o preço de tabela, o valor promocional lido na consulta e a posição entre os dez body splash avulsos na ordenação de mais vendidos do site (sem misturar hidratantes, kits ou perfume capilar)."
       ],
       "comparisonTable": {
         "headers": [
           "Fragrância",
           "Perfil (do guia)",
           "Notas de topo ou descrição da Skelt",
-          "Preço no site",
-          "Mais vendidos"
+          "Tabela / oferta lida",
+          "Mais vendidos (splash)"
         ],
         "rows": [
           [
             "[Amalfi Sunset](https://www.skelt.com.br/body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Cítrico e fresco",
-            "A página do produto não traz pirâmide. Notas comuns às três pirâmides que a loja publica (kits e perfume para cabelos): bergamota, jasmim e sândalo",
-            "R$ 99,90",
-            "5º"
+            "Sem pirâmide no frasco. Notas comuns nos kits e no perfume capilar: bergamota, jasmim e sândalo",
+            "R$ 99,90 / R$ 84,92",
+            "2º"
           ],
           [
             "[Unexpected Day](https://www.skelt.com.br/body-splash-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Cítrico e fresco",
             "Sem pirâmide. A descrição cita pera e maçã verde",
-            "R$ 99,90",
-            "15º"
+            "R$ 99,90 / R$ 84,92",
+            "10º"
           ],
           [
             "[Grand Bahama](https://www.skelt.com.br/body-splash-grand-bahama/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Cítrico e fresco",
             "Abacaxi, bergamota, água de coco",
-            "R$ 99,90",
-            "24º"
+            "R$ 99,90 / R$ 59,94",
+            "5º"
           ],
           [
             "[Milos Breeze](https://www.skelt.com.br/body-splash-milos-breeze/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Cítrico e fresco",
             "Água de coco, acorde aquoso",
-            "R$ 99,90",
-            "35º"
+            "R$ 99,90 / R$ 59,94",
+            "7º"
           ],
           [
             "[Hidden Flowers](https://www.skelt.com.br/body-splash-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Floral",
             "Bergamota da Itália, pera, pêssego, noz-moscada",
-            "R$ 99,90",
-            "4º"
+            "R$ 99,90 / R$ 84,92",
+            "1º"
           ],
           [
             "[Mystic Bloom](https://www.skelt.com.br/body-splash-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Floral",
             "Groselha negra, morango, tangerina",
-            "R$ 99,90",
-            "3º"
+            "R$ 99,90 / R$ 84,92",
+            "6º"
           ],
           [
             "[Pink Sands](https://www.skelt.com.br/body-splash-pink-sands/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Floral",
             "Pitaya, lichia, bergamota, laranja",
-            "R$ 99,90",
-            "11º"
+            "R$ 99,90 / R$ 59,94",
+            "4º"
           ],
           [
             "[Urban Beat](https://www.skelt.com.br/body-splash-urban-beat/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Floral",
             "Sem pirâmide. A descrição cita frutas vermelhas encorpadas",
-            "R$ 99,90",
-            "14º"
+            "R$ 99,90 / R$ 84,92",
+            "9º"
           ],
           [
             "[Velvet Milano](https://www.skelt.com.br/body-splash-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Doce e gourmand",
             "Limão, bergamota, maçã, laranja",
-            "R$ 99,90",
-            "12º"
+            "R$ 99,90 / R$ 84,92",
+            "8º"
           ],
           [
             "[Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Doce e gourmand",
             "Abacaxi rosa, água de coco, folhas de palmeira",
-            "R$ 99,90",
-            "1º"
+            "R$ 99,90 / R$ 84,92",
+            "3º"
           ]
         ],
-        "caption": "Preço de venda e posição na ordem de mais vendidos do site da Skelt em outubro de 2026, sem cupom."
+        "caption": "Preço de tabela, valor promocional consultado e ordem entre os body splash avulsos no site oficial, antes do cupom."
       },
       "postParagraphs": [
         "A Skelt publica três pirâmides diferentes do Amalfi Sunset (nos kits e no perfume para cabelos). Por isso o guia fica só com as notas comuns às três: bergamota, jasmim e sândalo. A página do body splash fala em \"notas frutadas e florais\", e as dos kits chamam a fragrância de cítrica.",
@@ -168,19 +168,19 @@
       "heading": "Cítrico e fresco: Amalfi Sunset, Unexpected Day, Grand Bahama e Milos Breeze",
       "paragraphs": [
         "Quatro fragrâncias de topo cítrico, de fruta clara ou de água.",
-        "**Amalfi Sunset.** A Skelt diz \"Transporte-se para o verão europeu\" e descreve a fragrância como cítrica nos kits. As notas comuns às três pirâmides que a loja publica (kits e perfume para cabelos) são bergamota, jasmim e sândalo. Está em quinto na ordem de mais vendidos do site e é a única das dez que tem perfume para cabelos, hidratante e creme para mãos da mesma fragrância. A página do Amalfi pede para não aplicar no rosto.",
+        "**Amalfi Sunset.** A Skelt diz \"Transporte-se para o verão europeu\" e descreve a fragrância como cítrica nos kits. As notas comuns às três pirâmides que a loja publica (kits e perfume para cabelos) são bergamota, jasmim e sândalo. Aparece em segundo entre os body splash mais vendidos e é a única das dez que tem perfume para cabelos, hidratante e creme para mãos da mesma fragrância. A página do Amalfi pede para não aplicar no rosto.",
         "**Unexpected Day.** A loja a chama de \"uma surpresa refrescante\". A descrição cita pera e maçã verde, violeta e laranjeira, baunilha e chantilly: começa fresca e termina em \"conforto doce\", nas palavras da Skelt. Não há pirâmide na página.",
-        "**Grand Bahama.** A Skelt a descreve como solar, exótica e vibrante. Topo de abacaxi, bergamota e água de coco; meio de lírio do vale, flores solares e limão; fundo de baunilha, musk e musgo de carvalho. É a fragrância do Bifásico, o autobronzeador com perfume de body splash.",
+        "**Milos Breeze.** \"Frescor com a energia do verão grego\", diz a loja, que cita a brisa do mar Egeu. Topo de água de coco e acorde aquoso; meio de frangipani, lírio do vale e mimosa; fundo de musk, cedro e patchouli. Fica neste grupo pelo topo aquoso. As notas e a conta do trio estão no [guia do Body Splash Milos Breeze](/reviews/body-splash-skelt-milos-breeze).",
         "**Milos Breeze.** \"Frescor com a energia do verão grego\", diz a loja, que cita a brisa do mar Egeu. Topo de água de coco e acorde aquoso; meio de frangipani, lírio do vale e mimosa; fundo de musk, cedro e patchouli. Fica neste grupo pelo topo aquoso. É a que aparece mais embaixo na ordem de mais vendidos, em 35º. As notas e os kits do Milos Breeze estão no [guia do Body Splash Milos Breeze](/reviews/body-splash-skelt-milos-breeze)."
       ],
       "postParagraphs": [
-        "As quatro custam o mesmo, então a escolha é só pelas notas."
+        "Na tabela cheia as quatro custam o mesmo; em promoção, Grand Bahama e Milos Breeze costumam acompanhar os cortes da coleção Exotic Trip."
       ]
     },
     {
       "heading": "Floral: Hidden Flowers, Mystic Bloom, Pink Sands e Urban Beat",
       "paragraphs": [
-        "O grupo floral, de meio de flores ou descrito pela loja como floral, tem dois dos body splash mais vendidos do site: Mystic Bloom em terceiro e Hidden Flowers em quarto.",
+        "O grupo floral, de meio de flores ou descrito pela loja como floral, reúne o líder entre os body splash na consulta do site: Hidden Flowers em primeiro, seguido no grupo por Pink Sands e Mystic Bloom.",
         "**Hidden Flowers.** A página fala em fragrância floral envolvente e de alta fixação. Topo de bergamota da Itália, pera, pêssego e noz-moscada; meio de rosa damascena da Turquia, lírio-do-vale e olíbano; fundo de vetiver do Haiti, âmbar, musk e baunilha. A Skelt não informa quantas horas dura.",
         "**Mystic Bloom.** \"Fragrância floral sofisticada e encantadora\", diz a Skelt. Topo de groselha negra, morango e tangerina; meio de plumeria, flor de maçã e flor de violeta; fundo de musk, cashmeran, âmbar e marshmallow.",
         "**Pink Sands.** A Skelt a chama de \"um toque de verão sofisticado\". Topo de pitaya, lichia, bergamota e laranja; meio de jasmim, peônia e rosa; fundo de âmbar, sândalo e baunilha.",
@@ -191,22 +191,22 @@
       "heading": "Doce e gourmand: Velvet Milano e Solar Muse",
       "paragraphs": [
         "São as duas que a loja descreve com palavras como gourmand e adocicado.",
-        "**Velvet Milano.** A Skelt a descreve como fragrância gourmand \"para celebrar sua essência\". Topo de limão, bergamota, maçã e laranja; meio de rosa branca, jasmim e frutas vermelhas; fundo de sândalo, baunilha e musk. Um dos kits da loja a chama de gourmand cítrica. Ocupa o 12º lugar na ordem de mais vendidos.",
-        "**Solar Muse.** O perfil na página é \"Solar, Cítrico e Adocicado (Floral Frutado Solar)\", com o slogan \"Quente como você chega\". Topo de abacaxi rosa, água de coco e folhas de palmeira; meio de jasmim manga, lírio-do-vale, gardênia e floral doce; fundo de baunilha, caramelo, âmbar doce, madeiras salgadas e musgo. É vendido avulso, a R$ 99,90 ([página do Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)), e também em kits com o hidratante Amalfi Sunset ou o Hidden Flowers. Notas por camada e a conta de cada conjunto com o Solar Muse estão no [guia do Body Splash Solar Muse](/reviews/body-splash-skelt-solar-muse).",
+        "**Velvet Milano.** A Skelt a descreve como fragrância gourmand \"para celebrar sua essência\". Topo de limão, bergamota, maçã e laranja; meio de rosa branca, jasmim e frutas vermelhas; fundo de sândalo, baunilha e musk. Um dos kits da loja a chama de gourmand cítrica.",
+        "**Solar Muse.** O perfil na página é \"Solar, Cítrico e Adocicado (Floral Frutado Solar)\", com o slogan \"Quente como você chega\". Topo de abacaxi rosa, água de coco e folhas de palmeira; meio de jasmim manga, lírio-do-vale, gardênia e floral doce; fundo de baunilha, caramelo, âmbar doce, madeiras salgadas e musgo. É vendido avulso, com tabela de R$ 99,90 ([página do Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)), e aparece em terceiro entre os body splash mais vendidos. Notas por camada e os oito conjuntos dele estão no [guia do Body Splash Solar Muse](/reviews/body-splash-skelt-solar-muse).",
         "Entre as duas, a diferença que a loja publica está no meio e no fundo: rosa branca e frutas vermelhas no Velvet Milano, jasmim manga e caramelo no Solar Muse."
       ]
     },
     {
       "heading": "Hidratante, creme para mãos e perfume para cabelos da mesma fragrância",
       "paragraphs": [
-        "Quem quer a mesma fragrância em mais de um produto encontra seis hidratantes de 200 g, três cremes para mãos de 75 g e um perfume para cabelos de 140 ml. Pink Sands, Grand Bahama, Solar Muse e Milos Breeze não têm hidratante avulso. Na ordem de mais vendidos do site, o perfume para cabelos Amalfi Sunset está em 2º; entre os hidratantes, o Unexpected Day está em 6º, o Amalfi Sunset em 7º e o Hidden Flowers em 10º."
+        "Quem quer a mesma fragrância em mais de um produto encontra seis hidratantes de 200 g, três cremes para mãos de 75 g e um perfume para cabelos de 140 ml. Pink Sands, Grand Bahama, Solar Muse e Milos Breeze não têm hidratante avulso. Na lista geral de mais vendidos da loja, o perfume para cabelos Amalfi Sunset e os hidratantes Velvet Milano e Amalfi Sunset aparecem no topo ao lado dos body splash. Os valores abaixo são os de tabela."
       ],
       "comparisonTable": {
         "headers": [
           "Produto",
           "Fragrância",
           "Volume",
-          "Preço",
+          "Preço de tabela",
           "Preço por g ou ml"
         ],
         "rows": [
@@ -299,102 +299,90 @@
     {
       "heading": "Kits para presente: a conta contra os avulsos",
       "paragraphs": [
-        "A tabela compara o preço de cada kit com a soma dos produtos avulsos. A última coluna mostra o kit com o cupom SKEMCASACOMCECILIA e mais 5% do Pix. O cupom vale em kit e soma com o Pix, e a loja aceita um cupom por pedido.",
-        "Para o frasco avulso, a conta sobre R$ 99,90 fica em R$ 89,91 com cupom e em R$ 85,41 com cupom e mais 5% do Pix."
+        "Nem todo conjunto sai mais barato que comprar as peças soltas. Na tabela cheia, a maioria dos duos e trios de fragrância economiza de R$ 1,90 a R$ 3,80, a Linha Completa empata e os outros combos com perfume para cabelos custam um pouco mais que os itens separados.",
+        "Em campanhas, como na leitura de 04/12/2026, descontos maiores nos avulsos fazem vários conjuntos ficarem mais caros que comprar separado. A tabela mostra a diferença na lista cheia, o resultado na oferta lida e o valor do kit com os 10% do SKEMCASACOMCECILIA."
       ],
       "comparisonTable": {
         "headers": [
           "Kit",
-          "Preço no site",
-          "Soma dos avulsos",
-          "Diferença",
-          "Com cupom e Pix"
+          "Na tabela (vs avulsos)",
+          "Na oferta lida (vs avulsos)",
+          "Kit com cupom (10%)"
         ],
         "rows": [
           [
-            "[Duo Hidden Flowers (body splash e hidratante)](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 178,11",
-            "R$ 199,80",
-            "−R$ 21,69 (−10,9%)",
-            "R$ 152,28"
-          ],
-          [
-            "[Duo + Creme para Mãos Hidden Flowers (body splash, hidratante e creme)](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 194,96",
-            "R$ 232,70",
-            "−R$ 37,74 (−16,2%)",
-            "R$ 166,69"
-          ],
-          [
-            "[Duo Hidden Flowers: Body Splash + Creme para Mãos](https://www.skelt.com.br/duohiddenflowers-bodysplash-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 117,42",
-            "R$ 132,80",
-            "−R$ 15,38 (−11,6%)",
-            "R$ 100,39"
+            "[Kit Best Sellers 2025 (splash e hidratante Amalfi, Bifásico e luva)](https://www.skelt.com.br/kit-best-sellers-2025/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 329,80 (−R$ 24,80)",
+            "R$ 263,84 vs R$ 324,64 (−R$ 60,80)",
+            "R$ 237,46"
           ],
           [
             "[Kit Hidratação Corporal Radiante & Perfumada (3 hidratantes)](https://www.skelt.com.br/kit-radiante-perfumada/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 252,20",
-            "R$ 299,70",
-            "−R$ 47,50 (−15,8%)",
-            "R$ 215,63"
+            "R$ 296,70 (−R$ 3,00)",
+            "R$ 237,36 vs R$ 254,76 (−R$ 17,40)",
+            "R$ 213,62"
           ],
           [
-            "[Kit Best Sellers 2025 (splash e hidratante Amalfi, Bifásico e luva)](https://www.skelt.com.br/kit-best-sellers-2025/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 280,33",
-            "R$ 354,60",
-            "−R$ 74,27 (−20,9%)",
-            "R$ 239,68"
+            "[Duo + Creme para Mãos Hidden Flowers (splash, hidratante e creme)](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 229,37 (−R$ 3,33)",
+            "R$ 183,50 vs R$ 197,80 (−R$ 14,30)",
+            "R$ 165,15"
           ],
           [
-            "[Linha Completa Amalfi Sunset (splash, hidratante, perfume para cabelos e creme)](https://www.skelt.com.br/linhacompleta-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 312,60",
-            "R$ 312,60",
-            "R$ 0,00",
-            "R$ 267,27"
+            "[Kit Secret Garden Collection (splash e hidratante Hidden e Mystic)](https://www.skelt.com.br/kit-secret-garden-collection/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 395,80 (−R$ 3,80)",
+            "R$ 316,64 vs R$ 324,69 (−R$ 8,05)",
+            "R$ 284,98"
           ],
           [
-            "[Kit Secret Garden Collection (Hidden Flowers e Mystic Bloom, frasco e hidratante de cada)](https://www.skelt.com.br/kit-secret-garden-collection/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 336,43",
-            "R$ 399,60",
-            "−R$ 63,17 (−15,8%)",
-            "R$ 287,65"
+            "[Duo Hidden Flowers (body splash e hidratante)](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 197,90 (−R$ 1,90)",
+            "R$ 168,22 vs R$ 169,84 (−R$ 1,62)",
+            "R$ 151,40"
           ],
           [
-            "[Kit Fragrâncias Solar Muse + Hidden Flowers + Amalfi Sunset (3 body splash)](https://www.skelt.com.br/kit-solarmuse-hiddenflowers-splashamalfi/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 297,00",
-            "R$ 299,70",
-            "−R$ 2,70 (−0,9%)",
-            "R$ 253,94"
+            "[Duo Hidden Flowers: Body Splash + Creme para Mãos](https://www.skelt.com.br/duohiddenflowers-bodysplash-cremeparamaos/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 130,47 (−R$ 2,33)",
+            "R$ 110,90 vs R$ 112,88 (−R$ 1,98)",
+            "R$ 99,81"
+          ],
+          [
+            "[Duo Velvet Milano (body splash e hidratante)](https://www.skelt.com.br/duo-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 197,90 (−R$ 1,90)",
+            "R$ 168,22 vs R$ 154,85 (+R$ 13,37)",
+            "R$ 151,40"
+          ],
+          [
+            "[Trio Body Splash Exotic Trip Collection](https://www.skelt.com.br/trio-body-splash-exotic-trip/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 297,70 (−R$ 2,00)",
+            "R$ 297,70 vs R$ 179,82 (+R$ 117,88)",
+            "R$ 267,93"
+          ],
+          [
+            "[Kit Fragrâncias Solar Muse + Hidden Flowers + Amalfi Sunset](https://www.skelt.com.br/kit-solarmuse-hiddenflowers-splashamalfi/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 297,00 (−R$ 2,70)",
+            "R$ 297,00 vs R$ 254,76 (+R$ 42,24)",
+            "R$ 267,30"
+          ],
+          [
+            "[Linha Completa Amalfi Sunset (splash, hidratante, perfume capilar e creme)](https://www.skelt.com.br/linhacompleta-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
+            "R$ 312,60 (empate)",
+            "R$ 312,60 vs R$ 265,72 (+R$ 46,88)",
+            "R$ 281,34"
           ],
           [
             "[Perfume para Cabelos + Body Splash Amalfi Sunset](https://www.skelt.com.br/perfume-para-cabelo-body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 183,20",
-            "R$ 179,80",
-            "+R$ 3,40",
-            "R$ 156,64"
-          ],
-          [
-            "[Perfume para Cabelos + Creme para Mãos Amalfi Sunset](https://www.skelt.com.br/duo-perfume-para-cabelos-creme-para-maos-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 115,67",
-            "R$ 112,80",
-            "+R$ 2,87",
-            "R$ 98,90"
-          ],
-          [
-            "[Perfume para Cabelos + Body Splash Amalfi + Body Splash Solar Muse](https://www.skelt.com.br/perfume-para-cabelo-body-splash-amalfi-body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "R$ 282,20",
-            "R$ 279,70",
-            "+R$ 2,50",
-            "R$ 241,28"
+            "R$ 183,20 (+R$ 3,40)",
+            "R$ 183,20 vs R$ 152,84 (+R$ 30,36)",
+            "R$ 164,88"
           ]
         ],
-        "caption": "Preços de outubro de 2026, antes do cupom e do Pix."
+        "caption": "Comparação no site oficial da Skelt; a última coluna aplica os 10% do código sobre o valor da oferta lida."
       },
       "postParagraphs": [
-        "Os Duos e o Kit Hidratação ficam entre 10,9% e 16,2% mais baratos que os avulsos. O Best Sellers 2025 tem a maior diferença, 20,9%, mas inclui o Bifásico e a luva, que não são body splash. O Duo Hidden Flowers estava em promoção, de R$ 197,90 por R$ 178,11, e o Duo + Creme para Mãos, também em promoção, de R$ 229,37 por R$ 194,96.",
-        "Os kits de três body splash, como o da tabela e o [Trio Exotic Trip Collection](https://www.skelt.com.br/trio-body-splash-exotic-trip/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (R$ 297,70), saem menos de R$ 3,00 mais baratos que os três frascos avulsos. Já os três kits com perfume para cabelos da tabela custam de R$ 2,50 a R$ 3,40 a mais que os produtos separados. Não é economia: para presente, os Duos e o Kit Hidratação são os que mostram vantagem de preço.",
-        "Um exemplo completo: o Duo Hidden Flowers custa R$ 178,11, vai a R$ 160,30 com o cupom de 10% e a cerca de R$ 152,28 com o Pix de 5% somado. Preço, promoção e condições mudam, então confira no carrinho."
+        "Na tabela cheia, o único conjunto com folga real sobre os avulsos é o Best Sellers 2025 (−R$ 24,80), que mistura perfumaria com o Autobronzeador Bifásico e a luva. Nos duos e trios só de fragrância, a diferença de lista não passa de R$ 3,80.",
+        "Na oferta consultada, a conta abriu nos dois sentidos: o Kit Radiante (−R$ 17,40) e o Duo + Creme para Mãos Hidden Flowers ou Amalfi Sunset (−R$ 14,30) ganharam dos avulsos, enquanto o Trio Exotic Trip saiu R$ 117,88 mais caro que os três frascos separados, os duos Velvet Milano e Mystic Bloom ficaram R$ 13,37 acima (porque os potes avulsos tinham 30% de desconto) e todos os conjuntos com perfume capilar custaram mais que comprar solto.",
+        "O cupom SKEMCASACOMCECILIA tira 10% tanto do kit quanto dos avulsos e soma com o desconto adicional do Pix anunciado pela loja na etapa de pagamento (lembrando que cupom e Pix abatem dos pisos de R$ 180 do frete grátis e de eventual brinde)."
       ],
       "images": [
         {
@@ -410,26 +398,26 @@
     {
       "heading": "Kits de miniaturas de 15 ml: para provar antes",
       "paragraphs": [
-        "A Skelt vende kits de três miniaturas de 15 ml, em edição limitada, segundo a caixa. O conteúdo que a caixa e a página trazem: o Sellers Set tem Amalfi Sunset, Velvet Milano e Hidden Flowers; o [Exotic Set](https://www.skelt.com.br/kit-miniaturas-exotic-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), Grand Bahama, Pink Sands e Milos Breeze; o [Trends Set](https://www.skelt.com.br/kit-miniaturas-trends-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), Mystic Bloom, Urban Beat e Unexpected Day. Cada kit custa R$ 99,90, ou R$ 85,41 com cupom e Pix.",
-        "O [Combo Kit Miniaturas](https://www.skelt.com.br/combo-kit-miniaturas-travel-size/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) reúne os três kits, com nove fragrâncias e 135 ml, por R$ 299,70 (R$ 256,24 com cupom e Pix). Cobre as dez fragrâncias menos a Solar Muse.",
-        "A conta por ml: os minis saem a R$ 2,22 por ml (R$ 99,90 por 45 ml), cerca de 2,2 vezes o body splash de 100 ml, que custa perto de R$ 1,00 por ml. Cada miniatura sai a R$ 33,30. É o preço de conhecer três fragrâncias antes de comprar o frasco grande."
+        "A Skelt vende kits de três miniaturas de 15 ml, em edição limitada, segundo a caixa. O Sellers Set traz Amalfi Sunset, Velvet Milano e Hidden Flowers; o [Exotic Set](https://www.skelt.com.br/kit-miniaturas-exotic-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), Grand Bahama, Pink Sands e Milos Breeze; o [Trends Set](https://www.skelt.com.br/kit-miniaturas-trends-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), Mystic Bloom, Urban Beat e Unexpected Day. Cada caixa tem preço de tabela de R$ 99,90 (R$ 89,91 com o cupom; Sellers e Trends saíram a R$ 84,92 na oferta lida, ou R$ 76,43 com o código).",
+        "O [Combo Kit Miniaturas](https://www.skelt.com.br/combo-kit-miniaturas-travel-size/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) reúne os três kits, com nove fragrâncias e 135 ml, por R$ 259,74 de tabela (R$ 233,77 com os 10% do código). Cobre as dez fragrâncias menos a Solar Muse.",
+        "Na tabela cheia, cada kit de 45 ml sai a R$ 2,22 por ml, mais que o dobro do frasco de 100 ml (R$ 1,00 por ml): é o custo de provar três fragrâncias antes de escolher o frasco grande."
       ]
     },
     {
       "heading": "Qual escolher: uma sugestão por perfil",
-      "emphasis": "Para presente com hidratante, eu levaria o Duo Hidden Flowers: na tabela, ele fica 10,9% abaixo dos mesmos itens avulsos. Para uso próprio, eu escolheria pela família de notas, já que os dez frascos custam o mesmo.",
+      "emphasis": "Para uso próprio, eu escolheria pela família de notas, já que os dez frascos têm a mesma tabela. Para presente com hidratante e creme de mãos, eu olharia o Duo + Creme de Hidden Flowers ou Amalfi Sunset, mas sempre somando os avulsos na sacola antes de pagar.",
       "paragraphs": [
-        "Com as dez no mesmo preço, o que decide é o perfil e se a compra é para presente. As sugestões partem das notas que a Skelt publica."
+        "Com a mesma tabela nos dez frascos, o que decide é o perfil olfativo e a soma na sacola quando a compra é para presente."
       ],
       "bullets": [
         "Quer uma fragrância de dia, cítrica e leve: [Amalfi Sunset](https://www.skelt.com.br/body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Unexpected Day](https://www.skelt.com.br/body-splash-unexpected-day/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
         "Quer floral: [Hidden Flowers](https://www.skelt.com.br/body-splash-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Mystic Bloom](https://www.skelt.com.br/body-splash-mystic-bloom/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz).",
         "Quer doce ou gourmand: [Velvet Milano](https://www.skelt.com.br/body-splash-velvet-milano/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) ou [Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), que está entre os mais vendidos do site da Skelt.",
-        "Quer dar de presente com hidratante: o [Duo Hidden Flowers](https://www.skelt.com.br/duo-hidden-flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (body splash e hidratante), em promoção, de R$ 197,90 por R$ 178,11. Com o creme para mãos junto, o [Duo + Creme para Mãos Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), também em promoção, de R$ 229,37 por R$ 194,96.",
-        "Quer provar antes de levar o frasco grande: o [Kit Miniaturas Sellers Set](https://www.skelt.com.br/kit-miniaturas-sellers-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), com Amalfi Sunset, Velvet Milano e Hidden Flowers de 15 ml cada, R$ 99,90."
+        "Quer dar de presente com hidratante: compare na sacola o [Duo + Creme para Mãos Hidden Flowers](https://www.skelt.com.br/duo-creme-para-maos-hidden--flowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz) (ou Amalfi Sunset) com as peças soltas: em Velvet Milano e Mystic Bloom, os avulsos saíram mais baratos na oferta consultada.",
+        "Quer provar antes de levar o frasco grande: o [Kit Miniaturas Sellers Set](https://www.skelt.com.br/kit-miniaturas-sellers-set/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz), com Amalfi Sunset, Velvet Milano e Hidden Flowers de 15 ml cada (R$ 99,90 de tabela)."
       ],
       "postParagraphs": [
-        "Com o cupom SKEMCASACOMCECILIA (10%) e mais 5% no Pix, um body splash de R$ 99,90 sai por cerca de R$ 85,41, a conta sobre o preço de venda. Cole o código no campo de cupom de desconto da sacola ou do checkout do site oficial e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. As condições estão na página do [cupom Skelt](/cupons/skelt)."
+        "Com o cupom SKEMCASACOMCECILIA (10% OFF), um body splash de R$ 99,90 na tabela sai por R$ 89,91 (ou R$ 76,43 e R$ 53,95 sobre os valores promocionais lidos), somando ainda com o desconto do Pix anunciado no checkout. Cole o código no campo de cupom de desconto da sacola ou do checkout do site oficial; não vale no Mercado Livre, e a Skelt não tem aplicativo. As regras completas estão na página do [cupom Skelt](/cupons/skelt)."
       ],
       "links": [
         {
@@ -447,18 +435,18 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Vale nos body splash, nos hidratantes e nos kits.",
-        "Qual é o body splash Skelt mais cheiroso? Não há ranking de cheiro: é questão de gosto, e a Skelt também não classifica. Solar Muse aparece em primeiro na ordem de mais vendidos, mas essa ordem não mede preferência de cheiro.",
+        "Qual é o body splash Skelt mais cheiroso? Não há ranking de cheiro: é questão de gosto, e a Skelt também não classifica. Hidden Flowers, Amalfi Sunset e Solar Muse lideram a ordem de mais vendidos entre os body splash, mas essa ordem não mede preferência pessoal.",
         "Algum body splash Skelt lembra perfume importado? A Skelt não compara os body splash com perfumes de outras marcas nas páginas, e este guia também não. A comparação aqui é só pelas notas que a loja publica, entre as dez fragrâncias dela.",
         "Qual body splash Skelt dura mais? A Skelt descreve as dez como de alta fixação, fixação prolongada ou perfumação duradoura, e não publica tempo em horas.",
         "Dá para usar o body splash Skelt no rosto? A página do Amalfi Sunset diz que o produto não deve ser aplicado na pele do rosto. Nos outros nove, a loja não traz essa frase, e a lista de ingredientes começa por álcool.",
         "Tem hidratante da mesma fragrância do body splash? Sim, para seis delas, e três também têm creme para mãos; Pink Sands, Grand Bahama, Solar Muse e Milos Breeze não têm hidratante avulso.",
         "Qual a diferença entre body splash e perfume mist da Skelt? A loja não explica diferença: o catálogo chama o produto de body splash no nome e de perfume mist em algumas fotos e kits, no mesmo frasco de 100 ml. Este guia usa body splash.",
-        "Qual kit de body splash sai mais barato que os avulsos? Os Duos com hidratante saíam 10,9% mais baratos, o Duo + Creme para Mãos 16,2% e o Kit Hidratação 15,8%. Os kits com perfume para cabelos custavam um pouco mais que os avulsos.",
+        "Qual kit de body splash sai mais barato que os avulsos? Na tabela cheia, o Best Sellers 2025 tem a maior vantagem e os duos economizam poucos reais. Em promoção, o Kit Radiante e os Duo + Creme de Amalfi e Hidden Flowers costumam sair abaixo, enquanto trios sem desconto e kits com perfume capilar ficam mais caros que os itens separados: some sempre na sacola.",
         "O cupom vale no kit e soma com o Pix? Sim: o cupom SKEMCASACOMCECILIA vale em kits e em produtos em promoção e soma com o desconto adicional do Pix anunciado pela loja, e a Skelt aceita um cupom por pedido.",
         "Comprei no Mercado Livre, o cupom vale? Não. O cupom SKEMCASACOMCECILIA vale só no site oficial da Skelt.",
-        "A Skelt tem body splash masculino? Não. Nenhum dos 106 produtos do catálogo público da Skelt nem as categorias da loja falam em linha masculina ou para homem."
+        "A Skelt tem body splash masculino? Não. Nenhum dos produtos do catálogo público da Skelt nem as categorias da loja falam em linha masculina ou para homem."
       ]
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

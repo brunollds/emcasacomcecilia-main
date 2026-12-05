@@ -50,7 +50,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O Body Splash Solar Muse é vendido avulso, em frasco de 100 ml, pelo mesmo preço dos outros body splash da Skelt, e, se você quer só ele, o avulso basta. Dos oito conjuntos que o levam, o kit com Body Cream Amalfi Sunset economiza mais, se você quiser esse creme. O SKEMCASACOMCECILIA dá 10% em todo o site."
+        "Quem quer o Solar Muse leva o frasco avulso de 100 ml, pelo mesmo preço de tabela dos outros body splash da Skelt. Nos conjuntos que o levam, a economia na tabela cheia não passa de R$ 2,80, e em promoção a maioria sai mais cara que comprar separado. O SKEMCASACOMCECILIA dá 10% OFF em todo o site."
       ]
     },
     {
@@ -105,97 +105,86 @@
     {
       "heading": "Preço do avulso e dos oito conjuntos",
       "paragraphs": [
-        "A tabela traz o preço de cada item, sem cupom e sem o desconto do Pix, e a soma dos mesmos avulsos. Os avulsos usados na conta: body splash de 100 ml a R$ 99,90, Body Cream de 200 g a R$ 99,90 e perfume para cabelos Amalfi Sunset de 140 ml a R$ 79,90."
+        "A tabela compara cada item na lista cheia (body splash e Body Cream a R$ 99,90; perfume para cabelos a R$ 79,90) e na leitura promocional de 04/12/2026 (splashes e cremes das linhas participantes a R$ 84,92; perfume capilar a R$ 67,92), antes de cupom e Pix."
       ],
       "comparisonTable": {
         "headers": [
           "Produto",
           "O que vem",
-          "Preço no site",
-          "Soma dos avulsos",
-          "Diferença"
+          "Tabela (vs avulsos)",
+          "Em 04/12 (vs avulsos)"
         ],
         "rows": [
           [
             "[Body Splash Solar Muse](https://www.skelt.com.br/body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Body splash Solar Muse de 100 ml",
             "R$ 99,90",
-            "—",
-            "—"
+            "R$ 84,92"
           ],
           [
             "[Kit Body Splash Solar Muse + Body Cream Amalfi Sunset](https://www.skelt.com.br/bodysplash-solarmuse-bodycream-amallfi/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Solar Muse e Body Cream Amalfi Sunset",
-            "R$ 178,11 (de R$ 197,90)",
-            "R$ 199,80",
-            "−R$ 21,69 (−10,9%)"
+            "R$ 197,90 (−R$ 1,90)",
+            "R$ 168,22 (−R$ 1,62)"
           ],
           [
             "[Kit Fragrâncias Solar Muse e Amalfi Sunset](https://www.skelt.com.br/kitflagrancias-solarmuse-amalfisunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Body splash Solar Muse e Amalfi Sunset",
-            "R$ 178,20 (de R$ 198,00)",
-            "R$ 199,80",
-            "−R$ 21,60 (−10,8%)"
+            "R$ 198,00 (−R$ 1,80)",
+            "R$ 168,30 (−R$ 1,54)"
           ],
           [
             "[Duo Body Splash Solar Muse + Body Cream Hidden Flowers](https://www.skelt.com.br/duo-bodysplash-solarmuse-bodycream-hiddenflowers/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Solar Muse e Body Cream Hidden Flowers de 200 g",
-            "R$ 197,90",
-            "R$ 199,80",
-            "−R$ 1,90 (−1,0%)"
+            "R$ 197,90 (−R$ 1,90)",
+            "R$ 197,90 (+R$ 28,06)"
           ],
           [
             "[Duo Fragrâncias: Solar Muse + Hidden Flowers](https://www.skelt.com.br/duosolarmuse-e-splash-hidden/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Body splash Solar Muse e Hidden Flowers",
-            "R$ 198,00",
-            "R$ 199,80",
-            "−R$ 1,80 (−0,9%)"
+            "R$ 198,00 (−R$ 1,80)",
+            "R$ 198,00 (+R$ 28,16)"
           ],
           [
             "[Kit Fragrâncias: Solar Muse + Hidden Flowers + Amalfi Sunset](https://www.skelt.com.br/kit-solarmuse-hiddenflowers-splashamalfi/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Três body splash de 100 ml",
-            "R$ 297,00",
-            "R$ 299,70",
-            "−R$ 2,70 (−0,9%)"
+            "R$ 297,00 (−R$ 2,70)",
+            "R$ 297,00 (+R$ 42,24)"
           ],
           [
             "[Kit Solar Muse + Duo Amalfi Sunset](https://www.skelt.com.br/kit-solarmuse-duoamalfi/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
             "Body splash Solar Muse e Amalfi Sunset e Body Cream Amalfi Sunset de 200 g",
-            "R$ 296,90",
-            "R$ 299,70",
-            "−R$ 2,80 (−0,9%)"
+            "R$ 296,90 (−R$ 2,80)",
+            "R$ 296,90 (+R$ 42,14)"
           ],
           [
             "[Perfume para cabelo + Body Cream Amalfi + Body Splash Solar Muse](https://www.skelt.com.br/perfume-para-cabelo-body-cream-body-splash-amalfi-sunset/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "Perfume para cabelos Amalfi Sunset de 140 ml, Body Cream Amalfi Sunset de 200 g e Solar Muse",
-            "R$ 282,10",
-            "R$ 279,70",
-            "+R$ 2,40 (+0,9%)"
+            "Perfume capilar Amalfi Sunset 140 ml, Body Cream Amalfi 200 g e Solar Muse",
+            "R$ 282,10 (+R$ 2,40)",
+            "R$ 282,10 (+R$ 44,34)"
           ],
           [
             "[Perfume para Cabelos + Body Splash Amalfi Sunset + Body Splash Solar Muse](https://www.skelt.com.br/perfume-para-cabelo-body-splash-amalfi-body-splash-solar-muse/p?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz)",
-            "Perfume para cabelos Amalfi Sunset de 140 ml e body splash Amalfi Sunset e Solar Muse",
-            "R$ 282,20",
-            "R$ 279,70",
-            "+R$ 2,50 (+0,9%)"
+            "Perfume capilar Amalfi Sunset 140 ml e body splash Amalfi Sunset e Solar Muse",
+            "R$ 282,20 (+R$ 2,50)",
+            "R$ 282,20 (+R$ 44,44)"
           ]
         ],
-        "caption": "Preços de outubro de 2026, sem cupom e sem o desconto do Pix."
+        "caption": "Preços no site oficial da Skelt, sem cupom e sem o desconto do Pix."
       },
       "postParagraphs": [
-        "A regra do cupom SKEMCASACOMCECILIA é 10% em todo o site oficial da Skelt, inclusive kits, somando com as promoções e com o desconto adicional do Pix anunciado pela loja. Cole o código no campo de cupom de desconto da sacola ou do checkout e aplique; o resumo mostra o desconto. Não vale no Mercado Livre, e a Skelt não tem aplicativo. Pela conta, o avulso de R$ 99,90 sairia a R$ 85,41 com cupom e Pix, e os conjuntos ficariam entre R$ 152,28 e R$ 253,94. Confira o desconto no resumo da sacola. As condições estão na página do [cupom Skelt](/cupons/skelt).",
-        "Por mililitro, o avulso custa cerca de R$ 1,00 (R$ 99,90 por 100 ml). Os kits de miniaturas de 15 ml da Skelt não trazem o Solar Muse."
+        "O cupom SKEMCASACOMCECILIA aplica 10% OFF em todo o site oficial da Skelt, inclusive sobre kits e promoções, e soma com o desconto adicional do Pix anunciado pela loja no pagamento. Com o código, o avulso de R$ 99,90 vai a R$ 89,91 na tabela cheia (e caiu de R$ 84,92 para R$ 76,43 na oferta lida). Cole o código no campo de cupom de desconto da sacola ou do checkout; não vale no Mercado Livre, e a Skelt não tem aplicativo. As regras estão na página do [cupom Skelt](/cupons/skelt).",
+        "Por mililitro, o avulso custa cerca de R$ 1,00 na tabela (R$ 99,90 por 100 ml). Os kits de miniaturas de 15 ml da Skelt não trazem o Solar Muse."
       ]
     },
     {
       "heading": "Avulso ou kit: o que a conta mostra",
       "paragraphs": [
-        "Só dois conjuntos ficam claramente abaixo da soma dos avulsos, e os dois estavam em promoção: o kit com Body Cream Amalfi Sunset, R$ 21,69 a menos (10,9%), e o Kit Fragrâncias com body splash Amalfi Sunset, R$ 21,60 a menos (10,8%). Nos dois, a segunda fragrância é a Amalfi Sunset, e não a Solar Muse.",
-        "Nos dois duos com Hidden Flowers e nos dois kits de três itens sem perfume para cabelos, a diferença é menor que R$ 3 em relação aos mesmos produtos avulsos. Compare a composição do conjunto com o que você pretende comprar.",
-        "Os dois conjuntos com o perfume para cabelos Amalfi Sunset custam R$ 2,40 e R$ 2,50 a mais que os mesmos produtos comprados separados.",
-        "Confira a conta na sacola, com os produtos que você pretende levar."
+        "Na tabela cheia, nenhum conjunto entrega desconto relevante: seis deles economizam entre R$ 1,80 e R$ 2,80 frente aos avulsos, e os dois com o perfume para cabelos Amalfi Sunset já custam R$ 2,40 e R$ 2,50 a mais que comprar separado.",
+        "Quando os avulsos entram em promoção, a desvantagem dos combos cresce: na leitura acima, seis conjuntos ficaram sem desconto na vitrine e saíram de R$ 28,06 a R$ 44,44 mais caros que os mesmos itens avulsos; os dois únicos remarcados (com Amalfi Sunset) economizaram menos de R$ 2.",
+        "Some sempre os itens avulsos na sacola antes de fechar qualquer conjunto, e lembre que nos kits o creme ou segundo splash vem em outra fragrância."
       ],
-      "emphasis": "Se você quer só o Solar Muse, eu levaria o frasco avulso. Se também quer o Body Cream Amalfi Sunset, eu iria no kit dos dois, o mais barato dos oito, sabendo que o creme tem outra fragrância.",
+      "emphasis": "Se você quer o Solar Muse, eu levaria o frasco avulso. Mesmo querendo combinar com outra fragrância, eu somaria as peças soltas na sacola, já que os conjuntos economizam menos de R$ 3 na tabela e costumam sair mais caros nas promoções.",
       "links": [
         {
           "label": "Ir para a Skelt com o cupom",
@@ -214,7 +203,7 @@
         "Qual é o cupom da Skelt? O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, em todas as formas de pagamento. Vale no Solar Muse e nos kits; confira o desconto no resumo da sacola antes de pagar.",
         "Existe perfume Skelt Solar Muse? Não. A Skelt vende o Solar Muse só como body splash de 100 ml, avulso ou em conjunto; o perfume para cabelos dos kits é da fragrância Amalfi Sunset.",
         "Qual o tamanho do Body Splash Solar Muse? 100 ml, em spray corporal, segundo a ficha. Os kits de miniaturas de 15 ml não trazem o Solar Muse.",
-        "Quanto custa o Body Splash Solar Muse? O mesmo preço dos outros body splash da Skelt, em frasco de 100 ml; a conta com cupom e Pix está na seção de preço.",
+        "Quanto custa o Body Splash Solar Muse? Tem o mesmo preço de tabela dos outros body splash da Skelt, em frasco de 100 ml, com 10% de desconto pelo cupom SKEMCASACOMCECILIA.",
         "Tem hidratante Solar Muse? Não. Os conjuntos juntam o Solar Muse com o Body Cream Amalfi Sunset ou com o Hidden Flowers, que são outras fragrâncias.",
         "O Solar Muse lembra algum perfume importado? A Skelt não compara o body splash com perfumes de outras marcas na ficha, e este guia também não.",
         "Quanto tempo dura o Solar Muse? A ficha fala em \"alta projeção\" e \"fixação prolongada\", sem tempo em horas.",
@@ -225,13 +214,13 @@
   ],
   "decision": {
     "takeIf": [
-      "Leve o Solar Muse avulso se você quer só essa fragrância: o frasco de 100 ml custa o mesmo que os outros body splash da Skelt.",
-      "Leve o kit com o Body Cream Amalfi Sunset se você também quer o creme: é o conjunto com a maior diferença para os avulsos."
+      "Leve o Solar Muse avulso se você quer essa fragrância: o frasco de 100 ml tem a mesma tabela dos outros body splash da Skelt.",
+      "Monte os itens avulsos na sacola se quiser combinar com outra linha: na maioria das leituras, as peças soltas empatam ou saem bem abaixo dos conjuntos."
     ],
     "skipIf": [
-      "Passe nos kits com perfume para cabelos se a economia decide: eles custam um pouco mais que os mesmos itens separados.",
-      "Passe nos duos com Hidden Flowers se você espera desconto: a diferença para os avulsos é mínima."
+      "Passe nos kits com perfume para cabelos se a economia decide: eles custam mais que os mesmos itens comprados separados já na tabela cheia.",
+      "Passe nos duos e trios com Solar Muse esperando desconto alto: na tabela a diferença é mínima, e nas ofertas avulsas o combo costuma ficar mais caro."
     ]
   },
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }
