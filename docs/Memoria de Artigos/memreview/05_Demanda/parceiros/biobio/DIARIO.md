@@ -38,14 +38,19 @@
   corrigir na releitura.
 - A coordenação tirou BI7, BI8 e BI9 da seção 1 da Fila (no ar) e registrou as decisões em `4-saida/decisoes.json`.
 
-## Pendências
+## 2026-12-04 · Releitura pós-Black Friday, Cyber Week (1 a 10/12), Frente A nos 11 artigos e briefing BI11
 
-- **29/11 a 01/12, releitura pós-campanha** (Fila, seção 4):
-  - verificar se as 8x voltaram no lugar das 3x;
-  - reler os preços dos kits e das cores do BBS;
-  - conferir se o frete de R$ 9,99 acima de R$ 199 continua;
-  - corrigir a data de fim no FAQ do guia de Black Friday.
-  
-  Mudança no parcelamento ou no frete da página `/cupons/biobio` vai à sessão de cupons, com o OK do Bruno.
-- **01/12:** retestar o código pelo caminho do cliente e reler o Reclame Aqui da BI5.
-- **Próxima rodada:** a BI11, pós faciais com FPS. A BI10, bases em bastão, fica em pesquisa até haver produtos comparáveis.
+- **Papéis:** coleta completa (`GSC`, `Bing`, `Trends`, `Autocomplete`, `Meta Ads`, vitrine, fichas, 3 simulações de checkout, `Ollie`/`Adcos`/`Episol` e `Reclame Aqui`), diagnóstico revisado por ChatGPT e Claude e consolidado pelo Bruno com GO nas 4 decisões.
+- **Achados principais (`1-bruto/20261204-reforco/FONTE.md` e `02_Artigos/biobio-reforco-fatos-0412.md`):**
+  1. **Campanha e condições:** a loja abriu a `Cyber Week até 70% OFF` anunciada de `1 a 10/12/2026` em `/collections/cyber-week` -> aberto `content/campanhas/biobio-cyber-week-2026.json` (`endsAt` em `10/12 23:59:59-03:00`, reconferência em `11/12`). Parcelamento seguiu em **até `3x` sem juros** (não voltou às `8x`), e o frete fixo de `R$ 9,99` acima de `R$ 199` saiu do ar (fica só o frete grátis Sul e Sudeste acima de `R$ 279`).
+  2. **Checkout (`EMCASABIOBIO`, `10% OFF` + `10%` cashback mantido nos 3 testes):** `Trio Essencial` `R$ 299,70 -> R$ 269,73`; `Sunnature Facial FPS 30 Leve 2` `R$ 219,80 -> R$ 197,82` (`R$ 1,98/g` comprovado com acúmulo no `Leve 2`); `Dupla Make Prática` com `Romã` `R$ 199,80 -> R$ 179,82` (enquanto `Base R$ 119,90 + BBS Romã R$ 74,90` avulsos somam `R$ 194,80` antes do código). Tons `#700 Tâmara` e `#800 Baru` da Base seguiam esgotados em `04/12`.
+  3. **Reclame Aqui:** `12 meses` (`dez/2025–nov/2026`) subiu para **`Boa, 7,4/10`** (`32` queixas, `100%` respondidas com tempo médio de `1 dia e 19 horas`, `68,4%` resolvidas, consumidor `7,0`); `6 meses` segue `Sem Reputação` (`15` queixas, `5` avaliadas).
+  4. **Busca e títulos:** `black-friday-biobio` encurtado de `628 px` para `582 px` (`Black Friday BioBio 2026: o que valeu com EMCASABIOBIO`, removido de `review-title-width-baseline.json`); handoff preparado para `/cupons/biobio` (`metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF'`, `518 px` com mês, + `3x sem juros` + teste de `04/12`). `BI8` e `BI9` seguem `Detectada, mas não indexada` no GSC: adicionados links contextuais e listadas para pedido manual de indexação.
+  5. **Frente B:** `BI11` aprovada na opção `4A` (`02_Artigos/po-translucido-biobio-fps-42.md`, `seoTitle` `Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?`, `570 px`), com quadro comparativo contra os dois pós da Ollie. `BI10` e skincare mantidos em espera.
+
+## Pendências ativas após 04/12
+
+- **Sessão de cupons (`/cupons/biobio` em `src/lib/couponsData.ts`):** aplicar o handoff de `04/12` (`metaTitle` de `518 px`, `Até 3x sem juros no cartão de crédito` e teste de `04/12`).
+- **Search Console (Bruno):** pedir indexação manual de `/reviews/bbs-biobio-blush-batom-sombra-fps-63` (`BI9`) e `/reviews/biobio-ou-ollie` (`BI8`).
+- **Job 2–6 (`BI11`):** redigir `po-translucido-biobio-fps-42` a partir de `02_Artigos/po-translucido-biobio-fps-42.md`.
+- **11/12/2026:** reconferir encerramento/prorrogação de `biobio-cyber-week-2026.json` e reler preços fora de campanha nos artigos com nota datada de `04/12`.

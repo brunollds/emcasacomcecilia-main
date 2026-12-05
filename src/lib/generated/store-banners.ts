@@ -23,27 +23,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "aliexpress-black-friday-2026",
-    "affiliate": "aliexpress",
-    "slot": "top",
-    "href": "https://s.click.aliexpress.com/e/_c37RSyBR",
-    "art": {
-      "kind": "tag",
-      "value": "90%"
-    },
-    "endsAt": "2026-12-03T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday do AliExpress: até 90% OFF",
-        "text": "Campanha do próprio AliExpress, até 3/12. Os produtos, os cupons da loja e as condições aparecem no site dele.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Home de pt.aliexpress.com (\"Black Friday Sale\", \"Até 90% OFF\", \"Promo termina: 3 dez, 23:59 (BRT)\"), lida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
-  },
-  {
     "id": "bagaggio-black-friday-2026",
     "affiliate": "bagaggio",
     "slot": "top",
@@ -122,6 +101,27 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-02"
   },
   {
+    "id": "biobio-cyber-week-2026",
+    "affiliate": "biobio",
+    "slot": "top",
+    "href": "https://biobio.com.br/collections/cyber-week",
+    "art": {
+      "kind": "tag",
+      "value": "70%"
+    },
+    "endsAt": "2026-12-10T23:59:59-03:00",
+    "copy": {
+      "pt": {
+        "headline": "Cyber Week da BioBio: até 70% OFF",
+        "text": "Campanha da própria BioBio em produtos e kits, com frete grátis no Sul e no Sudeste acima de R$ 279. As condições aparecem no site da loja.",
+        "action": "Ver a campanha",
+        "tag": "ATÉ"
+      }
+    },
+    "source": "Banner da home de biobio.com.br (\"Cyber Week até 70% OFF\", \"Frete grátis Sul Sudeste, compras acima de 279,00\") e página /collections/cyber-week (\"A Cyber Week BioBio vai de 1 a 10 de dezembro de 2026, com descontos de até 70% OFF em produtos e kits.\"), lidos no navegador em 04/12/2026 (capturas biobio-home-cyber-week-0412.webp e biobio-colecao-cyber-week-0412.webp).",
+    "verifiedAt": "2026-12-04"
+  },
+  {
     "id": "black-skull-black-friday-2026",
     "affiliate": "black-skull",
     "slot": "top",
@@ -157,26 +157,6 @@ export const storeBannersData: StoreBanner[] = [
       }
     },
     "source": "Menu \"Black Friday\" (/live) e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, com descontos e a etiqueta \"Só hoje\" sem data, lidos no navegador em 01/12/2026",
-    "verifiedAt": "2026-12-01"
-  },
-  {
-    "id": "denavita-black-friday-2026",
-    "affiliate": "denavita",
-    "slot": "top",
-    "href": "https://denavita.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "40%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Denavita: até 40% OFF em todo o site",
-        "text": "Campanha da própria Denavita. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 139\") e banner Black Friday da home, com um \"somente hoje\" sem data, lidos no navegador em 01/12/2026, sem data de fim publicada",
     "verifiedAt": "2026-12-01"
   },
   {

@@ -53,6 +53,9 @@
     },
     {
       "slug": "biobio-ou-ollie"
+    },
+    {
+      "slug": "po-translucido-biobio-fps-42"
     }
   ],
   "decision": {
@@ -184,7 +187,7 @@
         "Criança ou dia de água: [Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50).",
         "Cor cremosa e acabamento mate: [base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), com o [guia da base](/reviews/base-biobio-bastao-cores).",
         "Lábios e bochechas: [BBS (blush, batom e sombra) FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63).",
-        "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)."
+        "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42), com o guia em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)."
       ],
       "images": [
         {
@@ -199,34 +202,34 @@
     {
       "heading": "Quanto custam com o cupom",
       "paragraphs": [
-        "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, que são os de 21 de novembro de 2026, antes do frete. No Facial, o desconto saiu do checkout no nosso teste; no Kids, é a conta de 10%, então confira a linha Cupom de desconto no resumo. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
+        "Conta nossa: pela tabela cheia da loja, os dois protetores custam R$ 139,90 e caem para R$ 125,91 com os 10% do EMCASABIOBIO antes do frete. Na leitura de 04/12 (Cyber Week), cada um saía avulso por R$ 125,90 (R$ 113,31 na conta de 10%), e o Leve 2 do Facial baixou de R$ 219,80 para R$ 197,82 no nosso teste de checkout. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
       ],
       "comparisonTable": {
-        "caption": "Preços atuais da página, antes do frete. A página muda com as campanhas da loja.",
+        "caption": "Preço de tabela da loja e conta com 10% do EMCASABIOBIO, antes do frete.",
         "headers": [
           "Produto",
-          "Preço",
+          "Preço de tabela",
           "Com EMCASABIOBIO",
-          "Por grama, preço e com o código"
+          "Por grama (tabela e com código)"
         ],
         "rows": [
           [
             "[Sunnature Facial FPS 30, 50 g](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-            "R$ 104,93",
-            "R$ 94,44",
-            "R$ 2,10 e R$ 1,89"
+            "R$ 139,90",
+            "R$ 125,91",
+            "R$ 2,80 e R$ 2,52"
           ],
           [
             "[Sunnature Kids FPS 50, 13 g](https://biobio.com.br/products/sunnature-kids-biobio-fps-50)",
-            "R$ 97,93",
-            "R$ 88,14",
-            "R$ 7,53 e R$ 6,78"
+            "R$ 139,90",
+            "R$ 125,91",
+            "R$ 10,76 e R$ 9,69"
           ]
         ]
       },
       "postParagraphs": [
-        "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. No teste com o Facial, o resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, com o cupom aplicado. A loja anuncia até 8x sem juros.",
-        "As ofertas da campanha da loja estão na [Black Friday da BioBio](/reviews/black-friday-biobio)."
+        "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. Na promoção conferida no mesmo dia (R$ 125,90 avulso), o grama com 10% do código fica em R$ 2,27 no Facial (ou R$ 1,98 no Leve 2 testado no checkout) e R$ 8,72 no Kids. O resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, e a loja anuncia até 3x sem juros no cartão.",
+        "O histórico de descontos da loja está no guia da [Black Friday da BioBio](/reviews/black-friday-biobio)."
       ]
     },
     {
@@ -256,5 +259,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-21"
+  "updatedAt": "2026-12-04"
 }

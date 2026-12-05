@@ -13,7 +13,7 @@
   },
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-04",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -88,10 +88,10 @@
     {
       "heading": "Quanto o cupom tira: a conta do teste",
       "paragraphs": [
-        "Testamos dois carrinhos no site oficial. No primeiro, o [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) estava a R$ 104,93, o mesmo preço da página em 21 de novembro de 2026, e o checkout abateu 10% desse valor. No segundo, o cupom entrou sobre a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), um kit de base e BBS."
+        "Testamos o código no site oficial em produtos avulsos, no combo Leve 2 e em kits. Na leitura de 04/12, o [Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio) estava a R$ 299,70 e caiu para R$ 269,73 no checkout, o Leve 2 do [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) caiu de R$ 219,80 para R$ 197,82, e a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) saiu de R$ 199,80 por R$ 179,82 (num teste anterior, em 21/11, um tubo avulso do protetor em promoção a R$ 104,93 saiu por R$ 94,44)."
       ],
       "comparisonTable": {
-        "caption": "Dois carrinhos testados no site oficial, antes do frete.",
+        "caption": "Carrinhos conferidos no checkout oficial (seguro.biobio.com.br), antes do frete.",
         "headers": [
           "Item",
           "Na vitrine",
@@ -100,16 +100,28 @@
         ],
         "rows": [
           [
-            "[Protetor Solar 100% Físico e Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-            "R$ 104,93",
-            "R$ 10,49",
-            "R$ 94,44"
+            "[Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio)",
+            "R$ 299,70",
+            "R$ 29,97",
+            "R$ 269,73"
+          ],
+          [
+            "[Protetor Solar Mineral Sunnature FPS 30 (Leve 2)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+            "R$ 219,80",
+            "R$ 21,98",
+            "R$ 197,82"
           ],
           [
             "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica)",
             "R$ 199,80",
             "R$ 19,98",
             "R$ 179,82"
+          ],
+          [
+            "[Protetor Solar 100% Físico e Mineral (teste anterior)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+            "R$ 104,93",
+            "R$ 10,49",
+            "R$ 94,44"
           ]
         ]
       },
@@ -129,7 +141,7 @@
       "heading": "Frete, prazo e parcelamento",
       "paragraphs": [
         "Segundo a loja, o frete é grátis para o Sul e o Sudeste em compras acima de R$ 279. Fora dessas regiões ou abaixo desse valor, informe o CEP no checkout para conferir prazo e frete antes de pagar.",
-        "O parcelamento anunciado é de até 8x sem juros no cartão. Acima disso, confira as condições no checkout. Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
+        "O parcelamento anunciado no site e nas páginas de produto é de até 3x sem juros no cartão (ou até 10x, conforme o checkout). Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
       ]
     },
     {

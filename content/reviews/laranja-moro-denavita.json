@@ -129,7 +129,7 @@
     {
       "heading": "Como comparar um suplemento de laranja moro",
       "paragraphs": [
-        "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
+        "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. Se estiver em dúvida entre cápsula e chá solúvel/infusão, veja também [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha). A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
       ],
       "comparisonTable": {
         "caption": "O que conferir no rótulo de um suplemento de laranja moro e o que a ficha da Denavita informa.",
@@ -185,7 +185,7 @@
     {
       "heading": "Preço por dia no avulso e nos kits",
       "paragraphs": [
-        "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços são os da página em 23 de novembro de 2026. O código foi testado no checkout aberto pelo botão Finalizar compra, num carrinho com o Laranja Moro e outros produtos, e tirou 10% do total. Na coluna do cupom, a conta é de 10% sobre o preço da página."
+        "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços abaixo foram lidos na página em 04/12, quando também testamos o código EMCASA no checkout tanto em 1 unidade quanto na opção de 3 meses (90 cápsulas), confirmando 10% OFF nos dois casos; na opção de 5 meses, o valor com cupom é o cálculo de 10% sobre o preço da página."
       ],
       "comparisonTable": {
         "caption": "Preços à vista da página, sem frete. Conta pela porção de uma cápsula por dia informada pela loja.",
@@ -197,19 +197,19 @@
         ],
         "rows": [
           [
-            "[1 unidade](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-            "R$ 89,90",
-            "R$ 3,00",
-            "R$ 2,70 (total de R$ 80,91, conta de 10%)"
+            "[1 unidade (30 cápsulas)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+            "R$ 76,90",
+            "R$ 2,56",
+            "R$ 2,31 (total de R$ 69,21 no teste)"
           ],
           [
-            "[Compre 2 Leve 3](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+            "[3 meses / 90 cápsulas (Compre 2 Leve 3)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
             "R$ 153,80",
             "R$ 1,71",
-            "R$ 1,54 (total de R$ 138,42, conta de 10%)"
+            "R$ 1,54 (total de R$ 138,42 no teste)"
           ],
           [
-            "[Compre 3 Leve 5](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+            "[5 meses / 150 cápsulas (Compre 3 Leve 5)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
             "R$ 230,70",
             "R$ 1,54",
             "R$ 1,38 (total de R$ 207,63, conta de 10%)"
@@ -217,7 +217,7 @@
         ]
       },
       "postParagraphs": [
-        "O EMCASA também foi testado em kits: o Kit Vida Fit com o Turbo Metabolismo passou de R$ 399,80 para R$ 359,82 no Pix. Nas opções de três ou cinco potes, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e confira a validade de todos os potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
+        "O EMCASA também foi testado em kits prontos (como o Trio de Favoritos, de R$ 138,90 por R$ 125,01, e o par Kit Vida Fit + Turbo Metabolismo no Pix). Na opção de cinco meses, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e verifique a validade dos potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
       ],
       "images": [
         {
@@ -233,7 +233,7 @@
       "heading": "O que conferir antes de comprar",
       "paragraphs": [
         "Se você já escolheu esse suplemento, compare o custo e a quantidade com a validade de todos os potes. Para decidir se deve usar, para dúvidas sobre dose ou para conciliar com medicamentos, fale com médico ou nutricionista.",
-        "A loja anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
+        "A loja anuncia frete grátis a partir de R$ 139 na faixa do topo (além do selo de Frete Grátis na variante de 5 meses), conforme as regras do site. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
       ]
     },
     {
@@ -256,5 +256,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-05"
 }

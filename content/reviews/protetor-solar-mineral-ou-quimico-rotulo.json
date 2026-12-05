@@ -208,12 +208,12 @@
         "São cinco produtos com FPS, dois deles protetores e três com cor. A tabela junta o que a página de cada um informa e o preço do dia, com o EMCASABIOBIO. O [cupom BioBio](/cupons/biobio) dá 10% OFF no site oficial, vale para cliente novo e antigo e entra no Resumo da compra: clique em Inserir cupom de desconto, digite o código no campo Cupom (opcional) e clique em Adicionar. Confira a linha Cupom de desconto antes de pagar; o [passo a passo do checkout](/reviews/cupom-biobio-como-usar) mostra a tela."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia no site, 23/11. Com o código: conta nossa, 10% sobre esse preço; no nosso teste de checkout, o desconto saiu no Facial.",
+        "caption": "Cinco produtos com FPS da BioBio pelo preço de tabela e com 10% do EMCASABIOBIO, antes do frete.",
         "headers": [
           "Produto",
           "Conteúdo",
           "Filtros que a loja lista",
-          "Preço do dia",
+          "Preço de tabela",
           "Com EMCASABIOBIO"
         ],
         "rows": [
@@ -221,41 +221,41 @@
             "[Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
             "50 g",
             "Dióxido de titânio e óxido de zinco",
-            "R$ 104,93",
-            "R$ 94,44"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50), em bastão",
             "13 g",
             "Óxido de zinco e dióxido de titânio",
-            "R$ 97,93",
-            "R$ 88,14"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[Base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "14 g",
             "Dióxido de titânio e óxido de zinco",
-            "R$ 111,92 a R$ 123,11, conforme o tom",
-            "R$ 100,73 a R$ 110,80"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[BBS Blush, Batom e Sombra FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63)",
             "4,5 g",
             "Dióxido de titânio e óxido de zinco",
-            "R$ 59,94 a R$ 87,91, conforme a cor",
-            "R$ 53,95 a R$ 79,12"
+            "R$ 99,90",
+            "R$ 89,91"
           ],
           [
             "[Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)",
             "4 g",
             "Óxido de zinco e dióxido de titânio",
-            "R$ 114,31",
-            "R$ 102,88"
+            "R$ 129,90",
+            "R$ 116,91"
           ]
         ]
       },
       "postParagraphs": [
-        "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279; nas outras regiões e abaixo disso, o frete sai pelo CEP, no checkout.",
+        "Nota promocional lida em 04/12 (Cyber Week): o Sunnature Facial e o Kids saíam a R$ 125,90 (R$ 113,31 na conta de 10%; no Leve 2 do Facial, R$ 219,80 caíram para R$ 197,82 no checkout), a Base a R$ 119,90 (R$ 107,91), o BBS a R$ 74,90 na cor Romã ou R$ 89,90 nas demais cores à venda, e o Pó FPS 42 a R$ 116,90 (R$ 105,21). A loja anuncia frete grátis no Sul e no Sudeste acima de R$ 279 e até 3x sem juros no cartão.",
         "O Sunnature Facial lado a lado com os protetores faciais da Ollie, filtro por filtro, está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
       ]
     },
@@ -283,5 +283,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-04"
 }

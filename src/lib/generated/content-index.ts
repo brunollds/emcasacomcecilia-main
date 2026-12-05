@@ -29155,8 +29155,8 @@ const reviewsChunk0: unknown[] = [
     "publishedAtISO": "2026-11-27",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/protetor-solar/protetor-solar-creamy-oceane-ou-pink-cheeks-hero.webp",
-    "imageAlt": "Frasco e caixa do Daily Sunscreen FPS 70 da Océane e bastão Pink Stick 100 KM Ultra da Pink Cheeks, em fotos oficiais sobre fundo de estúdio. A chamada diz Protetor solar, Océane ou Pink Cheeks?",
+    "image": "/images/reviews/protetor-solar/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+    "imageAlt": "Modelo com o Daily Sunscreen da Océane perto da testa e foto do Clear Stick transparente da Pink Cheeks. Cada protetor aparece sob o logo da parceira. A capa pergunta “Protetor solar, fluido ou bastão?”.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "decision": {
@@ -288631,10 +288631,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "Nos testes de 19 e 21 de novembro, os quatro carrinhos receberam 10% de desconto sobre o preço exibido no checkout. No pedido com dois kits, o desconto de R$ 39,98 se manteve quando foi escolhido Pix."
+          "No reteste pós-Black Friday em 04/12, o código EMCASA confirmou os 10% OFF regulares tanto no pote avulso quanto na opção de 3 meses do Laranja Moro e no kit Trio de Favoritos. No teste anterior com dois kits, o desconto de R$ 39,98 também se manteve ao selecionar Pix."
         ],
         "comparisonTable": {
-          "caption": "Quatro carrinhos testados no site oficial, antes do frete.",
+          "caption": "Carrinhos testados no checkout oficial seguro.denavita.com.br (leituras de 04/12 nas três primeiras linhas e teste no Pix na quarta), antes do frete.",
           "headers": [
             "Carrinho",
             "Produtos",
@@ -288643,28 +288643,28 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps) (Morosil, Picolinato de Cromo e Café Verde)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 1 unidade (30 cápsulas)",
               "R$ 76,90",
               "R$ 7,69",
               "R$ 69,21"
             ],
             [
-              "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 218,70",
-              "R$ 21,87",
-              "R$ 196,83"
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC e Trio Magnésio)",
+              "R$ 138,90",
+              "R$ 13,89",
+              "R$ 125,01"
             ],
             [
-              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
+              "R$ 153,80",
+              "R$ 15,38",
+              "R$ 138,42"
+            ],
+            [
+              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (teste no Pix, print abaixo)",
               "R$ 399,80",
               "R$ 39,98",
               "R$ 359,82"
-            ],
-            [
-              "[Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
-              "R$ 659,70",
-              "R$ 65,97",
-              "R$ 593,73"
             ]
           ]
         },
@@ -288684,14 +288684,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Soma com promoção, kits e Pix?",
         "paragraphs": [
-          "O desconto entrou no avulso em promoção, no carrinho com [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) e no de três kits, e se manteve no Pix.",
-          "As opções por quantidade são variantes na página de cada produto: Compre 2 Leve 3 e Compre 3 Leve 5 no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio). Testamos o EMCASA em avulsos e em kits; nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar. Veja [as ofertas que a Denavita anuncia](/reviews/black-friday-denavita)."
+          "O desconto entrou no avulso já remarcado, no pacote [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), na combinação de [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) com [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) e também no pagamento via Pix.",
+          "Nas opções por quantidade na página de cada produto, como 3 meses (90 cápsulas) do [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 do [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps) e Leve 3 e Pague 2 do [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) —, o reteste confirmou os 10% sobre o Laranja Moro de 90 cápsulas; nas demais variantes, confira sempre a linha “Cupom de desconto” no resumo antes de pagar. Veja o [histórico das ofertas da Denavita](/reviews/black-friday-denavita)."
         ]
       },
       {
         "heading": "Frete, prazo e parcelamento",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
+          "A faixa do topo da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o prazo e o total com a entrega no checkout.",
           "O pagamento pode ser em até 12x no cartão ou no Pix, com o EMCASA aplicado nos dois. Mais sobre entrega e atendimento em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
@@ -288721,13 +288721,13 @@ const reviewsChunk2: unknown[] = [
           "Onde coloco o cupom na Denavita? No checkout, abra “Tem um cupom?”, cole EMCASA e clique em “Adicionar”. Confira na linha “Cupom de desconto” se os 10% entraram.",
           "O cupom EMCASA vale no Pix? No nosso teste, o desconto de 10% se manteve quando selecionamos Pix no pedido com Kit Vida Fit e Turbo Metabolismo.",
           "Dá para parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
-          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 199,90, com asterisco. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Qual é o frete grátis da Denavita? A loja anuncia frete grátis a partir de R$ 139, com regras regionais. Confira o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "O cupom vale no Mercado Livre? O EMCASA é do site oficial da Denavita: é no checkout da loja, em seguro.denavita.com.br, que o código entra.",
           "O cupom vale no Laranja Moro? Vale: no nosso teste, o [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps) em promoção ganhou os 10%. A conta está no quadro acima, e o produto tem guia próprio: [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1114,
@@ -288744,7 +288744,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "campanha",
@@ -288755,10 +288755,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASA",
     "affiliate": "denavita",
     "type": "Guia de Black Friday",
-    "title": "Black Friday Denavita 2026: preços dos kits, Trio de Favoritos e cupom EMCASA",
-    "seoTitle": "Black Friday Denavita 2026: até 40% + cupom EMCASA",
-    "description": "Compare o preço por pote nas ofertas da Denavita, veja os carrinhos onde o EMCASA aplicou 10% no aquecimento e 15% OFF na sexta de Black Friday, além do Trio de Favoritos.",
-    "metaDescription": "Na Black Friday Denavita 2026 (até 40% OFF), o cupom EMCASA deu 15% OFF no teste da campanha. Veja o Trio de Favoritos, os kits e o preço por pote.",
+    "title": "Black Friday Denavita 2026: o que valeu a pena?",
+    "seoTitle": "Black Friday Denavita 2026: o que valeu com EMCASA",
+    "description": "Veja o que valeu a pena na Black Friday Denavita 2026, quando o cupom EMCASA subiu de 10% para 15% OFF, e como ficaram os preços e os 10% OFF após a campanha.",
+    "metaDescription": "A Black Friday Denavita 2026 encerrou, mas o cupom EMCASA segue dando 10% OFF no site oficial (chegou a 15% na campanha). Veja kits e preços por pote.",
     "image": "/images/reviews/denavita/black-friday-denavita-hero-pt-v2.webp",
     "imageAlt": "Pó caindo acima do pacote vermelho de Jejoom, entre laranjas em foto do catálogo Denavita. A capa traz «Black Friday: kits e ofertas» e o cupom EMCASA.",
     "cta": {
@@ -288789,19 +288789,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Denavita anuncia até 40% OFF no site. Nos testes iniciais da campanha o EMCASA deu 10% OFF (inclusive no Pix) e, em 27/11, passou a aplicar 15% OFF nos avulsos e kits simulados, sem prazo divulgado pela marca. Confira abaixo o Trio de Favoritos e a conta por pote."
+          "A Black Friday da Denavita acabou, e o EMCASA voltou aos 10% OFF depois de chegar a 15% na campanha. Para quem vai comprar agora, a vitrine segue com descontos de até 40% e frete grátis anunciado a partir de R$ 139, e o código tira mais 10% por cima."
         ]
       },
       {
-        "heading": "O que a Denavita colocou em oferta",
+        "heading": "O que entrou na campanha e o que segue na vitrine",
         "paragraphs": [
-          "A faixa da loja anuncia até 40% OFF em todo o site. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) mostra descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Os preços deste artigo são os da página em 21 de novembro de 2026 e mudam com a campanha. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
+          "Durante novembro, a vitrine da Denavita anunciou até 40% OFF em todo o site, faixa que permaneceu como política padrão após o fim da Black Friday. A [coleção de suplementos](https://www.denavita.com.br/collections/suplementos-v2) combina descontos diretos, kits prontos e opções que baixam o preço do pote conforme a quantidade. Quer entender o que cada pote traz antes de escolher? Veja o guia [Denavita é boa?](/reviews/denavita-e-boa)."
         ],
         "bullets": [
-          "**Avulsos em promoção.** [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), [Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo) e [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) estão entre os que testamos.",
-          "**Kits prontos.** [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC + Polivitamínico e Trio Magnésio), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã e Laranja Moro), [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) e [Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita) (Laranja Moro, Jejoom e Coenzima Q10).",
-          "**Compra por quantidade.** Compre 2 Leve 3 e Compre 3 Leve 5 no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e as opções de 2, 3 e 5 unidades de outros produtos são variantes na página de cada um.",
-          "**Oferta 24H.** Quando houver um contador no item, confira a oferta atual na vitrine."
+          "**Avulsos em promoção.** [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), [Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo) e [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) estiveram entre os itens acompanhados antes e depois da campanha.",
+          "**Kits prontos.** [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro, NAC + Polivitamínico e Trio Magnésio), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã e Laranja Moro), [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) e [Kit Queridinho do Consumidor](https://www.denavita.com.br/products/kit-queridinho-consumidor) seguem ativos na vitrine de combos (o antigo Kit Queridinhos Denavita de novembro saiu do ar).",
+          "**Compra por quantidade.** Opções de 3 e 5 meses no [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3 no [Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Leve 3 e Pague 2 no [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e pacotes de 2, 3 e 5 unidades em outros itens.",
+          "**Contadores da vitrine.** Quando houver aviso de oferta limitada no item ou no checkout, confira o preço vigente na hora do pedido."
         ],
         "images": [
           {
@@ -288814,42 +288814,42 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Onde os 10% e os 15% entraram no checkout",
+        "heading": "Histórico do EMCASA no checkout: 10% na abertura, 15% no pico e volta aos 10%",
         "paragraphs": [
-          "Em 19/11, o resumo registrou 10% de desconto do EMCASA nos quatro pedidos da tabela abaixo, mantendo o abatimento também no Pix. Já na sexta de Black Friday (27/11), novos testes no checkout seguro.denavita.com.br mostraram o código aplicando 15% OFF (como em R$ 538,70 → R$ 457,89, −R$ 80,81, sem data de fim informada pela loja e com reconferência prevista para 28/11)."
+          "Em 19/11, o resumo do checkout registrou 10% de desconto do EMCASA em quatro pedidos simulados, inclusive no Pix. Na sexta de Black Friday (27/11), o mesmo código subiu temporariamente para 15% OFF em seguro.denavita.com.br (como em R$ 538,70 → R$ 457,89, −R$ 80,81). Já na releitura pós-campanha de 04/12, o EMCASA voltou aos 10% OFF regulares e confirmou acúmulo no pote avulso, na opção de 90 cápsulas do Laranja Moro e no Trio de Favoritos."
         ],
         "comparisonTable": {
-          "caption": "Primeira bateria de carrinhos testados no checkout (com o EMCASA a 10% na ocasião), antes da entrega.",
+          "caption": "Carrinhos testados em seguro.denavita.com.br em 04/12 (pós-campanha, com EMCASA de volta a 10% OFF) e registro histórico do teste no Pix, antes do frete.",
           "headers": [
-            "Carrinho",
+            "Carrinho testado",
             "Produtos",
-            "EMCASA: 10% OFF",
+            "EMCASA (10% OFF)",
             "Produtos com o cupom"
           ],
           "rows": [
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 1 unidade",
               "R$ 76,90",
-              "R$ 7,69",
+              "-R$ 7,69",
               "R$ 69,21"
             ],
             [
-              "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), [Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio) e [Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 218,70",
-              "R$ 21,87",
-              "R$ 196,83"
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
+              "R$ 153,80",
+              "-R$ 15,38",
+              "R$ 138,42"
             ],
             [
-              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro + NAC + Trio Magnésio)",
+              "R$ 138,90",
+              "-R$ 13,89",
+              "R$ 125,01"
+            ],
+            [
+              "[Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (teste de abertura no Pix)",
               "R$ 399,80",
-              "R$ 39,98",
+              "-R$ 39,98",
               "R$ 359,82"
-            ],
-            [
-              "[Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)",
-              "R$ 659,70",
-              "R$ 65,97",
-              "R$ 593,73"
             ]
           ]
         },
@@ -288874,42 +288874,42 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Trio de Favoritos ou os três potes separados na Black Friday",
+        "heading": "Trio de Favoritos ou os três potes separados: pico da Black Friday vs. pós-campanha",
         "paragraphs": [
-          "No destaque principal da vitrine de 27/11 entrou o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que reúne um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas), anunciado por R$ 138,90 (de R$ 306,10).",
-          "Ao colocar os três potes avulsos equivalentes na gaveta da loja (R$ 89,90 + R$ 49,90 + R$ 44,90 = R$ 184,70), apareceu o aviso de produto grátis na próxima etapa, mas o desconto de Leve 3, Pague 2 não apareceu no resumo antes da identificação naquele carrinho com três produtos diferentes. Pelos totais registrados no resumo com os 15% do EMCASA na sexta da campanha, o kit pronto economizou R$ 38,93 antes do frete."
+          "O [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas), manteve o preço de vitrine de R$ 138,90 após a campanha (de R$ 306,10).",
+          "No pico da Black Friday, com o EMCASA a 15% OFF, o kit desceu a R$ 118,07 contra R$ 157,00 dos três avulsos na ocasião (R$ 184,70 antes do código). Fora da campanha, como o Trio Magnésio avulso subiu para R$ 69,90 (enquanto a Laranja Moro voltou a R$ 76,90 e o NAC seguiu a R$ 49,90, somando R$ 196,70 nos três potes), o pacote pronto seguiu economizando R$ 52,02 já com os 10% OFF atuais do EMCASA."
         ],
         "comparisonTable": {
-          "caption": "Resumo lido em seguro.denavita.com.br na sexta de Black Friday antes da identificação e do frete, com EMCASA a 15%.",
+          "caption": "Comparação do Trio de Favoritos no pico da campanha (EMCASA a 15%) e na releitura pós-campanha (EMCASA a 10%), antes do frete.",
           "headers": [
             "Carrinho simulado",
-            "Produtos",
-            "EMCASA (15% na campanha)",
-            "Total antes do frete"
+            "Na Black Friday (c/ 15% OFF)",
+            "Pós-campanha (produtos)",
+            "Pós-campanha com EMCASA (10%)"
           ],
           "rows": [
             [
-              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (Laranja Moro + NAC + Trio Magnésio)",
+              "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (kit pronto)",
+              "R$ 118,07 (de R$ 138,90)",
               "R$ 138,90",
-              "-R$ 20,84",
-              "R$ 118,07"
+              "R$ 125,01 (-R$ 13,89)"
             ],
             [
               "Os 3 potes avulsos no mesmo carrinho",
-              "R$ 184,70",
-              "-R$ 27,71",
-              "R$ 157,00"
+              "R$ 157,00 (de R$ 184,70)",
+              "R$ 196,70",
+              "R$ 177,03 (-R$ 19,67)"
             ]
           ]
         }
       },
       {
-        "heading": "Quanto sai cada pote nas ofertas por quantidade",
+        "heading": "Quanto sai cada pote após a Black Friday",
         "paragraphs": [
-          "Testamos o EMCASA em avulsos e em kits. Nas opções por quantidade, que são variantes na página de cada produto, ainda não testamos o cupom: o valor com EMCASA abaixo é a conta do desconto de 10% sobre o preço da página, e vale conferir a linha Cupom de desconto no resumo antes de pagar."
+          "Na releitura pós-campanha, o Laranja Moro avulso recuou de R$ 89,90 para R$ 76,90, o kit de 3 unidades do Tons caiu para R$ 151,80 e os combos do Bio Magnésio baixaram para R$ 119,80 e R$ 179,70, enquanto o Trio Magnésio e o Jejoom subiram frente a novembro. Na opção de 90 cápsulas do Laranja Moro confirmamos os 10% no checkout; nas demais variantes por quantidade, a última coluna é cálculo de 10% sobre o preço da página, então confira a linha Cupom de desconto antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Preços da página em 21 de novembro de 2026, sem frete. A última coluna é o cálculo de 10% sobre o total.",
+          "caption": "Preços da vitrine em 04/12, sem frete. A última coluna aplica 10% sobre o total (testado no Laranja Moro de 1 e 3 meses; cálculo nas demais opções).",
           "headers": [
             "Opção",
             "Total",
@@ -288924,52 +288924,70 @@ const reviewsChunk2: unknown[] = [
               "R$ 69,21 (R$ 69,21)"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
               "R$ 153,80",
               "R$ 51,27",
               "R$ 138,42 (R$ 46,14)"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 3 Leve 5",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 5 meses (150 cápsulas)",
               "R$ 230,70",
               "R$ 46,14",
               "R$ 207,63 (R$ 41,53)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 1 unidade",
-              "R$ 79,90",
-              "R$ 79,90",
-              "R$ 71,91 (R$ 71,91)"
+              "R$ 75,90",
+              "R$ 75,90",
+              "R$ 68,31 (R$ 68,31)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 2 unidades",
-              "R$ 149,90",
-              "R$ 74,95",
-              "R$ 134,91 (R$ 67,46)"
+              "R$ 141,90",
+              "R$ 70,95",
+              "R$ 127,71 (R$ 63,86)"
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 3 unidades",
-              "R$ 219,90",
-              "R$ 73,30",
-              "R$ 197,91 (R$ 65,97)"
+              "R$ 151,80",
+              "R$ 50,60",
+              "R$ 136,62 (R$ 45,54)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 1 unidade",
+              "R$ 59,90",
+              "R$ 59,90",
+              "R$ 53,91 (R$ 53,91)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 2 Leve 3",
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 107,82 (R$ 35,94)"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 3 Leve 5",
+              "R$ 179,70",
+              "R$ 35,94",
+              "R$ 161,73 (R$ 32,35)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 1 unidade",
-              "R$ 46,90",
-              "R$ 46,90",
-              "R$ 42,21 (R$ 42,21)"
+              "R$ 69,90",
+              "R$ 69,90",
+              "R$ 62,91 (R$ 62,91)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 2 unidades",
-              "R$ 89,90",
-              "R$ 44,95",
-              "R$ 80,91 (R$ 40,46)"
+              "R$ 114,90",
+              "R$ 57,45",
+              "R$ 103,41 (R$ 51,71)"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), Leve 3 e Pague 2",
-              "R$ 93,80",
-              "R$ 31,27",
-              "R$ 84,42 (R$ 28,14)"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 134,91 (R$ 44,97)"
             ],
             [
               "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico), 1 unidade",
@@ -288991,27 +289009,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 1 unidade",
-              "R$ 65,90",
-              "R$ 65,90",
-              "R$ 59,31 (R$ 59,31)"
+              "R$ 89,90",
+              "R$ 89,90",
+              "R$ 80,91 (R$ 80,91)"
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), Compre 2 Leve 3",
-              "R$ 131,80",
-              "R$ 43,93",
-              "R$ 118,62 (R$ 39,54)"
+              "R$ 179,90",
+              "R$ 59,97",
+              "R$ 161,91 (R$ 53,97)"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 1 unidade",
               "R$ 98,90",
               "R$ 98,90",
               "R$ 89,01 (R$ 89,01)"
-            ],
-            [
-              "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 3 unidades",
-              "R$ 249,90",
-              "R$ 83,30",
-              "R$ 224,91 (R$ 74,97)"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 5 unidades",
@@ -289021,21 +289033,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 1 unidade",
-              "R$ 94,90",
-              "R$ 94,90",
-              "R$ 85,41 (R$ 85,41)"
+              "R$ 119,90",
+              "R$ 119,90",
+              "R$ 107,91 (R$ 107,91)"
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 2 unidades",
-              "R$ 165,90",
-              "R$ 82,95",
-              "R$ 149,31 (R$ 74,66)"
+              "R$ 209,90",
+              "R$ 104,95",
+              "R$ 188,91 (R$ 94,46)"
             ],
             [
               "[Jejoom Shot Matinal](https://www.denavita.com.br/products/jejoom-shot-matinal-para-metabolismo), 3 unidades",
-              "R$ 236,90",
-              "R$ 78,97",
-              "R$ 213,21 (R$ 71,07)"
+              "R$ 299,90",
+              "R$ 99,97",
+              "R$ 269,91 (R$ 89,97)"
             ]
           ]
         },
@@ -289046,17 +289058,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "Em 27/11, a faixa de Black Friday passou a anunciar frete grátis a partir de R$ 139*, abaixo dos R$ 199,90 exibidos na abertura da campanha, conforme as regras da loja. A regra de incidência do piso (antes ou depois do cupom) segue pendente: nos resumos sem identificação, o kit Trio de Favoritos ficou abaixo de R$ 139 nos dois momentos (R$ 138,90 → R$ 118,07) e os três avulsos ficaram acima nos dois momentos (R$ 184,70 → R$ 157,00). Informe o CEP no checkout para ver o prazo e o frete antes de pagar, em até 12x no cartão ou no Pix.",
-          "A página do Laranja Moro também sinaliza frete grátis na opção Compre 3 Leve 5. Dúvidas sobre quem vende e como funciona a entrega estão em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
+          "Na sexta da Black Friday, a faixa do topo baixou o aviso de frete grátis de R$ 199,90 para R$ 139, patamar que seguiu anunciado após o encerramento da campanha, conforme as regras da loja. A incidência do piso (antes ou depois do cupom) deve ser conferida ao preencher o CEP no checkout, onde também aparecem o parcelamento em até 12x no cartão e o Pix.",
+          "Algumas variantes de múltiplos potes (como 5 meses de Laranja Moro, 5 unidades de Creatina e 2 ou 3 unidades de Jejoom) também exibem selo próprio de Frete Grátis na página do produto. Dúvidas sobre quem vende e como funciona a entrega estão em [Denavita é confiável?](/reviews/denavita-e-confiavel)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Denavita tem Black Friday? A loja anuncia até 40% OFF em todo o site, com kits como o Trio de Favoritos e ofertas por quantidade. Consulte a página da loja para ver o que está disponível no dia.",
-          "Quanto o cupom EMCASA tira e ele soma com o Leve 3, Pague 2? O código aplicou 10% OFF na abertura da temporada e subiu para 15% OFF nos testes da sexta de Black Friday, em avulsos e kits, sem prazo divulgado pela marca. No carrinho com três avulsos diferentes, o Leve 3, Pague 2 não apareceu no resumo antes da identificação; nas opções por quantidade do mesmo item, confira a linha de desconto antes de pagar. Veja o [cupom Denavita](/cupons/denavita).",
-          "Até quando vai a promoção? A loja não informou o fim da campanha nem por quanto tempo mantém os 15% OFF no código. Confira a faixa do site e o resumo do pedido na hora da compra.",
-          "Tem frete grátis na Black Friday da Denavita? Na sexta da campanha a faixa passou a anunciar frete grátis a partir de R$ 139* (ante R$ 199,90 nos dias anteriores), conforme as regras da loja. Preencha a identificação e o CEP no checkout para confirmar o valor da entrega depois de aplicar o cupom."
+          "A Black Friday da Denavita já acabou? Sim: os avisos sazonais de Black Friday saíram da vitrine e dos anúncios da marca, mas a loja manteve descontos de até 40% OFF em kits e ofertas por quantidade.",
+          "Quanto o cupom EMCASA tira hoje e quanto deu na Black Friday? O código aplica 10% OFF regulares no site oficial (inclusive em avulso promocional, na opção de 90 cápsulas do Laranja Moro, no Trio de Favoritos e no Pix) e chegou temporariamente a 15% OFF no pico da Black Friday. Veja as condições vigentes na página do [cupom Denavita](/cupons/denavita).",
+          "O EMCASA soma com combos de vários potes? Na opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos testados, os 10% OFF entraram normalmente no resumo; nas demais opções por quantidade, confira sempre a linha Cupom de desconto antes de pagar.",
+          "Qual é o frete grátis atual da Denavita? A faixa do site segue anunciando frete grátis a partir de R$ 139, sujeito às regras da loja e ao CEP. Preencha a identificação e o endereço no checkout para confirmar o valor da entrega após aplicar o cupom."
         ]
       }
     ]
@@ -289192,7 +289204,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como comparar um suplemento de laranja moro",
         "paragraphs": [
-          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
+          "Quem compara potes que dizem “laranja moro” precisa olhar o rótulo, não só o nome. Se estiver em dúvida entre cápsula e chá solúvel/infusão, veja também [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha). A tabela traz os pontos a conferir em qualquer pote, preenchidos com a ficha da Denavita."
         ],
         "comparisonTable": {
           "caption": "O que conferir no rótulo de um suplemento de laranja moro e o que a ficha da Denavita informa.",
@@ -289248,7 +289260,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço por dia no avulso e nos kits",
         "paragraphs": [
-          "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços são os da página em 23 de novembro de 2026. O código foi testado no checkout aberto pelo botão Finalizar compra, num carrinho com o Laranja Moro e outros produtos, e tirou 10% do total. Na coluna do cupom, a conta é de 10% sobre o preço da página."
+          "Calculamos o preço por dia dividindo o total pelo número de cápsulas, com a porção diária informada pela loja. Os preços abaixo foram lidos na página em 04/12, quando também testamos o código EMCASA no checkout tanto em 1 unidade quanto na opção de 3 meses (90 cápsulas), confirmando 10% OFF nos dois casos; na opção de 5 meses, o valor com cupom é o cálculo de 10% sobre o preço da página."
         ],
         "comparisonTable": {
           "caption": "Preços à vista da página, sem frete. Conta pela porção de uma cápsula por dia informada pela loja.",
@@ -289260,19 +289272,19 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[1 unidade](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "R$ 89,90",
-              "R$ 3,00",
-              "R$ 2,70 (total de R$ 80,91, conta de 10%)"
+              "[1 unidade (30 cápsulas)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "R$ 76,90",
+              "R$ 2,56",
+              "R$ 2,31 (total de R$ 69,21 no teste)"
             ],
             [
-              "[Compre 2 Leve 3](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[3 meses / 90 cápsulas (Compre 2 Leve 3)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "R$ 153,80",
               "R$ 1,71",
-              "R$ 1,54 (total de R$ 138,42, conta de 10%)"
+              "R$ 1,54 (total de R$ 138,42 no teste)"
             ],
             [
-              "[Compre 3 Leve 5](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "[5 meses / 150 cápsulas (Compre 3 Leve 5)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "R$ 230,70",
               "R$ 1,54",
               "R$ 1,38 (total de R$ 207,63, conta de 10%)"
@@ -289280,7 +289292,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O EMCASA também foi testado em kits: o Kit Vida Fit com o Turbo Metabolismo passou de R$ 399,80 para R$ 359,82 no Pix. Nas opções de três ou cinco potes, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e confira a validade de todos os potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
+          "O EMCASA também foi testado em kits prontos (como o Trio de Favoritos, de R$ 138,90 por R$ 125,01, e o par Kit Vida Fit + Turbo Metabolismo no Pix). Na opção de cinco meses, confira a linha “Cupom de desconto” no resumo antes de pagar, compare o total com frete e verifique a validade dos potes. Copie o EMCASA na página do [cupom Denavita](/cupons/denavita) ou veja [como aplicar o código](/reviews/cupom-denavita-como-usar)."
         ],
         "images": [
           {
@@ -289296,7 +289308,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que conferir antes de comprar",
         "paragraphs": [
           "Se você já escolheu esse suplemento, compare o custo e a quantidade com a validade de todos os potes. Para decidir se deve usar, para dúvidas sobre dose ou para conciliar com medicamentos, fale com médico ou nutricionista.",
-          "A loja anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
+          "A loja anuncia frete grátis a partir de R$ 139 na faixa do topo (além do selo de Frete Grátis na variante de 5 meses), conforme as regras do site. As parcelas aparecem com números diferentes: 3x sem juros no preço, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho, junto do valor da entrega e da previsão pelo CEP. Veja [Denavita é confiável?](/reviews/denavita-e-confiavel) para saber quem vende e como funcionam as trocas."
         ]
       },
       {
@@ -289319,7 +289331,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1116,
@@ -289347,8 +289359,8 @@ const reviewsChunk2: unknown[] = [
     "type": "Guia de Marca",
     "title": "Denavita é boa? Quanto custa cada suplemento por dia",
     "seoTitle": "Denavita é boa? Laranja Moro, Trio Magnésio e kits",
-    "description": "Veja para quem a Denavita compensa: compare tamanho do pote, porção diária, economia dos kits e o custo por dia de seis suplementos com o cupom EMCASA da Denavita.",
-    "metaDescription": "EMCASA dá 10% OFF na Denavita. Compare o preço por dia de seis suplementos e veja a diferença entre avulsos e kits.",
+    "description": "Veja para quem a Denavita compensa: compare tamanho do pote, porção diária, economia dos kits e o custo por dia de sete suplementos com o cupom EMCASA da Denavita.",
+    "metaDescription": "EMCASA dá 10% OFF na Denavita. Compare o preço por dia dos principais suplementos e veja a diferença entre potes avulsos e kits.",
     "image": "/images/reviews/denavita/denavita-e-boa-hero-pt-v2.webp",
     "imageAlt": "Pote inclinado de NAC + Polivitamínico da Denavita com cápsulas ao redor, em foto com fundo lilás. A capa pergunta «É boa?», cita rótulo e preço e mostra o cupom EMCASA.",
     "cta": {
@@ -289417,10 +289429,10 @@ const reviewsChunk2: unknown[] = [
           "A loja informa: as porções, as concentrações e os alergênicos vêm das fichas da Denavita; confira na embalagem recebida se o rótulo bate com a versão escolhida."
         ],
         "bullets": [
-          "**Laranja Moro.** A ficha lista Morosil®, extrato de café verde e picolinato de cromo. A quantidade de cafeína não aparece. Veja a [composição do Laranja Moro](/reviews/laranja-moro-denavita).",
+          "**Laranja Moro.** A ficha lista Morosil®, extrato de café verde e picolinato de cromo. A quantidade de cafeína não aparece. Veja a [composição do Laranja Moro](/reviews/laranja-moro-denavita) e o duelo [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha).",
           "**Tons Equilíbrio.** A página lista coenzima Q10, pinho marítimo e vitamina A. A cápsula é de gelatina. Veja o [Tons pelo rótulo](/reviews/denavita-tons).",
-          "**Trio Magnésio.** A ficha lista bisglicinato, taurato e malato. O aviso “pode conter” cita soja, peixe, crustáceos, pinoli e ovo.",
-          "**NAC + Polivitamínico.** A ficha informa 300 mg de N-acetil L-cisteína por cápsula, 600 mg nas duas cápsulas diárias, junto com vitaminas e minerais. A cápsula é de gelatina, e o aviso “pode conter” cita soja, peixe, crustáceos, pinoli e ovo. Depois de aberto, o frasco deve ser consumido em até 60 dias."
+          "**Trio Magnésio e Bio Magnésio.** O Trio reúne bisglicinato, taurato e malato em 2 cápsulas de gelatina (com aviso “pode conter” soja, peixe, crustáceos, pinoli e ovo), enquanto o Bio traz bisglicinato em 1 cápsula vegana. Compare os dois em [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita).",
+          "**NAC + Polivitamínico.** A ficha informa 300 mg de N-acetil L-cisteína na tabela por porção de duas cápsulas diárias (com divergência entre 500 mg no frasco e 600 mg no texto), junto com vitaminas e minerais em cápsula de gelatina. Depois de aberto, consumir em até 60 dias."
         ],
         "images": [
           {
@@ -289438,7 +289450,7 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: dividimos o preço anunciado de cada pote pelos dias de rendimento conforme a porção diária declarada na ficha e simulamos os 10% OFF do cupom EMCASA da Denavita para estimar o custo por dia antes do frete."
         ],
         "comparisonTable": {
-          "caption": "Preços da página da Denavita em 21/11, no cartão e antes do frete, com estimativa do cupom EMCASA da Denavita. Porções das fichas da loja.",
+          "caption": "Preços da página da Denavita em 04/12, antes do frete, com os 10% OFF do cupom EMCASA da Denavita (testado no Laranja Moro e calculado nos demais). Porções das fichas da loja.",
           "headers": [
             "Produto e dias por pote",
             "Preço anunciado",
@@ -289454,15 +289466,21 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 30 cápsulas · 30 dias",
-              "R$ 79,90",
-              "R$ 71,91",
-              "R$ 2,66 → R$ 2,40"
+              "R$ 75,90",
+              "R$ 68,31",
+              "R$ 2,53 → R$ 2,28"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 30 cápsulas · 30 dias",
+              "R$ 59,90",
+              "R$ 53,91",
+              "R$ 2,00 → R$ 1,80"
             ],
             [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 60 cápsulas · 30 dias",
-              "R$ 46,90",
-              "R$ 42,21",
-              "R$ 1,56 → R$ 1,41"
+              "R$ 69,90",
+              "R$ 62,91",
+              "R$ 2,33 → R$ 2,10"
             ],
             [
               "[NAC + Polivitamínico](https://www.denavita.com.br/products/nac-polivitaminico), 60 cápsulas · 30 dias",
@@ -289472,9 +289490,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 30 cápsulas · 30 dias",
-              "R$ 65,90",
-              "R$ 59,31",
-              "R$ 2,20 → R$ 1,98"
+              "R$ 89,90",
+              "R$ 80,91",
+              "R$ 3,00 → R$ 2,70"
             ],
             [
               "[Creatina 100% Pura](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita), 250 g (83 doses) · 83 dias",
@@ -289500,7 +289518,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Avulso ou kit do mesmo produto",
         "paragraphs": [
-          "Compare o kit com o mesmo suplemento avulso. O valor por pote ajuda a ver a diferença. Antes de comprar mais unidades, confira a validade de cada uma. Os kits que juntam produtos diferentes não entram na conta por pote: o [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã com Ácido Fólico e Laranja Moro) e o [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (Laranja Moro, Trio Magnésio e Vinagre de Maçã) saem pelo preço do kit, e o [Kit Queridinhos](https://www.denavita.com.br/products/kit-queridinhos-denavita) soma Laranja Moro, Jejoom e Coenzima Q10."
+          "Compare o combo de múltiplos potes com o mesmo suplemento avulso para ver a queda no valor unitário, conferindo antes a validade de cada frasco. Os pacotes que misturam fórmulas diferentes saem pelo preço fechado do kit: na vitrine atual figuram o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (R$ 138,90), o [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) (Vinagre de Maçã com Ácido Fólico e Laranja Moro, R$ 159,90), o [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (R$ 199,90) e o [Kit Queridinho do Consumidor](https://www.denavita.com.br/products/kit-queridinho-consumidor) (R$ 249,90)."
         ],
         "comparisonTable": {
           "caption": "Preços da página, no cartão, antes do frete e do cupom. Conta diária pela porção declarada nas fichas.",
@@ -289518,22 +289536,34 @@ const reviewsChunk2: unknown[] = [
               "R$ 2,56"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 2 Leve 3",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 3 meses (90 cápsulas)",
               "R$ 153,80",
               "R$ 51,27",
               "R$ 1,71"
             ],
             [
-              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), Compre 3 Leve 5",
+              "[Laranja Moro](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps), 5 meses (150 cápsulas)",
               "R$ 230,70",
               "R$ 46,14",
               "R$ 1,54"
             ],
             [
+              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 3 unidades",
+              "R$ 151,80",
+              "R$ 50,60",
+              "R$ 1,69"
+            ],
+            [
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), Compre 2 Leve 3",
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 1,33"
+            ],
+            [
               "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), Leve 3 e Pague 2",
-              "R$ 93,80",
-              "R$ 31,27",
-              "R$ 1,04"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 1,67"
             ],
             [
               "[NAC + Polivitamínico](https://www.denavita.com.br/products/nac-polivitaminico), Compre 2 Leve 3",
@@ -289543,15 +289573,15 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Coenzima Q10](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), Compre 2 Leve 3",
-              "R$ 131,80",
-              "R$ 43,93",
-              "R$ 1,46"
+              "R$ 179,90",
+              "R$ 59,97",
+              "R$ 2,00"
             ]
           ]
         },
         "postParagraphs": [
           "A validade do pote fechado e o prazo depois de abrir são informações diferentes. Confira as duas na embalagem.",
-          "O [cupom Denavita](/cupons/denavita) EMCASA deu 10% OFF nos produtos avulsos e nos kits que testamos. No teste do Bruno, o Kit Queridinhos, o Kit Vida Fit e o Turbo Metabolismo somavam R$ 659,70 no carrinho e saíram por R$ 593,73 com o cupom EMCASA da Denavita. Nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O [cupom Denavita](/cupons/denavita) EMCASA aplicou 10% OFF nos produtos avulsos, na opção de 90 cápsulas do Laranja Moro (R$ 153,80 → R$ 138,42) e nos kits que testamos. Nas demais opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
         ],
         "images": [
           {
@@ -289567,40 +289597,40 @@ const reviewsChunk2: unknown[] = [
         "heading": "Trio de Favoritos ou os três potes separados?",
         "paragraphs": [
           "Na vitrine de mais vendidos e nos anúncios da marca, o principal pacote misto é o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), que junta três suplementos para 30 dias cada: um pote de Laranja Moro (30 cápsulas), um de NAC + Polivitamínico A a Z (60 cápsulas) e um de Trio Magnésio (60 cápsulas).",
-          "Na simulação feita em 27/11 no checkout seguro.denavita.com.br (quando o EMCASA aplicou 15% OFF na campanha de Black Friday, acima dos 10% regulares), colocar os três potes avulsos na gaveta acendeu o aviso de produto grátis na etapa seguinte, mas o desconto de Leve 3, Pague 2 não apareceu naquele carrinho antes da identificação. Pelos totais registrados no resumo, o kit economizou R$ 38,93 com o código antes do frete (R$ 45,80 sem o código)."
+          "No reteste de 04/12 em seguro.denavita.com.br, o kit pronto de R$ 138,90 caiu para R$ 125,01 com os 10% OFF do EMCASA. Somando os três potes avulsos equivalentes pelos preços da vitrine (R$ 76,90 + R$ 49,90 + R$ 69,90 = R$ 196,70, ou R$ 177,03 calculando 10% OFF), o pacote fechado economiza R$ 52,02 antes do frete, além de na simulação anterior com três avulsos diferentes o desconto de Leve 3, Pague 2 da gaveta não ter aparecido no resumo antes da identificação."
         ],
         "comparisonTable": {
-          "caption": "Resumo lido em seguro.denavita.com.br antes da identificação e do frete, na campanha da Black Friday (fora da data promocional, confira o preço vigente e os 10% regulares do EMCASA).",
+          "caption": "Comparação entre o kit Trio de Favoritos testado em seguro.denavita.com.br e a soma dos três potes avulsos equivalentes, antes do frete.",
           "headers": [
             "Formato no carrinho",
             "O que entra (30 dias cada)",
-            "Produtos na ocasião",
-            "Com EMCASA no teste (15% na campanha)"
+            "Produtos na vitrine",
+            "Com EMCASA (10% OFF)"
           ],
           "rows": [
             [
               "[Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos) (kit pronto)",
               "Laranja Moro + NAC + Trio Magnésio",
               "R$ 138,90",
-              "R$ 118,07 (-R$ 20,84)"
+              "R$ 125,01 (-R$ 13,89 no teste)"
             ],
             [
-              "Os 3 potes avulsos no mesmo carrinho",
-              "Laranja Moro (R$ 89,90) + NAC (R$ 49,90) + Trio Magnésio (R$ 44,90)",
-              "R$ 184,70",
-              "R$ 157,00 (-R$ 27,71)"
+              "Os 3 potes avulsos separados",
+              "Laranja Moro (R$ 76,90) + NAC (R$ 49,90) + Trio Magnésio (R$ 69,90)",
+              "R$ 196,70",
+              "R$ 177,03 (-R$ 19,67 calculado)"
             ]
           ]
         },
         "postParagraphs": [
-          "A regra de incidência do piso do frete grátis (antes ou depois do código) segue para conferir no checkout ao preencher o CEP: nessa leitura, o kit ficou abaixo do piso promocional de R$ 139 nos dois momentos (R$ 138,90 → R$ 118,07) e os três avulsos ficaram acima nas duas leituras (R$ 184,70 → R$ 157,00)."
+          "A regra de incidência do piso do frete grátis (antes ou depois do código) deve ser conferida no checkout ao preencher o CEP: o Trio de Favoritos fica logo abaixo de R$ 139 tanto antes quanto depois do cupom (R$ 138,90 → R$ 125,01)."
         ]
       },
       {
         "heading": "Onde aplicar o cupom, entrega e devolução",
         "paragraphs": [
           "Para usar o código, finalize o carrinho até o checkout em seguro.denavita.com.br, digite o cupom EMCASA da Denavita no campo “Tem um cupom?” e clique em “Adicionar”; o abatimento de 10% aparece na linha “Cupom de desconto” do resumo, funcionando para clientes novos e antigos no cartão em até 12x e também no Pix. Veja o passo a passo de tela em [como usar o cupom Denavita](/reviews/cupom-denavita-como-usar).",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom EMCASA da Denavita e confira o prazo e o total com a entrega no checkout. Para trocas, a central da loja informa até 7 dias corridos do recebimento para desistência (com a caixa fechada) e até 30 dias para defeito ou item diferente pelo portal de trocas."
         ]
       },
       {
@@ -289624,11 +289654,11 @@ const reviewsChunk2: unknown[] = [
           "Qual é o cupom da Denavita? É o cupom EMCASA da Denavita, com 10% OFF no site oficial para clientes novos e antigos, no cartão em até 12x ou no Pix. Cole no campo “Tem um cupom?” do checkout e clique em “Adicionar”; veja as regras na página do [cupom Denavita](/cupons/denavita).",
           "Vale mais a pena comprar pote avulso ou kit na Denavita? Para uso contínuo do mesmo suplemento, as ofertas por quantidade reduzem o valor por pote na tabela acima; já para testar um item pela primeira vez, o pote avulso evita estoque parado antes de conferir a validade.",
           "A Denavita é confiável? Sim: a loja oficial pertence à Vitalita, possui política de trocas publicada e tem reputação Ótima no Reclame Aqui; veja todos os dados em [Denavita é confiável?](/reviews/denavita-e-confiavel) e [Denavita no Reclame Aqui](/reviews/denavita-reclame-aqui-nota-reputacao).",
-          "O cupom EMCASA da Denavita funciona em kits e no Pix? Sim: nos testes feitos no checkout, o cupom EMCASA da Denavita aplicou 10% OFF sobre produtos avulsos, kits combinados e no pagamento via Pix; nas ofertas por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O cupom EMCASA da Denavita funciona em kits e no Pix? Sim: nos testes feitos no checkout, o cupom EMCASA da Denavita aplicou 10% OFF sobre produtos avulsos, sobre a opção de 90 cápsulas do Laranja Moro, sobre kits combinados e no pagamento via Pix; nas demais ofertas por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1117,
@@ -289718,7 +289748,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Como conferir a entrega pelo CEP",
         "paragraphs": [
           "Informe o CEP no checkout antes de pagar e guarde a previsão mostrada para o seu pedido. Se estiver comprando para uma data marcada, compare o prazo com o dia em que precisa receber.",
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, com asterisco. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. Informe o CEP, aplique o cupom e confira o total com a entrega no checkout."
         ]
       },
       {
@@ -289769,7 +289799,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1118,
@@ -290022,7 +290052,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que conferir antes de fechar o primeiro pedido",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
+          "A faixa da Denavita anuncia frete grátis em compras a partir de R$ 139, conforme as regras da loja. Informe o CEP no checkout, aplique o cupom e veja o prazo e o total com a entrega."
         ],
         "bullets": [
           "**Pagamento.** Até 12x no cartão ou Pix, com o EMCASA aplicado nos dois.",
@@ -290042,7 +290072,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como escolher entre pote avulso e kit",
         "paragraphs": [
-          "Estes são os suplementos de entrada que mais buscam na Denavita, com o preço da página em 21 de novembro de 2026 e o valor com o EMCASA (10% sobre o preço atual). Confira o frete no checkout.",
+          "Estes são os suplementos de entrada mais buscados na Denavita, com o preço do pote avulso lido em 04/12 e o valor calculado com os 10% OFF do EMCASA (no Laranja Moro, confirmado direto no resumo do checkout). Confira o frete no carrinho.",
           "Para comparar o preço por dia de cada um, veja o [guia Denavita é boa?](/reviews/denavita-e-boa). Se veio pelo Morosil®, o [guia do Laranja Moro da Denavita](/reviews/laranja-moro-denavita) reúne a composição e as opções por quantidade."
         ],
         "comparisonTable": {
@@ -290059,24 +290089,29 @@ const reviewsChunk2: unknown[] = [
               "R$ 69,21"
             ],
             [
-              "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio)",
-              "R$ 46,90",
-              "R$ 42,21"
+              "[Bio Magnésio](https://www.denavita.com.br/products/magnesio-quelato-30-caps), 30 cápsulas",
+              "R$ 59,90",
+              "R$ 53,91"
             ],
             [
-              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons)",
-              "R$ 79,90",
-              "R$ 71,91"
+              "[Trio Magnésio](https://www.denavita.com.br/products/trio-magnesio), 60 cápsulas",
+              "R$ 69,90",
+              "R$ 62,91"
             ],
             [
-              "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico)",
+              "[Tons – Equilíbrio](https://www.denavita.com.br/products/tons), 30 cápsulas",
+              "R$ 75,90",
+              "R$ 68,31"
+            ],
+            [
+              "[NAC + Polivitamínico A a Z](https://www.denavita.com.br/products/nac-polivitaminico), 60 cápsulas",
               "R$ 49,90",
               "R$ 44,91"
             ],
             [
-              "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps)",
-              "R$ 65,90",
-              "R$ 59,31"
+              "[Coenzima Q10, Ômega 3 e Vitamina E](https://www.denavita.com.br/products/coenzima-q10-omega-3-e-selenio-30-caps), 30 cápsulas",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "[Creatina 100% Pura 250 g](https://www.denavita.com.br/products/creatina-monohidratada-creatine-100-pura-micronizada-250g-denavita)",
@@ -290094,7 +290129,7 @@ const reviewsChunk2: unknown[] = [
           "Veja a linha “Cupom de desconto” com o valor abatido e só então siga para a identificação."
         ],
         "postParagraphs": [
-          "No nosso teste com três kits ([Kit Queridinhos Denavita](https://www.denavita.com.br/products/kit-queridinhos-denavita), [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo)), o carrinho de R$ 659,70 saiu por R$ 593,73 com o EMCASA. O [guia de como usar o cupom Denavita](/reviews/cupom-denavita-como-usar) mostra a tela e os valores dos carrinhos testados."
+          "No reteste de 04/12 com o [Trio de Favoritos](https://www.denavita.com.br/products/trio-de-favoritos), o kit de R$ 138,90 saiu por R$ 125,01 com o EMCASA; já no teste anterior no Pix com [Kit Vida Fit](https://www.denavita.com.br/products/kit-vida-fit) e [Turbo Metabolismo](https://www.denavita.com.br/products/turbo-metabolismo) (print abaixo), o pedido de R$ 399,80 caiu para R$ 359,82. O [guia de como usar o cupom Denavita](/reviews/cupom-denavita-como-usar) mostra os valores de cada carrinho testado."
         ],
         "images": [
           {
@@ -290111,13 +290146,13 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o desconto na primeira compra da Denavita? Use EMCASA para ter 10% OFF no site oficial. Aplique o código em “Tem um cupom?” no resumo do checkout e clique em “Adicionar”.",
           "O cupom Denavita vale para quem já comprou? O EMCASA dá 10% OFF também para quem já é cliente.",
-          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
+          "Tem frete grátis na primeira compra da Denavita? A loja anuncia frete grátis a partir de R$ 139, conforme as regras regionais do site. Confira o prazo e o frete para o seu CEP depois de aplicar o cupom no checkout.",
           "Posso parcelar com o cupom? Sim. O checkout mostra o parcelamento em até 12x no cartão, e o Pix também aceita o código.",
-          "O cupom soma com o Leve 3, Pague 2? Testamos o EMCASA em avulsos e em kits. Nas opções por quantidade, confira a linha “Cupom de desconto” no resumo antes de pagar."
+          "O cupom soma com combos de vários potes? No teste com a opção de 3 meses (90 cápsulas) do Laranja Moro e nos kits prontos, os 10% OFF entraram no resumo; nas demais opções por quantidade, confira a linha “Cupom de desconto” antes de pagar."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1120,
@@ -306909,7 +306944,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -306984,10 +307019,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "Testamos dois carrinhos no site oficial. No primeiro, o [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) estava a R$ 104,93, o mesmo preço da página em 21 de novembro de 2026, e o checkout abateu 10% desse valor. No segundo, o cupom entrou sobre a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), um kit de base e BBS."
+          "Testamos o código no site oficial em produtos avulsos, no combo Leve 2 e em kits. Na leitura de 04/12, o [Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio) estava a R$ 299,70 e caiu para R$ 269,73 no checkout, o Leve 2 do [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) caiu de R$ 219,80 para R$ 197,82, e a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) saiu de R$ 199,80 por R$ 179,82 (num teste anterior, em 21/11, um tubo avulso do protetor em promoção a R$ 104,93 saiu por R$ 94,44)."
         ],
         "comparisonTable": {
-          "caption": "Dois carrinhos testados no site oficial, antes do frete.",
+          "caption": "Carrinhos conferidos no checkout oficial (seguro.biobio.com.br), antes do frete.",
           "headers": [
             "Item",
             "Na vitrine",
@@ -306996,16 +307031,28 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Protetor Solar 100% Físico e Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 10,49",
-              "R$ 94,44"
+              "[Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio)",
+              "R$ 299,70",
+              "R$ 29,97",
+              "R$ 269,73"
+            ],
+            [
+              "[Protetor Solar Mineral Sunnature FPS 30 (Leve 2)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+              "R$ 219,80",
+              "R$ 21,98",
+              "R$ 197,82"
             ],
             [
               "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica)",
               "R$ 199,80",
               "R$ 19,98",
               "R$ 179,82"
+            ],
+            [
+              "[Protetor Solar 100% Físico e Mineral (teste anterior)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+              "R$ 104,93",
+              "R$ 10,49",
+              "R$ 94,44"
             ]
           ]
         },
@@ -307025,7 +307072,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frete, prazo e parcelamento",
         "paragraphs": [
           "Segundo a loja, o frete é grátis para o Sul e o Sudeste em compras acima de R$ 279. Fora dessas regiões ou abaixo desse valor, informe o CEP no checkout para conferir prazo e frete antes de pagar.",
-          "O parcelamento anunciado é de até 8x sem juros no cartão. Acima disso, confira as condições no checkout. Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
+          "O parcelamento anunciado no site e nas páginas de produto é de até 3x sem juros no cartão (ou até 10x, conforme o checkout). Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
         ]
       },
       {
@@ -307077,7 +307124,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "campanha",
@@ -307088,8 +307135,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASABIOBIO",
     "affiliate": "biobio",
     "type": "Guia de Black Friday",
-    "title": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
-    "seoTitle": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
+    "title": "Black Friday BioBio 2026 acabou: o que ainda vale com o EMCASABIOBIO?",
+    "seoTitle": "Black Friday BioBio 2026: o que valeu com EMCASABIOBIO",
     "description": "O que a BioBio colocou em oferta na Black Friday, quanto o cupom EMCASABIOBIO tirou nos kits testados, o cashback e a conta contra os itens avulsos.",
     "metaDescription": "O EMCASABIOBIO dá 10% OFF na BioBio, inclusive sobre ofertas e kits da Black Friday. Veja os testes no carrinho, o cashback e as regras de frete.",
     "image": "/images/reviews/biobio/black-friday-biobio-capa-v2.webp",
@@ -307116,13 +307163,19 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na sexta da Black Friday (27/11), a BioBio chegou a até 70% OFF com contador até as 23h59 e parcelamento exibido como “Até 3x sem juros ou até 10x”. Nos nossos testes, o cupom EMCASABIOBIO tirou mais 10% sobre itens e kits promocionais, mantendo o cashback; depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos."
+          "A Black Friday da BioBio acabou, mas a Cyber Week segue até 10/12 com até 70% OFF, e o EMCASABIOBIO tira mais 10% dos itens e kits em promoção, mantendo o cashback. Para quem vai comprar agora: na releitura de 04/12, o Trio Essencial caiu de R$ 299,70 para R$ 269,73 com o código."
         ]
       },
       {
@@ -307187,7 +307240,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês. Por isso o preço exibido no dia da compra é sempre o que decide."
+          "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês.",
+          "Na releitura pós-Black Friday, em 04/12, a vitrine e a coleção oficial anunciavam a Cyber Week (de 1 a 10/12, até 70% OFF em produtos e kits): o Sunnature Facial saía a R$ 125,90 (ou R$ 109,90 por unidade no Leve 2), a Base FPS 33 a R$ 119,90, o BBS a R$ 74,90 na cor Romã e R$ 89,90 nas demais cores à venda, o Pó FPS 42 a R$ 116,90, a Dupla Make Prática a R$ 199,80 e o Trio Essencial a R$ 299,70. Para comparar fora de campanha, veja [BioBio ou Ollie nos protetores faciais](/reviews/biobio-ou-ollie) e o guia de cores do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "images": [
           {
@@ -307216,11 +307270,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto fica com o cupom",
         "paragraphs": [
-          "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto no Black Month quanto na sexta de Black Friday: no Trio Essencial testado em 27/11, o pedido caiu de R$ 269,70 para R$ 242,73 (-R$ 26,97), mantendo o aviso de 10% de cashback.",
-          "Nas linhas marcadas como cálculo na tabela abaixo, aplicamos os mesmos 10% sobre o preço exibido na vitrine — confira sempre a linha de desconto no resumo antes de pagar."
+          "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto em novembro quanto na Cyber Week: no Trio Essencial testado em 04/12, o pedido caiu de R$ 299,70 para R$ 269,73 (-R$ 29,97), e o Leve 2 do Sunnature Facial caiu de R$ 219,80 para R$ 197,82 (-R$ 21,98), mantendo o aviso de 10% de cashback.",
+          "A tabela reúne os testes reais no checkout em cada fase da campanha, sempre antes do frete: confira a linha de desconto no resumo antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Três testes reais no checkout e dois cálculos sobre os preços de campanha, antes do frete.",
+          "caption": "Testes reais no checkout da BioBio ao longo da Black Friday e da Cyber Week, antes do frete.",
           "headers": [
             "Produto ou kit",
             "Preço na ocasião",
@@ -307229,34 +307283,34 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (teste no checkout em 27/11)",
-              "R$ 269,70",
-              "-R$ 26,97",
-              "R$ 242,73"
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Cyber Week)",
+              "R$ 299,70",
+              "-R$ 29,97",
+              "R$ 269,73"
             ],
             [
-              "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (teste anterior no checkout)",
-              "R$ 104,93",
-              "-R$ 10,49",
-              "R$ 94,44"
+              "[Sunnature Facial FPS 30, Leve 2](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Cyber Week)",
+              "R$ 219,80",
+              "-R$ 21,98",
+              "R$ 197,82"
             ],
             [
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (teste anterior no checkout)",
+              "[Dupla Make Prática com Romã](https://biobio.com.br/products/dupla-make-pratica) (Cyber Week)",
               "R$ 199,80",
               "-R$ 19,98",
               "R$ 179,82"
             ],
             [
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), preço de sexta (cálculo)",
-              "R$ 184,90",
-              "-R$ 18,49",
-              "R$ 166,41"
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (pico da Black Friday)",
+              "R$ 269,70",
+              "-R$ 26,97",
+              "R$ 242,73"
             ],
             [
-              "[BBS](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63), cor Amora (cálculo)",
-              "R$ 59,94",
-              "-R$ 5,99",
-              "R$ 53,95"
+              "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Black Month)",
+              "R$ 104,93",
+              "-R$ 10,49",
+              "R$ 94,44"
             ]
           ]
         },
@@ -307272,27 +307326,27 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Kits ou avulso: quando a cor Amora inverte a conta",
+        "heading": "Kits ou avulso: quando uma cor em oferta inverte a conta",
         "paragraphs": [
-          "Na leitura registrada em 27/11, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS:",
-          "Se a escolha fosse o BBS na cor Amora (em oferta avulsa por R$ 59,94) junto de 1 unidade da Base em Bastão (R$ 109,90), comprar os dois avulsos somava R$ 169,84 antes do cupom — R$ 15,06 mais barato que levar o kit fechado de R$ 184,90 (e, na conta com 10% do EMCASABIOBIO, R$ 152,86 nos avulsos contra R$ 166,41 no kit). Já nas demais cores do BBS (a R$ 84,92 cada naquela leitura), os avulsos somavam R$ 194,82 e o kit economizava R$ 9,92 antes do código.",
-          "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote de R$ 269,70 venceu os avulsos mesmo com o BBS Amora (R$ 284,15 separados, ou R$ 309,13 nas demais cores) e caiu para R$ 242,73 com o EMCASABIOBIO no checkout. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política da loja exige todos os itens juntos."
+          "Na sexta da Black Friday, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS: com a Amora em oferta avulsa por R$ 59,94 junto da Base a R$ 109,90, comprar os dois avulsos somava R$ 169,84 antes do código, R$ 15,06 abaixo do kit fechado.",
+          "Na Cyber Week, a inversão trocou de cor: com o BBS Romã a R$ 74,90 e a Base a R$ 119,90, os dois avulsos somaram R$ 194,80 antes do código, R$ 5,00 abaixo dos R$ 199,80 cobrados pela Dupla no checkout (com o EMCASABIOBIO, R$ 175,32 na simulação dos avulsos contra R$ 179,82 testados no kit); já nas cores de R$ 89,90, a Dupla economizou R$ 10,00.",
+          "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote venceu os avulsos nas duas leituras e saiu por R$ 269,73 com o EMCASABIOBIO na Cyber Week. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política exige todos os itens juntos."
         ]
       },
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279; na campanha registrada na sexta de Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199 (reconferir se continua ativo após o fim da promoção).",
+          "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279. No pico da Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199, mas essa faixa já não aparecia mais na vitrine nem nas fichas na leitura da Cyber Week.",
           "Dois cuidados práticos antes de pagar: primeiro, o botão “Calcular Frete” dentro da página individual do produto simula apenas aquela unidade isolada, ignorando o restante da sacola; segundo, como o checkout em seguro.biobio.com.br só abre o cálculo final de entrega depois da identificação cadastral, não foi possível confirmar sem login se o piso de R$ 279 conta antes ou depois do cupom — confira no resumo após informar o CEP. Os dados de CNPJ e trocas estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF) e, na sexta da Black Friday, chegou a até 70% OFF exibindo “Até 3x sem juros ou até 10x” na home. Depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos.",
-          "O cupom EMCASABIOBIO soma com as ofertas de Black Friday? Soma. Nos nossos testes no checkout oficial, o EMCASABIOBIO tirou mais 10% sobre produtos e kits já remarcados na campanha, mantendo o aviso de 10% de cashback para a próxima compra.",
-          "Até quando foi a promoção de até 70% OFF da BioBio? Ela terminou às 23h59 da sexta-feira da Black Friday, conforme o contador do banner principal registrado na abertura deste guia. Depois desse horário, confira diretamente em biobio.com.br quais descontos e faixas de frete permanecem no ar.",
-          "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial (que baixou de R$ 269,70 para R$ 242,73 no teste). Ainda assim, compare no carrinho o kit contra a soma das cores avulsas: quando um tom específico entra em oferta maior sozinho, como aconteceu com o BBS Amora, os avulsos podem custar menos que a dupla fechada."
+          "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF), chegou a até 70% OFF na Black Friday com parcelamento em até 3x sem juros (ou até 10x) e emendou a Cyber Week em produtos e kits. Confira sempre na página de cada item qual preço segue ativo.",
+          "O cupom EMCASABIOBIO soma com as ofertas da campanha? Soma. Nos testes no checkout oficial tanto na Black Friday quanto na Cyber Week, o EMCASABIOBIO tirou mais 10% sobre produtos, combos Leve 2 e kits já remarcados, mantendo o aviso de 10% de cashback para a próxima compra.",
+          "Até quando foi a promoção de até 70% OFF da BioBio? O contador inicial da sexta-feira da Black Friday foi prorrogado até o fim daquele domingo e, logo depois, a loja abriu a Cyber Week no começo do mês seguinte com descontos de até 70% OFF em produtos e kits. Confira em biobio.com.br qual campanha está no ar hoje.",
+          "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial. Ainda assim, some sempre os avulsos na cor que você quer: quando um tom específico entra em desconto maior sozinho, como aconteceu primeiro com a Amora e depois com a Romã, comprar separado pode sair mais barato que a dupla fechada."
         ]
       }
     ]
@@ -307352,6 +307406,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -307483,7 +307540,7 @@ const reviewsChunk2: unknown[] = [
           "Criança ou dia de água: [Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50).",
           "Cor cremosa e acabamento mate: [base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), com o [guia da base](/reviews/base-biobio-bastao-cores).",
           "Lábios e bochechas: [BBS (blush, batom e sombra) FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63).",
-          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)."
+          "Retoque e selagem: [Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42), com o guia em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "images": [
           {
@@ -307498,34 +307555,34 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custam com o cupom",
         "paragraphs": [
-          "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, que são os de 21 de novembro de 2026, antes do frete. No Facial, o desconto saiu do checkout no nosso teste; no Kids, é a conta de 10%, então confira a linha Cupom de desconto no resumo. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
+          "Conta nossa: pela tabela cheia da loja, os dois protetores custam R$ 139,90 e caem para R$ 125,91 com os 10% do EMCASABIOBIO antes do frete. Na leitura de 04/12 (Cyber Week), cada um saía avulso por R$ 125,90 (R$ 113,31 na conta de 10%), e o Leve 2 do Facial baixou de R$ 219,80 para R$ 197,82 no nosso teste de checkout. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Preços atuais da página, antes do frete. A página muda com as campanhas da loja.",
+          "caption": "Preço de tabela da loja e conta com 10% do EMCASABIOBIO, antes do frete.",
           "headers": [
             "Produto",
-            "Preço",
+            "Preço de tabela",
             "Com EMCASABIOBIO",
-            "Por grama, preço e com o código"
+            "Por grama (tabela e com código)"
           ],
           "rows": [
             [
               "[Sunnature Facial FPS 30, 50 g](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 94,44",
-              "R$ 2,10 e R$ 1,89"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 2,80 e R$ 2,52"
             ],
             [
               "[Sunnature Kids FPS 50, 13 g](https://biobio.com.br/products/sunnature-kids-biobio-fps-50)",
-              "R$ 97,93",
-              "R$ 88,14",
-              "R$ 7,53 e R$ 6,78"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 10,76 e R$ 9,69"
             ]
           ]
         },
         "postParagraphs": [
-          "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. No teste com o Facial, o resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, com o cupom aplicado. A loja anuncia até 8x sem juros.",
-          "As ofertas da campanha da loja estão na [Black Friday da BioBio](/reviews/black-friday-biobio)."
+          "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. Na promoção conferida no mesmo dia (R$ 125,90 avulso), o grama com 10% do código fica em R$ 2,27 no Facial (ou R$ 1,98 no Leve 2 testado no checkout) e R$ 8,72 no Kids. O resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, e a loja anuncia até 3x sem juros no cartão.",
+          "O histórico de descontos da loja está no guia da [Black Friday da BioBio](/reviews/black-friday-biobio)."
         ]
       },
       {
@@ -307555,7 +307612,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1183,
@@ -307612,6 +307669,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "maquiagem-natal-reveillon-oceane-biobio"
       }
     ],
     "decision": {
@@ -307628,7 +307688,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. São oito tons, do #100 ao #800, e os dois mais escuros estão esgotados na página. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF, inclusive nos kits, como a Dupla Make Prática no nosso teste."
+          "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. O seletor lista oito tons, do #100 ao #800. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF tanto no bastão quanto nos kits."
         ]
       },
       {
@@ -307683,16 +307743,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os oito tons da base BioBio",
         "paragraphs": [
-          "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros. O #700 Tâmara e o #800 Baru aparecem na lista de tons, esgotados e sem descrição de profundidade ou subtom.",
-          "Os preços abaixo são os da página em 21 de novembro de 2026, antes do frete. A coluna com o código é a conta de 10% sobre o preço atual, que já é o da promoção."
+          "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros; o #700 Tâmara e o #800 Baru seguiam esgotados e sem descrição de subtom em 04/12.",
+          "Pela tabela cheia da loja, todos os tons custam R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO), sempre antes do frete. Na promoção lida na mesma data (Cyber Week), qualquer tom disponível saía por R$ 119,90 avulso (R$ 107,91 com o código), R$ 109,90 por unidade no Leve 2 ou R$ 99,90 no Leve 3."
         ],
         "comparisonTable": {
-          "caption": "Profundidade e subtom como a loja descreve em Encontre seu tom. Preço atual da página, antes do frete.",
+          "caption": "Profundidade e subtom descritos em Encontre seu tom, com o preço de tabela antes do frete.",
           "headers": [
             "Tom",
             "Profundidade",
             "Subtom",
-            "Preço",
+            "Preço de tabela",
             "Com EMCASABIOBIO"
           ],
           "rows": [
@@ -307700,62 +307760,62 @@ const reviewsChunk2: unknown[] = [
               "[#100 Avelã](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Muito claro",
               "Neutro",
-              "R$ 120,31",
-              "R$ 108,28"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#200 Amêndoa](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Claro médio",
               "Neutro",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#300 Castanha](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Claro médio",
               "Quente",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#400 Mascavo](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Médio",
               "Quente, neutro ou oliva",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#500 Canela](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Médio escuro",
               "Neutro",
-              "R$ 120,31",
-              "R$ 108,28"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#600 Cacau](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Escuro",
               "Frio",
-              "R$ 111,92",
-              "R$ 100,73"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#700 Tâmara](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Sem descrição na loja",
               "Sem descrição",
-              "R$ 123,11 (esgotado)",
-              "Esgotado"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#800 Baru](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Sem descrição na loja",
               "Sem descrição",
-              "R$ 123,11 (esgotado)",
-              "Esgotado"
+              "R$ 139,90",
+              "R$ 125,91"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem precisa de um dos dois tons mais escuros pode perguntar à loja pelo WhatsApp se eles voltam e qual é o subtom de cada um."
+          "Aviso sobre os tons mais escuros: como o #700 Tâmara e o #800 Baru continuavam esgotados na leitura mais recente, vale consultar o seletor da página e perguntar pelo WhatsApp da loja sobre reposição e subtom."
         ],
         "images": [
           {
@@ -307811,37 +307871,41 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom",
         "paragraphs": [
-          "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, e o valor de cada tom está na tabela dos tons. Testamos o [cupom BioBio](/cupons/biobio) numa Dupla Make Prática: os 10% entraram sobre o preço do kit e o cashback para a próxima compra continuou. O passo a passo do checkout está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
+          "Conta nossa: o EMCASABIOBIO tira 10% sobre o preço exibido na página no dia da compra. Testamos o [cupom BioBio](/cupons/biobio) tanto na Dupla Make Prática quanto no Trio Essencial: os 10% entraram sobre o valor promocional do kit e o aviso de cashback para a próxima compra continuou. O passo a passo está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Kits com a base, pelo preço atual da página. Só a Dupla Make Prática foi conferida no checkout; nos outros, é a conta de 10%.",
+          "caption": "Kits com a base na leitura promocional da Cyber Week (com soma riscada ao lado); Dupla e Trio foram testados no checkout.",
           "headers": [
             "Kit",
-            "Preço",
+            "Soma riscada",
+            "Preço na campanha",
             "Com EMCASABIOBIO"
           ],
           "rows": [
             [
               "[Dupla Make Prática (base e BBS)](https://biobio.com.br/products/dupla-make-pratica)",
+              "R$ 239,80",
               "R$ 199,80",
               "R$ 179,82"
             ],
             [
               "[Kit Base e Pó Facial (Dupla Essencial)](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial)",
-              "R$ 224,80",
-              "R$ 202,32"
+              "R$ 269,80",
+              "R$ 219,80",
+              "R$ 197,82"
             ],
             [
               "[Trio Essencial (BBS, pó facial e base)](https://biobio.com.br/products/trio-essencial-biobio)",
-              "R$ 294,70",
-              "R$ 265,23"
+              "R$ 369,70",
+              "R$ 299,70",
+              "R$ 269,73"
             ]
           ]
         },
         "postParagraphs": [
-          "Nos kits, confira no resumo da compra se os 10% entraram e quais tons e cores você escolheu. Para saber se o kit compensa, some os preços avulsos dos itens que você escolheria e compare. A troca ou devolução de kit vale para todos os itens, diz a loja.",
-          "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento é de até 8x sem juros. Informe o CEP no checkout para conferir prazo e frete antes de pagar; se quiser ver mais sobre a loja, leia [BioBio é confiável?](/reviews/biobio-e-confiavel). As ofertas da campanha estão na [Black Friday da BioBio](/reviews/black-friday-biobio).",
-          "As cores do BBS e a conta de quando a Dupla ou o Trio sai mais barato que os avulsos estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
+          "Antes de fechar um kit, some os preços avulsos dos itens na cor escolhida e compare no carrinho: quando uma cor do BBS entra em promoção maior sozinha, os avulsos podem custar menos que a dupla. A troca ou devolução de kit vale para todos os itens juntos, diz a loja.",
+          "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento anunciado é de até 3x sem juros no cartão. Informe o CEP no checkout para conferir prazo e frete antes de pagar; mais sobre a loja está em [BioBio é confiável?](/reviews/biobio-e-confiavel) e o histórico promocional em [Black Friday da BioBio](/reviews/black-friday-biobio).",
+          "As cores do BBS estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63), e a combinação da base com fixador e iluminado entra no guia de [maquiagem para o Natal e o réveillon](/reviews/maquiagem-natal-reveillon-oceane-biobio)."
         ],
         "images": [
           {
@@ -307856,15 +307920,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom na tabela; o #700 e o #800 estão esgotados e sem descrição na página.",
+          "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom descritos na página; o #700 e o #800 seguiam indisponíveis e sem descrição.",
           "A base BioBio tem protetor solar? Tem FPS 33 e UVA 25, segundo a loja. Para sol direto, ela entra por cima do protetor facial; veja o capítulo sobre o FPS.",
           "Qual tom da base BioBio escolher? Use o teste de profundidade e subtom da loja e, em dúvida entre dois, comece pelo mais claro, como ela indica. O WhatsApp da loja ajuda com uma selfie em luz natural.",
           "A base BioBio serve de corretivo? A loja a vende como base, corretivo e contorno no mesmo bastão.",
-          "Quanto custa a base BioBio? Entre R$ 111,92 e R$ 123,11, conforme o tom, e o EMCASABIOBIO dá 10% OFF; a tabela dos tons traz o valor de cada um. Os kits com a base saem a partir de R$ 179,82 com o código."
+          "Quanto custa a base BioBio? O preço de tabela é R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO); em campanha, ela costuma ter desconto avulso e progressivo no Leve 2 e no Leve 3, além dos kits com o BBS e o pó facial."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1184,
@@ -307881,7 +307945,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "reclame-aqui",
@@ -307920,13 +307984,16 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-biobio-primeira-compra"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BioBio tem CNPJ ativo em Curitiba e reputação Boa no Reclame Aqui, com 31 reclamações em 12 meses, todas respondidas em média em 1 dia e 17 horas. É um volume baixo, e o atraso na entrega é o tema mais citado entre elas. Compre pelo site oficial e informe o CEP no checkout para ver o prazo."
+          "Sim. A BioBio tem CNPJ ativo em Curitiba e reputação Boa (7,4/10) nos últimos 12 meses do Reclame Aqui, com 32 reclamações, todas respondidas. É um volume baixo, e o atraso na entrega é a queixa mais citada no histórico geral. Compre pelo site oficial e informe o CEP no checkout para ver o prazo."
         ]
       },
       {
@@ -307942,13 +308009,13 @@ const reviewsChunk2: unknown[] = [
           "No [perfil da BioBio no Reclame Aqui](https://www.reclameaqui.com.br/empresa/biobio-cosmeticos/), a empresa aparece como verificada e no Reclame Aqui há 3 anos. O site exibe no rodapé o selo “Verificada por” do Reclame Aqui."
         ],
         "bullets": [
-          "Nota Boa, 7,2, nos últimos 12 meses até outubro de 2026.",
-          "31 reclamações, 100% respondidas, em média em 1 dia e 17 horas.",
-          "Das 19 reclamações avaliadas, 63,2% foram resolvidas, e 63,2% dos consumidores voltariam a comprar. A nota do consumidor é 6,74.",
-          "Atraso na entrega é o tema mais citado, com 25% das queixas (a aba que cobre até 3 anos)."
+          "Nota Boa, 7,4/10, nos últimos 12 meses (dezembro de 2025 a novembro de 2026), e Sem Reputação na janela de 6 meses até 30/11/2026.",
+          "32 reclamações em 12 meses, 100% respondidas, com tempo médio de 1 dia e 19 horas.",
+          "Das 19 reclamações avaliadas em 12 meses, 68,4% foram resolvidas e 63,2% dos consumidores voltariam a comprar. A nota do consumidor é 7,0.",
+          "Atraso na entrega é o tema mais citado no histórico geral de 3 anos, com 23,21% das queixas (13 de 56 reclamações)."
         ],
         "postParagraphs": [
-          "31 reclamações em 12 meses é um volume baixo, e a empresa respondeu todas, em média, em menos de dois dias. De junho a outubro o perfil ficou sem índice justamente por ter poucas reclamações. Com tão poucos registros, uma ou duas ocorrências mudam as porcentagens, então a nota Boa é um bom sinal, mas pesa menos do que a de uma loja com milhares de registros. Entre as queixas, a de entrega é a mais frequente, e a loja respondeu a todas."
+          "32 reclamações em 12 meses continua sendo um volume baixo, e a empresa respondeu todas em menos de dois dias em média. Na aba de 6 meses (junho a novembro), o perfil fica Sem Reputação porque somou 15 reclamações e apenas 5 avaliações, abaixo do mínimo de 10 exigido pelo Reclame Aqui para formar índice. Com poucos registros, uma ou duas avaliações mudam bastante os percentuais, então acompanhe sempre o prazo informado para o seu CEP."
         ]
       },
       {
@@ -307992,14 +308059,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Onde aplicar o cupom",
         "paragraphs": [
-          "Se decidir comprar, o [cupom BioBio](/cupons/biobio) EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente. Veja [em qual tela digitar o código](/reviews/cupom-biobio-como-usar) e o que muda [na primeira compra](/reviews/cupom-biobio-primeira-compra). Para escolher o que levar, há o guia da [base em bastão](/reviews/base-biobio-bastao-cores) e o das [ofertas do Black Month](/reviews/black-friday-biobio)."
+          "Se decidir comprar, o [cupom BioBio](/cupons/biobio) EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente. Veja [em qual tela digitar o código](/reviews/cupom-biobio-como-usar) e o que muda [na primeira compra](/reviews/cupom-biobio-primeira-compra). Para escolher o que levar, há os guias da [base em bastão](/reviews/base-biobio-bastao-cores), do [BBS FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63) e da [Black Friday da BioBio](/reviews/black-friday-biobio)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BioBio é confiável? A empresa tem CNPJ ativo em Curitiba e reputação Boa no Reclame Aqui, com 31 reclamações em 12 meses, todas respondidas. O volume é baixo e o atraso na entrega é o tema mais citado entre elas. Compre pelo site oficial e informe o CEP no checkout para ver o prazo.",
-          "Qual a nota da BioBio no Reclame Aqui? Nos últimos 12 meses do perfil, a nota era Boa, 7,2, com 31 reclamações. De junho a outubro, o perfil ficou sem índice por ter poucas reclamações.",
+          "A BioBio é confiável? A empresa tem CNPJ ativo em Curitiba e reputação Boa (7,4/10) em 12 meses no Reclame Aqui, com 32 reclamações, 100% respondidas, com tempo médio de 1 dia e 19 horas. O volume é baixo e o atraso na entrega é o tema mais citado no histórico geral. Compre pelo site oficial e informe o CEP no checkout para ver o prazo.",
+          "Qual a nota da BioBio no Reclame Aqui? Nos últimos 12 meses do perfil, a nota é Boa, 7,4/10, com 32 reclamações e 68,4% de solução entre as avaliadas. Na aba de 6 meses (junho a novembro), o perfil fica Sem Reputação por ter menos de 10 reclamações avaliadas.",
           "Qual o site oficial da BioBio? É o biobio.com.br, e o resumo da compra abre em seguro.biobio.com.br. O rodapé tem o selo de verificação do Reclame Aqui.",
           "A BioBio tem loja física? A loja vende pelo site oficial e tem programa de revenda, indicado no rodapé. Para saber se há ponto de venda perto de você, fale com o SAC.",
           "Como trocar um produto da BioBio? Para desistir, a política da BioBio dá 7 dias corridos do recebimento, com o produto lacrado e sem uso. Em compra online, o art. 49 do Código de Defesa do Consumidor também garante sete dias para desistir. Para defeito, avise em até 30 dias corridos, com fotos, pelo SAC por e-mail ou WhatsApp."
@@ -308022,7 +308089,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -308060,6 +308127,12 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
       }
     ],
     "contentSections": [
@@ -308081,7 +308154,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Primeira compra: o que saber antes de pagar",
         "paragraphs": [
           "No checkout, o cupom entra no resumo da compra, antes de você preencher a identificação. Confira a linha do desconto e só então siga.",
-          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279. Informe o CEP no checkout para conferir prazo e frete antes de pagar. O parcelamento anunciado é de até 8x sem juros."
+          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279. Informe o CEP no checkout para conferir prazo e frete antes de pagar. O parcelamento anunciado é de até 3x sem juros no cartão."
         ],
         "bullets": [
           "Cashback: a loja informa que a primeira compra a partir de R$ 99,90, com o frete contando, gera 10% de volta como saldo para a segunda. O saldo vale por 45 dias, paga até 50% do valor dos produtos em pedidos a partir de R$ 100 e não abate o frete.",
@@ -308092,52 +308165,52 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por onde começar na BioBio",
         "paragraphs": [
-          "Para quem está começando, estes são os cinco itens de entrada. Os preços são os da página da loja em 21 de novembro de 2026, e o desconto do EMCASABIOBIO é de 10% sobre o preço que a página mostra.",
-          "Para ver o que a loja informa de cada protetor, veja o [guia dos protetores solares da BioBio](/reviews/protetor-solar-biobio-e-bom). Para a base, o [guia dos tons da base em bastão](/reviews/base-biobio-bastao-cores) explica a página “Encontre seu tom”."
+          "Para quem está começando, estes são os cinco itens de entrada pela tabela cheia da loja, seguidos da nota promocional lida em 04/12 (Cyber Week). O desconto do EMCASABIOBIO é de 10% sobre o preço exibido na página no momento da compra.",
+          "Para ver o que a loja informa de cada protetor e como o facial se compara aos concorrentes, veja o [guia dos protetores solares da BioBio](/reviews/protetor-solar-biobio-e-bom) e o comparativo [BioBio ou Ollie](/reviews/biobio-ou-ollie). Para a maquiagem em bastão, há os guias dos [tons da base em bastão](/reviews/base-biobio-bastao-cores) e das [cores do BBS FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "comparisonTable": {
-          "caption": "Os cinco itens de entrada da BioBio e o preço com o cupom.",
+          "caption": "Os cinco itens de entrada pelo preço de tabela e com o EMCASABIOBIO (10% OFF), antes do frete.",
           "headers": [
             "Produto",
-            "Na página",
-            "Com o EMCASABIOBIO",
+            "Preço de tabela",
+            "Com EMCASABIOBIO",
             "Para quê"
           ],
           "rows": [
             [
               "[Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 94,44",
+              "R$ 139,90",
+              "R$ 125,91",
               "Protetor mineral do rosto, sem cor"
             ],
             [
               "[Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50)",
-              "R$ 97,93",
-              "R$ 88,14",
+              "R$ 139,90",
+              "R$ 125,91",
               "Protetor em bastão para criança, resistente à água e ao suor por até 40 minutos, segundo a loja"
             ],
             [
               "[Base em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
-              "R$ 111,92 a R$ 123,11, conforme o tom",
-              "R$ 100,73 a R$ 110,80",
+              "R$ 139,90",
+              "R$ 125,91",
               "Cor e FPS num bastão só"
             ],
             [
               "[BBS FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63)",
-              "A partir de R$ 59,94, conforme a cor",
-              "A partir de R$ 53,95",
+              "R$ 99,90",
+              "R$ 89,91",
               "Blush, batom e sombra num produto só"
             ],
             [
               "[Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)",
-              "R$ 114,31",
-              "R$ 102,88",
-              "Retoque e selagem da make"
+              "R$ 129,90",
+              "R$ 116,91",
+              "Retoque e selagem por cima da make"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem prefere levar mais de um item pode olhar os kits. A [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), com base e BBS, custa R$ 199,80 na página e saiu por R$ 179,82 com o EMCASABIOBIO no nosso teste. O [Kit Base e Pó Facial](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial) está a R$ 224,80 e o [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio), a R$ 294,70."
+          "Nota da campanha lida na mesma data: na Cyber Week, o Sunnature Facial e o Kids estavam a R$ 125,90 (R$ 113,31 na conta de 10%; no Leve 2 do Facial, R$ 219,80 saíram por R$ 197,82 no checkout), a Base a R$ 119,90 (R$ 107,91), o BBS a R$ 74,90 na cor Romã ou R$ 89,90 nas demais cores à venda e o Pó FPS 42 a R$ 116,90 (R$ 105,21). Nos kits, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) saiu de R$ 199,80 por R$ 179,82 e o [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) de R$ 299,70 por R$ 269,73 com o código, além do [Kit Base e Pó Facial](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial) a R$ 219,80: some sempre os avulsos na cor escolhida antes de fechar o kit."
         ],
         "images": [
           {
@@ -336117,7 +336190,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No magnésio, a Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina; a Rituária, 152 mg no frasco atual, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
+          "No magnésio, o Trio Magnésio da Denavita publica 210 mg na tabela nutricional, em cápsula de gelatina (a marca também vende o Bio Magnésio em cápsula vegana a R$ 59,90; veja [Trio Magnésio ou Bio Magnésio Denavita](/reviews/trio-magnesio-ou-bio-magnesio-denavita)); a Rituária traz 152 mg no frasco atual do 4Mag, em cápsula vegetal com L-treonina e B6. A loja ainda mostra uma tabela antiga, de 99 mg, na página de um kit; vale o que está escrito no pote recebido.",
           "No NAC, as fórmulas não são equivalentes: a da Denavita é um polivitamínico com NAC; a da Rituária, NAC com dois minerais. A ficha da Denavita imprime “150 mg” de iodo, mas a unidade deve ser conferida no rótulo. A página também traz valores diferentes de NAC: 600 mg por cápsula no texto e 300 mg de L-cisteína na fórmula."
         ],
         "images": [
@@ -336254,7 +336327,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Ômega 3",
-              "[Denavita, Ômega 3 com EPA + DHA](https://www.denavita.com.br/products/omega-3-com-epa-dha), 60 cápsulas · 30 dias",
+              "Denavita, Ômega 3 com EPA + DHA, 60 cápsulas · 30 dias",
               "R$ 68,90",
               "R$ 2,30",
               "R$ 2,07"
@@ -336277,7 +336350,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Conta nossa (preço da página × 0,9 ÷ dias de rendimento): nos potes avulsos de 30 dias, a Denavita sai mais barata em magnésio, NAC e ômega 3. Nos pacotes maiores, a diferença diminui: em dois frascos de NAC (60 dias confirmados nos dois lados), a Denavita marca R$ 89,90 (R$ 1,35 por dia com o código) e a Rituária, R$ 109,90 (R$ 1,65); no magnésio, dois potes saem por R$ 114,90 na Denavita (R$ 1,72/dia com código) contra R$ 119,90 na Rituária (R$ 1,80/dia), e só o pote único de 90 dias (180 cápsulas) da Rituária desce a R$ 149,90 (R$ 1,50/dia com o EMCASA). Na coenzima Q10, os dois potes avulsos custam R$ 89,90, mas a Rituária entrega 150 mg por cápsula contra 100 mg da Denavita: R$ 1,80 contra R$ 2,70 por 100 mg com o código.",
-          "Não montamos par para o que só lemos de um lado: Laranja Moro e Tons, na Denavita ([Laranja Moro Denavita](/reviews/laranja-moro-denavita), [Denavita Tons](/reviews/denavita-tons)), e o Brain+, na Rituária ([Rituária Brain+](/reviews/rituaria-brain-para-que-serve))."
+          "Nota sobre catálogo: na conferência noturna do mesmo dia, o link individual do Ômega 3 puro no menu da Denavita passou a retornar página não encontrada, então confirme a disponibilidade na vitrine na hora da compra. Também não montamos par para itens lidos de um só lado: [Laranja Moro Denavita](/reviews/laranja-moro-denavita) (comparado à parte em [Laranja Moro Denavita ou Desinchá](/reviews/laranja-moro-denavita-ou-desincha)), [Denavita Tons](/reviews/denavita-tons) e [Rituária Brain+](/reviews/rituaria-brain-para-que-serve)."
         ]
       },
       {
@@ -336363,7 +336436,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Frete grátis",
-              "A partir de R$ 199,90, conforme a faixa da loja",
+              "A partir de R$ 139, conforme a faixa da loja",
               "De R$ 159,90 a R$ 189,90, conforme a região do CEP"
             ],
             [
@@ -336450,7 +336523,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1313,
@@ -336581,7 +336654,7 @@ const reviewsChunk2: unknown[] = [
           "Com uma cápsula ao dia, o pote de 30 dura 30 dias. O selo “Frete Grátis” aparece na opção de 3 unidades."
         ],
         "comparisonTable": {
-          "caption": "Preços à vista da página em 23/11, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código é 10% sobre o preço da página.",
+          "caption": "Preços à vista da página em 04/12, sem frete. Conta pela porção de uma cápsula por dia; a coluna do código calcula 10% sobre o preço da página.",
           "headers": [
             "Opção",
             "Total",
@@ -336603,9 +336676,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[3 unidades](https://www.denavita.com.br/products/tons)",
-              "R$ 208,90",
-              "R$ 2,32",
-              "R$ 2,09 (total de R$ 188,01)"
+              "R$ 151,80",
+              "R$ 1,69",
+              "R$ 1,52 (total de R$ 136,62)"
             ]
           ]
         },
@@ -336615,7 +336688,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "heading": "Tons: o que a ficha permite concluir",
-        "emphasis": "Na conta por dia, a opção de 3 unidades é a mais baixa para quem já escolheu o Tons, porque o pote sai por R$ 69,63 contra R$ 75,90 do avulso, desde que a validade dos potes permita usar um por mês.",
+        "emphasis": "Na conta por dia, a opção de 3 unidades ficou bem abaixo do avulso para quem já escolheu o Tons, porque o pote sai por R$ 50,60 antes do cupom (R$ 45,54 na estimativa com EMCASA) contra R$ 75,90 do frasco único, desde que a validade permita usar um por mês.",
         "paragraphs": [
           "A ficha dá a composição e a dose de uma cápsula por dia; não dá indicação de uso nem prazo de resultado. Quem ainda não escolheu o suplemento tem na tabela apenas os três componentes e as quantidades, e a decisão fica fora do que este guia afirma."
         ]
@@ -336623,7 +336696,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Antes de comprar",
         "paragraphs": [
-          "A faixa da Denavita anuncia frete grátis a partir de R$ 199,90, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
+          "A faixa da Denavita anuncia frete grátis a partir de R$ 139, conforme as regras da loja. As parcelas aparecem com números diferentes: 3x sem juros no preço do Tons, até 10x no bloco do produto e até 12x na faixa do site; confirme no carrinho. A loja aceita desistência em até 7 dias, com o produto lacrado, e problema com o pedido em até 30 dias. Veja também [Denavita é confiável?](/reviews/denavita-e-confiavel), a conta dos outros potes em [Denavita é boa?](/reviews/denavita-e-boa) e o produto vizinho em [Laranja Moro Denavita](/reviews/laranja-moro-denavita)."
         ],
         "checklist": {
           "title": "Antes de pagar",
@@ -336647,7 +336720,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1314,
@@ -338234,12 +338307,12 @@ const reviewsChunk2: unknown[] = [
           "São cinco produtos com FPS, dois deles protetores e três com cor. A tabela junta o que a página de cada um informa e o preço do dia, com o EMCASABIOBIO. O [cupom BioBio](/cupons/biobio) dá 10% OFF no site oficial, vale para cliente novo e antigo e entra no Resumo da compra: clique em Inserir cupom de desconto, digite o código no campo Cupom (opcional) e clique em Adicionar. Confira a linha Cupom de desconto antes de pagar; o [passo a passo do checkout](/reviews/cupom-biobio-como-usar) mostra a tela."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site, 23/11. Com o código: conta nossa, 10% sobre esse preço; no nosso teste de checkout, o desconto saiu no Facial.",
+          "caption": "Cinco produtos com FPS da BioBio pelo preço de tabela e com 10% do EMCASABIOBIO, antes do frete.",
           "headers": [
             "Produto",
             "Conteúdo",
             "Filtros que a loja lista",
-            "Preço do dia",
+            "Preço de tabela",
             "Com EMCASABIOBIO"
           ],
           "rows": [
@@ -338247,41 +338320,41 @@ const reviewsChunk2: unknown[] = [
               "[Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
               "50 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 104,93",
-              "R$ 94,44"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50), em bastão",
               "13 g",
               "Óxido de zinco e dióxido de titânio",
-              "R$ 97,93",
-              "R$ 88,14"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[Base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "14 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 111,92 a R$ 123,11, conforme o tom",
-              "R$ 100,73 a R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[BBS Blush, Batom e Sombra FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63)",
               "4,5 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 59,94 a R$ 87,91, conforme a cor",
-              "R$ 53,95 a R$ 79,12"
+              "R$ 99,90",
+              "R$ 89,91"
             ],
             [
               "[Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)",
               "4 g",
               "Óxido de zinco e dióxido de titânio",
-              "R$ 114,31",
-              "R$ 102,88"
+              "R$ 129,90",
+              "R$ 116,91"
             ]
           ]
         },
         "postParagraphs": [
-          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279; nas outras regiões e abaixo disso, o frete sai pelo CEP, no checkout.",
+          "Nota promocional lida em 04/12 (Cyber Week): o Sunnature Facial e o Kids saíam a R$ 125,90 (R$ 113,31 na conta de 10%; no Leve 2 do Facial, R$ 219,80 caíram para R$ 197,82 no checkout), a Base a R$ 119,90 (R$ 107,91), o BBS a R$ 74,90 na cor Romã ou R$ 89,90 nas demais cores à venda, e o Pó FPS 42 a R$ 116,90 (R$ 105,21). A loja anuncia frete grátis no Sul e no Sudeste acima de R$ 279 e até 3x sem juros no cartão.",
           "O Sunnature Facial lado a lado com os protetores faciais da Ollie, filtro por filtro, está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
         ]
       },
@@ -338309,7 +338382,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1402,
@@ -350638,8 +350711,8 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor",
     "description": "As três creatinas da Adaptogen lado a lado: o que a embalagem de cada uma informa, quantas doses rende cada pote e quanto sai a dose com o cupom CECILIA de 10% OFF.",
     "metaDescription": "Com o CECILIA, 10% OFF na creatina Adaptogen. Veja as três creatinas da marca, o que o rótulo de cada uma diz e qual pote rende mais por dose.",
-    "image": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v1.webp",
-    "imageAlt": "Potes de Creatina Pro, Creatina Platinum Series e Creatina Flavor sabor Tangerina da Adaptogen, em fotos oficiais da marca. A capa pergunta «Creatina é boa?», cita Platinum, Pro e Flavor e traz o cupom CECILIA.",
+    "image": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+    "imageAlt": "Potes de Creatina Platinum Series, Creatina Pro e Creatina Flavor sabor Limonada da Adaptogen. A capa pergunta “Creatina, Platinum, Pro ou Flavor?” e mostra o cupom CECILIA.",
     "cta": {
       "text": "Se a creatina da Adaptogen faz sentido para você, abra o site pelo botão, escolha o pote e digite CECILIA no campo Cupom de desconto do checkout. Confira a linha do cupom no resumo antes de pagar.",
       "label": "Ir para a Adaptogen",
@@ -350867,8 +350940,8 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "HIT Protein Adaptogen é bom? O whey com colágeno",
     "description": "O HIT Protein da Adaptogen por dentro: whey concentrado com colágeno, a tabela nutricional em texto, os oito sabores e quanto sai a dose com o cupom CECILIA.",
     "metaDescription": "Com o CECILIA, 10% OFF no HIT Protein Adaptogen. Veja a tabela nutricional, o que o colágeno muda e quanto sai cada dose perto do Gold e do Tasty.",
-    "image": "/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v1.webp",
-    "imageAlt": "Pacote de 900 g do HIT Protein da Adaptogen, sabor Baunilha, em foto oficial da marca. A capa pergunta «HIT Protein é bom?», cita a tabela e o custo por dose e traz o cupom CECILIA.",
+    "image": "/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+    "imageAlt": "Pacotes de HIT Protein da Adaptogen nos sabores Chocolate e Beijinho, em fotos de catálogo. A capa pergunta “HIT Protein é bom?” e mostra o cupom CECILIA.",
     "cta": {
       "text": "Se o HIT Protein faz sentido para você, abra o site pelo botão, escolha o sabor e digite CECILIA no campo Cupom de desconto do checkout. Confira a linha do cupom no resumo antes de pagar.",
       "label": "Ir para a Adaptogen",
@@ -351574,7 +351647,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -351618,6 +351691,15 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
@@ -351648,10 +351730,10 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Bastões de cuidado facial:** Bastão Antimarcas, Bastão Anti Inchaço e Bastão Antioleosidade, vendidos avulsos ou juntos no Trio Anti.",
           "**Proteção solar Sunnature:** o Sunnature Facial tem FPS 30, UVA 16 e 99,01% de ingredientes de origem natural.",
-          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e Pó Translúcido Sunnature FPS 42."
+          "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e [Pó Translúcido Sunnature FPS 42](/reviews/po-translucido-biobio-fps-42)."
         ],
         "postParagraphs": [
-          "Para ler os detalhes técnicos dos filtros solares, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom) e [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo). Já a comparação das nuances de cor está em [cores da base BioBio em bastão](/reviews/base-biobio-bastao-cores)."
+          "Para ler os detalhes técnicos dos filtros solares e a comparação com concorrentes, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom), [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo) e [BioBio ou Ollie](/reviews/biobio-ou-ollie). Já as nuances de cor estão nos guias da [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "images": [
           {
@@ -351672,46 +351754,46 @@ const reviewsChunk2: unknown[] = [
         "heading": "Avulsos versus kits: quando o Trio Anti muda a conta",
         "paragraphs": [
           "Na comparação direta de preço, o Trio Anti compensa frente aos três bastões soltos quando os três entram na sua rotina.",
-          "Conta nossa: testamos o cupom EMCASABIOBIO na finalização do pedido em dois itens, o protetor Sunnature Facial FPS 30 (50 g) e o kit [Trio Anti](https://biobio.com.br/products/trio-anti), e aplicamos os mesmos 10% sobre a soma dos três bastões avulsos nos mesmos tamanhos, sempre antes do frete. Avulsos, o Bastão Antimarcas (11 g) custava R$ 95,83, o Anti Inchaço (13 g), R$ 74,94, e o Antioleosidade (11 g), R$ 95,13: o kit sai cerca de um quarto mais barato que os três juntos."
+          "Conta nossa: na soma dos preços cheios das fichas (R$ 136,90 no Bastão Antimarcas de 11 g, R$ 124,90 no Anti Inchaço de 13 g e R$ 135,90 no Antioleosidade de 11 g, total de R$ 397,70) e também na leitura promocional de 04/12 (avulsos somando R$ 304,70 contra R$ 198,85 no [Trio Anti](https://biobio.com.br/products/trio-anti)), o kit sai pelo menos um quarto mais barato que os três juntos antes mesmo do código."
         ],
         "comparisonTable": {
-          "caption": "Valores conferidos no site e na finalização oficial do pedido em 24/11 antes do frete; Sunnature Facial e Trio Anti foram testados com EMCASABIOBIO e os avulsos são simulação de 10% OFF.",
+          "caption": "Valores conferidos no site e no checkout oficial na Cyber Week antes do frete; Trio Anti e Sunnature Leve 2 foram testados com EMCASABIOBIO.",
           "headers": [
             "Item ou combinação",
-            "Preço de vitrine",
+            "Preço exibido (e tabela)",
             "Com EMCASABIOBIO (10% OFF)",
             "Origem do dado"
           ],
           "rows": [
             [
               "[Trio Anti](https://biobio.com.br/products/trio-anti) (11 g + 13 g + 11 g)",
-              "R$ 198,85",
+              "R$ 198,85 (soma cheia: R$ 397,70)",
               "R$ 178,97",
               "Testado no resumo da compra"
             ],
             [
               "3 bastões avulsos (11 g + 13 g + 11 g)",
-              "R$ 265,90",
-              "R$ 239,31",
+              "R$ 304,70 (tabela: R$ 397,70)",
+              "R$ 274,23 (tabela: R$ 357,93)",
               "Simulação (10% sobre a soma)"
             ],
             [
-              "Economia estimada do kit",
-              "R$ 67,05 a menos",
-              "R$ 60,34 a menos",
+              "Economia do kit frente aos avulsos",
+              "R$ 105,85 a menos na campanha",
+              "R$ 95,26 a menos na campanha",
               "Cálculo sobre a tabela"
             ],
             [
-              "Sunnature Facial FPS 30 (50 g)",
-              "R$ 104,93",
-              "R$ 94,44",
+              "Sunnature Facial FPS 30, 50 g (Leve 2)",
+              "R$ 219,80 (avulso: R$ 125,90; tabela: R$ 139,90)",
+              "R$ 197,82 (R$ 98,91/un.)",
               "Testado no resumo da compra"
             ]
           ]
         },
         "postParagraphs": [
-          "Na parte de maquiagem, a vitrine listava a Base em Bastão FPS 33 (14 g) a partir de R$ 111,92, o BBS FPS 63 (4,5 g) a partir de R$ 59,94 e o Pó Translúcido Sunnature FPS 42 (4 g) por R$ 114,31; as faixas promocionais ficam em [Black Friday BioBio](/reviews/black-friday-biobio).",
-          "Mesmo com a diferença favorável ao conjunto, se a sua necessidade se concentra em um único bastão ou em tamanhos diferentes dos do kit, a compra avulsa evita item parado no nécessaire. Nos kits de maquiagem com escolha de cor, vale também comparar o pacote fechado com a soma das variantes avulsas no resumo do carrinho, já que um tom específico em promoção maior pode baratear a compra separada."
+          "Na parte de maquiagem, os preços de tabela são R$ 139,90 na Base em Bastão FPS 33 (14 g), R$ 99,90 no BBS FPS 63 (4,5 g) e R$ 129,90 no Pó Translúcido Sunnature FPS 42 (4 g); na leitura promocional da mesma data, saíam por R$ 119,90, a partir de R$ 74,90 (cor Romã) e R$ 116,90. O balanço das campanhas fica em [Black Friday BioBio](/reviews/black-friday-biobio).",
+          "Mesmo com a diferença favorável ao conjunto, se a sua necessidade se concentra em um único bastão, a compra avulsa evita item parado no nécessaire. Nos kits de maquiagem, some sempre os avulsos na cor escolhida antes de fechar, porque um tom com desconto maior avulso pode baratear a compra separada."
         ],
         "images": [
           {
@@ -351726,7 +351808,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Cupom, frete e cashback: o que conferir antes de pagar",
         "paragraphs": [
-          "O cupom EMCASABIOBIO aplica 10% OFF para clientes novos e recorrentes, em todas as formas de pagamento aceitas no site (o parcelamento vai até 8x sem juros, dependendo do pedido). Para aplicar, avance até o resumo do pedido em seguro.biobio.com.br, abra o campo Inserir cupom de desconto, preencha Cupom (opcional) com EMCASABIOBIO e clique em Adicionar; o passo a passo detalhado fica em [como usar o cupom BioBio](/reviews/cupom-biobio-como-usar), [cupom BioBio primeira compra](/reviews/cupom-biobio-primeira-compra) e na página do [cupom BioBio](/cupons/biobio).",
+          "O cupom EMCASABIOBIO aplica 10% OFF para clientes novos e recorrentes, em todas as formas de pagamento aceitas no site (o parcelamento anunciado vai até 3x sem juros no cartão, ou até 10x conforme o pedido). Para aplicar, avance até o resumo do pedido em seguro.biobio.com.br, abra o campo Inserir cupom de desconto, preencha Cupom (opcional) com EMCASABIOBIO e clique em Adicionar; o passo a passo detalhado fica em [como usar o cupom BioBio](/reviews/cupom-biobio-como-usar), [cupom BioBio primeira compra](/reviews/cupom-biobio-primeira-compra) e na página do [cupom BioBio](/cupons/biobio).",
           "No frete, a loja calcula prazo e valor pelo CEP no carrinho e trabalha com faixas promocionais de envio gratuito (como pedidos acima de R$ 279 para Sul e Sudeste nas campanhas vigentes), que podem mudar sem aviso prévio. Nas políticas da loja, dois pontos pedem conferência antes de fechar a compra:"
         ],
         "bullets": [
@@ -351739,7 +351821,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Antes de finalizar o pedido na BioBio",
           "items": [
-            "Confirmar no seletor de variantes da página a tonalidade exata em estoque para Base FPS 33 ou BBS FPS 63.",
+            "Confirmar no seletor de variantes da página a tonalidade disponível para Base FPS 33 ou BBS FPS 63.",
             "Comparar no resumo do carrinho o valor do kit contra a soma dos itens avulsos nas cores que fazem parte da sua rotina.",
             "Colar EMCASABIOBIO no campo Cupom (opcional) do resumo da compra e validar os 10% OFF em todas as formas de pagamento.",
             "Simular o CEP após o desconto do cupom para checar o frete real e eventual faixa promocional ativa.",
@@ -351753,7 +351835,7 @@ const reviewsChunk2: unknown[] = [
           "A BioBio Cosméticos faz mais sentido para quem busca praticidade de aplicação em bastão, prioriza filtros solares minerais e aproveita os kits quando todos os itens têm uso real. Cada bastão tem uma proposta cosmética própria: leia o rótulo completo e consulte um dermatologista se tiver dúvida sobre a sua pele.",
           "Antes de concluir o pagamento, cheque a cor disponível no seletor de variantes, valide o frete após o abatimento e confirme os 10% OFF com o [cupom BioBio](/cupons/biobio)."
         ],
-        "emphasis": "Nossa indicação: leve o Trio Anti só se os três bastões entram na sua rotina; aí o kit sai cerca de um quarto mais barato que os avulsos, antes mesmo do EMCASABIOBIO.",
+        "emphasis": "Nossa indicação: leve o Trio Anti só se os três bastões entram na sua rotina; aí o kit sai pelo menos um quarto mais barato que os avulsos, antes mesmo do EMCASABIOBIO.",
         "links": [
           {
             "label": "Ir para o site oficial da BioBio",
@@ -359574,10 +359656,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa por dia: tabela cheia, oferta e código EMCASA na Denavita",
         "paragraphs": [
-          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, a última coluna simula os 10% OFF regulares do código EMCASA na Denavita sobre o preço da página — na campanha de Black Friday, o mesmo código chegou a aplicar 15% OFF em carrinhos testados, então confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto no resumo de cada variante antes de pagar. Não temos parceria nem cupom para a Desinchá."
+          "Conta nossa: dividimos o preço de tabela (“de”) e o valor à vista exibido em cada página pelos dias de duração conforme a porção declarada. Para a Denavita, aplicamos os 10% OFF regulares do código EMCASA na Denavita (confirmados no checkout em 04/12 para 1 pote e para a opção de 3 meses, e calculados para a de 5 meses: confira sempre o percentual ativo na página do [cupom Denavita](/cupons/denavita) e a linha de desconto antes de pagar). Não temos parceria nem cupom para a Desinchá."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela e valores à vista nas lojas oficiais em 27/11, antes do frete. Na Denavita, a coluna final é estimativa de 10% sobre o preço da página (confira o abatimento no checkout).",
+          "caption": "Preços de tabela e valores à vista nas lojas oficiais em 04/12, antes do frete (Desinchá ainda em campanha prorrogada). Na Denavita, a coluna final traz os 10% do EMCASA.",
           "headers": [
             "Produto e opção",
             "Duração",
@@ -359591,25 +359673,25 @@ const reviewsChunk2: unknown[] = [
               "[Denavita Laranja Moro, 1 pote](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
               "30 dias (1 cáps./dia)",
               "R$ 129,90",
-              "R$ 89,90",
-              "R$ 4,33 → R$ 3,00",
-              "R$ 2,70/dia (R$ 80,91)"
+              "R$ 76,90",
+              "R$ 4,33 → R$ 2,56",
+              "R$ 2,31/dia (R$ 69,21 no teste)"
             ],
             [
-              "[Denavita Laranja Moro, Compre 2 Leve 3](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "90 dias (3 potes)",
+              "[Denavita Laranja Moro, 3 meses (Compre 2 Leve 3)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "90 dias (90 cápsulas)",
               "R$ 311,40",
-              "R$ 179,80",
-              "R$ 3,46 → R$ 2,00",
-              "R$ 1,80/dia (R$ 161,82)"
+              "R$ 153,80",
+              "R$ 3,46 → R$ 1,71",
+              "R$ 1,54/dia (R$ 138,42 no teste)"
             ],
             [
-              "[Denavita Laranja Moro, Compre 3 Leve 5](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
-              "150 dias (5 potes)",
+              "[Denavita Laranja Moro, 5 meses (Compre 3 Leve 5)](https://www.denavita.com.br/products/laranja-moro-cafe-verde-e-cromo-30-caps)",
+              "150 dias (150 cápsulas)",
               "R$ 519,00",
-              "R$ 269,70",
-              "R$ 3,46 → R$ 1,80",
-              "R$ 1,62/dia (R$ 242,73)"
+              "R$ 230,70",
+              "R$ 3,46 → R$ 1,54",
+              "R$ 1,38/dia (R$ 207,63 calculado)"
             ],
             [
               "Desinchá sachê, 1 caixa (1 sachê/dia · 200 mg)",
@@ -359654,8 +359736,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,70 contra R$ 3,81 do Moro HD) e amplia a diferença nos combos de 3 e 5 potes (R$ 1,80 e R$ 1,62 contra R$ 3,11), além de sinalizar frete grátis no Compre 3 Leve 5 enquanto a Desinchá exige acima de R$ 299.",
-          "Contra o chá em sachê, 1 unidade diária da Desinchá (200 mg de extrato, a R$ 1,87 por dia no avulso) custa menos que 1 pote isolado da Denavita, mas fica acima dos combos de 3 e 5 potes da parceira. Com 2 sachês ao dia (que somam 400 mg de extrato, segundo a Desinchá), a caixa avulsa sobe para R$ 3,75 por dia e só baixa para R$ 2,33 no combo promocional Compre 1 Leve 2. Se você também cogita juntar o Laranja Moro com NAC e Trio Magnésio, veja a conta do kit Trio de Favoritos em [Denavita é boa?](/reviews/denavita-e-boa)."
+          "O resultado muda pelo formato e pelo tamanho do pedido. Entre cápsulas, a Denavita sai mais barata por dia já no pote avulso (R$ 2,31 contra R$ 3,81 do Moro HD) e amplia a diferença nas opções de 3 e 5 meses (R$ 1,54 e R$ 1,38 contra R$ 3,11), além de anunciar frete grátis a partir de R$ 139 na faixa da loja (e selo de Frete Grátis na opção de 5 meses), enquanto a Desinchá exige acima de R$ 299.",
+          "Contra o chá em sachê, 1 unidade diária da Desinchá em oferta (200 mg de extrato, a R$ 1,87 por dia no avulso) custa menos que 1 pote isolado da Denavita, mas fica acima das opções de 3 e 5 meses da parceira com o EMCASA (R$ 1,54 e R$ 1,38). Com 2 sachês ao dia (que somam 400 mg de extrato, segundo a Desinchá), a caixa avulsa sobe para R$ 3,75 por dia e baixa para R$ 2,33 no combo promocional Compre 1 Leve 2. Se você também cogita juntar o Laranja Moro com NAC e Trio Magnésio, veja a conta do kit Trio de Favoritos em [Denavita é boa?](/reviews/denavita-e-boa)."
         ]
       },
       {
@@ -359703,7 +359785,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1492,
@@ -359761,13 +359843,13 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Trio Magnésio: você quer gastar menos por pote ou no combo Leve 3 e Pague 2 e prefere a combinação de bisglicinato, taurato e dimagnésio malato com tabela nutricional publicada na página.",
-        "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco e bisglicinato na lista de ingredientes.",
+        "Trio Magnésio: você quer a combinação de três sais (bisglicinato, taurato e dimagnésio malato, 210 mg em 2 cápsulas) com tabela nutricional e alerta de alergênicos publicados na página, ou pretende comprar o pacote de 2 unidades ou o kit misto Trio de Favoritos.",
+        "Bio Magnésio: você prefere engolir apenas 1 cápsula vegetal (vegana) por dia, sem gelatina nem dióxido de titânio, com 270 mg de magnésio declarados no frasco, bisglicinato nos ingredientes e menor preço tanto no pote avulso quanto nos combos de 3 e 5 potes na leitura atual.",
         "Qualquer um dos dois: você já alinhou a suplementação com médico ou nutricionista e vai conferir o código EMCASA na Denavita no checkout."
       ],
       "skipIf": [
         "Você tem alergia a soja, peixe, crustáceos, pinoli ou ovo: o Trio Magnésio traz esse alerta de pode conter na página, e o Bio Magnésio exige conferir o rótulo físico antes do uso.",
-        "Você pretende levar os combos de 3 ou 5 potes do Bio Magnésio sem comparar o total entregue com potes avulsos, já que o valor unitário dos kits ficou acima do avulso antes do frete.",
+        "Você vai comprar combos de 3 ou 5 potes sem verificar a validade e o prazo de consumo após aberto (60 dias no Trio Magnésio e preferencialmente 30 dias no Bio Magnésio).",
         "Você busca indicação clínica para sono, cãibras ou ansiedade: o comparativo lê apenas composição, cápsula e preço."
       ]
     },
@@ -359775,7 +359857,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Os dois frascos rendem 30 dias, mas mudam na fórmula e na cápsula. O Trio Magnésio junta três sais (210 mg em 2 cápsulas de gelatina) pelo menor preço, enquanto o Bio Magnésio traz bisglicinato em 1 cápsula vegana (270 mg de magnésio no frasco). Compare abaixo alergênicos, combos e o código EMCASA na Denavita."
+          "Quem quer uma cápsula só por dia, vegana, fica com o Bio Magnésio: 270 mg de bisglicinato no rótulo, e ele custou menos em 04/12. Quem prefere a mistura de três sais fica com o Trio Magnésio, com 210 mg em 2 cápsulas de gelatina. Os dois rendem 30 dias, e o EMCASA dá 10% OFF."
         ]
       },
       {
@@ -359854,12 +359936,12 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Preço por dia, por 100 mg e o cuidado nos combos de múltiplos potes",
+        "heading": "Preço por dia, por 100 mg e a diferença nos combos de múltiplos potes",
         "paragraphs": [
-          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e simulamos os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Na campanha de Black Friday, o código chegou a aplicar 15% OFF em carrinhos testados; confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a base de preço e abatimento de cada opção no resumo do checkout."
+          "Conta nossa: dividimos o preço exibido de cada variante pelos dias de duração (30 dias por pote nos dois suplementos) e calculamos a estimativa com os 10% OFF regulares do código EMCASA na Denavita sobre o valor da página. Como não testamos esses combos específicos de magnésio no checkout, os valores com cupom abaixo são cálculo: confira sempre o percentual vigente na página do [cupom Denavita](/cupons/denavita) e a linha “Cupom de desconto” no resumo antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela e valores à vista em denavita.com.br em 27/11, antes do frete. A coluna final é estimativa de 10% sobre o preço da página (confira o abatimento no checkout).",
+          "caption": "Preços de tabela e valores à vista em denavita.com.br em 04/12, antes do frete. A coluna final é cálculo de 10% sobre o preço da página (confira o abatimento no checkout).",
           "headers": [
             "Suplemento e variante",
             "Duração",
@@ -359873,25 +359955,25 @@ const reviewsChunk2: unknown[] = [
               "[Trio Magnésio, 1 unidade](https://www.denavita.com.br/products/trio-magnesio)",
               "30 dias",
               "R$ 89,90",
-              "R$ 44,90",
-              "R$ 44,90",
-              "R$ 1,50 → R$ 1,35 (R$ 40,41)"
+              "R$ 69,90",
+              "R$ 69,90",
+              "R$ 2,33 → R$ 2,10 (R$ 62,91)"
             ],
             [
               "[Trio Magnésio, 2 unidades](https://www.denavita.com.br/products/trio-magnesio)",
               "60 dias",
               "R$ 179,80",
-              "R$ 85,90",
-              "R$ 42,95",
-              "R$ 1,43 → R$ 1,29 (R$ 77,31)"
+              "R$ 114,90",
+              "R$ 57,45",
+              "R$ 1,92 → R$ 1,72 (R$ 103,41)"
             ],
             [
               "[Trio Magnésio, Leve 3 e Pague 2](https://www.denavita.com.br/products/trio-magnesio)",
               "90 dias",
               "R$ 269,70",
-              "R$ 89,80",
-              "R$ 29,93",
-              "R$ 1,00 → R$ 0,90 (R$ 80,82)"
+              "R$ 149,90",
+              "R$ 49,97",
+              "R$ 1,67 → R$ 1,50 (R$ 134,91)"
             ],
             [
               "[Bio Magnésio, 1 unidade](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
@@ -359905,35 +359987,35 @@ const reviewsChunk2: unknown[] = [
               "[Bio Magnésio, Compre 2 Leve 3](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
               "90 dias",
               "R$ 251,70",
-              "R$ 219,90",
-              "R$ 73,30",
-              "R$ 2,44 → R$ 2,20 (R$ 197,91)"
+              "R$ 119,80",
+              "R$ 39,93",
+              "R$ 1,33 → R$ 1,20 (R$ 107,82)"
             ],
             [
               "[Bio Magnésio, Compre 3 Leve 5](https://www.denavita.com.br/products/magnesio-quelato-30-caps)",
               "150 dias",
               "R$ 419,50",
-              "R$ 329,90",
-              "R$ 65,98",
-              "R$ 2,20 → R$ 1,98 (R$ 296,91)"
+              "R$ 179,70",
+              "R$ 35,94",
+              "R$ 1,20 → R$ 1,08 (R$ 161,73)"
             ]
           ]
         },
         "postParagraphs": [
-          "Dois cálculos ajudam a enxergar além do preço de vitrine. Primeiro, no pote avulso, o Trio Magnésio custa R$ 15 a menos que o Bio Magnésio; porém, dividindo a diária estimada com 10% OFF pelos miligramas declarados na porção (210 mg contra 270 mg), cada 100 mg de magnésio ficam quase empatados: R$ 0,64 no Trio Magnésio contra R$ 0,67 no Bio Magnésio (conta nossa).",
-          "Segundo, repare que os dois combos do Bio Magnésio saíram mais caros por pote que o avulso antes do frete: na tabela acima, são R$ 73,30 por unidade no Compre 2 Leve 3 e R$ 65,98 no Compre 3 Leve 5, contra R$ 59,90 no pote único (enquanto no Trio Magnésio o Leve 3 e Pague 2 derrubou o pote para R$ 29,93). Como a loja sinaliza Frete Grátis nos dois combos do Bio Magnésio, simule com o seu CEP no checkout e compare o total entregue dos potes avulsos contra o kit.",
-          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos — veja a simulação de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
+          "Dois pontos se destacam nos números atuais. Primeiro, o Bio Magnésio ficou R$ 10 abaixo do Trio Magnésio no pote avulso (R$ 59,90 contra R$ 69,90) e, dividindo a diária calculada com 10% OFF pelos miligramas declarados na porção (270 mg no frasco do Bio contra 210 mg na tabela do Trio), cada 100 mg de magnésio saem por R$ 0,67 no Bio Magnésio contra R$ 1,00 no Trio Magnésio (conta nossa).",
+          "Segundo, os combos do Bio Magnésio passaram a dar desconto progressivo real sobre o avulso (R$ 39,93 por pote no Compre 2 Leve 3 e R$ 35,94 no Compre 3 Leve 5, abaixo dos R$ 49,97 por pote do Leve 3 e Pague 2 do Trio Magnésio), enquanto apenas o Trio Magnésio oferece opção intermediária de 2 unidades (R$ 114,90). Como os preços oscilam entre campanhas, simule com o seu CEP no checkout (a faixa da loja anuncia frete grátis a partir de R$ 139) e confira a validade antes de estocar vários potes.",
+          "Para quem também usa Laranja Moro e NAC + Polivitamínico, o Trio Magnésio (e não o Bio Magnésio) entra no pacote misto Trio de Favoritos; veja o teste de carrinho em [Denavita é boa?](/reviews/denavita-e-boa). E, para comparar com um magnésio de quatro sais em cápsula vegana de outra loja parceira, confira [Denavita ou Rituária](/reviews/denavita-ou-rituaria)."
         ]
       },
       {
         "heading": "Trio Magnésio ou Bio Magnésio: qual escolher por perfil",
-        "emphasis": "Para gastar menos por frasco ou aproveitar o Leve 3 e Pague 2 com três sais na fórmula, escolha o Trio Magnésio; para tomar apenas uma cápsula vegetal (vegana) ao dia com 270 mg de magnésio declarados no frasco e bisglicinato na fórmula, escolha o Bio Magnésio comparando o total entregue entre pote avulso e combos.",
+        "emphasis": "A escolha passa primeiro pela fórmula e pela cápsula: escolha o Bio Magnésio se você prefere 1 cápsula vegana ao dia com bisglicinato (270 mg no rótulo frontal) e menor preço por pote e nos combos de 3 e 5 unidades; escolha o Trio Magnésio se você busca o blend de três sais (210 mg em 2 cápsulas de gelatina) com tabela nutricional publicada na página, opção de 2 potes ou o kit Trio de Favoritos.",
         "paragraphs": [
           "Como decidir de acordo com a sua prioridade:"
         ],
         "bullets": [
-          "**Quer menor desembolso por pote ou estoque de 90 dias mais barato:** vá de Trio Magnésio, em que tanto o avulso quanto o Leve 3 e Pague 2 entregam o menor valor por unidade, com 210 mg em 2 cápsulas de gelatina.",
-          "**Prefere 1 cápsula vegana ao dia sem dióxido de titânio:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes), conferindo no carrinho se somar potes avulsos com frete compensa mais que os combos com Frete Grátis.",
+          "**Prefere 1 cápsula vegana ao dia e menor custo por pote na leitura atual:** vá de Bio Magnésio (270 mg de magnésio no frasco, com bisglicinato nos ingredientes e sem dióxido de titânio), conferindo tabela nutricional e alergênicos na embalagem ao receber.",
+          "**Quer o blend de três sais com tabela nutricional na página ou 2 potes:** vá de Trio Magnésio (bisglicinato, taurato e dimagnésio malato somando 210 mg em 2 cápsulas de gelatina), que também participa do kit Trio de Favoritos.",
           "**Tem alergia alimentar ou condição clínica:** não feche sem ler a embalagem física e alinhar forma e dosagem com médico ou nutricionista, sobretudo gestantes, lactantes, idosos e pessoas com restrição renal."
         ],
         "postParagraphs": [
@@ -359943,7 +360025,7 @@ const reviewsChunk2: unknown[] = [
           "title": "Antes de fechar a compra",
           "items": [
             "Confirme se você prefere 2 cápsulas de gelatina (Trio Magnésio, 210 mg) ou 1 cápsula vegana HPMC (Bio Magnésio, 270 mg).",
-            "Compare o total já com frete entre potes avulsos e combos antes de pagar, especialmente no Bio Magnésio.",
+            "Compare o total já com frete e o cálculo com cupom entre potes avulsos e combos antes de pagar.",
             "Ao receber o pedido, confira a tabela nutricional, a validade e a linha de alergênicos impressas na embalagem.",
             "Aplique o código EMCASA na Denavita no checkout e verifique o abatimento no resumo."
           ]
@@ -359970,7 +360052,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1493,
@@ -368836,6 +368918,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "maquiagem-natal-reveillon-oceane-biobio"
       }
     ],
     "decision": {
@@ -368852,7 +368937,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O BBS da BioBio é um bastão de 4,5 g para blush, batom e sombra. A ficha declara FPS 63 com filtros minerais e avisa que não substitui o protetor do rosto. Na Black Friday, a Amora saía por R$ 59,94 e as demais cores por R$ 84,92: a cor decide se o kit compensa. O EMCASABIOBIO dá 10% OFF."
+          "O BBS da BioBio serve para quem quer um bastão só de 4,5 g para blush, batom e sombra, por R$ 99,90 na tabela. A ficha declara FPS 63 com filtros minerais, mas ele não substitui o protetor do rosto. Antes de levar um kit, some os avulsos na cor escolhida; o EMCASABIOBIO dá 10% OFF."
         ]
       },
       {
@@ -368912,52 +368997,46 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "As cores do BBS e como escolher",
         "paragraphs": [
-          "A ficha diz que o BBS está \"disponível em 5 cores\": Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. O cadastro da loja tem mais duas, Tangerina e Tutti-frutti, que não estavam à venda na leitura de 28/11.",
+          "A ficha diz que o BBS está \"disponível em 5 cores\": Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. O cadastro da loja traz ainda Tangerina e Tutti-frutti, e a disponibilidade avulsa oscila: na leitura de 04/12 (Cyber Week), quatro cores estavam abertas para compra avulsa (Romã, Mamão Papaia, Pêssego Rosé e Amora), enquanto Cenoura Bronze aparecia dentro do combo de três unidades.",
           "A BioBio, que também aparece escrita como Bio Bio, não descreve o tom de cada cor na ficha. Para escolher, a página tem o \"Me ajuda a escolher\", que pergunta se a pele é clara, média ou escura e se você quer só um corado ou cor marcada no lábio, e um vídeo com as cinco cores. As fotos da página mostram cada cor em modelos de peles diferentes, na bochecha e no lábio. A ficha informa troca ou devolução em até 7 dias, o que pesa para quem escolhe a cor só pelo quiz e pelo vídeo."
         ],
         "comparisonTable": {
-          "caption": "Cores do BBS à venda e preço avulso na Black Friday da loja. O valor com o código é conta de 10%.",
+          "caption": "Preço de tabela e nota promocional lida em 04/12 nas cores à venda do BBS. O valor com o código é conta de 10%.",
           "headers": [
             "Cor",
-            "Avulso",
-            "Com EMCASABIOBIO",
-            "Entra no Leve 2?"
+            "Preço de tabela",
+            "Em 04/12 (Cyber Week)",
+            "Com EMCASABIOBIO (na campanha)"
           ],
           "rows": [
             [
+              "Romã",
+              "R$ 99,90",
+              "R$ 74,90",
+              "R$ 67,41"
+            ],
+            [
               "Mamão Papaia",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "Pêssego Rosé",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
-            ],
-            [
-              "Cenoura Bronze",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
-            ],
-            [
-              "Romã",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "Amora",
-              "R$ 59,94",
-              "R$ 53,95",
-              "Não"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem procura o blush BioBio Amora encontra a cor mais barata do BBS na campanha, mas ela fica fora do Leve 2, que pede \"uma cor cada, sem Amora\". A Dupla Make Prática e o Trio Essencial aceitam qualquer uma das cinco, a Amora inclusive.",
+          "Repare como a cor mais barata muda conforme a campanha: quem pesquisou o blush BioBio Amora na Black Friday (28/11) viu a Amora a R$ 59,94 contra R$ 84,92 nas demais; já na Cyber Week, a Romã assumiu o menor preço (R$ 74,90), enquanto o seletor Leve 2 saiu da página individual e permaneceu o combo fechado de três cores.",
           "A ficha ensina os três usos: no blush, aplicar nas maçãs do rosto e esfumar em direção às têmporas; no batom, construir a intensidade nos lábios; na sombra, aplicar na pálpebra móvel e esfumar com os dedos ou com pincel."
         ],
         "images": [
@@ -368981,65 +369060,53 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa e quando o kit compensa",
         "paragraphs": [
-          "Fizemos a conta com os preços da Black Friday da loja, lidos em 28/11: o kit só vale a pena quando a soma dos avulsos que você levaria sai mais cara. Como a Amora custa menos, ela inverte a conta da Dupla Make Prática, que junta a base em bastão e um BBS. Fora da campanha, a ficha risca R$ 99,90 em todas as cores; se os preços mudarem, a conta é a mesma: some os avulsos na cor que você quer e compare com o kit."
+          "O preço riscado de cada kit na BioBio é apenas a soma dos preços de tabela dos itens (R$ 239,80 na Dupla Make Prática e R$ 369,70 no Trio Essencial). Por isso, a regra perene antes de comprar é somar os avulsos na cor que você escolheu no dia e comparar com o valor do kit. Na nota datada de 04/12 abaixo, testamos a Dupla com Romã e o Trio Essencial direto no checkout:"
         ],
         "comparisonTable": {
-          "caption": "Avulsos contra kits, antes do código, com a base #100 a #500 a R$ 109,90. A #600 Cacau sai R$ 5,00 mais barata e não muda quem ganha.",
+          "caption": "Nota de 04/12 (Cyber Week): soma dos avulsos contra kits antes do código, com a Base FPS 33 a R$ 119,90 e o Pó FPS 42 a R$ 116,90.",
           "headers": [
             "O que você leva",
-            "Avulsos",
-            "Kit",
-            "Sai mais barato"
+            "Soma dos avulsos",
+            "Kit na vitrine",
+            "Quem saiu mais barato"
           ],
           "rows": [
             [
-              "Base e BBS em Mamão Papaia, Pêssego Rosé, Cenoura Bronze ou Romã",
-              "R$ 194,82",
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica): R$ 184,90",
-              "Dupla, por R$ 9,92"
+              "Base e BBS Romã",
+              "R$ 194,80",
+              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica): R$ 199,80",
+              "Avulsos, por R$ 5,00"
             ],
             [
-              "Base e BBS Amora",
-              "R$ 169,84",
-              "Dupla Make Prática: R$ 184,90",
-              "Avulsos, por R$ 15,06"
+              "Base e BBS em Mamão Papaia, Pêssego Rosé ou Amora",
+              "R$ 209,80",
+              "Dupla Make Prática: R$ 199,80",
+              "Dupla, por R$ 10,00"
             ],
             [
-              "Base, BBS e pó facial FPS 42",
-              "R$ 309,13",
-              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio): R$ 269,70",
-              "Trio, por R$ 39,43"
+              "Base, BBS Romã e pó facial FPS 42",
+              "R$ 311,70",
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio): R$ 299,70",
+              "Trio, por R$ 12,00"
             ],
             [
-              "Base, BBS Amora e pó facial FPS 42",
-              "R$ 284,15",
-              "Trio Essencial: R$ 269,70",
-              "Trio, por R$ 14,45"
-            ],
-            [
-              "Dois BBS de cores diferentes, sem Amora",
-              "R$ 169,84",
-              "Leve 2: R$ 159,80",
-              "Leve 2, por R$ 10,04"
-            ],
-            [
-              "Duas cores e a Amora",
-              "R$ 229,78",
-              "Leve 2 e Amora avulsa: R$ 219,74",
-              "Leve 2 e Amora, por R$ 10,04"
+              "Base, BBS (demais cores) e pó facial FPS 42",
+              "R$ 326,70",
+              "Trio Essencial: R$ 299,70",
+              "Trio, por R$ 27,00"
             ],
             [
               "Mamão Papaia, Pêssego Rosé e Cenoura Bronze",
-              "R$ 254,76",
+              "R$ 269,70 (a R$ 89,90 cada)",
               "[Combo de três BBS](https://biobio.com.br/products/combo-bbs-biobio-fps63-mamao-papaia-pessego-rose-e-cenoura-bronze): R$ 239,70",
-              "Combo, por R$ 15,06"
+              "Combo, por R$ 30,00"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o EMCASABIOBIO, os 10% entram sobre o total, e quem ganha em cada linha continua o mesmo. No nosso teste do [cupom BioBio](/cupons/biobio), o Trio Essencial caiu de R$ 269,70 para R$ 242,73 no resumo da compra. Pela mesma conta de 10%, a Dupla sai por R$ 166,41, o Leve 2 por R$ 143,82 e o combo de três por R$ 215,73. A soma do Leve 2 com uma Amora avulsa no mesmo carrinho é conta nossa, sem teste.",
-          "Segundo a página de cashback, a loja devolve 10% para a próxima compra em pedidos a partir de R$ 99,90, com 45 dias para usar, e isso vale junto com o cupom. É saldo para outra compra, não desconto do código; um BBS sozinho fica abaixo desse piso, e a página diz que o frete entra na soma. O frete sai por R$ 9,99 para todo o Brasil a partir de R$ 199 e é grátis no Sul e no Sudeste acima de R$ 279; a ficha fala em 3x sem juros no cartão.",
-          "Se você também vai escolher a base, os tons e o preço de cada um estão em [base BioBio em bastão](/reviews/base-biobio-bastao-cores)."
+          "Com o EMCASABIOBIO, os 10% entram sobre o total, mantendo quem ganha em cada linha. Nos testes reais no resumo da compra em 04/12, o [cupom BioBio](/cupons/biobio) baixou a Dupla Make Prática com Romã de R$ 199,80 para R$ 179,82 (enquanto os dois avulsos sairiam por R$ 175,32 na conta de 10%) e o Trio Essencial de R$ 299,70 para R$ 269,73; pela mesma conta de 10%, o combo de três BBS sai por R$ 215,73.",
+          "Segundo a página de cashback, a loja devolve 10% para a próxima compra em pedidos a partir de R$ 99,90 (com o frete entrando na soma), válidos por 45 dias, e o saldo pode ser usado junto com cupom. Um BBS avulso fica abaixo desse piso antes do frete. A loja anuncia frete grátis no Sul e no Sudeste acima de R$ 279 e parcelamento em até 3x sem juros no cartão.",
+          "Se você também vai escolher a base ou montar nécessaire de festa, veja os tons em [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e o guia de [maquiagem para o Natal e o réveillon com Océane e BioBio](/reviews/maquiagem-natal-reveillon-oceane-biobio)."
         ],
         "images": [
           {
@@ -369062,7 +369129,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Para quem o BBS compensa e como usar o código",
         "paragraphs": [
-          "O BBS faz sentido para quem quer um bastão só na bolsa para retocar a cor do rosto, dos lábios e dos olhos. Quem já ia levar a base sai melhor na Dupla, menos com a Amora: aí a base e o BBS avulsos saem por menos. Com o pó facial junto, o Trio ganha em qualquer cor. Quem quer as três cores do combo leva o combo; se uma das três for a Amora, o Leve 2 com a Amora avulsa sai por menos.",
+          "O BBS faz sentido para quem quer um bastão só na bolsa para retocar a cor do rosto, dos lábios e dos olhos. Para decidir entre avulso e kit, some sempre os itens separados na cor que você quer: quando um tom está com desconto avulso maior no dia, comprar separado pode bater a Dupla Make Prática, enquanto o Trio Essencial costuma levar vantagem para quem já ia incluir o pó facial.",
           "No site, escolha a cor ou o kit, vá ao resumo da compra em seguro.biobio.com.br e digite EMCASABIOBIO no campo Cupom (opcional), em Inserir cupom de desconto. Depois de Adicionar, a linha Cupom de desconto mostra os 10%. O [passo a passo do código](/reviews/cupom-biobio-como-usar) mostra cada tela."
         ],
         "bullets": [
@@ -369076,14 +369143,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O BBS da BioBio substitui o protetor solar? Não. A ficha diz que ele complementa o protetor do rosto, sem substituí-lo, e pede reaplicação a cada 2 horas.",
-          "Quais são as cores do BBS BioBio? A ficha lista cinco: Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. Tangerina e Tutti-frutti aparecem no cadastro da loja, mas não estavam à venda.",
+          "Quais são as cores do BBS BioBio? A ficha lista cinco: Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. Tangerina e Tutti-frutti também constam no cadastro, e as opções abertas para compra avulsa variam no seletor.",
           "Qual é o FPS do BBS BioBio? A ficha informa \"FPS 63 + UVA 24 (PPD 38%)\", com dióxido de titânio e óxido de zinco não nano.",
-          "Vale mais a Dupla Make Prática ou comprar separado? Depende da cor: com a Amora, a base e o BBS avulsos saíram R$ 15,06 mais baratos que a Dupla; nas outras cores, a Dupla saiu R$ 9,92 mais barata.",
+          "Vale mais a Dupla Make Prática ou comprar separado? Depende do desconto da cor no dia: o preço riscado do kit é só a soma dos itens, então vale somar a base e o BBS na cor escolhida antes de pagar. Quando uma cor entra em oferta avulsa maior (como a Romã na Cyber Week ou a Amora na Black Friday), os dois avulsos podem sair mais baratos que a Dupla.",
           "O EMCASABIOBIO vale no BBS? Vale: dá 10% OFF no BBS e nos kits. O cashback de 10% é regra da loja, para pedidos a partir de R$ 99,90, e segue valendo junto com o código."
         ]
       }
     ],
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1527,
@@ -369141,12 +369208,15 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-biobio-como-usar"
+      },
+      {
+        "slug": "po-translucido-biobio-fps-42"
       }
     ],
     "decision": {
       "takeIf": [
         "Você quer filtro só mineral, com óxido de zinco e dióxido de titânio não nano, para a rotina sem praia nem treino.",
-        "Você quer o tubo maior, de 50 g, e vai comprar em campanha: com o EMCASABIOBIO, o grama fica perto do fluido mineral da Ollie ou abaixo dele."
+        "Você prefere o tubo maior, de 50 g, e aproveita promoções com combo Leve 2 + EMCASABIOBIO, quando o grama pode cair abaixo do fluido mineral da Ollie."
       ],
       "skipIf": [
         "Você precisa de protetor resistente à água e ao suor: a própria BioBio declara que o Sunnature Facial não resiste.",
@@ -369157,13 +369227,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Sunnature Facial FPS 30 da BioBio vem em tubo de 50 g, com filtros só minerais e não nano, e não resiste à água. Na Ollie, o fluido mineral declara FPS 50 e resistência à água; os bastões FPS 95 têm filtro misto. Por grama, a Ollie ganha na tabela, e o EMCASABIOBIO virou a conta na Black Friday."
+          "Para quem quer filtro só mineral e não nano no dia a dia, o Sunnature Facial FPS 30 da BioBio, em tubo de 50 g, mas ele não resiste à água. Para praia ou treino, a Ollie: o fluido mineral FPS 50 resiste à água. Na tabela, a Ollie sai mais barata por grama, mesmo com os 10% do EMCASABIOBIO."
         ]
       },
       {
         "heading": "Os protetores faciais da BioBio e da Ollie lado a lado",
         "paragraphs": [
-          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto, o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
+          "A comparação fica no protetor facial de uso diário para adulto: o Sunnature Facial FPS 30 da BioBio contra os quatro protetores de rosto de uso diário da Ollie. Ficaram de fora o infantil em bastão, o hidratante labial, o pó compacto (comparado com o pó da BioBio em [pó translúcido BioBio FPS 42](/reviews/po-translucido-biobio-fps-42)), o corretivo em bastão, o bastão 3 em 1 e os kits da Ollie, além do Kids FPS 50 da BioBio, que está em [Protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom).",
           "A tabela traz o que cada ficha declara, com os nomes dos filtros escritos como cada loja escreve."
         ],
         "comparisonTable": {
@@ -369250,22 +369320,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço por grama no preço de tabela e no do dia",
         "paragraphs": [
-          "Fizemos a conta com os preços lidos em 28/11, último dia da Black Friday da BioBio. A BioBio riscava R$ 139,90 e vendia o tubo por R$ 111,92, ou R$ 99,90 cada no Leve 2. A Ollie mostrava os produtos 15% abaixo do preço normal; a faixa do site falava em 30% OFF acima de R$ 250, que não entra na conta abaixo."
+          "A conclusão segue o preço de tabela das duas marcas, com a leitura promocional de 04/12 registrada ao lado como nota datada. Na tabela cheia, a BioBio marca R$ 139,90 no tubo de 50 g e a Ollie marca R$ 99,00 no Mineral Fluido de 40 g. Já em 04/12 (Cyber Week na BioBio e Sun Friday de 15% OFF na Ollie), a BioBio vendia 1 unidade a R$ 125,90 ou o Leve 2 a R$ 219,80 (R$ 109,90 por tubo), e testamos o Leve 2 no checkout com o EMCASABIOBIO."
         ],
         "comparisonTable": {
-          "caption": "Preço por grama (por ml no Glow). O EMCASABIOBIO só vale na BioBio; os 10% são conta nossa.",
+          "caption": "Preço por grama (por ml no Glow) na tabela cheia e na leitura de 04/12. O EMCASABIOBIO vale só na BioBio.",
           "headers": [
             "Produto",
             "Preço de tabela",
-            "Preço em 28/11",
+            "Leitura em 04/12",
             "Com o EMCASABIOBIO"
           ],
           "rows": [
             [
               "BioBio Sunnature Facial, 50 g",
               "R$ 2,80/g",
-              "R$ 2,24/g (Leve 2: R$ 2,00/g)",
-              "R$ 2,52/g na tabela; R$ 2,01/g em 28/11; R$ 1,80/g no Leve 2"
+              "R$ 2,52/g (Leve 2: R$ 2,20/g)",
+              "R$ 2,52/g na tabela; R$ 2,27/g avulso em 04/12; R$ 1,98/g no Leve 2 testado"
             ],
             [
               "Ollie Mineral Fluido, 40 g",
@@ -369294,8 +369364,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama, mesmo com os 10% do código na BioBio: R$ 2,48 contra R$ 2,52. Em 28/11, sem código e levando um tubo, a Ollie seguiu na frente, por R$ 0,14 o grama; no Leve 2, a BioBio já saía a R$ 2,00, e com o EMCASABIOBIO o tubo avulso passou a R$ 2,01. Os bastões, de 15 e 17 g, custam bem mais por grama.",
-          "O [cupom BioBio](/cupons/biobio) soma com o preço da campanha e com o cashback da loja: segundo a página de cashback, a BioBio devolve 10% para a próxima compra em pedidos a partir de R$ 99,90, com 45 dias para usar. Esse valor vira saldo para outra compra e não entra no desconto do código. Na campanha, a ficha informava frete de R$ 9,99 para todo o Brasil a partir de R$ 199 e grátis no Sul e no Sudeste acima de R$ 279; na Ollie, a faixa do site falava em frete grátis acima de R$ 118."
+          "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama mesmo com os 10% do código na BioBio: R$ 2,48/g contra R$ 2,52/g. Na nota de 04/12, comprando uma unidade só, a Ollie também ficou abaixo (R$ 2,10/g contra R$ 2,27/g na BioBio com código); a BioBio só virou para R$ 1,98/g no Leve 2 com o EMCASABIOBIO comprovado no checkout (R$ 219,80 por R$ 197,82 antes do frete, o que exige desembolso maior para levar dois tubos. No pico da Black Friday, em 28/11, um tubo avulso havia chegado a R$ 2,01/g). Os bastões, de 15 e 17 g, custam bem mais por grama.",
+          "O [cupom BioBio](/cupons/biobio) soma com a promoção, com o Leve 2 e com o cashback da loja: segundo a página oficial de cashback, pedidos a partir de R$ 99,90 (com o frete contando) devolvem 10% como saldo para a próxima compra, válido por 45 dias. Na BioBio, o frete anunciado é grátis no Sul e no Sudeste acima de R$ 279 e o parcelamento vai até 3x sem juros; na Ollie, a barra do site anunciava frete grátis acima de R$ 118 e até 6x sem juros."
         ],
         "links": [
           {
@@ -369308,7 +369378,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual escolher e como usar o código",
         "paragraphs": [
-          "Para a rotina sem água nem suor, com filtro só mineral e não nano, o Sunnature Facial da BioBio entrega o tubo maior e, em campanha com o código, um grama que empata com o do fluido da Ollie ou fica abaixo. Para treino, praia ou FPS mais alto, a Ollie tem o Mineral Fluido, só mineral e resistente, e os bastões FPS 95, de filtro misto e grama mais caro.",
+          "Para a rotina sem água nem suor, com filtro só mineral e não nano e tubo maior de 50 g, o Sunnature Facial representa a proposta da BioBio, embora custe mais por grama na tabela cheia (só baixando do fluido da Ollie em ofertas como o Leve 2 somado ao código). Para treino, praia, FPS 50 resistente à água ou menor preço por grama avulso, o Mineral Fluido da Ollie leva vantagem, enquanto os bastões FPS 95 entregam formato prático com filtro misto e grama mais caro.",
           "No site da BioBio, coloque o protetor no carrinho, vá ao resumo da compra em seguro.biobio.com.br e digite EMCASABIOBIO no campo Cupom (opcional). Depois de Adicionar, a linha Cupom de desconto mostra os 10%. O [passo a passo do código](/reviews/cupom-biobio-como-usar) mostra cada tela."
         ],
         "bullets": [
@@ -369324,12 +369394,12 @@ const reviewsChunk2: unknown[] = [
           "O protetor facial da BioBio é mineral? É. A ficha do Sunnature Facial FPS 30 declara óxido de zinco e dióxido de titânio não nano como filtros, sem filtro químico.",
           "O protetor em bastão da Ollie é mineral? O Bastão Incolor FPS 95 não é: a composição junta dióxido de titânio e quatro filtros químicos. O protetor só mineral da Ollie é o Mineral Fluido FPS 50.",
           "O Sunnature Facial da BioBio resiste à água? Não. A BioBio declara que ele não resiste à água e pede reaplicação depois de suor ou banho.",
-          "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie. No preço da Black Friday, com o EMCASABIOBIO, o Sunnature da BioBio saiu a R$ 2,01 o grama, contra R$ 2,10 do fluido da Ollie.",
+          "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie vence mesmo após os 10% do EMCASABIOBIO na BioBio (R$ 2,48/g contra R$ 2,52/g). Em promoção, comprando uma unidade a Ollie seguiu mais barata na leitura mais recente, e a BioBio só ficou abaixo no combo Leve 2 somado ao código no checkout.",
           "O EMCASABIOBIO vale no protetor solar? Vale: dá 10% OFF no Sunnature Facial. O cashback de 10% é regra da loja, para pedidos a partir de R$ 99,90, e segue valendo junto com o código."
         ]
       }
     ],
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1537,
@@ -386425,7 +386495,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Festa, pele e tom: o que decide a base",
         "paragraphs": [
           "O tom da pele decide a base antes do nome da linha. Nas duas lojas, é na ficha de cada produto que se confere o tom antes de pagar.",
-          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. A BioBio vende a base em bastão em seis tons. O link de cada produto leva à lista de tons."
+          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. Na BioBio, o seletor da base em bastão lista oito tons, com seis descritos na página “Encontre seu tom”. O link de cada produto leva à lista de tons."
         ],
         "images": [
           {
@@ -386456,7 +386526,7 @@ const reviewsChunk3: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços exibidos na releitura de 03/12; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+          "caption": "Preços exibidos nas releituras de 03/12 (Océane) e 04/12 (BioBio); não usamos o preço riscado. O que está entre aspas vem da ficha da loja.",
           "headers": [
             "Produto",
             "Loja",
@@ -386485,13 +386555,13 @@ const reviewsChunk3: unknown[] = [
             [
               "Base Multifuncional em Bastão com Protetor FPS 33, 14 g",
               "BioBio",
-              "R$ 109,90",
+              "R$ 119,90",
               "“FPS 33 e UVA 25”; “Toque seco”"
             ],
             [
               "Protetor Solar 100% Físico e Mineral FPS 30, 50 g",
               "BioBio",
-              "R$ 111,92",
+              "R$ 125,90",
               "“FPS 30 e UVA 16”; “Toque seco”"
             ],
             [
@@ -386503,7 +386573,7 @@ const reviewsChunk3: unknown[] = [
             [
               "Pó Translúcido Facial Sunnature FPS 42",
               "BioBio",
-              "R$ 114,31",
+              "R$ 116,90",
               "Na página da base, a loja diz que ele “reaplica a proteção sem desmanchar a maquiagem”"
             ]
           ]
@@ -386599,7 +386669,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Código e conta: uma loja de cada vez",
         "paragraphs": [
           "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
-          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos — confira sempre o total entregue na sacola. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+          "Em conta de um item só na leitura promocional, o pó FPS 42 da BioBio, de R$ 116,90 (tabela R$ 129,90), sai por R$ 105,21 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos: confira sempre o total entregue na sacola. Para os dados de cada marca, veja [a Océane é boa?](/reviews/oceane-e-boa) e [BioBio Cosméticos é boa?](/reviews/biobio-e-boa)."
         ],
         "comparisonTable": {
           "headers": [
@@ -386644,12 +386714,12 @@ const reviewsChunk3: unknown[] = [
           "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
           "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
           "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na sacola e também somou ao progressivo de três itens selecionados; como o mínimo de frete grátis e brindes conta depois dos descontos, confira o total na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
-          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
+          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio descreve seis dos oito tons listados no seletor da base (os dois mais escuros seguiam indisponíveis na última leitura).",
           "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1619,
@@ -388478,8 +388548,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
-    "imageAlt": "Pote de BCAA 2400 com 100 tabletes e pote de 9EAA de 300 g sabor limão, da Black Skull, ao lado do painel verde com o logo da marca.",
+    "image": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+    "imageAlt": "Frasco preto de BCAA 2400 e pote preto de 9EAA da Black Skull, em fotos oficiais sobre bases claras. O painel pergunta “BCAA 2400 ou 9EAA?” e mostra o cupom CECILIA10.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "decision": {
@@ -388713,8 +388783,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
-    "imageAlt": "Potes de 60 e de 120 tabletes do termogênico Thermo Flame, da Black Skull, ao lado do painel verde com o logo da marca.",
+    "image": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+    "imageAlt": "Potes pretos de Thermo Flame da Black Skull de 60 e 120 tabletes, em duas fotos oficiais, um de frente e o outro sobre uma base clara. A capa pergunta “Thermo Flame, 60 ou 120 tabletes?” e mostra o cupom CECILIA10.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "decision": {
@@ -389826,8 +389896,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
-    "imageAlt": "Pote do pré-treino Hórus Elite 390 g da Max Titanium, sabor Red Explosion, de frente, ao lado do painel verde com o logo da marca.",
+    "image": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+    "imageAlt": "Pote vermelho de Hórus Elite Red Explosion da Max Titanium, com o rótulo à vista. A capa pergunta “Hórus Elite, quanta cafeína tem?” e mostra o cupom MAX10EMCASACOMCECILIA.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -390167,8 +390237,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
-    "imageAlt": "Pote de 900 g do 100% Whey da Max Titanium, sabor baunilha, ao lado do pote de creatina de 300 g da mesma marca.",
+    "image": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+    "imageAlt": "Refil azul de 100% Whey de baunilha e pote de creatina Creapure de 250 g da Max Titanium. A capa pergunta “Max Titanium ou Dark Lab?” e mostra o cupom MAX10EMCASACOMCECILIA.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -390626,8 +390696,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
-    "imageAlt": "Potes de 300 g do pré-treino Epic da Probiótica nos sabores Melancia e Tipo Energético. A capa mostra o logo Probiótica e o cupom PRO10EMCASACOMCECILIA até 10% OFF.",
+    "image": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+    "imageAlt": "Pote azul de 300 g do pré-treino Epic da Probiótica sabor Limão. A capa pergunta “Pré-treino Epic, quanto custa cada dose?” e mostra o cupom PRO10EMCASACOMCECILIA.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "decision": {
@@ -390822,8 +390892,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia de presente de Natal para namorado ou marido, com o nome das lojas",
+    "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+    "imageAlt": "Frasco de Bold Homme da Barbour’s, modelo em camiseta clara da BAW e garrafa térmica Urban preta da Gocase. Os logos identificam as três marcas no guia de Natal para namorado ou marido.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -391131,8 +391201,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia de presente de Natal para criança de 1 a 3 anos, com o cupom EMCASACOMCECILIA",
+    "image": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+    "imageAlt": "Super Cafeteria de madeira com acessórios coloridos e brinquedo Aramado Foguete visto de cima, em fotos da Cola e Decora. O painel diz “Natal para crianças de 1 a 3 anos” e mostra o cupom EMCASACOMCECILIA.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -391413,8 +391483,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia de presente de Natal para avó e pais idosos, com o nome das lojas",
+    "image": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+    "imageAlt": "Modelo abraçada ao cobertor Cozy da I Wanna Sleep e cafeteira vermelha Mini Me 2.0 da Dolce Gusto rodeada de cápsulas. Os logos identificam as marcas no guia de Natal para avó e pais idosos.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -391744,8 +391814,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia de presente de Natal para adolescente, com o nome das lojas",
+    "image": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+    "imageAlt": "Camiseta preta da BAW vestida por modelo, capinha clara da Gocase e kit Ameixa da Pink Cheeks com balm e Lip Case laranja. Cada foto aparece junto do logo da marca no guia de Natal para adolescentes.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -396283,8 +396353,8 @@ const reviewsChunk3: unknown[] = [
     "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v1.webp",
-    "imageAlt": "Três kits de presente da Océane: presilha rosa com mini esponja, Minis Edition de blush e iluminador em bastão e trio de batons em miniatura, ao lado do painel verde com o logo da loja e o cupom EMCASA.",
+    "image": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v2.webp",
+    "imageAlt": "Kit Maquiagens Minis da Océane com nécessaire e, na outra foto de catálogo, uma mão sobre os batons do Trio Minis Edition. O painel traz a chamada “Kits de Natal da Océane” e o cupom EMCASA.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -399431,8 +399501,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-04",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-capa.webp",
-    "imageAlt": "Frasco vermelho da máscara em spray Absolut One, da Prohall, em foto da marca. O painel verde traz o logo da Prohall, a pergunta “Absolut One: para que serve e como usar?” e o cupom CECILIAMC com até 10% OFF.",
+    "image": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+    "imageAlt": "Modelo segura o spray Absolut One da Prohall ao lado do cabelo. Outra foto mostra o frasco vermelho da máscara em spray. O painel pergunta “Absolut One, como usar?” e mostra o cupom CECILIAMC.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -399754,8 +399824,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-04",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/prohall/prohall-tem-formol-capa.webp",
-    "imageAlt": "Frascos de 1 litro da Select One e da Burix One, da Prohall, em fotos da marca. O painel verde traz o logo da Prohall, a pergunta “Progressiva tem formol?” e o cupom CECILIAMC com até 10% OFF.",
+    "image": "/images/reviews/prohall/prohall-tem-formol-hero-pt-v2.webp",
+    "imageAlt": "Frasco branco de Select One e pote branco com rótulo verde de BTX Blend Repair, da Prohall. O painel pergunta “Progressiva tem formol?” e mostra o cupom CECILIAMC.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -399938,8 +400008,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-04",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/prohall/prohall-ou-borabella-capa.webp",
-    "imageAlt": "Frasco de 1 litro da Select One, da Prohall, entre cocos, em foto da marca. O painel verde traz o logo da Prohall, a pergunta “Select One ou Não Chore Mais?” e até 10% OFF na Prohall.",
+    "image": "/images/reviews/prohall/prohall-ou-borabella-hero-pt-v2.webp",
+    "imageAlt": "Frasco Select One da Prohall, em recorte de foto de catálogo com detalhes em azul. O painel pergunta “Prohall ou Borabella?” e mostra o cupom CECILIAMC.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -400139,6 +400209,284 @@ const reviewsChunk3: unknown[] = [
           "Posso passar em cabelo descolorido? A Select One serve para descolorido e platinado, com prancha de no máximo 180 °C nesse caso. Pela página da Não Chore Mais, o loiro vai só até o tom 8: descolorido mais claro que isso fica fora dela.",
           "Posso aplicar em casa? Não, pela indicação das duas. A Prohall diz que a Select One não é para uso em casa, e a Borabella indica protocolo profissional.",
           "Grávida pode usar? Se estiver grávida ou amamentando, fale com o seu médico antes."
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": 1665,
+    "slug": "po-translucido-biobio-fps-42",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "4 de dezembro de 2026",
+    "publishedAtISO": "2026-12-04",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASABIOBIO",
+    "affiliate": "biobio",
+    "type": "Guia de Produto",
+    "title": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
+    "seoTitle": "Pó translúcido BioBio FPS 42 é bom? Substitui o protetor?",
+    "description": "O pó translúcido BioBio FPS 42 tem 4 g de pó solto com filtros minerais não nano, para retocar. Não substitui o protetor da manhã e custa mais por grama que os da Ollie.",
+    "metaDescription": "EMCASABIOBIO dá 10% OFF no Pó Translúcido BioBio FPS 42. Ele reforça o protetor da manhã, não substitui, e custa mais por grama que os pós da Ollie.",
+    "image": "/images/reviews/biobio/po-translucido-biobio-fps-42-capa.webp",
+    "imageAlt": "Pote do pó translúcido BioBio no centro de uma foto da marca, entre um bastão de BBS e a base em bastão. O painel verde traz o logo da BioBio, a pergunta «Pó com FPS substitui o protetor?» e o cupom EMCASABIOBIO.",
+    "cta": {
+      "text": "O pó está na página da BioBio. O código EMCASABIOBIO entra no resumo da compra, no campo Cupom (opcional), e o resumo mostra os 10% abatidos.",
+      "label": "Ver o pó na BioBio",
+      "url": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as informações do site oficial da BioBio e do site da Ollie; ninguém da equipe usou os produtos. Somos parceiros da BioBio e podemos receber comissão pelo cupom; a Ollie não é parceira.",
+    "relatedArticles": [
+      {
+        "slug": "protetor-solar-biobio-e-bom"
+      },
+      {
+        "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "protetor-solar-mineral-ou-quimico-rotulo"
+      },
+      {
+        "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "cupom-biobio-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer um retoque em pó com FPS 42 e filtro só mineral, não nano, por cima da maquiagem ou do protetor da manhã.",
+        "Você já compra na BioBio, no Leve 2 ou num kit, e quer o pó no mesmo pedido com a base e o BBS."
+      ],
+      "skipIf": [
+        "Você vai à praia, à piscina ou ao treino: a página não declara resistência à água nem ao suor.",
+        "Você quer o pó como protetor da manhã: a própria BioBio diz que ele não substitui esse passo.",
+        "Você quer o grama mais barato: os dois pós da Ollie custam menos por grama na tabela."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para retocar a maquiagem e complementar a proteção, sim; para substituir o protetor da manhã, não, e a própria BioBio diz isso. O pote tem 4 g de pó solto com filtros minerais não nano, e os dois pós da Ollie custam menos por grama. Na BioBio, o EMCASABIOBIO dá 10% OFF."
+        ]
+      },
+      {
+        "heading": "Substitui o protetor solar? O que a BioBio diz",
+        "paragraphs": [
+          "A página do pó responde a dúvida com a frase da própria marca: o pó é um reforço para reaplicar a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
+          "Por isso, o pó entra depois do protetor, não no lugar dele. Se você ainda não escolheu o seu, veja [protetor solar BioBio é bom?](/reviews/protetor-solar-biobio-e-bom) e [protetor mineral ou químico: como ler o rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo).",
+          "A BioBio também fala em reaplicação: a página lembra que a orientação geral é reaplicar o protetor a cada 2 horas. Use o pó para retocar a maquiagem; para reaplicar o protetor solar, siga o rótulo do protetor. A página diz que, na pele muito oleosa, o retoque serve para o brilho, e que nenhum pó segura a oleosidade o dia inteiro sem retoque.",
+          "Um detalhe pesa mais que o resto: a página não declara resistência à água nem ao suor. Para praia, piscina ou treino, o pó não é a escolha."
+        ],
+        "emphasis": "Pense no pó como item de bolsa: o protetor vai de manhã, antes de sair, e o pó fica para retocar a zona T no meio do dia, sem desmanchar a maquiagem."
+      },
+      {
+        "heading": "Pote, esponja, composição e o cuidado com o excesso",
+        "paragraphs": [
+          "São 4 g de pó solto e fino, num pote compacto com espelho na tampa e esponja embutida. Não vem pincel. A cor é uma só, translúcida, e a BioBio diz que o pó foi feito para selar a maquiagem sem pesar.",
+          "Os filtros são óxido de zinco e dióxido de titânio, e a lista diz que são não nano. A base é caulim e sílica, sem talco. Entre os outros itens estão niacinamida, vitamina E (tocoferol), extratos de algas e Óleo de Lavandin. A marca diz que 88% dos ingredientes são de origem natural e declara proteção contra a luz azul.",
+          "Quem reage a óleo essencial ou a fragrância precisa olhar esse item antes de comprar: o Óleo de Lavandin está na lista.",
+          "Sobre o acabamento, a BioBio escreve que, por ter filtros minerais, o pó pode esbranquiçar quando vai em excesso. A orientação dela é dar dois toques leves no dorso da mão antes de aplicar e construir em camadas finas. Para a pele muito oleosa, ela pede retoque na zona T no meio do dia."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/cupom-biobio-primeira-compra-base-bbs-po.webp",
+            "alt": "O pó translúcido Sunnature FPS 42 da BioBio ao lado da base em bastão e de um BBS da marca",
+            "caption": "O pó com a base e o BBS, na linha de maquiagem com FPS da BioBio. Foto: BioBio.",
+            "href": "https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "BioBio ou Ollie: os pós com FPS lado a lado",
+        "paragraphs": [
+          "A Ollie tem dois pós com FPS. A tabela traz só o que cada página declara. A Ollie não é parceira, então não há link, cupom nem foto dela aqui."
+        ],
+        "comparisonTable": {
+          "caption": "O que cada página declara. A coluna de filtros é a leitura da lista de ingredientes.",
+          "headers": [
+            "Pó",
+            "Formato e conteúdo",
+            "FPS e UVA",
+            "Filtros e talco",
+            "Água e suor"
+          ],
+          "rows": [
+            [
+              "BioBio Sunnature FPS 42",
+              "Pó solto, pote com espelho e esponja, 4 g",
+              "FPS 42, UVA 14",
+              "Só minerais não nano; sem talco",
+              "Não declara"
+            ],
+            [
+              "Ollie Pó Translúcido Facial FPS 30",
+              "Pó solto, pote com esponja, 5 g; 1 cor",
+              "FPS 30, FPUVA 10",
+              "Só minerais; sem talco",
+              "Declara resistência à água"
+            ],
+            [
+              "Ollie Pó Compacto Ultrafino FPS 50",
+              "Pó prensado com espelho, 10 g; 6 tons com cor",
+              "FPS 50; FPUVA não informado",
+              "Filtros químicos (octinoxato e octissalato); tem talco",
+              "Declara resistência à água e ao suor"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Entre os dois pós translúcidos, a BioBio declara FPS 42 e a Ollie, FPS 30, ambos com filtro mineral. O compacto com cor da Ollie declara FPS 50, com filtro químico e talco. Para o protetor líquido e em bastão da Ollie, a comparação está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
+        ]
+      },
+      {
+        "heading": "Preço por grama: os dois pós da Ollie custam menos",
+        "paragraphs": [
+          "Os três pós têm conteúdos diferentes, 4 g, 5 g e 10 g, e o preço por grama ajuda a comparar quanto você paga pela mesma quantidade de pó. A conta principal usa o preço de tabela, e a oferta do dia entra numa coluna à parte, datada."
+        ],
+        "comparisonTable": {
+          "caption": "Preço de tabela de cada página e o preço que ela mostrava em 4 de dezembro. O código só vale na BioBio.",
+          "headers": [
+            "Pó",
+            "Preço de tabela",
+            "Por grama na tabela",
+            "Página em 4 de dezembro",
+            "Com EMCASABIOBIO na oferta"
+          ],
+          "rows": [
+            [
+              "BioBio Sunnature FPS 42, 4 g",
+              "R$ 129,90",
+              "R$ 32,48",
+              "R$ 116,90",
+              "R$ 105,21 (R$ 26,30 o grama)"
+            ],
+            [
+              "Ollie Translúcido FPS 30, 5 g",
+              "R$ 119,00",
+              "R$ 23,80",
+              "R$ 101,15 (R$ 20,23 o grama)",
+              "Não se aplica"
+            ],
+            [
+              "Ollie Compacto Ultrafino FPS 50, 10 g",
+              "R$ 119,00",
+              "R$ 11,90",
+              "R$ 101,15 (R$ 10,12 o grama)",
+              "Não se aplica"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "No preço de tabela, os dois pós da Ollie custam menos por grama que o da BioBio: R$ 23,80 o grama do translúcido e R$ 11,90 o do compacto, contra R$ 32,48 do pó da BioBio. Mesmo com o EMCASABIOBIO aplicado sobre a tabela, o grama da BioBio fica em R$ 29,23.",
+          "A Ollie declara resistência à água no translúcido e no compacto, e a BioBio não declara. Essa diferença pesa tanto quanto o preço para quem vai suar ou entrar na água."
+        ]
+      },
+      {
+        "heading": "Avulso, Leve 2 e kits, com o EMCASABIOBIO",
+        "paragraphs": [
+          "O código entra no resumo da compra, no campo Cupom (opcional). O passo a passo está no [cupom BioBio](/cupons/biobio) e no [guia de como usar o código](/reviews/cupom-biobio-como-usar). Ele vale no pó avulso, no Leve 2 e nos kits."
+        ],
+        "simulator": {
+          "title": "Três compras com o EMCASABIOBIO, a 10%",
+          "scenarios": [
+            {
+              "label": "Um pó avulso",
+              "lines": [
+                {
+                  "label": "Pó Translúcido FPS 42, 4 g, na página do dia",
+                  "value": "R$ 116,90"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 11,69",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 105,21",
+              "note": "Sai a R$ 26,30 o grama."
+            },
+            {
+              "label": "Dois pós no Leve 2",
+              "lines": [
+                {
+                  "label": "2 × Pó Translúcido FPS 42, R$ 109,90 cada",
+                  "value": "R$ 219,80"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 21,98",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 197,82",
+              "note": "Cada pó sai a R$ 98,91 e a R$ 24,73 o grama, o menor preço do pó da BioBio."
+            },
+            {
+              "label": "Trio Essencial",
+              "lines": [
+                {
+                  "label": "Base em bastão, BBS e Pó Translúcido",
+                  "value": "R$ 299,70"
+                },
+                {
+                  "label": "EMCASABIOBIO (10%)",
+                  "value": "− R$ 29,97",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "Total com o código",
+              "totalValue": "R$ 269,73",
+              "note": "Os três avulsos somam R$ 311,70 com o BBS Romã e R$ 326,70 nas outras cores."
+            }
+          ]
+        },
+        "postParagraphs": [
+          "Os kits saem mais baratos que as peças avulsas no mesmo dia. A Dupla Essencial, com base e pó, sai a R$ 219,80, contra R$ 236,80 comprando os dois separados. Para a base e o BBS, veja o [guia da base em bastão](/reviews/base-biobio-bastao-cores) e o [guia do BBS](/reviews/bbs-biobio-blush-batom-sombra-fps-63).",
+          "A BioBio parcela em até 3x sem juros no cartão e tem frete grátis no Sul e no Sudeste acima de R$ 279. Ela também devolve 10% em pedidos a partir de R$ 99,90, como saldo para a próxima compra, com 45 dias para usar; o saldo pode entrar junto com o cupom na mesma compra."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/base-biobio-bastao-cores-trio-essencial.webp",
+            "alt": "A base em bastão, o BBS e o Pó Translúcido da BioBio reunidos no Trio Essencial",
+            "caption": "O Trio Essencial: base em bastão, BBS e o pó. Foto: BioBio.",
+            "href": "https://biobio.com.br/products/trio-essencial-biobio",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O pó translúcido BioBio substitui o protetor solar? Não. A própria BioBio diz que o pó reforça a proteção por cima da maquiagem, e a proteção do dia vem do protetor que você passa de manhã.",
+          "O pó BioBio resiste à água ou ao suor? A página não declara resistência à água nem ao suor, então ele não é para praia, piscina ou treino.",
+          "Ele pode deixar a pele esbranquiçada? A BioBio diz que, por ter filtros minerais, o pó pode esbranquiçar quando vai em excesso. Dê dois toques leves no dorso da mão antes de aplicar e construa em camadas finas.",
+          "Tem óleo essencial na fórmula? Tem: Óleo de Lavandin, na lista de ingredientes. Quem reage a óleo essencial ou a fragrância deve ler a composição antes de comprar.",
+          "Qual sai mais barato por grama, o pó da BioBio ou o da Ollie? Na tabela, os dois pós da Ollie custam menos: R$ 23,80 e R$ 11,90 o grama, contra R$ 32,48 do pó da BioBio."
         ]
       }
     ],
