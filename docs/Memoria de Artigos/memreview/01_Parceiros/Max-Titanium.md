@@ -35,6 +35,18 @@ Pagamento, frete e brindes publicados pela loja (relidos em `2026-11-30`, ver [[
 - **Brindes (`/politica-de-brindes`):** *"O recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento"*, devendo estar selecionado no carrinho e sem troca salvo defeito (no teste de `30/11`, `R$ 203,19` → `R$ 185,04` com o código removeu automaticamente o brinde de mínimo `R$ 199,90`).
 - **Parcelamento e Pix (faixa superior do site):** até `6x sem juros` (número de parcelas nos cards varia conforme o valor do item) e Pix/boleto com anúncio de `até 5% OFF` (`3% OFF` nos suplementos e `5% OFF` nos acessórios verificados em `30/11`). Programa **Elite Member** (`/politicas/politica-elite-member`): `4%` a `8%` de cashback válido por `60 dias`, teto de `20%` do pedido seguinte, não cumulativo com o desconto de Pix.
 
+## Teste de 05/12/2026
+
+Valores do handoff colado pelo Bruno em 05/12/2026 (teste de outra sessão, não refeito por esta), aplicados em
+`/cupons/max-titanium`: no carrinho do site oficial, o Top Whey 3W + Sabor 900 g em promoção caiu de R$ 189,00 para
+R$ 172,25 (menos R$ 16,75); o Kit 2x Whey Pro 1 kg em oferta relâmpago, de R$ 169,80 para R$ 166,40; a Creatina 1 kg,
+de R$ 119,90 para R$ 117,50 no cartão (R$ 113,98 à vista no Pix no minicarrinho). O valor do Kit 2x Whey Pro de 01/12
+(R$ 189,90 por R$ 173,08) saiu da página. A página passou a dizer que o brinde depende do valor final pago depois do
+cupom, do Pix e dos demais descontos (`/politica-de-brindes`), ganhou o `paymentPerks` de até 6x sem juros e a linha
+do Pix em "O que acumula" cita o desconto à vista no Pix, no boleto ou em 1x no cartão, que chega a 5% conforme o item (o teste
+barra "até X%" e a frase do Pix no `paymentPerks`, por isso ela não entrou lá como o handoff pedia). Entraram nos
+relacionados o Hórus Elite, a barra de proteína, Max Titanium ou Dark Lab e Adaptogen ou Max Titanium.
+
 ---
 
 ## 2. Fatos Oficiais & Catálogo (Estáveis)

@@ -2327,7 +2327,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'suplementos no site oficial da Max Titanium',
     longDescription:
-      'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. O brinde continua se o valor final atingir o mínimo da faixa do brinde.',
+      'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. O brinde do carrinho depende do valor final pago depois do cupom, do Pix e dos demais descontos.',
     metaTitle: 'Cupom Max Titanium: MAX10EMCASACOMCECILIA até 10%',
     // Sem mês: com ele o título vai a 60 caracteres e ~708 px, e o corte do Google (~610 px) comeria o percentual.
     metaTitleMonth: false,
@@ -2338,16 +2338,19 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Conforme regras da loja',
     shipping: 'Frete grátis a partir de um mínimo por região, segundo a política de frete da loja: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte; o valor conta depois do cupom',
     combinable:
-      'Soma com as promoções vigentes e vale com todas as formas de pagamento. Brindes dependem do valor final do pedido',
+      'Soma com as promoções vigentes e vale com todas as formas de pagamento. O brinde depende do valor final pago depois do cupom, do Pix e dos demais descontos',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional; o brinde do carrinho continua enquanto o valor final pago, depois do cupom e do desconto do Pix, ficar acima do mínimo da faixa do brinde' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, que varia por produto e chega a 5%' },
+      { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto à vista no Pix, no boleto ou em 1x no cartão, que chega a 5% conforme o item' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte, depois do cupom' },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    paymentPerks: [
+      'Até 6x sem juros no cartão, com o número de parcelas conforme o valor do produto',
+    ],
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Aplicamos o MAX10EMCASACOMCECILIA no Kit 2x Whey Pro 1 kg, sabor chocolate. O subtotal promocional de R$ 189,90 caiu para R$ 173,08, com R$ 16,82 de desconto. O minicarrinho também mostrava R$ 167,89 à vista no Pix. A etapa de pagamento exige identificação.',
+      'Aplicamos o MAX10EMCASACOMCECILIA no carrinho do site oficial: o Top Whey 3W + Sabor 900 g em promoção caiu de R$ 189,00 para R$ 172,25 (menos R$ 16,75), o Kit 2x Whey Pro 1 kg em oferta relâmpago caiu de R$ 169,80 para R$ 166,40 e a Creatina 1 kg passou de R$ 119,90 para R$ 117,50 no cartão (R$ 113,98 à vista no Pix no minicarrinho).',
     aboutBrand:
       'A Max Titanium é uma marca brasileira de suplementos alimentares, com linha de whey protein, creatina, pré-treinos, aminoácidos e snacks proteicos vendidos no site oficial. Faz parte do mesmo grupo da Probiótica e da Dr. Peanut. O cupom MAX10EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF. Ele vale com qualquer forma de pagamento e soma com as promoções do site.',
     faqs: [
@@ -2359,7 +2362,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom MAX10EMCASACOMCECILIA dá?',
         answer:
-          'Até 10% OFF. No nosso teste, o total do Kit 2x Whey Pro caiu de R$ 189,90 para R$ 173,08. O resumo do pedido mostra o desconto aplicado.',
+          'Até 10% OFF. No nosso teste, o Top Whey 3W + Sabor 900 g em promoção caiu de R$ 189,00 para R$ 172,25. O resumo do pedido mostra o desconto aplicado.',
       },
       {
         question: 'Existe cupom Max Titanium de 20% ou 30%?',
@@ -2399,7 +2402,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção e com os brindes?',
         answer:
-          'O código deu desconto no Kit 2x Whey Pro já em promoção, de R$ 189,90 por R$ 173,08. Se houver brinde, ele continua enquanto o pedido atingir o mínimo da campanha depois do cupom e do desconto do pagamento.',
+          'O código deu desconto no Top Whey 3W + Sabor 900 g já em promoção, de R$ 189,00 por R$ 172,25. Se houver brinde, ele continua enquanto o valor final pago, depois do cupom, do Pix e dos demais descontos, atingir o mínimo da faixa do brinde.',
       },
       {
         question: 'O cupom MAX10EMCASACOMCECILIA está funcionando hoje?',
@@ -2492,6 +2495,26 @@ const STORE_COUPONS: Coupon[] = [
         url: '/reviews/max-titanium-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-10-14',
+      },
+      {
+        url: '/reviews/horus-elite-max-titanium-e-bom',
+        type: 'review',
+        publishedAt: '2026-12-01',
+      },
+      {
+        url: '/reviews/barra-de-proteina-max-titanium-power-protein-bar',
+        type: 'review',
+        publishedAt: '2026-12-01',
+      },
+      {
+        url: '/reviews/max-titanium-ou-dark-lab',
+        type: 'review',
+        publishedAt: '2026-12-01',
+      },
+      {
+        url: '/reviews/adaptogen-ou-max-titanium',
+        type: 'review',
+        publishedAt: '2026-12-01',
       },
     ],
     monthlyHighlight: {
