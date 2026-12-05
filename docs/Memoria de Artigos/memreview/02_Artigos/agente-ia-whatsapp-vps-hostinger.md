@@ -395,10 +395,12 @@ Originais em `DownloadsLocalSend`, 1080 × 2340, conversa do Bruno com o agente 
 | Arquivo | O que mostra | Uso | Corte |
 |---|---|---|---|
 | `Screenshot_20261205_162048_WhatsApp.jpg` | Pergunta "Tem air fryer até 300 reais?" e a lista de opções, todas abaixo do teto | **Abertura do artigo** | Tirar a barra de status do celular e o campo de mensagem; terminar no fim da lista, antes da foto cortada |
-| `Screenshot_20261205_162058_WhatsApp.jpg` | O card do item escolhido, com foto, título e preço | Capítulo "O que o agente faz", opcional | Manter só a foto, o título e a descrição. **Fora:** a linha "Cupom: IMPERDIVEL30" (cupom de outra origem não aparece no site) e o endereço do link curto |
-| `Screenshot_20261205_162103_WhatsApp.jpg` | O pedido "Quero cupom na Amazon" e a resposta | **Não usar** | A resposta tratou o pedido como busca de produto, traz o mesmo cupom de terceiro e a frase da sugestão para a Cecília |
+| `Screenshot_20261205_162058_WhatsApp.jpg` | O card do item escolhido, com foto, título e preço | Capítulo "O que o agente faz", opcional | Borrar o código na linha "Cupom: IMPERDIVEL30" (cupom de outra origem não aparece no site). O link curto pode ficar: é link nosso (Bruno, 05/12) |
+| `Screenshot_20261205_162103_WhatsApp.jpg` | O pedido "Quero cupom na Amazon" e a resposta | **Não usar** | A resposta tratou o pedido como busca de produto. Substituído pelo print das 16:32 |
+| `Screenshot_20261205_163221_WhatsApp.jpg` | "Tem cupom da Amazon?" e a resposta da função de cupons, com o link da página de cupons do Dicas | Capítulo "O que o agente faz" | Começar em "Tem cupom da Amazon?", deixando de fora as tentativas de cima. **Borrar o nome do cupom** (NATALPRIME20). O link `link.amazon` fica: é o nosso link convertido (Bruno, 05/12) |
 
 - **Legenda:** "Conversa de teste com o assistente do Sonar de Ofertas." Os preços da lista são da hora do teste; a legenda diz isso sem data com dia (legenda de foto não leva data).
 - **Texto alternativo:** descreve a pergunta e a lista, sem repetir os preços.
-- **Para a revisora técnica, fora do artigo:** "Quero cupom na Amazon" caiu na busca de produto ("Encontrei 1 opção para cupom na Amazon") em vez de mostrar os cupons da loja.
+- **Para a revisora técnica, fora do artigo:** "Quero cupom na Amazon" e "Quero cupom Amazon" caíram na busca de produto ("Encontrei 1 opção para…"); "Tem cupom da Amazon?" foi para os cupons. O agente também mandou sozinho um lembrete cinco minutos depois da última resposta ("Ainda posso ajudar com essa busca").
+- **Regra para os prints (Bruno, 05/12):** nome de cupom de outra loja sai borrado; link nosso convertido pode aparecer.
 - **Cartão de destaque:** a correção do nome está pronta no Redesenho e espera o "pode" do Bruno para o PR. Depois do merge e do deploy, o destaque da H23 pode sair em primeira pessoa do Bruno.
