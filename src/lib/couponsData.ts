@@ -4490,7 +4490,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'beleza',
     shortDescription: 'produtos para cabelo no site oficial da Prohall',
     longDescription:
-      'O cupom Prohall CECILIAMC dá até 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste na Black Prohall, um carrinho com itens em promoção caiu de R$ 279,70 para R$ 260,13.',
+      'O cupom Prohall CECILIAMC dá até 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste mais recente no checkout, um carrinho de R$ 309,70 caiu para R$ 288,03, e na sacola um pedido de R$ 104,80 passou para R$ 97,47.',
     metaTitle: 'Cupom Prohall: CECILIAMC até 10% OFF',
     metaTitleMonth: true,
     metaDescription:
@@ -4502,18 +4502,17 @@ const STORE_COUPONS: Coupon[] = [
     combinable:
       'Soma com as promoções vigentes do site e vale com todas as formas de pagamento; não junta com o cupom de cashback da loja',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, um carrinho em promoção caiu de R$ 279,70 para R$ 260,13' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: num teste com a Select One em promoção, o carrinho caiu de R$ 279,70 para R$ 260,13' },
       { benefit: 'cashback', stacks: 'nao', condition: 'O cashback da loja chega como cupom para a compra seguinte e não junta com outro cupom' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 99 no Sudeste, R$ 149 no Sul, R$ 179 no Centro-Oeste e R$ 199 no Norte e no Nordeste; o mínimo conta depois do cupom' },
     ],
     paymentPerks: [
       'Até 10x sem juros no cartão, com parcela mínima de R$ 20',
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-04',
+    testedAt: '2026-12-04',
     testNote:
-      'Aplicamos o CECILIAMC num carrinho de R$ 179,80, com o Kit 3 Tônico Capilar Force Hair de 120 ml e o Kit 3 Suplementos em Cápsulas: o código tirou R$ 12,58 e o total caiu para R$ 167,22.',
+      'Aplicamos o CECILIAMC num carrinho de R$ 309,70, com a Select One de 300 ml, a Burix One de 300 ml e o Kit Force Hair: o código tirou R$ 21,67 (7%) e o total ficou em R$ 288,03. Na sacola com a Biomask de 300 g e o Shampoo Power, os R$ 104,80 caíram para R$ 97,47, e a barra de frete, com Ubá (MG) como referência, passou a mostrar que faltavam R$ 1,53 para o envio rápido grátis.',
     aboutBrand:
       'A Prohall é uma marca brasileira de produtos para cabelo, fundada em 2017 em Lençóis Paulista (SP), com escovas antifrizz, shampoos, condicionadores, máscaras, óleos, séruns e finalizadores vendidos no site oficial. O cupom CECILIAMC é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF no site oficial e no aplicativo, com qualquer forma de pagamento e também sobre os produtos em promoção. O resumo da compra mostra o valor antes de finalizar.',
     faqs: [
@@ -4525,12 +4524,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIAMC dá?',
         answer:
-          'Até 10% OFF, segundo a parceria. No nosso teste, o CECILIAMC deu 7% e o carrinho passou de R$ 179,80 para R$ 167,22. O resumo da compra mostra o valor assim que o código é aceito.',
+          'Até 10% OFF, segundo a parceria. No nosso teste mais recente, o CECILIAMC deu 7% e o carrinho passou de R$ 309,70 para R$ 288,03. O resumo da compra mostra o valor assim que o código é aceito.',
       },
       {
         question: 'O cupom CECILIAMC vale no Pix, no cartão e em outras formas de pagamento?',
         answer:
-          'Sim. O cupom vale com todas as formas de pagamento disponíveis no checkout, e o desconto não depende do meio escolhido.',
+          'Sim. O cupom vale com todas as formas de pagamento disponíveis no checkout, e o desconto não depende do meio escolhido. Nos nossos testes de checkout, não apareceu desconto extra no Pix além do código.',
       },
       {
         question: 'O cupom Prohall vale na primeira compra?',
@@ -4549,7 +4548,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o cupom entrou num carrinho em que os produtos já estavam com desconto da loja: o total foi de R$ 380,70 para R$ 354,06.',
+          'Sim. Num dos nossos testes, o cupom entrou num carrinho com a Select One em promoção e tirou 7%: o total foi de R$ 279,70 para R$ 260,13.',
       },
       {
         question: 'O cupom CECILIAMC soma com o cashback da Prohall?',
@@ -4583,12 +4582,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Prohall na Black Friday?',
         answer:
-          'Tem. O cupom Prohall CECILIAMC dá até 10% OFF no site oficial e no app, em todas as formas de pagamento.',
+          'Teve. O CECILIAMC valeu na Black Friday 2026, com 7% sobre os preços promocionais no nosso teste, e continua ativo nas campanhas seguintes do site e do app.',
       },
       {
         question: 'O cupom Prohall vale na Black Friday?',
         answer:
-          'Vale. O cupom Prohall CECILIAMC dá até 10% OFF em cima do preço da campanha: no nosso teste na Black Prohall, um carrinho em promoção caiu de R$ 279,70 para R$ 260,13.',
+          'Valeu. Na Black Friday 2026, o CECILIAMC tirou 7% sobre os preços promocionais no nosso teste: um carrinho em promoção caiu de R$ 279,70 para R$ 260,13. O código continua ativo nas campanhas seguintes do site e do app.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -4640,6 +4639,16 @@ const STORE_COUPONS: Coupon[] = [
         url: '/reviews/prohall-reclame-aqui-nota-reputacao',
         type: 'review',
         publishedAt: '2026-11-12',
+      },
+      {
+        url: '/reviews/cupom-prohall-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
+        url: '/reviews/secar-sem-frizz-prohall',
+        type: 'review',
+        publishedAt: '2026-11-24',
       },
     ],
     status: 'ativo',
