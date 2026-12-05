@@ -93308,7 +93308,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. A marca é confiável? Veja de quem ela é, o CNPJ, o site oficial, as regras de troca e o frete grátis.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-e-confiavel-capa-v2.webp",
@@ -93490,7 +93490,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "Veja as faixas de frete grátis da sua região e confira o carrinho depois de aplicar o cupom, porque o mínimo conta o valor já com desconto.",
           "Lembre que a troca comum (por gosto ou por escolher o item errado) tem a postagem e o reenvio por sua conta. Só arrependimento e defeito saem sem custo de postagem para você.",
-          "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas; os indicadores estão na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao). Guarde número do pedido, e-mails e protocolos do SAC."
+          "Reputação no Reclame Aqui: Regular, nota 6,1 nos 6 meses de junho a novembro de 2026 (leitura de 05/12/2026), com 97,8% das reclamações respondidas e 57,1% de solução entre as avaliadas; veja os detalhes na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao) e guarde número do pedido e protocolos."
         ],
         "postParagraphs": [
           "Se você já decidiu comprar, use o código CECILIA10 no carrinho e confira o desconto item por item antes de pagar."
@@ -93512,7 +93512,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Serve na primeira compra e nas seguintes, em conta nova ou antiga.",
-          "A Black Skull é confiável? Sim, do ponto de vista da empresa e das regras de compra. A GDS, responsável pela loja, tem CNPJ ativo desde 2014, e o site publica as políticas de entrega, pagamento, trocas e atendimento. No Reclame Aqui, a reputação é Regular: nota 6,0 nos últimos 6 meses e 6,9 em 12 meses.",
+          "A Black Skull é confiável? Sim, do ponto de vista da empresa e das regras de compra. A GDS, responsável pela loja, tem CNPJ ativo desde 2014, e o site publica as políticas de entrega, pagamento, trocas e atendimento. No Reclame Aqui, a reputação é Regular: nota 6,1 nos últimos 6 meses e 6,9 em 12 meses.",
           "A Black Skull é brasileira? Segundo a própria marca, sim: ela se descreve como uma marca brasileira, inaugurada no Brasil em 2015, com sede em Embu das Artes (SP). O \"Sobre nós\" cita a Grow Dietary Supplements Labs USA (GDS), mas não explica a sigla do nome.",
           "Há ligação entre a Black Skull e a Integralmédica? O CNPJ e o site apontam a GDS, e nenhuma fonte oficial liga a marca à Integralmédica.",
           "O site da Black Skull é seguro? O endereço oficial é blackskullusa.com.br, e o antigo blackskull.com.br redireciona para ele. Confira o domínio na barra do navegador e o CNPJ no rodapé antes de pagar, e lembre que a loja não cobra nenhuma taxa depois que o pedido é feito.",
@@ -93545,7 +93545,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "black-skull-e-boa"
       }
-    ]
+    ],
+    "bodyDatesReason": "reclame-aqui"
   },
   {
     "id": 422,
@@ -93562,11 +93563,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "No Reclame Aqui, a Black Skull tem reputação Regular, nota 6,0 em 6 meses e 6,9 em 12 meses, com 98,9% das reclamações respondidas e solução de 52,6% no semestre.",
-    "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,0 em 6 meses, 98,9% respondidas e solução de 52,6%.",
+    "description": "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 em 6 meses e 6,9 em 12 meses, com 97,8% das reclamações respondidas e 57,1% de solução no semestre.",
+    "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. No Reclame Aqui: Regular, nota 6,1 em 6 meses, 97,8% respondidas e solução de 57,1%.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -93579,7 +93580,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,0 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 98,9% das 88 reclamações do semestre, e o ponto de atenção é a solução, de 52,6% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
+          "No Reclame Aqui, a Black Skull tem reputação Regular: nota 6,1 nos últimos 6 meses e 6,9 em 12 meses. Respondeu a 97,8% das 89 reclamações do semestre, e o ponto de atenção segue no índice de solução, de 57,1% entre as avaliadas. O [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF."
         ]
       },
       {
@@ -93593,10 +93594,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os números da Black Skull no Reclame Aqui",
         "paragraphs": [
-          "A tabela reúne as abas de 6 meses, 12 meses e 2025, além da aba Geral. Cada coluna cobre só o próprio período: a de 12 meses vai de 01/11/2025 a 31/10/2026, a de 2025 cobre o ano inteiro e a Geral reúne o histórico do perfil."
+          "A tabela reúne as abas de 6 meses (01/06 a 30/11/2026), 12 meses (01/12/2025 a 30/11/2026), 2025 e Geral (em 2024, a marca também fechou Regular com nota 6,6 em 190 queixas e 100% respondidas)."
         ],
         "comparisonTable": {
-          "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 22/11/2026: abas de 6 meses, 12 meses, 2025 e Geral",
+          "caption": "Perfil BLACKSKULL USA no Reclame Aqui, leitura de 05/12/2026 (janela de 6 meses: 01/06 a 30/11/2026)",
           "headers": [
             "Indicador",
             "6 meses",
@@ -93607,79 +93608,79 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Reputação",
-              "Regular, nota 6,0",
+              "Regular, nota 6,1",
               "Regular, nota 6,9",
               "Regular, nota 6,6",
               "Regular, nota 6,6"
             ],
             [
               "Reclamações recebidas",
-              "88",
-              "226",
+              "89",
+              "231",
               "293",
-              "704"
+              "705"
             ],
             [
               "Reclamações respondidas",
-              "98,9%",
-              "99,1%",
+              "97,8%",
+              "98,7%",
               "100%",
-              "98,6%"
+              "99,1%"
             ],
             [
               "Aguardando resposta",
-              "1",
-              "1",
+              "2",
+              "2",
               "0",
-              "9"
+              "5"
             ],
             [
               "Índice de solução (finalizadas e avaliadas)",
-              "52,6%",
-              "70,8%",
+              "57,1%",
+              "71,4%",
               "64,4%",
-              "64,6%"
+              "64,5%"
             ],
             [
               "Voltariam a fazer negócio",
-              "44,7%",
+              "48,6%",
               "53,1%",
               "55,7%",
-              "55,3%"
+              "54,9%"
             ],
             [
               "Reclamações avaliadas",
-              "40",
-              "113",
+              "35",
+              "114",
               "155",
-              "362"
+              "364"
             ],
             [
               "Nota média do consumidor",
-              "5,05",
-              "5,64",
+              "5,0",
+              "5,63",
               "5,1",
-              "5,37"
+              "5,38"
             ],
             [
               "Tempo médio de resposta",
-              "6 dias e 4 horas",
-              "7 dias e 11 horas",
+              "6 dias e 9 horas",
+              "7 dias e 13 horas",
               "4 dias e 10 horas",
-              "4 dias e 4 horas"
+              "4 dias e 6 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A resposta é o ponto mais estável: em todas as abas a loja responde a quase todas as reclamações, com 1 aguardando nas abas de 6 e de 12 meses. A solução varia mais: 52,6% nos 6 meses, 64,4% em 2025 e 70,8% em 12 meses. A vontade de voltar a comprar também é menor no semestre, 44,7%, contra 53,1% em 12 meses e 55,7% em 2025.",
-          "Os totais de reclamações (88, 226, 293 e 704) são números absolutos. Sem o total de pedidos da loja, eles não viram proporção, e por isso não dá para dizer se são muitas ou poucas. Já as 40 reclamações avaliadas no semestre são uma base pequena: um caso a mais ou a menos mexe nos índices de solução e de \"voltaria a comprar\"."
+          "A taxa de resposta segue alta em todas as abas (de 97,8% a 100%, com 2 aguardando nos recortes de 6 e de 12 meses). O índice de solução subiu levemente para 57,1% nos 6 meses, frente a 64,4% em 2025 e 71,4% em 12 meses, enquanto 48,6% voltariam a comprar no semestre.",
+          "Os totais de reclamações (89, 231, 293 e 705) são números absolutos sem o denominador de pedidos da loja, e as 35 reclamações avaliadas no semestre formam uma amostra pequena em que poucos casos alteram o percentual."
         ]
       },
       {
         "heading": "O que a nota mede, e o que não mede",
         "paragraphs": [
           "A nota do Reclame Aqui mede o atendimento às reclamações registradas na plataforma: se a empresa respondeu, em quanto tempo, e como o consumidor avaliou a solução. Ela não mede a qualidade do produto nem a experiência de quem comprou e não reclamou.",
-          "A reputação do perfil é a faixa dessa nota: no semestre, 6,0 cai em Regular. A nota média do consumidor é outra coisa, a média que quem reclamou deu ao atendimento (5,05 no semestre). E os dois índices, o de solução e o de \"voltaria a fazer negócio\", valem para as reclamações finalizadas e avaliadas, não para todos os clientes.",
+          "A reputação do perfil é a faixa dessa nota: no semestre, 6,1 cai em Regular. A nota média do consumidor é a média dada ao atendimento por quem avaliou (5,0 no semestre), e os índices de solução e recompra contam apenas as queixas finalizadas e avaliadas.",
           "O perfil não exibe selo de reputação como o RA1000. O que ele mostra é a faixa Regular e os indicadores da tabela."
         ]
       },
@@ -93689,9 +93690,9 @@ const reviewsChunk0: unknown[] = [
           "Do lado positivo, o que o perfil traz:"
         ],
         "bullets": [
-          "Resposta: 98,9% das reclamações respondidas no semestre, 99,1% em 12 meses e 100% em 2025, com só 1 aguardando resposta nas abas de 6 e de 12 meses.",
-          "Solução: 70,8% na aba de 12 meses e 64,6% na Geral, entre as reclamações finalizadas e avaliadas.",
-          "Tempo de resposta: 6 dias e 4 horas no semestre e 4 dias e 4 horas na aba Geral.",
+          "Resposta: 97,8% das reclamações respondidas no semestre, 98,7% em 12 meses e 100% em 2025, com 2 aguardando resposta nas abas de 6 e de 12 meses.",
+          "Solução: 71,4% na aba de 12 meses e 64,5% na Geral, entre as reclamações finalizadas e avaliadas.",
+          "Tempo de resposta: 6 dias e 9 horas no semestre e 4 dias e 6 horas na aba Geral.",
           "Extravio: pela política de entrega da loja, o pedido extraviado ou roubado no transporte é reenviado sem custo."
         ]
       },
@@ -93701,7 +93702,7 @@ const reviewsChunk0: unknown[] = [
           "No quadro \"Principais problemas comentados\", o Reclame Aqui reúne as reclamações de até 3 anos da aba Geral. O quadro mostrava três recortes:"
         ],
         "comparisonTable": {
-          "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 22/11/2026",
+          "caption": "Principais problemas comentados no perfil da Black Skull no Reclame Aqui, aba Geral, leitura de 05/12/2026",
           "headers": [
             "Recorte",
             "Item mais citado",
@@ -93711,17 +93712,17 @@ const reviewsChunk0: unknown[] = [
             [
               "Categoria",
               "Suplementos Alimentares",
-              "65,34%"
+              "64,96% (458)"
             ],
             [
               "Problema",
               "Produto com defeito",
-              "17,47%"
+              "17,45% (123)"
             ],
             [
               "Produto",
               "Whey Protein",
-              "33,95%"
+              "34,33% (242)"
             ]
           ]
         },
@@ -93733,7 +93734,7 @@ const reviewsChunk0: unknown[] = [
           "aspectRatio": 1.425
         },
         "postParagraphs": [
-          "O problema mais citado é produto com defeito, com 17,47%: uma queixa sobre o item recebido, e o quadro não diz de qual produto nem de que período. Como ele cobre até 3 anos, não mostra o que aconteceu no semestre, e a participação do problema mais citado está longe de ser a da maioria das reclamações.",
+          "O problema mais citado na aba Geral é produto com defeito, com 17,45% (123 registros), seguido de perto por produto não recebido (120) e atraso na entrega (94). Como o quadro soma até 3 anos, serve para indicar o que conferir ao abrir a caixa e no rastreamento.",
           "O Whey Protein é o produto mais citado, o que não quer dizer que seja pior do que os outros itens. Nenhum desses números vira prova de golpe nem de que está tudo certo. Servem para saber onde prestar atenção no seu pedido: o estado do produto ao abrir e o prazo de entrega."
         ]
       },
@@ -93777,7 +93778,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Black Skull?",
         "paragraphs": [
-          "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 70,8% de solução em 12 meses, mas o índice cai para 52,6% no semestre e só 44,7% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático, mas não impede a compra.",
+          "Os dois lados da conta: a loja responde a quase todas as reclamações e tem 71,4% de solução em 12 meses, mas no semestre o índice fica em 57,1% e 48,6% das avaliadas voltariam a comprar. A nota Regular pede cuidado prático com rastreio e protocolos, sem impedir a compra.",
           "Se você decidir comprar, o [cupom Black Skull](/cupons/black-skull) é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom CECILIA10 na Black Skull](/reviews/cupom-black-skull-como-usar).",
           "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras com o código. A parceria não muda os números deste artigo, que vêm do perfil público da loja."
         ],
@@ -93789,7 +93790,7 @@ const reviewsChunk0: unknown[] = [
           "aspectRatio": 1,
           "href": "https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p"
         },
-        "emphasis": "Com solução de 52,6% no semestre, eu compraria na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato, e conferiria o rastreio antes de o prazo vencer. Para pagar menos, eu usaria o CECILIA10 no site oficial.",
+        "emphasis": "Com solução de 57,1% no semestre, vale comprar na Black Skull guardando o número do pedido e o protocolo desde o primeiro contato e acompanhando o rastreio. Para pagar 10% menos, use o CECILIA10 no site oficial.",
         "links": [
           {
             "label": "Ver a Black Skull com o CECILIA10",
@@ -93806,9 +93807,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-          "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,0 nos últimos 6 meses, 6,9 em 12 meses, 6,6 em 2025 e 6,6 na aba Geral. A nota média do consumidor no semestre é 5,05.",
-          "A Black Skull responde às reclamações? Quase todas: 98,9% no semestre, 99,1% em 12 meses e 100% em 2025. O tempo médio de resposta no semestre é de 6 dias e 4 horas.",
-          "O índice de solução de 52,6% quer dizer que a loja resolve metade dos pedidos? Não. O índice vale só para as reclamações finalizadas e avaliadas no semestre, que são 40, e não para todos os clientes nem para todos os pedidos da loja.",
+          "Qual a nota da Black Skull no Reclame Aqui? A reputação é Regular: nota 6,1 nos últimos 6 meses, 6,9 em 12 meses e 6,6 tanto no ano fechado anterior quanto na aba Geral. A nota média do consumidor no semestre é 5,0.",
+          "A Black Skull responde às reclamações? Quase todas: 97,8% no semestre, 98,7% em 12 meses e 99,1% no geral. O tempo médio de resposta no semestre é de 6 dias e 9 horas.",
+          "O índice de solução de 57,1% quer dizer que a loja só resolve metade dos pedidos? Não. O índice vale apenas para as reclamações finalizadas e avaliadas no semestre (35 casos), e não para todos os pedidos enviados pela loja.",
           "O que fazer se o pedido da Black Skull não chegar? Guarde o número do pedido, fale com o SAC (0800-770 4260) ou pelo e-mail sac@blackskullusa.com e peça o protocolo. Em caso de extravio, a loja reenvia o pedido sem custo, e uma entrega que você não reconhece deve ser contestada em até 10 dias."
         ]
       }
@@ -93910,7 +93911,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "3. Confira a linha \"Descontos\" antes de finalizar",
         "paragraphs": [
           "Depois do \"Adicionar\", o quadro à direita passa a mostrar três valores: \"Subtotal\", \"Descontos\" e \"Total\". O desconto do cupom aparece como valor negativo na linha \"Descontos\", e o total já vem abatido. No print, o subtotal de R$ 364,33 teve R$ 36,44 de desconto e o total ficou em R$ 327,89, os 10% do cupom.",
-          "No teste mais recente, de 30/11/2026, seis itens (Whey 100% HD em refil, creatina Creator, pré-treino Bone Crusher, combo de whey com creatina, camiseta e coqueteleira) somaram R$ 434,81 na sacola. O CECILIA10 tirou R$ 43,48 na linha \"Descontos\" e o total ficou em R$ 391,33, com frete grátis em São Paulo.",
+          "No reteste de 05/12/2026, quatro itens (Whey 100% HD Refil 900 g, Creator Refil 500 g, caixa de 12 da Whey Bar Gourmet Zero e Thermo Flame 120 tabletes) somaram R$ 354,60 na sacola; o CECILIA10 abateu R$ 35,46 (10% exatos) na linha \"Descontos\" e o total fechou em R$ 319,14, com entrega grátis pela Mandaê em São Paulo.",
           "Antes de clicar em \"Finalizar Compra\", confira que a linha \"Descontos\" existe e que o total é o que você espera pagar. Depois, siga para Identificação, Entrega e Pagamento."
         ],
         "image": "/images/reviews/black-skull/black-skull-cupom-03-desconto-aplicado.webp",
@@ -93949,7 +93950,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja considera o valor dos produtos já com o desconto do cupom. Na nossa simulação na capital paulista, uma sacola de R$ 213,60 tinha frete grátis antes do código; com o CECILIA10, os produtos caíram para R$ 192,24, entrou o frete de R$ 13,26 e o total a pagar ficou em R$ 205,50, ainda R$ 8,10 abaixo do pedido sem cupom. Confira o total com o código aplicado antes de finalizar."
+          "A loja considera o valor dos produtos já com o desconto do cupom. Em 05/12/2026 na capital paulista (CEP 01310-100), uma sacola com Whey 100% HD Refil + Creator 500 g somava R$ 219,80 (acima de R$ 199,90); com o CECILIA10, os produtos caíram para R$ 197,82, entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Confira sempre o resumo antes de finalizar."
         ]
       },
       {
@@ -93969,8 +93970,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual produto levar com o cupom da Black Skull?",
         "paragraphs": [
-          "O CECILIA10 vale em todo o site, então a escolha é do produto. Três pontos de partida: o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), a [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
-          "Para comparar antes de comprar, veja o [guia de whey da Black Skull](/reviews/whey-black-skull-qual-escolher), o [guia de creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e a [avaliação de se a Black Skull é boa](/reviews/black-skull-e-boa)."
+          "O CECILIA10 vale em todo o site, então a escolha vai pelo custo do rótulo: o [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou o [80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) para WPC puro), a [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) / [Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
+          "Compare antes nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher), [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher), [Thermo Flame](/reviews/thermo-flame-black-skull-e-bom), [BCAA 2400 ou 9EAA](/reviews/bcaa-black-skull-qual-escolher), [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar) e [se a Black Skull é boa](/reviews/black-skull-e-boa)."
         ],
         "images": [
           {
@@ -94039,9 +94040,18 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
     ],
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "decision": {
       "takeIf": [
         "Quer 10% de desconto em todo o site oficial, em todas as formas de pagamento e somando com as promoções.",
@@ -94051,7 +94061,8 @@ const reviewsChunk0: unknown[] = [
         "Vai comprar pelo Mercado Livre: o CECILIA10 não vale lá.",
         "Precisa de frete grátis garantido: o mínimo muda por região e conta o valor já com o desconto."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 424,
@@ -97229,7 +97240,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. Black Friday 2026: qual whey, creatina e pré-treino comprar e a conta com o código.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-friday-black-skull-capa-v2.webp",
@@ -97242,13 +97253,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na reta final da campanha, a home da Black Skull anuncia Cyber Week com até 40% OFF em produtos selecionados. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site e somou com os preços promocionais na nossa sacola. Entre os wheys conferidos, o Whey 80% HD Refil segue com o menor custo por proteína."
+          "A Black Skull ainda mostra a Cyber Week com até 40% OFF, mas a maior parte dos wheys voltou a subir. As melhores quedas ficaram na creatina Creator 300 g, na Glutamine 300 g e no Whey 100% HD 1,8 kg, que cai de R$ 259,90 para R$ 233,91 com o [cupom Black Skull](/cupons/black-skull) CECILIA10."
         ]
       },
       {
         "heading": "O que está no ar na Black Friday da Black Skull?",
         "paragraphs": [
-          "Em 30/11/2026, a home do site oficial passou a anunciar a Cyber Week (\"A Black Friday ainda não acabou. Produtos com até 40% OFF\") e leva à página [/blackfriday](https://www.blackskullusa.com.br/blackfriday), que reúne produtos com selo de desconto sobre o preço riscado. A loja informa apenas que a oferta vale por tempo limitado ou enquanto durarem os estoques, sem data de encerramento.",
+          "No fim de novembro, a home do site oficial passou a anunciar a Cyber Week (\"Últimas oportunidades Cyber Week. Produtos com até 40% OFF\") e leva à página [/blackfriday](https://www.blackskullusa.com.br/blackfriday), que reúne produtos com selo de desconto sobre o preço riscado, sem data publicada de encerramento.",
           "A página /blackfriday2026 continua anunciando um desconto progressivo \"aplicado automaticamente no carrinho\" (2 produtos dariam 15%, 3 dariam 20% e 4 ou mais, 25%), sem listar produtos na página. Nos nossos testes de sacola com 2, 4 e 6 itens, ele não entrou. Por isso não contamos com o progressivo: vale o preço da página de cada produto.",
           "O CECILIA10 entra por cima desse preço. As três seções seguintes mostram o que escolher em whey, creatina e pré-treino, com o preço que vimos na sacola."
         ]
@@ -97259,7 +97270,7 @@ const reviewsChunk0: unknown[] = [
           "A embalagem de 900 g não entrega a mesma quantidade de proteína em todos os wheys da marca: o número de porções e a proteína por porção mudam de um rótulo para o outro. Por isso a tabela abaixo compara o custo por 100 g de proteína total declarada (porções do rótulo × proteína por porção), sempre com o preço testado na sacola já com o CECILIA10."
         ],
         "comparisonTable": {
-          "caption": "Wheys da Black Skull na leitura de 30/11/2026: preço do site, valor observado na sacola com o CECILIA10 e custo por 100 g de proteína total declarada no rótulo.",
+          "caption": "Preços em blackskullusa.com.br em 05/12/2026 → valor na sacola com o CECILIA10 (10% OFF).",
           "headers": [
             "Whey, porções e proteína por porção",
             "No site → com o código",
@@ -97268,39 +97279,39 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 30 porções (23 g em 30 g; 690 g no pacote)",
-              "R$ 139,90 → R$ 125,91",
-              "R$ 4,20",
-              "R$ 18,25"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 50 porções (21 g em 35 g; 1.050 g no pote)",
+              "R$ 259,90 → R$ 233,91",
+              "R$ 4,68",
+              "R$ 22,28"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pacote)",
-              "R$ 109,90 → R$ 98,91",
-              "R$ 3,96",
-              "R$ 18,84"
+              "R$ 169,90 → R$ 152,91",
+              "R$ 6,12",
+              "R$ 29,13"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 50 porções (21 g em 35 g; 1.050 g no pote)",
-              "R$ 219,90 → R$ 197,91",
-              "R$ 3,96",
-              "R$ 18,85"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 30 porções (23 g em 30 g; 690 g no pacote)",
+              "R$ 229,90 → R$ 206,91",
+              "R$ 6,90",
+              "R$ 29,99"
             ],
             [
               "[Whey 100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pote)",
-              "R$ 119,90 → R$ 107,91",
-              "R$ 4,32",
-              "R$ 20,55"
+              "R$ 184,90 → R$ 166,41",
+              "R$ 6,66",
+              "R$ 31,70"
             ]
           ]
         },
         "bullets": [
-          "[Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): a escolha principal. Tem a maior concentração de proteína da tabela e o menor custo por 100 g de proteína declarada. Em outubro custava R$ 159,90; o preço melhorou.",
-          "[Whey 100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): a alternativa de menor desembolso inicial. Caiu de R$ 139,90 em outubro para R$ 109,90 na Cyber Week (R$ 98,91 na sacola com o código), encostando no custo por proteína do 80% HD.",
-          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): para quem já usa esse whey e quer o dobro de porções pelo mesmo custo proporcional do refil. Atenção ao frete: a R$ 219,90 ele tem frete grátis em São Paulo antes do cupom, mas com o CECILIA10 cai para R$ 197,91, abaixo do mínimo de R$ 199,90, e pagou R$ 13,32 de entrega. O total de R$ 211,23 ainda ficou R$ 8,67 abaixo do pedido sem cupom.",
-          "**Pote ou refil:** o conteúdo é o mesmo. O pote de 900 g custa R$ 10 a mais no site (R$ 9 a mais com o código) e faz sentido para quem não tem onde guardar o refil."
+          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): a escolha principal pelo custo da proteína (R$ 22,28 por 100 g com o código) e o único whey avulso da tabela que já fecha acima de R$ 199,90 após o cupom (R$ 233,91), garantindo frete grátis no Sul e Sudeste.",
+          "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): o menor desembolso inicial entre os pacotes de 900 g (R$ 152,91 com o CECILIA10, ou R$ 29,13 por 100 g de proteína), embora já tenha subido frente ao piso de novembro.",
+          "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): indicado para quem faz questão de whey só concentrado (WPC puro, com 23 g de proteína em 30 g), mas subiu para R$ 229,90 (R$ 206,91 com o código) após a Black Friday.",
+          "**Pote ou refil:** o conteúdo do 100% HD é o mesmo. O pote rígido de 900 g custa R$ 15 a mais no site (R$ 13,50 a mais com o código) e faz sentido para quem não tem onde guardar o refil."
         ],
         "postParagraphs": [
-          "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 89,90 no refil de 900 g (R$ 80,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 54,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
+          "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 99,90 no refil de 900 g (R$ 89,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), também a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 79,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
           "Sabores, versões e a tabela completa estão em [Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?](/reviews/whey-black-skull-qual-escolher)."
         ]
       },
@@ -97310,7 +97321,7 @@ const reviewsChunk0: unknown[] = [
           "A marca vende três creatinas em pó, e a diferença que pesa na compra está na porção. A Creator e a Creatine têm porção de 5 g de creatina monohidratada. A Creatine Turbo tem porção de 10 g: 5 g de creatina e 5 g de carboidrato (maltodextrina), o que reduz o número de porções do pote pela metade."
         ],
         "comparisonTable": {
-          "caption": "Creatinas da Black Skull na leitura da Cyber Week: preço do site, valor observado na sacola com o CECILIA10 e custo por porção do rótulo.",
+          "caption": "Creatinas na leitura atual da Cyber Week → valor na sacola com o CECILIA10.",
           "headers": [
             "Creatina e porções",
             "No site → com o código",
@@ -97318,32 +97329,32 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): 100 porções de 5 g",
-              "R$ 39,90 → R$ 35,91",
-              "R$ 0,36"
-            ],
-            [
               "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): 60 porções de 5 g",
               "R$ 29,90 → R$ 26,91",
               "R$ 0,45"
             ],
             [
+              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): 100 porções de 5 g",
+              "R$ 49,90 → R$ 44,91",
+              "R$ 0,45"
+            ],
+            [
               "[Creatine Pote 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): 60 porções de 5 g",
-              "R$ 42,30 → R$ 38,07",
-              "R$ 0,63"
+              "R$ 49,90 → R$ 44,91",
+              "R$ 0,75"
             ],
             [
               "[Creatine Turbo Pote 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p): 30 porções de 10 g",
-              "R$ 31,90 → R$ 28,71",
-              "R$ 0,96"
+              "R$ 29,90 → R$ 26,91",
+              "R$ 0,90"
             ]
           ]
         },
         "bullets": [
-          "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): a escolha principal, com o menor custo por porção. O refil vem sem dosador: quem não tem a colher medida de um pote anterior precisa de uma balança de cozinha.",
-          "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): para quem está começando e quer o pote com dosador. O preço é o mesmo de outubro.",
-          "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): mesma porção de 5 g, por um preço maior. Estava a R$ 41,90 em outubro e está a R$ 42,30.",
-          "[Creatine Turbo](https://www.blackskullusa.com.br/creatine-turbo--300g/p): só para quem quer a creatina já misturada com carboidrato. Cada porção custa cerca de 2,7 vezes a porção do refil da Creator."
+          "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): a escolha mais prática agora. Manteve os 40% OFF sobre R$ 49,90, saindo a R$ 26,91 com o código (R$ 0,45 por dose) já em pote rígido com medidor.",
+          "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): empata a R$ 0,45 por dose (R$ 44,91 com o código) para quem prefere 100 porções, lembrando que o refil vem sem colher dosadora (em 1 kg, o Combo 2x 500 g baixa para R$ 85,33 com o código).",
+          "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p): mesma porção de 5 g, por um preço maior (R$ 49,90 no site, ou R$ 44,91 com o código).",
+          "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p): caiu de R$ 39,90 para R$ 29,90 (R$ 26,91 com o código), indicada apenas para quem quer creatina já misturada com carboidrato (R$ 0,90 por dose de 10 g)."
         ],
         "postParagraphs": [
           "Nenhuma das três traz o selo Creapure. A comparação pelo rótulo e a conta por grama estão em [Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?](/reviews/creatina-black-skull-qual-escolher)."
@@ -97355,7 +97366,7 @@ const reviewsChunk0: unknown[] = [
           "Os três pré-treinos têm cafeína, e a marca não vende versão sem ela. O que muda é a quantidade de cada ingrediente por porção e o tamanho da porção: 7,5 g no BOPE e no Bone Crusher, 10 g no Legacy."
         ],
         "comparisonTable": {
-          "caption": "Pré-treinos da Black Skull pela tabela do rótulo de cada um e pelo preço com o CECILIA10 na sacola (BOPE e Bone Crusher na Cyber Week; Legacy no registro histórico de 22/11/2026).",
+          "caption": "Pré-treinos da Black Skull pela tabela do rótulo e pelo preço com o CECILIA10 na sacola (Legacy na última cotação em estoque em novembro).",
           "headers": [
             "Pré-treino de 300 g",
             "Cafeína e beta-alanina por porção",
@@ -97366,19 +97377,19 @@ const reviewsChunk0: unknown[] = [
             [
               "[BOPE](https://www.blackskullusa.com.br/pre-treino-bope-300g/p): 40 porções de 7,5 g",
               "135 mg e 750 mg",
-              "R$ 39,90 → R$ 35,91",
-              "R$ 0,90"
+              "R$ 44,90 → R$ 40,41",
+              "R$ 1,01"
             ],
             [
               "[Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p): 40 porções de 7,5 g",
               "140 mg e 2 g",
-              "R$ 48,90 → R$ 44,01",
-              "R$ 1,10"
+              "R$ 59,90 → R$ 53,91",
+              "R$ 1,35"
             ],
             [
               "[Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p): 30 porções de 10 g",
               "200 mg e 2 g",
-              "R$ 35,65 → R$ 32,09 (em 22/11)",
+              "R$ 35,65 → R$ 32,09 (em nov.)",
               "R$ 1,07"
             ]
           ]
@@ -97387,7 +97398,7 @@ const reviewsChunk0: unknown[] = [
           "[BOPE](https://www.blackskullusa.com.br/pre-treino-bope-300g/p): o menor custo por porção e a menor dose de beta-alanina dos três. Tem também 3 g de creatina por porção.",
           "[Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p): cafeína quase igual à do BOPE, com 2 g de beta-alanina e 3 g de creatina. Está mais barato que em outubro.",
           "[Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p): a maior dose de cafeína por porção, com a porção de 10 g e 2 g de creatina. A porção custa quase o mesmo que a do Bone Crusher.",
-          "**Potes de 150 g:** o [BOPE](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) sai por R$ 21,51 e o [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p) por R$ 32,31 com o código. São a quantidade para provar um sabor, com a porção mais cara que no pote de 300 g."
+          "**Potes de 150 g:** o [BOPE](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) sai por R$ 22,41 e o [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p) por R$ 31,41 com o código. Servem para testar um sabor, com a porção mais cara que no pote de 300 g."
         ],
         "postParagraphs": [
           "O BOPE e o Bone Crusher já levam 3 g de creatina por porção: quem usa creatina à parte deve somar as duas fontes na conta do dia. A tabela completa dos rótulos está em [Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?](/reviews/pre-treino-black-skull-bope-ou-bone-crusher)."
@@ -97396,81 +97407,69 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os preços melhoraram desde outubro?",
         "paragraphs": [
-          "O jeito mais seguro de avaliar a oferta é comparar o preço da campanha com o registrado em outubro. A primeira coluna de preço traz o que o catálogo da loja mostrava em outubro, e a segunda, o valor lido em 30/11/2026 na Cyber Week, exceto no Legacy 300 g, que mantém o preço histórico registrado em 22/11/2026. Os dois números são anteriores ao cupom CECILIA10."
+          "O jeito mais seguro de avaliar a oferta é comparar o preço atual com o registrado antes da temporada. A primeira coluna mostra o catálogo de outubro, e a segunda, a leitura de 05/12/2026 ainda sob o banner da Cyber Week, ambos antes do cupom CECILIA10."
         ],
         "comparisonTable": {
           "caption": "Preços da Black Skull em outubro e na leitura da Cyber Week, antes do cupom CECILIA10. Não é cotação em tempo real.",
           "headers": [
             "Produto",
-            "Em outubro",
-            "Na Cyber Week",
-            "Resultado"
+            "Outubro",
+            "Leitura atual",
+            "Situação"
           ],
           "rows": [
             [
               "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "R$ 279,90",
-              "R$ 219,90",
-              "Melhorou"
+              "R$ 259,90",
+              "Melhorou (no pico de novembro bateu R$ 219,90)"
             ],
             [
               "[Whey 100% HD refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "R$ 139,90",
-              "R$ 109,90",
-              "Melhorou"
+              "R$ 169,90",
+              "Subiu após novembro (bateu R$ 109,90)"
             ],
             [
-              "[Whey Turbo refil 907 g](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p)",
-              "R$ 79,90",
-              "R$ 54,90",
-              "Melhorou"
-            ],
-            [
-              "[Kit com 2 Whey Turbo 907 g](https://www.blackskullusa.com.br/kit-2-unidades-whey-protein-907g-whey-turbo/p)",
-              "R$ 132,81",
-              "R$ 104,31",
-              "Melhorou"
+              "[Whey 80% HD refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "R$ 159,90",
+              "R$ 229,90",
+              "Subiu após novembro (bateu R$ 139,90)"
             ],
             [
               "[Creatina Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "R$ 29,90",
               "R$ 29,90",
-              "Igual"
+              "Igual (-40% sobre R$ 49,90)"
             ],
             [
               "[Creatina Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
               "R$ 39,90",
-              "R$ 39,90",
-              "Igual"
+              "R$ 49,90",
+              "Subiu R$ 10 após novembro"
             ],
             [
-              "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "R$ 41,90",
-              "R$ 42,30",
-              "Subiu"
+              "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
+              "R$ 39,90",
+              "R$ 29,90",
+              "Melhorou (-25%)"
             ],
             [
               "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "R$ 69,90",
-              "R$ 48,90",
-              "Melhorou"
+              "R$ 59,90",
+              "Melhorou (em novembro bateu R$ 48,90)"
             ],
             [
-              "[Pré-treino Bone Crusher 150 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p)",
-              "R$ 44,90",
-              "R$ 35,90",
-              "Melhorou"
-            ],
-            [
-              "[Pré-treino Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
-              "R$ 71,30",
-              "R$ 35,65 (em 22/11)",
+              "[Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
+              "R$ 59,90",
+              "R$ 49,90",
               "Melhorou"
             ]
           ]
         },
         "postParagraphs": [
-          "Os wheys, o Bone Crusher e o Legacy ficaram mais baratos que em outubro. As creatinas Creator seguem no mesmo preço, e a Creatine de 300 g subiu pouco. Fora da tabela, o [whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) está a R$ 224,90 (de R$ 279,90) e a [Glutamine de 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p), a R$ 59,90 (de R$ 79,90).",
+          "Em 05/12/2026, embora o banner Cyber Week continuasse ativo, os wheys de 900 g e o Creator de 500 g já haviam encerrado os descontos mais fundos de novembro, enquanto o Creator 300 g (R$ 29,90), a Creatine Turbo 300 g (R$ 29,90), a Glutamine 300 g (R$ 49,90), o Whey 100% HD 1,8 kg (R$ 259,90) e a [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar) (R$ 89,90 → R$ 80,91) seguiam em promoção.",
           "Compare o mesmo produto, sabor, peso e quantidade, com a mesma forma de pagamento, cupom e frete. Selo de desconto sozinho não basta: o número que importa é o preço do dia contra o da tabela."
         ]
       },
@@ -97478,7 +97477,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O CECILIA10 vale em produto em promoção?",
         "paragraphs": [
           "Vale. O **CECILIA10** dá 10% de desconto em todo o site da Black Skull, vale com todas as formas de pagamento e soma com as promoções vigentes. O desconto vem em cima do preço já reduzido, sem substituí-lo. Para usar, digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-          "Na nossa sacola mais recente, com seis itens em promoção na Cyber Week (Whey 100% HD Refil, Creator 500 g, Bone Crusher 300 g, combo de whey com creatina, camiseta e coqueteleira), o subtotal foi de R$ 434,81, a linha \"Descontos\" mostrou R$ -43,48 e o total ficou em R$ 391,33: os 10% entraram sobre os preços já remarcados. Sozinho, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) foi de R$ 139,90 para R$ 125,91, e a sacola com esse whey e a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), de R$ 179,80 para R$ 161,82.",
+          "Na nossa sacola de 05/12/2026 com quatro itens já remarcados (Whey 100% HD Refil 900 g, Creator Refil 500 g, caixa de 12 da Whey Bar Gourmet Zero e Thermo Flame 120 tabletes), o subtotal foi de R$ 354,60, a linha \"Descontos\" abateu R$ -35,46 (10% exatos) e o total fechou em **R$ 319,14** com entrega grátis pela Mandaê em São Paulo.",
           "Em outubro, numa sacola com uma regata, um kit de whey, creatina e pré-treino e uma glutamina, dois itens já apareciam com o preço antigo riscado. O subtotal era de R$ 364,33, o cupom tirou R$ 36,44, e o total ficou em **R$ 327,89**."
         ],
         "images": [
@@ -97504,7 +97503,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O frete é grátis e o Pix tem desconto?",
         "paragraphs": [
           "A política de entrega fixa mínimos por região, aplicados ao total depois dos descontos, então o frete grátis não vale para todo pedido.",
-          "Conferimos na sacola, com um CEP da capital paulista. Com o preço da Cyber Week, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) custava R$ 219,90 no site (com frete grátis antes do cupom), mas caiu para R$ 197,91 com o CECILIA10, abaixo do mínimo de R$ 199,90, passou a pagar R$ 13,32 de entrega e fechou em R$ 211,23. Numa sacola de quatro itens em R$ 213,60, o código reduziu os produtos para R$ 192,24, entrou o frete de R$ 13,26 e o total ficou em R$ 205,50 (ainda R$ 8,10 abaixo do pedido sem cupom). Já a dupla [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) e [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) ficou em R$ 161,82 com o código e pagou R$ 11,09 de frete (total de R$ 172,91). Confira sempre o total com o cupom aplicado antes de pagar."
+          "Conferimos na sacola, com um CEP da capital paulista (01310-100). Quando somamos o [Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 169,90) com o [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90), o subtotal de R$ 219,80 tinha frete grátis antes do cupom, mas caiu para R$ 197,82 com o CECILIA10 (abaixo de R$ 199,90), entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Já o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 259,90 → R$ 233,91 com o código) permanece acima do piso e mantém frete grátis no Sul e Sudeste."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Black Skull por região de entrega, conforme a política de entrega, com o mínimo calculado sobre o total após descontos.",
@@ -97576,9 +97575,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual compensa mais na Black Friday da Black Skull?",
         "paragraphs": [
-          "Pela conta desta página, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) leva o menor custo por proteína, a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) leva o menor custo por porção de creatina e o [BOPE de 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p), o menor custo por porção de pré-treino. O CECILIA10 entra por cima do preço da campanha: digite o código no campo \"Cupom de Desconto\" da sacola do site oficial, clique em Adicionar e confira a linha \"Descontos\" antes de pagar."
+          "Nos preços vigentes na reta final da Cyber Week, o [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 233,91 com o código) lidera o custo por proteína, o [Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (R$ 26,91 com o código) empata na dose mais barata de creatina já em pote rígido, e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) (R$ 40,41 com o código) tem a menor dose nos pré-treinos."
         ],
-        "emphasis": "Para gastar menos em cada grupo, eu levaria o Whey 80% HD Refil, a Creator em refil de 500 g e o BOPE de 300 g, e conferiria a linha Descontos da sacola antes de pagar.",
+        "emphasis": "Na fotografia atual da Cyber Week, valem mais a pena o Creator Pote 300 g (R$ 26,91), o Whey 100% HD 1,8 kg (R$ 233,91, já com frete grátis no Sul/Sudeste) e a Glutamine 300 g (R$ 44,91) aplicando o CECILIA10.",
         "links": [
           {
             "label": "Ir para a Black Skull com o CECILIA10",
@@ -97598,8 +97597,8 @@ const reviewsChunk0: unknown[] = [
           "Quando começa e quanto dura a Black Friday da Black Skull? A campanha entrou na fase Cyber Week, com até 40% OFF anunciado na home e produtos remarcados em /blackfriday. A loja informa apenas validade por tempo limitado ou enquanto durarem os estoques, sem data de fim.",
           "A Black Skull tem desconto progressivo na Black Friday? A página /blackfriday2026 anuncia 15%, 20% e 25% para 2, 3 e 4 produtos ou mais, mas não lista produtos e, nas nossas sacolas com 2, 4 e 6 itens da campanha, nenhum desconto automático entrou. Vale o preço da página de cada produto, com o CECILIA10 por cima.",
           "O cupom CECILIA10 vale na Black Friday e na Cyber Week? Vale. O código CECILIA10 deu 10% sobre o preço promocional em todos os wheys, creatinas, pré-treinos, combos e acessórios que testamos na sacola.",
-          "Qual whey da Black Skull compensa mais na Black Friday? Pelo custo da proteína, o Whey 80% HD Refil de 900 g: é o de menor custo por 100 g de proteína com o CECILIA10. O Whey 100% HD Refil custa menos por pacote, mas rende menos proteína por real.",
-          "Qual creatina da Black Skull compensa mais? A Creator em refil de 500 g tem o menor custo por porção de 5 g. O refil vem sem dosador. A Creatine Turbo tem porção de 10 g, metade creatina e metade carboidrato.",
+          "Qual whey da Black Skull compensa mais agora? Pelo custo da proteína, o Whey 100% HD de 1,8 kg (e, em 900 g, o 100% HD Refil). O 80% HD Refil entrega mais proteína por colher (23 g em 30 g), mas subiu após a Black Friday.",
+          "Qual creatina da Black Skull compensa mais? O Creator Pote de 300 g e o Creator Refil de 500 g empatam no custo por dose de 5 g com o CECILIA10, além do Combo 2x 500 g para quem compra 1 kg.",
           "O CECILIA10 vale em qualquer forma de pagamento? Vale em todas as formas de pagamento da loja: cartão em até 8 vezes sem juros, Pix, Pix parcelado em 4 vezes sem juros e boleto à vista. O Pix não tem desconto próprio: o total foi o mesmo do cartão.",
           "O frete da Black Skull é grátis? Depende da região. O frete grátis vale acima de um mínimo por região, contado sobre o total já com o desconto do cupom; os valores estão na tabela de frete do guia.",
           "Dá para trocar um produto comprado na Black Friday? Dá. O arrependimento vale 7 dias corridos depois do recebimento, com a loja pagando a postagem. A troca comum pode ser pedida em até 30 dias corridos da entrega, com frete pago por você e produto lacrado, o que serve também para presente de Natal: o prazo conta da entrega, não da compra. Defeito fica por conta da loja.",
@@ -97631,6 +97630,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "decision": {
@@ -100584,11 +100592,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Veja quem escolhe o quê.",
+    "description": "Na creatina e no pote de 1,8 kg de whey, a Black Skull sai mais barata; em 900 g as duas encostam, e a Max tem Creapure e desconto extra no Pix.",
     "metaDescription": "CECILIA10 dá 10% OFF na Black Skull e MAX10EMCASACOMCECILIA, até 10% OFF na Max. Whey e creatina comparados pelo rótulo e pelo preço por dose.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-max-titanium-capa-v2.webp",
@@ -100599,16 +100607,16 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos preços de novembro, o Whey 80% HD e o Creator, da Black Skull, saem mais baratos; a Max Titanium tem o Top Whey 3W com sabor e a creatina Creapure. Os códigos são CECILIA10, com 10% OFF no [cupom Black Skull](/cupons/black-skull), e MAX10EMCASACOMCECILIA, com até 10% OFF no [cupom Max Titanium](/cupons/max-titanium)."
+          "Para creatina e whey grande, fique com a Black Skull: a Creator sai a R$ 0,45 por dose e o 100% HD 1,8 kg a R$ 22,28 por 100 g de proteína com o código. A Max Titanium ganha no Kit 2x Whey Pro, no desconto do Pix e na Creapure. Use CECILIA10 ([Black Skull](/cupons/black-skull)) e MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium))."
         ]
       },
       {
         "heading": "Whey: proteína, porção e preço por dose",
         "paragraphs": [
-          "Oito opções das duas lojas, comparadas pelo preço por 100 g de proteína. Essa é a régua que iguala os potes: o Whey 100% HD da Black Skull dá 21 g de proteína em 35 g de pó, e o 100% Whey da Max Titanium dá os mesmos 21 g em 30 g, então o preço do pote sozinho não mostra quanto custa a proteína. Preços do site oficial em novembro, antes do cupom."
+          "Oito opções das duas lojas, lidas no mesmo dia (05/12/2026) e comparadas pelo preço por 100 g de proteína antes do cupom e do Pix. Essa régua iguala porções diferentes (como os 21 g em 35 g do 100% HD da Black Skull contra os 21 g em 30 g do 100% Whey da Max)."
         ],
         "comparisonTable": {
-          "caption": "Oito opções das duas lojas, pela mesma régua. Preços do site oficial em novembro, antes do cupom e do Pix; porções e proteína vêm da tabela nutricional de cada produto. Por dose é o preço ÷ porções; por 100 g de proteína é o preço ÷ (porções × proteína por porção) × 100. As contas são nossas.",
+          "caption": "Preços lidos nos sites oficiais em 05/12/2026, no cartão, antes do cupom e do Pix.",
           "headers": [
             "Marca e produto",
             "Tipo de proteína (ingredientes)",
@@ -100620,49 +100628,40 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
+              "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "WPC, peptídeos hidrolisados, proteína do leite, WPI e WPH",
+              "21 g em 35 g",
+              "50",
+              "R$ 259,90 (de R$ 279,00)",
+              "R$ 5,20",
+              "R$ 24,75"
+            ],
+            [
+              "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
+              "os mesmos do 1,8 kg",
+              "21 g em 35 g",
+              "25",
+              "R$ 184,90 / R$ 169,90",
+              "R$ 7,40 / R$ 6,80",
+              "R$ 35,22 / R$ 32,36"
+            ],
+            [
               "Black Skull [Whey 80% HD refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
               "WPC",
               "23 g em 30 g",
               "30",
-              "R$ 139,90 (de R$ 159,90)",
-              "R$ 4,66",
-              "R$ 20,28"
-            ],
-            [
-              "Black Skull Whey 100% HD 900 g: [pote](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p) / [refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "WPC, peptídeos hidrolisados, proteína concentrada de leite, WPI e WPH",
-              "21 g em 35 g",
-              "25",
-              "R$ 133,22 / R$ 122,11",
-              "R$ 5,33 / R$ 4,88",
-              "R$ 25,37 / R$ 23,26"
-            ],
-            [
-              "Black Skull [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "os mesmos do 900 g",
-              "21 g em 35 g",
-              "50",
-              "R$ 244,33 (de R$ 279,00)",
-              "R$ 4,89",
-              "R$ 23,27"
+              "R$ 229,90",
+              "R$ 7,66",
+              "R$ 33,32"
             ],
             [
               "Black Skull [Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "WPC, WPI e WPH",
               "31 g em 40 g",
               "22",
-              "R$ 224,90 (de R$ 279,90)",
-              "R$ 10,22",
-              "R$ 32,98"
-            ],
-            [
-              "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
-              "WPC, com 20 g de carboidrato por porção",
-              "15 g em 40 g",
-              "25",
-              "R$ 109,90 (de R$ 126,20)",
-              "R$ 4,40",
-              "R$ 29,31"
+              "R$ 269,90 (de R$ 299,90)",
+              "R$ 12,27",
+              "R$ 39,57"
             ],
             [
               "Max Titanium 100% Whey 900 g: [pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p) / [refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p)",
@@ -100675,12 +100674,21 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Max Titanium [Top Whey 3W Mais Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p)",
-              "WPC, WPI e WPH, com granulado em alguns sabores",
+              "WPC, WPI e WPH",
               "25 g em 40 g",
               "22,5 (nossa conta)",
               "R$ 189,00 (de R$ 273,55)",
               "R$ 8,40",
               "R$ 33,60"
+            ],
+            [
+              "Max Titanium [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
+              "WPC, com 19 g de carboidrato por porção",
+              "15 g em 40 g",
+              "25",
+              "R$ 126,20",
+              "R$ 5,05",
+              "R$ 33,65"
             ],
             [
               "Max Titanium [Top Whey 3W + Performance 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p)",
@@ -100773,9 +100781,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Menor preço por 100 g de proteína",
         "paragraphs": [
-          "O [Whey 80% HD](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) da Black Skull é o mais barato por 100 g de proteína na tabela, a R$ 20,28.",
-          "Logo atrás vem o [Whey 100% HD](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull: R$ 23,26 no refil de 900 g e R$ 23,27 no pote de 1,8 kg, contra R$ 25,37 no pote de 900 g.",
-          "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) da Max Titanium aparece depois, a R$ 29,31 por 100 g de proteína e R$ 4,40 por dose, a dose mais barata da tabela. A diferença está no rótulo: a porção de 40 g dá 15 g de proteína e 20 g de carboidrato, menos proteína e mais carboidrato por dose que qualquer outro whey da tabela. O [100% Whey](https://www.maxtitanium.com.br/100-whey-pote-900g/p) da Max Titanium fica em R$ 33,40 no pote e R$ 31,17 no refil, e o [3W Core](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) da Black Skull, em R$ 32,98."
+          "Sem cupom, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) lidera em R$ 24,75 por 100 g de proteína (já quem aceita 15 g de proteína em 40 g encontra na Max o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) em promoção até 15/12 por R$ 169,80, ou R$ 22,64 por 100 g antes do código).",
+          "Nos pacotes de 900 g, sem cupom o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max sai a R$ 31,17 por 100 g de proteína, ligeiramente abaixo do 100% HD Refil (R$ 32,36) e do 80% HD Refil (R$ 33,32) da Black Skull, mas os 10% cheios do CECILIA10 invertem essa ordem no cartão, levando o 100% HD Refil a R$ 29,13 e o 80% HD Refil a R$ 29,99 contra R$ 30,55 do Refil da Max e R$ 30,62 do Top Whey 3W + Sabor."
         ]
       },
       {
@@ -100845,10 +100852,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Creatina: preço por dose nas duas lojas",
         "paragraphs": [
-          "Na creatina, a régua é a mesma para todos os produtos: cada dose do rótulo tem 5 g de creatina. O que muda é o que vem junto no pote e quanto custa cada dose. Os preços são do site oficial em novembro, antes do cupom."
+          "Na creatina (todas com porção de 5 g de creatina no rótulo), os preços lidos em 05/12/2026 mostram vantagem ampla da Black Skull em todos os tamanhos sem selo:"
         ],
         "comparisonTable": {
-          "caption": "Preços do site oficial em novembro, antes do cupom. Preço por dose: conta nossa, o preço dividido pelas doses do rótulo.",
+          "caption": "Preços nos sites oficiais em 05/12/2026, antes do cupom.",
           "headers": [
             "Marca e produto",
             "Ingredientes",
@@ -100858,13 +100865,6 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "creatina monohidratada (sem dosador)",
-              "100",
-              "R$ 39,90 (de R$ 59,90)",
-              "R$ 0,40"
-            ],
-            [
               "Black Skull [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "creatina monohidratada",
               "60",
@@ -100872,31 +100872,38 @@ const reviewsChunk0: unknown[] = [
               "R$ 0,50"
             ],
             [
+              "Black Skull [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "creatina monohidratada (sem dosador)",
+              "100",
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 0,50"
+            ],
+            [
               "Black Skull [Creatine 300 g sem sabor](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
               "creatina monohidratada",
               "60",
-              "R$ 42,30 (de R$ 49,90)",
-              "R$ 0,71"
+              "R$ 49,90",
+              "R$ 0,83"
             ],
             [
               "Black Skull [Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
               "creatina e maltodextrina (dose de 10 g)",
               "30",
-              "R$ 31,90 (de R$ 39,90)",
-              "R$ 1,06"
+              "R$ 29,90 (de R$ 39,90)",
+              "R$ 1,00"
             ],
             [
-              "Max Titanium [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
+              "Max Titanium [Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p)",
               "creatina monohidratada e dióxido de silício",
-              "100",
-              "R$ 69,90 (de R$ 115,60)",
-              "R$ 0,70"
+              "200",
+              "R$ 119,90",
+              "R$ 0,60"
             ],
             [
               "Max Titanium [Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p)",
               "creatina monohidratada e dióxido de silício",
               "60",
-              "R$ 59,90 (de R$ 75,10)",
+              "R$ 59,90",
               "R$ 1,00"
             ],
             [
@@ -100941,8 +100948,8 @@ const reviewsChunk0: unknown[] = [
           {
             "src": "/images/reviews/max-titanium/max-titanium-ou-integralmedica-creatina-500g.webp",
             "alt": "Pote de Creatina de 500 g da Max Titanium, em foto oficial",
-            "caption": "Creatina 500 g. Foto oficial da Max Titanium.",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "caption": "Linha Creatine da Max Titanium. Foto oficial da Max Titanium.",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "objectFit": "contain",
             "aspectRatio": 0.6787,
             "store": "max-titanium"
@@ -100956,8 +100963,8 @@ const reviewsChunk0: unknown[] = [
             "store": "black-skull"
           },
           {
-            "label": "Ver a Creatina 500 g na Max Titanium",
-            "href": "https://www.maxtitanium.com.br/creatine-pote-500g/p",
+            "label": "Ver a Creatina 1 kg na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/creatina-1kg/p",
             "sponsored": true,
             "store": "max-titanium"
           }
@@ -100966,10 +100973,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preço depois do cupom",
         "paragraphs": [
-          "O cupom da Black Skull é fixo: 10% em qualquer item. O da Max Titanium dá até 10% OFF, e a tabela usa o preço que o carrinho mostrou em novembro para cada item. Mesmo com o cupom, o Whey 80% HD e o Creator seguem como os menores custos da comparação."
+          "Na sacola de 05/12/2026, o CECILIA10 abateu 10% exatos na Black Skull e o MAX10EMCASACOMCECILIA reduziu os itens da Max aos valores reais abaixo:"
         ],
         "comparisonTable": {
-          "caption": "Preço por 100 g de proteína e por dose depois do cupom. Black Skull: 10% sobre o preço do site. Max Titanium: o preço que o carrinho mostrou com o código em novembro. As contas são nossas.",
+          "caption": "Valores reais medidos nos carrinhos das duas lojas em 05/12/2026, no cartão.",
           "headers": [
             "Produto",
             "Desconto do cupom",
@@ -100978,28 +100985,22 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Black Skull Whey 80% HD refil 900 g",
+              "Black Skull Whey 100% HD 1,8 kg",
               "10%",
-              "R$ 125,91",
-              "R$ 18,25 por 100 g de proteína"
+              "R$ 233,91",
+              "R$ 22,28 por 100 g de proteína"
             ],
             [
               "Black Skull Whey 100% HD refil 900 g",
               "10%",
-              "R$ 109,90",
-              "R$ 20,93 por 100 g de proteína"
+              "R$ 152,91",
+              "R$ 29,13 por 100 g de proteína"
             ],
             [
-              "Max Titanium Whey Pro 1 kg",
-              "até 10% OFF",
-              "R$ 100,17",
-              "R$ 26,71 por 100 g de proteína"
-            ],
-            [
-              "Max Titanium Top Whey 3W Mais Sabor 900 g",
-              "até 10% OFF",
-              "R$ 172,25",
-              "R$ 30,62 por 100 g de proteína"
+              "Black Skull Whey 80% HD refil 900 g",
+              "10%",
+              "R$ 206,91",
+              "R$ 29,99 por 100 g de proteína"
             ],
             [
               "Max Titanium 100% Whey refil 900 g",
@@ -101008,22 +101009,28 @@ const reviewsChunk0: unknown[] = [
               "R$ 30,55 por 100 g de proteína"
             ],
             [
-              "Black Skull Creator refil 500 g",
+              "Max Titanium Top Whey 3W Mais Sabor 900 g",
+              "até 10% OFF",
+              "R$ 172,25",
+              "R$ 30,62 por 100 g de proteína"
+            ],
+            [
+              "Max Titanium Kit 2x Whey Pro 1 kg (até 15/12)",
+              "até 10% OFF",
+              "R$ 166,40",
+              "R$ 22,19 por 100 g de proteína"
+            ],
+            [
+              "Black Skull Creator 300 g / refil 500 g",
               "10%",
-              "R$ 35,91",
-              "R$ 0,36 por dose"
+              "R$ 26,91 / R$ 44,91",
+              "R$ 0,45 por dose"
             ],
             [
-              "Max Titanium Creatina 500 g",
+              "Max Titanium Creatina 1 kg / 300 g",
               "até 10% OFF",
-              "R$ 68,50",
-              "R$ 0,69 por dose"
-            ],
-            [
-              "Max Titanium Creatina 300 g",
-              "até 10% OFF",
-              "R$ 58,70",
-              "R$ 0,98 por dose"
+              "R$ 117,50 / R$ 58,70",
+              "R$ 0,59 / R$ 0,98 por dose"
             ]
           ]
         }
@@ -101091,17 +101098,17 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Quem escolhe o quê",
-        "emphasis": "Pelo preço e pelo cupom, a Black Skull fecha a conta mais barata de whey e de creatina; a Max Titanium só ganha de quem quer Creapure ou o Top Whey 3W com 32 g por dose.",
+        "emphasis": "Na creatina e no pote de 1,8 kg de whey, a Black Skull fecha a conta mais barata; em 900 g as duas marcas ficam próximas, e a Max ganha para quem busca Creapure, desconto extra no Pix ou o Kit 2x Whey Pro em oferta.",
         "paragraphs": [
           "A escolha aqui é por critério de compra, com os números do rótulo e os preços; dúvida sobre dose, horário ou restrição alimentar vai para o médico ou o nutricionista."
         ],
         "bullets": [
-          "**Quer pagar menos por grama de proteína:** Whey 80% HD da Black Skull. O Whey 100% HD, da Black Skull, vem logo atrás; o Whey Pro da Max Titanium, com menos proteína e mais carboidrato por dose, vem depois.",
+          "**Quer pagar menos por grama de proteína:** em pote grande com 21 g por dose, o Whey 100% HD de 1,8 kg da Black Skull (R$ 22,28/100 g com código); em 900 g no cartão, o 100% HD Refil (R$ 29,13) e o 80% HD Refil (R$ 29,99) ficam um pouco abaixo do 100% Whey Refil (R$ 30,55) e do Top Whey 3W + Sabor (R$ 30,62) da Max.",
           "**Quer mais proteína por dose:** Top Whey 3W + Performance da Max Titanium ou Whey 3W Core da Black Skull, os mais caros por dose da comparação.",
           "**Quer whey só de proteína do soro do leite:** Whey 80% HD da Black Skull ou 100% Whey da Max Titanium, os dois só com WPC. O 100% Whey contém soja.",
           "**Quer creatina sem outro ingrediente:** Creator ou Creatine sem sabor, da Black Skull, ou a Creapure da Max Titanium. A Creatine Turbo leva maltodextrina: dose de 10 g para 5 g de creatina.",
           "**Quer Creapure:** só a Max Titanium vende.",
-          "**Quer a creatina mais barata por dose:** Creator refil 500 g da Black Skull, sem dosador.",
+          "**Quer a creatina mais barata por dose:** Creator 300 g (R$ 26,91 com código) ou refil 500 g (R$ 44,91) na Black Skull, ambos a R$ 0,45 por dose.",
           "**Vai pagar no Pix ou no boleto:** na Max Titanium, o cupom soma com o desconto de até 5% da loja. Na Black Skull, o desconto é o mesmo em qualquer forma de pagamento: os 10% do cupom."
         ]
       },
@@ -101109,12 +101116,12 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull e o da Max Titanium? O da Black Skull é o CECILIA10, com 10% OFF em todo o site; o da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo. Os dois valem em todas as formas de pagamento, para conta nova e antiga. No carrinho da Max, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”; os códigos e as regras ficam no [cupom Black Skull](/cupons/black-skull) e no [cupom Max Titanium](/cupons/max-titanium).",
-          "Black Skull ou Max Titanium: qual é melhor? Nos preços de novembro, o Whey 80% HD e o Creator da Black Skull tinham menor custo por grama de proteína e por dose de creatina, com ou sem o cupom. Fórmula, sabor escolhido e preço final atual podem mudar a escolha.",
-          "Qual whey é melhor, Black Skull ou Max Titanium? Depende do critério. Mais proteína por dose é o Top Whey 3W + Performance (32 g) ou o Whey 3W Core (31 g); menor preço por 100 g de proteína é o Whey 80% HD da Black Skull.",
+          "Black Skull ou Max Titanium: qual compensa mais no preço? Na creatina sem selo e no pote de 1,8 kg de whey, a Black Skull sai mais barata; nos pacotes de 900 g as duas ficam próximas após os cupons, com desconto adicional no Pix a favor da Max.",
+          "Qual whey compensa mais, Black Skull ou Max Titanium? Mais proteína por dose está no Top Whey 3W + Performance (32 g) e no 3W Core (31 g); menor custo por 100 g em dose cheia está no Whey 100% HD 1,8 kg da Black Skull (e, em 900 g no cartão, no 100% HD Refil).",
           "Black Skull é brasileira? É da Integralmédica? É brasileira, da GDS Grow Dietary Supplements do Brasil, em Embu das Artes (SP). Nenhuma fonte oficial liga a marca à Integralmédica.",
           "Max Titanium é brasileira? Sim. A marca é do Grupo Supley, o mesmo da Probiótica e da Dr. Peanut.",
           "Whey Max Titanium vale a pena? O 100% Whey dá 21 g de proteína em 30 g, a R$ 7,01 por dose no pote e R$ 6,55 no refil. O cupom de até 10% OFF vale nele, e o Pix soma até 5% a mais; se compensa depende do critério que pesa para você.",
-          "Creatina Max Titanium vale a pena? A de 300 g dá 5 g de creatina por dose a R$ 1,00, e a Creapure, a R$ 2,80. Na Black Skull, o Creator sai a R$ 0,50 a dose, ou R$ 0,40 no refil.",
+          "Creatina Max Titanium ou Black Skull? Na Max, o pote de 1 kg sai a R$ 0,59 por dose com o código e o de 300 g a R$ 0,98 (além da Creapure a R$ 2,74). Na Black Skull, o Creator de 300 g ou de 500 g sai a R$ 0,45 por dose com o CECILIA10.",
           "Qual a melhor creatina da Black Skull? Para quem quer só creatina, o Creator ou a Creatine sem sabor, com um ingrediente só. A Creatine Turbo leva maltodextrina.",
           "Os cupons somam com promoção e com Pix? Os dois somam com as promoções das lojas. Na Max Titanium, o cupom soma também com o desconto de até 5% do Pix e do boleto; a Black Skull não anuncia desconto no Pix.",
           "Vale esperar a Black Friday? Os dois cupons valem hoje, e os preços de novembro da comparação já são de campanha. A espera só compensa se o preço baixar mais; os preços de cada loja estão em [Black Friday Black Skull 2026](/reviews/black-friday-black-skull) e em [Black Friday Max Titanium 2026](/reviews/black-friday-max-titanium)."
@@ -101123,7 +101130,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você decide pelo menor custo por proteína ou por dose de creatina: o Whey 80% HD e o Creator refil, da Black Skull, são os menores custos da tabela, com ou sem cupom."
+        "Você busca a creatina monohidratada mais barata por dose (linha Creator em 300 g ou 500 g) ou o pote de 1,8 kg do Whey 100% HD."
       ],
       "skipIf": [
         "Você quer mais proteína por dose e aceita pagar mais por ela: aí é o Top Whey 3W + Performance, da Max Titanium, com 32 g.",
@@ -101150,8 +101157,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-friday-max-titanium"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 445,
@@ -109779,7 +109793,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Skull ou Growth, com o cupom CECILIA10 e 10% OFF na Black Skull: whey e creatina por 100 g de proteína e de creatina, ingredientes e frete.",
     "publishedAt": "18 de outubro de 2026",
     "publishedAtISO": "2026-10-18",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-growth-capa-v2.webp",
@@ -110024,7 +110038,8 @@ const reviewsChunk0: unknown[] = [
           "**Vai pagar no cartão:** na Growth, o cartão sai cerca de 10% mais caro que o Pix. Na Black Skull, o preço não muda."
         ],
         "postParagraphs": [
-          "Para ver o 80% HD ao lado das opções de outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey), além de [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista."
+          "Para ver o 80% HD ao lado das opções de outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey), além de [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista.",
+          "Para ver a mesma conta por grama contra outra marca de entrada, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "links": [
           {
@@ -125380,7 +125395,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Skull ou Dux, com o cupom CECILIA10 e 10% OFF na Black Skull: whey e creatina por 100 g de proteína e de creatina, Creapure, Pix e frete.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-dux-capa-v2.webp",
@@ -125622,7 +125637,8 @@ const reviewsChunk0: unknown[] = [
           "Quer creatina com o selo Creapure declarado pela Dux: a linha de 300 g da Dux, a R$ 2,75 por dose de 3 g."
         ],
         "postParagraphs": [
-          "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. As outras linhas da marca estão nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher) e de [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher)."
+          "Se o preço mudar, a conta muda. Refaça as contas com o preço do dia antes de comprar. As outras linhas da marca estão nos guias de [whey da Black Skull](/reviews/whey-black-skull-qual-escolher) e de [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher).",
+          "Para ver a mesma conta por grama contra outra marca de entrada, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "links": [
           {
@@ -145754,7 +145770,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Se você quer só creatina, o Creator refil de 500 g tinha o menor preço por grama entre as avulsas da Black Skull. Creator e Creatine sem sabor listam creatina monohidratada; o Turbo acrescenta maltodextrina. Para 1 kg, compare os kits à parte; o CECILIA10 dá 10% OFF em todo o site."
+          "Para creatina pura, fique com o Creator: o pote de 300 g e o refil de 500 g empatam no menor preço por grama entre os avulsos, R$ 0,45 por dose com o código, e o Combo 2x 500 g baixa ainda mais. A Creatine Turbo leva maltodextrina. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -145779,39 +145795,25 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator refil, 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "100 (5 g)",
-              "R$ 39,90",
-              "R$ 7,98",
-              "R$ 0,40"
-            ],
-            [
-              "[Creatine sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "60 (5 g)",
-              "R$ 41,90",
-              "R$ 13,97",
-              "R$ 0,70"
-            ],
-            [
               "[Creator, 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
               "60 (5 g)",
-              "R$ 29,90",
+              "R$ 29,90 (de R$ 49,90)",
               "R$ 9,97",
               "R$ 0,50"
             ],
             [
-              "[Creatine Turbo sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
-              "30 (5 g, com 5 g de carboidrato)",
-              "R$ 39,90",
-              "R$ 26,60",
-              "R$ 1,33"
+              "[Creator refil, 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "100 (5 g)",
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 9,98",
+              "R$ 0,50"
             ],
             [
-              "[Creatine Turbo sem sabor, 150 g](https://www.blackskullusa.com.br/creatine-turbo--150g/p)",
-              "15 (5 g, com 5 g de carboidrato)",
-              "R$ 17,94",
-              "R$ 23,92",
-              "R$ 1,20"
+              "[Creatine sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
+              "60 (5 g)",
+              "R$ 49,90",
+              "R$ 16,63",
+              "R$ 0,83"
             ],
             [
               "[Creatine refil, 500 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-refil500g/p)",
@@ -145821,11 +145823,18 @@ const reviewsChunk0: unknown[] = [
               "R$ 0,79"
             ],
             [
-              "[Creatine Caps, 90 cápsulas](https://www.blackskullusa.com.br/creatine-caps-black-skull/p)",
-              "30 (3 g, em 3 cápsulas)",
-              "R$ 59,90",
-              "R$ 66,56",
-              "R$ 2,00"
+              "[Creatine sem sabor, 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p)",
+              "30 (5 g)",
+              "R$ 39,90",
+              "R$ 26,60",
+              "R$ 1,33"
+            ],
+            [
+              "[Creatine Turbo sem sabor, 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
+              "30 (5 g, com 5 g de carboidrato)",
+              "R$ 29,90 (de R$ 39,90)",
+              "R$ 19,93",
+              "R$ 1,00"
             ],
             [
               "[Creatine Turbo refil, 500 g](https://www.blackskullusa.com.br/creatine-turbo-refil--500g/p)",
@@ -145835,14 +145844,14 @@ const reviewsChunk0: unknown[] = [
               "R$ 1,00"
             ],
             [
-              "[Creatine sem sabor, 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p)",
-              "30 (5 g)",
+              "[Creatine Turbo sem sabor, 150 g](https://www.blackskullusa.com.br/creatine-turbo--150g/p)",
+              "15 (5 g, com 5 g de carboidrato)",
               "R$ 39,90",
-              "R$ 26,60",
-              "R$ 1,33"
+              "R$ 53,20",
+              "R$ 2,66"
             ]
           ],
-          "caption": "Preços de venda, sem frete e sem cupom. Custos calculados pela creatina declarada no pote, não pelo peso total de pó. Turbo 150 g: conta pela ficha de 10 g, com divergência de rótulo explicada abaixo."
+          "caption": "Preços lidos em blackskullusa.com.br em 05/12/2026, antes dos 10% OFF do CECILIA10."
         },
         "postParagraphs": [
           "Aplicar os 10% de CECILIA10 aos preços da tabela reduz cada custo na mesma proporção: o Creator refil 500 g cai para R$ 7,18 por 100 g de creatina, e o Turbo refil 500 g, para R$ 17,96. Por dose, o Creator refil passa de R$ 0,40 para R$ 0,36.",
@@ -145899,13 +145908,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual tamanho compensa em cada linha?",
         "paragraphs": [
-          "**Creator: refil de 500 g ou pote de 300 g.** O [refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) sai a R$ 7,98 por 100 g de creatina, contra R$ 9,97 no [pote de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p), 20% menos por grama. São 100 doses de 5 g, e o refil não acompanha dosador. O pote de 300 g só ganha no preço de entrada: R$ 29,90 contra R$ 39,90.",
-          "**Creatine: pote de 300 g.** O pote de 300 g sai a R$ 13,97 por 100 g de creatina, e o refil de 500 g, a R$ 15,78. O [de 150 g](https://www.blackskullusa.com.br/creatine--creatina-monohidratada--150g/p), a R$ 26,60, é o mais caro por grama das três gramagens.",
-          "**Turbo: refil de 500 g.** O [Creatine Turbo refil de 500 g](https://www.blackskullusa.com.br/creatine-turbo-refil--500g/p) sai a R$ 19,96 por 100 g de creatina, contra R$ 26,60 do pote de 300 g e R$ 23,92 do de 150 g sem sabor, que estava em promoção.",
-          "**Caps: a mais cara por grama.** A Creatine Caps tem 90 cápsulas; a ficha indica 3 cápsulas (3,5 g) por dia, com 3 g de creatina por porção e 30 porções. Sai a R$ 66,56 por 100 g de creatina, mais de oito vezes o Creator refil.",
-          "**E 1 kg?** O kit mais próximo é o [Combo Creatina Creator com 2 refis de 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p), a R$ 75,81 (de R$ 119,80, em promoção). Dá 1.000 g de creatina a R$ 7,58 por 100 g, ou R$ 6,82 com o CECILIA10. Dois refis avulsos custam R$ 79,80, então o kit sai R$ 3,99 mais barato.",
-          "O [kit de 2 refis com coqueteleira](https://www.blackskullusa.com.br/kit-2-unidades-creatina-monohidratada-500g/p), R$ 94,72 (de R$ 139,70, em promoção), leva a coqueteleira no preço e sai a R$ 9,47 por 100 g.",
-          "O [kit com 3 potes de Creatine de 150 g](https://www.blackskullusa.com.br/kit-3-unidades-creatina-150g/p), R$ 113,72 (de R$ 119,70, em promoção), sai a R$ 25,27 por 100 g, com 5 g de creatina por porção pela tabela nutricional. A descrição curta do kit fala em 3.000 mg por dose, o que diverge da tabela."
+          "Na leitura de 05/12/2026, o [Creator de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (em oferta a R$ 29,90) e o [Creator refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90) empataram praticamente no mesmo preço por 100 g (R$ 9,97 contra R$ 9,98), com vantagem prática para o pote de 300 g por exigir menor desembolso e já vir em pote rígido com medidor.",
+          "Para quem compra 1 kg de uma vez, o [Combo Creatina Creator 2x 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) saía a R$ 94,81 (R$ 85,33 com o CECILIA10, ou R$ 8,53 por 100 g). Já na linha Creatine Turbo, o pote de 300 g a R$ 29,90 (tanto sem sabor quanto em laranja, limão e uva) empata com o refil de 500 g por grama de creatina."
         ],
         "images": [
           {
@@ -145929,13 +145933,12 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom CECILIA10 nas creatinas",
         "paragraphs": [
-          "O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% de desconto em todo o site, em todas as formas de pagamento e sobre itens que já estão em promoção. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. O código também vale no app Black Skull USA e não vale no Mercado Livre.",
-          "No Creator refil de 500 g, o cupom leva o preço de R$ 39,90 a R$ 35,91, ou R$ 7,18 por 100 g de creatina. Num teste de sacola de R$ 199,81, o cupom abateu R$ 19,98."
+          "Na sacola testada em 05/12/2026, o **CECILIA10** tirou 10% exatos sobre o preço já remarcado: o Creator refil de 500 g caiu de R$ 49,90 para **R$ 44,91** (R$ 0,45 por dose), e o Creator pote de 300 g fica em **R$ 26,91** (também R$ 0,45 por dose). As condições completas estão em [cupom Black Skull](/cupons/black-skull)."
         ]
       },
       {
         "heading": "Qual creatina da Black Skull escolher?",
-        "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil de 500 g: R$ 7,98 por 100 g. Para comprar 1 kg, eu iria no kit de 2 refis, que sai ainda mais barato por grama.",
+        "emphasis": "Para gastar menos em creatina pura, o Creator pote de 300 g (R$ 26,91 com o CECILIA10) e o refil de 500 g (R$ 44,91 com o código) empatam a R$ 0,45 por dose, e o Combo 2x 500 g baixa para R$ 0,43.",
         "bullets": [
           "**Somente creatina, em compra avulsa:** [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), R$ 7,98 por 100 g de creatina e R$ 0,40 por dose.",
           "**Menor desembolso dentro de Creator:** [pote de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p), R$ 29,90, a R$ 9,97 por 100 g e R$ 0,50 por dose. Custa menos para comprar, embora mais por grama.",
@@ -145953,6 +145956,9 @@ const reviewsChunk0: unknown[] = [
             "label": "Ver o cupom Black Skull",
             "href": "/cupons/black-skull"
           }
+        ],
+        "postParagraphs": [
+          "Para comparar o Creator com outras marcas econômicas, veja [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium)."
         ]
       },
       {
@@ -145972,7 +145978,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Leve o Creator refil de 500 g se você quer só creatina pelo menor preço por grama.",
+        "Leve o Creator pote de 300 g (ou o refil de 500 g / combo de 2x 500 g) se você quer só creatina monohidratada pelo menor preço por grama.",
         "Leve o Turbo refil de 500 g se você já escolheu uma dose com carboidrato junto."
       ],
       "skipIf": [
@@ -146009,9 +146015,16 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "alternativas-a-creatina-da-growth"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 598,
@@ -146792,7 +146805,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Pré-treino Black Skull com o CECILIA10 e 10% OFF: BOPE ou Bone Crusher, com cafeína, beta-alanina e preço por dose comparados pelo rótulo.",
     "publishedAt": "23 de outubro de 2026",
     "publishedAtISO": "2026-10-23",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/pre-treino-black-skull-bope-ou-bone-crusher-capa-v2.webp",
@@ -146882,7 +146895,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto custa cada dose?",
         "paragraphs": [
-          "O BOPE custa menos por dose nos dois tamanhos; o kit de três BOPE de 150 g tem o menor preço por dose. O preço por dose é o preço de venda do site em 23/10/2026 dividido pelas doses do pote. A última coluna aplica o cupom CECILIA10, de 10% em todo o site, sobre esse preço. O cálculo é nosso e está arredondado para o centavo."
+          "O BOPE custa menos por dose nos dois tamanhos. A tabela usa os preços lidos no site oficial em 05/12/2026 divididos pelas doses do pote, e a última coluna aplica os 10% do CECILIA10 (o Legacy 300 g manteve a última cotação registrada antes de esgotar)."
         ],
         "comparisonTable": {
           "headers": [
@@ -146896,52 +146909,43 @@ const reviewsChunk0: unknown[] = [
             [
               "[BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p)",
               "7,5 g, 40 doses",
-              "R$ 64,90",
-              "R$ 1,62",
-              "R$ 1,46"
+              "R$ 44,90 (de R$ 49,90)",
+              "R$ 1,12",
+              "R$ 1,01"
             ],
             [
               "[BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p)",
               "7,5 g, 20 doses",
-              "R$ 34,90",
-              "R$ 1,75",
-              "R$ 1,57"
-            ],
-            [
-              "[Kit BOPE 3 × 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p)",
-              "7,5 g, 60 doses",
-              "R$ 85,22",
-              "R$ 1,42",
-              "R$ 1,28"
+              "R$ 24,90 (de R$ 29,90)",
+              "R$ 1,25",
+              "R$ 1,12"
             ],
             [
               "[Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "7,5 g, 40 doses",
-              "R$ 69,90",
-              "R$ 1,75",
-              "R$ 1,57"
+              "R$ 59,90 (de R$ 69,90)",
+              "R$ 1,50",
+              "R$ 1,35"
             ],
             [
               "[Bone Crusher 150 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula--150g/p), exceto Uva",
               "7,5 g, 20 doses",
-              "R$ 44,90",
-              "R$ 2,25",
-              "R$ 2,02"
+              "R$ 34,90 (de R$ 39,90)",
+              "R$ 1,75",
+              "R$ 1,57"
             ],
             [
-              "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
+              "[Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p) (sem estoque em 05/12)",
               "10 g, 30 doses",
-              "R$ 71,30",
+              "R$ 71,30 (tabela)",
               "R$ 2,38",
               "R$ 2,14"
             ]
           ]
         },
         "postParagraphs": [
-          "Dentro de cada linha, o pote maior sai mais barato por dose: o BOPE de 300 g custa R$ 1,62 contra R$ 1,75 do de 150 g, e o Bone Crusher de 300 g, R$ 1,75 contra R$ 2,25. No mesmo tamanho, o BOPE custa menos por dose: R$ 0,13 a menos no 300 g e R$ 0,50 a menos no 150 g.",
-          "O kit de três BOPE de 150 g estava em promoção, de R$ 89,70 por R$ 85,22. Três potes de 150 g comprados avulsos custariam R$ 104,70, ou seja, R$ 19,48 a mais.",
-          "Com o cupom, o BOPE 300 g vai de R$ 64,90 para R$ 58,41, e o Bone Crusher 300 g, de R$ 69,90 para R$ 62,91. O [cupom Black Skull](/cupons/black-skull) CECILIA10 vale também em produto em promoção, em todas as formas de pagamento, e soma com as promoções do site. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. Vale também no app Black Skull USA e não vale no Mercado Livre. O passo a passo está em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
-          "Edição limitada: a [Promopack](https://www.blackskullusa.com.br/kit-pre-treino-bone-crusher-300g-coqueteleira/p) traz dois potes de Bone Crusher de 300 g e uma coqueteleira de brinde, por R$ 139,90, com 80 doses (dois potes de 40). Ela fica fora da conta por dose, porque a página não traz tabela própria."
+          "Dentro de cada linha, o pote de 300 g sai mais barato por dose que o de 150 g: R$ 1,12 contra R$ 1,25 no BOPE, e R$ 1,50 contra R$ 1,75 no Bone Crusher. Com o [cupom Black Skull](/cupons/black-skull) CECILIA10 na sacola, o BOPE 300 g cai para R$ 40,41 (R$ 1,01 por dose) e o Bone Crusher 300 g para R$ 53,91 (R$ 1,35 por dose). Veja o passo a passo em [como usar o cupom da Black Skull](/reviews/cupom-black-skull-como-usar).",
+          "Se o objetivo for apenas cafeína concentrada em tabletes (sem beta-alanina nem creatina), compare também o [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
         ]
       },
       {
@@ -146974,12 +146978,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Qual pré-treino da Black Skull escolher?",
-        "emphasis": "Para gastar menos por dose, eu escolheria o BOPE 300 g: R$ 1,62, contra R$ 1,75 do Bone Crusher 300 g. É comparação de preço, não de efeito.",
+        "emphasis": "Para gastar menos por dose, o BOPE 300 g sai na frente: R$ 1,12 sem cupom e R$ 1,01 com o CECILIA10, contra R$ 1,50 (R$ 1,35 com o código) do Bone Crusher 300 g.",
         "paragraphs": [
           "A escolha segue o que pesa para você no rótulo e no preço por dose."
         ],
         "bullets": [
-          "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,62 por dose (R$ 1,46 com o cupom), e o [kit de três BOPE de 150 g](https://www.blackskullusa.com.br/combo-pre-treino-bope-c-3-unid/p), a R$ 1,42 (R$ 1,28 com o cupom).",
+          "Menor preço por dose: BOPE. O [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p) sai a R$ 1,12 por dose (R$ 1,01 com o cupom), e o [BOPE 150 g](https://www.blackskullusa.com.br/pre-treino-bope-150g/p) a R$ 1,25 (R$ 1,12 com o cupom).",
           "Mais beta-alanina, mais arginina e menos carboidrato: [Bone Crusher](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p). Pelo rótulo do 150 g, são 2 g de beta-alanina, 500 mg de arginina e 0,9 g de carboidrato por dose de 7,5 g, contra 750 mg, 150 mg e 2,2 a 2,3 g do BOPE.",
           "Mais cafeína por dose: [Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p), com 200 mg numa dose de 10 g. BOPE tem 135 mg e Bone Crusher 150 g, 140 mg, os dois em 7,5 g.",
           "Sem cafeína: a Black Skull não tem pré-treino sem cafeína."
@@ -147037,8 +147041,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 601,
@@ -147067,13 +147078,13 @@ const reviewsChunk0: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Leve o 80% HD Refil 900 g se você quer o menor custo por grama de proteína.",
-        "Leve o 100% HD de 1,8 kg se você prefere o blend e aceita comprar mais de uma vez.",
+        "Leve o Whey 100% HD de 1,8 kg se você quer o menor custo por grama de proteína entre os wheys principais da marca (ou o Refil de 900 g para gastar menos de uma vez).",
+        "Leve o 80% HD Refil 900 g se você faz questão de whey só concentrado (WPC puro, 23 g em 30 g), sem blend.",
         "Leve o 3W Core se você quer 31 g de proteína por porção e aceita pagar mais por grama."
       ],
       "skipIf": [
-        "Passe na Black Skull se você procura whey isolado ou sem lactose: os wheys da linha declaram \"Contém lactose\".",
-        "Passe no Gourmet e no Turbo se você escolhe pelo nome do pote: eles têm outra dose e outra conta."
+        "Passe na Black Skull se você procura whey isolado puro ou zero lactose: os wheys da linha declaram \"Contém lactose\".",
+        "Passe no Gourmet e no Turbo se você escolhe só pelo preço do pacote: o Gourmet entrega 12 g de proteína por dose e o Turbo é hipercalórico."
       ]
     },
     "pros": [],
@@ -147102,20 +147113,26 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "hipercalorico-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O 80% HD Refil 900 g tem o menor custo por proteína entre as versões comparadas. Na linha 100% HD, que é um blend, compare o refil de 900 g e o pote de 1,8 kg pelo preço do dia. O 3W Core declara 31 g por porção. O CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos por proteína, fique com o Whey 100% HD de 1,8 kg; em 900 g, vêm o 100% HD Refil e o 80% HD Refil, o único só de WPC, com 23 g em 30 g. O 3W Core declara 31 g por porção. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
         "heading": "Preço por 100 g de proteína na linha",
         "paragraphs": [
           "A Black Skull vende 11 wheys e um kit de Turbo. A comparação considera proteína declarada por porção, custo dessa proteína, ingredientes e sabores cadastrados.",
-          "O preço do pote engana porque dois potes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e o preço de venda de 23/10/2026. Exemplo com o 80% HD: o refil de 900 g tem 30 porções de 23 g de proteína, ou seja, 690 g de proteína. R$ 159,90 ÷ 690 × 100 = R$ 23,17 por 100 g de proteína.",
+          "O preço do pote engana porque dois pacotes de 900 g não têm a mesma quantidade de proteína dentro. A conta é o preço por 100 g de proteína: preço ÷ (porções × proteína por porção) × 100, com a tabela nutricional do rótulo e os preços lidos em 05/12/2026. Exemplo com o 100% HD de 1,8 kg: são 50 porções de 21 g (1.050 g de proteína no pote), e R$ 259,90 ÷ 1.050 × 100 = R$ 24,75 por 100 g de proteína (R$ 22,28 com o CECILIA10).",
           "Todos os wheys da linha declaram \"Contém lactose\" no catálogo do site. Algumas fórmulas listam proteína isolada na mistura, o que não equivale a um whey vendido como isolado."
         ]
       },
@@ -147126,7 +147143,7 @@ const reviewsChunk0: unknown[] = [
           "O que muda de um tamanho para o outro é a embalagem e o preço por proteína. O refil de 450 g tem rótulo próprio, com dose de 30 g, e estava sem estoque nos quatro sabores."
         ],
         "comparisonTable": {
-          "caption": "Preços de venda do site oficial, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
+          "caption": "Preços de venda do site oficial em 05/12/2026, antes do cupom. Proteína e porções da tabela nutricional de cada tamanho.",
           "headers": [
             "Tamanho",
             "Proteína por dose",
@@ -147139,22 +147156,22 @@ const reviewsChunk0: unknown[] = [
               "[Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "25",
-              "R$ 159,90",
-              "R$ 30,46"
+              "R$ 169,90",
+              "R$ 32,36"
             ],
             [
               "[Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "25",
-              "R$ 169,90",
-              "R$ 32,36"
+              "R$ 184,90",
+              "R$ 35,22"
             ],
             [
               "[1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "50",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90 (de R$ 279,00)",
+              "R$ 24,75"
             ],
             [
               "[Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -147166,7 +147183,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na linha 100% HD, o pote de 900 g custa mais que o refil com a mesma tabela nutricional. Na tabela, a embalagem de 1,8 kg tinha o menor custo por proteína, mas exige maior desembolso. A tabela acima permite comparar as duas decisões: quanto você paga de uma vez e quanto paga pela proteína."
+          "Na linha 100% HD, o refil de 900 g custa R$ 15,00 menos que o pote rígido com a mesma tabela nutricional (caindo para R$ 152,91 na sacola com o CECILIA10), e o pote de 1,8 kg derruba o custo para R$ 24,75 por 100 g de proteína (R$ 22,28 com o código, já acima do piso de frete grátis de R$ 199,90 no Sul e Sudeste)."
         ],
         "image": {
           "src": "/images/reviews/black-skull/whey-black-skull-100-hd-refil.webp",
@@ -147178,11 +147195,10 @@ const reviewsChunk0: unknown[] = [
         }
       },
       {
-        "heading": "80% HD: o menor custo por proteína, com preço que varia por sabor",
+        "heading": "80% HD: concentrado puro de 23 g em 30 g",
         "paragraphs": [
-          "O [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) declara 23 g de proteína em porção de 30 g, cerca de 77% do pó, com 30 porções. A lista traz WPC, proteína concentrada do soro do leite, e o produto contém lactose. A conta de referência usa o preço de Morango e Cookies; o sabor Banana custa menos, como explicado abaixo.",
-          "Na tabela, era o único whey da linha com preço diferente por sabor: Banana sai a R$ 139,90, ou R$ 20,28 por 100 g de proteína. Morango e Cookies custam R$ 159,90.",
-          "O \"80\" do nome também não é o teor exato do pó: a tabela mostra 23 g em 30 g, cerca de 77%, e é essa conta que vale."
+          "Diferente do 100% HD (que é um blend com dose de 35 g), o [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) traz apenas proteína concentrada do soro do leite (WPC) como fonte proteica, entregando **23 g de proteína em cada dose de 30 g** (690 g de proteína no pacote de 30 porções).",
+          "Na leitura de 05/12/2026, todos os cinco sabores (Morango, Chocolate, Baunilha, Banana e Cookies) saíram das ofertas de R$ 139,90 de novembro e unificaram preço em **R$ 229,90** (R$ 33,32 por 100 g de proteína sem cupom, e R$ 206,91 ou R$ 29,99 por 100 g com o CECILIA10), logo atrás do 100% HD Refil (R$ 29,13 com o código) no preço, mas entregando maior concentração proteica por colher."
         ],
         "postParagraphs": [
           "Com o 100% HD Refil ao mesmo preço, o 80% HD tem menor custo pela proteína declarada. A composição também é diferente: o 80% HD lista só WPC, sem isolado, hidrolisado ou peptídeos. Isso descreve a fórmula, não comprova qualidade superior. Na leitura de novembro, os cinco sabores do 80% HD estavam a R$ 139,90, ou R$ 20,28 por 100 g de proteína, e o 100% HD refil de 900 g e o de 1,8 kg empatavam perto de R$ 23,27. A ordem não muda: o 80% HD segue o mais barato por proteína."
@@ -147229,8 +147245,8 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "Morango, Banana (R$ 139,90) e Cookies",
-              "Chocolate e Baunilha"
+              "Morango, Chocolate, Baunilha, Banana e Cookies",
+              "Nenhum"
             ],
             [
               "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
@@ -147301,7 +147317,7 @@ const reviewsChunk0: unknown[] = [
           "O quadro compara o custo pela proteína declarada, não pelo peso total do pó. Na linha do 80% HD, o preço é o de Morango e Cookies; Banana tem preço menor. Composição, tamanho da porção e quantidade comprada continuam relevantes para decidir."
         ],
         "comparisonTable": {
-          "caption": "Preços de referência, sem frete ou cupom. Custo por 100 g de proteína = preço ÷ (porções × proteína declarada por porção) × 100. 80% HD: preço de Morango/Cookies; Banana é o caso separado. Turbo é hipercalórico, com conta apenas de referência.",
+          "caption": "Preços lidos em blackskullusa.com.br em 05/12/2026, antes dos 10% OFF do CECILIA10.",
           "headers": [
             "Produto",
             "Dose e proteína por dose",
@@ -147311,32 +147327,32 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) (preço de Morango/Cookies)",
+              "[80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
               "30 g, 23 g de proteína",
               "30",
-              "R$ 159,90",
-              "R$ 23,17"
+              "R$ 229,90",
+              "R$ 33,32"
             ],
             [
               "[100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "35 g, 21 g",
-              "25",
-              "R$ 159,90",
-              "R$ 30,46"
-            ],
-            [
-              "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
               "35 g, 21 g",
               "25",
               "R$ 169,90",
               "R$ 32,36"
             ],
             [
+              "[100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p)",
+              "35 g, 21 g",
+              "25",
+              "R$ 184,90",
+              "R$ 35,22"
+            ],
+            [
               "[100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "35 g, 21 g",
               "50",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90",
+              "R$ 24,75"
             ],
             [
               "[100% HD Refil 450 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull--450g-wpc-wpi-e-wph/p) (esgotado)",
@@ -147349,29 +147365,29 @@ const reviewsChunk0: unknown[] = [
               "[Gourmet Pote 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
               "30 g, 12 g",
               "30",
-              "R$ 129,90",
-              "R$ 36,08"
+              "R$ 109,90",
+              "R$ 30,53"
             ],
             [
               "[Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
               "30 g, 12 g",
               "30",
-              "R$ 119,90",
-              "R$ 33,31"
+              "R$ 99,90",
+              "R$ 27,75"
             ],
             [
               "[Gourmet 450 g](https://www.blackskullusa.com.br/whey-100-gourmet-450/p)",
               "30 g, 12 g",
               "15",
-              "R$ 84,90",
-              "R$ 47,17"
+              "R$ 69,90",
+              "R$ 38,83"
             ],
             [
               "[3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "40 g, 31 g",
               "22",
-              "R$ 279,90",
-              "R$ 41,04"
+              "R$ 269,90",
+              "R$ 39,57"
             ],
             [
               "[Whey Protein (WPI, WPC, WPH) Refil 900 g](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p)",
@@ -147386,13 +147402,6 @@ const reviewsChunk0: unknown[] = [
               "7",
               "R$ 79,90",
               "R$ 38,05"
-            ],
-            [
-              "[Kit 2x Turbo 907 g](https://www.blackskullusa.com.br/kit-2-unidades-whey-protein-907g-whey-turbo/p) (hipercalórico)",
-              "120 g, 30 g",
-              "14",
-              "R$ 132,81",
-              "R$ 31,62"
             ]
           ]
         }
@@ -147419,14 +147428,14 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Custo por proteína",
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "Preço do sabor escolhido e rótulo atual"
+              "Menor custo por proteína (dose >= 21 g)",
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (ou [Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) em 900 g)",
+              "Pote de 1,8 kg cai a R$ 22,28/100 g de proteína com o CECILIA10"
             ],
             [
-              "Mistura do 100% HD",
-              "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) ou [Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "Composição, quantidade que quer comprar e custo por proteína"
+              "Concentrado puro (só WPC, 23 g em 30 g)",
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "Maior concentração por grama de pó que o 100% HD"
             ],
             [
               "Porção declarada de 31 g de proteína",
@@ -147441,7 +147450,8 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente."
+          "O 80% HD e o 100% HD Refil são as mesmas duas escolhas do [guia de whey por objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo), que compara cinco marcas. Aqui a conta fica dentro da Black Skull, com a linha inteira à frente.",
+          "Para comparar o whey da marca contra concorrentes diretas, leia também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium). Se você procura proteína pronta para lanche, veja o guia da [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar)."
         ],
         "links": [
           {
@@ -147459,7 +147469,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Vale em todos os wheys da marca.",
-          "Qual whey da Black Skull é o mais barato por proteína? O Whey 80% HD Refil 900 g, no sabor Banana ou em Morango/Cookies.",
+          "Qual a diferença entre o Whey 80% HD e o 100% HD? O 80% HD traz apenas WPC, com 23 g de proteína em 30 g; o 100% HD é um blend com 21 g em 35 g, que sai mais barato no pote de 1,8 kg e no refil de 900 g.",
           "A Black Skull tem whey isolado ou sem lactose? Não. Nenhum whey da linha é vendido como isolado, e todos declaram \"Contém lactose\"; algumas fórmulas só listam proteína isolada na mistura.",
           "O 100% HD tem colágeno? O texto de venda da loja fala em \"peptídeos hidrolisados de colágeno\", e a lista de ingredientes diz só \"peptídeos hidrolisados\". A quantidade não é publicada.",
           "Qual sabor da Black Skull é o melhor? A loja não publica venda por sabor, então a comparação não escolhe sabor. A tabela mostra as opções e o estoque informado pelo site; confirme o estoque atual da versão que prefere.",
@@ -147467,7 +147477,8 @@ const reviewsChunk0: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 602,
@@ -149144,7 +149155,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. Creatina e whey comparados com a Integralmédica pelo rótulo e pelo preço por 100 g de proteína.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-integralmedica-capa-v2.webp",
@@ -149155,7 +149166,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Skull tem a creatina mais barata por 100 g de produto e o whey 80% HD mais barata por 100 g de proteína, entre os tamanhos comparados, e o menor preço da Integralmédica fica acima nas duas contas. Nas fontes oficiais, são empresas diferentes. Na Black Skull, o CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos, fique com a Black Skull: ela tem a creatina mais barata por 100 g de produto e os wheys (100% HD 1,8 kg, 100% HD Refil e 80% HD Refil) abaixo da Integralmédica por 100 g de proteína. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -149181,7 +149192,7 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 25/10/2026, sem frete e sem desconto de Pix; conta nossa por 100 g de produto.",
+          "caption": "Preços lidos nos dois sites em 05/12/2026, no cartão, sem frete e sem desconto de Pix.",
           "headers": [
             "Produto",
             "Tamanho",
@@ -149190,42 +149201,48 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Kit 2x Creator refil](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p)",
+              "[Black Skull Combo 2x Creator refil](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p)",
               "1 kg (2 x 500 g)",
-              "R$ 75,81",
-              "R$ 7,58"
+              "R$ 94,81 (de R$ 119,80)",
+              "R$ 9,48"
+            ],
+            [
+              "[Black Skull Creator pote](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
+              "300 g",
+              "R$ 29,90 (de R$ 49,90)",
+              "R$ 9,97"
             ],
             [
               "[Black Skull Creator refil](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
               "500 g",
-              "R$ 39,90",
-              "R$ 7,98"
-            ],
-            [
-              "Integralmédica Creatina 100% Pura pouch",
-              "1 kg",
-              "R$ 156,00 (3 x R$ 52,00)",
-              "R$ 15,60"
+              "R$ 49,90 (de R$ 59,90)",
+              "R$ 9,98"
             ],
             [
               "Integralmédica Creatina Hardcore pouch",
               "500 g",
-              "R$ 66,00 (de R$ 78,00)",
-              "R$ 13,20"
+              "R$ 70,00 (de R$ 104,90)",
+              "R$ 14,00"
+            ],
+            [
+              "Integralmédica Creatina Hardcore pote",
+              "300 g",
+              "R$ 53,00 (de R$ 79,90)",
+              "R$ 17,67"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, a Black Skull sai por R$ 6,82 por 100 g no kit e R$ 7,18 na Creator refil de 500 g. O cupom é da Black Skull; este texto não traz cupom da Integralmédica. Por dose de 5 g, no cartão, o kit da Black Skull fica em R$ 0,38 e o refil de 500 g em R$ 0,40; o pouch de 1 kg da Integralmédica fica em R$ 0,78 e o Hardcore de 500 g em R$ 0,66. Com o cupom, a dose do kit cai para R$ 0,34 e a do refil para R$ 0,36."
+          "Com o CECILIA10, a Black Skull cai para R$ 8,53 por 100 g no combo de 1 kg, R$ 8,97 no pote de 300 g e R$ 8,98 no refil de 500 g (R$ 0,43 a R$ 0,45 por dose de 5 g). Na Integralmédica (cujo pouch de 1 kg estava sem estoque na data), mesmo aplicando os 10% de Pix da loja sobre o Hardcore pouch de 500 g (R$ 63,00 ou R$ 12,60 por 100 g), o custo segue acima da Black Skull."
         ]
       },
       {
         "heading": "Whey: preço por 100 g de proteína",
         "paragraphs": [
-          "No whey, a Black Skull 80% HD tem o menor preço por 100 g de proteína da tabela, dividindo o preço pela proteína total da embalagem. A Black Skull 80% HD tem sabores com preços diferentes: no site, baunilha, chocolate, morango e cookies custavam R$ 159,90, e banana, R$ 139,90. A conta usa R$ 159,90; no sabor banana, ela cai para R$ 20,28 por 100 g de proteína. A 100% HD de 1,8 kg custava R$ 279,90 em todos os sabores. O refil de 900 g da 100% HD e os outros wheys da marca estão em [Whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher). Ficam de fora o pote de 900 g da Integralmédica, que tem o mesmo rótulo do pouch de 900 g em outra embalagem, e o Whey Turbo da Black Skull, que é hipercalórico."
+          "No whey, os preços lidos em 05/12/2026 mantêm a Black Skull à frente tanto em 1,8 kg quanto em 900 g (todos os cinco sabores do 80% HD estavam em R$ 229,90 na data, enquanto o 100% HD Refil de 900 g saía a R$ 169,90 e o pote de 1,8 kg a R$ 259,90; veja todas as versões em [Whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher))."
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 25/10/2026, sem frete e sem desconto de Pix; conta nossa por 100 g de proteína.",
+          "caption": "Preços lidos nos dois sites em 05/12/2026, no cartão, sem frete e sem desconto de Pix.",
           "headers": [
             "Produto",
             "Tamanho",
@@ -149235,37 +149252,44 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Whey 80% HD refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "900 g",
-              "30 g, 23 g de proteína, 30 porções",
-              "R$ 159,90",
-              "R$ 23,17"
-            ],
-            [
               "[Black Skull Whey 100% HD](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "1,8 kg",
               "35 g, 21 g de proteína, 50 porções",
-              "R$ 279,90",
-              "R$ 26,66"
+              "R$ 259,90",
+              "R$ 24,75"
+            ],
+            [
+              "[Black Skull Whey 100% HD refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
+              "900 g",
+              "35 g, 21 g de proteína, 25 porções",
+              "R$ 169,90",
+              "R$ 32,36"
+            ],
+            [
+              "[Black Skull Whey 80% HD refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "900 g",
+              "30 g, 23 g de proteína, 30 porções",
+              "R$ 229,90",
+              "R$ 33,32"
             ],
             [
               "Integralmédica Whey Protein Concentrado pouch",
               "900 g",
               "30 g, 21 g de proteína, 30 porções",
-              "R$ 227,00",
-              "R$ 36,03"
+              "R$ 218,00",
+              "R$ 34,60"
             ],
             [
-              "Integralmédica Whey Protein Concentrado pouch",
-              "1,8 kg",
-              "30 g, 21 g de proteína, 60 porções",
-              "R$ 404,00",
-              "R$ 32,06"
+              "Integralmédica Whey Protein Concentrado pote",
+              "900 g",
+              "30 g, 21 g de proteína, 30 porções",
+              "R$ 229,00",
+              "R$ 36,35"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, a Black Skull 80% HD sai por R$ 20,86 por 100 g de proteína e a 100% HD de 1,8 kg por R$ 23,99. Este texto não traz cupom da Integralmédica. Por dose, no cartão, a 80% HD fica em R$ 5,33 e a 100% HD de 1,8 kg em R$ 5,60; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg). Com o cupom, a dose da Black Skull cai para R$ 4,80 e R$ 5,04."
+          "Com os 10% do CECILIA10 na sacola, a Black Skull cai para **R$ 22,28** por 100 g de proteína no pote de 1,8 kg (R$ 233,91), **R$ 29,13** no 100% HD Refil de 900 g (R$ 152,91) e **R$ 29,99** no 80% HD Refil (R$ 206,91), abaixo inclusive do preço à vista no Pix do pouch de 900 g da Integralmédica (R$ 196,20, ou R$ 31,14 por 100 g de proteína)."
         ]
       },
       {
@@ -149294,14 +149318,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual escolher",
         "paragraphs": [
-          "**Creatina: a Black Skull.** O [kit com dois refis de 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) sai por R$ 7,58 por 100 g no cartão, ou R$ 6,82 com o CECILIA10. A Integralmédica fica acima em todos os tamanhos da tabela; o menor preço dela é R$ 13,20 por 100 g, no Hardcore de 500 g.",
-          "**Whey: depende do que você compara.**"
+          "**Creatina: a Black Skull.** O [Combo 2x Creator 500 g](https://www.blackskullusa.com.br/2-creatina-monohidratada-refil-500g/p) (R$ 8,53/100 g com o CECILIA10) e o [Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) (R$ 8,97/100 g com o código) custam bem menos que o menor valor da Integralmédica (R$ 14,00/100 g no cartão no pouch de 500 g).",
+          "**Whey: também a Black Skull pelo preço.**"
         ],
-        "emphasis": "Para gastar menos por grama de proteína e de creatina, eu escolheria a Black Skull: o 80% HD no whey e o kit com dois refis de Creator na creatina.",
+        "emphasis": "Para gastar menos por grama de proteína e de creatina, a Black Skull vence nas duas contas com o CECILIA10: Whey 100% HD (1,8 kg ou Refil 900 g) e Creator (300 g ou Combo 2x 500 g).",
         "bullets": [
-          "Para o menor preço por grama de proteína, o [Whey 80% HD da Black Skull](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): R$ 23,17 por 100 g no cartão, ou R$ 20,86 com o CECILIA10.",
-          "Para o tamanho de 1,8 kg, o [Whey 100% HD da Black Skull](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) sai por R$ 26,66 por 100 g no cartão, ou R$ 23,99 com o cupom, contra R$ 32,06 do pouch de mesmo tamanho da Integralmédica.",
-          "O pouch de 900 g da Integralmédica sai por R$ 36,03 por 100 g de proteína, o maior valor da tabela."
+          "No pote grande, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) sai a R$ 22,28 por 100 g de proteína com o código.",
+          "Em 900 g, o [100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 29,13 com o código) e o [80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) (R$ 29,99 com o código, só WPC) batem o pouch de 900 g da Integralmédica (R$ 34,60 no cartão).",
+          "Para ver outra comparação direta, confira também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab)."
         ],
         "postParagraphs": [
           "Sabor e qualidade geral ficam de fora: o texto compara rótulo e preço. Quem tem condição de saúde ou dúvida sobre usar suplemento deve falar antes com o médico ou o nutricionista."
@@ -149324,20 +149348,19 @@ const reviewsChunk0: unknown[] = [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Na comparação com a Integralmédica, o código vale só na Black Skull.",
           "Black Skull é da Integralmédica? Nas fontes oficiais, são empresas diferentes. O site da Integralmédica lista as marcas do grupo dela, e a Black Skull não está entre elas. A Black Skull diz que é uma marca brasileira, desenvolvida através da GDS.",
           "Creatina Black Skull ou Integralmédica, qual compensa? Nos produtos e preços da tabela, a Black Skull ficou abaixo por 100 g de produto. O kit de dois refis teve o menor custo dessa comparação, e o CECILIA10 reduz o preço na Black Skull. Confira a cotação atual antes de decidir.",
-          "Whey Integralmédica ou Black Skull, qual é melhor? Pelo custo por 100 g de proteína entre os produtos comparados, a Black Skull 80% HD ficou abaixo. Isso não é um ranking de sabor ou de qualidade geral.",
+          "Whey Integralmédica ou Black Skull, qual compensa mais? Pelo custo por 100 g de proteína com o CECILIA10, tanto o Whey 100% HD (1,8 kg e Refil 900 g) quanto o 80% HD Refil da Black Skull ficam abaixo do pouch e do pote de 900 g da Integralmédica.",
           "Black Skull é brasileira? A própria marca diz que sim: sede em Embu das Artes (SP) e presença no Brasil desde 2015. O CNPJ da GDS Grow Dietary Supplements do Brasil S/A, 19.897.687/0001-38, está ativo desde 2014, segundo a BrasilAPI."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve o Whey 80% HD da Black Skull se você quer o menor preço por grama de proteína.",
-        "Leve o kit com dois refis de Creator se você quer a creatina mais barata por 100 g.",
-        "Leve o 100% HD de 1,8 kg se você compra pote grande: ele sai abaixo do pouch da Integralmédica."
+        "Leve o Whey 100% HD de 1,8 kg (ou o 100% HD Refil / 80% HD Refil em 900 g) da Black Skull para pagar menos por grama de proteína.",
+        "Leve o Combo 2x Creator 500 g ou o Creator 300 g da Black Skull para a creatina mais barata por 100 g."
       ],
       "skipIf": [
-        "Passe na Black Skull se você quer whey isolado ou zero lactose: a marca não vende.",
-        "Passe no pouch de 900 g da Integralmédica se o preço por proteína decide: foi o maior da tabela."
+        "Passe na Black Skull se você quer whey isolado puro ou zero lactose: a marca não vende.",
+        "Passe nos pouches de whey da Integralmédica no cartão se o preço por proteína decide."
       ]
     },
     "pros": [],
@@ -149364,7 +149387,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "whey-black-skull-qual-escolher"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   }
 ];
 
@@ -193582,7 +193606,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Glutamina: Black Skull, Max ou Probiótica? Rótulo, preço por 100 g e por dose, e o cupom de cada loja.",
     "publishedAt": "30 de outubro de 2026",
     "publishedAtISO": "2026-10-30",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/glutamina-qual-escolher-black-skull-max-probiotica-capa-v2.webp",
@@ -193593,7 +193617,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelos preços de novembro, o pote de 300 g da Black Skull é o mais barato por grama de glutamina, à frente dos de 300 g da Max Titanium e da Probiótica; os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
+          "Fique com o pote de 300 g da Black Skull: é o mais barato por grama de glutamina pura, R$ 44,91 com o código, à frente dos potes de 300 g da Max Titanium e da Probiótica. Os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
         ]
       },
       {
@@ -193602,7 +193626,7 @@ const reviewsChunk1: unknown[] = [
           "Preços do site oficial em novembro, no cartão. Peso, doses e glutamina são do rótulo; as contas por 100 g e por dose são nossas."
         ],
         "comparisonTable": {
-          "caption": "Seis potes comparados pelo preço no cartão, por 100 g de produto (preço ÷ peso do pote × 100) e por dose (preço ÷ doses do rótulo); as contas são nossas. Na Turbo, a célula também mostra o custo por 100 g de glutamina.",
+          "caption": "Seis potes comparados pelo preço no cartão (Max e Probiótica lidas em novembro; Black Skull Glutamine 300 g relida em 05/12/2026).",
           "headers": [
             "Produto",
             "Peso",
@@ -193616,9 +193640,9 @@ const reviewsChunk1: unknown[] = [
               "[Black Skull Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
               "300 g",
               "60",
-              "R$ 59,90 (de R$ 79,90)",
-              "R$ 19,97",
-              "R$ 1,00"
+              "R$ 49,90 (de R$ 79,90)",
+              "R$ 16,63",
+              "R$ 0,83"
             ],
             [
               "[Max Titanium L-G 300 g](https://www.maxtitanium.com.br/glutamina-l-g-pote-300g/p)",
@@ -193741,7 +193765,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Pote de 300 g ou menor",
         "paragraphs": [
-          "Os três potes de 300 g têm 60 doses. O da Black Skull sai a R$ 59,90, e os da Max e da Probiótica empatam em R$ 69,90. A matéria-prima da L-G é de fonte vegetal, diz a Max.",
+          "Os três potes de 300 g têm 60 doses. Na leitura de 05/12/2026, o da Black Skull baixou para R$ 49,90 (R$ 44,91 com o CECILIA10), contra R$ 69,90 da Max e da Probiótica. A matéria-prima da L-G é de fonte vegetal, diz a Max.",
           "Os potes menores saem mais caros por grama. O de 120 g da Probiótica tem 24 doses e o de 150 g da Max tem 30, ambos a R$ 32,8 por 100 g, cerca de 40% mais que o de 300 g da mesma marca."
         ],
         "image": {
@@ -193755,11 +193779,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quem escolhe o quê",
         "bullets": [
-          "**Menor preço por grama de glutamina pura:** Black Skull, pote de 300 g, R$ 19,97 por 100 g.",
+          "**Menor preço por grama de glutamina pura:** Black Skull, pote de 300 g, R$ 16,63 por 100 g (R$ 14,97 com o CECILIA10).",
           "**Entre Max Titanium e Probiótica:** os potes de 300 g empatam, R$ 23,30 por 100 g.",
           "**Quer testar antes de comprar o pote grande:** o de 120 g da Probiótica ou o de 150 g da Max, com o preço por grama mais alto."
         ],
-        "emphasis": "Entre os potes com L-glutamina como único ingrediente, a escolha para pagar menos por grama é o pote de 300 g da Black Skull: R$ 19,97 por 100 g, contra R$ 23,30 da Max e da Probiótica."
+        "emphasis": "Entre os potes com L-glutamina como único ingrediente, a escolha para pagar menos por grama é o pote de 300 g da Black Skull: R$ 16,63 por 100 g (R$ 14,97 com o código), contra R$ 23,30 da Max e da Probiótica."
       },
       {
         "heading": "Cupom de cada loja",
@@ -193786,7 +193810,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom de cada loja? Na Black Skull, o CECILIA10, com 10% OFF em todo o site; na Max Titanium, o MAX10EMCASACOMCECILIA, com até 10% OFF; na Probiótica, o PRO10EMCASACOMCECILIA, com até 10% OFF. Os três valem em todas as formas de pagamento, e os códigos e as regras ficam no [cupom Black Skull](/cupons/black-skull), no [cupom Max Titanium](/cupons/max-titanium) e no [cupom Probiótica](/cupons/probiotica).",
-          "Qual glutamina é mais barata por grama? O pote de 300 g da Black Skull, a R$ 19,97 por 100 g. Os de 300 g da Max e da Probiótica empatam em R$ 23,30.",
+          "Qual glutamina é mais barata por grama? O pote de 300 g da Black Skull, a R$ 16,63 por 100 g sem cupom (R$ 14,97 com o CECILIA10), abaixo dos potes de 300 g da Max e da Probiótica.",
           "A glutamina da Black Skull é pura? A lista de ingredientes diz só L-Glutamina, e a Turbo é a exceção, porque leva maltodextrina.",
           "A Turbo tem glutamina? Tem: 2.500 mg por dose de 5 g, junto com 2,5 g de maltodextrina. Ela está esgotada no site.",
           "A Black Skull tem pote de 500 g? Não no catálogo de novembro, que traz só o de 300 g e a Turbo.",
@@ -193825,13 +193849,17 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-probiotica-como-usar"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "affiliate": [
       "black-skull",
       "max-titanium",
       "probiotica"
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 759,
@@ -201103,7 +201131,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Com o CECILIA10, 10% OFF na Black Skull: whey, creatina e pré-treino pelo rótulo. O whey 80% HD tem mais proteína por dose que o 100% HD.",
     "publishedAt": "2 de novembro de 2026",
     "publishedAtISO": "2026-11-02",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/black-skull/black-skull-e-boa-capa-v2.webp",
@@ -201116,7 +201144,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "É boa, sim, para quem busca suplemento de qualidade: o whey 80% HD declara 23 g de proteína em cada dose de 30 g e teve o menor custo por proteína entre os cinco comparados. O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
+          "Sim, principalmente na creatina Creator e nos wheys 100% HD de 1,8 kg, o menor custo por proteína da linha, e 80% HD, concentrado puro com 23 g de proteína em 30 g. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
         ]
       },
       {
@@ -201125,12 +201153,11 @@ const reviewsChunk1: unknown[] = [
           "A Black Skull é uma marca de suplementos para treino, com loja própria no site e uma loja oficial no Mercado Livre. O que mais se procura é o whey e, depois dele, a creatina. Cada linha tem um guia com a conta completa."
         ],
         "bullets": [
-          "**Whey:** 80% HD, 100% HD, 3W Core, Gourmet e a linha Turbo. O guia dos wheys está em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).",
-          "**Creatina:** Creator, Creatine e Creatine Turbo, em pote e em refil. A conta por pote está em [creatina Black Skull: qual escolher](/reviews/creatina-black-skull-qual-escolher).",
-          "**Pré-treino:** BOPE, Bone Crusher e Legacy, comparados em [pré-treino Black Skull: BOPE ou Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher).",
-          "**Hipercalórico:** Masstodon e Monstrous, comparados em [hipercalórico Black Skull: qual escolher](/reviews/hipercalorico-black-skull-qual-escolher).",
-          "**Glutamina:** Glutamine e Glutamine Turbo, avaliadas ao lado de duas marcas parceiras em [glutamina: Black Skull, Max Titanium ou Probiótica](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).",
-          "**Roupas:** regatas e camisas da marca, que ficam fora deste artigo."
+          "**Whey protein:** [80% HD](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), [100% HD](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (pote, refil e 1,8 kg), [3W Core](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p) e [Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p), detalhados em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).",
+          "**Creatina:** linhas Creator, Creatine e Creatine Turbo, comparadas em [creatina Black Skull: qual escolher](/reviews/creatina-black-skull-qual-escolher).",
+          "**Pré-treinos e termogênico:** [BOPE e Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher), além do [Thermo Flame (60 e 120 tabletes)](/reviews/thermo-flame-black-skull-e-bom) com 360 mg de cafeína na porção de 2 tabletes.",
+          "**Aminoácidos e glutamina:** [BCAA 2400 e 9EAA](/reviews/bcaa-black-skull-qual-escolher), e [Glutamine 300 g](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).",
+          "**Hipercalóricos e barras:** [Masstodon e Monstrous](/reviews/hipercalorico-black-skull-qual-escolher), e a caixa com 12 unidades da [Whey Bar Gourmet Zero](/reviews/barra-de-proteina-black-skull-whey-bar)."
         ]
       },
       {
@@ -201141,7 +201168,7 @@ const reviewsChunk1: unknown[] = [
           "Conta nossa: com a tabela nutricional de cada rótulo e o preço do site, que está no capítulo do cupom, a proteína do pote é o número de porções do rótulo × a proteína por porção, e o preço por 100 g de proteína é o preço ÷ a proteína do pote × 100."
         ],
         "comparisonTable": {
-          "caption": "Proteína e porções declaradas nos rótulos. Proteína no pote e custo por 100 g de proteína: conta nossa, com o preço do site de 22/11, antes do cupom.",
+          "caption": "Preços lidos em 05/12/2026 no site oficial, antes dos 10% OFF do CECILIA10.",
           "headers": [
             "Whey",
             "Proteína por dose",
@@ -201150,34 +201177,34 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "23 g em 30 g",
-              "690 g (30 × 23 g)",
-              "R$ 20,28"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "21 g em 35 g",
+              "1.050 g (50 × 21 g)",
+              "R$ 24,75"
+            ],
+            [
+              "[Whey 100% HD Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
+              "12 g em 30 g",
+              "360 g (30 × 12 g)",
+              "R$ 27,75"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "21 g em 35 g",
               "525 g (25 × 21 g)",
-              "R$ 23,26"
+              "R$ 32,36"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "21 g em 35 g",
-              "1.050 g (50 × 21 g)",
-              "R$ 23,27"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "23 g em 30 g",
+              "690 g (30 × 23 g)",
+              "R$ 33,32"
             ],
             [
               "[Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
               "31 g em 40 g",
               "682 g (22 × 31 g)",
-              "R$ 32,98"
-            ],
-            [
-              "[Whey 100% HD Gourmet 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
-              "12 g em 30 g",
-              "360 g (30 × 12 g)",
-              "R$ 30,83"
+              "R$ 39,57"
             ]
           ]
         },
@@ -201229,19 +201256,19 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "100 de 5 g",
-              "R$ 7,98"
+              "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p) / [Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
+              "60 / 100 de 5 g",
+              "R$ 9,97 / R$ 9,98"
             ],
             [
               "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
               "60 de 5 g",
-              "R$ 14,10"
+              "R$ 16,63"
             ],
             [
               "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
               "30 de 10 g, com 5 g de carboidrato",
-              "R$ 21,27"
+              "R$ 19,93"
             ]
           ]
         },
@@ -201278,14 +201305,14 @@ const reviewsChunk1: unknown[] = [
               "135 mg",
               "750 mg",
               "2,2 a 2,3 g",
-              "R$ 1,00"
+              "R$ 1,12"
             ],
             [
               "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
               "140 mg",
               "2 g",
               "0,9 g",
-              "R$ 1,22"
+              "R$ 1,50"
             ]
           ]
         },
@@ -201324,7 +201351,7 @@ const reviewsChunk1: unknown[] = [
           "O CECILIA10 dá 10% de desconto em todo o site da Black Skull, soma com as promoções do site e vale em todas as formas de pagamento. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. O código vale também no app Black Skull USA e não vale no Mercado Livre. O frete fica fora do cupom e a loja calcula no carrinho. O passo a passo está no botão abaixo."
         ],
         "comparisonTable": {
-          "caption": "Preço no site, 22/11. Com o cupom: conta nossa, 10% sobre o preço do site.",
+          "caption": "Preços em blackskullusa.com.br em 05/12/2026 e valor com os 10% OFF do CECILIA10.",
           "headers": [
             "Produto",
             "Preço no site",
@@ -201332,64 +201359,64 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
-              "R$ 139,90",
-              "R$ 125,91"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
+              "R$ 259,90",
+              "R$ 233,91"
             ],
             [
               "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
-              "R$ 122,11",
-              "R$ 109,90"
+              "R$ 169,90",
+              "R$ 152,91"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
-              "R$ 244,33",
-              "R$ 219,90"
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p)",
+              "R$ 229,90",
+              "R$ 206,91"
             ],
             [
               "[Whey 3W Core 900 g](https://www.blackskullusa.com.br/whey-3w-core-black-skull-900g-wpc-wpi-e-wph/p)",
-              "R$ 224,90",
-              "R$ 202,41"
+              "R$ 269,90",
+              "R$ 242,91"
             ],
             [
-              "[Whey 100% HD Gourmet 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-900/p)",
-              "R$ 111,00",
-              "R$ 99,90"
+              "[Whey 100% HD Gourmet Refil 900 g](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p)",
+              "R$ 99,90",
+              "R$ 89,91"
+            ],
+            [
+              "[Creator Pote 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p)",
+              "R$ 29,90",
+              "R$ 26,91"
             ],
             [
               "[Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p)",
-              "R$ 39,90",
-              "R$ 35,91"
-            ],
-            [
-              "[Creatine 300 g](https://www.blackskullusa.com.br/creatine-creatina-monohidratada-300g/p)",
-              "R$ 42,30",
-              "R$ 38,07"
+              "R$ 49,90",
+              "R$ 44,91"
             ],
             [
               "[Creatine Turbo 300 g](https://www.blackskullusa.com.br/creatine-turbo--300g/p)",
-              "R$ 31,90",
-              "R$ 28,71"
+              "R$ 29,90",
+              "R$ 26,91"
             ],
             [
               "[Pré-treino BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p)",
-              "R$ 39,90",
-              "R$ 35,91"
+              "R$ 44,90",
+              "R$ 40,41"
             ],
             [
-              "[Pré-treino Bone Crusher 300 g](https://www.blackskullusa.com.br/pre-treino-bone-crusher-nova-formula-300g/p)",
-              "R$ 48,90",
-              "R$ 44,01"
+              "[Thermo Flame 120 tabletes](https://www.blackskullusa.com.br/termogenico-thermo-flame--120-tabletes/p)",
+              "R$ 44,90",
+              "R$ 40,41"
             ],
             [
-              "[Hipercalórico Masstodon Refil 3 kg](https://www.blackskullusa.com.br/hipercalorico-masstodon--3kg--refil/p)",
+              "[Whey Bar Gourmet Zero 12 un.](https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p)",
               "R$ 89,90",
               "R$ 80,91"
             ],
             [
               "[Glutamine 300 g](https://www.blackskullusa.com.br/glutamine-caveira-preta--glutamina--300g/p)",
-              "R$ 59,90",
-              "R$ 53,91"
+              "R$ 49,90",
+              "R$ 44,91"
             ]
           ]
         },
@@ -201423,6 +201450,9 @@ const reviewsChunk1: unknown[] = [
         ],
         "paragraphs": [
           "A marca compensa para quem compra pela tabela nutricional: o 80% HD no whey e o Creator em refil de 500 g na creatina têm o menor preço por grama. Quem precisa de whey isolado ou sem lactose não encontra na loja."
+        ],
+        "postParagraphs": [
+          "Se a dúvida é entre marcas de entrada e custo-benefício, veja também [Black Skull ou Dark Lab](/reviews/black-skull-ou-dark-lab) e [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium)."
         ]
       },
       {
@@ -201475,8 +201505,21 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 777,
@@ -237713,7 +237756,7 @@ const reviewsChunk1: unknown[] = [
           "Na Growth, o pote de 250 g custava R$ 39,90 no Pix e R$ 44,33 no cartão (cerca de 11% acima): R$ 15,96 e R$ 17,73 por 100 g de creatina. O refil de 500 g ficava no mesmo nível, com R$ 15,98 por 100 g no Pix. As três opções da tabela abaixo custam menos com o código."
         ],
         "comparisonTable": {
-          "caption": "Preços no cartão, sem frete, com o código de cada loja (Black Skull, Probiótica, Mais Mu e Growth lidas em 10/11/2026; Max Titanium Creatina 1 kg relida e testada no carrinho em 05/12/2026). Conta: preço ÷ creatina total declarada no rótulo.",
+          "caption": "Preços no cartão, sem frete, com o código de cada loja (Probiótica, Mais Mu e Growth lidas em 10/11/2026; Black Skull Creator e Max Titanium Creatina 1 kg relidas e testadas no carrinho em 05/12/2026).",
           "headers": [
             "Produto e preço com o código",
             "Dose do rótulo",
@@ -237722,10 +237765,10 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Black Skull Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): R$ 35,91 com CECILIA10",
+              "[Black Skull Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p): R$ 44,91 com CECILIA10",
               "5 g, 100 doses",
-              "R$ 7,18",
-              "R$ 0,36"
+              "R$ 8,98",
+              "R$ 0,45"
             ],
             [
               "[Black Skull Creator 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p): R$ 26,91 com CECILIA10",
@@ -237742,7 +237785,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o CECILIA10, o Creator refil custa 55% menos por grama que o pote de 250 g da Growth no Pix, e cerca de 60% menos no cartão. Na Black Skull, o CECILIA10 vale em todas as formas de pagamento.",
+          "Com o CECILIA10 na sacola de 05/12/2026, tanto o Creator pote de 300 g (R$ 26,91, ou R$ 8,97 por 100 g) quanto o Creator refil de 500 g (R$ 44,91, ou R$ 8,98 por 100 g) custam cerca de 44% menos por grama que o pote de 250 g da Growth no Pix (R$ 15,96) e 49% menos no cartão (R$ 17,73).",
           "O MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho de 05/12/2026, o pote de 1 kg da Max saiu a R$ 117,50 no cartão (R$ 11,75 por 100 g) e R$ 113,98 no Pix com o código (R$ 11,40 por 100 g), ambos abaixo da Growth no Pix (R$ 15,96 no pote de 250 g), já que o pote de 500 g da Max encerrou a oferta de novembro.",
           "O [refil sem sabor de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/) também fica abaixo da Growth: R$ 13,48 por 100 g de creatina com o MMEMCASACOMCECILIA e R$ 13,08 com o Pix depois do código. A dose do rótulo dele é de 3 g.",
           "Para escolher o tamanho dentro de cada marca, veja os guias da [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e da [creatina da Max Titanium](/reviews/creatina-max-titanium-qual-pote)."
@@ -237887,7 +237930,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual alternativa à creatina da Growth vale a troca?",
         "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil da Black Skull com o CECILIA10. Para trocar a gummy, eu iria na Monodose da Probiótica; para trocar o comprimido, eu iria nas cápsulas, sem o selo Creapure®.",
         "bullets": [
-          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 11,75 por 100 g no cartão e R$ 11,40 no Pix com o código) também ficam bem abaixo da Growth.",
+          "Pó sem sabor: o Creator 300 g e o Creator refil 500 g da Black Skull com o CECILIA10 (R$ 8,97 e R$ 8,98 por 100 g) custam quase metade do grama da Growth, e a creatina de 1 kg da Max (R$ 11,75 por 100 g no cartão e R$ 11,40 no Pix com o código) também fica bem abaixo.",
           "Gummy: a Creatina Monodose da Probiótica dá a dose pronta, com mais creatina e menos custo por dose (R$ 2,28 contra R$ 3,00 no Pix), mas vai diluída em bebida.",
           "Sabor: a creatina com sabor da Mais Mu tem a mesma dose da gummy por uma fração do preço; a 7Belo e a Turbo trazem 5 g por dose.",
           "Comprimido: as cápsulas da Probiótica custam menos por grama (R$ 34,76 contra R$ 49,92 no Pix), com a mesma dose de creatina, sem o selo Creapure® na embalagem."
@@ -255620,6 +255663,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "barra-de-proteina-max-titanium-power-protein-bar"
+      },
+      {
+        "slug": "barra-de-proteina-black-skull-whey-bar"
       }
     ],
     "contentSections": [
@@ -255691,7 +255737,7 @@ const reviewsChunk1: unknown[] = [
           "Na Mais Mu, esta tabela usa o preço exibido antes da oferta; a oferta vem logo abaixo."
         ],
         "comparisonTable": {
-          "caption": "Conta nossa: o preço da caixa dividido pelas barras e pela proteína de cada uma, arredondado para centavos.",
+          "caption": "Conta nossa com o código de cada loja no cartão (Probiótica, Dr. Peanut e Mais Mu lidas em 14/11/2026; Gourmet Zero da Black Skull relida e testada na sacola em 05/12/2026).",
           "headers": [
             "Barra e caixa",
             "Caixa com o código",
@@ -255719,9 +255765,9 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Gourmet Zero, Black Skull](https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p), 12 unidades",
-              "R$ 98,91",
-              "R$ 8,24",
-              "R$ 0,69"
+              "R$ 80,91",
+              "R$ 6,74",
+              "R$ 0,56"
             ],
             [
               "[Mukebar, Mais Mu](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-com-avela-720g/), 12 unidades",
@@ -255792,7 +255838,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Black Skull: Gourmet Zero e a declaração sem glúten",
         "paragraphs": [
           "A página da Whey Bar Gourmet Zero declara que a barra não contém glúten e que contém lactose. Entre as seis, é a única com essa declaração sobre glúten. Confira a embalagem do sabor escolhido antes de comprar.",
-          "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores. O preço por grama de proteína fica acima do da Creamy; a declaração sobre glúten é a diferença que pesa nesta escolha."
+          "Ela também declara zero açúcar adicionado, com a mesma tabela publicada para os sete sabores: veja a ficha detalhada em [Whey Bar Gourmet Zero da Black Skull](/reviews/barra-de-proteina-black-skull-whey-bar). Na sacola de 05/12/2026 com o CECILIA10 (R$ 80,91 a caixa de 12, ou R$ 0,56 por grama de proteína), ela encostou na Creamy em custo por proteína."
         ],
         "images": [
           {
@@ -255976,7 +256022,8 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 981,
@@ -310677,7 +310724,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o código MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. 2Hot e Shot Dry comparados pela cafeína do rótulo e pelo preço por porção.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/termogenico-max-titanium-qual-escolher-capa-v2.webp",
@@ -310843,6 +310890,9 @@ const reviewsChunk2: unknown[] = [
             "href": "https://www.maxtitanium.com.br/shot-dry-150g-/p",
             "sponsored": true
           }
+        ],
+        "postParagraphs": [
+          "Se você prefere cafeína em tabletes em vez de pó, compare a concentração e o preço por porção no guia do [Thermo Flame da Black Skull](/reviews/thermo-flame-black-skull-e-bom)."
         ]
       },
       {
@@ -310877,6 +310927,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "thermo-flame-black-skull-e-bom"
       }
     ]
   },
@@ -311212,7 +311265,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. BCAA 2400 em cápsulas e 4:1:1 em pó comparados pelo rótulo e pelo preço por dose.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-capa-v2.webp",
@@ -311255,6 +311308,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "max-titanium-e-boa"
+      },
+      {
+        "slug": "bcaa-black-skull-qual-escolher"
       }
     ],
     "contentSections": [
@@ -311384,6 +311440,9 @@ const reviewsChunk2: unknown[] = [
             "href": "https://www.maxtitanium.com.br/411-bcaa-drink-280g-max-titanium/p",
             "sponsored": true
           }
+        ],
+        "postParagraphs": [
+          "Para ver outra linha de aminoácidos em tabletes e em pó com os nove essenciais, compare também [BCAA 2400 ou 9EAA da Black Skull](/reviews/bcaa-black-skull-qual-escolher)."
         ]
       },
       {
@@ -388660,7 +388719,7 @@ const reviewsChunk3: unknown[] = [
           "A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela."
         ],
         "comparisonTable": {
-          "caption": "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.",
+          "caption": "Preço da caixa em blackskullusa.com.br e valor real medido na sacola com o CECILIA10 em 05/12/2026.",
           "headers": [
             "Preço",
             "Caixa de 12",
@@ -388669,16 +388728,16 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Preço do site",
-              "R$ 79,90",
-              "R$ 6,66",
-              "R$ 0,55"
+              "Preço do site (de R$ 99,90)",
+              "R$ 89,90",
+              "R$ 7,49",
+              "R$ 0,62"
             ],
             [
-              "Com o código CECILIA10",
-              "R$ 71,91",
-              "R$ 5,99",
-              "R$ 0,50"
+              "Na sacola com CECILIA10",
+              "R$ 80,91",
+              "R$ 6,74",
+              "R$ 0,56"
             ]
           ]
         },
@@ -388710,7 +388769,9 @@ const reviewsChunk3: unknown[] = [
           "A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1628,
@@ -389003,6 +389064,9 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      },
+      {
+        "slug": "black-skull-e-boa"
       }
     ],
     "contentSections": [
@@ -389047,7 +389111,7 @@ const reviewsChunk3: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 01/12, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo.",
+          "caption": "Preços do site em 05/12/2026, sem frete. Por porção e por tablete: preço dividido pelas porções e pelos tabletes do rótulo.",
           "headers": [
             "Item",
             "Pote de 60 tabletes",
@@ -389082,17 +389146,17 @@ const reviewsChunk3: unknown[] = [
             [
               "Preço de venda",
               "R$ 34,90",
-              "R$ 39,90"
+              "R$ 44,90 (de R$ 49,90)"
             ],
             [
               "Preço por porção",
               "R$ 1,16",
-              "R$ 0,67"
+              "R$ 0,75"
             ],
             [
               "Preço por tablete",
               "R$ 0,58",
-              "R$ 0,33"
+              "R$ 0,37"
             ]
           ]
         },
@@ -389137,7 +389201,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Preço com o código CECILIA10",
         "paragraphs": [
-          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 31,41, ou R$ 1,05 por porção; o de 120, a R$ 35,91, ou R$ 0,60 por porção; e o kit, a R$ 61,31, ou R$ 0,68 por porção. É conta feita sobre o preço da loja, não um carrinho testado.",
+          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Na sacola testada em 05/12/2026, o pote de 120 tabletes caiu de R$ 44,90 para **R$ 40,41** (R$ 0,67 por porção de 2 tabletes); pela mesma regra de 10%, o pote de 60 sai a R$ 31,41 (R$ 1,05 por porção) e o kit de três potes de 60 a R$ 61,31 (R$ 0,68 por porção).",
           "Para usar, digite CECILIA10 no campo “Cupom de Desconto” da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull)."
         ]
       },
@@ -389159,7 +389223,9 @@ const reviewsChunk3: unknown[] = [
           "Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1630,

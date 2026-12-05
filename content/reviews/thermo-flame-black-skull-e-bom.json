@@ -54,6 +54,9 @@
     },
     {
       "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+    },
+    {
+      "slug": "black-skull-e-boa"
     }
   ],
   "contentSections": [
@@ -98,7 +101,7 @@
         }
       ],
       "comparisonTable": {
-        "caption": "Preços do site em 01/12, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo.",
+        "caption": "Preços do site em 05/12/2026, sem frete. Por porção e por tablete: preço dividido pelas porções e pelos tabletes do rótulo.",
         "headers": [
           "Item",
           "Pote de 60 tabletes",
@@ -133,17 +136,17 @@
           [
             "Preço de venda",
             "R$ 34,90",
-            "R$ 39,90"
+            "R$ 44,90 (de R$ 49,90)"
           ],
           [
             "Preço por porção",
             "R$ 1,16",
-            "R$ 0,67"
+            "R$ 0,75"
           ],
           [
             "Preço por tablete",
             "R$ 0,58",
-            "R$ 0,33"
+            "R$ 0,37"
           ]
         ]
       },
@@ -188,7 +191,7 @@
     {
       "heading": "Preço com o código CECILIA10",
       "paragraphs": [
-        "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 31,41, ou R$ 1,05 por porção; o de 120, a R$ 35,91, ou R$ 0,60 por porção; e o kit, a R$ 61,31, ou R$ 0,68 por porção. É conta feita sobre o preço da loja, não um carrinho testado.",
+        "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Na sacola testada em 05/12/2026, o pote de 120 tabletes caiu de R$ 44,90 para **R$ 40,41** (R$ 0,67 por porção de 2 tabletes); pela mesma regra de 10%, o pote de 60 sai a R$ 31,41 (R$ 1,05 por porção) e o kit de três potes de 60 a R$ 61,31 (R$ 0,68 por porção).",
         "Para usar, digite CECILIA10 no campo “Cupom de Desconto” da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull)."
       ]
     },
@@ -210,5 +213,7 @@
         "Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

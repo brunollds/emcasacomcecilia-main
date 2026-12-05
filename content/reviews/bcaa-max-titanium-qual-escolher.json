@@ -18,7 +18,7 @@
   "metaDescription": "Com o cupom MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. BCAA 2400 em cápsulas e 4:1:1 em pó comparados pelo rótulo e pelo preço por dose.",
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-capa-v2.webp",
@@ -61,6 +61,9 @@
     },
     {
       "slug": "max-titanium-e-boa"
+    },
+    {
+      "slug": "bcaa-black-skull-qual-escolher"
     }
   ],
   "contentSections": [
@@ -190,6 +193,9 @@
           "href": "https://www.maxtitanium.com.br/411-bcaa-drink-280g-max-titanium/p",
           "sponsored": true
         }
+      ],
+      "postParagraphs": [
+        "Para ver outra linha de aminoácidos em tabletes e em pó com os nove essenciais, compare também [BCAA 2400 ou 9EAA da Black Skull](/reviews/bcaa-black-skull-qual-escolher)."
       ]
     },
     {
