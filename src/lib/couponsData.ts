@@ -6131,7 +6131,8 @@ const STORE_COUPONS: Coupon[] = [
     longDescription:
       'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF',
-    metaTitleMonth: true,
+    // Sem o mês: com ele o título iria a cerca de 656 px e o corte comeria o percentual (exceção, #1677).
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Cola e Decora: EMCASACOMCECILIA dá 10% OFF em decoração infantil, quadros e móveis e soma com as promoções. Testado no carrinho.',
     eligibleCategories: 'Produtos do site oficial da Cola e Decora, inclusive os que estão em promoção',
@@ -6145,10 +6146,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 em produtos após o desconto do cupom, conforme a região' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, conforme o valor do pedido'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Na Prateleira de Livros 50 cm Rosa – Theo em promoção, o EMCASACOMCECILIA tirou R$ 5,99. O subtotal caiu de R$ 59,90 para R$ 53,91 antes do frete.',
+      'No carrinho do site, o EMCASACOMCECILIA tirou 10% sobre os preços promocionais: a Luminária Nuvem com a Prateleira Nuvem caiu de R$ 139,80 para R$ 125,82 antes do frete, e a Mini Cozinha Pocket, de R$ 649,90 para R$ 584,91. Como os R$ 584,91 ficaram abaixo do mínimo do frete grátis, o pedido da Mini Cozinha fechou em R$ 620,21 com o frete para São Paulo e em R$ 627,50 para Salvador.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Cola e Decora pelo botão indicado e clique em Comprar nos produtos: o carrinho abre ao lado.',
@@ -6214,7 +6215,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom. Para alcançar o mínimo com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. Informe o CEP para conferir se a entrega grátis vale no seu endereço.',
+          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom. Para alcançar o mínimo com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. A página de frete da loja fala em todo o Brasil, mas o carrinho avisa que o frete grátis vale para o Sul e o Sudeste: informe o CEP para conferir se a entrega grátis vale no seu endereço.',
       },
       {
         question: 'Como funciona a troca na Cola e Decora?',
