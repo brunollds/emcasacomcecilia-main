@@ -17,7 +17,7 @@
   "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut. Veja a nota 7,9 no Reclame Aqui, o que mais gera reclamação e como falar com a loja.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -31,7 +31,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "No Reclame Aqui, a Dr. Peanut tem reputação Boa, com nota 7,9 nos últimos seis meses, e respondeu 100% das 51 reclamações do período. O ponto de atenção é a entrega: “Não recebi” lidera os problemas da aba Geral. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site."
+        "No Reclame Aqui, a Dr. Peanut tem reputação Boa nos últimos seis meses (nota 7,9, com 91,5% das 47 reclamações respondidas e 90% de solução nas avaliadas) e Ótima em 12 meses (nota 8,0). O ponto de atenção segue na entrega: “Não recebi” lidera os problemas da aba Geral. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site."
       ]
     },
     {
@@ -40,7 +40,7 @@
         "Os números são do perfil “Dr. Peanut” no Reclame Aqui, nas cinco abas de período que ele mostra: seis meses, 12 meses, os anos de 2025 e 2024 e a aba Geral, que reúne até três anos. Cada coluna da tabela vem da aba de mesmo nome, e a de seis meses é a mais recente."
       ],
       "comparisonTable": {
-        "caption": "Indicadores da Dr. Peanut no Reclame Aqui por aba de período, lidos em 22/11/2026. Seis meses: 01/05 a 31/10/2026; 12 meses: 01/11/2025 a 31/10/2026. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
+        "caption": "Indicadores da Dr. Peanut no Reclame Aqui por aba de período, lidos em 05/12/2026. Seis meses: 01/06 a 30/11/2026; 12 meses: 01/12/2025 a 30/11/2026. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
         "headers": [
           "Indicador",
           "6 meses",
@@ -53,87 +53,87 @@
           [
             "Reputação",
             "Boa, 7,9",
-            "Boa, 7,9",
+            "Ótima, 8,0",
             "Boa, 7,1",
             "Boa, 7,4",
             "Boa, 7,3"
           ],
           [
             "Reclamações recebidas",
-            "51",
-            "172",
+            "47",
+            "175",
             "510",
             "502",
-            "1.253"
+            "1.236"
           ],
           [
             "Respondidas",
-            "100%",
-            "100%",
+            "91,5%",
+            "97,7%",
             "99,6%",
             "100%",
-            "99,3%"
+            "99,4%"
           ],
           [
             "Aguardando resposta",
+            "4",
+            "4",
             "0",
             "0",
-            "0",
-            "0",
-            "7"
+            "6"
           ],
           [
             "Avaliadas",
-            "34",
-            "89",
+            "30",
+            "92",
             "268",
             "261",
-            "653"
+            "647"
           ],
           [
             "Índice de solução, nas avaliadas",
-            "85,3%",
-            "87,6%",
+            "90%",
+            "88%",
             "79,5%",
             "81,6%",
-            "80,7%"
+            "81,3%"
           ],
           [
             "Voltariam a fazer negócio, nas avaliadas",
-            "64,7%",
+            "66,7%",
             "65,2%",
             "57,1%",
             "60,5%",
-            "59,7%"
+            "60,1%"
           ],
           [
             "Nota média do consumidor",
-            "6,76",
-            "6,72",
+            "6,87",
+            "6,99",
             "5,41",
             "5,65",
-            "5,65"
+            "5,72"
           ],
           [
             "Tempo médio de resposta",
-            "9 dias e 6 horas",
-            "9 dias e 9 horas",
+            "11 dias e 6 horas",
+            "9 dias",
             "10 dias e 4 horas",
             "4 dias e 17 horas",
-            "7 dias e 3 horas"
+            "7 dias e 5 horas"
           ]
         ]
       },
       "postParagraphs": [
-        "Na aba Geral, 7 reclamações aguardavam resposta, e por isso o índice de respondidas aparece como 99,3%. Nas abas de seis meses e de 12 meses, nenhuma estava sem resposta."
+        "Na leitura de dezembro, 4 reclamações recentes aguardavam resposta nas abas de seis e de 12 meses (e 6 na aba Geral), o que explica os 91,5% respondidos no semestre e 97,7% no ano móvel."
       ]
     },
     {
       "heading": "O que a nota e o selo medem, e o que não medem",
       "paragraphs": [
         "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade das pastas, dos snacks nem do whey, e muda conforme novas reclamações entram e são avaliadas: o perfil esteve em Ótima em maio e em Boa de junho a outubro. A [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica o cálculo.",
-        "Há duas notas diferentes no perfil. A de 7,9 é a reputação da empresa, calculada pela plataforma com os indicadores da tabela. A de 6,76 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação, nos seis meses. O perfil não tem os selos RA1000 nem Empresa Verificada.",
-        "O selo “RA 4.7 Ótimo”, no rodapé do site da Dr. Peanut, é uma terceira medida: a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, a partir de 105 avaliações verificadas nos últimos seis meses. Ela vem de quem comprou e avaliou, e o rodapé não informa o período. Por isso o “Ótimo” do selo e a reputação Boa do perfil convivem: cada um mede uma coisa."
+        "Há duas notas diferentes no perfil. A de 7,9 (nos seis meses) e 8,0 (em 12 meses) é a reputação calculada pela plataforma com os indicadores da tabela. A de 6,87 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação no semestre. O perfil não tem os selos RA1000 nem Empresa Verificada.",
+        "O selo “RA 4.7 Ótimo”, no rodapé do site da Dr. Peanut, é uma terceira medida: a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, a partir de 96 avaliações verificadas nos últimos seis meses. Ela vem de quem comprou e avaliou, e o rodapé não informa o período. Por isso o “Ótimo” do selo e a reputação Boa do semestre convivem: cada um mede uma coisa."
       ]
     },
     {
@@ -142,28 +142,27 @@
         "Estes são os sinais favoráveis que o perfil mostra:"
       ],
       "bullets": [
-        "**Respostas.** A Dr. Peanut respondeu 100% das 51 reclamações dos últimos seis meses e 100% das 172 dos últimos 12, sem nenhuma aguardando.",
-        "**Reputação.** A faixa é Boa, nota 7,9, tanto nos seis meses quanto nos 12 meses, acima da 7,1 de 2025 e da 7,4 de 2024.",
-        "**Solução, nas avaliadas.** Entre as 34 reclamações avaliadas nos seis meses, 85,3% foram consideradas resolvidas; nos 12 meses, 87,6% das 89. Em 2025, o índice era 79,5%.",
-        "**Voltariam a fazer negócio, nas avaliadas.** São 64,7% nos seis meses e 65,2% nos 12 meses, contra 57,1% em 2025.",
-        "**Volume.** Os 12 meses somam 172 reclamações, e 51 delas são dos seis meses mais recentes: nos seis meses anteriores foram 121. O número absoluto caiu.",
-        "**Avaliações de compra.** A nota é 4,7 de 5, com 105 avaliações verificadas nos últimos seis meses.",
-        "**Ranking e tempo de casa.** A Dr. Peanut aparece em 44º lugar em Melhor empresa, na categoria Suplementos Alimentares e Fórmulas, e o perfil está no Reclame Aqui há 9 anos."
+        "**Solução alta nas avaliadas.** Entre as 30 reclamações avaliadas nos seis meses, 90% foram consideradas resolvidas; nos 12 meses, 88% das 92. Em 2025, o índice era 79,5%.",
+        "**Reputação em alta no ano móvel.** A faixa é Boa, nota 7,9, nos seis meses e subiu para Ótima, nota 8,0, nos 12 meses, acima da 7,1 de 2025 e da 7,4 de 2024.",
+        "**Respostas.** A Dr. Peanut respondeu 91,5% das 47 reclamações do semestre e 97,7% das 175 dos últimos 12 meses (com 4 aguardando resposta na data da leitura), além de 99,6% em 2025 e 100% em 2024.",
+        "**Voltariam a fazer negócio, nas avaliadas.** São 66,7% nos seis meses e 65,2% nos 12 meses, contra 57,1% em 2025.",
+        "**Volume.** Os 12 meses somam 175 reclamações, sendo apenas 47 nos seis meses mais recentes: frente às 128 dos seis meses anteriores, o volume absoluto caiu.",
+        "**Avaliações de compra.** A nota é 4,7 de 5, com 96 avaliações verificadas nos últimos seis meses."
       ],
       "postParagraphs": [
-        "A base de avaliadas dos seis meses é curta, 34: poucas avaliações mexem muito nos percentuais, e eles medem quem avaliou, não toda a clientela. O ranking é um retrato do dia da leitura, dentro da categoria."
+        "A base de avaliadas dos seis meses é curta, 30: poucas avaliações mexem bastante nos percentuais, e eles medem quem avaliou, não toda a clientela."
       ]
     },
     {
       "heading": "Pontos de atenção e principais queixas",
       "paragraphs": [
-        "Os motivos saem da aba Geral, que reúne até três anos e 1.253 reclamações, e não dos seis meses da tabela. Nela, a categoria que lidera é Problemas na Loja (35,04%), o problema é “Não recebi” (33,76%) e o produto é Entrega (34,16%). Como a entrega lidera, guarde o número do pedido e acompanhe o rastreio desde o primeiro dia. As listas não mostram quanto dessas reclamações foi resolvido.",
+        "Os motivos saem da aba Geral, que reúne até três anos (1.236 reclamações em 05/12/2026), e não apenas dos seis meses da tabela. Nela, a categoria que lidera é Problemas na Loja (34,71%), o problema nº 1 é “Não recebi” (33,9%) seguido de atraso na entrega, e o item mais marcado é Entrega (33,98%). Como a entrega concentra um terço dos registros históricos, guarde o número do pedido e acompanhe o rastreio desde o primeiro dia.",
         "Alguns cuidados na leitura dos números:"
       ],
       "bullets": [
-        "Sem o total de pedidos da Dr. Peanut no mesmo período, as 51 reclamações dos seis meses são um número absoluto: não viram taxa, e não dá para dizer se são muitas ou poucas para o tamanho da operação.",
-        "Solução e “voltariam a fazer negócio” valem para as 34 reclamações avaliadas, não para todos os clientes. Cerca de um em cada três autores avaliadores não voltaria a comprar.",
-        "A resposta leva em média 9 dias e 6 horas nos seis meses, contra 4 dias e 17 horas em 2024.",
+        "Sem o total de pedidos da Dr. Peanut no mesmo período, as 47 reclamações dos seis meses são um número absoluto: não viram taxa.",
+        "Solução e “voltariam a fazer negócio” valem para as 30 reclamações avaliadas, não para todos os clientes. Um em cada três avaliadores do semestre disse que não voltaria a comprar.",
+        "A resposta levou em média 11 dias e 6 horas nos seis meses (e 9 dias nos 12 meses), contra 4 dias e 17 horas em 2024.",
         "Os motivos da aba Geral, de até três anos, não se misturam com os indicadores dos seis meses."
       ],
       "image": "/images/reviews/dr-peanut/dr-peanut-reclame-aqui-principais-problemas-2211.webp",
@@ -175,7 +174,7 @@
     {
       "heading": "Como a loja responde e o que conferir antes de comprar",
       "paragraphs": [
-        "O perfil é o da empresa: aparece como “Dr. Peanut”, com CNPJ 28.324.667/0001-69, na categoria Suplementos Alimentares e Fórmulas. Se algo der errado com o pedido, o caminho começa no SAC da loja, pelo e-mail sac@supley.com.br, com o número do pedido e a nota fiscal à mão. A loja informa:"
+        "O perfil é o da empresa: aparece como “Dr. Peanut”, com CNPJ 28.324.667/0001-69, na categoria Suplementos Alimentares e Fórmulas. Se algo der errado com o pedido, o caminho começa no SAC oficial — pelo e-mail sac@supley.com.br (política de trocas) ou pelos canais de contato sac@drpeanut.com.br e 4004-2696 (segunda a sexta, das 10h às 16h) — com o número do pedido e a nota fiscal à mão. A loja informa:"
       ],
       "bullets": [
         "**Caixa avariada, embalagem violada ou item errado na entrega:** recuse a encomenda e escreva o motivo no verso da nota fiscal.",
@@ -191,7 +190,7 @@
       "heading": "Vale a pena comprar na Dr. Peanut?",
       "emphasis": "Pelo Reclame Aqui, dá para comprar no site oficial da Dr. Peanut, e o cuidado a tomar é com a entrega: guarde o número do pedido e acompanhe o rastreio.",
       "paragraphs": [
-        "A Dr. Peanut respondeu a todas as reclamações dos últimos 12 meses, tem reputação Boa, nota 7,9, e solução de 85,3% entre as avaliadas dos seis meses. O ponto de atenção é a entrega, que lidera as queixas da aba Geral, e a resposta, que leva mais de nove dias em média.",
+        "A Dr. Peanut tem reputação Boa (7,9) nos seis meses e Ótima (8,0) em 12 meses, com 90% de solução entre as avaliadas do semestre. Os pontos de atenção são a entrega, que lidera as queixas da aba Geral, e o prazo médio de resposta acima de 11 dias no semestre.",
         "Se decidir comprar, o [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site, para cliente novo e antigo, em todas as formas de pagamento, e soma com as promoções e com os 3% do Pix no checkout. Para usar, cole o código no campo “Código” do carrinho, sob “Insira o seu cupom abaixo”, e clique em “Adicionar”. O código não vale no Mercado Livre. O passo a passo está em [como usar o cupom](/reviews/cupom-dr-peanut-como-usar)."
       ],
       "images": [
@@ -224,10 +223,10 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, para cliente novo e antigo e em todas as formas de pagamento. Cole o código no campo “Código” do carrinho e clique em “Adicionar”. As condições estão na página do [cupom Dr. Peanut](/cupons/dr-peanut).",
-        "Qual a nota da Dr. Peanut no Reclame Aqui? A reputação é Boa, com 7,9 nos últimos seis meses e também nos 12 meses, e 7,1 em 2025. A média que os consumidores deram ao atendimento nos seis meses é 6,76.",
+        "Qual a nota da Dr. Peanut no Reclame Aqui? A reputação é Boa nos últimos seis meses (nota 7,9) e Ótima nos últimos 12 meses (nota 8,0), com 7,1 no ano fechado anterior. A média que os consumidores deram ao atendimento nos seis meses é 6,87.",
         "O que significa o selo “RA 4.7 Ótimo” do site? É a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, e o rodapé não informa o período. Ela é diferente da reputação Boa do perfil, que mede o atendimento às reclamações.",
-        "A Dr. Peanut responde e resolve as reclamações? Nos seis meses, respondeu 100% das 51 reclamações, em média em 9 dias e 6 horas. Entre as 34 avaliadas, 85,3% foram consideradas resolvidas.",
-        "O que fazer se o pedido da Dr. Peanut não chegou? Confira o rastreio e escreva para sac@supley.com.br com o número do pedido e a nota fiscal. Se a caixa chegar avariada, recuse a entrega e escreva o motivo no verso da nota fiscal."
+        "A Dr. Peanut responde e resolve as reclamações? Nos seis meses, respondeu 91,5% das 47 reclamações (4 aguardavam resposta), em média em 11 dias e 6 horas, e resolveu 90% das 30 avaliadas. Em 12 meses, são 97,7% respondidas e 88% resolvidas.",
+        "O que fazer se o pedido da Dr. Peanut não chegou? Confira o rastreio e fale com o SAC pelos e-mails sac@supley.com.br ou sac@drpeanut.com.br (ou pelo 4004-2696, de segunda a sexta, das 10h às 16h) informando número do pedido e nota fiscal. Se a caixa chegar avariada, recuse a entrega e anote o motivo no verso da nota."
       ]
     }
   ],

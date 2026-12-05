@@ -92596,7 +92596,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no site da Dr. Peanut. A marca é confiável? Veja o CNPJ, de quem ela é, as regras de troca, o frete e o Reclame Aqui.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/dr-peanut-e-confiavel-capa-v2.webp",
@@ -92609,7 +92609,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, a Dr. Peanut é confiável: marca brasileira de Curitiba, com CNPJ ativo e ligação à Supley, o mesmo grupo da Max Titanium. O Reclame Aqui mostra reputação Boa nos últimos 6 e 12 meses. Frete grátis e troca têm regras próprias; o [cupom Dr. Peanut](/cupons/dr-peanut) traz o DREMCASACOMCECILIA, 10% OFF em todo o site."
+          "Sim, a Dr. Peanut é confiável: marca brasileira de Curitiba, com CNPJ ativo e ligação à Supley, o mesmo grupo da Max Titanium. No Reclame Aqui, tem reputação Boa nos últimos 6 meses (7,9) e Ótima em 12 meses (8,0). Frete grátis e troca têm regras próprias; o [cupom Dr. Peanut](/cupons/dr-peanut) traz o DREMCASACOMCECILIA, 10% OFF em todo o site."
         ]
       },
       {
@@ -92718,7 +92718,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete grátis e formas de pagamento",
         "paragraphs": [
-          "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende da região. A política era esta:"
+          "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende da região. Pela política vigente em 05/12/2026:"
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Dr. Peanut por região",
@@ -92745,7 +92745,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "A reputação no Reclame Aqui",
         "paragraphs": [
-          "No Reclame Aqui, a Dr. Peanut tem reputação **Boa**, nota 7,9, tanto nos últimos 6 meses quanto nos últimos 12, e respondeu 100% das reclamações nos dois períodos. A entrega lidera as queixas do perfil. Os números, o que mais aparece nas reclamações e o que fazer se o pedido der problema estão no nosso artigo sobre o assunto. Uma nota alta não garante que o seu pedido dê certo."
+          "No Reclame Aqui (leitura de 05/12/2026), a Dr. Peanut tem reputação **Boa** nos últimos 6 meses de junho a novembro (nota 7,9, com 91,5% das 47 reclamações respondidas e 90% de solução nas avaliadas) e **Ótima** nos últimos 12 meses (nota 8,0, com 97,7% respondidas e 88% de solução). A entrega lidera as queixas históricas do perfil. Os números completos e o que fazer se o pedido atrasar estão na nossa análise dedicada."
         ],
         "links": [
           {
@@ -92785,7 +92785,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Dr. Peanut é confiável? Sim. A empresa tem CNPJ ativo, fábrica em Curitiba e a Supley como sócia, com políticas de compra publicadas. No Reclame Aqui, a reputação é Boa nos últimos 6 e 12 meses; confira períodos e condições antes de comprar.",
+          "A Dr. Peanut é confiável? Sim. A empresa tem CNPJ ativo, fábrica em Curitiba e a Supley como sócia, com políticas de compra publicadas. No Reclame Aqui, a reputação é Boa nos últimos 6 meses (7,9) e Ótima nos últimos 12 meses (8,0); confira períodos e condições antes de comprar.",
           "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, para cliente novo e antigo e em todas as formas de pagamento. Cole o código no campo “Insira o seu cupom abaixo” do carrinho e clique em “Adicionar”. As condições estão na página do [cupom Dr. Peanut](/cupons/dr-peanut).",
           "A Dr. Peanut é brasileira? Sim. A empresa é a Body Food Fabricantes de Alimentos Saudáveis Ltda., com matriz em Curitiba (PR) e atividade de fabricação de produtos alimentícios no CNPJ.",
           "A Dr. Peanut é da Max Titanium? Não: as duas são marcas irmãs, ligadas à mesma empresa, a Supley. O site da Dr. Peanut chega a vender um whey que leva o nome das duas.",
@@ -92820,7 +92820,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "dr-peanut-e-boa"
       }
-    ]
+    ],
+    "bodyDatesReason": "reclame-aqui"
   },
   {
     "id": 419,
@@ -92841,7 +92842,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut. Veja a nota 7,9 no Reclame Aqui, o que mais gera reclamação e como falar com a loja.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/dr-peanut-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -92855,7 +92856,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No Reclame Aqui, a Dr. Peanut tem reputação Boa, com nota 7,9 nos últimos seis meses, e respondeu 100% das 51 reclamações do período. O ponto de atenção é a entrega: “Não recebi” lidera os problemas da aba Geral. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site."
+          "No Reclame Aqui, a Dr. Peanut tem reputação Boa nos últimos seis meses (nota 7,9, com 91,5% das 47 reclamações respondidas e 90% de solução nas avaliadas) e Ótima em 12 meses (nota 8,0). O ponto de atenção segue na entrega: “Não recebi” lidera os problemas da aba Geral. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site."
         ]
       },
       {
@@ -92864,7 +92865,7 @@ const reviewsChunk0: unknown[] = [
           "Os números são do perfil “Dr. Peanut” no Reclame Aqui, nas cinco abas de período que ele mostra: seis meses, 12 meses, os anos de 2025 e 2024 e a aba Geral, que reúne até três anos. Cada coluna da tabela vem da aba de mesmo nome, e a de seis meses é a mais recente."
         ],
         "comparisonTable": {
-          "caption": "Indicadores da Dr. Peanut no Reclame Aqui por aba de período, lidos em 22/11/2026. Seis meses: 01/05 a 31/10/2026; 12 meses: 01/11/2025 a 31/10/2026. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
+          "caption": "Indicadores da Dr. Peanut no Reclame Aqui por aba de período, lidos em 05/12/2026. Seis meses: 01/06 a 30/11/2026; 12 meses: 01/12/2025 a 30/11/2026. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -92877,87 +92878,87 @@ const reviewsChunk0: unknown[] = [
             [
               "Reputação",
               "Boa, 7,9",
-              "Boa, 7,9",
+              "Ótima, 8,0",
               "Boa, 7,1",
               "Boa, 7,4",
               "Boa, 7,3"
             ],
             [
               "Reclamações recebidas",
-              "51",
-              "172",
+              "47",
+              "175",
               "510",
               "502",
-              "1.253"
+              "1.236"
             ],
             [
               "Respondidas",
-              "100%",
-              "100%",
+              "91,5%",
+              "97,7%",
               "99,6%",
               "100%",
-              "99,3%"
+              "99,4%"
             ],
             [
               "Aguardando resposta",
+              "4",
+              "4",
               "0",
               "0",
-              "0",
-              "0",
-              "7"
+              "6"
             ],
             [
               "Avaliadas",
-              "34",
-              "89",
+              "30",
+              "92",
               "268",
               "261",
-              "653"
+              "647"
             ],
             [
               "Índice de solução, nas avaliadas",
-              "85,3%",
-              "87,6%",
+              "90%",
+              "88%",
               "79,5%",
               "81,6%",
-              "80,7%"
+              "81,3%"
             ],
             [
               "Voltariam a fazer negócio, nas avaliadas",
-              "64,7%",
+              "66,7%",
               "65,2%",
               "57,1%",
               "60,5%",
-              "59,7%"
+              "60,1%"
             ],
             [
               "Nota média do consumidor",
-              "6,76",
-              "6,72",
+              "6,87",
+              "6,99",
               "5,41",
               "5,65",
-              "5,65"
+              "5,72"
             ],
             [
               "Tempo médio de resposta",
-              "9 dias e 6 horas",
-              "9 dias e 9 horas",
+              "11 dias e 6 horas",
+              "9 dias",
               "10 dias e 4 horas",
               "4 dias e 17 horas",
-              "7 dias e 3 horas"
+              "7 dias e 5 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "Na aba Geral, 7 reclamações aguardavam resposta, e por isso o índice de respondidas aparece como 99,3%. Nas abas de seis meses e de 12 meses, nenhuma estava sem resposta."
+          "Na leitura de dezembro, 4 reclamações recentes aguardavam resposta nas abas de seis e de 12 meses (e 6 na aba Geral), o que explica os 91,5% respondidos no semestre e 97,7% no ano móvel."
         ]
       },
       {
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende quem reclama na plataforma: se responde, se resolve, quanto o consumidor dá ao atendimento e se ele voltaria a comprar. Ela não mede a qualidade das pastas, dos snacks nem do whey, e muda conforme novas reclamações entram e são avaliadas: o perfil esteve em Ótima em maio e em Boa de junho a outubro. A [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui) explica o cálculo.",
-          "Há duas notas diferentes no perfil. A de 7,9 é a reputação da empresa, calculada pela plataforma com os indicadores da tabela. A de 6,76 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação, nos seis meses. O perfil não tem os selos RA1000 nem Empresa Verificada.",
-          "O selo “RA 4.7 Ótimo”, no rodapé do site da Dr. Peanut, é uma terceira medida: a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, a partir de 105 avaliações verificadas nos últimos seis meses. Ela vem de quem comprou e avaliou, e o rodapé não informa o período. Por isso o “Ótimo” do selo e a reputação Boa do perfil convivem: cada um mede uma coisa."
+          "Há duas notas diferentes no perfil. A de 7,9 (nos seis meses) e 8,0 (em 12 meses) é a reputação calculada pela plataforma com os indicadores da tabela. A de 6,87 é a média das notas que os próprios consumidores deram ao atendimento depois de encerrar a reclamação no semestre. O perfil não tem os selos RA1000 nem Empresa Verificada.",
+          "O selo “RA 4.7 Ótimo”, no rodapé do site da Dr. Peanut, é uma terceira medida: a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, a partir de 96 avaliações verificadas nos últimos seis meses. Ela vem de quem comprou e avaliou, e o rodapé não informa o período. Por isso o “Ótimo” do selo e a reputação Boa do semestre convivem: cada um mede uma coisa."
         ]
       },
       {
@@ -92966,28 +92967,27 @@ const reviewsChunk0: unknown[] = [
           "Estes são os sinais favoráveis que o perfil mostra:"
         ],
         "bullets": [
-          "**Respostas.** A Dr. Peanut respondeu 100% das 51 reclamações dos últimos seis meses e 100% das 172 dos últimos 12, sem nenhuma aguardando.",
-          "**Reputação.** A faixa é Boa, nota 7,9, tanto nos seis meses quanto nos 12 meses, acima da 7,1 de 2025 e da 7,4 de 2024.",
-          "**Solução, nas avaliadas.** Entre as 34 reclamações avaliadas nos seis meses, 85,3% foram consideradas resolvidas; nos 12 meses, 87,6% das 89. Em 2025, o índice era 79,5%.",
-          "**Voltariam a fazer negócio, nas avaliadas.** São 64,7% nos seis meses e 65,2% nos 12 meses, contra 57,1% em 2025.",
-          "**Volume.** Os 12 meses somam 172 reclamações, e 51 delas são dos seis meses mais recentes: nos seis meses anteriores foram 121. O número absoluto caiu.",
-          "**Avaliações de compra.** A nota é 4,7 de 5, com 105 avaliações verificadas nos últimos seis meses.",
-          "**Ranking e tempo de casa.** A Dr. Peanut aparece em 44º lugar em Melhor empresa, na categoria Suplementos Alimentares e Fórmulas, e o perfil está no Reclame Aqui há 9 anos."
+          "**Solução alta nas avaliadas.** Entre as 30 reclamações avaliadas nos seis meses, 90% foram consideradas resolvidas; nos 12 meses, 88% das 92. Em 2025, o índice era 79,5%.",
+          "**Reputação em alta no ano móvel.** A faixa é Boa, nota 7,9, nos seis meses e subiu para Ótima, nota 8,0, nos 12 meses, acima da 7,1 de 2025 e da 7,4 de 2024.",
+          "**Respostas.** A Dr. Peanut respondeu 91,5% das 47 reclamações do semestre e 97,7% das 175 dos últimos 12 meses (com 4 aguardando resposta na data da leitura), além de 99,6% em 2025 e 100% em 2024.",
+          "**Voltariam a fazer negócio, nas avaliadas.** São 66,7% nos seis meses e 65,2% nos 12 meses, contra 57,1% em 2025.",
+          "**Volume.** Os 12 meses somam 175 reclamações, sendo apenas 47 nos seis meses mais recentes: frente às 128 dos seis meses anteriores, o volume absoluto caiu.",
+          "**Avaliações de compra.** A nota é 4,7 de 5, com 96 avaliações verificadas nos últimos seis meses."
         ],
         "postParagraphs": [
-          "A base de avaliadas dos seis meses é curta, 34: poucas avaliações mexem muito nos percentuais, e eles medem quem avaliou, não toda a clientela. O ranking é um retrato do dia da leitura, dentro da categoria."
+          "A base de avaliadas dos seis meses é curta, 30: poucas avaliações mexem bastante nos percentuais, e eles medem quem avaliou, não toda a clientela."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Os motivos saem da aba Geral, que reúne até três anos e 1.253 reclamações, e não dos seis meses da tabela. Nela, a categoria que lidera é Problemas na Loja (35,04%), o problema é “Não recebi” (33,76%) e o produto é Entrega (34,16%). Como a entrega lidera, guarde o número do pedido e acompanhe o rastreio desde o primeiro dia. As listas não mostram quanto dessas reclamações foi resolvido.",
+          "Os motivos saem da aba Geral, que reúne até três anos (1.236 reclamações em 05/12/2026), e não apenas dos seis meses da tabela. Nela, a categoria que lidera é Problemas na Loja (34,71%), o problema nº 1 é “Não recebi” (33,9%) seguido de atraso na entrega, e o item mais marcado é Entrega (33,98%). Como a entrega concentra um terço dos registros históricos, guarde o número do pedido e acompanhe o rastreio desde o primeiro dia.",
           "Alguns cuidados na leitura dos números:"
         ],
         "bullets": [
-          "Sem o total de pedidos da Dr. Peanut no mesmo período, as 51 reclamações dos seis meses são um número absoluto: não viram taxa, e não dá para dizer se são muitas ou poucas para o tamanho da operação.",
-          "Solução e “voltariam a fazer negócio” valem para as 34 reclamações avaliadas, não para todos os clientes. Cerca de um em cada três autores avaliadores não voltaria a comprar.",
-          "A resposta leva em média 9 dias e 6 horas nos seis meses, contra 4 dias e 17 horas em 2024.",
+          "Sem o total de pedidos da Dr. Peanut no mesmo período, as 47 reclamações dos seis meses são um número absoluto: não viram taxa.",
+          "Solução e “voltariam a fazer negócio” valem para as 30 reclamações avaliadas, não para todos os clientes. Um em cada três avaliadores do semestre disse que não voltaria a comprar.",
+          "A resposta levou em média 11 dias e 6 horas nos seis meses (e 9 dias nos 12 meses), contra 4 dias e 17 horas em 2024.",
           "Os motivos da aba Geral, de até três anos, não se misturam com os indicadores dos seis meses."
         ],
         "image": "/images/reviews/dr-peanut/dr-peanut-reclame-aqui-principais-problemas-2211.webp",
@@ -92999,7 +92999,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Como a loja responde e o que conferir antes de comprar",
         "paragraphs": [
-          "O perfil é o da empresa: aparece como “Dr. Peanut”, com CNPJ 28.324.667/0001-69, na categoria Suplementos Alimentares e Fórmulas. Se algo der errado com o pedido, o caminho começa no SAC da loja, pelo e-mail sac@supley.com.br, com o número do pedido e a nota fiscal à mão. A loja informa:"
+          "O perfil é o da empresa: aparece como “Dr. Peanut”, com CNPJ 28.324.667/0001-69, na categoria Suplementos Alimentares e Fórmulas. Se algo der errado com o pedido, o caminho começa no SAC oficial — pelo e-mail sac@supley.com.br (política de trocas) ou pelos canais de contato sac@drpeanut.com.br e 4004-2696 (segunda a sexta, das 10h às 16h) — com o número do pedido e a nota fiscal à mão. A loja informa:"
         ],
         "bullets": [
           "**Caixa avariada, embalagem violada ou item errado na entrega:** recuse a encomenda e escreva o motivo no verso da nota fiscal.",
@@ -93015,7 +93015,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vale a pena comprar na Dr. Peanut?",
         "emphasis": "Pelo Reclame Aqui, dá para comprar no site oficial da Dr. Peanut, e o cuidado a tomar é com a entrega: guarde o número do pedido e acompanhe o rastreio.",
         "paragraphs": [
-          "A Dr. Peanut respondeu a todas as reclamações dos últimos 12 meses, tem reputação Boa, nota 7,9, e solução de 85,3% entre as avaliadas dos seis meses. O ponto de atenção é a entrega, que lidera as queixas da aba Geral, e a resposta, que leva mais de nove dias em média.",
+          "A Dr. Peanut tem reputação Boa (7,9) nos seis meses e Ótima (8,0) em 12 meses, com 90% de solução entre as avaliadas do semestre. Os pontos de atenção são a entrega, que lidera as queixas da aba Geral, e o prazo médio de resposta acima de 11 dias no semestre.",
           "Se decidir comprar, o [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site, para cliente novo e antigo, em todas as formas de pagamento, e soma com as promoções e com os 3% do Pix no checkout. Para usar, cole o código no campo “Código” do carrinho, sob “Insira o seu cupom abaixo”, e clique em “Adicionar”. O código não vale no Mercado Livre. O passo a passo está em [como usar o cupom](/reviews/cupom-dr-peanut-como-usar)."
         ],
         "images": [
@@ -93048,10 +93048,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, para cliente novo e antigo e em todas as formas de pagamento. Cole o código no campo “Código” do carrinho e clique em “Adicionar”. As condições estão na página do [cupom Dr. Peanut](/cupons/dr-peanut).",
-          "Qual a nota da Dr. Peanut no Reclame Aqui? A reputação é Boa, com 7,9 nos últimos seis meses e também nos 12 meses, e 7,1 em 2025. A média que os consumidores deram ao atendimento nos seis meses é 6,76.",
+          "Qual a nota da Dr. Peanut no Reclame Aqui? A reputação é Boa nos últimos seis meses (nota 7,9) e Ótima nos últimos 12 meses (nota 8,0), com 7,1 no ano fechado anterior. A média que os consumidores deram ao atendimento nos seis meses é 6,87.",
           "O que significa o selo “RA 4.7 Ótimo” do site? É a nota das avaliações de compra do Reclame Aqui, 4,7 de 5, e o rodapé não informa o período. Ela é diferente da reputação Boa do perfil, que mede o atendimento às reclamações.",
-          "A Dr. Peanut responde e resolve as reclamações? Nos seis meses, respondeu 100% das 51 reclamações, em média em 9 dias e 6 horas. Entre as 34 avaliadas, 85,3% foram consideradas resolvidas.",
-          "O que fazer se o pedido da Dr. Peanut não chegou? Confira o rastreio e escreva para sac@supley.com.br com o número do pedido e a nota fiscal. Se a caixa chegar avariada, recuse a entrega e escreva o motivo no verso da nota fiscal."
+          "A Dr. Peanut responde e resolve as reclamações? Nos seis meses, respondeu 91,5% das 47 reclamações (4 aguardavam resposta), em média em 11 dias e 6 horas, e resolveu 90% das 30 avaliadas. Em 12 meses, são 97,7% respondidas e 88% resolvidas.",
+          "O que fazer se o pedido da Dr. Peanut não chegou? Confira o rastreio e fale com o SAC pelos e-mails sac@supley.com.br ou sac@drpeanut.com.br (ou pelo 4004-2696, de segunda a sexta, das 10h às 16h) informando número do pedido e nota fiscal. Se a caixa chegar avariada, recuse a entrega e anote o motivo no verso da nota."
         ]
       }
     ],
@@ -93095,7 +93095,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O DREMCASACOMCECILIA dá 10% OFF em todo o site da Dr. Peanut, testado no carrinho. Veja o passo a passo, o frete grátis por região e as trocas.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/cupom-dr-peanut-como-usar-capa-v2.webp",
@@ -93191,7 +93191,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O frete grátis vale na opção de entrega mais econômica, e o mínimo conta o valor da compra **depois do cupom**. Pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes) da loja, o recebimento dos brindes também está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento, e cada brinde liberado precisa ser selecionado no carrinho antes de fechar.",
-          "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados. Com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80, abaixo do piso de R$ 149,90: a loja passou a cobrar R$ 14,28 de frete, tirou automaticamente um dos brindes da sacola e fechou o pedido em **R$ 154,08**.",
+          "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados; com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80 (abaixo de R$ 149,90), entrou o frete de R$ 14,28, um dos brindes daquela campanha saiu e o pedido fechou em **R$ 154,08**. Ao repetir os mesmos 6 potes de 250 g em 05/12/2026, o código levou de novo os produtos a R$ 139,80 com R$ 14,28 de frete e total de **R$ 154,08** — mantendo o brinde vigente no dia e ainda saindo R$ 1,26 mais barato que sem cupom.",
           "Mesmo pagando o frete, a compra com o código ainda saiu **R$ 1,26 mais barata** do que os R$ 155,34 sem cupom, mas perdeu a entrega grátis e um brinde. Quando o carrinho ficar colado no limite, completar o pedido para voltar acima de R$ 149,90 após os 10% (cerca de R$ 166,56 antes do código no Sul e no Sudeste) recupera o **frete grátis**; já os **brindes** seguem faixas próprias da campanha ativa, então vale conferir o aviso de brindes da sacola para ver o valor pós-desconto exigido por cada um. Na mesma leitura, uma sacola multicategoria com cinco itens (pastas de 250 g e de 600 g, combo Favoritos da Galera, Doctor Wafer e 100% Whey Dr. Peanut) passou de R$ 389,98 para R$ 350,97, com 10% exatos em todos os itens, entrega grátis e os três brindes mantidos."
         ]
       },
@@ -93287,7 +93287,8 @@ const reviewsChunk0: unknown[] = [
         "Você espera que o cupom leve o carrinho ao frete grátis, já que o mínimo conta depois do desconto",
         "Você pretende comprar pelo Mercado Livre, onde o código não vale"
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 421,
@@ -98232,7 +98233,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut e soma com as promoções do mês. Veja qual pote, combo ou snack escolher e o frete grátis.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/black-friday-dr-peanut-capa-v2.webp",
@@ -98269,13 +98270,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Dr. Peanut não tem página de Black Friday: a campanha de novembro é o Doctor November. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com as promoções e com o Pix. Para provar sabores, os combos de 250 g; para repor, os de 600 g."
+          "A Dr. Peanut não criou página chamada Black Friday: em novembro, a campanha da loja foi o Doctor November, já encerrado na vitrine. O [cupom Dr. Peanut](/cupons/dr-peanut) DREMCASACOMCECILIA segue dando 10% OFF em todo o site, em todas as formas de pagamento, somando com as promoções vigentes e com o Pix. Para provar sabores, valem os combos de 250 g; para repor, os de 600 g."
         ]
       },
       {
         "heading": "Doctor November: a campanha da Dr. Peanut em novembro",
         "paragraphs": [
-          "A Dr. Peanut não tem uma página chamada Black Friday. O que a home mostra em novembro, sem data de fim anunciada, é o Doctor November, em três frentes: leve 8 e pague 5, com brindes de 1 alfajor, 1 wafer e 1 pasta conforme a disponibilidade; \"Comprou, ganhou\", com 3 alfajores na compra de pastas de 600 g; e a Assinatura Doctor, com até 20% OFF.",
+          "Em novembro, sem criar uma página chamada Black Friday, a home da loja exibiu o Doctor November (já encerrado na virada de dezembro) em três frentes: leve 8 e pague 5 com brindes de 1 alfajor, 1 wafer e 1 pasta sujeitos ao estoque; combos \"Comprou, ganhou\" com 3 alfajores; e a Assinatura Doctor com até 20% OFF.",
           "Os preços das pastas seguem os de lista: R$ 25,89 no pote de 250 g e R$ 59,89 no de 600 g. O cupom soma com as promoções, então a conta é a mesma de qualquer dia, com os 10% por cima. Confira os banners e as condições da loja no dia da compra.",
           "O que a marca já disse sobre a data é de 2024. Em matéria da ABCCOM, o diretor de marketing da Dr. Peanut afirmou que a marca foi a primeira mais buscada no Google na categoria de snack saudável durante a Black Friday de 2024, com share de 62,85% nas buscas por pasta de amendoim. É um dado de interesse de busca, dito pela própria marca: a matéria não traz percentuais de desconto, preços nem datas da campanha. Da Black Friday de 2025, não encontramos anúncio oficial da Dr. Peanut, e por isso este guia não usa ofertas de anos anteriores como régua de preço."
         ],
@@ -98401,7 +98402,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Quem leva pasta de 600 g ainda entra no \"Comprou, ganhou\": 3 alfajores de brinde, pelo preço da pasta. Nos combos de 600 g, além das linhas Cookies Lovers e Bueníssimo em Duo, Trio e Quarteto, há misturas pelo mesmo preço por quantidade, como Best Sellers, Elite, Banoffee Lovers e Dream Team.",
+          "Os 3 alfajores de brinde entram apenas nos combos identificados como \"Comprou, Ganhou\" (como nas versões de 600 g de Avelã e Leite em Pó, vendidas pelo preço da pasta), e não ao colocar um pote avulso de 600 g no carrinho. Nos demais combos de 600 g, além das linhas Cookies Lovers e Bueníssimo em Duo, Trio e Quarteto, há misturas pelo mesmo preço por quantidade, como Best Sellers, Elite, Banoffee Lovers e Dream Team.",
           "O combo de 3 potes de 600 g é o caso para olhar com calma. Sem o cupom, ele passa do mínimo e o frete sai grátis no Sul e no Sudeste. Com o cupom, cai para R$ 142,30 e a loja cobra o frete: no nosso carrinho, com entrega em São Paulo, o total ficou em R$ 154,78, ainda R$ 3,33 abaixo do pedido sem o código. Em outro CEP a diferença muda, e pode inverter. Compare os dois totais antes de pagar.",
           "No Centro-Oeste, no Nordeste e no Norte, o mínimo é de R$ 199,90, e o cuidado vale para o combo de 4 potes de 600 g: sem o cupom ele passa do mínimo, e com o cupom fica abaixo. O combo maior só compensa para quem vai consumir os potes. Levar um a mais apenas para alcançar o frete grátis aumenta o gasto.",
           "No Pix, o checkout mostrou 3% sobre o valor dos produtos já com o cupom: o pote de 600 g saiu de R$ 53,90 para R$ 52,28, antes do frete. A conta por tamanho, com todos os combos, está em [Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?](/reviews/dr-peanut-qual-tamanho-compensa)."
@@ -98458,7 +98459,7 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Doctor Bar](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p) (62 g)",
-              "21 g; 260 a 268 kcal",
+              "21 g; 250 a 268 kcal",
               "Só no display de 8 (R$ 122,03)",
               "R$ 15,25",
               "R$ 13,73"
@@ -98504,7 +98505,7 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Como o cupom entra no Doctor November",
+        "heading": "Como o cupom entra nas promoções do site",
         "paragraphs": [
           "O **DREMCASACOMCECILIA** soma com as promoções: 10% OFF em todo o site, em todas as formas de pagamento. Cole o código no campo “Código” do carrinho, clique em “Adicionar” e confira a linha “Descontos” antes de pagar.",
           "Os descontos entram no carrinho nesta ordem:"
@@ -98560,9 +98561,9 @@ const reviewsChunk0: unknown[] = [
         }
       },
       {
-        "heading": "Antes de pagar: checklist de novembro",
+        "heading": "Antes de pagar: checklist do carrinho",
         "paragraphs": [
-          "Na semana de 27 de novembro, os preços e os banners mudam rápido. Passe por estes pontos antes de clicar em \"Continuar pagamento\":"
+          "Em períodos promocionais, os banners e brindes mudam rápido. Passe por estes pontos antes de clicar em \"Continuar pagamento\":"
         ],
         "bullets": [
           "**Código aceito:** o DREMCASACOMCECILIA aparece ao lado de \"Cupom de desconto\", sem letra faltando, e a linha \"Descontos\" mostra o valor abatido em reais. Sem essa linha, o desconto não entrou. A [página do cupom da Dr. Peanut](/cupons/dr-peanut) traz as condições e a data do último teste.",
@@ -98578,7 +98579,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Qual combo escolher e quando comprar",
         "paragraphs": [
           "A conta por 100 g favorece o combo maior, e o frete grátis decide onde ele compensa. Para provar sabores, os combos de 2 ou 3 potes de 250 g bastam. Para repor, os de 600 g têm o menor preço por 100 g, mas só o de 4 potes segura o frete grátis no Sul e no Sudeste depois do cupom.",
-          "Esperar a Black Friday não tem preço de campanha para comparar: a loja não publicou lista nem data, e o Doctor November já está no ar. Se o pedido não é urgente, compare o total do carrinho na semana da Black Friday com o de hoje, sempre com o cupom."
+          "Como a loja trabalha com combos e brindes rotativos sem lista fixa de Black Friday, o critério segue o mesmo o ano todo: compare o total entregue no carrinho já com o DREMCASACOMCECILIA aplicado."
         ],
         "emphasis": "Para quem já consome a pasta, o combo de 4 potes de 600 g com o DREMCASACOMCECILIA tem o menor preço por 100 g da tabela e mantém o frete grátis no Sul e no Sudeste; para só provar, o de 3 potes de 250 g.",
         "image": {
@@ -98594,7 +98595,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento. Cole o código no campo “Código” do carrinho e clique em “Adicionar”; as condições estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
-          "Quando começa e quanto dura a Black Friday da Dr. Peanut? A loja não tem página de Black Friday: a campanha de novembro é o Doctor November, com leve 8 e pague 5, \"Comprou, ganhou\" e a Assinatura Doctor, sem data de fim no site. O grande dia é a última sexta-feira de novembro, e a Cyber Monday, a segunda seguinte.",
+          "Como funcionou a Black Friday da Dr. Peanut? A loja não abriu página chamada Black Friday: em novembro, concentrou as ações no Doctor November (leve 8 e pague 5, combos \"Comprou, ganhou\" e Assinatura Doctor), encerrando esse selo na virada de dezembro.",
           "O cupom DREMCASACOMCECILIA vale na Black Friday? Vale. Ele dá 10% OFF em todo o site e soma com as promoções no ar: no nosso teste, entrou também sobre a pasta de amendoim que já estava em promoção.",
           "A Dr. Peanut tem frete grátis? Tem, e o mínimo conta o valor depois do cupom: R$ 149,90 em São Paulo capital, Sudeste e Sul e R$ 199,90 no Centro-Oeste, Nordeste e Norte. Se o cupom deixar o total abaixo disso, a loja cobra o frete.",
           "A Dr. Peanut tem desconto no Pix? Tem: 3%. No checkout, os 3% entraram sobre o valor dos produtos já com o cupom, que vale em todas as formas de pagamento.",
@@ -147753,7 +147754,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no site da Dr. Peanut. Doctor Bar, alfajor ou Doctor Wafer: proteína, açúcar, calorias e preço por unidade.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/snacks-dr-peanut-qual-escolher-capa-v2.webp",
@@ -147827,11 +147828,11 @@ const reviewsChunk0: unknown[] = [
             [
               "[Doctor Bar Speculoos](https://www.drpeanut.com.br/display-barra-de-proteina-doctor-bar-sabor-speculoos/p)",
               "62 g",
-              "não publicada",
-              "21 g (embalagem)",
-              "não publicada",
-              "não publicada",
-              "não publicada",
+              "250",
+              "21 g",
+              "0,9 g",
+              "0,1 g",
+              "5,6 g",
               "R$ 15,25"
             ],
             [
@@ -147895,10 +147896,10 @@ const reviewsChunk0: unknown[] = [
               "R$ 11,46"
             ]
           ],
-          "caption": "Tabelas publicadas pela loja; preços em 30/11."
+          "caption": "Tabelas nutricionais publicadas pela loja; preços e tabela da Speculoos conferidos em 05/12/2026."
         },
         "postParagraphs": [
-          "Calorias, proteína, açúcares e gordura são por unidade. O preço da Doctor Bar é a conta do display de 8 (R$ 122,03 ÷ 8). Na Doctor Bar Speculoos, a tabela não publicada pela loja deixa as calorias e os açúcares em branco; a proteína de 21 g vem da embalagem e da descrição do produto."
+          "Calorias, proteína, açúcares e gordura são por unidade (na Speculoos, a imagem da tabela na galeria informa também 22 g de carboidratos, 12 g de polióis, 1,3 g de fibras e 95 mg de sódio em 62 g). O preço da Doctor Bar é a conta do display de 8 (R$ 122,03 ÷ 8)."
         ],
         "images": [
           {
@@ -147948,7 +147949,7 @@ const reviewsChunk0: unknown[] = [
               "21 g",
               "R$ 15,25",
               "R$ 0,73",
-              "7,8 a 8,1"
+              "7,8 a 8,4"
             ],
             [
               "Alfajor",
@@ -147967,14 +147968,14 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A barra tem a maior proteína por unidade e também o menor preço por grama de proteína. No alfajor, cada grama de proteína sai entre R$ 2,76 e R$ 2,95. No wafer, entre R$ 1,91 e R$ 2,29. Por 100 kcal, as quatro barras com tabela disponível têm mais proteína que os outros dois formatos comparados."
+          "A barra tem a maior proteína por unidade e também o menor preço por grama de proteína. No alfajor, cada grama de proteína sai entre R$ 2,76 e R$ 2,95. No wafer, entre R$ 1,91 e R$ 2,29. Por 100 kcal, os cinco sabores da barra entregam mais proteína (de 7,8 g no Doce de Leite a 8,4 g no Speculoos) que os outros dois formatos comparados."
         ]
       },
       {
         "heading": "Açúcar: o que a tabela mostra",
         "paragraphs": [
-          "Açúcares totais contam todo o açúcar do produto. Os adicionados contam só o açúcar acrescentado na fabricação. Nos sabores de alfajor e wafer comparados, a tabela marca 0 g de adicionados. Nas quatro barras com tabela publicada, são de 0,1 a 0,4 g; o Speculoos não tem tabela publicada pela loja. O açúcar total da barra vai de 1,2 a 2,9 g por unidade; no alfajor, de 0,8 g no Avelã a 1,3 g no Doce de Leite e no Leite em Pó; e no wafer, de 1 a 2 g. O menor número por unidade é o do alfajor Avelã, com 0,8 g, seguido do wafer Avelã e Cookies & Cream, com 1 g cada.",
-          "Os polióis aparecem só na tabela da barra: 9,6 g por unidade na Doctor Bar Avelã e 10 g na Cookies & Cream. Alfajor e wafer não trazem essa linha, e isso não quer dizer que não tenham polióis: a lista de ingredientes da Doctor Wafer Avelã, publicada pela loja, traz maltitol, que é um poliol. A lista de adoçantes de cada produto está no [guia de ingredientes da Dr. Peanut](/reviews/dr-peanut-e-saudavel)."
+          "Açúcares totais contam todo o açúcar do produto. Os adicionados contam só o açúcar acrescentado na fabricação. Nos sabores de alfajor e wafer comparados, a tabela marca 0 g de adicionados. Nos cinco sabores da Doctor Bar, são de 0,1 g (Cookies & Cream e Speculoos) a 0,4 g (Chocolate com Coco). O açúcar total da barra vai de 0,9 g no Speculoos a 2,9 g no Cookies & Cream; no alfajor, de 0,8 g no Avelã a 1,3 g no Doce de Leite e no Leite em Pó; e no wafer, de 1 a 2 g. O menor número por unidade é o do alfajor Avelã, com 0,8 g, seguido da Doctor Bar Speculoos (0,9 g) e dos wafers Avelã e Cookies & Cream (1 g cada).",
+          "Os polióis aparecem na tabela da barra: 9,6 g por unidade na Doctor Bar Avelã, 10 g na Cookies & Cream e 12 g na Speculoos. Alfajor e wafer não trazem essa linha na tabela, e isso não quer dizer que não tenham polióis: a lista de ingredientes da Doctor Wafer Avelã, publicada pela loja, traz maltitol, que é um poliol. A lista de adoçantes de cada produto está no [guia de ingredientes da Dr. Peanut](/reviews/dr-peanut-e-saudavel)."
         ],
         "image": {
           "src": "/images/reviews/dr-peanut/snacks-dr-peanut-qual-escolher-alfajor-doce-de-leite.webp",
@@ -147988,7 +147989,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Glúten e lactose, e o que a loja não publica",
         "paragraphs": [
-          "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a loja não publica a tabela, e o aviso dela fica sem confirmação: leia a embalagem.",
+          "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a imagem publicada na galeria traz a tabela nutricional sem o quadro de ingredientes e alérgicos: leia o aviso da embalagem física.",
           "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten**. Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
         ],
         "images": [
@@ -148070,7 +148071,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento, para cliente novo e antigo. Cole no campo \"Código\" do carrinho e clique em \"Adicionar\"; as regras estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
-          "Doctor Bar tem glúten? A página da Doctor Bar Avelã diz CONTÉM GLÚTEN e CONTÉM LACTOSE. Os outros sabores, o Speculoos inclusive, não têm aviso publicado na página: leia o da embalagem.",
+          "Doctor Bar tem glúten? A página da Doctor Bar Avelã diz CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos sabores cuja página mostra só a imagem da tabela nutricional sem a lista de alérgicos, como o Speculoos, confira o aviso impresso na embalagem.",
           "Doctor Bar vende avulsa? Não. A loja vende só em display de 8 barras, por R$ 122,03, o que dá R$ 15,25 por barra na conta.",
           "Alfajor Dr. Peanut tem quantas calorias? Tem 158 kcal (Avelã e Doce de Leite) ou 164 kcal (Leite em Pó) por unidade de 35 g, nas tabelas publicadas pela loja.",
           "Qual snack tem mais proteína? Por unidade, a Doctor Bar, com 21 g. O alfajor tem de 4,4 a 4,7 g, e o wafer, de 5 a 6 g."
@@ -148113,7 +148114,8 @@ const reviewsChunk0: unknown[] = [
       {
         "slug": "cupom-dr-peanut-como-usar"
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 604,
@@ -149413,7 +149415,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "DREMCASACOMCECILIA (10%) na Dr. Peanut e CECILIA (10%) na La Ganexa: qual pasta de amendoim escolher pelo rótulo e pelo preço por 100 g.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-v3.webp",
@@ -149797,6 +149799,9 @@ const reviewsChunk1: unknown[] = [
             "href": "https://lojalaganexa.com.br/products/copia-de-leitinho-com-whey-protein",
             "store": "la-ganexa"
           }
+        ],
+        "postParagraphs": [
+          "Para ver como a Dr. Peanut se posiciona pelo rótulo e pelo preço por 100 g diante de outras duas marcas buscadas em pastas integrais e com whey, confira [Dr. Peanut ou Power One](/reviews/dr-peanut-ou-power-one) e [Dr. Peanut ou Growth](/reviews/dr-peanut-ou-growth)."
         ]
       },
       {
@@ -149877,6 +149882,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-la-ganexa-como-usar"
+      },
+      {
+        "slug": "dr-peanut-ou-power-one"
+      },
+      {
+        "slug": "dr-peanut-ou-growth"
       }
     ]
   },
@@ -203317,7 +203328,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut: a pasta de amendoim, o whey e os snacks pelo rótulo, o preço por 100 g e para quem a marca compensa.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/dr-peanut/dr-peanut-e-boa-capa-v2.webp",
@@ -203389,7 +203400,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "Conta nossa: pelo preço de venda e pelo peso do pote, o de 600 g sai cerca de 4% mais barato por 100 g que o de 250 g, e os combos de 2 a 5 potes e a assinatura baixam mais. O cupom entra em cima do preço de venda do dia.",
-          "Serve para quem quer pasta de amendoim com proteína do soro e sem açúcar adicionado, e escolhe o sabor pelo poliol. Não escolha se você precisa evitar lactose ou quer pasta só de amendoim: a loja não vende versão sem lactose nem pasta de um ingrediente só."
+          "Serve para quem quer pasta de amendoim com proteína do soro e sem açúcar adicionado, e escolhe o sabor pelo poliol. Não escolha se você precisa evitar lactose ou quer pasta só de amendoim: a loja não vende versão sem lactose nem pasta de um ingrediente só — nesses cenários, compare nos guias [Dr. Peanut ou Power One](/reviews/dr-peanut-ou-power-one), [Dr. Peanut ou Growth](/reviews/dr-peanut-ou-growth) e [Dr. Peanut ou La Ganexa](/reviews/dr-peanut-ou-la-ganexa)."
         ],
         "images": [
           {
@@ -203582,6 +203593,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "dr-peanut-e-confiavel"
+      },
+      {
+        "slug": "dr-peanut-ou-power-one"
+      },
+      {
+        "slug": "dr-peanut-ou-growth"
       }
     ]
   },
@@ -255707,10 +255724,10 @@ const reviewsChunk1: unknown[] = [
               "4,2 g"
             ],
             [
-              "Doctor Bar, Dr. Peanut (Avelã, Cookies & Cream, Doce de Leite e Chocolate com Coco)",
+              "Doctor Bar, Dr. Peanut (cinco sabores)",
               "62 g; 21 g",
               "0,1 a 0,4 g",
-              "1,2 a 2,9 g"
+              "0,9 a 2,9 g"
             ],
             [
               "Mukebar, Mais Mu (Chocolate com Avelã)",
@@ -255856,7 +255873,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Dr. Peanut: Doctor Bar para mais proteína em uma barra",
         "paragraphs": [
           "Entre as seis, a Doctor Bar é a que tem mais proteína por unidade. Isso não a torna a mais barata por barra: ela é maior, e a caixa de oito também precisa caber no pedido.",
-          "As tabelas dos sabores publicados declaram uma pequena quantidade de açúcar adicionado. A faixa da primeira tabela não inclui o Speculoos, que não tem tabela publicada.",
+          "As tabelas dos cinco sabores declaram uma pequena quantidade de açúcar adicionado (0,1 a 0,4 g por barra de 62 g, incluindo a tabela do Speculoos lida em 05/12/2026).",
           "Para comparar a barra com o alfajor e o wafer da mesma marca, veja [snacks da Dr. Peanut: qual escolher](/reviews/snacks-dr-peanut-qual-escolher)."
         ],
         "images": [
@@ -388193,7 +388210,8 @@ const reviewsChunk3: unknown[] = [
           "**Pasta de sabor em pote grande, sem a proteína do soro como critério:** a Power One chocolate e avelã de 1,005 kg. É outra linha, não um equivalente da Dr. Peanut."
         ],
         "postParagraphs": [
-          "Na dúvida entre as duas, comece pela lactose e pelos adoçantes: se algum deles é problema, a tabela do rótulo já decide. Restrição a lactose, a adoçante ou alergia é conversa com médico ou nutricionista; o rótulo só diz o que a pasta leva."
+          "Na dúvida entre as duas, comece pela lactose e pelos adoçantes: se algum deles é problema, a tabela do rótulo já decide. Restrição a lactose, a adoçante ou alergia é conversa com médico ou nutricionista; o rótulo só diz o que a pasta leva.",
+          "Se você também quer comparar pastas integrais e saborizadas contra outra marca de suplementos, veja [Dr. Peanut ou Growth](/reviews/dr-peanut-ou-growth)."
         ]
       },
       {
@@ -388234,8 +388252,12 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "dr-peanut-ou-la-ganexa"
+      },
+      {
+        "slug": "dr-peanut-ou-growth"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1626,
@@ -388484,6 +388506,7 @@ const reviewsChunk3: unknown[] = [
           "**Menor preço por 100 g:** Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g."
         ],
         "postParagraphs": [
+          "Para comparar as pastas saborizadas da Dr. Peanut com uma linha tradicional de pasta integral de amendoim em potes de 600 g e 1 kg, leia também [Dr. Peanut ou Power One](/reviews/dr-peanut-ou-power-one).",
           "Quanto comer por dia e se a pasta cabe numa dieta é pergunta para nutricionista ou médico."
         ]
       },
@@ -388524,8 +388547,12 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "cupom-dr-peanut-como-usar"
+      },
+      {
+        "slug": "dr-peanut-ou-power-one"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1627,

@@ -17,7 +17,7 @@
   "metaDescription": "O DREMCASACOMCECILIA dá 10% OFF em todo o site da Dr. Peanut, testado no carrinho. Veja o passo a passo, o frete grátis por região e as trocas.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/cupom-dr-peanut-como-usar-capa-v2.webp",
@@ -113,7 +113,7 @@
       },
       "postParagraphs": [
         "O frete grátis vale na opção de entrega mais econômica, e o mínimo conta o valor da compra **depois do cupom**. Pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes) da loja, o recebimento dos brindes também está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento, e cada brinde liberado precisa ser selecionado no carrinho antes de fechar.",
-        "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados. Com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80, abaixo do piso de R$ 149,90: a loja passou a cobrar R$ 14,28 de frete, tirou automaticamente um dos brindes da sacola e fechou o pedido em **R$ 154,08**.",
+        "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados; com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80 (abaixo de R$ 149,90), entrou o frete de R$ 14,28, um dos brindes daquela campanha saiu e o pedido fechou em **R$ 154,08**. Ao repetir os mesmos 6 potes de 250 g em 05/12/2026, o código levou de novo os produtos a R$ 139,80 com R$ 14,28 de frete e total de **R$ 154,08** — mantendo o brinde vigente no dia e ainda saindo R$ 1,26 mais barato que sem cupom.",
         "Mesmo pagando o frete, a compra com o código ainda saiu **R$ 1,26 mais barata** do que os R$ 155,34 sem cupom, mas perdeu a entrega grátis e um brinde. Quando o carrinho ficar colado no limite, completar o pedido para voltar acima de R$ 149,90 após os 10% (cerca de R$ 166,56 antes do código no Sul e no Sudeste) recupera o **frete grátis**; já os **brindes** seguem faixas próprias da campanha ativa, então vale conferir o aviso de brindes da sacola para ver o valor pós-desconto exigido por cada um. Na mesma leitura, uma sacola multicategoria com cinco itens (pastas de 250 g e de 600 g, combo Favoritos da Galera, Doctor Wafer e 100% Whey Dr. Peanut) passou de R$ 389,98 para R$ 350,97, com 10% exatos em todos os itens, entrega grátis e os três brindes mantidos."
       ]
     },
@@ -209,5 +209,6 @@
       "Você espera que o cupom leve o carrinho ao frete grátis, já que o mínimo conta depois do desconto",
       "Você pretende comprar pelo Mercado Livre, onde o código não vale"
     ]
-  }
+  },
+  "bodyDatesReason": "campanha"
 }

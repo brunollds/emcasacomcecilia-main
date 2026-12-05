@@ -17,7 +17,7 @@
   "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no site da Dr. Peanut. A marca é confiável? Veja o CNPJ, de quem ela é, as regras de troca, o frete e o Reclame Aqui.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-e-confiavel-capa-v2.webp",
@@ -30,7 +30,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sim, a Dr. Peanut é confiável: marca brasileira de Curitiba, com CNPJ ativo e ligação à Supley, o mesmo grupo da Max Titanium. O Reclame Aqui mostra reputação Boa nos últimos 6 e 12 meses. Frete grátis e troca têm regras próprias; o [cupom Dr. Peanut](/cupons/dr-peanut) traz o DREMCASACOMCECILIA, 10% OFF em todo o site."
+        "Sim, a Dr. Peanut é confiável: marca brasileira de Curitiba, com CNPJ ativo e ligação à Supley, o mesmo grupo da Max Titanium. No Reclame Aqui, tem reputação Boa nos últimos 6 meses (7,9) e Ótima em 12 meses (8,0). Frete grátis e troca têm regras próprias; o [cupom Dr. Peanut](/cupons/dr-peanut) traz o DREMCASACOMCECILIA, 10% OFF em todo o site."
       ]
     },
     {
@@ -139,7 +139,7 @@
     {
       "heading": "Frete grátis e formas de pagamento",
       "paragraphs": [
-        "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende da região. A política era esta:"
+        "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende da região. Pela política vigente em 05/12/2026:"
       ],
       "comparisonTable": {
         "caption": "Frete grátis da Dr. Peanut por região",
@@ -166,7 +166,7 @@
     {
       "heading": "A reputação no Reclame Aqui",
       "paragraphs": [
-        "No Reclame Aqui, a Dr. Peanut tem reputação **Boa**, nota 7,9, tanto nos últimos 6 meses quanto nos últimos 12, e respondeu 100% das reclamações nos dois períodos. A entrega lidera as queixas do perfil. Os números, o que mais aparece nas reclamações e o que fazer se o pedido der problema estão no nosso artigo sobre o assunto. Uma nota alta não garante que o seu pedido dê certo."
+        "No Reclame Aqui (leitura de 05/12/2026), a Dr. Peanut tem reputação **Boa** nos últimos 6 meses de junho a novembro (nota 7,9, com 91,5% das 47 reclamações respondidas e 90% de solução nas avaliadas) e **Ótima** nos últimos 12 meses (nota 8,0, com 97,7% respondidas e 88% de solução). A entrega lidera as queixas históricas do perfil. Os números completos e o que fazer se o pedido atrasar estão na nossa análise dedicada."
       ],
       "links": [
         {
@@ -206,7 +206,7 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Dr. Peanut é confiável? Sim. A empresa tem CNPJ ativo, fábrica em Curitiba e a Supley como sócia, com políticas de compra publicadas. No Reclame Aqui, a reputação é Boa nos últimos 6 e 12 meses; confira períodos e condições antes de comprar.",
+        "A Dr. Peanut é confiável? Sim. A empresa tem CNPJ ativo, fábrica em Curitiba e a Supley como sócia, com políticas de compra publicadas. No Reclame Aqui, a reputação é Boa nos últimos 6 meses (7,9) e Ótima nos últimos 12 meses (8,0); confira períodos e condições antes de comprar.",
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, para cliente novo e antigo e em todas as formas de pagamento. Cole o código no campo “Insira o seu cupom abaixo” do carrinho e clique em “Adicionar”. As condições estão na página do [cupom Dr. Peanut](/cupons/dr-peanut).",
         "A Dr. Peanut é brasileira? Sim. A empresa é a Body Food Fabricantes de Alimentos Saudáveis Ltda., com matriz em Curitiba (PR) e atividade de fabricação de produtos alimentícios no CNPJ.",
         "A Dr. Peanut é da Max Titanium? Não: as duas são marcas irmãs, ligadas à mesma empresa, a Supley. O site da Dr. Peanut chega a vender um whey que leva o nome das duas.",
@@ -241,5 +241,6 @@
     {
       "slug": "dr-peanut-e-boa"
     }
-  ]
+  ],
+  "bodyDatesReason": "reclame-aqui"
 }

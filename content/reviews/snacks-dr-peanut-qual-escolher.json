@@ -17,7 +17,7 @@
   "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no site da Dr. Peanut. Doctor Bar, alfajor ou Doctor Wafer: proteína, açúcar, calorias e preço por unidade.",
   "publishedAt": "25 de outubro de 2026",
   "publishedAtISO": "2026-10-25",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/snacks-dr-peanut-qual-escolher-capa-v2.webp",
@@ -91,11 +91,11 @@
           [
             "[Doctor Bar Speculoos](https://www.drpeanut.com.br/display-barra-de-proteina-doctor-bar-sabor-speculoos/p)",
             "62 g",
-            "não publicada",
-            "21 g (embalagem)",
-            "não publicada",
-            "não publicada",
-            "não publicada",
+            "250",
+            "21 g",
+            "0,9 g",
+            "0,1 g",
+            "5,6 g",
             "R$ 15,25"
           ],
           [
@@ -159,10 +159,10 @@
             "R$ 11,46"
           ]
         ],
-        "caption": "Tabelas publicadas pela loja; preços em 30/11."
+        "caption": "Tabelas nutricionais publicadas pela loja; preços e tabela da Speculoos conferidos em 05/12/2026."
       },
       "postParagraphs": [
-        "Calorias, proteína, açúcares e gordura são por unidade. O preço da Doctor Bar é a conta do display de 8 (R$ 122,03 ÷ 8). Na Doctor Bar Speculoos, a tabela não publicada pela loja deixa as calorias e os açúcares em branco; a proteína de 21 g vem da embalagem e da descrição do produto."
+        "Calorias, proteína, açúcares e gordura são por unidade (na Speculoos, a imagem da tabela na galeria informa também 22 g de carboidratos, 12 g de polióis, 1,3 g de fibras e 95 mg de sódio em 62 g). O preço da Doctor Bar é a conta do display de 8 (R$ 122,03 ÷ 8)."
       ],
       "images": [
         {
@@ -212,7 +212,7 @@
             "21 g",
             "R$ 15,25",
             "R$ 0,73",
-            "7,8 a 8,1"
+            "7,8 a 8,4"
           ],
           [
             "Alfajor",
@@ -231,14 +231,14 @@
         ]
       },
       "postParagraphs": [
-        "A barra tem a maior proteína por unidade e também o menor preço por grama de proteína. No alfajor, cada grama de proteína sai entre R$ 2,76 e R$ 2,95. No wafer, entre R$ 1,91 e R$ 2,29. Por 100 kcal, as quatro barras com tabela disponível têm mais proteína que os outros dois formatos comparados."
+        "A barra tem a maior proteína por unidade e também o menor preço por grama de proteína. No alfajor, cada grama de proteína sai entre R$ 2,76 e R$ 2,95. No wafer, entre R$ 1,91 e R$ 2,29. Por 100 kcal, os cinco sabores da barra entregam mais proteína (de 7,8 g no Doce de Leite a 8,4 g no Speculoos) que os outros dois formatos comparados."
       ]
     },
     {
       "heading": "Açúcar: o que a tabela mostra",
       "paragraphs": [
-        "Açúcares totais contam todo o açúcar do produto. Os adicionados contam só o açúcar acrescentado na fabricação. Nos sabores de alfajor e wafer comparados, a tabela marca 0 g de adicionados. Nas quatro barras com tabela publicada, são de 0,1 a 0,4 g; o Speculoos não tem tabela publicada pela loja. O açúcar total da barra vai de 1,2 a 2,9 g por unidade; no alfajor, de 0,8 g no Avelã a 1,3 g no Doce de Leite e no Leite em Pó; e no wafer, de 1 a 2 g. O menor número por unidade é o do alfajor Avelã, com 0,8 g, seguido do wafer Avelã e Cookies & Cream, com 1 g cada.",
-        "Os polióis aparecem só na tabela da barra: 9,6 g por unidade na Doctor Bar Avelã e 10 g na Cookies & Cream. Alfajor e wafer não trazem essa linha, e isso não quer dizer que não tenham polióis: a lista de ingredientes da Doctor Wafer Avelã, publicada pela loja, traz maltitol, que é um poliol. A lista de adoçantes de cada produto está no [guia de ingredientes da Dr. Peanut](/reviews/dr-peanut-e-saudavel)."
+        "Açúcares totais contam todo o açúcar do produto. Os adicionados contam só o açúcar acrescentado na fabricação. Nos sabores de alfajor e wafer comparados, a tabela marca 0 g de adicionados. Nos cinco sabores da Doctor Bar, são de 0,1 g (Cookies & Cream e Speculoos) a 0,4 g (Chocolate com Coco). O açúcar total da barra vai de 0,9 g no Speculoos a 2,9 g no Cookies & Cream; no alfajor, de 0,8 g no Avelã a 1,3 g no Doce de Leite e no Leite em Pó; e no wafer, de 1 a 2 g. O menor número por unidade é o do alfajor Avelã, com 0,8 g, seguido da Doctor Bar Speculoos (0,9 g) e dos wafers Avelã e Cookies & Cream (1 g cada).",
+        "Os polióis aparecem na tabela da barra: 9,6 g por unidade na Doctor Bar Avelã, 10 g na Cookies & Cream e 12 g na Speculoos. Alfajor e wafer não trazem essa linha na tabela, e isso não quer dizer que não tenham polióis: a lista de ingredientes da Doctor Wafer Avelã, publicada pela loja, traz maltitol, que é um poliol. A lista de adoçantes de cada produto está no [guia de ingredientes da Dr. Peanut](/reviews/dr-peanut-e-saudavel)."
       ],
       "image": {
         "src": "/images/reviews/dr-peanut/snacks-dr-peanut-qual-escolher-alfajor-doce-de-leite.webp",
@@ -252,7 +252,7 @@
     {
       "heading": "Glúten e lactose, e o que a loja não publica",
       "paragraphs": [
-        "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a loja não publica a tabela, e o aviso dela fica sem confirmação: leia a embalagem.",
+        "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a imagem publicada na galeria traz a tabela nutricional sem o quadro de ingredientes e alérgicos: leia o aviso da embalagem física.",
         "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten**. Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
       ],
       "images": [
@@ -334,7 +334,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento, para cliente novo e antigo. Cole no campo \"Código\" do carrinho e clique em \"Adicionar\"; as regras estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
-        "Doctor Bar tem glúten? A página da Doctor Bar Avelã diz CONTÉM GLÚTEN e CONTÉM LACTOSE. Os outros sabores, o Speculoos inclusive, não têm aviso publicado na página: leia o da embalagem.",
+        "Doctor Bar tem glúten? A página da Doctor Bar Avelã diz CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos sabores cuja página mostra só a imagem da tabela nutricional sem a lista de alérgicos, como o Speculoos, confira o aviso impresso na embalagem.",
         "Doctor Bar vende avulsa? Não. A loja vende só em display de 8 barras, por R$ 122,03, o que dá R$ 15,25 por barra na conta.",
         "Alfajor Dr. Peanut tem quantas calorias? Tem 158 kcal (Avelã e Doce de Leite) ou 164 kcal (Leite em Pó) por unidade de 35 g, nas tabelas publicadas pela loja.",
         "Qual snack tem mais proteína? Por unidade, a Doctor Bar, com 21 g. O alfajor tem de 4,4 a 4,7 g, e o wafer, de 5 a 6 g."
@@ -377,5 +377,6 @@
     {
       "slug": "cupom-dr-peanut-como-usar"
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }
