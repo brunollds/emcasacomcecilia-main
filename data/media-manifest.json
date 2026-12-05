@@ -15413,6 +15413,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 96354,
+      "sha256": "ea0a31f46b1183e8d71dd6b835497f3b057bae247490b98a3e1ed11d2d778641",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "storage_filename": "creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/creatina-adaptogen-e-boa.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/creatina-adaptogen-e-boa.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/ea0a31f46b1183e8d71dd6b835497f3b057bae247490b98a3e1ed11d2d778641/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ea0a31f46b1183e8d71dd6b835497f3b057bae247490b98a3e1ed11d2d778641/creatina-adaptogen-e-boa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.136Z",
+      "verification_etag_or_digest": "ea0a31f46b1183e8d71dd6b835497f3b057bae247490b98a3e1ed11d2d778641",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/adaptogen/creatina-adaptogen-e-boa-platinum-tabela.webp",
       "local_url": "/images/reviews/adaptogen/creatina-adaptogen-e-boa-platinum-tabela.webp",
       "media_kind": "image",
@@ -15934,6 +15972,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-26T15:36:45.134Z",
       "verification_etag_or_digest": "e5f3375791c139399bba6b9dc48f63507881758a9c55edba2f42d01a742ee8c4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "local_url": "/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 113568,
+      "sha256": "d7233f8ae197c4c3911ff858000a3516d03ef216be795fe3431b1192cedd1859",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "storage_filename": "hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hit-protein-adaptogen-e-bom.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hit-protein-adaptogen-e-bom.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/adaptogen/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/d7233f8ae197c4c3911ff858000a3516d03ef216be795fe3431b1192cedd1859/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d7233f8ae197c4c3911ff858000a3516d03ef216be795fe3431b1192cedd1859/hit-protein-adaptogen-e-bom-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.137Z",
+      "verification_etag_or_digest": "d7233f8ae197c4c3911ff858000a3516d03ef216be795fe3431b1192cedd1859",
       "verification_status": "verified"
     },
     {
@@ -35707,6 +35783,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/black-skull/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "local_url": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61938,
+      "sha256": "9586087715e87fcef9529c611cd73d336054b5007883c7dcf1371eab85bc7618",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "storage_filename": "bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bcaa-black-skull-qual-escolher.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bcaa-black-skull-qual-escolher.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/9586087715e87fcef9529c611cd73d336054b5007883c7dcf1371eab85bc7618/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9586087715e87fcef9529c611cd73d336054b5007883c7dcf1371eab85bc7618/bcaa-black-skull-qual-escolher-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "9586087715e87fcef9529c611cd73d336054b5007883c7dcf1371eab85bc7618",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
       "local_url": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
       "media_kind": "image",
@@ -41028,6 +41142,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T00:34:36.828Z",
       "verification_etag_or_digest": "a7901685a5e6c63ee1612d870318714a324f08944164008f49f64f031e912e1d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "local_url": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53874,
+      "sha256": "c0ba3cf2157b904c762b275bc1aa32e7bfc966f3f9c383550def7e4e7583e4ae",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "storage_filename": "thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/thermo-flame-black-skull-e-bom.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/thermo-flame-black-skull-e-bom.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c0ba3cf2157b904c762b275bc1aa32e7bfc966f3f9c383550def7e4e7583e4ae/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c0ba3cf2157b904c762b275bc1aa32e7bfc966f3f9c383550def7e4e7583e4ae/thermo-flame-black-skull-e-bom-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "c0ba3cf2157b904c762b275bc1aa32e7bfc966f3f9c383550def7e4e7583e4ae",
       "verification_status": "verified"
     },
     {
@@ -151094,6 +151246,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 154526,
+      "sha256": "19be3a128cf1da1edbf99e14faf002b958f17d49fde5d4876ffc4f8e64f720ed",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/19be3a128cf1da1edbf99e14faf002b958f17d49fde5d4876ffc4f8e64f720ed/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/19be3a128cf1da1edbf99e14faf002b958f17d49fde5d4876ffc4f8e64f720ed/horus-elite-max-titanium-e-bom-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "19be3a128cf1da1edbf99e14faf002b958f17d49fde5d4876ffc4f8e64f720ed",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
       "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
       "media_kind": "image",
@@ -152116,6 +152306,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T00:34:36.829Z",
       "verification_etag_or_digest": "6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "local_url": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 78440,
+      "sha256": "537f1b79605669058171f646b709dc99002755b0766c312e82ef2a0559dad6fb",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "storage_filename": "max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/max-titanium-ou-dark-lab.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/max-titanium-ou-dark-lab.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/537f1b79605669058171f646b709dc99002755b0766c312e82ef2a0559dad6fb/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/537f1b79605669058171f646b709dc99002755b0766c312e82ef2a0559dad6fb/max-titanium-ou-dark-lab-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "537f1b79605669058171f646b709dc99002755b0766c312e82ef2a0559dad6fb",
       "verification_status": "verified"
     },
     {
@@ -163693,6 +163921,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/oceane/kit-presente-oceane-hero-pt-v2.webp",
+      "local_url": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 101600,
+      "sha256": "71e51ab54eb54963d293868edaa04e0323eb2666f13850323f4fee63aa6606e8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "kit-presente-oceane-hero-pt-v2.webp",
+      "storage_filename": "kit-presente-oceane-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/kit-presente-oceane.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/kit-presente-oceane.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/oceane/kit-presente-oceane-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/71e51ab54eb54963d293868edaa04e0323eb2666f13850323f4fee63aa6606e8/kit-presente-oceane-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/71e51ab54eb54963d293868edaa04e0323eb2666f13850323f4fee63aa6606e8/kit-presente-oceane-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "71e51ab54eb54963d293868edaa04e0323eb2666f13850323f4fee63aa6606e8",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/oceane/oceane-e-boa-batom-the-lipstick-rose-pink.webp",
       "local_url": "/images/reviews/oceane/oceane-e-boa-batom-the-lipstick-rose-pink.webp",
       "media_kind": "image",
@@ -172738,6 +173004,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "local_url": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 49720,
+      "sha256": "c4029bbf5741bdec9df96f737fdec6d27c0800d1601b449afeffe8b73a9b0ef6",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "storage_filename": "presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-de-natal-para-adolescente.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-de-natal-para-adolescente.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c4029bbf5741bdec9df96f737fdec6d27c0800d1601b449afeffe8b73a9b0ef6/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c4029bbf5741bdec9df96f737fdec6d27c0800d1601b449afeffe8b73a9b0ef6/presente-de-natal-para-adolescente-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "c4029bbf5741bdec9df96f737fdec6d27c0800d1601b449afeffe8b73a9b0ef6",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/presentes/presente-de-natal-para-adolescente-kit-ameixa-lip-case.webp",
       "local_url": "/images/reviews/presentes/presente-de-natal-para-adolescente-kit-ameixa-lip-case.webp",
       "media_kind": "image",
@@ -173008,6 +173312,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "local_url": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 119594,
+      "sha256": "c68b15ef1ffb2be57c6a26052595e3b3611f90e1d06cd3c2e2dd0ee2617eb9a5",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "storage_filename": "presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-de-natal-para-avo-e-pais-idosos.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-de-natal-para-avo-e-pais-idosos.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c68b15ef1ffb2be57c6a26052595e3b3611f90e1d06cd3c2e2dd0ee2617eb9a5/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c68b15ef1ffb2be57c6a26052595e3b3611f90e1d06cd3c2e2dd0ee2617eb9a5/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "c68b15ef1ffb2be57c6a26052595e3b3611f90e1d06cd3c2e2dd0ee2617eb9a5",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp",
       "local_url": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp",
       "media_kind": "image",
@@ -173167,6 +173509,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T01:17:16.533Z",
       "verification_etag_or_digest": "506219d9db2a07800a08267d5acb3cdf6e71352582aac8a3049c579c4af1b185",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "local_url": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 120000,
+      "sha256": "c95126261e1e78bda5bcfdc9a7eb44dcc4050f1e99342398b171228d3de1616c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "storage_filename": "presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-de-natal-para-crianca-de-1-a-3-anos.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-de-natal-para-crianca-de-1-a-3-anos.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c95126261e1e78bda5bcfdc9a7eb44dcc4050f1e99342398b171228d3de1616c/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c95126261e1e78bda5bcfdc9a7eb44dcc4050f1e99342398b171228d3de1616c/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "c95126261e1e78bda5bcfdc9a7eb44dcc4050f1e99342398b171228d3de1616c",
       "verification_status": "verified"
     },
     {
@@ -173383,6 +173763,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-02T01:17:16.533Z",
       "verification_etag_or_digest": "ca84b006a66c94c9796371fb2bd11a6e9af6ca36ef5be955a6c1c27c178b2244",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "local_url": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56504,
+      "sha256": "dd394260adbab2f69df37d4a634db59639faaeaaf619b0fef4ac3ab12b7a84fa",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "storage_filename": "presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-de-natal-para-namorado-ou-marido.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-de-natal-para-namorado-ou-marido.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/dd394260adbab2f69df37d4a634db59639faaeaaf619b0fef4ac3ab12b7a84fa/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dd394260adbab2f69df37d4a634db59639faaeaaf619b0fef4ac3ab12b7a84fa/presente-de-natal-para-namorado-ou-marido-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "dd394260adbab2f69df37d4a634db59639faaeaaf619b0fef4ac3ab12b7a84fa",
       "verification_status": "verified"
     },
     {
@@ -175579,6 +175997,44 @@
       "verification_etag_or_digest": "a624dcf910f9e40d36dcd8c9cb44771bce090d154da9371371cff50569c0bd77",
       "verification_status": "verified",
       "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "local_url": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 84758,
+      "sha256": "77e34bf70dc0662a30f269a5e2a388d3bcf32b9b12f213d2f8de54cbbe3a7b38",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "storage_filename": "pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-probiotica-epic-e-bom.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/77e34bf70dc0662a30f269a5e2a388d3bcf32b9b12f213d2f8de54cbbe3a7b38/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/77e34bf70dc0662a30f269a5e2a388d3bcf32b9b12f213d2f8de54cbbe3a7b38/pre-treino-probiotica-epic-e-bom-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "77e34bf70dc0662a30f269a5e2a388d3bcf32b9b12f213d2f8de54cbbe3a7b38",
+      "verification_status": "verified"
     },
     {
       "source_path": "public/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
@@ -177815,6 +178271,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/prohall/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "local_url": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 115152,
+      "sha256": "967f1dbb3328c2439d8634dee920266250e724ae0110e0ed8b53c1f1ba09c00f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "storage_filename": "absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/absolut-one-prohall-para-que-serve.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/absolut-one-prohall-para-que-serve.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/967f1dbb3328c2439d8634dee920266250e724ae0110e0ed8b53c1f1ba09c00f/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/967f1dbb3328c2439d8634dee920266250e724ae0110e0ed8b53c1f1ba09c00f/absolut-one-prohall-para-que-serve-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.138Z",
+      "verification_etag_or_digest": "967f1dbb3328c2439d8634dee920266250e724ae0110e0ed8b53c1f1ba09c00f",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/prohall/biomask-prohall-para-que-serve-ampola.webp",
       "local_url": "/images/reviews/prohall/biomask-prohall-para-que-serve-ampola.webp",
       "media_kind": "image",
@@ -179838,6 +180332,44 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/prohall/prohall-ou-borabella-hero-pt-v2.webp",
+      "local_url": "/images/reviews/prohall/prohall-ou-borabella-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46616,
+      "sha256": "20c71efb5b8ece3bae4ecf7ebc573cb418b36b3341178947aa2f25041c27928b",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "prohall-ou-borabella-hero-pt-v2.webp",
+      "storage_filename": "prohall-ou-borabella-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/prohall-ou-borabella.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/prohall-ou-borabella.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/prohall-ou-borabella-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/20c71efb5b8ece3bae4ecf7ebc573cb418b36b3341178947aa2f25041c27928b/prohall-ou-borabella-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/20c71efb5b8ece3bae4ecf7ebc573cb418b36b3341178947aa2f25041c27928b/prohall-ou-borabella-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.139Z",
+      "verification_etag_or_digest": "20c71efb5b8ece3bae4ecf7ebc573cb418b36b3341178947aa2f25041c27928b",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/prohall/prohall-ou-cadiveu-capa.webp",
       "local_url": "/images/reviews/prohall/prohall-ou-cadiveu-capa.webp",
       "media_kind": "image",
@@ -180327,6 +180859,44 @@
       "uploaded_at": null,
       "verified_at": "2026-12-05T00:03:32.348Z",
       "verification_etag_or_digest": "1e90e203a61a85904d0e9997231338e057ec834492e1b35d632096def147d665",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/prohall/prohall-tem-formol-hero-pt-v2.webp",
+      "local_url": "/images/reviews/prohall/prohall-tem-formol-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 45122,
+      "sha256": "022265c0e72fcfd750e373b1ff7db3e4e32801c47489a34e9d08e92455886242",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "prohall-tem-formol-hero-pt-v2.webp",
+      "storage_filename": "prohall-tem-formol-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/prohall-tem-formol.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/prohall-tem-formol.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/prohall/prohall-tem-formol-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/022265c0e72fcfd750e373b1ff7db3e4e32801c47489a34e9d08e92455886242/prohall-tem-formol-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/022265c0e72fcfd750e373b1ff7db3e4e32801c47489a34e9d08e92455886242/prohall-tem-formol-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.139Z",
+      "verification_etag_or_digest": "022265c0e72fcfd750e373b1ff7db3e4e32801c47489a34e9d08e92455886242",
       "verification_status": "verified"
     },
     {
@@ -181622,6 +182192,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-21T00:09:20.535Z",
       "verification_etag_or_digest": "08a7f26ffe8cd8a187fd83bf1ba4f5ba13dd1e9ccd17bef85d71188da5303050",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/protetor-solar/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "local_url": "/images/reviews/protetor-solar/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 97160,
+      "sha256": "d633299a22feb6bddf15a54011ebfee594127d2a37cc89857c31ca50c5581663",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "storage_filename": "protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/protetor-solar/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/d633299a22feb6bddf15a54011ebfee594127d2a37cc89857c31ca50c5581663/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d633299a22feb6bddf15a54011ebfee594127d2a37cc89857c31ca50c5581663/protetor-solar-creamy-oceane-ou-pink-cheeks-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-05T03:31:01.139Z",
+      "verification_etag_or_digest": "d633299a22feb6bddf15a54011ebfee594127d2a37cc89857c31ca50c5581663",
       "verification_status": "verified"
     },
     {
