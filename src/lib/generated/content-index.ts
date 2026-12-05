@@ -400702,42 +400702,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Frasco do Beauty of Joseon Relief Sun, 50 ml, na página da YesStyle. Foto: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Frasco do Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, na página da YesStyle. Foto: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "Frasco do SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, na página da YesStyle. Foto: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "Frasco do ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, na página da YesStyle. Foto: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "Bastão TOCOBO Cotton Soft Sun Stick, 19 g, na página da YesStyle. Foto: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Bastão Beauty of Joseon Matte Sun Stick, 18 g, na página da YesStyle. Foto: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Foto: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -400763,6 +400763,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: a versão vendida na YesStyle é a da Europa. A página diz que só a embalagem muda.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: há duas páginas com o mesmo nome. Uma é a versão comum; a outra, a UV OTC, é item separado e tem o mesmo preço. Pelas listas de ingredientes, os filtros solares não são os mesmos. A versão comum traz Ethylhexyl Triazone e Diethylamino Hydroxybenzoyl Hexyl Benzoate. A UV OTC traz Homosalate, Octocrylene e avobenzona (Butyl Methoxydibenzoylmethane). As duas declaram FPS 50+ e PA++++.",
           "Antes de escolher o sérum, confira a lista de ingredientes da página que você for comprar. Se a fórmula importa para a sua rotina, é a lista que decide."
+        ],
+        "links": [
+          {
+            "label": "Ver a SKIN1004 UV OTC na YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -400943,42 +400950,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Beauty of Joseon Relief Sun bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun Aqua-fresh bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "ROUND LAB Birch Juice Moisturizing Sunscreen bottle, 50 ml, on the YesStyle page. Photo: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "TOCOBO Cotton Soft Sun Stick, 19 g, on the YesStyle page. Photo: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Beauty of Joseon Matte Sun Stick, 18 g, on the YesStyle page. Photo: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Photo: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -401004,6 +401011,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: the version sold on YesStyle is the European one. The page says only the packaging differs.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: there are two pages with the same name. One is the standard version; the other, the UV OTC, is a separate item and costs more: US$ 22.00 at list price (US$ 17.60 on offer), against US$ 15.60 for the standard one. Going by the ingredient lists, the sun filters are not the same. The standard version lists Ethylhexyl Triazone and Diethylamino Hydroxybenzoyl Hexyl Benzoate. The UV OTC lists Homosalate, Octocrylene and avobenzone (Butyl Methoxydibenzoylmethane). Both state SPF 50+ and PA++++.",
           "Before choosing the serum, check the ingredient list on the page you are about to buy. If the formula matters to your routine, the list decides."
+        ],
+        "links": [
+          {
+            "label": "See the SKIN1004 UV OTC on YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -401183,42 +401197,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Frasco del Beauty of Joseon Relief Sun, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Frasco del Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "Frasco del SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "Frasco del ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "Stick TOCOBO Cotton Soft Sun Stick, 19 g, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Stick Beauty of Joseon Matte Sun Stick, 18 g, en la página de YesStyle. Imagen: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Imagen: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -401244,6 +401258,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: la versión que vende YesStyle es la de Europa. La página dice que solo cambia el envase.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: hay dos páginas con el mismo nombre. Una es la versión común; la otra, la UV OTC, es un artículo aparte y cuesta más: US$ 22,00 de lista (US$ 17,60 en oferta), contra US$ 15,60 de la versión común. Según las listas de ingredientes, los filtros solares no son los mismos. La versión común trae Ethylhexyl Triazone y Diethylamino Hydroxybenzoyl Hexyl Benzoate. La UV OTC trae Homosalate, Octocrylene y avobenzona (Butyl Methoxydibenzoylmethane). Las dos declaran SPF 50+ y PA++++.",
           "Antes de elegir el sérum, revisa la lista de ingredientes de la página que vayas a comprar. Si la fórmula importa en tu rutina, esa lista es la que decide."
+        ],
+        "links": [
+          {
+            "label": "Ver el SKIN1004 UV OTC en YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -401415,42 +401436,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Flacon du Beauty of Joseon Relief Sun, 50 ml, sur la page YesStyle. Photo : YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Flacon du Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, sur la page YesStyle. Photo : YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "Flacon du SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, sur la page YesStyle. Photo : YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "Flacon du ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, sur la page YesStyle. Photo : YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "Stick TOCOBO Cotton Soft Sun Stick, 19 g, sur la page YesStyle. Photo : YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Stick Beauty of Joseon Matte Sun Stick, 18 g, sur la page YesStyle. Photo : YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Photo : YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -401476,6 +401497,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice : la version vendue sur YesStyle est la version européenne. La fiche indique que seul l'emballage change.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum : il existe deux fiches au même nom. L'une est la version standard ; l'autre, l'UV OTC, est un article distinct et coûte plus cher : US$ 22,00 au prix catalogue (US$ 17,60 en offre), contre US$ 15,60 pour la version standard. D'après les listes d'ingrédients, les filtres solaires ne sont pas les mêmes. La version standard liste Ethylhexyl Triazone et Diethylamino Hydroxybenzoyl Hexyl Benzoate. L'UV OTC liste Homosalate, Octocrylene et avobenzone (Butyl Methoxydibenzoylmethane). Les deux affichent SPF 50+ et PA++++.",
           "Avant de choisir le sérum, vérifiez la liste d'ingrédients de la fiche que vous allez acheter. Si la formule compte dans votre routine, c'est la liste qui tranche."
+        ],
+        "links": [
+          {
+            "label": "Voir le SKIN1004 UV OTC sur YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -401658,42 +401686,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Flasche des Beauty of Joseon Relief Sun, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Flasche des Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "Flasche des SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "Flasche des ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "Stick TOCOBO Cotton Soft Sun Stick, 19 g, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Stick Beauty of Joseon Matte Sun Stick, 18 g, auf der YesStyle-Seite. Bild: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Bild: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -401719,6 +401747,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: Die bei YesStyle verkaufte Version ist die europäische. Die Seite sagt, dass sich nur die Verpackung ändert.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: Es gibt zwei Seiten mit demselben Namen. Eine ist die normale Version, die andere, die UV OTC, ist ein eigener Artikel und kostet mehr: US$ 22,00 Listenpreis (US$ 17,60 im Angebot) gegenüber US$ 15,60 bei der normalen Version. Laut den Inhaltsstofflisten sind auch die Sonnenfilter nicht dieselben. Die normale Version enthält Ethylhexyl Triazone und Diethylamino Hydroxybenzoyl Hexyl Benzoate. Die UV OTC enthält Homosalate, Octocrylene und Avobenzon (Butyl Methoxydibenzoylmethane). Beide nennen LSF 50+ und PA++++.",
           "Prüfen Sie vor der Wahl des Serums die Inhaltsstoffliste der Seite, auf der Sie kaufen. Wenn die Formel für Ihre Routine wichtig ist, entscheidet diese Liste."
+        ],
+        "links": [
+          {
+            "label": "SKIN1004 UV OTC bei YesStyle ansehen",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -401890,42 +401925,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "Flacone del Beauty of Joseon Relief Sun, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "Flacone del Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "Flacone del SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "Flacone del ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "Stick TOCOBO Cotton Soft Sun Stick, 19 g, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "Stick Beauty of Joseon Matte Sun Stick, 18 g, sulla pagina di YesStyle. Immagine: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Immagine: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -401951,6 +401986,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: la versione venduta su YesStyle è quella europea. La pagina dice che cambia solo la confezione.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: ci sono due pagine con lo stesso nome. Una è la versione normale; l'altra, la UV OTC, è un articolo a parte e costa di più: US$ 22,00 di listino (US$ 17,60 in offerta), contro US$ 15,60 della versione normale. Dalle liste degli ingredienti, i filtri solari non sono gli stessi. La versione normale contiene Ethylhexyl Triazone e Diethylamino Hydroxybenzoyl Hexyl Benzoate. La UV OTC contiene Homosalate, Octocrylene e avobenzone (Butyl Methoxydibenzoylmethane). Entrambe dichiarano SPF 50+ e PA++++.",
           "Prima di scegliere il siero, controlla la lista degli ingredienti della pagina che stai per acquistare. Se la formula conta nella tua routine, è quella lista a decidere."
+        ],
+        "links": [
+          {
+            "label": "Vedi lo SKIN1004 UV OTC su YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -402122,42 +402164,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "YesStyle 페이지에 나온 Beauty of Joseon Relief Sun 50 ml 용기. 사진: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun(2026), 50 ml. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "YesStyle 페이지에 나온 Beauty of Joseon Relief Sun Aqua-fresh 50 ml 용기. 사진: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "YesStyle 페이지에 나온 SKIN1004 Hyalu-Cica Water-Fit Sun Serum 50 ml 용기. 사진: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "YesStyle 페이지에 나온 ROUND LAB Birch Juice Moisturizing Sunscreen 50 ml 용기. 사진: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "YesStyle 페이지에 나온 TOCOBO Cotton Soft Sun Stick 19 g 선스틱. 사진: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "YesStyle 페이지에 나온 Beauty of Joseon Matte Sun Stick 18 g 선스틱. 사진: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick, 18 g. 사진: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -402183,6 +402225,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: YesStyle에서 파는 것은 유럽 버전입니다. 페이지에는 포장만 다르다고 적혀 있습니다.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: 같은 이름의 페이지가 두 개 있습니다. 하나는 일반 버전이고, 다른 하나인 UV OTC는 별개 상품이라 가격도 다릅니다. 정가는 US$ 22.00(할인가 US$ 17.60)로, 일반 버전의 US$ 15.60보다 높습니다. 성분 목록을 보면 자외선 차단 성분도 다릅니다. 일반 버전에는 Ethylhexyl Triazone과 Diethylamino Hydroxybenzoyl Hexyl Benzoate가 있고, UV OTC에는 Homosalate, Octocrylene, 아보벤존(Butyl Methoxydibenzoylmethane)이 있습니다. 두 버전 모두 SPF 50+와 PA++++를 표시합니다.",
           "세럼을 고르기 전에 살 페이지의 성분 목록을 확인하세요. 처방이 루틴에서 중요하다면 결정하는 것은 성분 목록입니다."
+        ],
+        "links": [
+          {
+            "label": "YesStyle에서 SKIN1004 UV OTC 보기",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -402354,42 +402403,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "YesStyleのページにあるBeauty of Joseon Relief Sun 50mlのボトル。写真：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun（2026年版）、50ml。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "YesStyleのページにあるBeauty of Joseon Relief Sun Aqua-fresh 50mlのボトル。写真：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh、50ml。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "YesStyleのページにあるSKIN1004 Hyalu-Cica Water-Fit Sun Serum 50mlのボトル。写真：YesStyle。",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum、50ml。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "YesStyleのページにあるROUND LAB Birch Juice Moisturizing Sunscreen 50mlのボトル。写真：YesStyle。",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen、50ml。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "YesStyleのページにあるTOCOBO Cotton Soft Sun Stick 19gのスティック。写真：YesStyle。",
             "caption": "TOCOBO Cotton Soft Sun Stick、19g。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "YesStyleのページにあるBeauty of Joseon Matte Sun Stick 18gのスティック。写真：YesStyle。",
             "caption": "Beauty of Joseon Matte Sun Stick、18g。写真：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -402415,6 +402464,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice：YesStyleで売られているのはヨーロッパ版です。ページには、変わるのはパッケージだけと書かれています。",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum：同じ名前のページが2つあります。1つは通常版で、もう1つのUV OTCは別の商品で、価格も違います。定価はUS$22.00（セール価格US$17.60）で、通常版のUS$15.60より高くなっています。成分表を見ると、紫外線吸収剤なども同じではありません。通常版にはEthylhexyl TriazoneとDiethylamino Hydroxybenzoyl Hexyl Benzoate、UV OTCにはHomosalate、Octocrylene、アボベンゾン（Butyl Methoxydibenzoylmethane）が入っています。どちらもSPF50+とPA++++と表示しています。",
           "美容液を選ぶ前に、買うページの成分表を確認してください。処方が自分のルーティンに大切なら、決め手になるのは成分表です。"
+        ],
+        "links": [
+          {
+            "label": "SKIN1004 UV OTCをYesStyleで見る",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -402589,42 +402645,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "YesStyle 頁面上的 Beauty of Joseon Relief Sun 瓶身，50 ml。照片：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun（2026），50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "YesStyle 頁面上的 Beauty of Joseon Relief Sun Aqua-fresh 瓶身，50 ml。照片：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "YesStyle 頁面上的 SKIN1004 Hyalu-Cica Water-Fit Sun Serum 瓶身，50 ml。照片：YesStyle。",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "YesStyle 頁面上的 ROUND LAB Birch Juice Moisturizing Sunscreen 瓶身，50 ml。照片：YesStyle。",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "YesStyle 頁面上的 TOCOBO Cotton Soft Sun Stick 防曬棒，19 g。照片：YesStyle。",
             "caption": "TOCOBO Cotton Soft Sun Stick，19 g。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "YesStyle 頁面上的 Beauty of Joseon Matte Sun Stick 防曬棒，18 g。照片：YesStyle。",
             "caption": "Beauty of Joseon Matte Sun Stick，18 g。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -402650,6 +402706,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice：YesStyle 販售的是歐洲版。頁面說只有包裝不同。",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum：有兩個同名頁面。一個是一般版；另一個是 UV OTC 版，是獨立商品，價格也不同：定價 US$22.00（特價 US$17.60），一般版為 US$15.60。從成分表看，兩者的防曬成分並不一樣。一般版含 Ethylhexyl Triazone 與 Diethylamino Hydroxybenzoyl Hexyl Benzoate。UV OTC 版含 Homosalate、Octocrylene 與 avobenzone（Butyl Methoxydibenzoylmethane）。兩者都標示 SPF 50+ 與 PA++++。",
           "選精華之前，請先核對你要買的那個頁面上的成分表。如果配方對你的保養流程很重要，成分表才是依據。"
+        ],
+        "links": [
+          {
+            "label": "在 YesStyle 查看 SKIN1004 UV OTC",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -402825,42 +402888,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "YesStyle 页面上的 Beauty of Joseon Relief Sun 瓶身，50 ml。照片：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun（2026），50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "YesStyle 页面上的 Beauty of Joseon Relief Sun Aqua-fresh 瓶身，50 ml。照片：YesStyle。",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "YesStyle 页面上的 SKIN1004 Hyalu-Cica Water-Fit Sun Serum 瓶身，50 ml。照片：YesStyle。",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "YesStyle 页面上的 ROUND LAB Birch Juice Moisturizing Sunscreen 瓶身，50 ml。照片：YesStyle。",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen，50 ml。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "YesStyle 页面上的 TOCOBO Cotton Soft Sun Stick 防晒棒，19 g。照片：YesStyle。",
             "caption": "TOCOBO Cotton Soft Sun Stick，19 g。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "YesStyle 页面上的 Beauty of Joseon Matte Sun Stick 防晒棒，18 g。照片：YesStyle。",
             "caption": "Beauty of Joseon Matte Sun Stick，18 g。照片：YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -402886,6 +402949,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice：YesStyle 销售的是欧洲版。页面说只有包装不同。",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum：有两个同名页面。一个是普通版；另一个是 UV OTC 版，是独立商品，价格也不同：定价 US$22.00（特价 US$17.60），普通版为 US$15.60。从成分表看，两者的防晒成分并不一样。普通版含 Ethylhexyl Triazone 与 Diethylamino Hydroxybenzoyl Hexyl Benzoate。UV OTC 版含 Homosalate、Octocrylene 与 avobenzone（Butyl Methoxydibenzoylmethane）。两者都标示 SPF 50+ 与 PA++++。",
           "选精华之前，请先核对你要买的那个页面上的成分表。如果配方对你的护肤流程很重要，成分表才是依据。"
+        ],
+        "links": [
+          {
+            "label": "在 YesStyle 查看 SKIN1004 UV OTC",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -403061,42 +403131,42 @@ const reviewsChunk3: unknown[] = [
             "alt": "عبوة Beauty of Joseon Relief Sun بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun (إصدار 2026)، 50 مل. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
             "alt": "عبوة Beauty of Joseon Relief Sun Aqua-fresh بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "Beauty of Joseon Relief Sun Aqua-fresh، 50 مل. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+            "href": "https://ystyle.co/GPaTj"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
             "alt": "عبوة SKIN1004 Hyalu-Cica Water-Fit Sun Serum بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum، 50 مل. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+            "href": "https://ystyle.co/EVkb5"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
             "alt": "عبوة ROUND LAB Birch Juice Moisturizing Sunscreen بحجم 50 مل في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen، 50 مل. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+            "href": "https://ystyle.co/DFvXL"
           },
           {
             "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
             "alt": "ستيك TOCOBO Cotton Soft Sun Stick بوزن 19 غ في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "TOCOBO Cotton Soft Sun Stick، 19 غ. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+            "href": "https://ystyle.co/D5pNw"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
             "alt": "ستيك Beauty of Joseon Matte Sun Stick بوزن 18 غ في صفحة YesStyle. الصورة: YesStyle.",
             "caption": "Beauty of Joseon Matte Sun Stick، 18 غ. الصورة: YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+            "href": "https://ystyle.co/torJJ"
           }
         ]
       },
@@ -403122,6 +403192,13 @@ const reviewsChunk3: unknown[] = [
           "ROUND LAB Birch Juice: النسخة المباعة في YesStyle هي النسخة الأوروبية. وتقول الصفحة إن العبوة وحدها تتغير.",
           "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: توجد صفحتان بالاسم نفسه. إحداهما النسخة العادية، والأخرى UV OTC منتج مستقل وسعره أعلى: 22.00 دولارًا أمريكيًا سعر القائمة (17.60 دولارًا في العرض) مقابل 15.60 دولارًا للنسخة العادية. ووفق قوائم المكونات، فإن الفلاتر الشمسية ليست هي نفسها. تحتوي النسخة العادية على Ethylhexyl Triazone وDiethylamino Hydroxybenzoyl Hexyl Benzoate. وتحتوي UV OTC على Homosalate وOctocrylene والأفوبنزون (Butyl Methoxydibenzoylmethane). وكلتاهما تذكر SPF 50+ وPA++++.",
           "قبل اختيار السيروم، راجع قائمة المكونات في الصفحة التي ستشتري منها. فإن كانت التركيبة تهمّ روتينك، فالقائمة هي التي تحسم."
+        ],
+        "links": [
+          {
+            "label": "شاهد SKIN1004 UV OTC على YesStyle",
+            "href": "https://ystyle.co/ws9s3",
+            "sponsored": true
+          }
         ]
       },
       {
