@@ -226726,28 +226726,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "Essência COSRX Advanced Snail 96 Mucin Power, 100 ml",
             "caption": "Um dos produtos do carrinho maior, na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protetor solar Relief Sun da Beauty of Joseon, 50 ml",
             "caption": "Um dos produtos do carrinho maior, na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampola Madagascar Centella da SKIN1004, 100 ml",
             "caption": "Um dos produtos do carrinho maior, na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tônico 1025 Dokdo da Round Lab, 200 ml",
             "caption": "Um dos produtos do carrinho maior, na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -226761,14 +226761,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20,00",
               "US$ 20,00",
               "US$ 19,00",
               "US$ 19,60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14,00",
               "US$ 12,60",
               "US$ 11,97",
@@ -226782,14 +226782,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31,95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12,50",
               "US$ 15,00",
               "US$ 14,25",
               "US$ 14,70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17,00",
               "US$ 13,60",
               "US$ 12,92",
@@ -227111,28 +227111,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "One of the products in the larger cart, at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun sunscreen, 50 ml",
             "caption": "One of the products in the larger cart, at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella Ampoule, 100 ml",
             "caption": "One of the products in the larger cart, at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo Toner, 200 ml",
             "caption": "One of the products in the larger cart, at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -227146,14 +227146,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20.00",
               "US$ 20.00",
               "US$ 19.00",
               "US$ 19.60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14.00",
               "US$ 12.60",
               "US$ 11.97",
@@ -227167,14 +227167,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31.95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12.50",
               "US$ 15.00",
               "US$ 14.25",
               "US$ 14.70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17.00",
               "US$ 13.60",
               "US$ 12.92",
@@ -227495,28 +227495,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Uno de los productos del carrito grande, en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protector solar Relief Sun de Beauty of Joseon, 50 ml",
             "caption": "Uno de los productos del carrito grande, en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampolla Madagascar Centella de SKIN1004, 100 ml",
             "caption": "Uno de los productos del carrito grande, en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tónico 1025 Dokdo de Round Lab, 200 ml",
             "caption": "Uno de los productos del carrito grande, en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -227530,14 +227530,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20,00",
               "US$ 20,00",
               "US$ 19,00",
               "US$ 19,60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14,00",
               "US$ 12,60",
               "US$ 11,97",
@@ -227551,14 +227551,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31,95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12,50",
               "US$ 15,00",
               "US$ 14,25",
               "US$ 14,70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17,00",
               "US$ 13,60",
               "US$ 12,92",
@@ -227879,28 +227879,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Un des produits du grand panier, chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Crème solaire Relief Sun de Beauty of Joseon, 50 ml",
             "caption": "Un des produits du grand panier, chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampoule Madagascar Centella de SKIN1004, 100 ml",
             "caption": "Un des produits du grand panier, chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tonique 1025 Dokdo de Round Lab, 200 ml",
             "caption": "Un des produits du grand panier, chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -227914,14 +227914,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20,00",
               "US$ 20,00",
               "US$ 19,00",
               "US$ 19,60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14,00",
               "US$ 12,60",
               "US$ 11,97",
@@ -227935,14 +227935,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31,95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12,50",
               "US$ 15,00",
               "US$ 14,25",
               "US$ 14,70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17,00",
               "US$ 13,60",
               "US$ 12,92",
@@ -228263,28 +228263,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Eines der Produkte des größeren Warenkorbs, bei YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Sonnenschutz Relief Sun von Beauty of Joseon, 50 ml",
             "caption": "Eines der Produkte des größeren Warenkorbs, bei YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Madagascar Centella Ampulle von SKIN1004, 100 ml",
             "caption": "Eines der Produkte des größeren Warenkorbs, bei YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "1025 Dokdo Toner von Round Lab, 200 ml",
             "caption": "Eines der Produkte des größeren Warenkorbs, bei YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -228298,14 +228298,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20,00",
               "US$ 20,00",
               "US$ 19,00",
               "US$ 19,60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14,00",
               "US$ 12,60",
               "US$ 11,97",
@@ -228319,14 +228319,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31,95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12,50",
               "US$ 15,00",
               "US$ 14,25",
               "US$ 14,70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17,00",
               "US$ 13,60",
               "US$ 12,92",
@@ -228647,28 +228647,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Uno dei prodotti del carrello più grande, su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protezione solare Relief Sun di Beauty of Joseon, 50 ml",
             "caption": "Uno dei prodotti del carrello più grande, su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Fiala Madagascar Centella di SKIN1004, 100 ml",
             "caption": "Uno dei prodotti del carrello più grande, su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tonico 1025 Dokdo di Round Lab, 200 ml",
             "caption": "Uno dei prodotti del carrello più grande, su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -228682,14 +228682,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20,00",
               "US$ 20,00",
               "US$ 19,00",
               "US$ 19,60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14,00",
               "US$ 12,60",
               "US$ 11,97",
@@ -228703,14 +228703,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31,95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12,50",
               "US$ 15,00",
               "US$ 14,25",
               "US$ 14,70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17,00",
               "US$ 13,60",
               "US$ 12,92",
@@ -229031,28 +229031,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "YesStyle에서 판매하는, 대형 장바구니에 들어간 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun 선크림, 50 ml",
             "caption": "YesStyle에서 판매하는, 대형 장바구니에 들어간 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella 앰플, 100 ml",
             "caption": "YesStyle에서 판매하는, 대형 장바구니에 들어간 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 독도 토너, 200 ml",
             "caption": "YesStyle에서 판매하는, 대형 장바구니에 들어간 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -229066,14 +229066,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20.00",
               "US$ 20.00",
               "US$ 19.00",
               "US$ 19.60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14.00",
               "US$ 12.60",
               "US$ 11.97",
@@ -229087,14 +229087,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31.95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12.50",
               "US$ 15.00",
               "US$ 14.25",
               "US$ 14.70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17.00",
               "US$ 13.60",
               "US$ 12.92",
@@ -229415,28 +229415,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence、100 ml",
             "caption": "大きいカートの商品のひとつ（YesStyle）。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of JoseonのRelief Sun（日焼け止め）、50 ml",
             "caption": "大きいカートの商品のひとつ（YesStyle）。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004のMadagascar Centella Ampoule、100 ml",
             "caption": "大きいカートの商品のひとつ（YesStyle）。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo Toner（化粧水）、200 ml",
             "caption": "大きいカートの商品のひとつ（YesStyle）。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -229450,14 +229450,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20.00",
               "US$ 20.00",
               "US$ 19.00",
               "US$ 19.60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14.00",
               "US$ 12.60",
               "US$ 11.97",
@@ -229471,14 +229471,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31.95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12.50",
               "US$ 15.00",
               "US$ 14.25",
               "US$ 14.70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17.00",
               "US$ 13.60",
               "US$ 12.92",
@@ -229799,28 +229799,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence 精華液，100 ml",
             "caption": "大購物車中的一項商品，於 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun 防曬乳，50 ml",
             "caption": "大購物車中的一項商品，於 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella 安瓶精華，100 ml",
             "caption": "大購物車中的一項商品，於 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo 化妝水，200 ml",
             "caption": "大購物車中的一項商品，於 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -229834,14 +229834,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20.00",
               "US$ 20.00",
               "US$ 19.00",
               "US$ 19.60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14.00",
               "US$ 12.60",
               "US$ 11.97",
@@ -229855,14 +229855,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31.95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12.50",
               "US$ 15.00",
               "US$ 14.25",
               "US$ 14.70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17.00",
               "US$ 13.60",
               "US$ 12.92",
@@ -230183,28 +230183,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence，100 ml",
             "caption": "大购物车中的一件商品，在 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon 的 Relief Sun 防晒霜，50 ml",
             "caption": "大购物车中的一件商品，在 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 的 Madagascar Centella 安瓶，100 ml",
             "caption": "大购物车中的一件商品，在 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 的 1025 Dokdo 爽肤水，200 ml",
             "caption": "大购物车中的一件商品，在 YesStyle。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -230218,14 +230218,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 ml](https://ystyle.co/Bpdoc)",
               "US$ 20.00",
               "US$ 20.00",
               "US$ 19.00",
               "US$ 19.60"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 ml](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 ml](https://ystyle.co/645o7)",
               "US$ 14.00",
               "US$ 12.60",
               "US$ 11.97",
@@ -230239,14 +230239,14 @@ const reviewsChunk1: unknown[] = [
               "**US$ 31.95**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 ml](https://ystyle.co/xxarL)",
               "US$ 12.50",
               "US$ 15.00",
               "US$ 14.25",
               "US$ 14.70"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 ml](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 ml](https://ystyle.co/h9KzU)",
               "US$ 17.00",
               "US$ 13.60",
               "US$ 12.92",
@@ -230761,28 +230761,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "Essência COSRX Advanced Snail 96 Mucin Power, 100 ml",
             "caption": "Um dos produtos vendidos na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protetor solar Relief Sun da Beauty of Joseon, 50 ml",
             "caption": "Um dos produtos vendidos na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampola Madagascar Centella da SKIN1004, 100 ml",
             "caption": "Um dos produtos vendidos na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tônico 1025 Dokdo da Round Lab, 200 ml",
             "caption": "Um dos produtos vendidos na YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "Uma nota baixa não prova que o seu pedido vai dar errado, mas as queixas da StyleKorean se repetem nos mesmos pontos: entrega e imposto. Se a economia é pequena, não vale o risco."
@@ -231117,28 +231117,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "One of the products sold at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun sunscreen, 50 ml",
             "caption": "One of the products sold at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella Ampoule, 100 ml",
             "caption": "One of the products sold at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo Toner, 200 ml",
             "caption": "One of the products sold at YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "A low rating doesn't prove your order will go wrong, but StyleKorean's complaints keep landing on the same two points: delivery and import charges. If the saving is small, it isn't worth the risk."
@@ -231473,28 +231473,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "Esencia COSRX Advanced Snail 96 Mucin Power, 100 ml",
             "caption": "Uno de los productos que se venden en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protector solar Relief Sun de Beauty of Joseon, 50 ml",
             "caption": "Uno de los productos que se venden en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampolla Madagascar Centella de SKIN1004, 100 ml",
             "caption": "Uno de los productos que se venden en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tónico 1025 Dokdo de Round Lab, 200 ml",
             "caption": "Uno de los productos que se venden en YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "Una nota baja no demuestra que tu pedido saldrá mal, pero las quejas de StyleKorean se repiten en los mismos puntos: entrega e impuestos. Si el ahorro es pequeño, no compensa el riesgo."
@@ -231829,28 +231829,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "Essence COSRX Advanced Snail 96 Mucin Power, 100 ml",
             "caption": "Un des produits vendus chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Crème solaire Relief Sun de Beauty of Joseon, 50 ml",
             "caption": "Un des produits vendus chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Ampoule Madagascar Centella de SKIN1004, 100 ml",
             "caption": "Un des produits vendus chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tonique 1025 Dokdo de Round Lab, 200 ml",
             "caption": "Un des produits vendus chez YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "Une mauvaise note ne prouve pas que votre commande tournera mal, mais les plaintes contre StyleKorean reviennent sur les mêmes points : la livraison et les taxes. Si l'économie est faible, le risque n'en vaut pas la peine."
@@ -232185,28 +232185,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Eines der bei YesStyle verkauften Produkte.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Sonnenschutz Relief Sun von Beauty of Joseon, 50 ml",
             "caption": "Eines der bei YesStyle verkauften Produkte.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Madagascar Centella Ampulle von SKIN1004, 100 ml",
             "caption": "Eines der bei YesStyle verkauften Produkte.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "1025 Dokdo Toner von Round Lab, 200 ml",
             "caption": "Eines der bei YesStyle verkauften Produkte.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "Eine schlechte Bewertung beweist nicht, dass Ihre Bestellung schiefgeht, aber die Beschwerden über StyleKorean drehen sich immer um dieselben Punkte: Lieferung und Abgaben. Ist die Ersparnis klein, lohnt sich das Risiko nicht."
@@ -232541,28 +232541,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "Uno dei prodotti venduti su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Protezione solare Relief Sun di Beauty of Joseon, 50 ml",
             "caption": "Uno dei prodotti venduti su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "Fiala Madagascar Centella di SKIN1004, 100 ml",
             "caption": "Uno dei prodotti venduti su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Tonico 1025 Dokdo di Round Lab, 200 ml",
             "caption": "Uno dei prodotti venduti su YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "Un voto basso non prova che il tuo ordine andrà male, ma le lamentele su StyleKorean tornano sugli stessi punti: consegna e imposte. Se il risparmio è poco, il rischio non vale la pena."
@@ -232902,28 +232902,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence, 100 ml",
             "caption": "YesStyle에서 판매하는 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun 선크림, 50 ml",
             "caption": "YesStyle에서 판매하는 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella 앰플, 100 ml",
             "caption": "YesStyle에서 판매하는 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 독도 토너, 200 ml",
             "caption": "YesStyle에서 판매하는 상품 중 하나.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "평점이 낮다고 해서 주문이 잘못된다는 증거는 아니지만, StyleKorean에 대한 불만은 배송과 세금이라는 같은 지점에 반복해서 몰립니다. 절약되는 금액이 작다면 위험을 감수할 만한 가치가 없습니다."
@@ -233258,28 +233258,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence、100 ml",
             "caption": "YesStyleで買える商品のひとつ。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of JoseonのRelief Sun（日焼け止め）、50 ml",
             "caption": "YesStyleで買える商品のひとつ。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004のMadagascar Centella Ampoule、100 ml",
             "caption": "YesStyleで買える商品のひとつ。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo Toner（化粧水）、200 ml",
             "caption": "YesStyleで買える商品のひとつ。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "評価が低いからといって注文がうまくいかないとは限りませんが、StyleKoreanへの不満は配送と税金という同じ点に繰り返し集まっています。節約できる額が小さいなら、リスクを取る価値はありません。"
@@ -233625,28 +233625,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence 精華液，100 ml",
             "caption": "YesStyle 販售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon Relief Sun 防曬乳，50 ml",
             "caption": "YesStyle 販售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella 安瓶精華，100 ml",
             "caption": "YesStyle 販售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo 化妝水，200 ml",
             "caption": "YesStyle 販售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "評分低並不能證明你的訂單一定會出問題，但對 StyleKorean 的抱怨總是集中在配送與稅費這兩點。如果省下的錢不多，就不值得冒這個險。"
@@ -233981,28 +233981,28 @@ const reviewsChunk1: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence，100 ml",
             "caption": "YesStyle 上销售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "Beauty of Joseon 的 Relief Sun 防晒霜，50 ml",
             "caption": "YesStyle 上销售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 的 Madagascar Centella 安瓶，100 ml",
             "caption": "YesStyle 上销售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 的 1025 Dokdo 爽肤水，200 ml",
             "caption": "YesStyle 上销售的商品之一。",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "评分低并不能证明你的订单一定出问题，但对 StyleKorean 的投诉总是集中在配送和税费这两点上。如果省下的钱不多，就不值得冒这个险。"
@@ -328011,28 +328011,28 @@ const reviewsChunk2: unknown[] = [
             "alt": "إسنس COSRX Advanced Snail 96 Mucin Power، 100 مل",
             "caption": "أحد المنتجات المباعة في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "واقي الشمس Relief Sun من Beauty of Joseon، 50 مل",
             "caption": "أحد المنتجات المباعة في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "أمبول Madagascar Centella من SKIN1004، 100 مل",
             "caption": "أحد المنتجات المباعة في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "تونر 1025 Dokdo من Round Lab، 200 مل",
             "caption": "أحد المنتجات المباعة في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "emphasis": "التقييم المنخفض لا يثبت أن طلبك سيتعثر، لكن الشكاوى من StyleKorean تتكرر عند النقطتين نفسيهما: التوصيل والضرائب. وإذا كان التوفير صغيرًا، فالمخاطرة لا تستحق."
@@ -331178,28 +331178,28 @@ const reviewsChunk2: unknown[] = [
             "alt": "COSRX Advanced Snail 96 Mucin Power Essence، 100 مل",
             "caption": "أحد منتجات السلة الأكبر، في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695"
+            "href": "https://ystyle.co/Bpdoc"
           },
           {
             "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
             "alt": "واقي الشمس Beauty of Joseon Relief Sun، 50 مل",
             "caption": "أحد منتجات السلة الأكبر، في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+            "href": "https://ystyle.co/645o7"
           },
           {
             "src": "/images/reviews/yesstyle/skin1004-madagascar-centella-ampoule-yesstyle.webp",
             "alt": "SKIN1004 Madagascar Centella Ampoule، 100 مل",
             "caption": "أحد منتجات السلة الأكبر، في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916"
+            "href": "https://ystyle.co/xxarL"
           },
           {
             "src": "/images/reviews/yesstyle/round-lab-1025-dokdo-toner-yesstyle.webp",
             "alt": "Round Lab 1025 Dokdo Toner، 200 مل",
             "caption": "أحد منتجات السلة الأكبر، في YesStyle.",
             "objectFit": "square",
-            "href": "https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897"
+            "href": "https://ystyle.co/h9KzU"
           }
         ],
         "comparisonTable": {
@@ -331213,14 +331213,14 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[COSRX Advanced Snail 96 Mucin Power Essence 100 مل](https://www.yesstyle.com/en/cosrx-advanced-snail-96-mucin-power-essence-100ml/info.html/pid.1052684695)",
+              "[COSRX Advanced Snail 96 Mucin Power Essence 100 مل](https://ystyle.co/Bpdoc)",
               "20.00 دولارًا أمريكيًا",
               "20.00 دولارًا أمريكيًا",
               "19.00 دولارًا أمريكيًا",
               "19.60 دولارًا أمريكيًا"
             ],
             [
-              "[Beauty of Joseon Relief Sun 50 مل](https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658)",
+              "[Beauty of Joseon Relief Sun 50 مل](https://ystyle.co/645o7)",
               "14.00 دولارًا أمريكيًا",
               "12.60 دولارًا أمريكيًا",
               "11.97 دولارًا أمريكيًا",
@@ -331234,14 +331234,14 @@ const reviewsChunk2: unknown[] = [
               "**31.95 دولارًا أمريكيًا**"
             ],
             [
-              "[SKIN1004 Madagascar Centella Ampoule 100 مل](https://www.yesstyle.com/en/skin1004-madagascar-centella-asiatica-100-ampoule-100ml/info.html/pid.1067114916)",
+              "[SKIN1004 Madagascar Centella Ampoule 100 مل](https://ystyle.co/xxarL)",
               "12.50 دولارًا أمريكيًا",
               "15.00 دولارًا أمريكيًا",
               "14.25 دولارًا أمريكيًا",
               "14.70 دولارًا أمريكيًا"
             ],
             [
-              "[Round Lab 1025 Dokdo Toner 200 مل](https://www.yesstyle.com/en/round-lab-1025-dokdo-toner-200ml/info.html/pid.1074112897)",
+              "[Round Lab 1025 Dokdo Toner 200 مل](https://ystyle.co/h9KzU)",
               "17.00 دولارًا أمريكيًا",
               "13.60 دولارًا أمريكيًا",
               "12.92 دولارًا أمريكيًا",
