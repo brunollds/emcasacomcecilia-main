@@ -93940,7 +93940,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja considera o valor dos produtos já com o desconto do cupom. Em 05/12/2026 na capital paulista (CEP 01310-100), uma sacola com Whey 100% HD Refil + Creator 500 g somava R$ 219,80 (acima de R$ 199,90); com o CECILIA10, os produtos caíram para R$ 197,82, entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14 — ainda R$ 8,66 mais barato que sem cupom. Confira sempre o resumo antes de finalizar."
+          "A loja considera o valor dos produtos já com o desconto do cupom. Em 05/12/2026 na capital paulista (CEP 01310-100), uma sacola com Whey 100% HD Refil + Creator 500 g somava R$ 219,80 (acima de R$ 199,90); com o CECILIA10, os produtos caíram para R$ 197,82, entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Confira sempre o resumo antes de finalizar."
         ]
       },
       {
@@ -97243,7 +97243,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Em 05/12/2026, a vitrine da Black Skull ainda mantinha o banner Cyber Week com até 40% OFF, mas boa parte dos wheys já havia subido frente ao piso de novembro — deixando as maiores quedas ativas na creatina Creator 300 g (R$ 29,90 → R$ 26,91 com CECILIA10), na Creatine Turbo 300 g (R$ 29,90 → R$ 26,91), na Glutamine 300 g (R$ 49,90 → R$ 44,91) e no Whey 100% HD 1,8 kg (R$ 259,90 → R$ 233,91). O [cupom Black Skull](/cupons/black-skull) CECILIA10 abate 10% sobre todos eles."
+          "A Black Skull ainda mostra a Cyber Week com até 40% OFF, mas a maior parte dos wheys voltou a subir. As melhores quedas ficaram na creatina Creator 300 g, na Glutamine 300 g e no Whey 100% HD 1,8 kg, que cai de R$ 259,90 para R$ 233,91 com o [cupom Black Skull](/cupons/black-skull) CECILIA10."
         ]
       },
       {
@@ -97493,7 +97493,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O frete é grátis e o Pix tem desconto?",
         "paragraphs": [
           "A política de entrega fixa mínimos por região, aplicados ao total depois dos descontos, então o frete grátis não vale para todo pedido.",
-          "Conferimos na sacola, com um CEP da capital paulista (01310-100). Quando somamos o [Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 169,90) com o [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90), o subtotal de R$ 219,80 tinha frete grátis antes do cupom, mas caiu para R$ 197,82 com o CECILIA10 (abaixo de R$ 199,90), entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14 — ainda R$ 8,66 mais barato que sem cupom. Já o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 259,90 → R$ 233,91 com o código) permanece acima do piso e mantém frete grátis no Sul e Sudeste."
+          "Conferimos na sacola, com um CEP da capital paulista (01310-100). Quando somamos o [Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p) (R$ 169,90) com o [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) (R$ 49,90), o subtotal de R$ 219,80 tinha frete grátis antes do cupom, mas caiu para R$ 197,82 com o CECILIA10 (abaixo de R$ 199,90), entrou o frete de R$ 13,32 (Mandaê) e o total entregue fechou em R$ 211,14, ainda R$ 8,66 mais barato que sem cupom. Já o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) (R$ 259,90 → R$ 233,91 com o código) permanece acima do piso e mantém frete grátis no Sul e Sudeste."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Black Skull por região de entrega, conforme a política de entrega, com o mínimo calculado sobre o total após descontos.",
@@ -100597,7 +100597,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na leitura conjunta de dezembro, a Black Skull vence com folga o preço da creatina (Creator a R$ 0,45 por dose com código) e do whey grande (100% HD 1,8 kg a R$ 22,28 por 100 g de proteína com código); em 900 g as duas marcas encostam, e a Max Titanium leva vantagem no Kit 2x Whey Pro em promoção, no desconto cumulativo do Pix e na única Creapure. Use CECILIA10 (10% OFF no [cupom Black Skull](/cupons/black-skull)) ou MAX10EMCASACOMCECILIA (até 10% OFF no [cupom Max Titanium](/cupons/max-titanium))."
+          "Para creatina e whey grande, fique com a Black Skull: a Creator sai a R$ 0,45 por dose e o 100% HD 1,8 kg a R$ 22,28 por 100 g de proteína com o código. A Max Titanium ganha no Kit 2x Whey Pro, no desconto do Pix e na Creapure. Use CECILIA10 ([Black Skull](/cupons/black-skull)) e MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium))."
         ]
       },
       {
@@ -100772,7 +100772,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Menor preço por 100 g de proteína",
         "paragraphs": [
           "Sem cupom, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) lidera em R$ 24,75 por 100 g de proteína (já quem aceita 15 g de proteína em 40 g encontra na Max o [Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p) em promoção até 15/12 por R$ 169,80, ou R$ 22,64 por 100 g antes do código).",
-          "Nos pacotes de 900 g, sem cupom o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max sai a R$ 31,17 por 100 g de proteína, ligeiramente abaixo do 100% HD Refil (R$ 32,36) e do 80% HD Refil (R$ 33,32) da Black Skull — mas os 10% cheios do CECILIA10 invertem essa ordem no cartão, levando o 100% HD Refil a R$ 29,13 e o 80% HD Refil a R$ 29,99 contra R$ 30,55 do Refil da Max e R$ 30,62 do Top Whey 3W + Sabor."
+          "Nos pacotes de 900 g, sem cupom o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max sai a R$ 31,17 por 100 g de proteína, ligeiramente abaixo do 100% HD Refil (R$ 32,36) e do 80% HD Refil (R$ 33,32) da Black Skull, mas os 10% cheios do CECILIA10 invertem essa ordem no cartão, levando o 100% HD Refil a R$ 29,13 e o 80% HD Refil a R$ 29,99 contra R$ 30,55 do Refil da Max e R$ 30,62 do Top Whey 3W + Sabor."
         ]
       },
       {
@@ -145760,7 +145760,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Se você quer só creatina monohidratada, o Creator pote de 300 g (R$ 29,90) e o Creator refil de 500 g (R$ 49,90) empatam no menor preço por grama entre os avulsos da Black Skull (caindo para R$ 26,91 e R$ 44,91 com o código, ou R$ 0,45 por dose; em 1 kg, o Combo 2x 500 g baixa ainda mais). Já a Creatine Turbo acrescenta maltodextrina. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
+          "Para creatina pura, fique com o Creator: o pote de 300 g e o refil de 500 g empatam no menor preço por grama entre os avulsos, R$ 0,45 por dose com o código, e o Combo 2x 500 g baixa ainda mais. A Creatine Turbo leva maltodextrina. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -145928,7 +145928,7 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Qual creatina da Black Skull escolher?",
-        "emphasis": "Para gastar menos em creatina pura, o Creator pote de 300 g (R$ 26,91 com o CECILIA10) e o refil de 500 g (R$ 44,91 com o código) empatam a R$ 0,45 por dose — e o Combo 2x 500 g baixa para R$ 0,43.",
+        "emphasis": "Para gastar menos em creatina pura, o Creator pote de 300 g (R$ 26,91 com o CECILIA10) e o refil de 500 g (R$ 44,91 com o código) empatam a R$ 0,45 por dose, e o Combo 2x 500 g baixa para R$ 0,43.",
         "bullets": [
           "**Somente creatina, em compra avulsa:** [Creator refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), R$ 7,98 por 100 g de creatina e R$ 0,40 por dose.",
           "**Menor desembolso dentro de Creator:** [pote de 300 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--300g/p), R$ 29,90, a R$ 9,97 por 100 g e R$ 0,50 por dose. Custa menos para comprar, embora mais por grama.",
@@ -147115,7 +147115,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na leitura de dezembro, o Whey 100% HD de 1,8 kg tem o menor custo por grama de proteína entre os wheys principais da marca, seguido em 900 g pelo 100% HD Refil e pelo 80% HD Refil (único só de WPC, com 23 g em 30 g). O 3W Core declara 31 g por porção. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos por proteína, fique com o Whey 100% HD de 1,8 kg; em 900 g, vêm o 100% HD Refil e o 80% HD Refil, o único só de WPC, com 23 g em 30 g. O 3W Core declara 31 g por porção. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -147188,7 +147188,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "80% HD: concentrado puro de 23 g em 30 g",
         "paragraphs": [
           "Diferente do 100% HD (que é um blend com dose de 35 g), o [Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) traz apenas proteína concentrada do soro do leite (WPC) como fonte proteica, entregando **23 g de proteína em cada dose de 30 g** (690 g de proteína no pacote de 30 porções).",
-          "Na leitura de 05/12/2026, todos os cinco sabores (Morango, Chocolate, Baunilha, Banana e Cookies) saíram das ofertas de R$ 139,90 de novembro e unificaram preço em **R$ 229,90** (R$ 33,32 por 100 g de proteína sem cupom, e R$ 206,91 ou R$ 29,99 por 100 g com o CECILIA10) — ficando logo atrás do 100% HD Refil (R$ 29,13 com o código) no preço, mas entregando maior concentração proteica por colher."
+          "Na leitura de 05/12/2026, todos os cinco sabores (Morango, Chocolate, Baunilha, Banana e Cookies) saíram das ofertas de R$ 139,90 de novembro e unificaram preço em **R$ 229,90** (R$ 33,32 por 100 g de proteína sem cupom, e R$ 206,91 ou R$ 29,99 por 100 g com o CECILIA10), logo atrás do 100% HD Refil (R$ 29,13 com o código) no preço, mas entregando maior concentração proteica por colher."
         ],
         "postParagraphs": [
           "Com o 100% HD Refil ao mesmo preço, o 80% HD tem menor custo pela proteína declarada. A composição também é diferente: o 80% HD lista só WPC, sem isolado, hidrolisado ou peptídeos. Isso descreve a fórmula, não comprova qualidade superior. Na leitura de novembro, os cinco sabores do 80% HD estavam a R$ 139,90, ou R$ 20,28 por 100 g de proteína, e o 100% HD refil de 900 g e o de 1,8 kg empatavam perto de R$ 23,27. A ordem não muda: o 80% HD segue o mais barato por proteína."
@@ -149156,7 +149156,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na leitura conjunta de 05/12/2026, a Black Skull segue com a creatina mais barata por 100 g de produto e com os wheys (100% HD 1,8 kg, 100% HD Refil e 80% HD Refil) abaixo da Integralmédica por 100 g de proteína. Nas fontes oficiais, são empresas diferentes. Na Black Skull, o [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
+          "Para pagar menos, fique com a Black Skull: ela tem a creatina mais barata por 100 g de produto e os wheys (100% HD 1,8 kg, 100% HD Refil e 80% HD Refil) abaixo da Integralmédica por 100 g de proteína. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site."
         ]
       },
       {
@@ -149279,7 +149279,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com os 10% do CECILIA10 na sacola, a Black Skull cai para **R$ 22,28** por 100 g de proteína no pote de 1,8 kg (R$ 233,91), **R$ 29,13** no 100% HD Refil de 900 g (R$ 152,91) e **R$ 29,99** no 80% HD Refil (R$ 206,91) — ficando abaixo inclusive do preço à vista no Pix do pouch de 900 g da Integralmédica (R$ 196,20, ou R$ 31,14 por 100 g de proteína)."
+          "Com os 10% do CECILIA10 na sacola, a Black Skull cai para **R$ 22,28** por 100 g de proteína no pote de 1,8 kg (R$ 233,91), **R$ 29,13** no 100% HD Refil de 900 g (R$ 152,91) e **R$ 29,99** no 80% HD Refil (R$ 206,91), abaixo inclusive do preço à vista no Pix do pouch de 900 g da Integralmédica (R$ 196,20, ou R$ 31,14 por 100 g de proteína)."
         ]
       },
       {
@@ -193607,7 +193607,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O pote de 300 g da Black Skull é o mais barato por grama de glutamina pura (R$ 49,90 em 05/12, caindo a R$ 44,91 com o código), à frente dos potes de 300 g da Max Titanium e da Probiótica; os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
+          "Fique com o pote de 300 g da Black Skull: é o mais barato por grama de glutamina pura, R$ 44,91 com o código, à frente dos potes de 300 g da Max Titanium e da Probiótica. Os potes menores saem cerca de 40% mais caros por grama. Os códigos são CECILIA10 ([Black Skull](/cupons/black-skull)), MAX10EMCASACOMCECILIA ([Max Titanium](/cupons/max-titanium)) e PRO10EMCASACOMCECILIA ([Probiótica](/cupons/probiotica))."
         ]
       },
       {
@@ -201134,7 +201134,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim: a Black Skull vale a pena sobretudo na creatina Creator (uma das mais baratas por grama do mercado) e nos wheys 100% HD de 1,8 kg (menor custo por proteína da linha) e 80% HD (concentrado puro de 23 g em 30 g). O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
+          "Sim, principalmente na creatina Creator e nos wheys 100% HD de 1,8 kg, o menor custo por proteína da linha, e 80% HD, concentrado puro com 23 g de proteína em 30 g. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento."
         ]
       },
       {
