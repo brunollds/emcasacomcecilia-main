@@ -152807,7 +152807,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Toda Up tem reputação Ótima no Reclame Aqui nos últimos 6 meses, com nota 8,0, 100% das reclamações respondidas e 85,3% resolvidas entre as avaliadas, e mantém selo RA1000 nos 12 meses (nota 8,2). O ponto de atenção é o atraso na entrega, o problema mais citado na aba Geral. No site oficial, o [cupom Toda Up](/cupons/toda-up) MAUAD dá 10% OFF."
+          "A Toda Up tem reputação Ótima no Reclame Aqui nos últimos 6 meses, com nota 8,0, todas as reclamações respondidas e 85,3% resolvidas, e mantém o selo RA1000 nos 12 meses. O ponto de atenção é o atraso na entrega, o problema mais citado na aba Geral. No site oficial, o [cupom Toda Up](/cupons/toda-up) MAUAD dá 10% OFF."
         ]
       },
       {
@@ -153039,7 +153039,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial todaup.com, em todas as formas de pagamento. Ele entra sobre o valor já descontado de peças em promoção e de kits elegíveis no checkout, mas não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. Veja abaixo onde colar o código, os testes em reais de dezembro e a regra dos brindes."
+          "O [cupom Toda Up](/cupons/toda-up) é o MAUAD, com 10% OFF no site oficial, em todas as formas de pagamento. Ele entra sobre o preço de peças em promoção e de kits elegíveis, mas não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva. O código vai no checkout, antes do pagamento."
         ]
       },
       {
@@ -153270,7 +153270,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Week da Toda Up acabou: a escada de 30%, 35% e 40% OFF e o contador diário saíram do ar. Em 05/12, a vitrine passou para a Oferta Especial de Natal (Oferta Relâmpago), com até 50% OFF já aplicados em peças selecionadas, frete grátis para todo o Brasil e brindes a partir de R$ 199 e R$ 299. O [cupom Toda Up](/cupons/toda-up), MAUAD, segue dando 10% OFF sobre o valor exibido no checkout. Veja abaixo o que mudou, qual peça escolher e quando o kit compensa."
+          "A Black Week da Toda Up acabou, e a escada de 30% a 40% OFF saiu do ar. Para quem vai comprar agora, a Oferta Especial de Natal tem até 50% OFF em peças selecionadas, frete grátis para todo o Brasil e brindes a partir de R$ 199. O [cupom Toda Up](/cupons/toda-up) MAUAD tira mais 10% do valor no checkout."
         ]
       },
       {
@@ -153527,7 +153527,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Comprar agora ou esperar",
         "paragraphs": [
           "A escada progressiva de 30% a 40% da Black Week encerrou, mas a loja emendou a Oferta Especial de Natal com até 50% OFF em itens selecionados e manteve o frete grátis sem mínimo, sem publicar data de término.",
-          "Se a peça que você procura já está remarcada na página — como a Fita Up ou o Top Segunda Pele —, o MAUAD tira mais 10% sobre a oferta. Confira sempre desconto, brindes elegíveis e prazo de entrega no checkout antes de fechar."
+          "Se a peça que você procura já está remarcada na página, como a Fita Up ou o Top Segunda Pele, o MAUAD tira mais 10% sobre a oferta. Confira sempre desconto, brindes elegíveis e prazo de entrega no checkout antes de fechar."
         ],
         "emphasis": "Com a peça e o tamanho já escolhidos, vale fechar enquanto a escada de 30% a 40%, o frete grátis e o MAUAD estão ativos juntos, pois a loja não publica quando a campanha termina.",
         "links": [
@@ -200613,7 +200613,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "A Cotton Up custa menos que a SkinUp em todas as peças que se comparam: tops e calcinha de algodão ficam abaixo dos equivalentes de segunda pele. O Sutiã Top Alça Fina é o único dos dez sem preço riscado na página.",
           "O MAUAD é o [cupom Toda Up](/cupons/toda-up): 10% OFF no site oficial, nas duas linhas, em todas as formas de pagamento. Pelo botão Ver na Toda Up ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Quando a peça já está remarcada na vitrine — na leitura de 05/12, o Top Segunda Pele saía a R$ 135,92 e o Clássico a R$ 197,90 na Oferta Relâmpago, enquanto o Top Alça Fina passou a R$ 209,90 —, os 10% do MAUAD incidem sobre o valor exibido no carrinho, sem somar percentuais.",
+          "Quando a peça já está remarcada na vitrine, os 10% do MAUAD incidem sobre o valor exibido no carrinho, sem somar percentuais. Na leitura de 05/12, o Top Segunda Pele saía a R$ 135,92 e o Clássico a R$ 197,90 na Oferta Relâmpago, enquanto o Top Alça Fina passou a R$ 209,90.",
           "Na oferta de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog. O pedido sai em até 3 dias úteis depois da confirmação do pagamento. Troca de modelo, tamanho ou cor e arrependimento valem por 30 dias corridos depois do recebimento."
         ]
       },
@@ -224113,7 +224113,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Preço com o cupom e o que comprar junto",
         "paragraphs": [
           "O preço de cada peça é o mesmo em todos os tamanhos e cores da página. O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento, e entrou em todas as peças que testamos, com uma unidade de cada. Os links deste guia abrem a loja com o código aplicado; entrando por outro caminho, cole MAUAD no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Quando a peça entra em promoção na vitrine — como a Fita Up e o Protetor na Oferta Relâmpago lida em 05/12/2026 —, o MAUAD aplica os 10% sobre o preço já remarcado no checkout, sem somar percentuais. Na campanha de dezembro, a loja também anuncia frete grátis para todo o Brasil na modalidade padrão (fora de campanha, o valor sai pelo CEP)."
+          "Quando a peça entra em promoção na vitrine, como a Fita Up e o Protetor na Oferta Relâmpago lida em 05/12/2026, o MAUAD aplica os 10% sobre o preço já remarcado no checkout, sem somar percentuais. Na campanha de dezembro, a loja também anuncia frete grátis para todo o Brasil na modalidade padrão (fora de campanha, o valor sai pelo CEP)."
         ],
         "comparisonTable": {
           "caption": "Leitura em 05/12/2026 nas páginas da Toda Up; a coluna do cupom é a conta com 10% OFF sobre o valor exibido.",
@@ -225758,7 +225758,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "O MAUAD dá 10% OFF no site oficial, em todas as formas de pagamento. Pelo botão do artigo ele já entra aplicado; se abrir o site por fora, cole o código no campo \"Código de desconto ou cartão-presente\" do checkout. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
-          "Quando uma peça entra em Oferta Relâmpago na vitrine — como o Top Segunda Pele e o Clássico na leitura da tabela —, os 10% do MAUAD saem sobre o valor já remarcado, sem somar percentuais.",
+          "Quando uma peça entra em Oferta Relâmpago na vitrine, como o Top Segunda Pele e o Clássico na leitura da tabela, os 10% do MAUAD saem sobre o valor já remarcado, sem somar percentuais.",
           "Na oferta vigente de dezembro, o site anuncia frete grátis para todo o Brasil na modalidade padrão; fora de campanha, o frete é calculado pelo CEP no checkout. A comparação completa das duas linhas está em [SkinUp ou Cotton Up](/reviews/skinup-ou-cotton-up-toda-up), e o tamanho de cada peça, em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
         ]
       },
