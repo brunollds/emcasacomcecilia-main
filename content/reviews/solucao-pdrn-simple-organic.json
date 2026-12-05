@@ -184,7 +184,7 @@
         ]
       },
       "postParagraphs": [
-        "A política de cupons da loja diz que o cupom não vale em kits, mas o código entrou no carrinho com o kit. Confira no resumo do pedido se o desconto está lá; se faltar, aplique o código no campo de cupom do checkout, como mostra o [cupom Simple Organic](/cupons/simple-organic). A solução fica fora da promoção leve 2, pague 1 da linha POP.",
+        "Na leitura de 05/12/2026, a coleção [Soluções](https://simpleorganic.com.br/collections/solucoes) também exibia desconto progressivo sem data de fim publicada: colocando a Solução PDRN e a Solução Gaba separadas no checkout, o sistema aplicou 15% automáticos (R$ 236,30, empatando com o kit) e, com o S-EMCASACOMCECILIA aplicado no resumo, o par caiu para R$ 222,40 (R$ 143,20 no PDRN + R$ 79,20 na Gaba, R$ 2,09 abaixo do kit com cupom, além de permitir trocar a Gaba por outra Solução). Como a política escrita exclui kits e promoções, confira sempre a linha Descontos em checkout.simpleorganic.com.br (no celular, abrindo “Exibir resumo da compra”), como mostra o [cupom Simple Organic](/cupons/simple-organic).",
         "O frete grátis da Simple Organic começa em R$ 149, contados depois do código, e o frasco sozinho já passa desse valor."
       ],
       "images": [
@@ -217,5 +217,7 @@
         "Posso usar o PDRN com outros séruns? Pode: a solução entra depois da limpeza e antes dos séruns, e a marca sugere combiná-la com a Solução Gaba, o Ultra Sérum Vitamina C ou o Ultra Sérum Ácido Hialurônico."
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05",
+  "bodyDatesReason": "campanha"
 }

@@ -201948,7 +201948,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Simple Organic é confiável, com o cupom S-EMCASACOMCECILIA de 5% OFF na loja online: CNPJ, Hypera, trocas, frete, lojas próprias e site oficial.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "reclame-aqui",
     "draft": false,
     "isNew": true,
@@ -202125,7 +202125,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Parceria e cupom",
         "paragraphs": [
-          "O código S-EMCASACOMCECILIA dá 5% OFF na loja online (podemos receber comissão pelas compras com ele). Embora a política escrita da marca exclua kits e promoções, nos nossos testes de checkout o código entrou tanto em kit promocional quanto na ação leve 2, pague 1 da linha POP.",
+          "O código S-EMCASACOMCECILIA dá 5% OFF na loja online, tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto em novos pedidos (podemos receber comissão pelas compras com ele). Embora a política escrita da marca exclua kits e promoções, nos nossos testes de checkout o código entrou em kit promocional, na ação leve 2, pague 1 da linha POP e no desconto progressivo das Soluções.",
           "Confira se o desconto aparece no resumo do pedido em checkout.simpleorganic.com.br; se faltar, aplique o S-EMCASACOMCECILIA no campo de cupom do checkout antes de pagar. Veja as telas em [como usar o cupom da Simple Organic](/reviews/cupom-simple-organic-como-usar)."
         ],
         "images": [
@@ -202189,6 +202189,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-simple-organic"
+      },
+      {
+        "slug": "cupom-simple-organic-primeira-compra"
       }
     ]
   },
@@ -202463,7 +202466,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que é o S-EMCASACOMCECILIA",
         "paragraphs": [
-          "O S-EMCASACOMCECILIA é o código da parceria do Em Casa com Cecília para compras em simpleorganic.com.br: abate 5% sobre séruns, soluções, hidratantes, limpeza facial, maquiagem e body splash, válido no primeiro pedido e nos seguintes.",
+          "O S-EMCASACOMCECILIA é o código da parceria do Em Casa com Cecília para compras em simpleorganic.com.br: abate 5% sobre séruns, soluções, hidratantes, limpeza facial, maquiagem e body splash, válido na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) e nas seguintes.",
           "Embora a política escrita da marca diga que cupons não somam com promoções nem entram em kits e duos, todos os testes que fizemos no carrinho e no checkout abateram os 5% sobre os preços promocionais. Por isso, vale sempre aplicar e conferir a linha Descontos antes de pagar."
         ]
       },
@@ -202472,7 +202475,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "**1. Entre pelo botão da parceria.** O botão desta página abre a home de simpleorganic.com.br com o código carregado na sessão. Links diretos de produto não aplicam o cupom sozinhos: se você entrou por um deles, copie o S-EMCASACOMCECILIA.",
           "**2. Monte a sacola e clique em Finalizar pedido.** Na gaveta lateral do carrinho existe o campo \"Desconto\", mas o pagamento acontece num ambiente próprio em checkout.simpleorganic.com.br.",
-          "**3. Confira o resumo no checkout e reaplique se faltar.** Nos nossos testes de 2 de dezembro de 2026, a compra da linha POP já abriu o checkout com o código aplicado (e corrigiu o subtotal que a gaveta lateral mostrava errado), enquanto o kit abriu o checkout sem o cupom. A regra segura é simples: confira se o desconto aparece no resumo do pedido; se faltar, digite S-EMCASACOMCECILIA em \"Digite seu código de cupom ou gift card\" e clique em \"Aplicar\".",
+          "**3. Confira o resumo no checkout e reaplique se faltar (atenção no celular).** Quando você entra por um link direto de produto ou leva um kit, a prévia da gaveta lateral pode não migrar para checkout.simpleorganic.com.br. No computador, o campo fica aberto à direita; **no celular, toque primeiro na barra superior “Exibir resumo da compra: Aplicar cupom/gift card”** para expandir o resumo, digite S-EMCASACOMCECILIA em “Digite seu código de cupom ou gift card” e toque em “Aplicar”.",
           "**4. Revise pagamento e frete.** A política de pagamento publica parcelamento em até 5x sem juros (parcela mínima de R$ 30) e Pix por QR Code válido por 2 horas, sem desconto extra para o Pix."
         ],
         "images": [
@@ -202488,7 +202491,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Onde o código valeu nos testes de dezembro",
         "paragraphs": [
-          "Em 2 de dezembro de 2026, testamos três cenários na vitrine pós-Clean Friday (já com a promoção [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) ativa até 3 de janeiro de 2027), sem finalizar a compra:"
+          "Em dezembro (leituras de 02/12 e 05/12/2026), testamos o código na vitrine da Simple Week ([Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) válida até 03/01/2027) e no desconto progressivo da coleção [Soluções](https://simpleorganic.com.br/collections/solucoes), sem finalizar a compra:"
         ],
         "comparisonTable": {
           "headers": [
@@ -202499,10 +202502,10 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "Produto avulso (sacola)",
-              "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) (30 mL)",
-              "R$ 69,00",
-              "R$ 65,55 (−R$ 3,45)"
+              "Linha POP leve 2, pague 1 (checkout)",
+              "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) + [Ácido Hialurônico](https://simpleorganic.com.br/products/ultra-serum-acido-hialuronico) (R$ 69 cada; 1 sai grátis)",
+              "R$ 69,00 (de R$ 138,00)",
+              "R$ 65,55 (−R$ 3,45 extras)"
             ],
             [
               "Kit promocional (checkout)",
@@ -202511,16 +202514,22 @@ const reviewsChunk1: unknown[] = [
               "R$ 121,60 (−R$ 6,40)"
             ],
             [
-              "Linha POP leve 2, pague 1 (checkout)",
-              "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) + [Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol) (R$ 69 cada; 1 sai grátis)",
-              "R$ 69,00 (de R$ 138,00)",
-              "R$ 65,55 (−R$ 3,45 extras)"
+              "2 Soluções no progressivo (checkout)",
+              "[Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) + [Solução Gaba](https://simpleorganic.com.br/products/solucao-gaba) (de R$ 198 por R$ 168,30)",
+              "R$ 168,30 (−15% progressivo)",
+              "R$ 158,40 (total de −20%, frete grátis)"
+            ],
+            [
+              "3 Soluções no progressivo (checkout)",
+              "Vitamina C + Gaba + [Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like) (de R$ 297 por R$ 207,90)",
+              "R$ 207,90 (−30% progressivo)",
+              "R$ 193,05 (total de −35%, frete grátis)"
             ]
           ],
-          "caption": "Valores observados em 02/12/2026 na sacola e em checkout.simpleorganic.com.br, antes do frete."
+          "caption": "Valores observados em 02/12 e 05/12/2026 em checkout.simpleorganic.com.br, antes do frete."
         },
         "postParagraphs": [
-          "No teste da linha POP, o primeiro sérum ficou grátis pela etiqueta PROMO POP (−R$ 69,00) e o S-EMCASACOMCECILIA tirou 5% do segundo (−R$ 3,45), somando R$ 72,45 de abatimento total sobre os R$ 138,00. Para comparar todos os conjuntos vigentes, veja o guia de [kits da Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
+          "Na linha POP, o primeiro sérum saiu grátis (−R$ 69,00) e o S-EMCASACOMCECILIA tirou 5% do segundo (−R$ 3,45), fechando os dois por R$ 65,55. Já nas Soluções (ação sem data de término publicada), embora o banner da vitrine citasse 20% em 2 unidades, o checkout aplicou 15% sem cupom e chegou aos 20% somando o S-EMCASACOMCECILIA (e a 35% em 3 unidades). Para comparar todos os conjuntos vigentes, veja o guia de [kits da Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
         ],
         "images": [
           {
@@ -202547,7 +202556,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Se o cupom não aparecer no resumo: o que conferir",
         "bullets": [
-          "**Reaplique dentro do checkout.** Mesmo colado na gaveta lateral, o código pode não migrar em alguns kits: digite S-EMCASACOMCECILIA em \"Digite seu código de cupom ou gift card\" dentro de checkout.simpleorganic.com.br e clique em \"Aplicar\".",
+          "**Abra o resumo no celular e reaplique no checkout.** No smartphone, o campo fica recolhido sob “Exibir resumo da compra: Aplicar cupom/gift card” no topo de checkout.simpleorganic.com.br: toque ali, cole S-EMCASACOMCECILIA e toque em “Aplicar”.",
           "**Sem espaços.** Cole o código limpo, com o hífen depois do S.",
           "**Exclusões da política.** A página de regras cita restrição a Simple Collabs, Simple Guests, Kits, Duos, Simple Collection, itens promocionais e uso repetido no mesmo e-mail: vale sempre o que a linha Descontos do seu resumo confirmar."
         ]
@@ -202566,7 +202575,7 @@ const reviewsChunk1: unknown[] = [
           "O cupom Simple Organic soma com promoção e com a linha POP? Nos nossos testes mais recentes, somou tanto num kit promocional quanto no leve 2, pague 1 da linha POP. Como a política escrita diz o oposto, confira a linha Descontos no checkout.",
           "Qual o valor para frete grátis na Simple Organic? A partir de R$ 149,00 em produtos na loja online, calculados depois da aplicação do cupom.",
           "O cupom vale na loja física da Simple Organic? Não, é exclusivo do site oficial simpleorganic.com.br.",
-          "Onde coloco o cupom na Simple Organic? Confira se o desconto já aparece no resumo do pedido; se faltar, digite S-EMCASACOMCECILIA no campo \"Digite seu código de cupom ou gift card\" do checkout e clique em \"Aplicar\"."
+          "Onde coloco o cupom na Simple Organic? Em checkout.simpleorganic.com.br: no computador o campo aparece aberto à direita, e no celular basta tocar em “Exibir resumo da compra: Aplicar cupom/gift card” no topo da tela, digitar S-EMCASACOMCECILIA e clicar em “Aplicar”."
         ]
       }
     ],
@@ -202603,9 +202612,15 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "kit-skincare-presente-simple-organic"
+      },
+      {
+        "slug": "cupom-simple-organic-primeira-compra"
+      },
+      {
+        "slug": "simple-organic-ou-principia"
       }
     ],
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha"
   },
   {
@@ -203860,7 +203875,7 @@ const reviewsChunk1: unknown[] = [
     "id": 787,
     "slug": "simple-organic-e-boa",
     "title": "Simple Organic é boa?",
-    "seoTitle": "Simple Organic é boa? Linhas, séruns e preços",
+    "seoTitle": "Simple Organic é boa? O que vale comprar e por quanto",
     "type": "Guia de Marca",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -203875,7 +203890,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Com o S-EMCASACOMCECILIA você ganha 5% OFF na Simple Organic. Veja se a marca é boa, compare séruns, hidratantes e linhas e saiba o que comprar.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/simple-organic/simple-organic-e-boa-capa-v2.webp",
@@ -203886,7 +203901,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Vale a pena para quem busca beleza limpa e vegana com ativos isolados bem identificados no rótulo, como niacinamida a 10% e retinol a 0,3%, desde que não se incomode com fragrância nos séruns. Na loja online, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF."
+          "Sim: a Simple Organic vale a pena para quem busca beleza limpa e vegana com ativos isolados bem identificados no rótulo, como niacinamida a 10% e retinol a 0,3%, desde que não se incomode com fragrância nos séruns. Na loja online, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF e, no teste de 05/12, baixou dois Ultra Séruns no leve 2, pague 1 da linha POP (até 03/01/2027) de R$ 138,00 para R$ 65,55."
         ]
       },
       {
@@ -203899,7 +203914,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "As linhas e os destaques do catálogo",
         "paragraphs": [
-          "A porta de entrada do catálogo são os séruns faciais divididos entre Ultra Sérum e Soluções, mas a marca também cobre hidratação, limpeza, maquiagem e perfumaria:"
+          "A porta de entrada do catálogo são os séruns faciais divididos entre Ultra Sérum e Soluções, mas a marca também cobre hidratação, limpeza, maquiagem e perfumaria:",
+          "Na limpeza facial (3º e 5º lugares entre os mais vendidos da loja), os dois frascos de 350 g da linha POP custam R$ 59,00 e não usam sulfatos: o [Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) combina glicerina a 10% e prebióticos sem fragrância, enquanto o [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) declara 2% de ácido salicílico com ácidos glicólico e lático e óleo essencial de hortelã-pimenta."
         ],
         "bullets": [
           "**Séruns:** a linha Ultra Sérum (niacinamida, vitamina C, retinol, ácido hialurônico, mandélico e salicílico) e a linha Soluções (vitamina C, Retinol-Like, Exossomos + PDRN + Peptídeos, Hero, Gaba, Poliglutâmico e Oxyresveratrol), detalhadas nos próximos capítulos.",
@@ -204128,11 +204144,11 @@ const reviewsChunk1: unknown[] = [
         }
       },
       {
-        "heading": "Quanto custa com o cupom S-EMCASACOMCECILIA e na promoção Linha POP",
+        "heading": "Quanto custa com o S-EMCASACOMCECILIA na Linha POP e nas Soluções",
         "paragraphs": [
-          "Até 3 de janeiro de 2027, os 13 itens da [linha POP](https://simpleorganic.com.br/collections/linha-pop) (seis Ultra Séruns, dois Géis de Limpeza, Balm Antiolheiras, dois hidratantes faciais de 40 g e dois hidratantes corporais) participam do leve 2, pague 1, em que o produto de menor valor sai grátis.",
-          "Nos nossos testes de 2 de dezembro de 2026 em checkout.simpleorganic.com.br, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF) acumulou tanto com o leve 2, pague 1 (dois Ultra Séruns caíram de R$ 138,00 para R$ 65,55) quanto com kit promocional (Rotina pele sensível caiu de R$ 128,00 para R$ 121,60). Como a política publicada da marca exclui promoções e kits, confira sempre se o desconto aparece no resumo do pedido e, se faltar, aplique o código no campo de cupom do checkout.",
-          "O frete grátis começa em R$ 149,00 contados após o desconto do cupom, e a desistência voluntária vale por até 7 dias corridos do recebimento com o lacre inviolado. Para presentear ou montar rotina fechada, veja os [kits de skincare da Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
+          "Até 03/01/2027, os 13 itens da [linha POP](https://simpleorganic.com.br/collections/linha-pop) (seis Ultra Séruns, dois Géis de Limpeza de 350 g, Balm Antiolheiras, dois hidratantes faciais de 40 g e dois corporais) participam da Simple Week com leve 2, pague 1, zerando o item de menor valor no carrinho.",
+          "Em paralelo, na leitura de 05/12/2026 (sem data de término publicada), a coleção [Soluções](https://simpleorganic.com.br/collections/solucoes) exibia desconto progressivo automático: embora o banner da home anunciasse 20% em 2 unidades e 30% em 3 ou mais, o checkout aplicou 15% em 2 Soluções e 30% em 3, e o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA somou mais 5% por cima — duas Soluções de R$ 99 saíram por R$ 158,40 (R$ 79,20 cada) e três por R$ 193,05 (R$ 64,35 cada), já com frete grátis liberado. Na linha POP, dois Ultra Séruns fecharam em R$ 65,55 com o código, e no kit Rotina pele sensível o valor caiu de R$ 128,00 para R$ 121,60.",
+          "O código funciona tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto em pedidos recorrentes. Como a política geral da marca exclui promoções e kits, abra sempre o resumo em checkout.simpleorganic.com.br (no celular, toque em “Exibir resumo da compra” no topo) e reaplique o S-EMCASACOMCECILIA se faltar. O frete grátis começa em R$ 149,00 pós-cupom, a troca voluntária vale por 7 dias com lacre fechado e os conjuntos prontos estão em [kits de skincare da Simple Organic](/reviews/kit-skincare-presente-simple-organic)."
         ]
       },
       {
@@ -204157,7 +204173,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Simple Organic é boa? Vale a pena para quem procura beleza limpa e vegana com concentrações claras nos séruns de entrada e géis de limpeza sem sulfatos, usando o S-EMCASACOMCECILIA para 5% OFF na loja online.",
+          "A Simple Organic é boa? Sim: vale a pena para quem procura beleza limpa e vegana com concentrações claras nos séruns de entrada e géis de limpeza sem sulfatos, usando o S-EMCASACOMCECILIA para 5% OFF na loja online.",
           "Qual é o cupom da Simple Organic? É o S-EMCASACOMCECILIA, que dá 5% OFF no site oficial. Confira se o desconto aparece no resumo do checkout e aplique o código lá se faltar.",
           "Qual o volume da Solução PDRN da Simple Organic? A página oficial informa 30 mL no bloco Sobre o produto, com preço regular de R$ 179,00.",
           "O Retinol-Like tem retinol? Não: usa bakuchiol a 1%, sem retinol na composição. O retinol a 0,3% está no Ultra Sérum Retinol.",
@@ -204200,6 +204216,18 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "kit-skincare-presente-simple-organic"
+      },
+      {
+        "slug": "cupom-simple-organic-primeira-compra"
+      },
+      {
+        "slug": "simple-organic-ou-principia"
+      },
+      {
+        "slug": "simple-organic-ou-sallve"
+      },
+      {
+        "slug": "solucao-pdrn-simple-organic"
       }
     ],
     "bodyDatesReason": "campanha"
@@ -237241,7 +237269,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Niacinamida, retinol, vitamina C e gel lado a lado com a Principia: fórmula, perfume e preço por mL.",
     "publishedAt": "10 de novembro de 2026",
     "publishedAtISO": "2026-11-10",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/simple-organic/simple-organic-ou-principia-capa-v2.webp",
@@ -237286,13 +237314,19 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "simple-organic-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "cupom-simple-organic-primeira-compra"
+      },
+      {
+        "slug": "simple-organic-ou-sallve"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos três séruns, Simple Organic e Principia declaram a mesma concentração do ativo principal, mas só a Simple Organic traz perfume; nos géis, o Suave da Simple não leva fragrância nem sulfato. Na compra de um frasco avulso, a Principia sai mais barata na niacinamida e nos géis, enquanto a Simple Organic fica abaixo no retinol e na vitamina C com o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF)."
+          "Nos três séruns, Simple Organic e Principia declaram a mesma concentração do ativo principal, mas só a Simple Organic traz perfume; nos géis, o Suave da Simple não leva fragrância nem sulfato. Na compra de um frasco avulso, a Principia sai mais barata na niacinamida e nos géis, enquanto a Simple Organic fica abaixo no retinol e na vitamina C com o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF). Já levando dois itens da linha POP até 03/01/2027 (leve 2, pague 1), dois Ultra Séruns saíram por R$ 65,55 com o S-EMCASACOMCECILIA no teste de 05/12 (R$ 32,78 cada)."
         ]
       },
       {
@@ -237504,7 +237538,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "A promoção Linha POP (leve 2, pague 1) muda a conta",
         "paragraphs": [
           "Entre 1º de dezembro de 2026 e 3 de janeiro de 2027, a Simple Organic colocou toda a [linha POP](https://simpleorganic.com.br/collections/linha-pop) em leve 2, pague 1, dando grátis o item de menor valor no carrinho. Os três Ultra Séruns e os dois Géis de Limpeza deste comparativo fazem parte dessa seleção.",
-          "No nosso teste de checkout com um Ultra Sérum Niacinamida e um Ultra Sérum Retinol (R$ 69,00 cada), o primeiro ficou grátis pela promoção POP e o S-EMCASACOMCECILIA ainda abateu 5% do segundo, fechando os dois frascos em R$ 65,55 antes do frete (R$ 32,78 por sérum). Nos géis de R$ 59,00, a mesma regra daria R$ 56,05 pelos dois frascos (R$ 28,03 cada, em simulação)."
+          "Nos nossos testes de checkout (inclusive em 05/12/2026 com Ultra Sérum Niacinamida + Ácido Hialurônico, R$ 69,00 cada), o primeiro frasco ficou grátis pela promoção POP e o S-EMCASACOMCECILIA ainda abateu 5% do segundo, fechando os dois séruns em R$ 65,55 antes do frete (R$ 32,78 por unidade). Nos géis de R$ 59,00, a mesma regra deixa dois frascos de 350 g em R$ 56,05 simulados com o código (R$ 28,03 cada)."
         ],
         "comparisonTable": {
           "caption": "Comparação levando duas unidades na ação Linha POP da Simple Organic contra dois avulsos na Principia, antes do frete.",
@@ -237527,7 +237561,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Como a política escrita da Simple Organic exclui promoções do uso de cupom, confira se o desconto aparece no resumo do checkout antes de pagar; se faltar, aplique o S-EMCASACOMCECILIA no campo de cupom do checkout. O frete grátis da Simple Organic agora começa em R$ 149,00 contados depois do cupom, e a Principia costuma oferecer descontos próprios em compras a partir de três itens no site dela."
+          "Como a política escrita da Simple Organic exclui promoções do uso de cupom, confira se o desconto aparece no resumo de checkout.simpleorganic.com.br antes de pagar (no celular, toque em “Exibir resumo da compra” no topo do checkout para abrir o campo de cupom) e aplique o S-EMCASACOMCECILIA se faltar — válido tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto nas seguintes. O frete grátis da Simple Organic começa em R$ 149,00 contados depois do cupom, e a Principia costuma oferecer descontos próprios a partir de três itens no site dela."
         ],
         "links": [
           {
@@ -245519,7 +245553,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "S-EMCASACOMCECILIA dá 5% OFF em todo o site da Simple Organic na primeira compra, inclusive em kits e promoções. Vale também para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/simple-organic/cupom-simple-organic-primeira-compra-capa-v2.webp",
@@ -245549,6 +245583,15 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-simple-organic"
+      },
+      {
+        "slug": "simple-organic-ou-principia"
+      },
+      {
+        "slug": "simple-organic-e-boa"
+      },
+      {
+        "slug": "solucao-pdrn-simple-organic"
       }
     ],
     "contentSections": [
@@ -245645,7 +245688,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Entre na loja pelo botão desta página e monte a sacola.",
           "Clique em Finalizar pedido para abrir checkout.simpleorganic.com.br.",
-          "Confira se o S-EMCASACOMCECILIA já aparece aplicado no resumo; se faltar, digite o código em “Digite seu código de cupom ou gift card” e clique em “Aplicar”."
+          "Confira se o S-EMCASACOMCECILIA já aparece aplicado no resumo (no celular, toque antes em “Exibir resumo da compra: Aplicar cupom/gift card” no topo da tela); se faltar, digite o código em “Digite seu código de cupom ou gift card” e clique em “Aplicar”."
         ],
         "postParagraphs": [
           "O passo a passo detalhado está em [como usar o cupom S-EMCASACOMCECILIA](/reviews/cupom-simple-organic-como-usar)."
@@ -314027,7 +314070,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Vitamina C ou niacinamida: qual escolher, o que a loja diz da ordem de uso e o preço do frasco.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": true,
@@ -314080,7 +314123,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Simple Organic vende duas fórmulas de vitamina C e um Ultra Sérum com niacinamida a 10%. Na ficha, a marca associa a niacinamida à oleosidade e ao tom da pele. Se pretende usar vitamina C e niacinamida juntas, a marca não informa qual vem primeiro. No site oficial da Simple Organic, o cupom S-EMCASACOMCECILIA dá 5% OFF."
+          "A Simple Organic vende duas fórmulas de vitamina C e o Ultra Sérum Niacinamida a 10% (o produto mais vendido da marca, ligado na ficha ao controle de oleosidade e ao tom da pele, com perfume na composição). A loja não informa qual aplicar primeiro quando os dois entram juntos. No site oficial, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA dá 5% OFF — e, até 03/01/2027, levar os dois Ultra Séruns no leve 2, pague 1 da linha POP sai por R$ 65,55 com o código no checkout."
         ]
       },
       {
@@ -314225,7 +314268,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Por mililitro no avulso, o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) sai a R$ 2,30 (R$ 2,19 com o código), enquanto a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) sai a R$ 3,30 (R$ 3,14 com o código). O [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) fica fora da conta por mL porque a loja não declara o volume na página.",
-          "Confira sempre se o desconto aparece no resumo de checkout.simpleorganic.com.br; se faltar, aplique o código lá, como explicamos em [como usar o cupom](/reviews/cupom-simple-organic-como-usar)."
+          "Já quem escolhe a [Solução Vitamina C](https://simpleorganic.com.br/products/solucao-vitamina-c) pode conferir se o desconto progressivo da coleção Soluções segue ativo: no teste de 05/12/2026 (sem data de término publicada), duas Soluções de R$ 99 saíram por R$ 158,40 com o S-EMCASACOMCECILIA (R$ 79,20 cada, já com frete grátis). Confira sempre o resumo em checkout.simpleorganic.com.br e veja o passo a passo em [como usar o cupom](/reviews/cupom-simple-organic-como-usar)."
         ]
       },
       {
@@ -314712,7 +314755,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "O S-EMCASACOMCECILIA dá 5% OFF na Simple Organic. Produtos para pele oleosa e espinhas, o que cada página declara e quando procurar dermatologista.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": true,
@@ -314800,7 +314843,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda), 350 g",
-              "Ácidos salicílico, lático e glicólico, zinco e glicerina",
+              "Ácido salicílico 2%, ácidos glicólico e lático, glicerina 10% e óleo de hortelã-pimenta (sem sulfatos)",
               "Uso diurno e noturno; pode ser usado todos os dias"
             ],
             [
@@ -314822,7 +314865,7 @@ const reviewsChunk2: unknown[] = [
           "Ler o rótulo antes de montar a rotina evita repetir o mesmo ativo sem querer. Pelas páginas da loja, quatro ativos se repetem."
         ],
         "bullets": [
-          "Ácido salicílico: no Ultra Sérum a 2%, no [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) e nos adesivos. Só o sérum declara a concentração.",
+          "Ácido salicílico a 2%: declarado tanto no Ultra Sérum quanto no [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) (nos adesivos a página cita o ativo sem porcentagem).",
           "Niacinamida: no Super Balm, nos adesivos, no hidratante e no [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida), que tem 10%.",
           "Óleo de melaleuca: no Super Balm e nos adesivos.",
           "Zinco: no gel e no hidratante, na forma de zinco PCA no hidratante."
@@ -314834,7 +314877,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Ácido salicílico na Simple Organic",
         "paragraphs": [
-          "A ficha do Ultra Sérum indica uso noturno, descreve uma adaptação gradual e orienta alternar com outros ácidos esfoliantes. O [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) também lista ácidos, e a loja o indica para uso de manhã e à noite. Os dois vêm juntos no [Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne); o uso alternado que a loja pede é entre o sérum e outros ácidos esfoliantes. Confira as instruções de cada embalagem antes de combinar os produtos."
+          "A ficha do Ultra Sérum indica uso noturno, descreve uma adaptação gradual e orienta alternar com outros ácidos esfoliantes. O [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) também lista ácidos, e a loja o indica para uso de manhã e à noite. Os dois vêm juntos no [Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne); o uso alternado que a loja pede é entre o sérum e outros ácidos esfoliantes. Confira as instruções de cada embalagem antes de combinar os produtos.",
+          "Para quem já usa o sérum à noite ou prefere lavar o rosto sem ácidos esfoliantes e sem cheiro, a marca vende na mesma linha POP o [Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) (350 g, R$ 59,00, com glicerina a 10% e prebióticos, sem fragrância e sem sulfatos). Até 03/01/2027, dois géis de 350 g saem por R$ 56,05 simulados com o S-EMCASACOMCECILIA no leve 2, pague 1."
         ]
       },
       {
@@ -394758,7 +394802,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A política de cupons da loja diz que o cupom não vale em kits, mas o código entrou no carrinho com o kit. Confira no resumo do pedido se o desconto está lá; se faltar, aplique o código no campo de cupom do checkout, como mostra o [cupom Simple Organic](/cupons/simple-organic). A solução fica fora da promoção leve 2, pague 1 da linha POP.",
+          "Na leitura de 05/12/2026, a coleção [Soluções](https://simpleorganic.com.br/collections/solucoes) também exibia desconto progressivo sem data de fim publicada: colocando a Solução PDRN e a Solução Gaba separadas no checkout, o sistema aplicou 15% automáticos (R$ 236,30, empatando com o kit) e, com o S-EMCASACOMCECILIA aplicado no resumo, o par caiu para R$ 222,40 (R$ 143,20 no PDRN + R$ 79,20 na Gaba, R$ 2,09 abaixo do kit com cupom, além de permitir trocar a Gaba por outra Solução). Como a política escrita exclui kits e promoções, confira sempre a linha Descontos em checkout.simpleorganic.com.br (no celular, abrindo “Exibir resumo da compra”), como mostra o [cupom Simple Organic](/cupons/simple-organic).",
           "O frete grátis da Simple Organic começa em R$ 149, contados depois do código, e o frasco sozinho já passa desse valor."
         ],
         "images": [
@@ -394791,7 +394835,9 @@ const reviewsChunk3: unknown[] = [
           "Posso usar o PDRN com outros séruns? Pode: a solução entra depois da limpeza e antes dos séruns, e a marca sugere combiná-la com a Solução Gaba, o Ultra Sérum Vitamina C ou o Ultra Sérum Ácido Hialurônico."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05",
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1644,
