@@ -9,8 +9,8 @@ reviewKind: "editorial"
 type: "Experiência Própria"
 anexo_tipo: "Anexo-Tecnologia"
 status: "em-revisao"
-responsavel: "Job-6"
-proxima_acao: "capa-e-imagens"
+responsavel: "Job-4"
+proxima_acao: "conformacao-json"
 bloqueado_por: null
 score_autoridade: 84
 score_conversao: 66
@@ -752,6 +752,7 @@ Lote `docs/auditoria-capas/lote-20261205-h23/` (folha `FOLHA-H23.jpg`, hashes em
 
 - **Decisões do Bruno (05/12):** a capa com o print da conversa foi recusada (perde o sentido fora do PT); ficou a ilustração 1, do ChatGPT. Os três prints da conversa vão em todos os idiomas (alt e legenda das traduções dizem que a conversa está em português); o carrinho fica só no PT.
 - Sem capa antiga (artigo novo).
+- **Aprovação e upload (05/12):** folha final aprovada pelo Bruno; os 26 arquivos em `public/images/reviews/hostinger/`, enviados ao CDN por FTPS, verificados por HTTPS (26/26 `verified`), no manifesto (só inserções) e no mapa de entrega; `phase5-export --check` e `candidate-proof` verdes. As páginas passam pelo `covers:check` depois do build do Job 4/5.
 
 ### Achados da conversa de teste (fora do artigo, respondidos pela revisão técnica)
 
