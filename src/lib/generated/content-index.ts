@@ -369746,19 +369746,19 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Sandália Arezzo Branca Isabelli, sem segundo preço",
+              "[Sandália Arezzo Branca Isabelli](https://www.zzmall.com.br/sandalia-branca-couro-salto-alto-bloco-isabelli/p/A1028102420073U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem segundo preço",
               "R$ 359,90",
               "R$ 305,92",
               "15%"
             ],
             [
-              "Sandália Arezzo Dourada Lizard, com etiqueta de campanha e sem segundo preço",
+              "[Sandália Arezzo Dourada Lizard](https://www.zzmall.com.br/sandalia-dourada-lizard-salto-medio-bloco/p/A1005512630001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), com etiqueta de campanha e sem segundo preço",
               "R$ 339,90",
               "R$ 288,92",
               "15%"
             ],
             [
-              "Bolsa Arezzo Tiracolo Preta Emilly Pequena Pouch, sem segundo preço",
+              "[Bolsa Arezzo Tiracolo Preta Emilly Pequena Pouch](https://www.zzmall.com.br/bolsa-tiracolo-preta-emilly-pequena-pouch/p/A5810004990006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem segundo preço",
               "R$ 399,90",
               "R$ 339,92",
               "15%"
@@ -370133,32 +370133,32 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Arezzo",
-              "Sandália Tamanco Thong Monique e Tamanco Couro Salto Bloco Pedraria, sem remarcação",
+              "[Sandália Tamanco Thong Monique](https://www.zzmall.com.br/sandalia-tamanco-thong-branca-salto-fino-bico-redondo-monique/p/A1436900010001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [Tamanco Couro Salto Bloco Pedraria](https://www.zzmall.com.br/tamanco-marrom-couro-salto-bloco-pedraria/p/A1246301130001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem remarcação",
               "Desconto entrou"
             ],
             [
               "Schutz",
-              "Bolsa Tote Mini Riley, remarcada",
+              "[Bolsa Tote Mini Riley](https://www.zzmall.com.br/bolsa-tote-mini-riley-pequena-couro-marrom/p/S5001148990002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), remarcada",
               "Desconto entrou"
             ],
             [
               "Vans",
-              "Tênis Old Skool Black White, sem remarcação",
+              "[Tênis Old Skool Black White](https://www.zzmall.com.br/tenis-old-skool-black-white/p/V1002001070011U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem remarcação",
               "Desconto entrou"
             ],
             [
               "Vicenza",
-              "Slingback Elena Marrom, sem remarcação",
+              "[Slingback Elena Marrom](https://www.zzmall.com.br/slingback-elena-marrom/p/P1133600050094U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem remarcação",
               "Desconto entrou"
             ],
             [
               "Anacapri",
-              "Rasteira Pedrarias Dourada e Papete Duda Couro, sem remarcação",
+              "[Rasteira Pedrarias Dourada](https://www.zzmall.com.br/rasteira-pedrarias-dourada/p/C3061200780002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [Papete Duda Couro](https://www.zzmall.com.br/papete-duda-couro-fivela-dourada/p/C3027600420001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem remarcação",
               "Desconto não entrou"
             ],
             [
               "Hering",
-              "Polo Azul Feminina Manga Curta Listrada, sem remarcação",
+              "[Polo Azul Feminina Manga Curta Listrada](https://www.zzmall.com.br/polo-azul-hering-feminina-manga-curta-listrada/p/M0000000510086U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), sem remarcação",
               "Desconto não entrou"
             ]
           ]
@@ -386134,38 +386134,38 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Hobo grande tressê",
-              "Marrom (duas fichas), preta e verde",
+              "[Hobo grande tressê](https://www.zzmall.com.br/bolsa-hobo-preta-grande-tresse/p/A5001120490001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Marrom](https://www.zzmall.com.br/bolsa-hobo-marrom-grande-tresse/p/A5001120490003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) (duas fichas; [a outra](https://www.zzmall.com.br/bolsa-hobo-marrom-grande-tresse/p/A5001120490002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)), [preta](https://www.zzmall.com.br/bolsa-hobo-preta-grande-tresse/p/A5001120490001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [verde](https://www.zzmall.com.br/bolsa-hobo-verde-grande-tresse/p/A5001120490004U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 559,90 a R$ 599,90",
               "Marrom: uma ficha tem e outra não; preta: tem; verde: não tem"
             ],
             [
-              "Hobo grande",
-              "Vermelha, branca, marrom e preta",
+              "[Hobo grande](https://www.zzmall.com.br/bolsa-hobo-vermelha-grande/p/A5002110830002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Vermelha](https://www.zzmall.com.br/bolsa-hobo-vermelha-grande/p/A5002110830002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), [branca](https://www.zzmall.com.br/bolsa-hobo-branca-grande/p/A5002110830001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), [marrom](https://www.zzmall.com.br/bolsa-hobo-marrom-grande/p/A5002110830003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [preta](https://www.zzmall.com.br/bolsa-hobo-preta-grande/p/A5002110830004U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 469,90 a R$ 489,90",
               "Vermelha: não tem; branca, marrom e preta: têm"
             ],
             [
-              "Tote waves grande",
-              "Off-white, marrom e preta",
+              "[Tote waves grande](https://www.zzmall.com.br/bolsa-tote-off-white-waves-grande/p/A5002108050003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Off-white](https://www.zzmall.com.br/bolsa-tote-off-white-waves-grande/p/A5002108050003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), [marrom](https://www.zzmall.com.br/bolsa-tote-marrom-waves-grande/p/A5002108050006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [preta](https://www.zzmall.com.br/bolsa-tote-preta-waves-grande/p/A5002108050001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 599,90",
               "Tem em todas"
             ],
             [
-              "Tote matelassê grande, com alça tiracolo",
-              "Marrom",
+              "[Tote matelassê grande, com alça tiracolo](https://www.zzmall.com.br/bolsa-tote-marrom-grande-matelasse-alca-tiracolo/p/A5002108050002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Marrom](https://www.zzmall.com.br/bolsa-tote-marrom-grande-matelasse-alca-tiracolo/p/A5002108050002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 599,90",
               "Tem"
             ],
             [
-              "Tiracolo de couro, média corrente dourada",
-              "Marrom, cinza e preta",
+              "[Tiracolo de couro, média corrente dourada](https://www.zzmall.com.br/bolsa-tiracolo-cinza-couro-media-corrente-dourada/p/A5002111500003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Marrom](https://www.zzmall.com.br/bolsa-tiracolo-marrom-couro-media-corrente-dourada/p/A5002111500002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), [cinza](https://www.zzmall.com.br/bolsa-tiracolo-cinza-couro-media-corrente-dourada/p/A5002111500003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [preta](https://www.zzmall.com.br/bolsa-tiracolo-preta-couro-media-corrente-dourada/p/A5002111500001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 1.179,90",
               "Marrom e preta: têm; cinza: não tem"
             ],
             [
-              "Tiracolo Emilly pequena",
-              "Preta",
+              "[Tiracolo Emilly pequena](https://www.zzmall.com.br/bolsa-tiracolo-preta-emilly-pequena-pouch/p/A5810004990006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
+              "[Preta](https://www.zzmall.com.br/bolsa-tiracolo-preta-emilly-pequena-pouch/p/A5810004990006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 399,90",
               "Não tem"
             ]
@@ -386173,6 +386173,48 @@ const reviewsChunk3: unknown[] = [
         },
         "postParagraphs": [
           "A hobo tressê marrom aparece em duas fichas: uma de R$ 559,90, com segundo preço, e outra de R$ 599,90, sem. Confira a referência da bolsa que você escolheu, porque a cor sozinha não diz qual é o preço nem se ela tem tarja. A listagem também tem um tiracolo de couro com metal dourado, de R$ 1.199,90. Ele é outra referência e não entra na tabela."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-tresse-pt-v1.webp",
+            "alt": "Bolsa hobo grande tressê preta, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da hobo grande tressê preta.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-hobo-preta-grande-tresse/p/A5001120490001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hobo-grande-pt-v1.webp",
+            "alt": "Bolsa hobo grande vermelha, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da hobo grande vermelha.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-hobo-vermelha-grande/p/A5002110830002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-waves-pt-v1.webp",
+            "alt": "Bolsa tote waves grande off-white, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da tote waves grande off-white.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-tote-off-white-waves-grande/p/A5002108050003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tote-matelasse-pt-v1.webp",
+            "alt": "Bolsa tote grande matelassê marrom, com alça tiracolo, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da tote matelassê marrom.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-tote-marrom-grande-matelasse-alca-tiracolo/p/A5002108050002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-tiracolo-corrente-pt-v1.webp",
+            "alt": "Bolsa tiracolo cinza de couro, com corrente dourada, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da tiracolo cinza de couro.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-tiracolo-cinza-couro-media-corrente-dourada/p/A5002111500003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          }
         ]
       },
       {
@@ -386187,7 +386229,8 @@ const reviewsChunk3: unknown[] = [
             "alt": "Bolsa tiracolo preta Emilly pequena, da Arezzo, em foto oficial da ficha da ZZ Mall",
             "caption": "Foto oficial da ficha da ZZ Mall. A ficha traz “Dimensões: 22X8X15 cm”.",
             "objectFit": "contain",
-            "aspectRatio": 0.7407
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/bolsa-tiracolo-preta-emilly-pequena-pouch/p/A5810004990006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
           }
         ],
         "postParagraphs": [
@@ -386197,7 +386240,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Schutz na ZZ Mall: a linha Essence",
         "paragraphs": [
-          "Da Schutz, este guia cobre a linha Essence: duas Shopping, marrom e preta, a R$ 790,00 cada, e uma Tote Média preta, a R$ 590,00.",
+          "Da Schutz, este guia cobre a linha Essence: duas Shopping, [marrom](https://www.zzmall.com.br/bolsa-shopping-schutz-essence-marrom/p/S5009200020002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [preta](https://www.zzmall.com.br/bolsa-shopping-schutz-essence-preta/p/S5009200020001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), a R$ 790,00 cada, e uma [Tote Média preta](https://www.zzmall.com.br/bolsa-tote-media-schutz-essence-preta/p/S5009200010001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), a R$ 590,00.",
           "As três fichas não trazem material nem medida. A Schutz tem outras linhas de bolsa no site, como a Abby; o preço delas está na ficha de cada uma."
         ],
         "images": [
@@ -386206,7 +386249,24 @@ const reviewsChunk3: unknown[] = [
             "alt": "Bolsa tote média Schutz Essence preta, em foto oficial da ficha da ZZ Mall",
             "caption": "Foto oficial da ficha da ZZ Mall. A ficha não traz material nem medida.",
             "objectFit": "contain",
-            "aspectRatio": 0.6878
+            "aspectRatio": 0.6878,
+            "href": "https://www.zzmall.com.br/bolsa-tote-media-schutz-essence-preta/p/S5009200010001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-marrom-pt-v1.webp",
+            "alt": "Bolsa Shopping Schutz Essence marrom, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da Shopping Essence marrom.",
+            "objectFit": "contain",
+            "aspectRatio": 0.6875,
+            "href": "https://www.zzmall.com.br/bolsa-shopping-schutz-essence-marrom/p/S5009200020002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-shopping-preta-pt-v1.webp",
+            "alt": "Bolsa Shopping Schutz Essence preta, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall, da Shopping Essence preta.",
+            "objectFit": "contain",
+            "aspectRatio": 0.6875,
+            "href": "https://www.zzmall.com.br/bolsa-shopping-schutz-essence-preta/p/S5009200020001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
           }
         ]
       },
@@ -386239,17 +386299,17 @@ const reviewsChunk3: unknown[] = [
           "rows": [
             [
               "Até R$ 600",
-              "Hobos grandes Arezzo sem segundo preço, de R$ 489,90 a R$ 599,90, Emilly pequena (R$ 399,90) e tote média Schutz Essence (R$ 590,00)",
+              "Hobos grandes Arezzo sem segundo preço, de R$ 489,90 a R$ 599,90, [Emilly pequena](https://www.zzmall.com.br/bolsa-tiracolo-preta-emilly-pequena-pouch/p/A5810004990006U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) (R$ 399,90) e [tote média Schutz Essence](https://www.zzmall.com.br/bolsa-tote-media-schutz-essence-preta/p/S5009200010001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) (R$ 590,00)",
               "De R$ 416,42 a R$ 509,92; a tote Schutz sai por R$ 501,50; a Emilly, na sacola (ver acima)"
             ],
             [
               "De R$ 600 a R$ 900",
-              "Shopping Schutz Essence marrom e preta (R$ 790,00)",
+              "Shopping Schutz Essence [marrom](https://www.zzmall.com.br/bolsa-shopping-schutz-essence-marrom/p/S5009200020002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e [preta](https://www.zzmall.com.br/bolsa-shopping-schutz-essence-preta/p/S5009200020001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) (R$ 790,00)",
               "R$ 671,50"
             ],
             [
               "Acima de R$ 900",
-              "Tiracolo Arezzo cinza de couro (R$ 1.179,90)",
+              "[Tiracolo Arezzo cinza de couro](https://www.zzmall.com.br/bolsa-tiracolo-cinza-couro-media-corrente-dourada/p/A5002111500003U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) (R$ 1.179,90)",
               "R$ 1.002,92"
             ]
           ]
@@ -386374,7 +386434,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Branca: salto bloco, salto alto e meia-pata",
         "paragraphs": [
-          "A Isabelli tem salto alto bloco; a sandália de tiras tem salto bloco. A Arlene, da Schutz, é meia-pata, e a descrição da loja a traz com salto bloco também. As três são brancas; o que muda é o salto e o preço."
+          "A [Isabelli](https://www.zzmall.com.br/sandalia-branca-couro-salto-alto-bloco-isabelli/p/A1028102420073U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) tem salto alto bloco; a [sandália de tiras](https://www.zzmall.com.br/sandalia-branca-couro-salto-bloco-tiras/p/A1165100520007U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) tem salto bloco. A [Arlene](https://www.zzmall.com.br/sandalia-schutz-meia-pata-arlene-couro-branca/p/S2209300010033U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), da Schutz, é meia-pata, e a descrição da loja a traz com salto bloco também. As três são brancas; o que muda é o salto e o preço."
         ],
         "comparisonTable": {
           "caption": "Material e altura, como estão na página de cada modelo",
@@ -386386,37 +386446,56 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Sandália Branca Couro Salto Alto Bloco Isabelli",
+              "[Sandália Branca Couro Salto Alto Bloco Isabelli](https://www.zzmall.com.br/sandalia-branca-couro-salto-alto-bloco-isabelli/p/A1028102420073U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Couro",
               "Não informada"
             ],
             [
-              "Sandália Branca Couro Salto Bloco Tiras",
+              "[Sandália Branca Couro Salto Bloco Tiras](https://www.zzmall.com.br/sandalia-branca-couro-salto-bloco-tiras/p/A1165100520007U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Couro",
               "Não informada"
             ],
             [
-              "Sandália Schutz Meia-Pata Arlene Couro Branca",
+              "[Sandália Schutz Meia-Pata Arlene Couro Branca](https://www.zzmall.com.br/sandalia-schutz-meia-pata-arlene-couro-branca/p/S2209300010033U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Schutz",
               "Não informado (o nome diz couro)",
               "Não informada"
             ]
           ]
         },
-        "image": {
-          "src": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
-          "alt": "Sandália Arezzo branca de tiras e salto bloco, em foto oficial da ZZ Mall",
-          "caption": "Foto oficial da ZZ Mall, do modelo de tiras com salto bloco.",
-          "objectFit": "portrait",
-          "aspectRatio": 0.7407
-        }
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/sandalia-branca-isabelli-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo Isabelli branca, de couro e salto alto bloco, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da Isabelli branca.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-branca-couro-salto-alto-bloco-isabelli/p/A1028102420073U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo branca de tiras e salto bloco, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, do modelo de tiras com salto bloco.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-branca-couro-salto-bloco-tiras/p/A1165100520007U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-branca-arlene-schutz-zz-mall.webp",
+            "alt": "Sandália Schutz Arlene branca, meia-pata de couro, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da Arlene branca.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.6875,
+            "href": "https://www.zzmall.com.br/sandalia-schutz-meia-pata-arlene-couro-branca/p/S2209300010033U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          }
+        ]
       },
       {
         "heading": "Dourada: Lizard, strass e Keefa",
         "paragraphs": [
-          "A dourada tem a Lizard, de salto médio bloco, a Strass, de salto médio fino, e a Keefa, da Schutz, meia-pata com salto grosso. Das três, só a Keefa declara couro no campo de material. A Lizard declara multimaterial, e a Strass deixa o campo vazio.",
+          "A dourada tem a [Lizard](https://www.zzmall.com.br/sandalia-dourada-lizard-salto-medio-bloco/p/A1005512630001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), de salto médio bloco, a [Strass](https://www.zzmall.com.br/sandalia-dourada-salto-medio-fino-strass/p/A0269506620002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), de salto médio fino, e a [Keefa](https://www.zzmall.com.br/sandalia-keefa-meia-pata-couro-dourada/p/S2034600030038U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), da Schutz, meia-pata com salto grosso. Das três, só a Keefa declara couro no campo de material. A Lizard declara multimaterial, e a Strass deixa o campo vazio.",
           "Para quem compara altura, este é o grupo em que todos os modelos trazem o número na página. Quem quer o salto mais baixo do grupo fica com a Lizard, de 6 cm; a Keefa é a mais alta."
         ],
         "comparisonTable": {
@@ -386429,37 +386508,56 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Sandália Dourada Lizard Salto Médio Bloco",
+              "[Sandália Dourada Lizard Salto Médio Bloco](https://www.zzmall.com.br/sandalia-dourada-lizard-salto-medio-bloco/p/A1005512630001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Multimaterial",
               "6 cm"
             ],
             [
-              "Sandália Dourada Salto Médio Fino Strass",
+              "[Sandália Dourada Salto Médio Fino Strass](https://www.zzmall.com.br/sandalia-dourada-salto-medio-fino-strass/p/A0269506620002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Não informado",
               "8 cm"
             ],
             [
-              "Sandália Keefa Meia Pata Couro Dourada",
+              "[Sandália Keefa Meia Pata Couro Dourada](https://www.zzmall.com.br/sandalia-keefa-meia-pata-couro-dourada/p/S2034600030038U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Schutz",
               "Couro",
               "10,5 cm"
             ]
           ]
         },
-        "image": {
-          "src": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
-          "alt": "Sandália Arezzo dourada de salto médio fino com strass, em foto oficial da ZZ Mall",
-          "caption": "Foto oficial da ZZ Mall, do modelo dourado com strass.",
-          "objectFit": "portrait",
-          "aspectRatio": 0.7407
-        }
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/sandalia-dourada-lizard-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo Lizard dourada, de salto médio bloco, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da Lizard dourada.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-dourada-lizard-salto-medio-bloco/p/A1005512630001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo dourada de salto médio fino com strass, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, do modelo dourado com strass.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-dourada-salto-medio-fino-strass/p/A0269506620002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-dourada-keefa-schutz-zz-mall.webp",
+            "alt": "Sandália Schutz Keefa dourada, meia-pata de couro com salto grosso, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da Keefa dourada.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.6881,
+            "href": "https://www.zzmall.com.br/sandalia-keefa-meia-pata-couro-dourada/p/S2034600030038U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          }
+        ]
       },
       {
         "heading": "Prata: tira única, strass e salto baixo",
         "paragraphs": [
-          "A prata junta três formatos. A Tira Única da Arezzo tem salto fino e não traz altura. A Strass de tira curva, também da Arezzo, é a única prata com a altura preenchida na página. A Schutz de bico quadrado é de salto baixo, pelo nome.",
+          "A prata junta três formatos. A [Tira Única](https://www.zzmall.com.br/sandalia-prateada-salto-fino-tira-unica/p/A1266300330056U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) da Arezzo tem salto fino e não traz altura. A [Strass de tira curva](https://www.zzmall.com.br/sandalia-prateada-strass-salto-fino-tira-curva/p/A0262407200001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia), também da Arezzo, é a única prata com a altura preenchida na página. A [Schutz de bico quadrado](https://www.zzmall.com.br/sandalia-schutz-salto-baixo-bico-quadrado-couro-prata/p/S2124200300002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) é de salto baixo, pelo nome.",
           "Quem prefere salto baixo fica com a Schutz. Quem quer salto fino tem as duas Arezzo, e a de tira curva é a que mostra a altura."
         ],
         "comparisonTable": {
@@ -386472,37 +386570,56 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Sandália Prateada Salto Fino Tira Única",
+              "[Sandália Prateada Salto Fino Tira Única](https://www.zzmall.com.br/sandalia-prateada-salto-fino-tira-unica/p/A1266300330056U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Não informado",
               "Não informada"
             ],
             [
-              "Sandália Prateada Strass Salto Fino Tira Curva",
+              "[Sandália Prateada Strass Salto Fino Tira Curva](https://www.zzmall.com.br/sandalia-prateada-strass-salto-fino-tira-curva/p/A0262407200001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Multimaterial",
               "11 cm"
             ],
             [
-              "Sandália Schutz Salto Baixo Bico Quadrado Couro Prata",
+              "[Sandália Schutz Salto Baixo Bico Quadrado Couro Prata](https://www.zzmall.com.br/sandalia-schutz-salto-baixo-bico-quadrado-couro-prata/p/S2124200300002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Schutz",
               "Não informado (o nome diz couro)",
               "Não informada"
             ]
           ]
         },
-        "image": {
-          "src": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
-          "alt": "Sandália Schutz prata de salto baixo e bico quadrado, em foto oficial da ZZ Mall",
-          "caption": "Foto oficial da ZZ Mall, do modelo prata de salto baixo.",
-          "objectFit": "portrait",
-          "aspectRatio": 0.6875
-        }
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/sandalia-prata-tira-unica-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo prateada de salto fino e tira única, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da prateada de tira única.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-prateada-salto-fino-tira-unica/p/A1266300330056U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-prata-strass-tira-curva-arezzo-zz-mall.webp",
+            "alt": "Sandália Arezzo prateada com strass, salto fino e tira curva, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da prateada com strass e tira curva.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-prateada-strass-salto-fino-tira-curva/p/A0262407200001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+            "alt": "Sandália Schutz prata de salto baixo e bico quadrado, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, do modelo prata de salto baixo.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.6875,
+            "href": "https://www.zzmall.com.br/sandalia-schutz-salto-baixo-bico-quadrado-couro-prata/p/S2124200300002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          }
+        ]
       },
       {
         "heading": "Rasteira: sem altura de salto",
         "paragraphs": [
-          "Os três modelos de rasteira não trazem altura de salto na página. A Arezzo branca e a prateada com pedrarias são rasteiras pelo nome. A prateada diz “salto rasteiro” na descrição, e a Schutz dourada tem pedras na tira.",
+          "Os três modelos de rasteira não trazem altura de salto na página. A [Arezzo branca](https://www.zzmall.com.br/sandalia-rasteira-branca-couro-bico-redondo/p/A1105700010213U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) e a [prateada com pedrarias](https://www.zzmall.com.br/sandalia-rasteira-prateada-bico-redondo-pedrarias/p/A1356500550002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) são rasteiras pelo nome. A prateada diz “salto rasteiro” na descrição, e a [Schutz dourada](https://www.zzmall.com.br/sandalia-rasteira-bico-redondo-pedras-dourada/p/S2115102760001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia) tem pedras na tira.",
           "Entre as douradas, a Lizard tem o salto mais baixo com altura informada, de 6 cm. Se prefere rasteira, há opções branca, prateada e dourada."
         ],
         "comparisonTable": {
@@ -386515,32 +386632,51 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Sandália Rasteira Branca Couro Bico Redondo",
+              "[Sandália Rasteira Branca Couro Bico Redondo](https://www.zzmall.com.br/sandalia-rasteira-branca-couro-bico-redondo/p/A1105700010213U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Não informado (o nome diz couro)",
               "Não informada"
             ],
             [
-              "Sandália Rasteira Prateada Bico Redondo Pedrarias",
+              "[Sandália Rasteira Prateada Bico Redondo Pedrarias](https://www.zzmall.com.br/sandalia-rasteira-prateada-bico-redondo-pedrarias/p/A1356500550002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Arezzo",
               "Não informado",
               "Não informada"
             ],
             [
-              "Sandália Rasteira Bico Redondo Pedras Dourada",
+              "[Sandália Rasteira Bico Redondo Pedras Dourada](https://www.zzmall.com.br/sandalia-rasteira-bico-redondo-pedras-dourada/p/S2115102760001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "Schutz",
               "Multimaterial",
               "Não informada"
             ]
           ]
         },
-        "image": {
-          "src": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
-          "alt": "Sandália Schutz rasteira dourada com pedras, em foto oficial da ZZ Mall",
-          "caption": "Foto oficial da ZZ Mall, do modelo rasteiro dourado com pedras.",
-          "objectFit": "portrait",
-          "aspectRatio": 0.6875
-        }
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/sandalia-rasteira-branca-arezzo-zz-mall.webp",
+            "alt": "Sandália rasteira Arezzo branca, de couro e bico redondo, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da rasteira branca.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-rasteira-branca-couro-bico-redondo/p/A1105700010213U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-rasteira-prata-pedrarias-arezzo-zz-mall.webp",
+            "alt": "Sandália rasteira Arezzo prateada, de bico redondo com pedrarias, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, da rasteira prateada com pedrarias.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.7407,
+            "href": "https://www.zzmall.com.br/sandalia-rasteira-prateada-bico-redondo-pedrarias/p/A1356500550002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          },
+          {
+            "src": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+            "alt": "Sandália Schutz rasteira dourada com pedras, em foto oficial da ZZ Mall",
+            "caption": "Foto oficial da ZZ Mall, do modelo rasteiro dourado com pedras.",
+            "objectFit": "portrait",
+            "aspectRatio": 0.6875,
+            "href": "https://www.zzmall.com.br/sandalia-rasteira-bico-redondo-pedras-dourada/p/S2115102760001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia"
+          }
+        ]
       },
       {
         "heading": "Material e altura: o que a página informa",
@@ -386563,62 +386699,62 @@ const reviewsChunk3: unknown[] = [
           ],
           "rows": [
             [
-              "Isabelli, Arezzo, branca",
+              "[Isabelli, Arezzo, branca](https://www.zzmall.com.br/sandalia-branca-couro-salto-alto-bloco-isabelli/p/A1028102420073U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 359,90",
               "R$ 305,92 (visto na sacola)"
             ],
             [
-              "Salto bloco com tiras, Arezzo, branca",
+              "[Salto bloco com tiras, Arezzo, branca](https://www.zzmall.com.br/sandalia-branca-couro-salto-bloco-tiras/p/A1165100520007U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 379,90",
               "R$ 322,92"
             ],
             [
-              "Arlene, Schutz, branca",
+              "[Arlene, Schutz, branca](https://www.zzmall.com.br/sandalia-schutz-meia-pata-arlene-couro-branca/p/S2209300010033U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 850,00",
               "R$ 722,50"
             ],
             [
-              "Lizard, Arezzo, dourada",
+              "[Lizard, Arezzo, dourada](https://www.zzmall.com.br/sandalia-dourada-lizard-salto-medio-bloco/p/A1005512630001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 339,90",
               "R$ 288,92 (visto na sacola)"
             ],
             [
-              "Strass, Arezzo, dourada",
+              "[Strass, Arezzo, dourada](https://www.zzmall.com.br/sandalia-dourada-salto-medio-fino-strass/p/A0269506620002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 399,90",
               "R$ 339,92"
             ],
             [
-              "Keefa, Schutz, dourada",
+              "[Keefa, Schutz, dourada](https://www.zzmall.com.br/sandalia-keefa-meia-pata-couro-dourada/p/S2034600030038U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 690,00",
               "R$ 586,50"
             ],
             [
-              "Tira Única, Arezzo, prata",
+              "[Tira Única, Arezzo, prata](https://www.zzmall.com.br/sandalia-prateada-salto-fino-tira-unica/p/A1266300330056U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 339,90",
               "R$ 288,92"
             ],
             [
-              "Strass de tira curva, Arezzo, prata",
+              "[Strass de tira curva, Arezzo, prata](https://www.zzmall.com.br/sandalia-prateada-strass-salto-fino-tira-curva/p/A0262407200001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 399,90",
               "R$ 339,92"
             ],
             [
-              "Salto baixo, Schutz, prata",
+              "[Salto baixo, Schutz, prata](https://www.zzmall.com.br/sandalia-schutz-salto-baixo-bico-quadrado-couro-prata/p/S2124200300002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 590,00",
               "R$ 501,50"
             ],
             [
-              "Rasteira branca, Arezzo",
+              "[Rasteira branca, Arezzo](https://www.zzmall.com.br/sandalia-rasteira-branca-couro-bico-redondo/p/A1105700010213U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 239,90",
               "R$ 203,92"
             ],
             [
-              "Rasteira prateada com pedrarias, Arezzo",
+              "[Rasteira prateada com pedrarias, Arezzo](https://www.zzmall.com.br/sandalia-rasteira-prateada-bico-redondo-pedrarias/p/A1356500550002U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 399,90",
               "R$ 339,92"
             ],
             [
-              "Rasteira dourada com pedras, Schutz",
+              "[Rasteira dourada com pedras, Schutz](https://www.zzmall.com.br/sandalia-rasteira-bico-redondo-pedras-dourada/p/S2115102760001U?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia)",
               "R$ 490,00",
               "R$ 416,50"
             ]
