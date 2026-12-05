@@ -65,3 +65,7 @@ Parceria iniciada em 03/11/2026 com a página `/cupons/simple-organic` e pacote 
 | `/images/about/partners/simple-organic-icon.png` | O "S|" do ícone oficial do site (SVG), centralizado em 256 × 256 sobre branco | Bolinha da home, chip e imagem de compartilhamento | Identificação da marca parceira |
 | `/images/logos/watermarks/simple-organic.webp` | Logo oficial, 480 × 148, fundo transparente | Marca-d'água da página e dos cards | Identificação da marca parceira |
 | `/images/logos/bolinhas/simple-organic.png` | O "S\|" do ícone oficial do site, em SVG, baixado em 2026-11-11, em 512 × 512 transparente (80% do lado) | Bolinha da home e de `/reviews` | Identificação da marca parceira |
+
+## Teste de 05/12/2026
+
+Handoff colado pelo Bruno, aplicado pela sessão de /cupons: em checkout.simpleorganic.com.br, o S-EMCASACOMCECILIA entrou no Leve 2, Pague 1 da Linha POP (Ultra Sérum Niacinamida + Ácido Hialurônico R$ 138,00 → R$ 65,55; campanha até 03/01/2027) e somou 5% sobre o progressivo das Soluções (−15% → −20% em 2 unidades, −30% → −35% em 3): 2 Soluções de R$ 99 por R$ 158,40, PDRN + Gaba avulsas por R$ 222,40, 3 Soluções de R$ 99 por R$ 193,05, todas com frete grátis. No celular, o campo do cupom fica recolhido em "Exibir resumo da compra: Aplicar cupom/gift card". Título sem o mês (679 px com ele, 568 px sem).
