@@ -385,3 +385,20 @@ afirmação de que a H11 cita o KVM 2 (não achei no `hostinger-e-boa.json`).
 8. **Comandos:** sem bloco de código.
 9. **Código escrito com agentes de IA:** entra na história, mostrando no que os agentes ajudaram e o que ficou com o Bruno (decisões e testes).
 10. **Tom do risco:** aviso na resposta rápida, no `decision` e no capítulo "Dá ban?".
+
+---
+
+## Prints da conversa de teste (recebidos do Bruno em 05/12/2026)
+
+Originais em `DownloadsLocalSend`, 1080 × 2340, conversa do Bruno com o agente (contato "Dica", avatar do urso). Sem número, nome ou foto de terceiros. A preparação (corte, EXIF, WebP) é do agente de mídia, pelo `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+| Arquivo | O que mostra | Uso | Corte |
+|---|---|---|---|
+| `Screenshot_20261205_162048_WhatsApp.jpg` | Pergunta "Tem air fryer até 300 reais?" e a lista de opções, todas abaixo do teto | **Abertura do artigo** | Tirar a barra de status do celular e o campo de mensagem; terminar no fim da lista, antes da foto cortada |
+| `Screenshot_20261205_162058_WhatsApp.jpg` | O card do item escolhido, com foto, título e preço | Capítulo "O que o agente faz", opcional | Manter só a foto, o título e a descrição. **Fora:** a linha "Cupom: IMPERDIVEL30" (cupom de outra origem não aparece no site) e o endereço do link curto |
+| `Screenshot_20261205_162103_WhatsApp.jpg` | O pedido "Quero cupom na Amazon" e a resposta | **Não usar** | A resposta tratou o pedido como busca de produto, traz o mesmo cupom de terceiro e a frase da sugestão para a Cecília |
+
+- **Legenda:** "Conversa de teste com o assistente do Sonar de Ofertas." Os preços da lista são da hora do teste; a legenda diz isso sem data com dia (legenda de foto não leva data).
+- **Texto alternativo:** descreve a pergunta e a lista, sem repetir os preços.
+- **Para a revisora técnica, fora do artigo:** "Quero cupom na Amazon" caiu na busca de produto ("Encontrei 1 opção para cupom na Amazon") em vez de mostrar os cupons da loja.
+- **Cartão de destaque:** a correção do nome está pronta no Redesenho e espera o "pode" do Bruno para o PR. Depois do merge e do deploy, o destaque da H23 pode sair em primeira pessoa do Bruno.
