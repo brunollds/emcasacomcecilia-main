@@ -81,15 +81,15 @@
     "id": "capa",
     "locale": "pt",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-pt.webp",
-    "alt": "Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e o print de uma conversa de teste em que o assistente responde a um pedido de air fryer com uma lista de opções.",
+    "alt": "Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e uma ilustração de um servidor na nuvem ligado a um balão de conversa verde, com um robozinho lendo um tablet ao lado.",
     "linhas": [
       "Agente de IA",
       "no WhatsApp",
       "numa VPS"
     ],
     "titleFontSize": 71,
-    "bytes": 104060,
-    "sha256": "7e09863034eaec29a0d5e8019442ed925136d765ddef247bed2fe5704989485b"
+    "bytes": 63462,
+    "sha256": "5592da08527a051e397bca2078196feaed12631a540a345329238d5ad234f9b5"
   },
   {
     "id": "fluxo",
@@ -105,15 +105,15 @@
     "id": "capa",
     "locale": "en",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-en.webp",
-    "alt": "Cover with the Hostinger logo, the text «AI agent on WhatsApp on a VPS», the SONAR20 code and a screenshot of a test chat in Portuguese where the assistant answers an air fryer request with a list of options.",
+    "alt": "Cover with the Hostinger logo, the text «AI agent on WhatsApp on a VPS», the SONAR20 code and an illustration of a cloud server connected to a green chat bubble, with a small robot reading a tablet beside it.",
     "linhas": [
       "AI agent",
       "on WhatsApp",
       "on a VPS"
     ],
     "titleFontSize": 71,
-    "bytes": 101358,
-    "sha256": "dae27ce6e5a19d553d0c61073105fdb36744b21af336e1f7ffd2d7622aadc7d7"
+    "bytes": 60126,
+    "sha256": "484e57e20d25ff695f54e4a440a6b896b3e0004d0677f404daa66b255852d31e"
   },
   {
     "id": "fluxo",
@@ -129,15 +129,15 @@
     "id": "capa",
     "locale": "es",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-es.webp",
-    "alt": "Portada con el logo de Hostinger, el texto «Agente de IA en WhatsApp en un VPS», el código SONAR20 y una captura de una conversación de prueba en portugués en la que el asistente responde a una búsqueda de freidora de aire con una lista de opciones.",
+    "alt": "Portada con el logo de Hostinger, el texto «Agente de IA en WhatsApp en un VPS», el código SONAR20 y una ilustración de un servidor en la nube conectado a un globo de conversación verde, con un pequeño robot leyendo una tableta al lado.",
     "linhas": [
       "Agente de IA",
       "en WhatsApp",
       "en un VPS"
     ],
     "titleFontSize": 71,
-    "bytes": 103604,
-    "sha256": "bce73f34fc30c1531a5bc7a474232163153ce7ed4ce832482f8962a4bc756f1d"
+    "bytes": 61794,
+    "sha256": "ff01bf42d5f2b6c90fa578cff9859b0086b534c7a8615cf5fa7e100059c1f046"
   },
   {
     "id": "fluxo",
@@ -153,15 +153,15 @@
     "id": "capa",
     "locale": "fr",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-fr.webp",
-    "alt": "Couverture avec le logo de Hostinger, le texte « Agent IA sur WhatsApp sur un VPS », le code SONAR20 et la capture d’une conversation de test en portugais où l’assistant répond à une demande de friteuse sans huile par une liste d’options.",
+    "alt": "Couverture avec le logo de Hostinger, le texte « Agent IA sur WhatsApp sur un VPS », le code SONAR20 et une illustration d’un serveur cloud relié à une bulle de discussion verte, avec un petit robot qui lit une tablette à côté.",
     "linhas": [
       "Agent IA",
       "sur WhatsApp",
       "sur un VPS"
     ],
     "titleFontSize": 67,
-    "bytes": 102012,
-    "sha256": "0a879dfa703661dac153cff112c56fe68d3a71f4b1c7d1b202a72fddef7dc982"
+    "bytes": 60270,
+    "sha256": "2d62b2e5335f1217e0910e41727c09e511ea01d619abe7ef24ea99e1b592463d"
   },
   {
     "id": "fluxo",
@@ -177,15 +177,15 @@
     "id": "capa",
     "locale": "de",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-de.webp",
-    "alt": "Titelbild mit dem Hostinger-Logo, dem Text „KI-Agent auf WhatsApp auf einem VPS“, dem Code SONAR20 und einem Screenshot eines Testchats auf Portugiesisch, in dem der Assistent auf eine Heißluftfritteusen-Anfrage mit einer Liste von Angeboten antwortet.",
+    "alt": "Titelbild mit dem Hostinger-Logo, dem Text „KI-Agent auf WhatsApp auf einem VPS“, dem Code SONAR20 und einer Illustration eines Cloud-Servers, der mit einer grünen Sprechblase verbunden ist, daneben ein kleiner Roboter mit einem Tablet.",
     "linhas": [
       "KI-Agent",
       "auf WhatsApp",
       "auf einem VPS"
     ],
     "titleFontSize": 65,
-    "bytes": 103348,
-    "sha256": "436f07f1e56c942669c49167191a9cd2a4d1c3fdf5eb85b3f9ab7ff9a6b42821"
+    "bytes": 61822,
+    "sha256": "47efd439be0053d86ab67cf9f32bef1fa9111b67b787def889bd05a6b7f82c4a"
   },
   {
     "id": "fluxo",
@@ -201,15 +201,15 @@
     "id": "capa",
     "locale": "it",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-it.webp",
-    "alt": "Copertina con il logo di Hostinger, il testo «Agente IA su WhatsApp su una VPS», il codice SONAR20 e lo screenshot di una chat di prova in portoghese in cui l’assistente risponde a una richiesta di friggitrice ad aria con un elenco di opzioni.",
+    "alt": "Copertina con il logo di Hostinger, il testo «Agente IA su WhatsApp su una VPS», il codice SONAR20 e un’illustrazione di un server cloud collegato a un fumetto verde, con un piccolo robot che legge un tablet accanto.",
     "linhas": [
       "Agente IA",
       "su WhatsApp",
       "su una VPS"
     ],
     "titleFontSize": 73,
-    "bytes": 103190,
-    "sha256": "49361a6a6ca7d6da7c565a7e7a38eefb0c4c5735a93ed1583edf2b53af4c8a46"
+    "bytes": 62420,
+    "sha256": "abf328936f4fb4a7acb96c762d12ba85337ca3e9e0a94b7c66f11da26907173c"
   },
   {
     "id": "fluxo",
@@ -225,15 +225,15 @@
     "id": "capa",
     "locale": "ja",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-ja.webp",
-    "alt": "Hostinger のロゴと「WhatsApp の AI エージェントを VPS で」の文字、SONAR20 のコード、ポルトガル語のテスト会話（エアフライヤーの質問に候補の一覧で答える画面）を載せた表紙。",
+    "alt": "Hostinger のロゴと「WhatsApp の AI エージェントを VPS で」の文字、SONAR20 のコード、緑の吹き出しにつながったクラウドサーバーと、その横でタブレットを読む小さなロボットのイラストを載せた表紙。",
     "linhas": [
       "WhatsApp の",
       "AI エージェント",
       "を VPS で"
     ],
     "titleFontSize": 63,
-    "bytes": 101810,
-    "sha256": "c5169673552551a89b89bf2b86774273ce2b5170f5eaea981d886edc63f9f57e"
+    "bytes": 60300,
+    "sha256": "2eb53d9b04a3dce91f4ada1a18a8d5e2d04e96a5aa99f548f5b9aeea2a24c1e6"
   },
   {
     "id": "fluxo",
@@ -249,15 +249,15 @@
     "id": "capa",
     "locale": "ko",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-ko.webp",
-    "alt": "Hostinger 로고와 “WhatsApp AI 에이전트 VPS에서 운영” 문구, SONAR20 코드, 에어프라이어 요청에 선택지 목록으로 답하는 포르투갈어 테스트 대화 화면이 있는 표지.",
+    "alt": "Hostinger 로고와 “WhatsApp AI 에이전트 VPS에서 운영” 문구, SONAR20 코드, 초록색 말풍선과 연결된 클라우드 서버와 그 옆에서 태블릿을 읽는 작은 로봇 일러스트가 있는 표지.",
     "linhas": [
       "WhatsApp",
       "AI 에이전트",
       "VPS에서 운영"
     ],
     "titleFontSize": 73,
-    "bytes": 103418,
-    "sha256": "b46465fd75af413f042158409cf5870c21163ba5bd9f1e8e1b7b7935321a4797"
+    "bytes": 62746,
+    "sha256": "33e4b7ea76589474064b5b9230c2cd392dfb72d5e107e671d1e20dc3812ff609"
   },
   {
     "id": "fluxo",
@@ -273,15 +273,15 @@
     "id": "capa",
     "locale": "zh-hans",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-zh-hans.webp",
-    "alt": "封面上有 Hostinger 标志、“WhatsApp AI 智能体 跑在 VPS 上”字样、SONAR20 代码，以及一段葡萄牙语测试对话截图：助手用选项列表回答空气炸锅的询问。",
+    "alt": "封面上有 Hostinger 标志、“WhatsApp AI 智能体 跑在 VPS 上”字样、SONAR20 代码，以及一幅插图：云服务器连着一个绿色对话气泡，旁边有个小机器人在看平板。",
     "linhas": [
       "WhatsApp",
       "AI 智能体",
       "跑在 VPS 上"
     ],
     "titleFontSize": 81,
-    "bytes": 105428,
-    "sha256": "539a28c2b9612b5efc25e31fc60bf7c55c9de1678fcb3bb4a6bf625ad1332ed3"
+    "bytes": 63678,
+    "sha256": "5f9091106a5de9bdbff270a2bdfe254890f83aab2c4b0532e6c1afcb175d12eb"
   },
   {
     "id": "fluxo",
@@ -297,15 +297,15 @@
     "id": "capa",
     "locale": "zh-hant",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-zh-hant.webp",
-    "alt": "封面上有 Hostinger 標誌、「WhatsApp AI 代理 架在 VPS 上」字樣、SONAR20 代碼，以及一段葡萄牙語測試對話截圖：助理用選項清單回答氣炸鍋的詢問。",
+    "alt": "封面上有 Hostinger 標誌、「WhatsApp AI 代理 架在 VPS 上」字樣、SONAR20 代碼，以及一幅插圖：雲端伺服器連著一個綠色對話泡泡，旁邊有個小機器人在看平板。",
     "linhas": [
       "WhatsApp",
       "AI 代理",
       "架在 VPS 上"
     ],
     "titleFontSize": 83,
-    "bytes": 102910,
-    "sha256": "520b761eea230d0c91ad0e2cf26560eba0d78bf9aa5fc6651d9047183bfb5edb"
+    "bytes": 61506,
+    "sha256": "35229f5c757fa353d177d7ec2c44476021bb1e3ad4b0025ef6b8a65781f122c5"
   },
   {
     "id": "fluxo",
@@ -321,15 +321,15 @@
     "id": "capa",
     "locale": "ar",
     "arquivo": "out/agente-ia-whatsapp-vps-hostinger-capa-ar.webp",
-    "alt": "غلاف يحمل شعار Hostinger وعبارة «وكيل ذكاء اصطناعي على واتساب على خادم VPS» والرمز SONAR20، مع لقطة شاشة لمحادثة تجريبية بالبرتغالية يرد فيها المساعد على طلب قلاية هوائية بقائمة خيارات.",
+    "alt": "غلاف يحمل شعار Hostinger وعبارة «وكيل ذكاء اصطناعي على واتساب على خادم VPS» والرمز SONAR20، مع رسم لخادم سحابي متصل بفقاعة محادثة خضراء وبجانبه روبوت صغير يقرأ جهازًا لوحيًا.",
     "linhas": [
       "وكيل ذكاء اصطناعي",
       "على واتساب",
       "على خادم VPS"
     ],
     "titleFontSize": 55,
-    "bytes": 99840,
-    "sha256": "666d76c276fe7743d35f5cdda35b4151c9baa03872d5a4a9ace67d96de22538e"
+    "bytes": 58776,
+    "sha256": "19c84a591266e5bcc46db245e791a4aea2cd25d9d33df099978018cd65eb17b0"
   },
   {
     "id": "fluxo",

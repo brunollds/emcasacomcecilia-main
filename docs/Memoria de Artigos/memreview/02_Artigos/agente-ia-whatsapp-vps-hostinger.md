@@ -737,20 +737,20 @@ Duas: "05/12" na legenda da tabela de preço e "14/12" no fim da Black Friday (c
 - **ChatGPT, ficou de fora:** o destaque alternativo (o Bruno já aprovou o outro); a resposta rápida "desde setembro" (o texto diz "roda desde agosto e atende", que a revisão técnica conferiu); a janela de 24 horas grátis da Meta (o briefing tirou esse detalhe por ser volátil demais para 11 idiomas); a frase do Haiku com 85 respostas (o número já está na tabela).
 - **Para o Job 4:** o carrinho é por mercado. Há print do carrinho global em dólar (`carrinho-global-vps-kvm2-24m-sonar20-16877-renova-24m.webp`); nos outros idiomas, sem print de VPS na moeda local, conferir no Job 4 se o `test:review-i18n` aceita a imagem só em parte das versões antes de decidir.
 
-### Capa e imagens (Job 6, 05/12, aguardando a aprovação do Bruno)
+### Capa e imagens (Job 6, 05/12)
 
 Lote `docs/auditoria-capas/lote-20261205-h23/` (folha `FOLHA-H23.jpg`, hashes em `resultados.json`). Arquivos sugeridos em `/images/reviews/hostinger/`:
 
 | Arquivo | Onde | Alt (PT) | Legenda | Origem |
 |---|---|---|---|---|
-| `agente-ia-whatsapp-vps-hostinger-capa-<locale>.webp` (11) | Capa, `imageFit: "contain"` | Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e o print de uma conversa de teste em que o assistente responde a um pedido de air fryer com uma lista de opções. (alts dos 10 idiomas em `textos.json`) | — | Print do Bruno (05/12) + painel do gerador do lote |
+| `agente-ia-whatsapp-vps-hostinger-capa-<locale>.webp` (11) | Capa, `imageFit: "contain"` | Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e uma ilustração de um servidor na nuvem ligado a um balão de conversa verde, com um robozinho lendo um tablet ao lado. (alts dos 10 idiomas em `textos.json`) | — | Ilustração gerada por IA (ChatGPT, 05/12), sem produto nem marca; logo oficial da Hostinger e painel do gerador do lote |
 | `agente-ia-whatsapp-vps-hostinger-print-lista.webp` | "Uma conversa com o agente" | Conversa no WhatsApp em que o assistente responde a um pedido de air fryer com uma lista de opções e preços | Conversa de teste com o assistente do Sonar de Ofertas. Os preços são os da hora do teste. | Print do Bruno (05/12) |
 | `agente-ia-whatsapp-vps-hostinger-print-card.webp` | "Uma conversa com o agente" | Card de oferta no WhatsApp com a foto, o preço e o link do produto, com o nome do cupom borrado | O card que chega depois de escolher a opção 1. | Print do Bruno (05/12), IMPERDIVEL30 borrado |
 | `agente-ia-whatsapp-vps-hostinger-print-cupom.webp` | "O que o agente faz" | Pedido de cupom da Amazon no WhatsApp e a resposta com o link da página de cupons, com o nome do cupom borrado | A função de cupons responde com o link da página de cupons da loja. | Print do Bruno (05/12), NATALPRIME20 borrado |
 | `agente-ia-whatsapp-vps-hostinger-print-carrinho.webp` | "A VPS que eu uso", acima do primeiro botão | Carrinho da Hostinger com o VPS KVM 2 de 24 meses e o cupom SONAR20 aplicado | Carrinho do KVM 2 com o SONAR20, no teste da Black Friday. | Print do carrinho de 29/11 (dossiê da Hostinger) |
 | `agente-ia-whatsapp-vps-hostinger-fluxo-<locale>.webp` (11) | "Como uma mensagem chega e volta" | Desenho do caminho de uma mensagem: a pessoa escreve no WhatsApp, o WAHA avisa o agente por um webhook assinado, o agente consulta a IA e o catálogo do site, e a resposta volta pelo mesmo caminho | Caminho de uma mensagem no agente. | Desenho nosso |
 
-- Os três prints da conversa servem os 11 idiomas (estão em português e em reais; o alt e a legenda das traduções dizem isso). O carrinho é do Brasil: nas traduções, decidir no Job 4 (há o carrinho global em dólar).
+- **Decisões do Bruno (05/12):** a capa com o print da conversa foi recusada (perde o sentido fora do PT); ficou a ilustração 1, do ChatGPT. Os três prints da conversa vão em todos os idiomas (alt e legenda das traduções dizem que a conversa está em português); o carrinho fica só no PT.
 - Sem capa antiga (artigo novo).
 
 ### Achados da conversa de teste (fora do artigo, respondidos pela revisão técnica)

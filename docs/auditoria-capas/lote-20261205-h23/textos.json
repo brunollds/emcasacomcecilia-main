@@ -1,46 +1,442 @@
 {
   "pt": {
-    "capa": { "linhas": ["Agente de IA", "no WhatsApp", "numa VPS"], "destaque": [1], "alt": "Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e o print de uma conversa de teste em que o assistente responde a um pedido de air fryer com uma lista de opções." },
-    "fluxo": { "titulo": "Caminho de uma mensagem", "pessoa": ["Pessoa", "manda a pergunta no WhatsApp"], "waha": ["WAHA", "liga o número ao servidor"], "agente": ["Agente", "confere o aviso e passa pelas travas"], "ia": ["IA", "entende a frase livre"], "catalogo": ["Catálogo do site", "preço, link e estoque"], "seta1": "mensagem", "seta2": "webhook assinado", "volta": "resposta com texto e card, pelo mesmo caminho", "alt": "Desenho do caminho de uma mensagem: a pessoa escreve no WhatsApp, o WAHA avisa o agente por um webhook assinado, o agente consulta a IA e o catálogo do site, e a resposta volta pelo mesmo caminho." }
+    "capa": {
+      "linhas": [
+        "Agente de IA",
+        "no WhatsApp",
+        "numa VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e uma ilustração de um servidor na nuvem ligado a um balão de conversa verde, com um robozinho lendo um tablet ao lado."
+    },
+    "fluxo": {
+      "titulo": "Caminho de uma mensagem",
+      "pessoa": [
+        "Pessoa",
+        "manda a pergunta no WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "liga o número ao servidor"
+      ],
+      "agente": [
+        "Agente",
+        "confere o aviso e passa pelas travas"
+      ],
+      "ia": [
+        "IA",
+        "entende a frase livre"
+      ],
+      "catalogo": [
+        "Catálogo do site",
+        "preço, link e estoque"
+      ],
+      "seta1": "mensagem",
+      "seta2": "webhook assinado",
+      "volta": "resposta com texto e card, pelo mesmo caminho",
+      "alt": "Desenho do caminho de uma mensagem: a pessoa escreve no WhatsApp, o WAHA avisa o agente por um webhook assinado, o agente consulta a IA e o catálogo do site, e a resposta volta pelo mesmo caminho."
+    }
   },
   "en": {
-    "capa": { "linhas": ["AI agent", "on WhatsApp", "on a VPS"], "destaque": [1], "alt": "Cover with the Hostinger logo, the text «AI agent on WhatsApp on a VPS», the SONAR20 code and a screenshot of a test chat in Portuguese where the assistant answers an air fryer request with a list of options." },
-    "fluxo": { "titulo": "How a message travels", "pessoa": ["User", "sends the question on WhatsApp"], "waha": ["WAHA", "connects the number to the server"], "agente": ["Agent", "checks the notice and runs the safeguards"], "ia": ["AI", "understands free-form text"], "catalogo": ["Site catalog", "price, link and stock"], "seta1": "message", "seta2": "signed webhook", "volta": "reply with text and card, back the same way", "alt": "Diagram of a message's path: the user writes on WhatsApp, WAHA notifies the agent through a signed webhook, the agent asks the AI and the site catalog, and the reply goes back the same way." }
+    "capa": {
+      "linhas": [
+        "AI agent",
+        "on WhatsApp",
+        "on a VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Cover with the Hostinger logo, the text «AI agent on WhatsApp on a VPS», the SONAR20 code and an illustration of a cloud server connected to a green chat bubble, with a small robot reading a tablet beside it."
+    },
+    "fluxo": {
+      "titulo": "How a message travels",
+      "pessoa": [
+        "User",
+        "sends the question on WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "connects the number to the server"
+      ],
+      "agente": [
+        "Agent",
+        "checks the notice and runs the safeguards"
+      ],
+      "ia": [
+        "AI",
+        "understands free-form text"
+      ],
+      "catalogo": [
+        "Site catalog",
+        "price, link and stock"
+      ],
+      "seta1": "message",
+      "seta2": "signed webhook",
+      "volta": "reply with text and card, back the same way",
+      "alt": "Diagram of a message's path: the user writes on WhatsApp, WAHA notifies the agent through a signed webhook, the agent asks the AI and the site catalog, and the reply goes back the same way."
+    }
   },
   "es": {
-    "capa": { "linhas": ["Agente de IA", "en WhatsApp", "en un VPS"], "destaque": [1], "alt": "Portada con el logo de Hostinger, el texto «Agente de IA en WhatsApp en un VPS», el código SONAR20 y una captura de una conversación de prueba en portugués en la que el asistente responde a una búsqueda de freidora de aire con una lista de opciones." },
-    "fluxo": { "titulo": "El camino de un mensaje", "pessoa": ["Persona", "envía la pregunta por WhatsApp"], "waha": ["WAHA", "conecta el número al servidor"], "agente": ["Agente", "verifica el aviso y aplica los filtros"], "ia": ["IA", "entiende el texto libre"], "catalogo": ["Catálogo del sitio", "precio, enlace y stock"], "seta1": "mensaje", "seta2": "webhook firmado", "volta": "respuesta con texto y tarjeta, por el mismo camino", "alt": "Diagrama del camino de un mensaje: la persona escribe en WhatsApp, WAHA avisa al agente con un webhook firmado, el agente consulta a la IA y al catálogo del sitio, y la respuesta vuelve por el mismo camino." }
+    "capa": {
+      "linhas": [
+        "Agente de IA",
+        "en WhatsApp",
+        "en un VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Portada con el logo de Hostinger, el texto «Agente de IA en WhatsApp en un VPS», el código SONAR20 y una ilustración de un servidor en la nube conectado a un globo de conversación verde, con un pequeño robot leyendo una tableta al lado."
+    },
+    "fluxo": {
+      "titulo": "El camino de un mensaje",
+      "pessoa": [
+        "Persona",
+        "envía la pregunta por WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "conecta el número al servidor"
+      ],
+      "agente": [
+        "Agente",
+        "verifica el aviso y aplica los filtros"
+      ],
+      "ia": [
+        "IA",
+        "entiende el texto libre"
+      ],
+      "catalogo": [
+        "Catálogo del sitio",
+        "precio, enlace y stock"
+      ],
+      "seta1": "mensaje",
+      "seta2": "webhook firmado",
+      "volta": "respuesta con texto y tarjeta, por el mismo camino",
+      "alt": "Diagrama del camino de un mensaje: la persona escribe en WhatsApp, WAHA avisa al agente con un webhook firmado, el agente consulta a la IA y al catálogo del sitio, y la respuesta vuelve por el mismo camino."
+    }
   },
   "fr": {
-    "capa": { "linhas": ["Agent IA", "sur WhatsApp", "sur un VPS"], "destaque": [1], "alt": "Couverture avec le logo de Hostinger, le texte « Agent IA sur WhatsApp sur un VPS », le code SONAR20 et la capture d’une conversation de test en portugais où l’assistant répond à une demande de friteuse sans huile par une liste d’options." },
-    "fluxo": { "titulo": "Le trajet d’un message", "pessoa": ["Utilisateur", "envoie la question sur WhatsApp"], "waha": ["WAHA", "relie le numéro au serveur"], "agente": ["Agent", "vérifie l’avis et applique les garde-fous"], "ia": ["IA", "comprend le texte libre"], "catalogo": ["Catalogue du site", "prix, lien et stock"], "seta1": "message", "seta2": "webhook signé", "volta": "réponse en texte et en fiche, par le même chemin", "alt": "Schéma du trajet d’un message : l’utilisateur écrit sur WhatsApp, WAHA prévient l’agent par un webhook signé, l’agent interroge l’IA et le catalogue du site, et la réponse repart par le même chemin." }
+    "capa": {
+      "linhas": [
+        "Agent IA",
+        "sur WhatsApp",
+        "sur un VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Couverture avec le logo de Hostinger, le texte « Agent IA sur WhatsApp sur un VPS », le code SONAR20 et une illustration d’un serveur cloud relié à une bulle de discussion verte, avec un petit robot qui lit une tablette à côté."
+    },
+    "fluxo": {
+      "titulo": "Le trajet d’un message",
+      "pessoa": [
+        "Utilisateur",
+        "envoie la question sur WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "relie le numéro au serveur"
+      ],
+      "agente": [
+        "Agent",
+        "vérifie l’avis et applique les garde-fous"
+      ],
+      "ia": [
+        "IA",
+        "comprend le texte libre"
+      ],
+      "catalogo": [
+        "Catalogue du site",
+        "prix, lien et stock"
+      ],
+      "seta1": "message",
+      "seta2": "webhook signé",
+      "volta": "réponse en texte et en fiche, par le même chemin",
+      "alt": "Schéma du trajet d’un message : l’utilisateur écrit sur WhatsApp, WAHA prévient l’agent par un webhook signé, l’agent interroge l’IA et le catalogue du site, et la réponse repart par le même chemin."
+    }
   },
   "de": {
-    "capa": { "linhas": ["KI-Agent", "auf WhatsApp", "auf einem VPS"], "destaque": [1], "alt": "Titelbild mit dem Hostinger-Logo, dem Text „KI-Agent auf WhatsApp auf einem VPS“, dem Code SONAR20 und einem Screenshot eines Testchats auf Portugiesisch, in dem der Assistent auf eine Heißluftfritteusen-Anfrage mit einer Liste von Angeboten antwortet." },
-    "fluxo": { "titulo": "Der Weg einer Nachricht", "pessoa": ["Nutzer", "schickt die Frage per WhatsApp"], "waha": ["WAHA", "verbindet die Nummer mit dem Server"], "agente": ["Agent", "prüft die Meldung und die Schutzregeln"], "ia": ["KI", "versteht freien Text"], "catalogo": ["Katalog der Website", "Preis, Link und Bestand"], "seta1": "Nachricht", "seta2": "signierter Webhook", "volta": "Antwort mit Text und Karte, auf demselben Weg zurück", "alt": "Diagramm des Wegs einer Nachricht: Der Nutzer schreibt auf WhatsApp, WAHA benachrichtigt den Agenten über einen signierten Webhook, der Agent fragt die KI und den Katalog der Website, und die Antwort geht auf demselben Weg zurück." }
+    "capa": {
+      "linhas": [
+        "KI-Agent",
+        "auf WhatsApp",
+        "auf einem VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Titelbild mit dem Hostinger-Logo, dem Text „KI-Agent auf WhatsApp auf einem VPS“, dem Code SONAR20 und einer Illustration eines Cloud-Servers, der mit einer grünen Sprechblase verbunden ist, daneben ein kleiner Roboter mit einem Tablet."
+    },
+    "fluxo": {
+      "titulo": "Der Weg einer Nachricht",
+      "pessoa": [
+        "Nutzer",
+        "schickt die Frage per WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "verbindet die Nummer mit dem Server"
+      ],
+      "agente": [
+        "Agent",
+        "prüft die Meldung und die Schutzregeln"
+      ],
+      "ia": [
+        "KI",
+        "versteht freien Text"
+      ],
+      "catalogo": [
+        "Katalog der Website",
+        "Preis, Link und Bestand"
+      ],
+      "seta1": "Nachricht",
+      "seta2": "signierter Webhook",
+      "volta": "Antwort mit Text und Karte, auf demselben Weg zurück",
+      "alt": "Diagramm des Wegs einer Nachricht: Der Nutzer schreibt auf WhatsApp, WAHA benachrichtigt den Agenten über einen signierten Webhook, der Agent fragt die KI und den Katalog der Website, und die Antwort geht auf demselben Weg zurück."
+    }
   },
   "it": {
-    "capa": { "linhas": ["Agente IA", "su WhatsApp", "su una VPS"], "destaque": [1], "alt": "Copertina con il logo di Hostinger, il testo «Agente IA su WhatsApp su una VPS», il codice SONAR20 e lo screenshot di una chat di prova in portoghese in cui l’assistente risponde a una richiesta di friggitrice ad aria con un elenco di opzioni." },
-    "fluxo": { "titulo": "Il percorso di un messaggio", "pessoa": ["Utente", "invia la domanda su WhatsApp"], "waha": ["WAHA", "collega il numero al server"], "agente": ["Agente", "verifica l’avviso e applica i controlli"], "ia": ["IA", "capisce il testo libero"], "catalogo": ["Catalogo del sito", "prezzo, link e disponibilità"], "seta1": "messaggio", "seta2": "webhook firmato", "volta": "risposta con testo e scheda, sullo stesso percorso", "alt": "Schema del percorso di un messaggio: l’utente scrive su WhatsApp, WAHA avvisa l’agente con un webhook firmato, l’agente interroga l’IA e il catalogo del sito, e la risposta torna sullo stesso percorso." }
+    "capa": {
+      "linhas": [
+        "Agente IA",
+        "su WhatsApp",
+        "su una VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Copertina con il logo di Hostinger, il testo «Agente IA su WhatsApp su una VPS», il codice SONAR20 e un’illustrazione di un server cloud collegato a un fumetto verde, con un piccolo robot che legge un tablet accanto."
+    },
+    "fluxo": {
+      "titulo": "Il percorso di un messaggio",
+      "pessoa": [
+        "Utente",
+        "invia la domanda su WhatsApp"
+      ],
+      "waha": [
+        "WAHA",
+        "collega il numero al server"
+      ],
+      "agente": [
+        "Agente",
+        "verifica l’avviso e applica i controlli"
+      ],
+      "ia": [
+        "IA",
+        "capisce il testo libero"
+      ],
+      "catalogo": [
+        "Catalogo del sito",
+        "prezzo, link e disponibilità"
+      ],
+      "seta1": "messaggio",
+      "seta2": "webhook firmato",
+      "volta": "risposta con testo e scheda, sullo stesso percorso",
+      "alt": "Schema del percorso di un messaggio: l’utente scrive su WhatsApp, WAHA avvisa l’agente con un webhook firmato, l’agente interroga l’IA e il catalogo del sito, e la risposta torna sullo stesso percorso."
+    }
   },
   "ja": {
-    "capa": { "linhas": ["WhatsApp の", "AI エージェント", "を VPS で"], "destaque": [1], "alt": "Hostinger のロゴと「WhatsApp の AI エージェントを VPS で」の文字、SONAR20 のコード、ポルトガル語のテスト会話（エアフライヤーの質問に候補の一覧で答える画面）を載せた表紙。" },
-    "fluxo": { "titulo": "メッセージの流れ", "pessoa": ["ユーザー", "WhatsApp で質問を送る"], "waha": ["WAHA", "番号をサーバーにつなぐ"], "agente": ["エージェント", "通知を確認し、安全チェックを通す"], "ia": ["AI", "自由な文章を理解する"], "catalogo": ["サイトのカタログ", "価格・リンク・在庫"], "seta1": "メッセージ", "seta2": "署名付き Webhook", "volta": "テキストとカードの返信が同じ道を戻る", "alt": "メッセージの流れの図：ユーザーが WhatsApp で送信し、WAHA が署名付き Webhook でエージェントに知らせ、エージェントが AI とサイトのカタログに問い合わせ、返信が同じ道を戻る。" }
+    "capa": {
+      "linhas": [
+        "WhatsApp の",
+        "AI エージェント",
+        "を VPS で"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Hostinger のロゴと「WhatsApp の AI エージェントを VPS で」の文字、SONAR20 のコード、緑の吹き出しにつながったクラウドサーバーと、その横でタブレットを読む小さなロボットのイラストを載せた表紙。"
+    },
+    "fluxo": {
+      "titulo": "メッセージの流れ",
+      "pessoa": [
+        "ユーザー",
+        "WhatsApp で質問を送る"
+      ],
+      "waha": [
+        "WAHA",
+        "番号をサーバーにつなぐ"
+      ],
+      "agente": [
+        "エージェント",
+        "通知を確認し、安全チェックを通す"
+      ],
+      "ia": [
+        "AI",
+        "自由な文章を理解する"
+      ],
+      "catalogo": [
+        "サイトのカタログ",
+        "価格・リンク・在庫"
+      ],
+      "seta1": "メッセージ",
+      "seta2": "署名付き Webhook",
+      "volta": "テキストとカードの返信が同じ道を戻る",
+      "alt": "メッセージの流れの図：ユーザーが WhatsApp で送信し、WAHA が署名付き Webhook でエージェントに知らせ、エージェントが AI とサイトのカタログに問い合わせ、返信が同じ道を戻る。"
+    }
   },
   "ko": {
-    "capa": { "linhas": ["WhatsApp", "AI 에이전트", "VPS에서 운영"], "destaque": [1], "alt": "Hostinger 로고와 “WhatsApp AI 에이전트 VPS에서 운영” 문구, SONAR20 코드, 에어프라이어 요청에 선택지 목록으로 답하는 포르투갈어 테스트 대화 화면이 있는 표지." },
-    "fluxo": { "titulo": "메시지가 오가는 길", "pessoa": ["사용자", "WhatsApp으로 질문을 보냄"], "waha": ["WAHA", "번호를 서버에 연결"], "agente": ["에이전트", "알림을 확인하고 안전 장치를 거침"], "ia": ["AI", "자유로운 문장을 이해"], "catalogo": ["사이트 카탈로그", "가격, 링크, 재고"], "seta1": "메시지", "seta2": "서명된 웹훅", "volta": "텍스트와 카드로 된 답장이 같은 길로 돌아감", "alt": "메시지 흐름도: 사용자가 WhatsApp에 쓰면 WAHA가 서명된 웹훅으로 에이전트에 알리고, 에이전트가 AI와 사이트 카탈로그를 조회한 뒤 답장이 같은 길로 돌아간다." }
+    "capa": {
+      "linhas": [
+        "WhatsApp",
+        "AI 에이전트",
+        "VPS에서 운영"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "Hostinger 로고와 “WhatsApp AI 에이전트 VPS에서 운영” 문구, SONAR20 코드, 초록색 말풍선과 연결된 클라우드 서버와 그 옆에서 태블릿을 읽는 작은 로봇 일러스트가 있는 표지."
+    },
+    "fluxo": {
+      "titulo": "메시지가 오가는 길",
+      "pessoa": [
+        "사용자",
+        "WhatsApp으로 질문을 보냄"
+      ],
+      "waha": [
+        "WAHA",
+        "번호를 서버에 연결"
+      ],
+      "agente": [
+        "에이전트",
+        "알림을 확인하고 안전 장치를 거침"
+      ],
+      "ia": [
+        "AI",
+        "자유로운 문장을 이해"
+      ],
+      "catalogo": [
+        "사이트 카탈로그",
+        "가격, 링크, 재고"
+      ],
+      "seta1": "메시지",
+      "seta2": "서명된 웹훅",
+      "volta": "텍스트와 카드로 된 답장이 같은 길로 돌아감",
+      "alt": "메시지 흐름도: 사용자가 WhatsApp에 쓰면 WAHA가 서명된 웹훅으로 에이전트에 알리고, 에이전트가 AI와 사이트 카탈로그를 조회한 뒤 답장이 같은 길로 돌아간다."
+    }
   },
   "zh-hans": {
-    "capa": { "linhas": ["WhatsApp", "AI 智能体", "跑在 VPS 上"], "destaque": [1], "alt": "封面上有 Hostinger 标志、“WhatsApp AI 智能体 跑在 VPS 上”字样、SONAR20 代码，以及一段葡萄牙语测试对话截图：助手用选项列表回答空气炸锅的询问。" },
-    "fluxo": { "titulo": "一条消息的路径", "pessoa": ["用户", "在 WhatsApp 发送问题"], "waha": ["WAHA", "把号码连到服务器"], "agente": ["智能体", "核对通知并通过安全检查"], "ia": ["AI", "理解自由输入的句子"], "catalogo": ["网站商品目录", "价格、链接和库存"], "seta1": "消息", "seta2": "签名 Webhook", "volta": "文字和卡片回复沿原路返回", "alt": "一条消息的路径图：用户在 WhatsApp 发消息，WAHA 通过签名 Webhook 通知智能体，智能体查询 AI 和网站商品目录，回复沿原路返回。" }
+    "capa": {
+      "linhas": [
+        "WhatsApp",
+        "AI 智能体",
+        "跑在 VPS 上"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "封面上有 Hostinger 标志、“WhatsApp AI 智能体 跑在 VPS 上”字样、SONAR20 代码，以及一幅插图：云服务器连着一个绿色对话气泡，旁边有个小机器人在看平板。"
+    },
+    "fluxo": {
+      "titulo": "一条消息的路径",
+      "pessoa": [
+        "用户",
+        "在 WhatsApp 发送问题"
+      ],
+      "waha": [
+        "WAHA",
+        "把号码连到服务器"
+      ],
+      "agente": [
+        "智能体",
+        "核对通知并通过安全检查"
+      ],
+      "ia": [
+        "AI",
+        "理解自由输入的句子"
+      ],
+      "catalogo": [
+        "网站商品目录",
+        "价格、链接和库存"
+      ],
+      "seta1": "消息",
+      "seta2": "签名 Webhook",
+      "volta": "文字和卡片回复沿原路返回",
+      "alt": "一条消息的路径图：用户在 WhatsApp 发消息，WAHA 通过签名 Webhook 通知智能体，智能体查询 AI 和网站商品目录，回复沿原路返回。"
+    }
   },
   "zh-hant": {
-    "capa": { "linhas": ["WhatsApp", "AI 代理", "架在 VPS 上"], "destaque": [1], "alt": "封面上有 Hostinger 標誌、「WhatsApp AI 代理 架在 VPS 上」字樣、SONAR20 代碼，以及一段葡萄牙語測試對話截圖：助理用選項清單回答氣炸鍋的詢問。" },
-    "fluxo": { "titulo": "一則訊息的路徑", "pessoa": ["使用者", "在 WhatsApp 傳送問題"], "waha": ["WAHA", "把號碼連到伺服器"], "agente": ["代理", "核對通知並通過安全檢查"], "ia": ["AI", "理解自由輸入的句子"], "catalogo": ["網站商品目錄", "價格、連結和庫存"], "seta1": "訊息", "seta2": "簽章 Webhook", "volta": "文字和卡片回覆沿原路返回", "alt": "一則訊息的路徑圖：使用者在 WhatsApp 傳訊息，WAHA 以簽章 Webhook 通知代理，代理查詢 AI 和網站商品目錄，回覆沿原路返回。" }
+    "capa": {
+      "linhas": [
+        "WhatsApp",
+        "AI 代理",
+        "架在 VPS 上"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "封面上有 Hostinger 標誌、「WhatsApp AI 代理 架在 VPS 上」字樣、SONAR20 代碼，以及一幅插圖：雲端伺服器連著一個綠色對話泡泡，旁邊有個小機器人在看平板。"
+    },
+    "fluxo": {
+      "titulo": "一則訊息的路徑",
+      "pessoa": [
+        "使用者",
+        "在 WhatsApp 傳送問題"
+      ],
+      "waha": [
+        "WAHA",
+        "把號碼連到伺服器"
+      ],
+      "agente": [
+        "代理",
+        "核對通知並通過安全檢查"
+      ],
+      "ia": [
+        "AI",
+        "理解自由輸入的句子"
+      ],
+      "catalogo": [
+        "網站商品目錄",
+        "價格、連結和庫存"
+      ],
+      "seta1": "訊息",
+      "seta2": "簽章 Webhook",
+      "volta": "文字和卡片回覆沿原路返回",
+      "alt": "一則訊息的路徑圖：使用者在 WhatsApp 傳訊息，WAHA 以簽章 Webhook 通知代理，代理查詢 AI 和網站商品目錄，回覆沿原路返回。"
+    }
   },
   "ar": {
-    "capa": { "linhas": ["وكيل ذكاء اصطناعي", "على واتساب", "على خادم VPS"], "destaque": [1], "alt": "غلاف يحمل شعار Hostinger وعبارة «وكيل ذكاء اصطناعي على واتساب على خادم VPS» والرمز SONAR20، مع لقطة شاشة لمحادثة تجريبية بالبرتغالية يرد فيها المساعد على طلب قلاية هوائية بقائمة خيارات." },
-    "fluxo": { "titulo": "مسار الرسالة", "pessoa": ["المستخدم", "يرسل السؤال عبر واتساب"], "waha": ["WAHA", "يربط الرقم بالخادم"], "agente": ["الوكيل", "يتحقق من الإشعار ويطبق الضوابط"], "ia": ["الذكاء الاصطناعي", "يفهم النص الحر"], "catalogo": ["كتالوج الموقع", "السعر والرابط والمخزون"], "seta1": "رسالة", "seta2": "Webhook موقّع", "volta": "رد بنص وبطاقة يعود من الطريق نفسه", "alt": "رسم يوضح مسار الرسالة: يكتب المستخدم على واتساب، فيبلغ WAHA الوكيل عبر Webhook موقّع، ويستعلم الوكيل من الذكاء الاصطناعي وكتالوج الموقع، ثم يعود الرد من الطريق نفسه." }
+    "capa": {
+      "linhas": [
+        "وكيل ذكاء اصطناعي",
+        "على واتساب",
+        "على خادم VPS"
+      ],
+      "destaque": [
+        1
+      ],
+      "alt": "غلاف يحمل شعار Hostinger وعبارة «وكيل ذكاء اصطناعي على واتساب على خادم VPS» والرمز SONAR20، مع رسم لخادم سحابي متصل بفقاعة محادثة خضراء وبجانبه روبوت صغير يقرأ جهازًا لوحيًا."
+    },
+    "fluxo": {
+      "titulo": "مسار الرسالة",
+      "pessoa": [
+        "المستخدم",
+        "يرسل السؤال عبر واتساب"
+      ],
+      "waha": [
+        "WAHA",
+        "يربط الرقم بالخادم"
+      ],
+      "agente": [
+        "الوكيل",
+        "يتحقق من الإشعار ويطبق الضوابط"
+      ],
+      "ia": [
+        "الذكاء الاصطناعي",
+        "يفهم النص الحر"
+      ],
+      "catalogo": [
+        "كتالوج الموقع",
+        "السعر والرابط والمخزون"
+      ],
+      "seta1": "رسالة",
+      "seta2": "Webhook موقّع",
+      "volta": "رد بنص وبطاقة يعود من الطريق نفسه",
+      "alt": "رسم يوضح مسار الرسالة: يكتب المستخدم على واتساب، فيبلغ WAHA الوكيل عبر Webhook موقّع، ويستعلم الوكيل من الذكاء الاصطناعي وكتالوج الموقع، ثم يعود الرد من الطريق نفسه."
+    }
   }
 }

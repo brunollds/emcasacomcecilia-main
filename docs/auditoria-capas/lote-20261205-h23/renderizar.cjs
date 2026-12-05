@@ -55,10 +55,18 @@ async function glyph(text, locale, size, color) {
     .png().toBuffer({ resolveWithObject: true });
 }
 
-// A foto da capa: o print da lista, do cabeçalho da conversa até o item 3, no tamanho do lado direito.
-async function coverPhoto() {
-  return sharp(path.join(root, prints.lista.src)).extract({ left: 0, top: 120, width: 1080, height: 926 })
-    .resize(1050, 900, { fit: 'cover', position: 'top' }).removeAlpha().png().toBuffer();
+// A ilustração da capa (gerada por IA, sem produto nem marca), recortada em 7:6 para o lado direito do painel.
+// [left, top, width, height] em torno do conjunto servidor, balão e robô.
+const ilustracoes = {
+  chatgpt: { src: 'fontes/h23-ilustracao-chatgpt.png', crop: [281, 0, 1098, 941] },
+  'gemini-1': { src: 'fontes/gemini-candidata-1.png', crop: [430, 90, 1120, 960] },
+  'gemini-2': { src: 'fontes/gemini-candidata-2.png', crop: [417, 70, 1120, 960] },
+};
+const ILUSTRACAO = process.env.H23_ILUSTRACAO || 'chatgpt';
+async function coverPhoto(id = ILUSTRACAO) {
+  const { src, crop: [left, top, width, height] } = ilustracoes[id];
+  return sharp(path.join(root, src)).extract({ left, top, width, height })
+    .resize(1050, 900, { fit: 'cover' }).removeAlpha().png().toBuffer();
 }
 
 async function renderCover(locale, t, logo, picture) {
@@ -133,6 +141,14 @@ async function main() {
   fs.mkdirSync(path.join(root, 'out'), { recursive: true });
   const logo = await sharp(path.join(root, 'fontes/logo-hostinger.webp')).trim()
     .resize(260, 70, { fit: 'contain', background: { r: 255, g: 255, b: 255, alpha: 0 } }).png().toBuffer();
+  if (process.argv.includes('--candidatas')) {
+    fs.mkdirSync(path.join(root, 'out-candidatas'), { recursive: true });
+    for (const id of Object.keys(ilustracoes)) {
+      const r = await renderCover('pt', textos.pt, logo, await coverPhoto(id));
+      fs.renameSync(path.join(root, r.arquivo), path.join(root, 'out-candidatas', `capa-pt-${id}.webp`));
+    }
+    return console.log('candidatas em out-candidatas/');
+  }
   const picture = await coverPhoto();
   const results = [];
   for (const id of Object.keys(prints)) results.push(await printBody(id));

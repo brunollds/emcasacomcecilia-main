@@ -12,7 +12,7 @@ const corpo = [
   ['1', 'Uma conversa com o agente', `${S}-print-lista.webp`, 'Conversa no WhatsApp em que o assistente responde a um pedido de air fryer com uma lista de opções e preços', 'Conversa de teste com o assistente do Sonar de Ofertas. Os preços são os da hora do teste.', 'Print do Bruno (05/12); sem a barra de status, o campo de mensagem e a foto cortada no fim'],
   ['2', 'Uma conversa com o agente', `${S}-print-card.webp`, 'Card de oferta no WhatsApp com a foto, o preço e o link do produto, com o nome do cupom borrado', 'O card que chega depois de escolher a opção 1.', 'Print do Bruno (05/12); IMPERDIVEL30 borrado; corte antes de "Quero cupom na Amazon"'],
   ['3', 'O que o agente faz', `${S}-print-cupom.webp`, 'Pedido de cupom da Amazon no WhatsApp e a resposta com o link da página de cupons, com o nome do cupom borrado', 'A função de cupons responde com o link da página de cupons da loja.', 'Print do Bruno (05/12); a partir de "Tem cupom da Amazon?"; NATALPRIME20 borrado'],
-  ['4', 'A VPS que eu uso (acima do primeiro botão)', `${S}-print-carrinho.webp`, 'Carrinho da Hostinger com o VPS KVM 2 de 24 meses e o cupom SONAR20 aplicado', 'Carrinho do KVM 2 com o SONAR20, no teste da Black Friday.', 'Print do carrinho de 29/11 (dossiê da Hostinger); só o plano, o resumo e o cupom, sem a tarja preta da base'],
+  ['4', 'A VPS que eu uso (acima do primeiro botão), só no PT', `${S}-print-carrinho.webp`, 'Carrinho da Hostinger com o VPS KVM 2 de 24 meses e o cupom SONAR20 aplicado', 'Carrinho do KVM 2 com o SONAR20, no teste da Black Friday.', 'Print do carrinho de 29/11 (dossiê da Hostinger); só o plano, o resumo e o cupom, sem a tarja preta da base'],
   ['5', 'Como uma mensagem chega e volta', `${S}-fluxo-pt.webp`, 'Desenho do caminho de uma mensagem: a pessoa escreve no WhatsApp, o WAHA avisa o agente por um webhook assinado, o agente consulta a IA e o catálogo do site, e a resposta volta pelo mesmo caminho', 'Caminho de uma mensagem no agente.', 'Desenho nosso, um por idioma; sem nome de contêiner, porta ou endereço'],
 ];
 const html = `<!doctype html><meta charset="utf-8"><style>
@@ -26,9 +26,9 @@ body{margin:0;width:1600px;background:#f4efe4;font-family:'Segoe UI',sans-serif;
 .n{font-size:26px;font-weight:800} dt{font-weight:700;font-size:18px;margin-top:10px} dd{margin:2px 0 0;font-size:19px}
 </style><div class="w">
 <h1>H23 · Agente de IA no WhatsApp numa VPS da Hostinger · Job 6 (05/12/2026)</h1>
-<p>Capa nova (artigo novo, sem capa antiga). Painel lateral, 1600 × 900, chamada por idioma, logo da Hostinger e SONAR20. Foto: o print da conversa de teste do Bruno (não repete nenhuma capa da Hostinger). <b>imageFit: "contain"</b> para o Job 4.</p>
+<p>Capa nova (artigo novo, sem capa antiga). Painel lateral, 1600 × 900, chamada por idioma, logo da Hostinger e SONAR20. Ilustração gerada pelo ChatGPT (05/12), sem produto, texto nem marca; escolhida pelo Bruno entre 3 candidatas. <b>imageFit: "contain"</b> para o Job 4.</p>
 <h2>Capa PT</h2><div class="big"><img src="${img(`${S}-capa-pt.webp`)}"></div>
-<p><b>Alt:</b> Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e o print de uma conversa de teste em que o assistente responde a um pedido de air fryer com uma lista de opções.</p>
+<p><b>Alt:</b> Capa com o logo da Hostinger, o texto «Agente de IA no WhatsApp numa VPS», o código SONAR20 e uma ilustração de um servidor na nuvem ligado a um balão de conversa verde, com um robozinho lendo um tablet ao lado.</p>
 <h2>Capas dos outros 10 idiomas (mesma foto, chamada traduzida)</h2>
 <div class="grid">${outros.map((l) => `<figure><img src="${img(`${S}-capa-${l}.webp`)}"><figcaption>${l}</figcaption></figure>`).join('')}</div>
 <h2>Imagens do corpo (PT)</h2>
