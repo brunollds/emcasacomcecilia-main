@@ -218,7 +218,8 @@ Para cada oferta ativa, reconferir:
   - exceções do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
     60 caracteres e cerca de 708 px, e o corte comeria o percentual; a Cola e Decora também (#1671 -> #1677,
     05/12/2026): com o mês o título ia a cerca de 656 px, e sem ele fica em 545 px, com o código e os 10% juntos;
-    e a BAW (05/12/2026): 613 px com o mês, 502 px sem;
+    a BAW (05/12/2026), 613 px com o mês e 502 px sem;
+    e a Simple Organic (05/12/2026), 679 px com o mês e 568 px sem;
   - lojas de mecânica própria (YesStyle, SHEIN, Lejour, Starlink, Magalu, Temu, AliExpress e Proton) têm
     título próprio, fora dessa ordem.
 
@@ -356,7 +357,7 @@ Ficaram sem dado, por leitura que não fechou. Reler na rodada de 01/12/2026:
   no ar, e Probiótica, Max Titanium, Mais Mu, Black Skull, Toda Up e Dr. Peanut mandam conferir o carrinho:
   testar na semana da Black Friday e trocar a resposta pelo resultado. O guia `black-friday-<loja>` responde a
   mesma coisa pela pergunta com o código; mudou um, conferir o outro.
-- **Parcelamento:** Max Titanium (3x sem juros no produto, 6x na descrição da página), Dr. Peanut ("em até 4x",
+- **Parcelamento:** Max Titanium (até 6x sem juros, com as parcelas conforme o valor do produto; no `paymentPerks` desde 05/12), Dr. Peanut ("em até 4x",
   sem dizer se é sem juros), Toda Up, Skelt, Dolce Gusto, Insider, Let's Eat It, I Wanna Sleep, HolyFoods e Magalu.
 - **Frete:** I Wanna Sleep (R$ 150 na central de ajuda, R$ 399 na home), Toda Up (faixa de campanha com frete grátis
   em todos os pedidos) e Nestlé Nutre (R$ 200 na home, em campanha). Na Belive, a página de regras de frete põe o RJ
