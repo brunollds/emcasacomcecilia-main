@@ -18,7 +18,7 @@
   "metaDescription": "DREMCASACOMCECILIA (10%) na Dr. Peanut e CECILIA (10%) na La Ganexa: qual pasta de amendoim escolher pelo rótulo e pelo preço por 100 g.",
   "publishedAt": "25 de outubro de 2026",
   "publishedAtISO": "2026-10-25",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-v3.webp",
@@ -402,6 +402,9 @@
           "href": "https://lojalaganexa.com.br/products/copia-de-leitinho-com-whey-protein",
           "store": "la-ganexa"
         }
+      ],
+      "postParagraphs": [
+        "Para ver como a Dr. Peanut se posiciona pelo rótulo e pelo preço por 100 g diante de outras duas marcas buscadas em pastas integrais e com whey, confira [Dr. Peanut ou Power One](/reviews/dr-peanut-ou-power-one) e [Dr. Peanut ou Growth](/reviews/dr-peanut-ou-growth)."
       ]
     },
     {
@@ -482,6 +485,12 @@
     },
     {
       "slug": "cupom-la-ganexa-como-usar"
+    },
+    {
+      "slug": "dr-peanut-ou-power-one"
+    },
+    {
+      "slug": "dr-peanut-ou-growth"
     }
   ]
 }

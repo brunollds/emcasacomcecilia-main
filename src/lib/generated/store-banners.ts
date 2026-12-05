@@ -181,7 +181,7 @@ export const storeBannersData: StoreBanner[] = [
     "id": "dr-peanut-assinatura-doctor-2026",
     "affiliate": "dr-peanut",
     "slot": "end",
-    "href": "https://www.drpeanut.com.br/",
+    "href": "https://www.drpeanut.com.br/assinaturapro",
     "art": {
       "kind": "tag",
       "value": "20%"
@@ -194,11 +194,11 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"até 20% OFF, Assinatura Doctor\") e /assinaturapro, lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Botão ASSINE do topo de drpeanut.com.br e página /assinaturapro (\"até 20% OFF\" nas pastas de 250 g), reconferidos no navegador em 05/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-05"
   },
   {
-    "id": "dr-peanut-comprou-ganhou-2026",
+    "id": "dr-peanut-natal-2026",
     "affiliate": "dr-peanut",
     "slot": "mid",
     "href": "https://www.drpeanut.com.br/",
@@ -207,13 +207,13 @@ export const storeBannersData: StoreBanner[] = [
     },
     "copy": {
       "pt": {
-        "headline": "Comprou, ganhou na Dr. Peanut: 3 alfajores na compra de pasta de 600 g",
-        "text": "Campanha da própria Dr. Peanut, para pastas de 600 g de qualquer sabor e enquanto durar o estoque. As condições aparecem no site da loja.",
+        "headline": "Natal na Dr. Peanut: Leve 8, Pague 5 + 3 brindes",
+        "text": "Campanha da própria Dr. Peanut: brindes de 1 alfajor, 1 wafer e 1 pasta sujeitos à disponibilidade em estoque. As condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou: 3 alfajores em compras de Dr. Peanut 600g\", brindes sujeitos ao estoque), lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
+    "source": "Carrossel da home de drpeanut.com.br (\"O Natal já tem sabor garantido! Leve 8 Pague 5 — Brindes: 1 alfajor + 1 wafer + 1 pasta\", sabores dos brindes conforme disponibilidade em estoque), lido no navegador em 05/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "hostinger-black-friday-2026",

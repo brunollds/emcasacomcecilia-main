@@ -17,7 +17,7 @@
   "metaDescription": "O DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut: a pasta de amendoim, o whey e os snacks pelo rótulo, o preço por 100 g e para quem a marca compensa.",
   "publishedAt": "3 de novembro de 2026",
   "publishedAtISO": "2026-11-03",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/dr-peanut/dr-peanut-e-boa-capa-v2.webp",
@@ -89,7 +89,7 @@
       },
       "postParagraphs": [
         "Conta nossa: pelo preço de venda e pelo peso do pote, o de 600 g sai cerca de 4% mais barato por 100 g que o de 250 g, e os combos de 2 a 5 potes e a assinatura baixam mais. O cupom entra em cima do preço de venda do dia.",
-        "Serve para quem quer pasta de amendoim com proteína do soro e sem açúcar adicionado, e escolhe o sabor pelo poliol. Não escolha se você precisa evitar lactose ou quer pasta só de amendoim: a loja não vende versão sem lactose nem pasta de um ingrediente só."
+        "Serve para quem quer pasta de amendoim com proteína do soro e sem açúcar adicionado, e escolhe o sabor pelo poliol. Não escolha se você precisa evitar lactose ou quer pasta só de amendoim: a loja não vende versão sem lactose nem pasta de um ingrediente só — nesses cenários, compare nos guias [Dr. Peanut ou Power One](/reviews/dr-peanut-ou-power-one), [Dr. Peanut ou Growth](/reviews/dr-peanut-ou-growth) e [Dr. Peanut ou La Ganexa](/reviews/dr-peanut-ou-la-ganexa)."
       ],
       "images": [
         {
@@ -282,6 +282,12 @@
     },
     {
       "slug": "dr-peanut-e-confiavel"
+    },
+    {
+      "slug": "dr-peanut-ou-power-one"
+    },
+    {
+      "slug": "dr-peanut-ou-growth"
     }
   ]
 }

@@ -1,0 +1,126 @@
+{
+  "collectedAt": "2026-12-05T19:44-20:00-03:00",
+  "partner": "dr-peanut",
+  "coupon": "DREMCASACOMCECILIA",
+  "discount": "10% OFF linear",
+  "storefront": {
+    "doctorNovemberActive": false,
+    "natalHeroActive": true,
+    "heroSlide1": "O Natal já tem sabor garantido! Leve 8 Pague 5 — Brindes: 1 alfajor + 1 wafer + 1 pasta (sabores sujeitos ao estoque)",
+    "comprouGanhou3AlfajoresOnlyInDedicatedCombos": true,
+    "assinaturaDoctorUrl": "https://www.drpeanut.com.br/assinaturapro",
+    "freeShippingPostDiscount": {
+      "Sul_Sudeste_SP": 149.9,
+      "CentroOeste_Norte_Nordeste": 199.9
+    },
+    "pixAdditionalPct": 3,
+    "maxInstallmentsNoInterest": 4
+  },
+  "catalog0512": {
+    "pasta250g_8sabores": 25.89,
+    "pasta600g_11sabores": 59.89,
+    "comboFavoritos3x250g": 68.35,
+    "combo2x600g": 110.2,
+    "combo3x600g": 158.11,
+    "combo4x600g": 203.63,
+    "combo5x600g": 252.42,
+    "comboLeve8Pague5_250g": 129.45,
+    "alfajor35g": 12.99,
+    "doctorWafer25g": 11.46,
+    "doctorBar8x62g": 122.03,
+    "wheyDrPeanut900g_5sabores": 224.39,
+    "doctorBarSpeculoos62gTable": {
+      "kcal": 250,
+      "carbs_g": 22,
+      "totalSugars_g": 0.9,
+      "addedSugars_g": 0.1,
+      "polyols_g": 12,
+      "protein_g": 21,
+      "totalFat_g": 11,
+      "satFat_g": 5.6,
+      "fiber_g": 1.3,
+      "sodium_mg": 95
+    }
+  },
+  "vtexCartTests": {
+    "multicategory5Items": {
+      "subtotal": 178.58,
+      "discount": -17.87,
+      "shippingSP": 0.0,
+      "total": 160.71,
+      "giftKept": "Kit 2 Doctor Wafer Cookies & Cream 25g",
+      "threeAlfajoresOnStandalone600g": false
+    },
+    "floor6x250g": {
+      "subtotal": 155.34,
+      "discount": -15.54,
+      "postCouponProducts": 139.8,
+      "shippingSP": 14.28,
+      "total": 154.08,
+      "giftKept": "Kit 2 Doctor Wafer Cookies & Cream 25g"
+    }
+  },
+  "reclameAqui": {
+    "6m_jun_nov_2026": {
+      "status": "Boa",
+      "score": 7.9,
+      "received": 47,
+      "answeredPct": 91.5,
+      "waiting": 4,
+      "evaluated": 30,
+      "solvedPct": 90.0,
+      "wouldReturnPct": 66.7,
+      "consumerGrade": 6.87,
+      "avgReply": "11 dias e 6 horas",
+      "verifiedPurchaseGrade": "4.7/5 (96 avaliações)"
+    },
+    "12m_dez25_nov26": {
+      "status": "Ótima",
+      "score": 8.0,
+      "received": 175,
+      "answeredPct": 97.7,
+      "waiting": 4,
+      "evaluated": 92,
+      "solvedPct": 88.0,
+      "wouldReturnPct": 65.2,
+      "consumerGrade": 6.99,
+      "avgReply": "9 dias"
+    },
+    "2025": {
+      "status": "Boa",
+      "score": 7.1,
+      "received": 510,
+      "answeredPct": 99.6,
+      "solvedPct": 79.5
+    },
+    "2024": {
+      "status": "Boa",
+      "score": 7.4,
+      "received": 502,
+      "answeredPct": 100.0,
+      "solvedPct": 81.6
+    },
+    "geral": {
+      "status": "Boa",
+      "score": 7.3,
+      "received": 1236,
+      "answeredPct": 99.4,
+      "waiting": 6,
+      "evaluated": 647,
+      "solvedPct": 81.3,
+      "wouldReturnPct": 60.1,
+      "consumerGrade": 5.72,
+      "avgReply": "7 dias e 5 horas",
+      "topProblem": "Não recebi 33,9% (418)"
+    }
+  },
+  "gsc28d": {
+    "clicks": 19,
+    "impressions": 2038,
+    "avgPos": 7.5,
+    "dp1Imp": 3,
+    "dp1Pos": 2.7,
+    "dp2Imp": 11,
+    "dp2Pos": 5.5
+  }
+}

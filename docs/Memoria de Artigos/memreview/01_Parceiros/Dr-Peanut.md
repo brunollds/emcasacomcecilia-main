@@ -18,9 +18,9 @@ Bruno, 13/10).
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `DREMCASACOMCECILIA`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `dr-peanut`) | 2026-11-30 | 2026-12-30 | Todas as formas de pagamento; soma com as promoções vigentes e com os 3% do Pix (retestado em 30/11 em 5 categorias: 10,00% em todas) | Alta |
-| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-11-30 | 2026-12-30 | A atribuição é pelo cupom | Alta |
-| Frete grátis e brindes calculados sobre o valor final pago após descontos | condicao_comercial_volatil | `/politica-de-frete-gratis` e `/politica-de-brindes` | 2026-11-30 | 2026-12-30 | Frete grátis a partir de R$ 149,90 (SP capital, Sudeste e Sul) e R$ 199,90 (Centro-Oeste, Nordeste e Norte) após cupom, na modalidade mais econômica; brindes condicionados ao valor final pago após cupons, Pix e demais descontos | Alta |
+| Cupom `DREMCASACOMCECILIA`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `dr-peanut`) | 2026-12-05 | 2027-01-05 | Todas as formas de pagamento; soma com as promoções vigentes e com os 3% do Pix (retestado em 30/11 e em 05/12/2026 em 5 itens: 10,00% em todos, R$ 178,58 -> R$ 160,71) | Alta |
+| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-12-05 | 2027-01-05 | A atribuição é pelo cupom | Alta |
+| Frete grátis e brindes calculados sobre o valor final pago após descontos | condicao_comercial_volatil | `/politica-de-frete-gratis` e `/politica-de-brindes` | 2026-12-05 | 2027-01-05 | Frete grátis a partir de R$ 149,90 (SP capital, Sudeste e Sul) e R$ 199,90 (Centro-Oeste, Nordeste e Norte) após cupom, na modalidade mais econômica; brindes condicionados ao valor final pago após cupons, Pix e demais descontos | Alta |
 
 Testes de checkout:
 - `2026-10-13` (prints do Bruno): carrinho de R\$ 440,16 com pasta Bombom Italiano em promoção, display de alfajor e whey → R\$ 396,14 com `DREMCASACOMCECILIA` (`-R$ 44,02`).
@@ -37,7 +37,7 @@ Testes de checkout:
 
 | Empresa: Body Food Fabricantes de Alimentos Saudáveis Ltda. ("DR PEANUT"), CNPJ 28.324.667/0001-69, matriz em Curitiba (PR), ativa desde 02/08/2017, fábrica de alimentos; a Supley é sócia | fato_oficial | BrasilAPI e rodapé do site (print do Bruno) | 2026-10-14 | 2027-01-13 | O rodapé mostra o selo "RA 4.7 Ótimo", que não bate com o perfil do Reclame Aqui (Boa em 6 meses, 4,6 nas avaliações de compra) |
 | Trocas e SAC: 7 dias de arrependimento (loja paga a devolução); troca por outro produto com frete do cliente; defeito em 30 dias (alimentos) ou 90 dias (duráveis), coleta paga pela loja; brindes trocados apenas por defeito; SAC `sac@supley.com.br` (política de trocas) e `sac@drpeanut.com.br` / `4004-2696` seg. a sex. 10h–16h (`/contato`) | politica | `/politica-de-troca-e-devolucoes`, `/politica-de-brindes` e `/contato` | 2026-11-30 | 2027-01-13 | Estorno do boleto em até 72 horas |
-| Frete grátis: R$ 149,90 em SP capital, Sudeste e Sul; R$ 199,90 no Centro-Oeste, Nordeste e Norte; conta o total com cupom; entrega mais barata | condicao_comercial_volatil | `/politica-de-frete-gratis` | 2026-11-30 | 2026-12-30 | Brindes também exigem manter o valor final pago após descontos (`/politica-de-brindes`) |
+| Frete grátis: R$ 149,90 em SP capital, Sudeste e Sul; R$ 199,90 no Centro-Oeste, Nordeste e Norte; conta o total com cupom; entrega mais barata | condicao_comercial_volatil | `/politica-de-frete-gratis` | 2026-12-05 | 2027-01-05 | Brindes também exigem manter o valor final pago após descontos (`/politica-de-brindes`) |
 
 O site oficial bloqueia acesso automático (checagem da Vercel): os fatos do catálogo precisam de
 consulta pelo navegador ou de prints do Bruno. Prints de 14/10/2026 em
@@ -74,3 +74,5 @@ conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`.
 
 Os logos estão no CDN e no mapa de entrega. Para trocar um logo, criar arquivo com nome novo,
 conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
+
+- `2026-12-05` ([[dr-peanut-reforco-fatos-0512]] e `05_Demanda/parceiros/dr-peanut/1-bruto/20261205-reforco/`): vitrine em campanha de Natal (`Leve 8, Pague 5 + 3 brindes` sem data de fim no banner -> `dr-peanut-natal-2026.json`, reconferir em `12/12`; `dr-peanut-comprou-ganhou-2026.json` removido porque os 3 alfajores valem apenas nos SKUs `Combo Comprou, Ganhou`, não no pote avulso de `600 g`; `dr-peanut-assinatura-doctor-2026.json` apontado para `/assinaturapro`); tabela nutricional da `Doctor Bar Speculoos` (`62 g`: `250 kcal`, `21 g` prot, `0,9 g` açúcares totais, `0,1 g` adicionados, `12 g` polióis, `5,6 g` saturada) publicada na galeria; sacola de `6 × 250 g` confirmada em `R$ 155,34 -> R$ 139,80 + R$ 14,28 = R$ 154,08` (e multicategoria `R$ 178,58 -> R$ 160,71`); Reclame Aqui `01/06–30/11/2026` em `Boa 7,9/10` (`47` rec, `91,5%` resp, `90%` sol) e `12 meses` em `Ótima 8,0/10` (`175` rec, `88%` sol).
