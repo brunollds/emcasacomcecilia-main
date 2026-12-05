@@ -6,11 +6,11 @@ slug_sugerido: "agente-ia-whatsapp-vps-hostinger"
 parceiro: "[[Hostinger]]"
 category: "produtos-experiencias"
 reviewKind: "editorial"
-type: "Experiência Própria"
+type: "Editorial" # no JSON; "Experiência Própria" não tem tradução fixa nos 11 idiomas
 anexo_tipo: "Anexo-Tecnologia"
-status: "em-revisao"
-responsavel: "Job-4"
-proxima_acao: "conformacao-json"
+status: "pronto-para-pr"
+responsavel: "Job-5"
+proxima_acao: "pr"
 bloqueado_por: null
 score_autoridade: 84
 score_conversao: 66
@@ -21,7 +21,7 @@ translationKey: "hostinger-agente-ia-whatsapp-vps"
 modo_i18n: "paridade-completa"
 idioma_fonte: "pt"
 idiomas_alvo: [pt, en, es, fr, de, it, ja, ko, zh-hant, zh-hans, ar]
-status_i18n: "pendente"
+status_i18n: "completo"
 authors: ["bruno-luiz"]
 ---
 
@@ -759,3 +759,20 @@ Lote `docs/auditoria-capas/lote-20261205-h23/` (folha `FOLHA-H23.jpg`, hashes em
 - "Quero cupom na Amazon" cai na busca de produto; "Tem cupom da Amazon?" vai para os cupons. É defeito do agente, anotado na Frente G; a correção pede o GO do Bruno lá.
 - O lembrete cinco minutos depois é de propósito: aviso único depois de uma busca, dentro da conversa que a pessoa abriu.
 - Desde a versão 2026.6.1, o WAHA Plus foi incorporado ao Core.
+
+### Job 4 e Job 5 (05/12)
+
+- **Família** (`translationKey` `hostinger-agente-ia-whatsapp-vps`, ids 1701 a 1711): pt `agente-ia-whatsapp-vps-hostinger`, en `ai-whatsapp-agent-hostinger-vps`, es `agente-de-ia-whatsapp-vps-hostinger`, fr `agent-ia-whatsapp-vps-hostinger`, de `ki-agent-whatsapp-vps-hostinger`, it `agente-ai-whatsapp-vps-hostinger`, ja/ko/zh-hant/zh-hans/ar `ai-whatsapp-agent-hostinger-vps-<locale>`. No `_manifest.json` logo depois do PT.
+- **Forma no JSON:** o molde desenha cada seção numa ordem fixa (parágrafos, imagem, métricas, tabela, bullets, botões, checklist, sanfona, parágrafos finais). Para manter a ordem do texto aprovado, quatro trechos ficam numa seção sem título, continuação do capítulo: o print do cupom ("O que o agente faz"), a tabela de preços e, depois dela, o print do carrinho com o primeiro botão ("A VPS que eu uso") e o checklist ("Instalação"). A legenda da tabela ("Preço da vitrine em 05/12, antes do cupom.") abre o parágrafo do SONAR20, porque a legenda de tabela só existe para leitor de tela. Em "Para quem vale", os três perfis viraram parágrafos com negrito, para o destaque ficar no fim do capítulo.
+- **`type`:** "Editorial" (en/es Editorial, fr Éditorial, de Redaktionell, it Editoriale, ja エディトリアル, ko 에디토리얼, zh-hant 編輯專題, zh-hans 编辑专题, ar مقال تحريري).
+- **Preços por mercado** (vitrines lidas em 05/12, 24 meses; KVM 1 / KVM 2 / KVM 4, mês → total → renova por mês):
+  - en, zh-hant, ar (global, USD): $6.49 → $155.76 → $11.99 · $8.79 → $210.96 → $14.99 · $12.99 → $311.76 → $28.99. SONAR20 no KVM 2: carrinho global de 29/11, $210.96 → $168.77 (−$42.19), do [[hostinger-reforco-fatos-2911]].
+  - es, fr, de, it (EUR, sem IVA): 5,49 € → 131,76 € → 11,99 € · 7,79 € → 186,96 € → 14,99 € · 10,99 € → 263,76 € → 27,99 €. SONAR20: estimativa a 20%, ≈ 149,57 € (−37,39 €).
+  - ja (`/jp`): 1,019円 → 24,456円 → 1,879円 · 1,379円 → 33,096円 → 2,349円 · 2,039円 → 48,936円 → 4,539円. Estimativa ≈ 26,477円 (−6,619円).
+  - ko (`/kr`): ₩10,059 → ₩241,416 → ₩18,579 · ₩13,619 → ₩326,856 → ₩23,219 · ₩20,119 → ₩482,856 → ₩44,909. Estimativa ≈ ₩261,485 (−₩65,371).
+  - zh-hans (`/hk`, CNY): ¥47.99 → ¥1,151.76 → ¥87.99 · ¥64.99 → ¥1,559.76 → ¥109.99 · ¥94.99 → ¥2,279.76 → ¥211.99. Estimativa ≈ ¥1,247.81 (−¥311.95).
+- **Fora do PT:** sem Black Friday nem data de fim ("preços promocionais do primeiro período"), sem o data center de São Paulo, sem o print do carrinho; as mensagens da conversa ficam em português com a tradução entre parênteses; o campo do carrinho é "Have a coupon code?", como na família n8n.
+- **Menu do WhatsApp** (central de ajuda do WhatsApp, artigo "How to link a device with phone number", Android, 05/12): es Dispositivos vinculados › Vincular un dispositivo › Vincular con el número de teléfono; fr Appareils connectés › Connecter un appareil › Connecter plutôt avec un numéro de téléphone; de Verknüpfte Geräte › Gerät hinzufügen › Gerät stattdessen via Telefonnummer verknüpfen; it Dispositivi collegati › Collega un dispositivo › In alternativa, collega con il numero di telefono; zh-hant 連結裝置 › 連結一部裝置 › 改用電話號碼連結; zh-hans 已关联的设备 › 关联新设备 › 改用电话号码关联; ar الأجهزة المرتبطة › ربط جهاز › ربط برقم الهاتف بدلاً من ذلك. Em ja e ko a página não tem tradução: o caminho vai descrito, sem nome de menu entre aspas.
+- **Traduções:** cinco subagentes Sonnet 5.5 (dois idiomas cada) e releitura por dois agentes diferentes (Job 4 §3.10). Corrigido na releitura: o título "Resposta rápida" que vazou em português em es e it; "escritos en portugués"/"scritti in portoghese" acrescentados aos comandos (saiu); calques em es, it, ko, zh e ar; "proxy" que colidia com "agente" (代理, الوكيل) em zh e ar; hash dito como criptografia em zh-hans e ar; "/mês" que não existe nas células do PT (zh-hans, ar). O nome "Sonar de Ofertas" voltou às três passagens em en e zh-hant. Em it, "una VPS" no feminino, como na capa.
+- **Domínios novos no texto:** `waha.devlike.pro` e `whatsapp.com` em `scripts/non-partner-hosts.json`.
+- **Gates (Job 5):** typecheck, lint (só o aviso antigo do `DesktopNav.tsx`), `validate:content` (1332 reviews), `test:review-i18n`, `test:title-width`, `test:partner-hosts`, `test:article-d2`, `test:site-search`, `test:rtl` e `npm run build` com o `test:build-output` verdes.
