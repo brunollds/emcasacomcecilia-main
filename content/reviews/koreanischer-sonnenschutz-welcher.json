@@ -1,0 +1,193 @@
+{
+  "id": 1670,
+  "slug": "koreanischer-sonnenschutz-welcher",
+  "locale": "de",
+  "translationKey": "yesstyle-korean-sunscreen",
+  "title": "Koreanischer Sonnenschutz: welcher passt und wo kaufen?",
+  "seoTitle": "Koreanischer Sonnenschutz: welcher passt und wo kaufen?",
+  "type": "Produktratgeber",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "Jeder koreanische Sonnenschutz passt zu einem anderen Hauttyp, und nicht jede Version geht in jedes Land. Die Unterschiede bei YesStyle und wann sich die Bestellung lohnt.",
+  "metaDescription": "Mit dem Reward Code CECILIA010 5% bei der ersten YesStyle-Bestellung sparen. Welcher koreanische Sonnenschutz zu Ihrer Haut passt, steht hier.",
+  "publishedAt": "5. Dezember 2026",
+  "publishedAtISO": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/yesstyle/protetor-solar-coreano-qual-escolher-hero-de.webp",
+  "imageAlt": "Die Flaschen von Beauty of Joseon Relief Sun und Relief Sun Aqua-fresh auf Fotos von YesStyle. Auf dem grünen Seitenpanel stehen das YesStyle-Logo, die Frage „Koreanischer Sonnenschutz: Welcher passt?“ und der Reward Code CECILIA010.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Prüfen Sie Preis und Lieferung jedes Artikels im Warenkorb, lassen Sie die Versandkosten für Ihre Adresse berechnen und geben Sie den Reward Code CECILIA010 im Feld Reward Code ein.",
+    "label": "Zu YesStyle",
+    "url": "https://ystyle.co/rQYQv",
+    "sponsored": true
+  },
+  "coupon": "CECILIA010",
+  "affiliate": "yesstyle",
+  "editorialNote": "Offizielle Quellen, kein Privatkauf. Provision über Links und den Reward Code CECILIA010 möglich.",
+  "relatedArticles": [
+    {
+      "slug": "k-beauty-trend-koreanische-marken-kaufen"
+    },
+    {
+      "slug": "yesstyle-versand-deutschland-oesterreich-schweiz"
+    },
+    {
+      "slug": "yesstyle-reward-code-rabatt-cecilia010"
+    },
+    {
+      "slug": "lohnt-sich-yesstyle"
+    },
+    {
+      "slug": "ist-yesstyle-serioes-und-sicher"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Sie möchten eine bestimmte koreanische Formel und legen weitere Artikel in dieselbe Bestellung, damit Versand und Abgaben weniger ins Gewicht fallen.",
+      "Sie kennen Ihren Hauttyp und möchten eine gezielt gewählte Textur: Die Seite jedes Artikels nennt, für wen er gedacht ist."
+    ],
+    "skipIf": [
+      "Sie möchten nur einen einzigen Sonnenschutz, bei dem die Versandkosten den Preis spürbar erhöhen würden.",
+      "Sie brauchen den Sonnenschutz schon diese Woche, denn die internationale Lieferung dauert je nach Land mehrere Tage bis Wochen."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "Kurze Antwort",
+      "paragraphs": [
+        "Für trockene Haut nennt YesStyle den Beauty of Joseon Relief Sun. Für fettige oder Mischhaut den Relief Sun Aqua-fresh derselben Marke. Zum Auffrischen tagsüber über dem Make-up den Stick TOCOBO Cotton Soft. Alle drei gibt es bei YesStyle, wo der Reward Code CECILIA010 5% bei der ersten Bestellung und 2% bei den folgenden bringt."
+      ]
+    },
+    {
+      "heading": "Die sechs im Vergleich",
+      "paragraphs": [
+        "Es sind sechs koreanische Sonnenschutzprodukte bei YesStyle, und die Seite jedes Produkts nennt LSF 50+ und PA++++. Die Tabelle nutzt den Listenpreis als Referenz und zeigt das Angebot, das auf der Seite stand und sich mit der Zeit ändert. Alle Preise gelten mit Lieferziel USA; je nach Lieferland ändert sich der Preis, und der Warenkorb zeigt den Betrag für Ihr Land."
+      ],
+      "comparisonTable": {
+        "caption": "Blitzangebot: Der Preis kann sich ändern, der Listenpreis ist die Referenz. Der Preis pro ml oder g wird mit dem Listenpreis berechnet.",
+        "headers": [
+          "Produkt",
+          "Größe",
+          "Listenpreis",
+          "Pro ml oder g (Liste)",
+          "Angebot am 5.12. gelesen",
+          "Laut Seite geeignet für"
+        ],
+        "rows": [
+          ["Beauty of Joseon Relief Sun (2026, Rice + Niacinamide)", "50 ml", "US$ 18,00", "US$ 0,36", "US$ 12,60 (30% Rabatt)", "Alle Hauttypen, besonders trockene, dehydrierte und empfindliche Haut; cremige Textur"],
+          ["Beauty of Joseon Relief Sun Aqua-fresh", "50 ml", "US$ 18,00", "US$ 0,36", "US$ 12,60 (30% Rabatt)", "Alle Hauttypen, besonders fettige und Mischhaut; Textur zwischen matt und leuchtend"],
+          ["SKIN1004 Hyalu-Cica Water-Fit Sun Serum", "50 ml", "US$ 15,60", "US$ 0,31", "US$ 9,70 (38% Rabatt)", "Trockene, dehydrierte, normale und empfindliche Haut; Serum-Textur"],
+          ["ROUND LAB Birch Juice Moisturizing Sunscreen", "50 ml", "US$ 28,00", "US$ 0,56", "US$ 19,60 (30% Rabatt)", "Trockene, dehydrierte, Misch- und empfindliche Haut; wässrige Textur"],
+          ["TOCOBO Cotton Soft Sun Stick", "19 g", "US$ 20,00", "US$ 1,05", "US$ 16,00 (20% Rabatt)", "Alle Hauttypen, auch fettige Haut; matt, zum Nachlegen über dem Make-up"],
+          ["Beauty of Joseon Matte Sun Stick", "18 g", "US$ 18,00", "US$ 1,00", "US$ 12,60 (30% Rabatt)", "Die Seite nennt keinen Hauttyp; matt"]
+        ]
+      },
+      "postParagraphs": [
+        "Pro ml ist laut Liste der SKIN1004 am günstigsten, mit US$ 0,31. Die beiden Sticks kosten etwa US$ 1 pro Gramm oder mehr.",
+        "Öffnen Sie vor dem Kauf den Link Shopping Notes am Ende der Produktseite: Dort listet der Shop die Länder auf, in die der Artikel nicht geliefert wird. Für die Grundlagen von K-Beauty vor der Auswahl lesen Sie [Was ist K-Beauty, und warum wurde sie zum Trend?](/de/reviews/k-beauty-trend-koreanische-marken-kaufen). Wie der Reward Code funktioniert, steht auf der [YesStyle-Seite](/de/coupons/yesstyle)."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-yesstyle.webp",
+          "alt": "Flasche des Beauty of Joseon Relief Sun, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "Beauty of Joseon Relief Sun (2026), 50 ml. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-relief-sun-aqua-fresh-yesstyle.webp",
+          "alt": "Flasche des Beauty of Joseon Relief Sun Aqua-fresh, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "Beauty of Joseon Relief Sun Aqua-fresh, 50 ml. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-aqua-fresh-50ml/info.html/pid.1130222654"
+        },
+        {
+          "src": "/images/reviews/yesstyle/skin1004-hyalu-cica-water-fit-sun-serum-yesstyle.webp",
+          "alt": "Flasche des SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum, 50 ml. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/info.html/pid.1113888108"
+        },
+        {
+          "src": "/images/reviews/yesstyle/round-lab-birch-juice-sunscreen-yesstyle.webp",
+          "alt": "Flasche des ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "ROUND LAB Birch Juice Moisturizing Sunscreen, 50 ml. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/round-lab-birch-juice-moisturizing-sunscreen-50ml/info.html/pid.1122974582"
+        },
+        {
+          "src": "/images/reviews/yesstyle/tocobo-cotton-soft-sun-stick-yesstyle.webp",
+          "alt": "Stick TOCOBO Cotton Soft Sun Stick, 19 g, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "TOCOBO Cotton Soft Sun Stick, 19 g. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/tocobo-cotton-soft-sun-stick-19g/info.html/pid.1114237600"
+        },
+        {
+          "src": "/images/reviews/yesstyle/beauty-of-joseon-matte-sun-stick-yesstyle.webp",
+          "alt": "Stick Beauty of Joseon Matte Sun Stick, 18 g, auf der YesStyle-Seite. Bild: YesStyle.",
+          "caption": "Beauty of Joseon Matte Sun Stick, 18 g. Bild: YesStyle.",
+          "objectFit": "square",
+          "href": "https://www.yesstyle.com/en/beauty-of-joseon-matte-sun-stick-18g/info.html/pid.1119542494"
+        }
+      ]
+    },
+    {
+      "heading": "Creme, Serum oder Gel: Was passt zu Ihrer Haut?",
+      "paragraphs": [
+        "Wer koreanischen Sonnenschutz sucht, greift meist zum bekanntesten. Nur sind die beiden Relief Sun für unterschiedliche Haut gedacht. Die Version von 2026 hat eine cremige Textur, und die Seite nennt sie für alle Hauttypen, besonders für trockene, dehydrierte und empfindliche Haut. Der Aqua-fresh hat eine Textur zwischen matt und leuchtend, und die Seite nennt ihn für alle Hauttypen, besonders für fettige und Mischhaut.",
+        "Die Serum-Textur von SKIN1004 steht mit der Angabe für trockene, dehydrierte, normale und empfindliche Haut auf der Seite. Die wässrige von ROUND LAB für trockene, dehydrierte, Misch- und empfindliche Haut. Keine der beiden nennt fettige Haut.",
+        "Bei fettiger Haut nennt die Seite den Aqua-fresh oder den Stick TOCOBO Cotton Soft, der für alle Hauttypen gedacht ist, auch für fettige. Bei Unsicherheit über Ihre Haut fragen Sie eine Hautärztin oder einen Hautarzt."
+      ]
+    },
+    {
+      "heading": "Wofür ist ein Stick gut?",
+      "paragraphs": [
+        "Der Stick dient zum Nachlegen im Lauf des Tages. Die Seite des TOCOBO Cotton Soft sagt, dass er matt ist und über dem Make-up erneut aufgetragen werden kann.",
+        "Auch der Matte Sun Stick von Beauty of Joseon ist matt. Die Seite nennt für ihn keinen Hauttyp, die Wahl hängt also von Ihrer Haut ab und bei Unsicherheit von einer Hautärztin oder einem Hautarzt."
+      ]
+    },
+    {
+      "heading": "Gleicher Name, andere Version",
+      "paragraphs": [
+        "Relief Sun: Die Version von 2026 mit Rice + Niacinamide kommt in einer anderen Verpackung. Die YesStyle-Seite sagt, die Formel entspreche der von Rice + Probiotics, geändert hat sich also die Verpackung.",
+        "ROUND LAB Birch Juice: Die bei YesStyle verkaufte Version ist die europäische. Die Seite sagt, dass sich nur die Verpackung ändert.",
+        "SKIN1004 Hyalu-Cica Water-Fit Sun Serum: Es gibt zwei Seiten mit demselben Namen. Eine ist die normale Version, die andere, die UV OTC, ist ein eigener Artikel und kostet mehr: US$ 22,00 Listenpreis (US$ 17,60 im Angebot) gegenüber US$ 15,60 bei der normalen Version. Laut den Inhaltsstofflisten sind auch die Sonnenfilter nicht dieselben. Die normale Version enthält Ethylhexyl Triazone und Diethylamino Hydroxybenzoyl Hexyl Benzoate. Die UV OTC enthält Homosalate, Octocrylene und Avobenzon (Butyl Methoxydibenzoylmethane). Beide nennen LSF 50+ und PA++++.",
+        "Prüfen Sie vor der Wahl des Serums die Inhaltsstoffliste der Seite, auf der Sie kaufen. Wenn die Formel für Ihre Routine wichtig ist, entscheidet diese Liste."
+      ]
+    },
+    {
+      "heading": "Kommt dieser Sonnenschutz in Ihrem Land an?",
+      "paragraphs": [
+        "Öffnen Sie am Ende der Produktseite den Link Shopping Notes: Dort steht, in welche Länder der Shop den Artikel nicht liefert. Bei den sechs Produkten haben wir die Listen am 4. Dezember gelesen. Relief Sun, Aqua-fresh und Matte Sun Stick von Beauty of Joseon gehen nicht nach Kanada, Malaysia, die Mongolei, Thailand, in die Türkei und nach Vietnam. SKIN1004 nicht nach Bosnien und Herzegowina, Kanada, Kroatien, in die Türkei und nach Vietnam. ROUND LAB nicht nach Kanada, in die Türkei und in die Ukraine. TOCOBO nicht nach Kanada und in die Türkei. Deutschland, Österreich und die Schweiz stehen auf keiner der sechs Listen.",
+        "Zu Frist und Kosten: Der Mindestwert für Gratisversand und die Lieferzeit hängen vom Land ab und erscheinen im Warenkorb. Zum Vergleich: In die USA ist der Standardversand ab US$ 35 kostenlos und dauert 7 bis 11 Werktage. In Deutschland, Österreich und der Schweiz dauert er 10 bis 15 Werktage, ist ab US$ 45 kostenlos und kostet darunter US$ 5.",
+        "Zu Abgaben: Die Mehrwertsteuer steckt in Deutschland, Österreich und der Schweiz schon im Preis. Bei Bestellungen unter US$ 1.000 erstattet YesStyle Steuern und Zollgebühren, die bei der Lieferung erhoben werden, als Shop-Guthaben, wenn der Beleg innerhalb von 30 Tagen eingeht. Die Einzelheiten stehen in [Liefert YesStyle nach Deutschland, Österreich und in die Schweiz?](/de/reviews/yesstyle-versand-deutschland-oesterreich-schweiz).",
+        "Unsere Einschätzung: Ein einzelner Sonnenschutz fällt beim Versand stark ins Gewicht. Sinnvoll ist die Bestellung, wenn Sie weitere Artikel dazulegen oder genau diese Formel möchten."
+      ]
+    },
+    {
+      "heading": "Häufige Fragen",
+      "bullets": [
+        "Welcher koreanische Sonnenschutz passt zu fettiger Haut? Die Seite des Relief Sun Aqua-fresh nennt alle Hauttypen, besonders fettige und Mischhaut. Auch die Seite des Sticks TOCOBO Cotton Soft nennt fettige Haut.",
+        "Welcher passt zu trockener Haut? Die Seite des Relief Sun von 2026 nennt alle Hauttypen, besonders trockene, dehydrierte und empfindliche Haut. Auch das Serum von SKIN1004 steht für trockene und empfindliche Haut.",
+        "Was ist PA++++? Es ist die Skala für den Schutz vor UVA-Strahlen, die bei koreanischem Sonnenschutz üblich ist; vier Plus-Zeichen markieren die höchste Stufe.",
+        "Hat sich die Formel des Relief Sun geändert? Die Seite der Version von 2026 sagt, die Formel sei dieselbe wie bei Rice + Probiotics und nur die Verpackung habe sich geändert.",
+        "Liefert YesStyle in mein Land? Das hängt vom Land ab. Öffnen Sie am Ende der Produktseite die Shopping Notes: Die Liste zeigt die Länder, in die der Artikel nicht geliefert wird. Deutschland, Österreich und die Schweiz stehen auf keiner der sechs Listen, Kanada und die Türkei dagegen auf allen.",
+        "Wie nutze ich CECILIA010? Fügen Sie den Reward Code an der Kasse im Feld Reward Code ein. Er gibt 5% bei der ersten Bestellung und 2% bei den folgenden, bei berechtigten Artikeln. Mehr dazu in [der Anleitung zu CECILIA010](/de/reviews/yesstyle-reward-code-rabatt-cecilia010) und auf der [YesStyle-Seite](/de/coupons/yesstyle)."
+      ]
+    }
+  ]
+}
