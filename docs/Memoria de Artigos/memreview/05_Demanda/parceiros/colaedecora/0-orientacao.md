@@ -23,8 +23,7 @@
 
 ## Onde estão os registros
 
-- Fontes, filtros, capturas do carrinho e limitações: `1-bruto/20261128-1504-reforco-enxuto/FONTE.md` e `leituras.txt`.
-- Consolidação factual: `../../02_Artigos/colaedecora-reforco-fatos-2811.md` (28/11), que complementa
-  `../../02_Artigos/colaedecora-fatos-1911.md`; dossiê `../../01_Parceiros/Cola-e-Decora.md`.
+- Fontes, filtros, capturas do carrinho e limitações: `1-bruto/20261128-1504-reforco-enxuto/FONTE.md`, `leituras.txt` e `1-bruto/20261205-reforco/FONTE.md` (segunda passada de 05/12).
+- Consolidação factual: `../../02_Artigos/colaedecora-reforco-fatos-2811.md` (28/11) e `../../02_Artigos/colaedecora-reforco-fatos-0512.md` (05/12), que complementam `../../02_Artigos/colaedecora-fatos-1911.md`; dossiê `../../01_Parceiros/Cola-e-Decora.md`.
 - Decisões e execução: `4-saida/decisoes.json`. Andamento: `DIARIO.md`.
-- Pautas: `../../03_Memoria/Fila-de-Pautas.md`. A NT9 fica na seção 1, e o alinhamento do aviso de frete, na seção 4.
+- Pautas: `../../03_Memoria/Fila-de-Pautas.md` (`CD1`–`CD10` e `NT9` no ar e indexadas; `CD11` no estoque; reconferência de campanha agendada para `12/12`).

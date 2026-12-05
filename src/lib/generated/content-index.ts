@@ -287333,7 +287333,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287403,7 +287403,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tirou no nosso teste",
         "paragraphs": [
-          "Montamos um carrinho com o [Quadro Infantil Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo) e a [Prateleira de Livros 50cm Rosa - Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa), os dois já em oferta. Em 19/11, o cupom tirou 10% da soma: R$ 13,98 de desconto, e os produtos ficaram em R$ 125,82, antes do frete."
+          "Montamos um carrinho com o [Quadro Infantil Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo) e a [Prateleira de Livros 50cm Rosa - Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa), os dois já em oferta. No reteste de 05/12, o cupom repetiu os 10% sobre a soma: R$ 13,98 de desconto, e os produtos ficaram em R$ 125,82, antes do frete."
         ],
         "comparisonTable": {
           "caption": "Carrinho testado no site oficial, antes do frete.",
@@ -287463,8 +287463,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo de entrega",
         "paragraphs": [
-          "A página de frete da loja anuncia entrega grátis em compras acima de R$ 599 para todo o Brasil, mas nos testes de carrinho em 28/11 — tanto em São Paulo quanto em Salvador — o carrinho considerou o subtotal depois do desconto. Para somar os 10% do EMCASACOMCECILIA sem perder o frete grátis, o pedido precisa ter pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes do código.",
-          "Na prática, cinco [Cadeiras Infantis Brancas - Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) (R$ 799,50 → R$ 719,55) continuaram acima do piso e mantiveram o frete grátis; já num carrinho de R$ 609,80, aplicar o cupom baixou os produtos para R$ 548,82 e fez o frete voltar, deixando o total entregue em R$ 582,94 em São Paulo (economia de R$ 26,86) e R$ 608,74 em Salvador (economia de R$ 1,06). Confira sempre o total pelo CEP no carrinho.",
+          "Há uma divergência visual para conhecer antes de simular o envio: a página oficial de frete anuncia entrega grátis em compras acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho mostra o rodapé “* Para as regiões Sul e Sudeste.” antes de informar o endereço. Nos nossos testes de CEP — tanto em São Paulo quanto em Salvador —, o frete grátis entrou nas duas capitais, mas sempre calculado sobre o subtotal depois do desconto: o pedido precisa somar pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF para manter a entrega gratuita.",
+          "Na prática, cinco [Cadeiras Infantis Brancas - Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) (R$ 799,50 → R$ 719,55) continuaram acima do piso e mantiveram o frete grátis; já na [Mini Cozinha Pocket](https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva) de R$ 649,90 em 05/12, aplicar o código reduziu os produtos para R$ 584,91 e fez o frete voltar, mas o total entregue ainda ficou menor que sem cupom (R$ 620,21 em São Paulo e R$ 627,50 em Salvador). Confira sempre o total pelo CEP no carrinho.",
           "O passo a passo de quem nunca comprou na loja está em [cupom Cola e Decora na primeira compra](/reviews/cupom-colaedecora-primeira-compra). Para ver o panorama do catálogo, leia [Cola e Decora é boa?](/reviews/colaedecora-e-boa), ou compare os sete modelos em [camas montessorianas da Cola e Decora](/reviews/cama-montessoriana-colaedecora)."
         ]
       },
@@ -287493,7 +287493,7 @@ const reviewsChunk2: unknown[] = [
           "O cupom soma com as Ofertas da Live? No nosso teste, EMCASACOMCECILIA tirou mais 10% do quadro e da prateleira, que já estavam em oferta. Confira se o aviso de cupom aplicado aparece no seu carrinho.",
           "O cupom vale para quem já comprou? Vale. O EMCASACOMCECILIA serve para cliente novo e antigo.",
           "O cupom vale no Pix? Vale. Nas cinco cadeiras Theo, o total foi R$ 719,55 no cartão e no Pix, sem desconto extra de Pix.",
-          "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, e nos nossos testes em São Paulo e em Salvador o carrinho calculou esse piso sobre o subtotal depois do cupom — pedindo ao menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF para manter a entrega gratuita. Confira sempre o total entregue pelo seu CEP.",
+          "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil e a gaveta do carrinho exibe aviso de Sul e Sudeste antes do CEP; nos testes em São Paulo e Salvador, a entrega gratuita entrou nas duas capitais sobre o subtotal depois do cupom — pedindo ao menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF. Confira sempre pelo seu CEP.",
           "O cupom vale no Mercado Livre? O código é do site oficial da Cola e Decora, lojacolaedecora.com.br, e é lá que ele entra."
         ]
       }
@@ -287514,7 +287514,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287523,8 +287523,8 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
-    "title": "Ofertas da Live da Cola e Decora: preços de prateleiras, mesas e camas",
-    "seoTitle": "Ofertas da Live Cola e Decora: móveis e EMCASACOMCECILIA",
+    "title": "Black Friday Cola e Decora 2026: o cupom de 10% soma com as ofertas?",
+    "seoTitle": "Black Friday Cola e Decora 2026: o cupom de 10% soma?",
     "type": "Guia de Black Friday",
     "description": "Preços de prateleiras, móveis Theo e camas montessorianas nas Ofertas da Live da Cola e Decora, com a conta do EMCASACOMCECILIA e o que checar no carrinho e no frete.",
     "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cola e Decora. No teste, entrou em dois itens das Ofertas da Live. Compare preços de prateleiras e camas.",
@@ -287555,7 +287555,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nas Ofertas da Live da Cola e Decora, o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA deu mais 10% OFF sobre um quadro e uma prateleira que já estavam em oferta. O código vale para cliente novo e antigo e entra no carrinho, antes do checkout. No Pix, o valor continua o do carrinho com o cupom, sem um segundo desconto."
+          "Sim: na Black Friday e nas Ofertas da Live da Cola e Decora, o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA somou mais 10% OFF sobre um quadro e uma prateleira que já estavam remarcados, inclusive na releitura de 05/12 (quando a loja seguia exibindo a campanha sem data de encerramento). O código vale para cliente novo e antigo no carrinho lateral, e no Pix mantém o mesmo valor já descontado."
         ]
       },
       {
@@ -287564,7 +287564,7 @@ const reviewsChunk2: unknown[] = [
           "A [prateleira de livros Theo de 50 cm](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) é o item mais barato da lista e entrou no nosso teste do cupom, junto com o [quadro Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo). A [cadeira](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) e a [mesa](https://www.lojacolaedecora.com.br/mesa-infantil-branca-theo) Theo são vendidas separadas. Para montar o conjunto, some os dois preços e simule o total com o frete antes de decidir."
         ],
         "comparisonTable": {
-          "caption": "Preços da vitrine, antes do frete. Última coluna calculada com 10% sobre o preço da vitrine.",
+          "caption": "Preços da vitrine em 05/12, antes do frete. Última coluna calculada com 10% sobre o preço da vitrine (confirmado no carrinho na prateleira e no quadro).",
           "headers": [
             "Produto",
             "Preço na vitrine",
@@ -287617,10 +287617,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Camas Baixa, Nina, Cercadinho, Noah e Casinha: compare antes de escolher",
         "paragraphs": [
-          "A [Baixa](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-baixa) tem o menor preço entre as camas da lista. A [Nina](https://www.lojacolaedecora.com.br/cama-montessoriana-evolutiva-verde-nina) é evolutiva e tem barras laterais ajustáveis. A [Noah](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-com-livreiro-noah) traz livreiro e ocupa 200 cm de comprimento. O [Cercadinho](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-cercado) tem grades em volta do colchão, e a [Casinha](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-casinha) custa o mesmo que a Noah. Medidas, colchão e as outras cores estão no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora)."
+          "A [Baixa](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-baixa) tem o menor preço entre as camas da lista. A [Nina](https://www.lojacolaedecora.com.br/cama-montessoriana-evolutiva-verde-nina) é evolutiva, tem barras laterais ajustáveis e passou de R$ 899,00 em novembro para R$ 1.099,00 na leitura de 05/12 (ainda abaixo do preço de tabela de R$ 1.499,00). A [Noah](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-com-livreiro-noah) traz livreiro e ocupa 200 cm de comprimento, o [Cercadinho](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-cercado) tem grades em volta do colchão e a [Casinha](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-casinha) custa o mesmo que a Noah e a Nina atuais. Medidas, colchão e outras cores estão no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora)."
         ],
         "comparisonTable": {
-          "caption": "Preços da vitrine, antes do frete. Última coluna calculada com 10% sobre o preço da vitrine.",
+          "caption": "Preços promocionais da vitrine em 05/12, antes do frete. Última coluna calculada com 10% sobre o preço da vitrine.",
           "headers": [
             "Cama",
             "Preço na vitrine",
@@ -287634,8 +287634,8 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Cama Montessoriana Evolutiva Nina](https://www.lojacolaedecora.com.br/cama-montessoriana-evolutiva-verde-nina)",
-              "R$ 899,00",
-              "R$ 809,10"
+              "R$ 1.099,00",
+              "R$ 989,10"
             ],
             [
               "[Cama Montessoriana Cercadinho](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-cercado)",
@@ -287698,16 +287698,16 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Onde conferir as Ofertas da Live",
+        "heading": "Onde conferir a Black Friday e as Ofertas da Live",
         "paragraphs": [
-          "A [vitrine das Ofertas da Live](https://www.lojacolaedecora.com.br/live) reúne os produtos com o selo “Oferta de Live” e “Só hoje”. Os preços das tabelas acima são os da vitrine na hora da nossa leitura, e a loja pode mudar o valor de um item ao longo do dia.",
-          "Por isso, abra a ficha do produto que você quer, veja o preço que aparece ali e só depois faça a conta com o desconto. No nosso teste, o EMCASACOMCECILIA entrou sobre o preço de oferta de dois itens da Live, como mostramos logo abaixo. Para o caminho completo de compra, veja [como usar o cupom da Cola e Decora](/reviews/cupom-colaedecora-como-usar)."
+          "Em 05/12, o menu superior e o banner principal da loja seguiam exibindo a Black Friday na [vitrine da Live](https://www.lojacolaedecora.com.br/live), com contador diário renovado nos cartões e sem data pública de encerramento. Os preços das tabelas acima são os da vitrine na hora da nossa leitura e podem mudar sem aviso.",
+          "Por isso, abra a página do produto que você quer, confira o preço vigente e só depois aplique o desconto no carrinho lateral. Para o caminho completo de compra, veja [como usar o cupom da Cola e Decora](/reviews/cupom-colaedecora-como-usar)."
         ]
       },
       {
         "heading": "O cupom soma com as ofertas?",
         "paragraphs": [
-          "No nosso teste de 19/11, somou. O [quadro Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo) e a [prateleira Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa), ambos com preço de campanha, somavam R$ 139,80. O EMCASACOMCECILIA tirou R$ 13,98, e o total dos produtos foi para R$ 125,82, antes do frete.",
+          "Nos testes de 19/11 e de 05/12, somou. O [quadro Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo) e a [prateleira Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa), ambos já remarcados na campanha, somavam R$ 139,80. O EMCASACOMCECILIA tirou R$ 13,98 (10% OFF), e o subtotal dos produtos caiu para R$ 125,82, antes do frete.",
           "O código vale para cliente novo e antigo. No pagamento por Pix, o valor continua o do carrinho com o cupom, sem um segundo desconto: cinco cadeiras Theo, que somavam R$ 799,50, ficaram em R$ 719,55 no Pix."
         ],
         "images": [
@@ -287722,7 +287722,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo para comprar com data certa",
         "paragraphs": [
-          "Segundo a página de frete da loja, compras acima de R$ 599 têm entrega grátis para todo o Brasil, mas nos testes de carrinho em 28/11 (em São Paulo e em Salvador) esse piso contou sobre o subtotal depois do cupom: para manter o frete grátis junto com os 10% do EMCASACOMCECILIA, some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes do código. Nas cinco cadeiras Theo (R$ 799,50 → R$ 719,55), o frete continuou grátis; já num carrinho de R$ 609,80 que caiu para R$ 548,82 com o código, o frete voltou (total entregue de R$ 582,94 em São Paulo, economia de R$ 26,86, e R$ 608,74 em Salvador, economia de R$ 1,06).",
+          "A página de frete da loja anuncia entrega grátis acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes de digitar o CEP. Nos testes em São Paulo e em Salvador, o frete grátis valeu nas duas capitais, mas calculado sobre o subtotal depois do cupom (exigindo ao menos R$ 665,56, cerca de R$ 666, antes dos 10% OFF): na [Mini Cozinha Pocket](https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva) de R$ 649,90, aplicar o código baixou os produtos para R$ 584,91 e fez o frete voltar, mas o pedido entregue ainda saiu mais barato com o cupom (R$ 620,21 em São Paulo e R$ 627,50 em Salvador, contra R$ 649,90 sem código).",
           "Informe o CEP antes de pagar: o frete e o prazo da sua região saem na cotação, e é nela que a opção de frete grátis aparece. Para móvel com data marcada, reserve também um tempo para a montagem. O pagamento no cartão pode ser parcelado em até 10x sem juros, e a desistência sem uso vale por até 7 dias corridos do recebimento.",
           "Se a compra for uma cama, veja antes as medidas e o colchão no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora) ou o panorama completo do catálogo em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
         ]
@@ -287741,9 +287741,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Cola e Decora tem Black Friday? No período que consultamos, a página inicial destacava as “Ofertas da Live”. Veja a [vitrine da Live](https://www.lojacolaedecora.com.br/live) para conferir os produtos do dia.",
+          "A Black Friday da Cola e Decora ainda está no ar? Na última conferência, a página inicial e o menu seguiam exibindo a Black Friday na [vitrine da Live](https://www.lojacolaedecora.com.br/live), com contador diário e sem data de encerramento divulgada.",
           "O cupom vale nas Ofertas da Live? No nosso teste, o EMCASACOMCECILIA deu 10% OFF sobre o preço de oferta de um quadro e uma prateleira. Confira o aviso de desconto no carrinho do seu produto.",
-          "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, e nos nossos testes no carrinho o piso contou sobre o subtotal depois do desconto: some ao menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter a entrega gratuita, conferindo sempre o total pelo seu CEP.",
+          "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil e a gaveta do carrinho mostra o aviso de Sul e Sudeste antes do CEP; nos testes em São Paulo e Salvador, o benefício entrou nas duas capitais sobre o subtotal após o cupom (pelo menos R$ 665,56 antes dos 10% do EMCASACOMCECILIA). Confira sempre pelo seu CEP.",
           "Quanto tempo demora a entrega? O prazo sai pelo CEP, na cotação do checkout. Simule antes de pagar: o caminho está em [como usar o cupom](/reviews/cupom-colaedecora-como-usar). Se for uma cama, confira também as medidas no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora).",
           "O Pix tem desconto extra? No nosso teste, não: o valor com o Pix foi o mesmo do carrinho com o cupom."
         ]
@@ -287766,7 +287766,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287974,13 +287974,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "Garantia, troca, frete e prazo",
         "paragraphs": [
           "As fichas das camas anunciam 30 dias de garantia para defeitos de fabricação. Se a cama não servir, a loja aceita troca ou devolução em até sete dias corridos do recebimento, com o produto sem uso, na embalagem original e com a nota fiscal. A primeira devolução sai sem custo, segundo o carrinho.",
-          "A loja anuncia frete grátis em compras acima de R$ 599 para todo o Brasil, e nos testes de carrinho em 28/11 (em São Paulo e em Salvador) o piso contou depois do desconto — exigindo pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA. Todas as sete camas desta comparação superam esse valor nos preços de vitrine mesmo após o cupom; em pedidos menores do catálogo (veja [Cola e Decora é boa?](/reviews/colaedecora-e-boa) ou compare dois leitos em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina)), confira o total entregue pelo CEP. Se o quarto precisa ficar pronto numa data marcada, some ao prazo a folga da montagem."
+          "A página de frete anuncia entrega grátis acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes do CEP; nos testes de carrinho em 28/11 (em São Paulo e em Salvador), a entrega grátis valeu nas duas capitais sobre o subtotal depois do desconto — exigindo pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA. Todas as sete camas desta comparação superam esse valor nos preços de vitrine mesmo após o cupom; em pedidos menores do catálogo (veja [Cola e Decora é boa?](/reviews/colaedecora-e-boa) ou compare dois leitos em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina)), confira o total entregue pelo CEP. Se o quarto precisa ficar pronto numa data marcada, some ao prazo a folga da montagem."
         ]
       },
       {
         "heading": "Quanto fica com o cupom",
         "paragraphs": [
-          "Os preços são da vitrine em 21/11. Calculamos 10% de desconto por cama sobre o preço do site. Veja no carrinho se o código entrou na versão escolhida e quanto fica a entrega. No Pix, o valor com o código é o mesmo: a loja não soma desconto extra."
+          "Os preços promocionais abaixo foram lidos na vitrine em 05/12 (na Evolutiva Nina, o valor promocional passou a R$ 1.099,00 sobre o preço de tabela de R$ 1.499,00, frente aos R$ 899,00 praticados anteriormente). Calculamos 10% de desconto por cama sobre o preço do site; confira no carrinho se o código entrou na versão escolhida e quanto fica a entrega. No Pix, o valor com o código é o mesmo, sem desconto extra."
         ],
         "comparisonTable": {
           "caption": "Valor por cama antes do frete. Colchão vendido à parte.",
@@ -287997,8 +287997,8 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "[Evolutiva Nina](https://www.lojacolaedecora.com.br/cama-montessoriana-evolutiva-verde-nina)",
-              "R$ 899,00",
-              "R$ 809,10"
+              "R$ 1.099,00",
+              "R$ 989,10"
             ],
             [
               "[Montessoriana Bella](https://www.lojacolaedecora.com.br/cama-infantil-montessoriana-branca-bella)",
@@ -288129,7 +288129,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Cola e Decora identifica no site a empresa responsável, com CNPJ e endereço em Gaspar (SC). No Reclame Aqui, teve reputação Boa e nota 7,1 de maio a outubro de 2026, e o atraso na entrega é a queixa mais citada. Quem tem data para montar o quarto deve confirmar o prazo pelo CEP. No site oficial, o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA dá 10% OFF."
+          "A Cola e Decora identifica no site a empresa responsável, com CNPJ e endereço em Gaspar (SC). No Reclame Aqui, manteve reputação Boa e nota 7,1 de junho a novembro de 2026, e o atraso na entrega segue como a queixa mais citada no histórico geral. Quem tem data para montar o quarto deve confirmar o prazo pelo CEP. No site oficial, o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -288142,8 +288142,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "No semestre de maio a outubro de 2026, a loja recebeu 53 reclamações e respondeu a 84,9% delas. A reputação é Boa, com nota 7,1, e 88,9% das reclamações finalizadas e avaliadas aparecem como resolvidas. O tempo médio de resposta foi de 18 dias e 17 horas, e 44,4% dos consumidores que avaliaram dizem que voltariam a comprar.",
-          "Na aba geral, que reúne até três anos, atraso na entrega é o problema mais citado, com 50% das queixas. A [análise da nota e dos indicadores](/reviews/colaedecora-reclame-aqui-nota-reputacao) explica cada número."
+          "No semestre de junho a novembro de 2026, a loja recebeu 65 reclamações e respondeu a 83,1% delas (com 11 aguardando resposta). A reputação no período é Boa, com nota 7,1, e 90% das reclamações finalizadas e avaliadas aparecem como resolvidas. O tempo médio de resposta foi de 21 dias e 18 horas, e 45% dos consumidores que avaliaram dizem que voltariam a comprar.",
+          "Na aba geral, que reúne até três anos (com reputação Ótima e nota 8,2), atraso na entrega é o problema mais citado, com 48,7% das queixas (112 registros). A [análise da nota e dos indicadores](/reviews/colaedecora-reclame-aqui-nota-reputacao) explica cada número."
         ]
       },
       {
@@ -288151,7 +288151,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Como o atraso é o ponto mais citado, a conferência mais útil é o prazo do seu CEP. Ele aparece na página do produto e no checkout, e vale para o modelo que você escolheu. Se o quarto precisa estar pronto numa data, reserve uma folga para a entrega e para a montagem. Guarde o número do pedido e a previsão mostrada no checkout: se a data passar, é com eles que o atendimento, pelo telefone ou WhatsApp, localiza a entrega.",
           "Algumas fichas trazem estimativas gerais. A FAQ da [Nina branca](https://www.lojacolaedecora.com.br/cama-montessoriana-evolutiva-branca-nina) fala em despacho em até três dias úteis após o pagamento e entrega em cinco a 15 dias úteis, conforme o CEP. Guarde o prazo mostrado para o seu pedido, mesmo nos itens com selo “Envio Imediato”.",
-          "Pedidos acima de R$ 599 em produtos têm frete grátis para todo o Brasil, segundo a página de frete da loja. A opção aparece na cotação pelo CEP, no checkout."
+          "A página de frete anuncia entrega grátis em pedidos acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe “* Para as regiões Sul e Sudeste.” antes do CEP; nos testes em São Paulo e Salvador, a entrega gratuita valeu nas duas capitais sobre o subtotal já descontado pelo cupom (pelo menos R$ 665,56 antes dos 10% OFF). Confira a cotação pelo CEP."
         ]
       },
       {
@@ -288210,10 +288210,11 @@ const reviewsChunk2: unknown[] = [
           "A Cola e Decora atrasa a entrega? Atraso na entrega lidera as queixas da aba geral do Reclame Aqui. Para o seu móvel, verifique a previsão de entrega pelo CEP.",
           "Como devolver um produto da Cola e Decora? Em até sete dias corridos do recebimento, com o produto na embalagem original e sem uso.",
           "As camas da Cola e Decora vêm montadas? As camas montessorianas comparadas chegam desmontadas, com manual e ferragens.",
-          "A Cola e Decora tem frete grátis? Sim, em compras acima de R$ 599 em produtos, para todo o Brasil, segundo a página de frete da loja. Confira a opção na cotação pelo CEP."
+          "A Cola e Decora tem frete grátis? A página de frete anuncia entrega grátis acima de R$ 599 para todo o Brasil e a gaveta do carrinho exibe aviso de Sul e Sudeste antes do CEP; o carrinho calcula esse piso depois do cupom, então confira sempre a opção na cotação pelo seu CEP."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1111,
@@ -288271,60 +288272,82 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Cola e Decora tem reputação Boa e nota 7,1 no Reclame Aqui no semestre de maio a outubro. A loja respondeu 84,9% das reclamações e, entre as avaliadas, 88,9% aparecem como resolvidas, mas a resposta leva em média 18 dias e 17 horas. O [cupom Cola e Decora](/cupons/colaedecora) é o EMCASACOMCECILIA, com 10% OFF."
+          "A Cola e Decora tem reputação Boa e nota 7,1 no Reclame Aqui no semestre de junho a novembro de 2026. A loja respondeu 83,1% das 65 reclamações e, entre as avaliadas, 90% aparecem como resolvidas, mas a resposta leva em média 21 dias e 18 horas. O [cupom Cola e Decora](/cupons/colaedecora) é o EMCASACOMCECILIA, com 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do semestre",
         "paragraphs": [
-          "A tabela reúne os indicadores do [perfil da Cola e Decora](https://www.reclameaqui.com.br/empresa/cola-e-decora/) no semestre de maio a outubro."
+          "A tabela reúne os indicadores do [perfil da Cola e Decora](https://www.reclameaqui.com.br/empresa/cola-e-decora/) no semestre de junho a novembro e compara com as janelas de 12 meses e Geral."
         ],
         "comparisonTable": {
-          "caption": "Perfil da Cola e Decora no Reclame Aqui, de 1º de maio a 31 de outubro de 2026. O perfil mostra 19 reclamações avaliadas; os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre as 53.",
+          "caption": "Perfil da Cola e Decora no Reclame Aqui lido em 05/12/2026 (semestre de 01/06 a 30/11/2026). Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre o total recebido.",
           "headers": [
             "Indicador",
-            "Últimos 6 meses"
+            "Últimos 6 meses",
+            "Últimos 12 meses",
+            "Geral"
           ],
           "rows": [
             [
               "Reputação",
-              "Boa"
+              "Boa",
+              "Ótima",
+              "Ótima"
             ],
             [
               "Nota",
-              "7,1"
+              "7,1",
+              "8,0",
+              "8,2"
             ],
             [
               "Reclamações recebidas",
-              "53"
+              "65",
+              "141",
+              "230"
             ],
             [
               "Respondidas",
-              "84,9%"
+              "83,1%",
+              "92,2%",
+              "92,6%"
             ],
             [
               "Aguardando resposta",
-              "8"
+              "11",
+              "11",
+              "14"
             ],
             [
               "Tempo médio de resposta",
-              "18 dias e 17 horas"
+              "21 dias e 18 horas",
+              "16 dias e 12 horas",
+              "19 dias e 16 horas"
             ],
             [
               "Avaliadas",
-              "19"
+              "21",
+              "52",
+              "99"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "88,9%"
+              "90%",
+              "94,1%",
+              "96,9%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "44,4%"
+              "45%",
+              "66,7%",
+              "71,1%"
             ],
             [
               "Nota média do consumidor",
-              "6,28"
+              "6,05",
+              "6,75",
+              "6,87"
             ]
           ]
         }
@@ -288334,7 +288357,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A nota do Reclame Aqui mede como a loja atende as reclamações feitas na plataforma. Ela não mede a qualidade do móvel, e muda com o tempo: confira o perfil no dia da compra.",
           "A reputação Boa é uma faixa abaixo da Ótima e acima da Regular. A Cola e Decora não tem o selo RA1000 nem o de Empresa Verificada.",
-          "A nota 7,1 é a que a plataforma calcula. A 6,28 é outra coisa: é a média que os consumidores deram ao atendimento ao avaliar a reclamação, depois de finalizada. Pela [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), solução e intenção de voltar a comprar são medidas sobre as reclamações avaliadas, não sobre todos os clientes."
+          "A nota 7,1 é a que a plataforma calcula para os últimos seis meses. A 6,05 é outra coisa: é a média que os consumidores deram ao atendimento ao avaliar a reclamação, depois de finalizada. Pela [metodologia do Reclame Aqui](https://manual.reclameaqui.com.br/reputacao-no-reclame-aqui), solução e intenção de voltar a comprar são medidas sobre as reclamações avaliadas, não sobre todos os clientes."
         ]
       },
       {
@@ -288343,20 +288366,19 @@ const reviewsChunk2: unknown[] = [
           "O perfil mostra estes pontos a favor da loja:"
         ],
         "bullets": [
-          "Reputação Boa no semestre. De maio a agosto, a faixa era Ótima.",
-          "A empresa está no Reclame Aqui há 5 anos.",
-          "A loja respondeu 84,9% das reclamações do semestre.",
-          "O perfil mostra 19 reclamações avaliadas e índice de solução de 88,9%, calculado sobre as reclamações finalizadas e avaliadas. A base é pequena, então o índice oscila com poucos casos."
+          "Reputação Boa (7,1) nos últimos 6 meses e Ótima nas janelas de 12 meses (8,0) e Geral (8,2).",
+          "A empresa está no Reclame Aqui há 5 anos e figura em 15º na categoria de lojas de decoração da plataforma.",
+          "A loja respondeu 83,1% das reclamações do semestre (92,2% em 12 meses).",
+          "O perfil mostra 21 reclamações avaliadas no semestre e índice de solução de 90% entre as finalizadas e avaliadas (base pequena, que oscila com poucos casos)."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "O tempo médio de resposta, 18 dias e 17 horas, é longo para quem espera um móvel. Das 53 do semestre, 8 ainda aguardavam resposta.",
-          "Entre as reclamações finalizadas e avaliadas, 44,4% dizem que voltariam a fazer negócio, e a nota média dada pelos consumidores é 6,28. São os dois pontos mais fracos do perfil no semestre.",
-          "As 53 reclamações recebidas são um número absoluto. Sem o total de pedidos da loja, ele não vira proporção.",
-          "Os motivos de reclamação que o perfil lista para o semestre são produto danificado e atraso na entrega.",
-          "Na aba Geral, que soma até três anos, atraso na entrega é o problema mais citado, com 50% das queixas. A categoria mais frequente é a de móveis infantis, com 25,45%."
+          "O tempo médio de resposta no semestre subiu para 21 dias e 18 horas, prazo longo para quem espera um móvel. Das 65 queixas recebidas no período, 11 aguardavam resposta na leitura.",
+          "Entre as reclamações finalizadas e avaliadas nos últimos 6 meses, 45% dizem que voltariam a fazer negócio e a nota média dada pelos consumidores é 6,05 — os dois pontos mais fracos do recorte recente.",
+          "As 65 reclamações recebidas são um número absoluto: sem o total de pedidos da loja, ele não vira taxa por venda.",
+          "Na aba Geral, que soma até três anos, atraso na entrega lidera os problemas com 48,7% das queixas (112 registros), seguido de produto danificado (32) e qualidade do produto (18). A categoria mais frequente é móveis infantis, com 24,35% (56 registros)."
         ]
       },
       {
@@ -288364,7 +288386,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "O atendimento é pelo telefone ou WhatsApp (47) 3326-0084, de segunda a sexta, das 9h às 17h. Tenha em mãos o número do pedido e a previsão de entrega. A desistência da compra vale em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com a nota fiscal.",
           "Confira no [perfil da Cola e Decora](https://www.reclameaqui.com.br/empresa/cola-e-decora/) o CNPJ 40.238.802/0001-59. Existe outra empresa, a Cola E Decora Envelopamento, que não é a loja de quarto infantil.",
-          "O prazo sai pelo CEP, na página do produto, e varia por modelo e por região. Simule antes de pagar e guarde a previsão que apareceu; se o atendimento informar outro prazo, guarde também a mensagem. Pela página de frete da loja, compras acima de R$ 599 em produtos têm frete grátis para todo o Brasil, e a opção aparece na cotação pelo CEP no checkout.",
+          "O prazo sai pelo CEP e varia por modelo e por região: simule antes de pagar e guarde a previsão exibida. Pela página de frete da loja, compras acima de R$ 599 têm frete grátis para todo o Brasil, enquanto a gaveta do carrinho exibe “* Para as regiões Sul e Sudeste.” antes do CEP; nos testes em São Paulo e Salvador, a entrega gratuita valeu nas duas capitais sobre o subtotal já descontado pelo cupom (ao menos R$ 665,56 antes dos 10% OFF).",
           "Os detalhes de prazo e de políticas estão em [Cola e Decora é confiável?](/reviews/colaedecora-e-confiavel). Para quem busca móvel de quarto, compare os modelos em [camas montessorianas da Cola e Decora](/reviews/cama-montessoriana-colaedecora)."
         ],
         "images": [
@@ -288380,21 +288402,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale a pena comprar na Cola e Decora?",
         "paragraphs": [
-          "De um lado, a loja tem 5 anos de perfil e, no semestre, reputação Boa, 84,9% das reclamações respondidas e 88,9% de solução entre as avaliadas. Do outro, no mesmo semestre a resposta é lenta e só 44,4% de quem avaliou voltaria a fazer negócio. Na aba Geral, que soma até três anos, o atraso na entrega lidera as queixas.",
+          "De um lado, a loja tem 5 anos de perfil, reputação Ótima no histórico longo (8,2 no Geral) e Boa no semestre recente (7,1), com 90% de solução entre as avaliadas de 6 meses. Do outro, a resposta no semestre leva mais de três semanas em média e só 45% de quem avaliou no período voltaria a fazer negócio, com o atraso na entrega concentrando 48,7% das queixas da aba Geral.",
           "Para móvel de quarto infantil, o caminho é simular o prazo pelo CEP e guardar a previsão. Se decidir comprar, o cupom EMCASACOMCECILIA dá 10% OFF no site oficial, e o passo a passo está em [como usar o cupom da Cola e Decora](/reviews/cupom-colaedecora-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Cola e Decora no Reclame Aqui? No semestre consultado, a nota foi 7,1 e a reputação, Boa, depois de meses como Ótima. A nota muda com o tempo, então confira o perfil.",
-          "A Cola e Decora tem selo RA1000 ou Empresa Verificada? Não. O perfil mostra reputação Boa, sem esses selos.",
-          "A Cola e Decora responde e resolve as reclamações? Respondeu 84,9% das 53 do semestre, em média em 18 dias e 17 horas. Entre as reclamações finalizadas e avaliadas, 88,9% aparecem como resolvidas.",
-          "A Cola e Decora atrasa a entrega? Atraso na entrega é o problema mais citado na aba Geral do Reclame Aqui. Simule o prazo pelo CEP e guarde a previsão.",
+          "Qual a nota da Cola e Decora no Reclame Aqui? No recorte de seis meses consultado, a nota é 7,1 (reputação Boa), enquanto nas abas de 12 meses e Geral a reputação é Ótima (notas 8,0 e 8,2). Confira o perfil no dia da compra.",
+          "A Cola e Decora tem selo RA1000 ou Empresa Verificada? Não. O perfil não exibe esses selos.",
+          "A Cola e Decora responde e resolve as reclamações? No semestre consultado, respondeu 83,1% das 65 queixas, em média em 21 dias e 18 horas, com 90% de solução entre as finalizadas e avaliadas.",
+          "A Cola e Decora atrasa a entrega? Atraso na entrega lidera a aba Geral do Reclame Aqui (48,7% dos problemas registrados em até três anos). Simule o prazo pelo CEP e guarde a previsão.",
           "Existe cupom para a Cola e Decora? Sim, o cupom EMCASACOMCECILIA dá 10% OFF no site oficial, para cliente novo e antigo, aplicado em “Tem um cupom?” no carrinho lateral."
         ]
       }
-    ]
+    ],
+    "updatedAt": "2026-12-05"
   },
   {
     "id": 1112,
@@ -288411,7 +288434,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -288523,7 +288546,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete, prazo e devolução",
         "paragraphs": [
-          "A página de frete da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, mas nos testes de carrinho em 28/11 (em São Paulo e em Salvador) o piso contou sobre o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter o frete grátis. Num pedido de R$ 609,80 que caiu para R$ 548,82 com o cupom, o frete voltou (total entregue de R$ 582,94 em São Paulo, economia de R$ 26,86, e R$ 608,74 em Salvador, economia de R$ 1,06). Veja outras simulações do catálogo em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
+          "A página de frete da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes do CEP. Nos testes de carrinho em 28/11 (em São Paulo e em Salvador), a entrega grátis valeu nas duas capitais, mas o piso contou sobre o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter o frete grátis, e mesmo quando o frete volta perto do piso o total entregue com cupom costuma sair menor — confira pelo seu CEP. Veja outras simulações em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
         ],
         "bullets": [
           "**Prazo.** Se você tem data marcada para montar o quarto, guarde a previsão que o checkout mostra para o seu CEP.",
@@ -351176,7 +351199,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -351217,6 +351240,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-colaedecora-como-usar"
+      },
+      {
+        "slug": "presente-de-natal-para-crianca-de-1-a-3-anos"
       }
     ],
     "decision": {
@@ -351257,7 +351283,7 @@ const reviewsChunk2: unknown[] = [
           "**Decorar e completar:** quadros individuais e kits, móbiles, almofadas, tapetes (inclusive de nylon), bastidores e pelúcias."
         ],
         "postParagraphs": [
-          "O material varia conforme a peça: há modelos em pinus maciço, outros que combinam estrutura em pinus com MDF laqueado e itens em MDF, então confira a descrição oficial de cada produto antes de misturar acabamentos. Na busca do site em 28/11, o móvel de degrau que aparece para quem procura torre de aprendizagem é a [Escadinha Infantil Montessori](https://www.lojacolaedecora.com.br/escadinha-infantil-montessori-branco) (os demais resultados de “torre” são brinquedos de empilhar). Se a dúvida principal for a cama, a comparação de medidas externas, altura do chão, colchão e carga máxima fica em [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora) e em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina); para brinquedos grandes, veja também o guia de [cozinha infantil e mercadinho de madeira](/reviews/cozinha-infantil-madeira-colaedecora)."
+          "O material varia conforme a peça: há modelos em pinus maciço, outros que combinam estrutura em pinus com MDF laqueado e itens em MDF, então confira a descrição oficial de cada produto antes de misturar acabamentos. Na busca do site em 28/11, o móvel de degrau que aparece para quem procura torre de aprendizagem é a [Escadinha Infantil Montessori](https://www.lojacolaedecora.com.br/escadinha-infantil-montessori-branco) (os demais resultados de “torre” são brinquedos de empilhar). Se a dúvida principal for a cama, a comparação de medidas externas, altura do chão, colchão e carga máxima fica em [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora) e em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina); para brinquedos, veja o guia de [cozinha infantil e mercadinho de madeira](/reviews/cozinha-infantil-madeira-colaedecora) e a seleção por faixa etária em [presente de Natal para criança de 1 a 3 anos](/reviews/presente-de-natal-para-crianca-de-1-a-3-anos)."
         ]
       },
       {
@@ -351314,7 +351340,7 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: somando a Penteadeira com Regulagem e a Cadeira Infantil Branca Theo pelos preços do site, o pedido passa dos R$ 599 antes do código, mas com os 10% do EMCASACOMCECILIA cai para R$ 566,82 e perde a entrega gratuita (última linha da tabela)."
         ],
         "comparisonTable": {
-          "caption": "Preços de venda lidos no site em 24/11/2026 e estimativa com 10% do EMCASACOMCECILIA, antes do frete; ofertas mudam sem aviso.",
+          "caption": "Preços de venda reconferidos no site em 05/12/2026 e estimativa com 10% do EMCASACOMCECILIA, antes do frete; ofertas mudam sem aviso.",
           "headers": [
             "Item ou simulação",
             "Preço no site",
@@ -351354,7 +351380,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Fique atento ao frete grátis: a página da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, e nos dois CEPs que testamos (São Paulo e Salvador) o carrinho liberou o envio grátis quando o subtotal ficou acima desse piso, mas calculando a regra depois do desconto — o que exige pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF. Num carrinho de R$ 609,80 com frete grátis nas duas capitais, aplicar o EMCASACOMCECILIA baixou os produtos para R$ 548,82 e fez o frete voltar: o total entregue ficou em R$ 582,94 em São Paulo (economia de R$ 26,86) e em R$ 608,74 em Salvador (economia de R$ 1,06). Sempre confira o total entregue pelo seu CEP.",
+          "Fique atento ao frete grátis: a página da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes do CEP. Nos dois CEPs que testamos (São Paulo e Salvador), o carrinho liberou o envio grátis quando o subtotal ficou acima desse piso, mas calculando a regra depois do desconto — o que exige pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF. Sempre confira o total entregue pelo seu CEP.",
           "Se quiser ver o passo a passo completo, consulte [como usar o cupom Cola e Decora](/reviews/cupom-colaedecora-como-usar) e [cupom na primeira compra](/reviews/cupom-colaedecora-primeira-compra). Os preços de campanha da loja ficam em [Ofertas da Live da Cola e Decora](/reviews/black-friday-colaedecora)."
         ],
         "checklist": {
@@ -370523,7 +370549,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "28 de novembro de 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -370631,7 +370657,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja informa: as três peças têm envio em até 7 dias, chegam desmontadas sem colchões e oferecem 30 dias de garantia contra defeito de fábrica. Se surgir dúvida sobre idade mínima de transição para cama infantil entre 1 e 3 anos, as páginas não fixam faixa etária única, então confirme com o pediatra antes de escolher a altura.",
+          "A loja informa: na leitura de 05/12, a Bicama Theo e a Cama Theo indicam prazo de envio em até 15 dias e a Bicama Nina indica envio em até 7 dias (a entrega final depende do CEP); as três chegam desmontadas sem colchões e oferecem 30 dias de garantia contra defeito de fábrica. Se surgir dúvida sobre idade mínima de transição para cama infantil entre 1 e 3 anos, as páginas não fixam faixa etária única, então confirme com o pediatra antes de escolher a altura.",
           "Antes de comparar com as camas baixas ou montar o quarto inteiro com mesa combinando, vale conferir [mesa, cadeira e escrivaninha infantil Cola e Decora](/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora)."
         ],
         "accordionBlock": {
@@ -370719,7 +370745,7 @@ const reviewsChunk2: unknown[] = [
           "Conta nossa: descontando 10% do [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA sobre os preços de R$ 1.099,00 a R$ 1.299,00 das três camas, a economia vai de R$ 109,90 a R$ 129,90 e todos os subtotais seguem acima de R$ 599. Na entrega, a página de frete anuncia frete grátis para o Brasil a partir de R$ 599, o carrinho mostra o aviso “* Para as regiões Sul e Sudeste.” antes do CEP e os testes de São Paulo e Salvador zeraram o frete acima desse piso — confira sempre pelo CEP."
         ],
         "comparisonTable": {
-          "caption": "Preços vistos no site em 28/11/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
+          "caption": "Preços vistos no site em 05/12/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
           "headers": [
             "Modelo",
             "Preço riscado",
@@ -370820,7 +370846,7 @@ const reviewsChunk3: unknown[] = [
     },
     "publishedAt": "28 de novembro de 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -370844,6 +370870,9 @@ const reviewsChunk3: unknown[] = [
     },
     "editorialNote": "Feito com as páginas da loja e testes no carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
     "relatedArticles": [
+      {
+        "slug": "presente-de-natal-para-crianca-de-1-a-3-anos"
+      },
       {
         "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
       },
@@ -370892,7 +370921,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Pocket, 3 Módulos, Geladeira e Mercadinho: medidas lado a lado",
         "paragraphs": [
-          "Os quatro móveis são comprados separadamente e variam de 35 a 120 cm na largura de parede, com envio entre até 7 e até 15 dias. A loja informa: apenas a Mini Cozinha de 3 Módulos declara faixa etária (de 1,5 até 8 anos); nas três linhas Pocket, considere a altura do tampo e consulte o pediatra caso tenha dúvida para crianças entre 1 e 3 anos."
+          "Os quatro móveis são comprados separadamente e variam de 35 a 120 cm na largura de parede, com envio entre até 7 e até 15 dias. A loja informa: apenas a Mini Cozinha de 3 Módulos declara faixa etária (de 1,5 até 8 anos); nas três linhas Pocket, considere a altura do tampo e consulte o pediatra caso tenha dúvida para crianças entre 1 e 3 anos — ou veja os brinquedos portáteis com faixa indicada na página em [presente de Natal para criança de 1 a 3 anos](/reviews/presente-de-natal-para-crianca-de-1-a-3-anos)."
         ],
         "comparisonTable": {
           "caption": "Medidas externas, material, faixa informada e prazo de envio nas páginas oficiais.",
@@ -371024,7 +371053,7 @@ const reviewsChunk3: unknown[] = [
           "Para aplicar o desconto, clique em Comprar na página do produto e digite o código no campo “Tem um cupom?” do carrinho lateral, onde ele soma com as ofertas do site."
         ],
         "comparisonTable": {
-          "caption": "Preços vistos no site em 28/11/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
+          "caption": "Preços vistos no site em 05/12/2026 com estimativa de 10% OFF do EMCASACOMCECILIA (e teste real na Pocket); ofertas mudam sem aviso.",
           "headers": [
             "Produto ou combinação",
             "Preço riscado",
@@ -371071,7 +371100,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na compra apenas da Mini Cozinha Pocket, compare o frete cobrado pelo seu CEP antes de incluir um item extra — como a [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90 na vitrine), levando o carrinho com cupom para R$ 638,82. Somar Pocket + Prateleira só sai mais barato que levar a Pocket sozinha (R$ 584,91 + envio) se o frete da Pocket passar de R$ 53,91 e o pedido combinado ganhar entrega grátis no seu CEP. Já Pocket + Geladeira Pocket fecha em R$ 944,82 após o código, acima de R$ 599 para conferir o benefício no CEP."
+          "No teste real de carrinho em 05/12 com a Mini Cozinha Pocket sozinha, mesmo perdendo o frete grátis ao cair de R$ 649,90 para R$ 584,91 com o EMCASACOMCECILIA, a compra entregue ainda saiu mais barata com o código: R$ 620,21 em São Paulo (com R$ 35,30 de envio) e R$ 627,50 em Salvador (com R$ 42,59 de envio), contra R$ 649,90 sem cupom. Já acrescentar a [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90 na vitrine, levando o carrinho com cupom para R$ 638,82) só fica mais barato que a Pocket sozinha se o frete do seu CEP passar de R$ 53,91 e o pedido combinado ganhar entrega grátis. E na combinação Pocket + Geladeira Pocket (R$ 944,82 após o código), o subtotal já fica acima de R$ 599."
         ],
         "emphasis": "Atenção na Mini Cozinha Pocket: com EMCASACOMCECILIA ela cai para R$ 584,91 (abaixo de R$ 599) e faz o frete voltar nos CEPs testados; só inclua outro item para superar esse piso se o frete da Pocket passar de R$ 53,91 e o CEP tiver entrega grátis acima de R$ 599."
       },
@@ -391198,7 +391227,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Com o código EMCASACOMCECILIA e 10% OFF na Cola e Decora, brinquedos de madeira por idade e preço para criança de 1 a 3 anos.",
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-05",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v2.webp",
@@ -391225,7 +391254,7 @@ const reviewsChunk3: unknown[] = [
           "Três produtos indicam a partir de 12 meses, dois indicam acima de 18 meses e três indicam 3 anos. De 12 a 17 meses, ficam os três primeiros; depois dos 18 meses, entram também o Vilarejo e a Cidadela. Nenhum dos brinquedos que analisamos é recomendado para crianças com menos de 1 ano."
         ],
         "comparisonTable": {
-          "caption": "Idade recomendada e preço de tabela, lidos no site da loja em 27/11.",
+          "caption": "Idade recomendada e preço de tabela lidos no site da loja (reconferidos em 05/12).",
           "headers": [
             "Brinquedo",
             "Idade recomendada",
@@ -391313,7 +391342,7 @@ const reviewsChunk3: unknown[] = [
           "A loja não informa a idade destes; fica a critério e decisão dos pais e responsáveis. Na dúvida, entre em contato com a loja (“Precisa de ajuda? Suporte”, no topo da página) e converse com o pediatra da criança."
         ],
         "comparisonTable": {
-          "caption": "A loja tem ainda cozinhas e mercadinhos de R$ 329,90 a R$ 699,90, fora desta tabela.",
+          "caption": "Fora desta tabela de brinquedos portáteis, as cozinhas e o mercadinho de chão têm preço de tabela de R$ 899,00 a R$ 1.999,00, e a geladeira Pocket sai a R$ 599,00 de tabela.",
           "headers": [
             "Brinquedo",
             "Preço de tabela",
@@ -391391,7 +391420,10 @@ const reviewsChunk3: unknown[] = [
               "Até R$ 300"
             ]
           ]
-        }
+        },
+        "postParagraphs": [
+          "Para quem cogita dar um móvel maior de faz-de-conta, compare medidas de parede, prazos de envio e a conta do frete com cupom em [cozinha infantil de madeira Cola e Decora](/reviews/cozinha-infantil-madeira-colaedecora)."
+        ]
       },
       {
         "heading": "Material",
@@ -391402,7 +391434,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Frete, prazo e troca",
         "paragraphs": [
-          "A loja anuncia frete grátis a partir de R$ 599. A página fala em todo o Brasil, mas o carrinho já mostrou a regra só para Sul e Sudeste. Informe o CEP e confira antes de pagar. A etiqueta de envio imediato aparece em todos os itens, mas não é prazo de entrega: o prazo para o seu endereço sai pelo CEP, na etapa de pagamento.",
+          "A página de frete anuncia entrega grátis acima de R$ 599 para todo o Brasil, enquanto a gaveta do carrinho exibe “* Para as regiões Sul e Sudeste.” antes do CEP; nos nossos testes em São Paulo e Salvador, o frete grátis valeu nas duas capitais sobre o subtotal já com o desconto do cupom (pelo menos R$ 665,56 antes dos 10% OFF). Informe o CEP e confira antes de pagar: a etiqueta de envio imediato não é prazo de entrega, que sai na cotação do endereço.",
           "A loja aceita troca em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal. A troca é feita pelo portal da loja. O carrinho também informa a primeira devolução grátis."
         ]
       },
@@ -391446,6 +391478,9 @@ const reviewsChunk3: unknown[] = [
     "affiliate": "colaedecora",
     "editorialNote": "Idades e preços vêm do catálogo da loja. Ninguém da equipe usou os produtos. Somos parceiros da Cola e Decora e podemos receber comissão pelo código.",
     "relatedArticles": [
+      {
+        "slug": "cozinha-infantil-madeira-colaedecora"
+      },
       {
         "slug": "cupom-colaedecora-como-usar"
       },

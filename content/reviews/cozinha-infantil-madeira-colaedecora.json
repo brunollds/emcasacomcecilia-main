@@ -13,7 +13,7 @@
   },
   "publishedAt": "28 de novembro de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -37,6 +37,9 @@
   },
   "editorialNote": "Feito com as páginas da loja e testes no carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
   "relatedArticles": [
+    {
+      "slug": "presente-de-natal-para-crianca-de-1-a-3-anos"
+    },
     {
       "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
     },
@@ -85,7 +88,7 @@
     {
       "heading": "Pocket, 3 Módulos, Geladeira e Mercadinho: medidas lado a lado",
       "paragraphs": [
-        "Os quatro móveis são comprados separadamente e variam de 35 a 120 cm na largura de parede, com envio entre até 7 e até 15 dias. A loja informa: apenas a Mini Cozinha de 3 Módulos declara faixa etária (de 1,5 até 8 anos); nas três linhas Pocket, considere a altura do tampo e consulte o pediatra caso tenha dúvida para crianças entre 1 e 3 anos."
+        "Os quatro móveis são comprados separadamente e variam de 35 a 120 cm na largura de parede, com envio entre até 7 e até 15 dias. A loja informa: apenas a Mini Cozinha de 3 Módulos declara faixa etária (de 1,5 até 8 anos); nas três linhas Pocket, considere a altura do tampo e consulte o pediatra caso tenha dúvida para crianças entre 1 e 3 anos — ou veja os brinquedos portáteis com faixa indicada na página em [presente de Natal para criança de 1 a 3 anos](/reviews/presente-de-natal-para-crianca-de-1-a-3-anos)."
       ],
       "comparisonTable": {
         "caption": "Medidas externas, material, faixa informada e prazo de envio nas páginas oficiais.",
@@ -217,7 +220,7 @@
         "Para aplicar o desconto, clique em Comprar na página do produto e digite o código no campo “Tem um cupom?” do carrinho lateral, onde ele soma com as ofertas do site."
       ],
       "comparisonTable": {
-        "caption": "Preços vistos no site em 28/11/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
+        "caption": "Preços vistos no site em 05/12/2026 com estimativa de 10% OFF do EMCASACOMCECILIA (e teste real na Pocket); ofertas mudam sem aviso.",
         "headers": [
           "Produto ou combinação",
           "Preço riscado",
@@ -264,7 +267,7 @@
         ]
       },
       "postParagraphs": [
-        "Na compra apenas da Mini Cozinha Pocket, compare o frete cobrado pelo seu CEP antes de incluir um item extra — como a [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90 na vitrine), levando o carrinho com cupom para R$ 638,82. Somar Pocket + Prateleira só sai mais barato que levar a Pocket sozinha (R$ 584,91 + envio) se o frete da Pocket passar de R$ 53,91 e o pedido combinado ganhar entrega grátis no seu CEP. Já Pocket + Geladeira Pocket fecha em R$ 944,82 após o código, acima de R$ 599 para conferir o benefício no CEP."
+        "No teste real de carrinho em 05/12 com a Mini Cozinha Pocket sozinha, mesmo perdendo o frete grátis ao cair de R$ 649,90 para R$ 584,91 com o EMCASACOMCECILIA, a compra entregue ainda saiu mais barata com o código: R$ 620,21 em São Paulo (com R$ 35,30 de envio) e R$ 627,50 em Salvador (com R$ 42,59 de envio), contra R$ 649,90 sem cupom. Já acrescentar a [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90 na vitrine, levando o carrinho com cupom para R$ 638,82) só fica mais barato que a Pocket sozinha se o frete do seu CEP passar de R$ 53,91 e o pedido combinado ganhar entrega grátis. E na combinação Pocket + Geladeira Pocket (R$ 944,82 após o código), o subtotal já fica acima de R$ 599."
       ],
       "emphasis": "Atenção na Mini Cozinha Pocket: com EMCASACOMCECILIA ela cai para R$ 584,91 (abaixo de R$ 599) e faz o frete voltar nos CEPs testados; só inclua outro item para superar esse piso se o frete da Pocket passar de R$ 53,91 e o CEP tiver entrega grátis acima de R$ 599."
     },

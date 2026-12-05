@@ -156,8 +156,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Menu \"Black Friday\" (/live) e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, com descontos e a etiqueta \"Só hoje\" sem data, lidos no navegador em 01/12/2026",
-    "verifiedAt": "2026-12-01"
+    "source": "Menu \"Black Friday\" (/live), banner principal \"Black Friday Cola e Decora\" e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, sem data de encerramento publicada, lidos no navegador em 05/12/2026",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
