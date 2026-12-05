@@ -17,7 +17,7 @@
   "metaDescription": "S-EMCASACOMCECILIA dá 5% OFF em todo o site da Simple Organic na primeira compra, inclusive em kits e promoções. Vale também para quem já comprou.",
   "publishedAt": "12 de novembro de 2026",
   "publishedAtISO": "2026-11-12",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/cupom-simple-organic-primeira-compra-capa-v2.webp",
@@ -47,6 +47,15 @@
     },
     {
       "slug": "black-friday-simple-organic"
+    },
+    {
+      "slug": "simple-organic-ou-principia"
+    },
+    {
+      "slug": "simple-organic-e-boa"
+    },
+    {
+      "slug": "solucao-pdrn-simple-organic"
     }
   ],
   "contentSections": [
@@ -143,7 +152,7 @@
       "bullets": [
         "Entre na loja pelo botão desta página e monte a sacola.",
         "Clique em Finalizar pedido para abrir checkout.simpleorganic.com.br.",
-        "Confira se o S-EMCASACOMCECILIA já aparece aplicado no resumo; se faltar, digite o código em “Digite seu código de cupom ou gift card” e clique em “Aplicar”."
+        "Confira se o S-EMCASACOMCECILIA já aparece aplicado no resumo (no celular, toque antes em “Exibir resumo da compra: Aplicar cupom/gift card” no topo da tela); se faltar, digite o código em “Digite seu código de cupom ou gift card” e clique em “Aplicar”."
       ],
       "postParagraphs": [
         "O passo a passo detalhado está em [como usar o cupom S-EMCASACOMCECILIA](/reviews/cupom-simple-organic-como-usar)."

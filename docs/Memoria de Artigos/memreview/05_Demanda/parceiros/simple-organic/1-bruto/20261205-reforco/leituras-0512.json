@@ -1,0 +1,75 @@
+{
+  "collectedAt": "2026-12-05T15:50:00-03:00",
+  "partner": "simple-organic",
+  "campaigns": {
+    "simpleWeekLinhaPop": {
+      "bannerText": "SIMPLE WEEK — LEVE 2 PAGUE 1 — Em toda a linha POP! Escolha seus favoritos e ganhe o produto de menor valor! *Ação válida de 01/12/2026 a 03/01/2027. Válido para toda a linha POP. Adicione os dois produtos ao carrinho e ganhe o de menor valor.",
+      "endsAt": "2027-01-03T23:59:59-03:00",
+      "checkoutWithCoupon": "Niacinamida R$ 69 + Ácido Hialurônico R$ 69 -> PROMO POP -R$ 69 + S-EMCASACOMCECILIA -R$ 3,45 = R$ 65,55"
+    },
+    "solucoesProgressivo": {
+      "bannerText": "SUAS SOLUÇÕES FAVORITAS COM ATÉ 30% OFF — 2 produtos 20% OFF | 3 ou mais 30% OFF",
+      "publishedDates": null,
+      "actualCheckoutBehavior": {
+        "2_solucoes_99": {
+          "withoutCoupon": 168.3,
+          "autoPct": 15,
+          "withCoupon": 158.4,
+          "totalPctWithCoupon": 20,
+          "freeShipping": true
+        },
+        "pdrn_179_plus_gaba_99": {
+          "withoutCoupon": 236.3,
+          "autoPct": 15,
+          "withCoupon": 222.4,
+          "totalPctWithCoupon": 20,
+          "freeShipping": true
+        },
+        "3_solucoes_99": {
+          "withoutCoupon": 207.9,
+          "autoPct": 30,
+          "withCoupon": 193.05,
+          "totalPctWithCoupon": 35,
+          "freeShipping": true
+        }
+      }
+    }
+  },
+  "mobileCheckout": "Em checkout.simpleorganic.com.br no celular, o campo de cupom fica recolhido sob 'Exibir resumo da compra: Aplicar cupom/gift card' no topo; código da gaveta #app-minicart nem sempre migra.",
+  "officialChannels": {
+    "ecommerce": "simpleorganic.com.br",
+    "ownStoresInLocator": 10,
+    "sobreNosText": "nosso e-commerce e market places, mais de 15.000 farmácias e 11 lojas próprias em todo o Brasil",
+    "sephoraShopeeBelezaNaWebDeclared": false
+  },
+  "gsc28d": {
+    "allCountries": {
+      "clicks": 52,
+      "impressions": 6343,
+      "pos": 9.1
+    },
+    "cuponsPage": {
+      "clicks": 1,
+      "impressions": 1576,
+      "pos": 10.3,
+      "exactQueryPos7d": 10.0
+    },
+    "metaTitleOverflow": {
+      "withMonthPx": 679,
+      "withoutMonthPx": 568
+    },
+    "so12Indexed": true,
+    "so13Indexed": true
+  },
+  "metaAds": {
+    "officialPageId": "1047135975334517",
+    "activeAds": "~400",
+    "topDecemberFocus": [
+      "Simple Week Linha POP Leve 2 Pague 1",
+      "Natal Simple",
+      "Gel de Limpeza Suave/Profunda",
+      "Ultra Sérum Niacinamida",
+      "Solução PDRN"
+    ]
+  }
+}

@@ -580,8 +580,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Banner da home de simpleorganic.com.br (\"LEVE 2 PAGUE 1 — Em toda a linha POP! *Ação válida de 01/12/2026 a 03/01/2027\") e /collections/linha-pop, lidos no navegador em 02/12/2026",
-    "verifiedAt": "2026-12-02"
+    "source": "Banner da home de simpleorganic.com.br (\"SIMPLE WEEK — LEVE 2 PAGUE 1 — Em toda a linha POP! Escolha seus favoritos e ganhe o produto de menor valor! *Ação válida de 01/12/2026 a 03/01/2027. Válido para toda a linha POP. Adicione os dois produtos ao carrinho e ganhe o de menor valor.\") e /collections/linha-pop, relidos e conferidos em zoom 1:1 no navegador em 05/12/2026",
+    "verifiedAt": "2026-12-05"
   },
   {
     "id": "skelt-november-glow-prorrogado-2026",
