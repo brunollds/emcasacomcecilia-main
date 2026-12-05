@@ -17,7 +17,7 @@
   "metaDescription": "Simple Organic é confiável, com o cupom S-EMCASACOMCECILIA de 5% OFF na loja online: CNPJ, Hypera, trocas, frete, lojas próprias e site oficial.",
   "publishedAt": "3 de novembro de 2026",
   "publishedAtISO": "2026-11-03",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "bodyDatesReason": "reclame-aqui",
   "draft": false,
   "isNew": true,
@@ -194,7 +194,7 @@
     {
       "heading": "Parceria e cupom",
       "paragraphs": [
-        "O código S-EMCASACOMCECILIA dá 5% OFF na loja online (podemos receber comissão pelas compras com ele). Embora a política escrita da marca exclua kits e promoções, nos nossos testes de checkout o código entrou tanto em kit promocional quanto na ação leve 2, pague 1 da linha POP.",
+        "O código S-EMCASACOMCECILIA dá 5% OFF na loja online, tanto na [primeira compra](/reviews/cupom-simple-organic-primeira-compra) quanto em novos pedidos (podemos receber comissão pelas compras com ele). Embora a política escrita da marca exclua kits e promoções, nos nossos testes de checkout o código entrou em kit promocional, na ação leve 2, pague 1 da linha POP e no desconto progressivo das Soluções.",
         "Confira se o desconto aparece no resumo do pedido em checkout.simpleorganic.com.br; se faltar, aplique o S-EMCASACOMCECILIA no campo de cupom do checkout antes de pagar. Veja as telas em [como usar o cupom da Simple Organic](/reviews/cupom-simple-organic-como-usar)."
       ],
       "images": [
@@ -258,6 +258,9 @@
     },
     {
       "slug": "black-friday-simple-organic"
+    },
+    {
+      "slug": "cupom-simple-organic-primeira-compra"
     }
   ]
 }
