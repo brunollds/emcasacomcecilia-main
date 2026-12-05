@@ -13,7 +13,11 @@ Memória paralela das pesquisas de estratégia de conteúdo: o que foi buscado, 
 - **Gatilho:** ideia do Bruno de uma série pelas categorias de beleza da YesStyle, com mais três afiliadas na versão em português e só a YesStyle nos outros idiomas.
 - **No ar:** `k-beauty-o-que-e-onde-comprar` (família em 11 idiomas) explica o termo e onde comprar; `skincare-coreano-30-anos-rotina-iniciante-yesstyle` mostra uma rotina. Nenhum artigo trata de uma categoria de produto coreano.
 - **Formato que o site aceita:** família com `affiliate: "yesstyle"` e o CECILIA010 nas 11 versões. O artigo de várias lojas não serve: não aceita código de recompensa, e a família precisa da mesma loja em todos os idiomas. As três parceiras entram num capítulo só do português ("E se eu não quiser importar?"), cada uma com o próprio código e link interno para `/cupons` ou para o guia dela.
-- **Trends: pendente.** Em 04/12 o navegador embutido recebeu 429 e o Chrome não estava conectado. A ordem abaixo vem só do autocompletar, que mostra presença, não volume.
+- **Trends (12 meses, lido pelo Gemini em 04/12; índice relativo, não conferido nesta sessão):**
+  - Brasil: "shampoo coreano" 146 (puxado por "perfect serum"), "hidratante coreano" 57, "serum coreano" 55, "protetor solar coreano" 39, "tonico coreano" 4, óleo de limpeza 1, "cushion coreano" e "lip tint coreano" 0 (a busca é pela marca).
+  - Mundo: "korean serum" 51, "korean sunscreen" 36, "korean moisturizer" 23, "korean shampoo" 20, "korean toner" 20, "korean cushion" 8, "korean cleansing oil" 3, "korean lip tint" 3. Os dois grupos têm âncoras próprias: não comparar um com o outro.
+  - Ordem: KB1, KB3, KB6, KB7, KB2, KB5, KB4. Na KB5 e na KB4, o título leva a marca.
+- **Autocompletar:** a tabela mostra presença, não volume.
 
 | Pauta | Autocompletar em português | Autocompletar em inglês (EUA) | Parceiras em português (conferir o catálogo no briefing) |
 |---|---|---|---|
