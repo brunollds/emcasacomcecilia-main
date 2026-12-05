@@ -2770,11 +2770,14 @@ const STORE_COUPONS: Coupon[] = [
       { url: '/reviews/hipercalorico-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-27' },
       { url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
       { url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
+      { url: '/reviews/thermo-flame-black-skull-e-bom', type: 'review', publishedAt: '2026-12-01' },
+      { url: '/reviews/bcaa-black-skull-qual-escolher', type: 'review', publishedAt: '2026-12-01' },
+      { url: '/reviews/barra-de-proteina-black-skull-whey-bar', type: 'review', publishedAt: '2026-12-01' },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-05',
+    testedAt: '2026-12-05',
     testNote:
-      'Aplicamos o CECILIA10 numa sacola com 6 itens, entre wheys e creatinas já em promoção, e o total caiu de R$ 437,71 para R$ 393,94: R$ 43,77 a menos, os 10% sobre os preços promocionais.',
+      'Aplicamos o CECILIA10 numa sacola com 4 itens já remarcados (Whey 100% HD Refil 900 g, Creator Refil 500 g, Whey Bar Gourmet Zero com 12 unidades e Thermo Flame com 120 tabletes): os R$ 354,60 caíram para R$ 319,14, com R$ 35,46 a menos na linha Descontos, os 10% exatos, e entrega grátis em São Paulo. Com só o Whey 100% HD Refil e o Creator 500 g, os R$ 219,80 viraram R$ 197,82, abaixo do mínimo do frete grátis: entraram R$ 13,32 de frete e o total ficou em R$ 211,14, ainda R$ 8,66 abaixo do pedido sem cupom.',
     aboutBrand:
       'A Black Skull é uma marca de suplementos para quem treina, com whey protein, creatina, pré-treinos, aminoácidos como glutamina e roupas de treino vendidos no site oficial. O cupom CECILIA10 é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2820,7 +2823,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, os 10% entraram numa sacola de wheys e creatinas que já estavam em promoção: de R$ 437,71 por R$ 393,94.',
+          'Sim. No nosso teste, os 10% entraram numa sacola de whey, creatina, barra e termogênico que já estavam remarcados: de R$ 354,60 por R$ 319,14.',
       },
       {
         question: 'O cupom CECILIA10 está funcionando hoje?',
@@ -2830,7 +2833,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos.',
+          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos. Se o cupom deixar o pedido abaixo do mínimo, o frete volta: no nosso teste, um pedido de R$ 219,80 caiu para R$ 197,82 e pagou R$ 13,32 de frete, e mesmo assim saiu R$ 8,66 mais barato que sem o cupom.',
       },
       {
         question: 'O que fazer se o cupom CECILIA10 não funcionar?',
