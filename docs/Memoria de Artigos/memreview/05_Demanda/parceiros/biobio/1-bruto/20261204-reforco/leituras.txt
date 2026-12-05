@@ -1,0 +1,70 @@
+# Trechos literais lidos em 2026-12-04 (vitrine biobio.com.br, checkout seguro.biobio.com.br, Ollie e Reclame Aqui)
+# Coleta: 20261204-reforco
+# Método: navegador supervisionado, sem preenchimento de nome, e-mail, CPF ou WhatsApp.
+
+================================================================================
+1. VITRINE OFICIAL E CAMPANHA CYBER WEEK — https://biobio.com.br/ (2026-12-04)
+================================================================================
+- Topo / banner principal da home:
+  "Cyber Week até 70% OFF" / botão "Aproveitar" / item de menu "CYBER WEEK"
+- Faixa de benefícios da home:
+  "Frete grátis Sul Sudeste compras acima de 279,00"
+  "Até 3x sem juros ou até 10x"
+  "Formulação de origem natural e 100% vegana"
+- Coleção https://biobio.com.br/collections/cyber-week:
+  <title>: "Cyber Week BioBio: até 70% OFF – BioBio Cosméticos Naturais"
+  Texto de vigência e escopo na página:
+  "A Cyber Week BioBio vai de 1 a 10 de dezembro de 2026, com descontos de até 70% OFF em produtos e kits."
+  "A Cyber Week BioBio vale para make, skincare e proteção solar. A Base Multifuncional em Bastão (FPS 33), o BBS Blush, Batom e Sombra (FPS 63) e o Pó Translúcido Facial Sunnature (FPS 42) têm filtros 100% minerais e vêm juntos no Trio Essencial."
+- Condições exibidas nas páginas de produto (PDPs) em 04/12/2026:
+  "Frete grátis acima de R$ 279 no Sul e Sudeste"
+  "3x sem juros no cartão"
+  "Troca ou devolução em até 7 dias"
+  "10% de cashback para a próxima compra"
+  (A faixa "Frete R$ 9,99 para todo o Brasil a partir de R$ 199" de 27–28/11 não aparece mais na home, nas PDPs nem na política.)
+
+================================================================================
+2. TRÊS SIMULAÇÕES NO CHECKOUT — https://seguro.biobio.com.br/checkout (2026-12-04)
+================================================================================
+[Simulação 1 — Trio Essencial BioBio (#200 Amêndoa / Mamão Papaia) + EMCASABIOBIO]
+- Print correspondente: checkout-trio-essencial-26973-0412.webp
+- Resumo da compra:
+  "Cupom (opcional): EMCASABIOBIO" / "REMOVER"
+  "10% de cashback para a próxima compra"
+  "Produtos (1): R$ 299,70"
+  "Descontos: - R$ 29,97"
+  "Total: R$ 269,73"
+
+[Simulação 2 — Protetor Solar 100% Físico e Mineral Sunnature FPS 30 (Leve 2 unidades) + EMCASABIOBIO]
+- Print correspondente: checkout-sunnature-leve2-19782-0412.webp
+- Resumo da compra:
+  "Cupom (opcional): EMCASABIOBIO" / "REMOVER"
+  "10% de cashback para a próxima compra"
+  "Produtos (1): R$ 219,80"
+  "Descontos: - R$ 21,98"
+  "Total: R$ 197,82"
+  Item: "Protetor Solar 100% Físico e Mineral (2 unidades) — R$ 219,80"
+
+[Simulação 3 — Dupla Make Prática (#200 Amêndoa / Romã) + EMCASABIOBIO]
+- Print correspondente: checkout-dupla-roma-17982-0412.webp
+- Resumo da compra:
+  "Cupom (opcional): EMCASABIOBIO" / "REMOVER"
+  "10% de cashback para a próxima compra"
+  "Produtos (1): R$ 199,80"
+  "Descontos: - R$ 19,98"
+  "Total: R$ 179,82"
+  Item: "Dupla Make Prática - #200 Amêndoa / Romã — R$ 199,80"
+
+================================================================================
+3. FICHA TÉCNICA E FAQ — PÓ TRANSLÚCIDO FACIAL SUNNATURE FPS 42 (2026-12-04)
+   URL: https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42
+================================================================================
+- Preço: Leve 1 R$ 116,90 (de R$ 129,90) | Leve 2 R$ 109,90 cada (R$ 219,80 de R$ 259,80)
+- Especificações: Conteúdo 4 g | FPS 42 + UVA 14 | Filtros: 100% minerais e não nano (óxido de zinco e dióxido de titânio) | Proteção contra luz azul de telas | 88% dos ingredientes de origem natural | Compatibilidade dermatológica testada
+- Formato e embalagem: "Pote compacto de 4 g com espelho na tampa e esponja embutida. Abriu, retocou, fechou: sem pincel, sem sujeira e sem tirar a make." / "São 4 g de pó solto fino"
+- Nota da tabela comparativa: "O pó reforça o protetor solar aplicado antes, não o substitui."
+- Composição (INCI): "CAULIM, SÍLICA, ÓXIDO DE ZINCO, DIÓXIDO DE TITÂNIO, CORANTE VERMELHO 77491, CORANTE BRANCO 77891, TRIGLICERÍDEO CAPRÍLICO/CÁPRICO, GLICEROL, NICOTINAMIDA, ÁCIDO ESTEÁRICO, CAPRILATO DE GLICERILA, CORANTE AMARELO 77492, CORANTE PRETO 77499, ÁGUA, EXTRATO DE FLOR DE MADRESSILVA, EXTRATO DA FLOR DE MADRESSILVA JAPONESA, ÓLEO DE LAVANDIN, UNDECILENATO DE GLICERILA, SORBATO DE POTÁSSIO, TOCOFEROL, BENZOATO DE SÓDIO, EXTRATO DE ALGA PORPHYRA UMBILICALIS, LACTATO DE SÓDIO, EXTRATO DE ALGA FUCUS VESICULOSUS."
+- FAQ 1 ("Posso usar só o pó como protetor solar?"):
+  "Não. O pó é um reforço para reaplicar a proteção por cima da maquiagem ao longo do dia. A proteção do dia vem do protetor que você passa de manhã; o pó não substitui esse passo."
+- FAQ 3 ("Fica esbranquiçado em pele escura?"):
+  "O pó é translúcido e tem uma cor só. Por ter filtros minerais, ele pode esbranquiçar quando vai em excesso. Dê dois toques leves no dorso da mão antes de aplicar e construa em camadas finas."

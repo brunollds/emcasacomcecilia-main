@@ -53,6 +53,9 @@
     },
     {
       "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+    },
+    {
+      "slug": "maquiagem-natal-reveillon-oceane-biobio"
     }
   ],
   "decision": {
@@ -69,7 +72,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. São oito tons, do #100 ao #800, e os dois mais escuros estão esgotados na página. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF, inclusive nos kits, como a Dupla Make Prática no nosso teste."
+        "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. O seletor lista oito tons, do #100 ao #800. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF tanto no bastão quanto nos kits."
       ]
     },
     {
@@ -124,16 +127,16 @@
     {
       "heading": "Os oito tons da base BioBio",
       "paragraphs": [
-        "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros. O #700 Tâmara e o #800 Baru aparecem na lista de tons, esgotados e sem descrição de profundidade ou subtom.",
-        "Os preços abaixo são os da página em 21 de novembro de 2026, antes do frete. A coluna com o código é a conta de 10% sobre o preço atual, que já é o da promoção."
+        "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros; o #700 Tâmara e o #800 Baru seguiam esgotados e sem descrição de subtom em 04/12.",
+        "Pela tabela cheia da loja, todos os tons custam R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO), sempre antes do frete. Na promoção lida na mesma data (Cyber Week), qualquer tom disponível saía por R$ 119,90 avulso (R$ 107,91 com o código), R$ 109,90 por unidade no Leve 2 ou R$ 99,90 no Leve 3."
       ],
       "comparisonTable": {
-        "caption": "Profundidade e subtom como a loja descreve em Encontre seu tom. Preço atual da página, antes do frete.",
+        "caption": "Profundidade e subtom descritos em Encontre seu tom, com o preço de tabela antes do frete.",
         "headers": [
           "Tom",
           "Profundidade",
           "Subtom",
-          "Preço",
+          "Preço de tabela",
           "Com EMCASABIOBIO"
         ],
         "rows": [
@@ -141,62 +144,62 @@
             "[#100 Avelã](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Muito claro",
             "Neutro",
-            "R$ 120,31",
-            "R$ 108,28"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#200 Amêndoa](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Claro médio",
             "Neutro",
-            "R$ 123,11",
-            "R$ 110,80"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#300 Castanha](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Claro médio",
             "Quente",
-            "R$ 123,11",
-            "R$ 110,80"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#400 Mascavo](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Médio",
             "Quente, neutro ou oliva",
-            "R$ 123,11",
-            "R$ 110,80"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#500 Canela](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Médio escuro",
             "Neutro",
-            "R$ 120,31",
-            "R$ 108,28"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#600 Cacau](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Escuro",
             "Frio",
-            "R$ 111,92",
-            "R$ 100,73"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#700 Tâmara](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Sem descrição na loja",
             "Sem descrição",
-            "R$ 123,11 (esgotado)",
-            "Esgotado"
+            "R$ 139,90",
+            "R$ 125,91"
           ],
           [
             "[#800 Baru](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
             "Sem descrição na loja",
             "Sem descrição",
-            "R$ 123,11 (esgotado)",
-            "Esgotado"
+            "R$ 139,90",
+            "R$ 125,91"
           ]
         ]
       },
       "postParagraphs": [
-        "Quem precisa de um dos dois tons mais escuros pode perguntar à loja pelo WhatsApp se eles voltam e qual é o subtom de cada um."
+        "Aviso sobre os tons mais escuros: como o #700 Tâmara e o #800 Baru continuavam esgotados na leitura mais recente, vale consultar o seletor da página e perguntar pelo WhatsApp da loja sobre reposição e subtom."
       ],
       "images": [
         {
@@ -252,37 +255,41 @@
     {
       "heading": "Quanto custa com o cupom",
       "paragraphs": [
-        "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, e o valor de cada tom está na tabela dos tons. Testamos o [cupom BioBio](/cupons/biobio) numa Dupla Make Prática: os 10% entraram sobre o preço do kit e o cashback para a próxima compra continuou. O passo a passo do checkout está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
+        "Conta nossa: o EMCASABIOBIO tira 10% sobre o preço exibido na página no dia da compra. Testamos o [cupom BioBio](/cupons/biobio) tanto na Dupla Make Prática quanto no Trio Essencial: os 10% entraram sobre o valor promocional do kit e o aviso de cashback para a próxima compra continuou. O passo a passo está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
       ],
       "comparisonTable": {
-        "caption": "Kits com a base, pelo preço atual da página. Só a Dupla Make Prática foi conferida no checkout; nos outros, é a conta de 10%.",
+        "caption": "Kits com a base na leitura promocional da Cyber Week (com soma riscada ao lado); Dupla e Trio foram testados no checkout.",
         "headers": [
           "Kit",
-          "Preço",
+          "Soma riscada",
+          "Preço na campanha",
           "Com EMCASABIOBIO"
         ],
         "rows": [
           [
             "[Dupla Make Prática (base e BBS)](https://biobio.com.br/products/dupla-make-pratica)",
+            "R$ 239,80",
             "R$ 199,80",
             "R$ 179,82"
           ],
           [
             "[Kit Base e Pó Facial (Dupla Essencial)](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial)",
-            "R$ 224,80",
-            "R$ 202,32"
+            "R$ 269,80",
+            "R$ 219,80",
+            "R$ 197,82"
           ],
           [
             "[Trio Essencial (BBS, pó facial e base)](https://biobio.com.br/products/trio-essencial-biobio)",
-            "R$ 294,70",
-            "R$ 265,23"
+            "R$ 369,70",
+            "R$ 299,70",
+            "R$ 269,73"
           ]
         ]
       },
       "postParagraphs": [
-        "Nos kits, confira no resumo da compra se os 10% entraram e quais tons e cores você escolheu. Para saber se o kit compensa, some os preços avulsos dos itens que você escolheria e compare. A troca ou devolução de kit vale para todos os itens, diz a loja.",
-        "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento é de até 8x sem juros. Informe o CEP no checkout para conferir prazo e frete antes de pagar; se quiser ver mais sobre a loja, leia [BioBio é confiável?](/reviews/biobio-e-confiavel). As ofertas da campanha estão na [Black Friday da BioBio](/reviews/black-friday-biobio).",
-        "As cores do BBS e a conta de quando a Dupla ou o Trio sai mais barato que os avulsos estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
+        "Antes de fechar um kit, some os preços avulsos dos itens na cor escolhida e compare no carrinho: quando uma cor do BBS entra em promoção maior sozinha, os avulsos podem custar menos que a dupla. A troca ou devolução de kit vale para todos os itens juntos, diz a loja.",
+        "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento anunciado é de até 3x sem juros no cartão. Informe o CEP no checkout para conferir prazo e frete antes de pagar; mais sobre a loja está em [BioBio é confiável?](/reviews/biobio-e-confiavel) e o histórico promocional em [Black Friday da BioBio](/reviews/black-friday-biobio).",
+        "As cores do BBS estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63), e a combinação da base com fixador e iluminado entra no guia de [maquiagem para o Natal e o réveillon](/reviews/maquiagem-natal-reveillon-oceane-biobio)."
       ],
       "images": [
         {
@@ -297,13 +304,13 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom na tabela; o #700 e o #800 estão esgotados e sem descrição na página.",
+        "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom descritos na página; o #700 e o #800 seguiam indisponíveis e sem descrição.",
         "A base BioBio tem protetor solar? Tem FPS 33 e UVA 25, segundo a loja. Para sol direto, ela entra por cima do protetor facial; veja o capítulo sobre o FPS.",
         "Qual tom da base BioBio escolher? Use o teste de profundidade e subtom da loja e, em dúvida entre dois, comece pelo mais claro, como ela indica. O WhatsApp da loja ajuda com uma selfie em luz natural.",
         "A base BioBio serve de corretivo? A loja a vende como base, corretivo e contorno no mesmo bastão.",
-        "Quanto custa a base BioBio? Entre R$ 111,92 e R$ 123,11, conforme o tom, e o EMCASABIOBIO dá 10% OFF; a tabela dos tons traz o valor de cada um. Os kits com a base saem a partir de R$ 179,82 com o código."
+        "Quanto custa a base BioBio? O preço de tabela é R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO); em campanha, ela costuma ter desconto avulso e progressivo no Leve 2 e no Leve 3, além dos kits com o BBS e o pó facial."
       ]
     }
   ],
-  "updatedAt": "2026-11-21"
+  "updatedAt": "2026-12-04"
 }

@@ -59,7 +59,7 @@
   "decision": {
     "takeIf": [
       "Você quer filtro só mineral, com óxido de zinco e dióxido de titânio não nano, para a rotina sem praia nem treino.",
-      "Você quer o tubo maior, de 50 g, e vai comprar em campanha: com o EMCASABIOBIO, o grama fica perto do fluido mineral da Ollie ou abaixo dele."
+      "Você prefere o tubo maior, de 50 g, e aproveita promoções com combo Leve 2 + EMCASABIOBIO, quando o grama pode cair abaixo do fluido mineral da Ollie."
     ],
     "skipIf": [
       "Você precisa de protetor resistente à água e ao suor: a própria BioBio declara que o Sunnature Facial não resiste.",
@@ -70,7 +70,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O Sunnature Facial FPS 30 da BioBio vem em tubo de 50 g, com filtros só minerais e não nano, e não resiste à água. Na Ollie, o fluido mineral declara FPS 50 e resistência à água; os bastões FPS 95 têm filtro misto. Por grama, a Ollie ganha na tabela, e o EMCASABIOBIO virou a conta na Black Friday."
+        "Para quem quer filtro só mineral e não nano no dia a dia, o Sunnature Facial FPS 30 da BioBio, em tubo de 50 g, mas ele não resiste à água. Para praia ou treino, a Ollie: o fluido mineral FPS 50 resiste à água. Na tabela, a Ollie sai mais barata por grama, mesmo com os 10% do EMCASABIOBIO."
       ]
     },
     {
@@ -163,22 +163,22 @@
     {
       "heading": "Preço por grama no preço de tabela e no do dia",
       "paragraphs": [
-        "Fizemos a conta com os preços lidos em 28/11, último dia da Black Friday da BioBio. A BioBio riscava R$ 139,90 e vendia o tubo por R$ 111,92, ou R$ 99,90 cada no Leve 2. A Ollie mostrava os produtos 15% abaixo do preço normal; a faixa do site falava em 30% OFF acima de R$ 250, que não entra na conta abaixo."
+        "A conclusão segue o preço de tabela das duas marcas, com a leitura promocional de 04/12 registrada ao lado como nota datada. Na tabela cheia, a BioBio marca R$ 139,90 no tubo de 50 g e a Ollie marca R$ 99,00 no Mineral Fluido de 40 g. Já em 04/12 (Cyber Week na BioBio e Sun Friday de 15% OFF na Ollie), a BioBio vendia 1 unidade a R$ 125,90 ou o Leve 2 a R$ 219,80 (R$ 109,90 por tubo), e testamos o Leve 2 no checkout com o EMCASABIOBIO."
       ],
       "comparisonTable": {
-        "caption": "Preço por grama (por ml no Glow). O EMCASABIOBIO só vale na BioBio; os 10% são conta nossa.",
+        "caption": "Preço por grama (por ml no Glow) na tabela cheia e na leitura de 04/12. O EMCASABIOBIO vale só na BioBio.",
         "headers": [
           "Produto",
           "Preço de tabela",
-          "Preço em 28/11",
+          "Leitura em 04/12",
           "Com o EMCASABIOBIO"
         ],
         "rows": [
           [
             "BioBio Sunnature Facial, 50 g",
             "R$ 2,80/g",
-            "R$ 2,24/g (Leve 2: R$ 2,00/g)",
-            "R$ 2,52/g na tabela; R$ 2,01/g em 28/11; R$ 1,80/g no Leve 2"
+            "R$ 2,52/g (Leve 2: R$ 2,20/g)",
+            "R$ 2,52/g na tabela; R$ 2,27/g avulso em 04/12; R$ 1,98/g no Leve 2 testado"
           ],
           [
             "Ollie Mineral Fluido, 40 g",
@@ -207,8 +207,8 @@
         ]
       },
       "postParagraphs": [
-        "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama, mesmo com os 10% do código na BioBio: R$ 2,48 contra R$ 2,52. Em 28/11, sem código e levando um tubo, a Ollie seguiu na frente, por R$ 0,14 o grama; no Leve 2, a BioBio já saía a R$ 2,00, e com o EMCASABIOBIO o tubo avulso passou a R$ 2,01. Os bastões, de 15 e 17 g, custam bem mais por grama.",
-        "O [cupom BioBio](/cupons/biobio) soma com o preço da campanha e com o cashback da loja: segundo a página de cashback, a BioBio devolve 10% para a próxima compra em pedidos a partir de R$ 99,90, com 45 dias para usar. Esse valor vira saldo para outra compra e não entra no desconto do código. Na campanha, a ficha informava frete de R$ 9,99 para todo o Brasil a partir de R$ 199 e grátis no Sul e no Sudeste acima de R$ 279; na Ollie, a faixa do site falava em frete grátis acima de R$ 118."
+        "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama mesmo com os 10% do código na BioBio: R$ 2,48/g contra R$ 2,52/g. Na nota de 04/12, comprando uma unidade só, a Ollie também ficou abaixo (R$ 2,10/g contra R$ 2,27/g na BioBio com código); a BioBio só virou para R$ 1,98/g no Leve 2 com o EMCASABIOBIO comprovado no checkout (R$ 219,80 por R$ 197,82 antes do frete, o que exige desembolso maior para levar dois tubos. No pico da Black Friday, em 28/11, um tubo avulso havia chegado a R$ 2,01/g). Os bastões, de 15 e 17 g, custam bem mais por grama.",
+        "O [cupom BioBio](/cupons/biobio) soma com a promoção, com o Leve 2 e com o cashback da loja: segundo a página oficial de cashback, pedidos a partir de R$ 99,90 (com o frete contando) devolvem 10% como saldo para a próxima compra, válido por 45 dias. Na BioBio, o frete anunciado é grátis no Sul e no Sudeste acima de R$ 279 e o parcelamento vai até 3x sem juros; na Ollie, a barra do site anunciava frete grátis acima de R$ 118 e até 6x sem juros."
       ],
       "links": [
         {
@@ -221,7 +221,7 @@
     {
       "heading": "Qual escolher e como usar o código",
       "paragraphs": [
-        "Para a rotina sem água nem suor, com filtro só mineral e não nano, o Sunnature Facial da BioBio entrega o tubo maior e, em campanha com o código, um grama que empata com o do fluido da Ollie ou fica abaixo. Para treino, praia ou FPS mais alto, a Ollie tem o Mineral Fluido, só mineral e resistente, e os bastões FPS 95, de filtro misto e grama mais caro.",
+        "Para a rotina sem água nem suor, com filtro só mineral e não nano e tubo maior de 50 g, o Sunnature Facial representa a proposta da BioBio, embora custe mais por grama na tabela cheia (só baixando do fluido da Ollie em ofertas como o Leve 2 somado ao código). Para treino, praia, FPS 50 resistente à água ou menor preço por grama avulso, o Mineral Fluido da Ollie leva vantagem, enquanto os bastões FPS 95 entregam formato prático com filtro misto e grama mais caro.",
         "No site da BioBio, coloque o protetor no carrinho, vá ao resumo da compra em seguro.biobio.com.br e digite EMCASABIOBIO no campo Cupom (opcional). Depois de Adicionar, a linha Cupom de desconto mostra os 10%. O [passo a passo do código](/reviews/cupom-biobio-como-usar) mostra cada tela."
       ],
       "bullets": [
@@ -237,10 +237,10 @@
         "O protetor facial da BioBio é mineral? É. A ficha do Sunnature Facial FPS 30 declara óxido de zinco e dióxido de titânio não nano como filtros, sem filtro químico.",
         "O protetor em bastão da Ollie é mineral? O Bastão Incolor FPS 95 não é: a composição junta dióxido de titânio e quatro filtros químicos. O protetor só mineral da Ollie é o Mineral Fluido FPS 50.",
         "O Sunnature Facial da BioBio resiste à água? Não. A BioBio declara que ele não resiste à água e pede reaplicação depois de suor ou banho.",
-        "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie. No preço da Black Friday, com o EMCASABIOBIO, o Sunnature da BioBio saiu a R$ 2,01 o grama, contra R$ 2,10 do fluido da Ollie.",
+        "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie vence mesmo após os 10% do EMCASABIOBIO na BioBio (R$ 2,48/g contra R$ 2,52/g). Em promoção, comprando uma unidade a Ollie seguiu mais barata na leitura mais recente, e a BioBio só ficou abaixo no combo Leve 2 somado ao código no checkout.",
         "O EMCASABIOBIO vale no protetor solar? Vale: dá 10% OFF no Sunnature Facial. O cashback de 10% é regra da loja, para pedidos a partir de R$ 99,90, e segue valendo junto com o código."
       ]
     }
   ],
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-12-04"
 }

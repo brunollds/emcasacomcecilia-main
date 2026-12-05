@@ -306909,7 +306909,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -306984,10 +306984,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "Testamos dois carrinhos no site oficial. No primeiro, o [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) estava a R$ 104,93, o mesmo preço da página em 21 de novembro de 2026, e o checkout abateu 10% desse valor. No segundo, o cupom entrou sobre a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), um kit de base e BBS."
+          "Testamos o código no site oficial em produtos avulsos, no combo Leve 2 e em kits. Na leitura de 04/12, o [Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio) estava a R$ 299,70 e caiu para R$ 269,73 no checkout, o Leve 2 do [Protetor Solar 100% Físico e Mineral Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) caiu de R$ 219,80 para R$ 197,82, e a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) saiu de R$ 199,80 por R$ 179,82 (num teste anterior, em 21/11, um tubo avulso do protetor em promoção a R$ 104,93 saiu por R$ 94,44)."
         ],
         "comparisonTable": {
-          "caption": "Dois carrinhos testados no site oficial, antes do frete.",
+          "caption": "Carrinhos conferidos no checkout oficial (seguro.biobio.com.br), antes do frete.",
           "headers": [
             "Item",
             "Na vitrine",
@@ -306996,16 +306996,28 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Protetor Solar 100% Físico e Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 10,49",
-              "R$ 94,44"
+              "[Trio Essencial BioBio](https://biobio.com.br/products/trio-essencial-biobio)",
+              "R$ 299,70",
+              "R$ 29,97",
+              "R$ 269,73"
+            ],
+            [
+              "[Protetor Solar Mineral Sunnature FPS 30 (Leve 2)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+              "R$ 219,80",
+              "R$ 21,98",
+              "R$ 197,82"
             ],
             [
               "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica)",
               "R$ 199,80",
               "R$ 19,98",
               "R$ 179,82"
+            ],
+            [
+              "[Protetor Solar 100% Físico e Mineral (teste anterior)](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
+              "R$ 104,93",
+              "R$ 10,49",
+              "R$ 94,44"
             ]
           ]
         },
@@ -307025,7 +307037,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frete, prazo e parcelamento",
         "paragraphs": [
           "Segundo a loja, o frete é grátis para o Sul e o Sudeste em compras acima de R$ 279. Fora dessas regiões ou abaixo desse valor, informe o CEP no checkout para conferir prazo e frete antes de pagar.",
-          "O parcelamento anunciado é de até 8x sem juros no cartão. Acima disso, confira as condições no checkout. Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
+          "O parcelamento anunciado no site e nas páginas de produto é de até 3x sem juros no cartão (ou até 10x, conforme o checkout). Os dados da empresa e como achar o site oficial estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
         ]
       },
       {
@@ -307077,7 +307089,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "campanha",
@@ -307088,8 +307100,8 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASABIOBIO",
     "affiliate": "biobio",
     "type": "Guia de Black Friday",
-    "title": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
-    "seoTitle": "Black Friday BioBio 2026: ofertas, kits e cupom EMCASABIOBIO",
+    "title": "Black Friday BioBio 2026 acabou: o que ainda vale com o EMCASABIOBIO?",
+    "seoTitle": "Black Friday BioBio 2026: o que valeu com EMCASABIOBIO",
     "description": "O que a BioBio colocou em oferta na Black Friday, quanto o cupom EMCASABIOBIO tirou nos kits testados, o cashback e a conta contra os itens avulsos.",
     "metaDescription": "O EMCASABIOBIO dá 10% OFF na BioBio, inclusive sobre ofertas e kits da Black Friday. Veja os testes no carrinho, o cashback e as regras de frete.",
     "image": "/images/reviews/biobio/black-friday-biobio-capa-v2.webp",
@@ -307116,13 +307128,19 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na sexta da Black Friday (27/11), a BioBio chegou a até 70% OFF com contador até as 23h59 e parcelamento exibido como “Até 3x sem juros ou até 10x”. Nos nossos testes, o cupom EMCASABIOBIO tirou mais 10% sobre itens e kits promocionais, mantendo o cashback; depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos."
+          "A Black Friday da BioBio acabou, mas a Cyber Week segue até 10/12 com até 70% OFF, e o EMCASABIOBIO tira mais 10% dos itens e kits em promoção, mantendo o cashback. Para quem vai comprar agora: na releitura de 04/12, o Trio Essencial caiu de R$ 299,70 para R$ 269,73 com o código."
         ]
       },
       {
@@ -307187,7 +307205,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês. Por isso o preço exibido no dia da compra é sempre o que decide."
+          "Repare que nem tudo caiu da primeira semana para a sexta-feira: enquanto a Dupla Make Prática, o Trio Essencial e o Lip Oil baixaram mais no pico da campanha, o protetor Sunnature Facial subiu R$ 6,99 em relação ao começo do mês.",
+          "Na releitura pós-Black Friday, em 04/12, a vitrine e a coleção oficial anunciavam a Cyber Week (de 1 a 10/12, até 70% OFF em produtos e kits): o Sunnature Facial saía a R$ 125,90 (ou R$ 109,90 por unidade no Leve 2), a Base FPS 33 a R$ 119,90, o BBS a R$ 74,90 na cor Romã e R$ 89,90 nas demais cores à venda, o Pó FPS 42 a R$ 116,90, a Dupla Make Prática a R$ 199,80 e o Trio Essencial a R$ 299,70. Para comparar fora de campanha, veja [BioBio ou Ollie nos protetores faciais](/reviews/biobio-ou-ollie) e o guia de cores do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "images": [
           {
@@ -307216,11 +307235,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto fica com o cupom",
         "paragraphs": [
-          "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto no Black Month quanto na sexta de Black Friday: no Trio Essencial testado em 27/11, o pedido caiu de R$ 269,70 para R$ 242,73 (-R$ 26,97), mantendo o aviso de 10% de cashback.",
-          "Nas linhas marcadas como cálculo na tabela abaixo, aplicamos os mesmos 10% sobre o preço exibido na vitrine — confira sempre a linha de desconto no resumo antes de pagar."
+          "Nos carrinhos que testamos no checkout oficial (seguro.biobio.com.br), o EMCASABIOBIO aplicou 10% OFF sobre preços já promocionais tanto em novembro quanto na Cyber Week: no Trio Essencial testado em 04/12, o pedido caiu de R$ 299,70 para R$ 269,73 (-R$ 29,97), e o Leve 2 do Sunnature Facial caiu de R$ 219,80 para R$ 197,82 (-R$ 21,98), mantendo o aviso de 10% de cashback.",
+          "A tabela reúne os testes reais no checkout em cada fase da campanha, sempre antes do frete: confira a linha de desconto no resumo antes de pagar."
         ],
         "comparisonTable": {
-          "caption": "Três testes reais no checkout e dois cálculos sobre os preços de campanha, antes do frete.",
+          "caption": "Testes reais no checkout da BioBio ao longo da Black Friday e da Cyber Week, antes do frete.",
           "headers": [
             "Produto ou kit",
             "Preço na ocasião",
@@ -307229,34 +307248,34 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (teste no checkout em 27/11)",
-              "R$ 269,70",
-              "-R$ 26,97",
-              "R$ 242,73"
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Cyber Week)",
+              "R$ 299,70",
+              "-R$ 29,97",
+              "R$ 269,73"
             ],
             [
-              "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (teste anterior no checkout)",
-              "R$ 104,93",
-              "-R$ 10,49",
-              "R$ 94,44"
+              "[Sunnature Facial FPS 30, Leve 2](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Cyber Week)",
+              "R$ 219,80",
+              "-R$ 21,98",
+              "R$ 197,82"
             ],
             [
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (teste anterior no checkout)",
+              "[Dupla Make Prática com Romã](https://biobio.com.br/products/dupla-make-pratica) (Cyber Week)",
               "R$ 199,80",
               "-R$ 19,98",
               "R$ 179,82"
             ],
             [
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), preço de sexta (cálculo)",
-              "R$ 184,90",
-              "-R$ 18,49",
-              "R$ 166,41"
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (pico da Black Friday)",
+              "R$ 269,70",
+              "-R$ 26,97",
+              "R$ 242,73"
             ],
             [
-              "[BBS](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63), cor Amora (cálculo)",
-              "R$ 59,94",
-              "-R$ 5,99",
-              "R$ 53,95"
+              "[Protetor Solar Mineral](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30) (Black Month)",
+              "R$ 104,93",
+              "-R$ 10,49",
+              "R$ 94,44"
             ]
           ]
         },
@@ -307272,27 +307291,27 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Kits ou avulso: quando a cor Amora inverte a conta",
+        "heading": "Kits ou avulso: quando uma cor em oferta inverte a conta",
         "paragraphs": [
-          "Na leitura registrada em 27/11, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS:",
-          "Se a escolha fosse o BBS na cor Amora (em oferta avulsa por R$ 59,94) junto de 1 unidade da Base em Bastão (R$ 109,90), comprar os dois avulsos somava R$ 169,84 antes do cupom — R$ 15,06 mais barato que levar o kit fechado de R$ 184,90 (e, na conta com 10% do EMCASABIOBIO, R$ 152,86 nos avulsos contra R$ 166,41 no kit). Já nas demais cores do BBS (a R$ 84,92 cada naquela leitura), os avulsos somavam R$ 194,82 e o kit economizava R$ 9,92 antes do código.",
-          "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote de R$ 269,70 venceu os avulsos mesmo com o BBS Amora (R$ 284,15 separados, ou R$ 309,13 nas demais cores) e caiu para R$ 242,73 com o EMCASABIOBIO no checkout. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política da loja exige todos os itens juntos."
+          "Na sexta da Black Friday, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) (Base em Bastão + BBS) baixou para R$ 184,90 antes do cupom, mas o resultado contra os itens separados dependia da cor do BBS: com a Amora em oferta avulsa por R$ 59,94 junto da Base a R$ 109,90, comprar os dois avulsos somava R$ 169,84 antes do código, R$ 15,06 abaixo do kit fechado.",
+          "Na Cyber Week, a inversão trocou de cor: com o BBS Romã a R$ 74,90 e a Base a R$ 119,90, os dois avulsos somaram R$ 194,80 antes do código, R$ 5,00 abaixo dos R$ 199,80 cobrados pela Dupla no checkout (com o EMCASABIOBIO, R$ 175,32 na simulação dos avulsos contra R$ 179,82 testados no kit); já nas cores de R$ 89,90, a Dupla economizou R$ 10,00.",
+          "No [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) (Base + BBS + Pó Facial Sunnature FPS 42), o pacote venceu os avulsos nas duas leituras e saiu por R$ 269,73 com o EMCASABIOBIO na Cyber Week. Veja o panorama perene da marca em [BioBio Cosméticos é boa?](/reviews/biobio-e-boa); se precisar devolver um kit, a política exige todos os itens juntos."
         ]
       },
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279; na campanha registrada na sexta de Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199 (reconferir se continua ativo após o fim da promoção).",
+          "Segundo a loja, o frete é grátis para Sul e Sudeste em compras acima de R$ 279. No pico da Black Friday, a vitrine e a sacola exibiram também frete fixo promocional de R$ 9,99 para todo o Brasil em pedidos a partir de R$ 199, mas essa faixa já não aparecia mais na vitrine nem nas fichas na leitura da Cyber Week.",
           "Dois cuidados práticos antes de pagar: primeiro, o botão “Calcular Frete” dentro da página individual do produto simula apenas aquela unidade isolada, ignorando o restante da sacola; segundo, como o checkout em seguro.biobio.com.br só abre o cálculo final de entrega depois da identificação cadastral, não foi possível confirmar sem login se o piso de R$ 279 conta antes ou depois do cupom — confira no resumo após informar o CEP. Os dados de CNPJ e trocas estão em [BioBio é confiável?](/reviews/biobio-e-confiavel)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF) e, na sexta da Black Friday, chegou a até 70% OFF exibindo “Até 3x sem juros ou até 10x” na home. Depois disso, confira na página de cada produto qual preço e parcelamento seguem ativos.",
-          "O cupom EMCASABIOBIO soma com as ofertas de Black Friday? Soma. Nos nossos testes no checkout oficial, o EMCASABIOBIO tirou mais 10% sobre produtos e kits já remarcados na campanha, mantendo o aviso de 10% de cashback para a próxima compra.",
-          "Até quando foi a promoção de até 70% OFF da BioBio? Ela terminou às 23h59 da sexta-feira da Black Friday, conforme o contador do banner principal registrado na abertura deste guia. Depois desse horário, confira diretamente em biobio.com.br quais descontos e faixas de frete permanecem no ar.",
-          "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial (que baixou de R$ 269,70 para R$ 242,73 no teste). Ainda assim, compare no carrinho o kit contra a soma das cores avulsas: quando um tom específico entra em oferta maior sozinho, como aconteceu com o BBS Amora, os avulsos podem custar menos que a dupla fechada."
+          "A BioBio teve Black Friday? Sim: a loja começou novembro com o Black Month (até 50% OFF), chegou a até 70% OFF na Black Friday com parcelamento em até 3x sem juros (ou até 10x) e emendou a Cyber Week em produtos e kits. Confira sempre na página de cada item qual preço segue ativo.",
+          "O cupom EMCASABIOBIO soma com as ofertas da campanha? Soma. Nos testes no checkout oficial tanto na Black Friday quanto na Cyber Week, o EMCASABIOBIO tirou mais 10% sobre produtos, combos Leve 2 e kits já remarcados, mantendo o aviso de 10% de cashback para a próxima compra.",
+          "Até quando foi a promoção de até 70% OFF da BioBio? O contador inicial da sexta-feira da Black Friday foi prorrogado até o fim daquele domingo e, logo depois, a loja abriu a Cyber Week no começo do mês seguinte com descontos de até 70% OFF em produtos e kits. Confira em biobio.com.br qual campanha está no ar hoje.",
+          "O cupom vale nos kits e o kit sempre sai mais barato? O EMCASABIOBIO tirou 10% tanto na Dupla Make Prática quanto no Trio Essencial. Ainda assim, some sempre os avulsos na cor que você quer: quando um tom específico entra em desconto maior sozinho, como aconteceu primeiro com a Amora e depois com a Romã, comprar separado pode sair mais barato que a dupla fechada."
         ]
       }
     ]
@@ -307498,34 +307517,34 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custam com o cupom",
         "paragraphs": [
-          "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, que são os de 21 de novembro de 2026, antes do frete. No Facial, o desconto saiu do checkout no nosso teste; no Kids, é a conta de 10%, então confira a linha Cupom de desconto no resumo. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
+          "Conta nossa: pela tabela cheia da loja, os dois protetores custam R$ 139,90 e caem para R$ 125,91 com os 10% do EMCASABIOBIO antes do frete. Na leitura de 04/12 (Cyber Week), cada um saía avulso por R$ 125,90 (R$ 113,31 na conta de 10%), e o Leve 2 do Facial baixou de R$ 219,80 para R$ 197,82 no nosso teste de checkout. O [cupom BioBio](/cupons/biobio) vale para cliente novo e antigo e entra no campo Cupom (opcional), como mostra o [passo a passo do checkout](/reviews/cupom-biobio-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Preços atuais da página, antes do frete. A página muda com as campanhas da loja.",
+          "caption": "Preço de tabela da loja e conta com 10% do EMCASABIOBIO, antes do frete.",
           "headers": [
             "Produto",
-            "Preço",
+            "Preço de tabela",
             "Com EMCASABIOBIO",
-            "Por grama, preço e com o código"
+            "Por grama (tabela e com código)"
           ],
           "rows": [
             [
               "[Sunnature Facial FPS 30, 50 g](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 94,44",
-              "R$ 2,10 e R$ 1,89"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 2,80 e R$ 2,52"
             ],
             [
               "[Sunnature Kids FPS 50, 13 g](https://biobio.com.br/products/sunnature-kids-biobio-fps-50)",
-              "R$ 97,93",
-              "R$ 88,14",
-              "R$ 7,53 e R$ 6,78"
+              "R$ 139,90",
+              "R$ 125,91",
+              "R$ 10,76 e R$ 9,69"
             ]
           ]
         },
         "postParagraphs": [
-          "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. No teste com o Facial, o resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, com o cupom aplicado. A loja anuncia até 8x sem juros.",
-          "As ofertas da campanha da loja estão na [Black Friday da BioBio](/reviews/black-friday-biobio)."
+          "O Kids sai mais caro por grama porque o bastão tem 13 g; a comparação justa é pelo uso, já que o Facial é tubo para o rosto e o Kids é bastão resistente à água. Na promoção conferida no mesmo dia (R$ 125,90 avulso), o grama com 10% do código fica em R$ 2,27 no Facial (ou R$ 1,98 no Leve 2 testado no checkout) e R$ 8,72 no Kids. O resumo da compra seguiu mostrando os 10% de cashback para a próxima compra, e a loja anuncia até 3x sem juros no cartão.",
+          "O histórico de descontos da loja está no guia da [Black Friday da BioBio](/reviews/black-friday-biobio)."
         ]
       },
       {
@@ -307555,7 +307574,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1183,
@@ -307612,6 +307631,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "maquiagem-natal-reveillon-oceane-biobio"
       }
     ],
     "decision": {
@@ -307628,7 +307650,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. São oito tons, do #100 ao #800, e os dois mais escuros estão esgotados na página. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF, inclusive nos kits, como a Dupla Make Prática no nosso teste."
+          "A base multifuncional em bastão da BioBio tem FPS 33 com filtros físicos e acabamento mate, segundo a loja. O seletor lista oito tons, do #100 ao #800. A cobertura sobe em camadas, e o EMCASABIOBIO dá 10% OFF tanto no bastão quanto nos kits."
         ]
       },
       {
@@ -307683,16 +307705,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os oito tons da base BioBio",
         "paragraphs": [
-          "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros. O #700 Tâmara e o #800 Baru aparecem na lista de tons, esgotados e sem descrição de profundidade ou subtom.",
-          "Os preços abaixo são os da página em 21 de novembro de 2026, antes do frete. A coluna com o código é a conta de 10% sobre o preço atual, que já é o da promoção."
+          "A loja lista oito tons na [página da base](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33), do #100 Avelã ao #800 Baru. A descrição oficial fala em 6 tons, e a página [Encontre seu tom](https://biobio.com.br/pages/encontre-seu-tom) só descreve os seis primeiros; o #700 Tâmara e o #800 Baru seguiam esgotados e sem descrição de subtom em 04/12.",
+          "Pela tabela cheia da loja, todos os tons custam R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO), sempre antes do frete. Na promoção lida na mesma data (Cyber Week), qualquer tom disponível saía por R$ 119,90 avulso (R$ 107,91 com o código), R$ 109,90 por unidade no Leve 2 ou R$ 99,90 no Leve 3."
         ],
         "comparisonTable": {
-          "caption": "Profundidade e subtom como a loja descreve em Encontre seu tom. Preço atual da página, antes do frete.",
+          "caption": "Profundidade e subtom descritos em Encontre seu tom, com o preço de tabela antes do frete.",
           "headers": [
             "Tom",
             "Profundidade",
             "Subtom",
-            "Preço",
+            "Preço de tabela",
             "Com EMCASABIOBIO"
           ],
           "rows": [
@@ -307700,62 +307722,62 @@ const reviewsChunk2: unknown[] = [
               "[#100 Avelã](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Muito claro",
               "Neutro",
-              "R$ 120,31",
-              "R$ 108,28"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#200 Amêndoa](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Claro médio",
               "Neutro",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#300 Castanha](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Claro médio",
               "Quente",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#400 Mascavo](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Médio",
               "Quente, neutro ou oliva",
-              "R$ 123,11",
-              "R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#500 Canela](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Médio escuro",
               "Neutro",
-              "R$ 120,31",
-              "R$ 108,28"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#600 Cacau](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Escuro",
               "Frio",
-              "R$ 111,92",
-              "R$ 100,73"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#700 Tâmara](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Sem descrição na loja",
               "Sem descrição",
-              "R$ 123,11 (esgotado)",
-              "Esgotado"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[#800 Baru](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "Sem descrição na loja",
               "Sem descrição",
-              "R$ 123,11 (esgotado)",
-              "Esgotado"
+              "R$ 139,90",
+              "R$ 125,91"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem precisa de um dos dois tons mais escuros pode perguntar à loja pelo WhatsApp se eles voltam e qual é o subtom de cada um."
+          "Aviso sobre os tons mais escuros: como o #700 Tâmara e o #800 Baru continuavam esgotados na leitura mais recente, vale consultar o seletor da página e perguntar pelo WhatsApp da loja sobre reposição e subtom."
         ],
         "images": [
           {
@@ -307811,37 +307833,41 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa com o cupom",
         "paragraphs": [
-          "Conta nossa: o EMCASABIOBIO tira 10% do preço atual da página, e o valor de cada tom está na tabela dos tons. Testamos o [cupom BioBio](/cupons/biobio) numa Dupla Make Prática: os 10% entraram sobre o preço do kit e o cashback para a próxima compra continuou. O passo a passo do checkout está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
+          "Conta nossa: o EMCASABIOBIO tira 10% sobre o preço exibido na página no dia da compra. Testamos o [cupom BioBio](/cupons/biobio) tanto na Dupla Make Prática quanto no Trio Essencial: os 10% entraram sobre o valor promocional do kit e o aviso de cashback para a próxima compra continuou. O passo a passo está em [como usar o cupom](/reviews/cupom-biobio-como-usar)."
         ],
         "comparisonTable": {
-          "caption": "Kits com a base, pelo preço atual da página. Só a Dupla Make Prática foi conferida no checkout; nos outros, é a conta de 10%.",
+          "caption": "Kits com a base na leitura promocional da Cyber Week (com soma riscada ao lado); Dupla e Trio foram testados no checkout.",
           "headers": [
             "Kit",
-            "Preço",
+            "Soma riscada",
+            "Preço na campanha",
             "Com EMCASABIOBIO"
           ],
           "rows": [
             [
               "[Dupla Make Prática (base e BBS)](https://biobio.com.br/products/dupla-make-pratica)",
+              "R$ 239,80",
               "R$ 199,80",
               "R$ 179,82"
             ],
             [
               "[Kit Base e Pó Facial (Dupla Essencial)](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial)",
-              "R$ 224,80",
-              "R$ 202,32"
+              "R$ 269,80",
+              "R$ 219,80",
+              "R$ 197,82"
             ],
             [
               "[Trio Essencial (BBS, pó facial e base)](https://biobio.com.br/products/trio-essencial-biobio)",
-              "R$ 294,70",
-              "R$ 265,23"
+              "R$ 369,70",
+              "R$ 299,70",
+              "R$ 269,73"
             ]
           ]
         },
         "postParagraphs": [
-          "Nos kits, confira no resumo da compra se os 10% entraram e quais tons e cores você escolheu. Para saber se o kit compensa, some os preços avulsos dos itens que você escolheria e compare. A troca ou devolução de kit vale para todos os itens, diz a loja.",
-          "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento é de até 8x sem juros. Informe o CEP no checkout para conferir prazo e frete antes de pagar; se quiser ver mais sobre a loja, leia [BioBio é confiável?](/reviews/biobio-e-confiavel). As ofertas da campanha estão na [Black Friday da BioBio](/reviews/black-friday-biobio).",
-          "As cores do BBS e a conta de quando a Dupla ou o Trio sai mais barato que os avulsos estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
+          "Antes de fechar um kit, some os preços avulsos dos itens na cor escolhida e compare no carrinho: quando uma cor do BBS entra em promoção maior sozinha, os avulsos podem custar menos que a dupla. A troca ou devolução de kit vale para todos os itens juntos, diz a loja.",
+          "O frete grátis anunciado vale para o Sul e o Sudeste acima de R$ 279, e o parcelamento anunciado é de até 3x sem juros no cartão. Informe o CEP no checkout para conferir prazo e frete antes de pagar; mais sobre a loja está em [BioBio é confiável?](/reviews/biobio-e-confiavel) e o histórico promocional em [Black Friday da BioBio](/reviews/black-friday-biobio).",
+          "As cores do BBS estão em [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63), e a combinação da base com fixador e iluminado entra no guia de [maquiagem para o Natal e o réveillon](/reviews/maquiagem-natal-reveillon-oceane-biobio)."
         ],
         "images": [
           {
@@ -307856,15 +307882,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom na tabela; o #700 e o #800 estão esgotados e sem descrição na página.",
+          "Quais as cores da base BioBio? A loja lista oito tons, do #100 Avelã ao #800 Baru. Os seis primeiros têm profundidade e subtom descritos na página; o #700 e o #800 seguiam indisponíveis e sem descrição.",
           "A base BioBio tem protetor solar? Tem FPS 33 e UVA 25, segundo a loja. Para sol direto, ela entra por cima do protetor facial; veja o capítulo sobre o FPS.",
           "Qual tom da base BioBio escolher? Use o teste de profundidade e subtom da loja e, em dúvida entre dois, comece pelo mais claro, como ela indica. O WhatsApp da loja ajuda com uma selfie em luz natural.",
           "A base BioBio serve de corretivo? A loja a vende como base, corretivo e contorno no mesmo bastão.",
-          "Quanto custa a base BioBio? Entre R$ 111,92 e R$ 123,11, conforme o tom, e o EMCASABIOBIO dá 10% OFF; a tabela dos tons traz o valor de cada um. Os kits com a base saem a partir de R$ 179,82 com o código."
+          "Quanto custa a base BioBio? O preço de tabela é R$ 139,90 (R$ 125,91 na conta de 10% com o EMCASABIOBIO); em campanha, ela costuma ter desconto avulso e progressivo no Leve 2 e no Leve 3, além dos kits com o BBS e o pó facial."
         ]
       }
     ],
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1184,
@@ -307881,7 +307907,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "reclame-aqui",
@@ -307920,13 +307946,16 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "cupom-biobio-primeira-compra"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BioBio tem CNPJ ativo em Curitiba e reputação Boa no Reclame Aqui, com 31 reclamações em 12 meses, todas respondidas em média em 1 dia e 17 horas. É um volume baixo, e o atraso na entrega é o tema mais citado entre elas. Compre pelo site oficial e informe o CEP no checkout para ver o prazo."
+          "Sim. A BioBio tem CNPJ ativo em Curitiba e reputação Boa (7,4/10) nos últimos 12 meses do Reclame Aqui, com 32 reclamações, todas respondidas. É um volume baixo, e o atraso na entrega é a queixa mais citada no histórico geral. Compre pelo site oficial e informe o CEP no checkout para ver o prazo."
         ]
       },
       {
@@ -307942,13 +307971,13 @@ const reviewsChunk2: unknown[] = [
           "No [perfil da BioBio no Reclame Aqui](https://www.reclameaqui.com.br/empresa/biobio-cosmeticos/), a empresa aparece como verificada e no Reclame Aqui há 3 anos. O site exibe no rodapé o selo “Verificada por” do Reclame Aqui."
         ],
         "bullets": [
-          "Nota Boa, 7,2, nos últimos 12 meses até outubro de 2026.",
-          "31 reclamações, 100% respondidas, em média em 1 dia e 17 horas.",
-          "Das 19 reclamações avaliadas, 63,2% foram resolvidas, e 63,2% dos consumidores voltariam a comprar. A nota do consumidor é 6,74.",
-          "Atraso na entrega é o tema mais citado, com 25% das queixas (a aba que cobre até 3 anos)."
+          "Nota Boa, 7,4/10, nos últimos 12 meses (dezembro de 2025 a novembro de 2026), e Sem Reputação na janela de 6 meses até 30/11/2026.",
+          "32 reclamações em 12 meses, 100% respondidas, com tempo médio de 1 dia e 19 horas.",
+          "Das 19 reclamações avaliadas em 12 meses, 68,4% foram resolvidas e 63,2% dos consumidores voltariam a comprar. A nota do consumidor é 7,0.",
+          "Atraso na entrega é o tema mais citado no histórico geral de 3 anos, com 23,21% das queixas (13 de 56 reclamações)."
         ],
         "postParagraphs": [
-          "31 reclamações em 12 meses é um volume baixo, e a empresa respondeu todas, em média, em menos de dois dias. De junho a outubro o perfil ficou sem índice justamente por ter poucas reclamações. Com tão poucos registros, uma ou duas ocorrências mudam as porcentagens, então a nota Boa é um bom sinal, mas pesa menos do que a de uma loja com milhares de registros. Entre as queixas, a de entrega é a mais frequente, e a loja respondeu a todas."
+          "32 reclamações em 12 meses continua sendo um volume baixo, e a empresa respondeu todas em menos de dois dias em média. Na aba de 6 meses (junho a novembro), o perfil fica Sem Reputação porque somou 15 reclamações e apenas 5 avaliações, abaixo do mínimo de 10 exigido pelo Reclame Aqui para formar índice. Com poucos registros, uma ou duas avaliações mudam bastante os percentuais, então acompanhe sempre o prazo informado para o seu CEP."
         ]
       },
       {
@@ -307992,14 +308021,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Onde aplicar o cupom",
         "paragraphs": [
-          "Se decidir comprar, o [cupom BioBio](/cupons/biobio) EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente. Veja [em qual tela digitar o código](/reviews/cupom-biobio-como-usar) e o que muda [na primeira compra](/reviews/cupom-biobio-primeira-compra). Para escolher o que levar, há o guia da [base em bastão](/reviews/base-biobio-bastao-cores) e o das [ofertas do Black Month](/reviews/black-friday-biobio)."
+          "Se decidir comprar, o [cupom BioBio](/cupons/biobio) EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente. Veja [em qual tela digitar o código](/reviews/cupom-biobio-como-usar) e o que muda [na primeira compra](/reviews/cupom-biobio-primeira-compra). Para escolher o que levar, há os guias da [base em bastão](/reviews/base-biobio-bastao-cores), do [BBS FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63) e da [Black Friday da BioBio](/reviews/black-friday-biobio)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BioBio é confiável? A empresa tem CNPJ ativo em Curitiba e reputação Boa no Reclame Aqui, com 31 reclamações em 12 meses, todas respondidas. O volume é baixo e o atraso na entrega é o tema mais citado entre elas. Compre pelo site oficial e informe o CEP no checkout para ver o prazo.",
-          "Qual a nota da BioBio no Reclame Aqui? Nos últimos 12 meses do perfil, a nota era Boa, 7,2, com 31 reclamações. De junho a outubro, o perfil ficou sem índice por ter poucas reclamações.",
+          "A BioBio é confiável? A empresa tem CNPJ ativo em Curitiba e reputação Boa (7,4/10) em 12 meses no Reclame Aqui, com 32 reclamações, 100% respondidas, com tempo médio de 1 dia e 19 horas. O volume é baixo e o atraso na entrega é o tema mais citado no histórico geral. Compre pelo site oficial e informe o CEP no checkout para ver o prazo.",
+          "Qual a nota da BioBio no Reclame Aqui? Nos últimos 12 meses do perfil, a nota é Boa, 7,4/10, com 32 reclamações e 68,4% de solução entre as avaliadas. Na aba de 6 meses (junho a novembro), o perfil fica Sem Reputação por ter menos de 10 reclamações avaliadas.",
           "Qual o site oficial da BioBio? É o biobio.com.br, e o resumo da compra abre em seguro.biobio.com.br. O rodapé tem o selo de verificação do Reclame Aqui.",
           "A BioBio tem loja física? A loja vende pelo site oficial e tem programa de revenda, indicado no rodapé. Para saber se há ponto de venda perto de você, fale com o SAC.",
           "Como trocar um produto da BioBio? Para desistir, a política da BioBio dá 7 dias corridos do recebimento, com o produto lacrado e sem uso. Em compra online, o art. 49 do Código de Defesa do Consumidor também garante sete dias para desistir. Para defeito, avise em até 30 dias corridos, com fotos, pelo SAC por e-mail ou WhatsApp."
@@ -308022,7 +308051,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-21",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -308060,6 +308089,12 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
       }
     ],
     "contentSections": [
@@ -308081,7 +308116,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Primeira compra: o que saber antes de pagar",
         "paragraphs": [
           "No checkout, o cupom entra no resumo da compra, antes de você preencher a identificação. Confira a linha do desconto e só então siga.",
-          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279. Informe o CEP no checkout para conferir prazo e frete antes de pagar. O parcelamento anunciado é de até 8x sem juros."
+          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279. Informe o CEP no checkout para conferir prazo e frete antes de pagar. O parcelamento anunciado é de até 3x sem juros no cartão."
         ],
         "bullets": [
           "Cashback: a loja informa que a primeira compra a partir de R$ 99,90, com o frete contando, gera 10% de volta como saldo para a segunda. O saldo vale por 45 dias, paga até 50% do valor dos produtos em pedidos a partir de R$ 100 e não abate o frete.",
@@ -308092,52 +308127,52 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por onde começar na BioBio",
         "paragraphs": [
-          "Para quem está começando, estes são os cinco itens de entrada. Os preços são os da página da loja em 21 de novembro de 2026, e o desconto do EMCASABIOBIO é de 10% sobre o preço que a página mostra.",
-          "Para ver o que a loja informa de cada protetor, veja o [guia dos protetores solares da BioBio](/reviews/protetor-solar-biobio-e-bom). Para a base, o [guia dos tons da base em bastão](/reviews/base-biobio-bastao-cores) explica a página “Encontre seu tom”."
+          "Para quem está começando, estes são os cinco itens de entrada pela tabela cheia da loja, seguidos da nota promocional lida em 04/12 (Cyber Week). O desconto do EMCASABIOBIO é de 10% sobre o preço exibido na página no momento da compra.",
+          "Para ver o que a loja informa de cada protetor e como o facial se compara aos concorrentes, veja o [guia dos protetores solares da BioBio](/reviews/protetor-solar-biobio-e-bom) e o comparativo [BioBio ou Ollie](/reviews/biobio-ou-ollie). Para a maquiagem em bastão, há os guias dos [tons da base em bastão](/reviews/base-biobio-bastao-cores) e das [cores do BBS FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "comparisonTable": {
-          "caption": "Os cinco itens de entrada da BioBio e o preço com o cupom.",
+          "caption": "Os cinco itens de entrada pelo preço de tabela e com o EMCASABIOBIO (10% OFF), antes do frete.",
           "headers": [
             "Produto",
-            "Na página",
-            "Com o EMCASABIOBIO",
+            "Preço de tabela",
+            "Com EMCASABIOBIO",
             "Para quê"
           ],
           "rows": [
             [
               "[Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
-              "R$ 104,93",
-              "R$ 94,44",
+              "R$ 139,90",
+              "R$ 125,91",
               "Protetor mineral do rosto, sem cor"
             ],
             [
               "[Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50)",
-              "R$ 97,93",
-              "R$ 88,14",
+              "R$ 139,90",
+              "R$ 125,91",
               "Protetor em bastão para criança, resistente à água e ao suor por até 40 minutos, segundo a loja"
             ],
             [
               "[Base em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
-              "R$ 111,92 a R$ 123,11, conforme o tom",
-              "R$ 100,73 a R$ 110,80",
+              "R$ 139,90",
+              "R$ 125,91",
               "Cor e FPS num bastão só"
             ],
             [
               "[BBS FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63)",
-              "A partir de R$ 59,94, conforme a cor",
-              "A partir de R$ 53,95",
+              "R$ 99,90",
+              "R$ 89,91",
               "Blush, batom e sombra num produto só"
             ],
             [
               "[Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)",
-              "R$ 114,31",
-              "R$ 102,88",
-              "Retoque e selagem da make"
+              "R$ 129,90",
+              "R$ 116,91",
+              "Retoque e selagem por cima da make"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem prefere levar mais de um item pode olhar os kits. A [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica), com base e BBS, custa R$ 199,80 na página e saiu por R$ 179,82 com o EMCASABIOBIO no nosso teste. O [Kit Base e Pó Facial](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial) está a R$ 224,80 e o [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio), a R$ 294,70."
+          "Nota da campanha lida na mesma data: na Cyber Week, o Sunnature Facial e o Kids estavam a R$ 125,90 (R$ 113,31 na conta de 10%; no Leve 2 do Facial, R$ 219,80 saíram por R$ 197,82 no checkout), a Base a R$ 119,90 (R$ 107,91), o BBS a R$ 74,90 na cor Romã ou R$ 89,90 nas demais cores à venda e o Pó FPS 42 a R$ 116,90 (R$ 105,21). Nos kits, a [Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica) saiu de R$ 199,80 por R$ 179,82 e o [Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio) de R$ 299,70 por R$ 269,73 com o código, além do [Kit Base e Pó Facial](https://biobio.com.br/products/kit-base-po-facial-dupla-essencial) a R$ 219,80: some sempre os avulsos na cor escolhida antes de fechar o kit."
         ],
         "images": [
           {
@@ -338234,12 +338269,12 @@ const reviewsChunk2: unknown[] = [
           "São cinco produtos com FPS, dois deles protetores e três com cor. A tabela junta o que a página de cada um informa e o preço do dia, com o EMCASABIOBIO. O [cupom BioBio](/cupons/biobio) dá 10% OFF no site oficial, vale para cliente novo e antigo e entra no Resumo da compra: clique em Inserir cupom de desconto, digite o código no campo Cupom (opcional) e clique em Adicionar. Confira a linha Cupom de desconto antes de pagar; o [passo a passo do checkout](/reviews/cupom-biobio-como-usar) mostra a tela."
         ],
         "comparisonTable": {
-          "caption": "Preço do dia no site, 23/11. Com o código: conta nossa, 10% sobre esse preço; no nosso teste de checkout, o desconto saiu no Facial.",
+          "caption": "Cinco produtos com FPS da BioBio pelo preço de tabela e com 10% do EMCASABIOBIO, antes do frete.",
           "headers": [
             "Produto",
             "Conteúdo",
             "Filtros que a loja lista",
-            "Preço do dia",
+            "Preço de tabela",
             "Com EMCASABIOBIO"
           ],
           "rows": [
@@ -338247,41 +338282,41 @@ const reviewsChunk2: unknown[] = [
               "[Sunnature Facial FPS 30](https://biobio.com.br/products/protetor-solar-fisico-mineral-sunnature-fps30)",
               "50 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 104,93",
-              "R$ 94,44"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[Sunnature Kids FPS 50](https://biobio.com.br/products/sunnature-kids-biobio-fps-50), em bastão",
               "13 g",
               "Óxido de zinco e dióxido de titânio",
-              "R$ 97,93",
-              "R$ 88,14"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[Base multifuncional em bastão FPS 33](https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33)",
               "14 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 111,92 a R$ 123,11, conforme o tom",
-              "R$ 100,73 a R$ 110,80"
+              "R$ 139,90",
+              "R$ 125,91"
             ],
             [
               "[BBS Blush, Batom e Sombra FPS 63](https://biobio.com.br/products/bbs-biobio-blush-batom-e-sombra-fps-63)",
               "4,5 g",
               "Dióxido de titânio e óxido de zinco",
-              "R$ 59,94 a R$ 87,91, conforme a cor",
-              "R$ 53,95 a R$ 79,12"
+              "R$ 99,90",
+              "R$ 89,91"
             ],
             [
               "[Pó Translúcido Facial FPS 42](https://biobio.com.br/products/po-translucido-facial-sunnature-fps-42)",
               "4 g",
               "Óxido de zinco e dióxido de titânio",
-              "R$ 114,31",
-              "R$ 102,88"
+              "R$ 129,90",
+              "R$ 116,91"
             ]
           ]
         },
         "postParagraphs": [
-          "A loja anuncia frete grátis no Sul e no Sudeste em compras acima de R$ 279; nas outras regiões e abaixo disso, o frete sai pelo CEP, no checkout.",
+          "Nota promocional lida em 04/12 (Cyber Week): o Sunnature Facial e o Kids saíam a R$ 125,90 (R$ 113,31 na conta de 10%; no Leve 2 do Facial, R$ 219,80 caíram para R$ 197,82 no checkout), a Base a R$ 119,90 (R$ 107,91), o BBS a R$ 74,90 na cor Romã ou R$ 89,90 nas demais cores à venda, e o Pó FPS 42 a R$ 116,90 (R$ 105,21). A loja anuncia frete grátis no Sul e no Sudeste acima de R$ 279 e até 3x sem juros no cartão.",
           "O Sunnature Facial lado a lado com os protetores faciais da Ollie, filtro por filtro, está em [BioBio ou Ollie](/reviews/biobio-ou-ollie)."
         ]
       },
@@ -338309,7 +338344,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1402,
@@ -351574,7 +351609,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -351618,6 +351653,12 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "biobio-ou-ollie"
       }
     ],
     "decision": {
@@ -351651,7 +351692,7 @@ const reviewsChunk2: unknown[] = [
           "**Maquiagem multifuncional em bastão e pó:** Base em Bastão FPS 33, BBS FPS 63 e Pó Translúcido Sunnature FPS 42."
         ],
         "postParagraphs": [
-          "Para ler os detalhes técnicos dos filtros solares, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom) e [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo). Já a comparação das nuances de cor está em [cores da base BioBio em bastão](/reviews/base-biobio-bastao-cores)."
+          "Para ler os detalhes técnicos dos filtros solares e a comparação com concorrentes, veja [protetor solar BioBio é bom](/reviews/protetor-solar-biobio-e-bom), [protetor solar mineral ou químico pelo rótulo](/reviews/protetor-solar-mineral-ou-quimico-rotulo) e [BioBio ou Ollie](/reviews/biobio-ou-ollie). Já as nuances de cor estão nos guias da [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e do [BBS BioBio FPS 63](/reviews/bbs-biobio-blush-batom-sombra-fps-63)."
         ],
         "images": [
           {
@@ -351672,46 +351713,46 @@ const reviewsChunk2: unknown[] = [
         "heading": "Avulsos versus kits: quando o Trio Anti muda a conta",
         "paragraphs": [
           "Na comparação direta de preço, o Trio Anti compensa frente aos três bastões soltos quando os três entram na sua rotina.",
-          "Conta nossa: testamos o cupom EMCASABIOBIO na finalização do pedido em dois itens, o protetor Sunnature Facial FPS 30 (50 g) e o kit [Trio Anti](https://biobio.com.br/products/trio-anti), e aplicamos os mesmos 10% sobre a soma dos três bastões avulsos nos mesmos tamanhos, sempre antes do frete. Avulsos, o Bastão Antimarcas (11 g) custava R$ 95,83, o Anti Inchaço (13 g), R$ 74,94, e o Antioleosidade (11 g), R$ 95,13: o kit sai cerca de um quarto mais barato que os três juntos."
+          "Conta nossa: na soma dos preços cheios das fichas (R$ 136,90 no Bastão Antimarcas de 11 g, R$ 124,90 no Anti Inchaço de 13 g e R$ 135,90 no Antioleosidade de 11 g, total de R$ 397,70) e também na leitura promocional de 04/12 (avulsos somando R$ 304,70 contra R$ 198,85 no [Trio Anti](https://biobio.com.br/products/trio-anti)), o kit sai pelo menos um quarto mais barato que os três juntos antes mesmo do código."
         ],
         "comparisonTable": {
-          "caption": "Valores conferidos no site e na finalização oficial do pedido em 24/11 antes do frete; Sunnature Facial e Trio Anti foram testados com EMCASABIOBIO e os avulsos são simulação de 10% OFF.",
+          "caption": "Valores conferidos no site e no checkout oficial na Cyber Week antes do frete; Trio Anti e Sunnature Leve 2 foram testados com EMCASABIOBIO.",
           "headers": [
             "Item ou combinação",
-            "Preço de vitrine",
+            "Preço exibido (e tabela)",
             "Com EMCASABIOBIO (10% OFF)",
             "Origem do dado"
           ],
           "rows": [
             [
               "[Trio Anti](https://biobio.com.br/products/trio-anti) (11 g + 13 g + 11 g)",
-              "R$ 198,85",
+              "R$ 198,85 (soma cheia: R$ 397,70)",
               "R$ 178,97",
               "Testado no resumo da compra"
             ],
             [
               "3 bastões avulsos (11 g + 13 g + 11 g)",
-              "R$ 265,90",
-              "R$ 239,31",
+              "R$ 304,70 (tabela: R$ 397,70)",
+              "R$ 274,23 (tabela: R$ 357,93)",
               "Simulação (10% sobre a soma)"
             ],
             [
-              "Economia estimada do kit",
-              "R$ 67,05 a menos",
-              "R$ 60,34 a menos",
+              "Economia do kit frente aos avulsos",
+              "R$ 105,85 a menos na campanha",
+              "R$ 95,26 a menos na campanha",
               "Cálculo sobre a tabela"
             ],
             [
-              "Sunnature Facial FPS 30 (50 g)",
-              "R$ 104,93",
-              "R$ 94,44",
+              "Sunnature Facial FPS 30, 50 g (Leve 2)",
+              "R$ 219,80 (avulso: R$ 125,90; tabela: R$ 139,90)",
+              "R$ 197,82 (R$ 98,91/un.)",
               "Testado no resumo da compra"
             ]
           ]
         },
         "postParagraphs": [
-          "Na parte de maquiagem, a vitrine listava a Base em Bastão FPS 33 (14 g) a partir de R$ 111,92, o BBS FPS 63 (4,5 g) a partir de R$ 59,94 e o Pó Translúcido Sunnature FPS 42 (4 g) por R$ 114,31; as faixas promocionais ficam em [Black Friday BioBio](/reviews/black-friday-biobio).",
-          "Mesmo com a diferença favorável ao conjunto, se a sua necessidade se concentra em um único bastão ou em tamanhos diferentes dos do kit, a compra avulsa evita item parado no nécessaire. Nos kits de maquiagem com escolha de cor, vale também comparar o pacote fechado com a soma das variantes avulsas no resumo do carrinho, já que um tom específico em promoção maior pode baratear a compra separada."
+          "Na parte de maquiagem, os preços de tabela são R$ 139,90 na Base em Bastão FPS 33 (14 g), R$ 99,90 no BBS FPS 63 (4,5 g) e R$ 129,90 no Pó Translúcido Sunnature FPS 42 (4 g); na leitura promocional da mesma data, saíam por R$ 119,90, a partir de R$ 74,90 (cor Romã) e R$ 116,90. O balanço das campanhas fica em [Black Friday BioBio](/reviews/black-friday-biobio).",
+          "Mesmo com a diferença favorável ao conjunto, se a sua necessidade se concentra em um único bastão, a compra avulsa evita item parado no nécessaire. Nos kits de maquiagem, some sempre os avulsos na cor escolhida antes de fechar, porque um tom com desconto maior avulso pode baratear a compra separada."
         ],
         "images": [
           {
@@ -351726,7 +351767,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Cupom, frete e cashback: o que conferir antes de pagar",
         "paragraphs": [
-          "O cupom EMCASABIOBIO aplica 10% OFF para clientes novos e recorrentes, em todas as formas de pagamento aceitas no site (o parcelamento vai até 8x sem juros, dependendo do pedido). Para aplicar, avance até o resumo do pedido em seguro.biobio.com.br, abra o campo Inserir cupom de desconto, preencha Cupom (opcional) com EMCASABIOBIO e clique em Adicionar; o passo a passo detalhado fica em [como usar o cupom BioBio](/reviews/cupom-biobio-como-usar), [cupom BioBio primeira compra](/reviews/cupom-biobio-primeira-compra) e na página do [cupom BioBio](/cupons/biobio).",
+          "O cupom EMCASABIOBIO aplica 10% OFF para clientes novos e recorrentes, em todas as formas de pagamento aceitas no site (o parcelamento anunciado vai até 3x sem juros no cartão, ou até 10x conforme o pedido). Para aplicar, avance até o resumo do pedido em seguro.biobio.com.br, abra o campo Inserir cupom de desconto, preencha Cupom (opcional) com EMCASABIOBIO e clique em Adicionar; o passo a passo detalhado fica em [como usar o cupom BioBio](/reviews/cupom-biobio-como-usar), [cupom BioBio primeira compra](/reviews/cupom-biobio-primeira-compra) e na página do [cupom BioBio](/cupons/biobio).",
           "No frete, a loja calcula prazo e valor pelo CEP no carrinho e trabalha com faixas promocionais de envio gratuito (como pedidos acima de R$ 279 para Sul e Sudeste nas campanhas vigentes), que podem mudar sem aviso prévio. Nas políticas da loja, dois pontos pedem conferência antes de fechar a compra:"
         ],
         "bullets": [
@@ -351739,7 +351780,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Antes de finalizar o pedido na BioBio",
           "items": [
-            "Confirmar no seletor de variantes da página a tonalidade exata em estoque para Base FPS 33 ou BBS FPS 63.",
+            "Confirmar no seletor de variantes da página a tonalidade disponível para Base FPS 33 ou BBS FPS 63.",
             "Comparar no resumo do carrinho o valor do kit contra a soma dos itens avulsos nas cores que fazem parte da sua rotina.",
             "Colar EMCASABIOBIO no campo Cupom (opcional) do resumo da compra e validar os 10% OFF em todas as formas de pagamento.",
             "Simular o CEP após o desconto do cupom para checar o frete real e eventual faixa promocional ativa.",
@@ -351753,7 +351794,7 @@ const reviewsChunk2: unknown[] = [
           "A BioBio Cosméticos faz mais sentido para quem busca praticidade de aplicação em bastão, prioriza filtros solares minerais e aproveita os kits quando todos os itens têm uso real. Cada bastão tem uma proposta cosmética própria: leia o rótulo completo e consulte um dermatologista se tiver dúvida sobre a sua pele.",
           "Antes de concluir o pagamento, cheque a cor disponível no seletor de variantes, valide o frete após o abatimento e confirme os 10% OFF com o [cupom BioBio](/cupons/biobio)."
         ],
-        "emphasis": "Nossa indicação: leve o Trio Anti só se os três bastões entram na sua rotina; aí o kit sai cerca de um quarto mais barato que os avulsos, antes mesmo do EMCASABIOBIO.",
+        "emphasis": "Nossa indicação: leve o Trio Anti só se os três bastões entram na sua rotina; aí o kit sai pelo menos um quarto mais barato que os avulsos, antes mesmo do EMCASABIOBIO.",
         "links": [
           {
             "label": "Ir para o site oficial da BioBio",
@@ -368836,6 +368877,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-biobio"
+      },
+      {
+        "slug": "maquiagem-natal-reveillon-oceane-biobio"
       }
     ],
     "decision": {
@@ -368852,7 +368896,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O BBS da BioBio é um bastão de 4,5 g para blush, batom e sombra. A ficha declara FPS 63 com filtros minerais e avisa que não substitui o protetor do rosto. Na Black Friday, a Amora saía por R$ 59,94 e as demais cores por R$ 84,92: a cor decide se o kit compensa. O EMCASABIOBIO dá 10% OFF."
+          "O BBS da BioBio serve para quem quer um bastão só de 4,5 g para blush, batom e sombra, por R$ 99,90 na tabela. A ficha declara FPS 63 com filtros minerais, mas ele não substitui o protetor do rosto. Antes de levar um kit, some os avulsos na cor escolhida; o EMCASABIOBIO dá 10% OFF."
         ]
       },
       {
@@ -368912,52 +368956,46 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "As cores do BBS e como escolher",
         "paragraphs": [
-          "A ficha diz que o BBS está \"disponível em 5 cores\": Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. O cadastro da loja tem mais duas, Tangerina e Tutti-frutti, que não estavam à venda na leitura de 28/11.",
+          "A ficha diz que o BBS está \"disponível em 5 cores\": Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. O cadastro da loja traz ainda Tangerina e Tutti-frutti, e a disponibilidade avulsa oscila: na leitura de 04/12 (Cyber Week), quatro cores estavam abertas para compra avulsa (Romã, Mamão Papaia, Pêssego Rosé e Amora), enquanto Cenoura Bronze aparecia dentro do combo de três unidades.",
           "A BioBio, que também aparece escrita como Bio Bio, não descreve o tom de cada cor na ficha. Para escolher, a página tem o \"Me ajuda a escolher\", que pergunta se a pele é clara, média ou escura e se você quer só um corado ou cor marcada no lábio, e um vídeo com as cinco cores. As fotos da página mostram cada cor em modelos de peles diferentes, na bochecha e no lábio. A ficha informa troca ou devolução em até 7 dias, o que pesa para quem escolhe a cor só pelo quiz e pelo vídeo."
         ],
         "comparisonTable": {
-          "caption": "Cores do BBS à venda e preço avulso na Black Friday da loja. O valor com o código é conta de 10%.",
+          "caption": "Preço de tabela e nota promocional lida em 04/12 nas cores à venda do BBS. O valor com o código é conta de 10%.",
           "headers": [
             "Cor",
-            "Avulso",
-            "Com EMCASABIOBIO",
-            "Entra no Leve 2?"
+            "Preço de tabela",
+            "Em 04/12 (Cyber Week)",
+            "Com EMCASABIOBIO (na campanha)"
           ],
           "rows": [
             [
+              "Romã",
+              "R$ 99,90",
+              "R$ 74,90",
+              "R$ 67,41"
+            ],
+            [
               "Mamão Papaia",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "Pêssego Rosé",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
-            ],
-            [
-              "Cenoura Bronze",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
-            ],
-            [
-              "Romã",
-              "R$ 84,92",
-              "R$ 76,43",
-              "Sim"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ],
             [
               "Amora",
-              "R$ 59,94",
-              "R$ 53,95",
-              "Não"
+              "R$ 99,90",
+              "R$ 89,90",
+              "R$ 80,91"
             ]
           ]
         },
         "postParagraphs": [
-          "Quem procura o blush BioBio Amora encontra a cor mais barata do BBS na campanha, mas ela fica fora do Leve 2, que pede \"uma cor cada, sem Amora\". A Dupla Make Prática e o Trio Essencial aceitam qualquer uma das cinco, a Amora inclusive.",
+          "Repare como a cor mais barata muda conforme a campanha: quem pesquisou o blush BioBio Amora na Black Friday (28/11) viu a Amora a R$ 59,94 contra R$ 84,92 nas demais; já na Cyber Week, a Romã assumiu o menor preço (R$ 74,90), enquanto o seletor Leve 2 saiu da página individual e permaneceu o combo fechado de três cores.",
           "A ficha ensina os três usos: no blush, aplicar nas maçãs do rosto e esfumar em direção às têmporas; no batom, construir a intensidade nos lábios; na sombra, aplicar na pálpebra móvel e esfumar com os dedos ou com pincel."
         ],
         "images": [
@@ -368981,65 +369019,53 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa e quando o kit compensa",
         "paragraphs": [
-          "Fizemos a conta com os preços da Black Friday da loja, lidos em 28/11: o kit só vale a pena quando a soma dos avulsos que você levaria sai mais cara. Como a Amora custa menos, ela inverte a conta da Dupla Make Prática, que junta a base em bastão e um BBS. Fora da campanha, a ficha risca R$ 99,90 em todas as cores; se os preços mudarem, a conta é a mesma: some os avulsos na cor que você quer e compare com o kit."
+          "O preço riscado de cada kit na BioBio é apenas a soma dos preços de tabela dos itens (R$ 239,80 na Dupla Make Prática e R$ 369,70 no Trio Essencial). Por isso, a regra perene antes de comprar é somar os avulsos na cor que você escolheu no dia e comparar com o valor do kit. Na nota datada de 04/12 abaixo, testamos a Dupla com Romã e o Trio Essencial direto no checkout:"
         ],
         "comparisonTable": {
-          "caption": "Avulsos contra kits, antes do código, com a base #100 a #500 a R$ 109,90. A #600 Cacau sai R$ 5,00 mais barata e não muda quem ganha.",
+          "caption": "Nota de 04/12 (Cyber Week): soma dos avulsos contra kits antes do código, com a Base FPS 33 a R$ 119,90 e o Pó FPS 42 a R$ 116,90.",
           "headers": [
             "O que você leva",
-            "Avulsos",
-            "Kit",
-            "Sai mais barato"
+            "Soma dos avulsos",
+            "Kit na vitrine",
+            "Quem saiu mais barato"
           ],
           "rows": [
             [
-              "Base e BBS em Mamão Papaia, Pêssego Rosé, Cenoura Bronze ou Romã",
-              "R$ 194,82",
-              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica): R$ 184,90",
-              "Dupla, por R$ 9,92"
+              "Base e BBS Romã",
+              "R$ 194,80",
+              "[Dupla Make Prática](https://biobio.com.br/products/dupla-make-pratica): R$ 199,80",
+              "Avulsos, por R$ 5,00"
             ],
             [
-              "Base e BBS Amora",
-              "R$ 169,84",
-              "Dupla Make Prática: R$ 184,90",
-              "Avulsos, por R$ 15,06"
+              "Base e BBS em Mamão Papaia, Pêssego Rosé ou Amora",
+              "R$ 209,80",
+              "Dupla Make Prática: R$ 199,80",
+              "Dupla, por R$ 10,00"
             ],
             [
-              "Base, BBS e pó facial FPS 42",
-              "R$ 309,13",
-              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio): R$ 269,70",
-              "Trio, por R$ 39,43"
+              "Base, BBS Romã e pó facial FPS 42",
+              "R$ 311,70",
+              "[Trio Essencial](https://biobio.com.br/products/trio-essencial-biobio): R$ 299,70",
+              "Trio, por R$ 12,00"
             ],
             [
-              "Base, BBS Amora e pó facial FPS 42",
-              "R$ 284,15",
-              "Trio Essencial: R$ 269,70",
-              "Trio, por R$ 14,45"
-            ],
-            [
-              "Dois BBS de cores diferentes, sem Amora",
-              "R$ 169,84",
-              "Leve 2: R$ 159,80",
-              "Leve 2, por R$ 10,04"
-            ],
-            [
-              "Duas cores e a Amora",
-              "R$ 229,78",
-              "Leve 2 e Amora avulsa: R$ 219,74",
-              "Leve 2 e Amora, por R$ 10,04"
+              "Base, BBS (demais cores) e pó facial FPS 42",
+              "R$ 326,70",
+              "Trio Essencial: R$ 299,70",
+              "Trio, por R$ 27,00"
             ],
             [
               "Mamão Papaia, Pêssego Rosé e Cenoura Bronze",
-              "R$ 254,76",
+              "R$ 269,70 (a R$ 89,90 cada)",
               "[Combo de três BBS](https://biobio.com.br/products/combo-bbs-biobio-fps63-mamao-papaia-pessego-rose-e-cenoura-bronze): R$ 239,70",
-              "Combo, por R$ 15,06"
+              "Combo, por R$ 30,00"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o EMCASABIOBIO, os 10% entram sobre o total, e quem ganha em cada linha continua o mesmo. No nosso teste do [cupom BioBio](/cupons/biobio), o Trio Essencial caiu de R$ 269,70 para R$ 242,73 no resumo da compra. Pela mesma conta de 10%, a Dupla sai por R$ 166,41, o Leve 2 por R$ 143,82 e o combo de três por R$ 215,73. A soma do Leve 2 com uma Amora avulsa no mesmo carrinho é conta nossa, sem teste.",
-          "Segundo a página de cashback, a loja devolve 10% para a próxima compra em pedidos a partir de R$ 99,90, com 45 dias para usar, e isso vale junto com o cupom. É saldo para outra compra, não desconto do código; um BBS sozinho fica abaixo desse piso, e a página diz que o frete entra na soma. O frete sai por R$ 9,99 para todo o Brasil a partir de R$ 199 e é grátis no Sul e no Sudeste acima de R$ 279; a ficha fala em 3x sem juros no cartão.",
-          "Se você também vai escolher a base, os tons e o preço de cada um estão em [base BioBio em bastão](/reviews/base-biobio-bastao-cores)."
+          "Com o EMCASABIOBIO, os 10% entram sobre o total, mantendo quem ganha em cada linha. Nos testes reais no resumo da compra em 04/12, o [cupom BioBio](/cupons/biobio) baixou a Dupla Make Prática com Romã de R$ 199,80 para R$ 179,82 (enquanto os dois avulsos sairiam por R$ 175,32 na conta de 10%) e o Trio Essencial de R$ 299,70 para R$ 269,73; pela mesma conta de 10%, o combo de três BBS sai por R$ 215,73.",
+          "Segundo a página de cashback, a loja devolve 10% para a próxima compra em pedidos a partir de R$ 99,90 (com o frete entrando na soma), válidos por 45 dias, e o saldo pode ser usado junto com cupom. Um BBS avulso fica abaixo desse piso antes do frete. A loja anuncia frete grátis no Sul e no Sudeste acima de R$ 279 e parcelamento em até 3x sem juros no cartão.",
+          "Se você também vai escolher a base ou montar nécessaire de festa, veja os tons em [base BioBio em bastão](/reviews/base-biobio-bastao-cores) e o guia de [maquiagem para o Natal e o réveillon com Océane e BioBio](/reviews/maquiagem-natal-reveillon-oceane-biobio)."
         ],
         "images": [
           {
@@ -369062,7 +369088,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Para quem o BBS compensa e como usar o código",
         "paragraphs": [
-          "O BBS faz sentido para quem quer um bastão só na bolsa para retocar a cor do rosto, dos lábios e dos olhos. Quem já ia levar a base sai melhor na Dupla, menos com a Amora: aí a base e o BBS avulsos saem por menos. Com o pó facial junto, o Trio ganha em qualquer cor. Quem quer as três cores do combo leva o combo; se uma das três for a Amora, o Leve 2 com a Amora avulsa sai por menos.",
+          "O BBS faz sentido para quem quer um bastão só na bolsa para retocar a cor do rosto, dos lábios e dos olhos. Para decidir entre avulso e kit, some sempre os itens separados na cor que você quer: quando um tom está com desconto avulso maior no dia, comprar separado pode bater a Dupla Make Prática, enquanto o Trio Essencial costuma levar vantagem para quem já ia incluir o pó facial.",
           "No site, escolha a cor ou o kit, vá ao resumo da compra em seguro.biobio.com.br e digite EMCASABIOBIO no campo Cupom (opcional), em Inserir cupom de desconto. Depois de Adicionar, a linha Cupom de desconto mostra os 10%. O [passo a passo do código](/reviews/cupom-biobio-como-usar) mostra cada tela."
         ],
         "bullets": [
@@ -369076,14 +369102,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O BBS da BioBio substitui o protetor solar? Não. A ficha diz que ele complementa o protetor do rosto, sem substituí-lo, e pede reaplicação a cada 2 horas.",
-          "Quais são as cores do BBS BioBio? A ficha lista cinco: Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. Tangerina e Tutti-frutti aparecem no cadastro da loja, mas não estavam à venda.",
+          "Quais são as cores do BBS BioBio? A ficha lista cinco: Mamão Papaia, Pêssego Rosé, Cenoura Bronze, Romã e Amora. Tangerina e Tutti-frutti também constam no cadastro, e as opções abertas para compra avulsa variam no seletor.",
           "Qual é o FPS do BBS BioBio? A ficha informa \"FPS 63 + UVA 24 (PPD 38%)\", com dióxido de titânio e óxido de zinco não nano.",
-          "Vale mais a Dupla Make Prática ou comprar separado? Depende da cor: com a Amora, a base e o BBS avulsos saíram R$ 15,06 mais baratos que a Dupla; nas outras cores, a Dupla saiu R$ 9,92 mais barata.",
+          "Vale mais a Dupla Make Prática ou comprar separado? Depende do desconto da cor no dia: o preço riscado do kit é só a soma dos itens, então vale somar a base e o BBS na cor escolhida antes de pagar. Quando uma cor entra em oferta avulsa maior (como a Romã na Cyber Week ou a Amora na Black Friday), os dois avulsos podem sair mais baratos que a Dupla.",
           "O EMCASABIOBIO vale no BBS? Vale: dá 10% OFF no BBS e nos kits. O cashback de 10% é regra da loja, para pedidos a partir de R$ 99,90, e segue valendo junto com o código."
         ]
       }
     ],
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1527,
@@ -369146,7 +369172,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você quer filtro só mineral, com óxido de zinco e dióxido de titânio não nano, para a rotina sem praia nem treino.",
-        "Você quer o tubo maior, de 50 g, e vai comprar em campanha: com o EMCASABIOBIO, o grama fica perto do fluido mineral da Ollie ou abaixo dele."
+        "Você prefere o tubo maior, de 50 g, e aproveita promoções com combo Leve 2 + EMCASABIOBIO, quando o grama pode cair abaixo do fluido mineral da Ollie."
       ],
       "skipIf": [
         "Você precisa de protetor resistente à água e ao suor: a própria BioBio declara que o Sunnature Facial não resiste.",
@@ -369157,7 +369183,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Sunnature Facial FPS 30 da BioBio vem em tubo de 50 g, com filtros só minerais e não nano, e não resiste à água. Na Ollie, o fluido mineral declara FPS 50 e resistência à água; os bastões FPS 95 têm filtro misto. Por grama, a Ollie ganha na tabela, e o EMCASABIOBIO virou a conta na Black Friday."
+          "Para quem quer filtro só mineral e não nano no dia a dia, o Sunnature Facial FPS 30 da BioBio, em tubo de 50 g, mas ele não resiste à água. Para praia ou treino, a Ollie: o fluido mineral FPS 50 resiste à água. Na tabela, a Ollie sai mais barata por grama, mesmo com os 10% do EMCASABIOBIO."
         ]
       },
       {
@@ -369250,22 +369276,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço por grama no preço de tabela e no do dia",
         "paragraphs": [
-          "Fizemos a conta com os preços lidos em 28/11, último dia da Black Friday da BioBio. A BioBio riscava R$ 139,90 e vendia o tubo por R$ 111,92, ou R$ 99,90 cada no Leve 2. A Ollie mostrava os produtos 15% abaixo do preço normal; a faixa do site falava em 30% OFF acima de R$ 250, que não entra na conta abaixo."
+          "A conclusão segue o preço de tabela das duas marcas, com a leitura promocional de 04/12 registrada ao lado como nota datada. Na tabela cheia, a BioBio marca R$ 139,90 no tubo de 50 g e a Ollie marca R$ 99,00 no Mineral Fluido de 40 g. Já em 04/12 (Cyber Week na BioBio e Sun Friday de 15% OFF na Ollie), a BioBio vendia 1 unidade a R$ 125,90 ou o Leve 2 a R$ 219,80 (R$ 109,90 por tubo), e testamos o Leve 2 no checkout com o EMCASABIOBIO."
         ],
         "comparisonTable": {
-          "caption": "Preço por grama (por ml no Glow). O EMCASABIOBIO só vale na BioBio; os 10% são conta nossa.",
+          "caption": "Preço por grama (por ml no Glow) na tabela cheia e na leitura de 04/12. O EMCASABIOBIO vale só na BioBio.",
           "headers": [
             "Produto",
             "Preço de tabela",
-            "Preço em 28/11",
+            "Leitura em 04/12",
             "Com o EMCASABIOBIO"
           ],
           "rows": [
             [
               "BioBio Sunnature Facial, 50 g",
               "R$ 2,80/g",
-              "R$ 2,24/g (Leve 2: R$ 2,00/g)",
-              "R$ 2,52/g na tabela; R$ 2,01/g em 28/11; R$ 1,80/g no Leve 2"
+              "R$ 2,52/g (Leve 2: R$ 2,20/g)",
+              "R$ 2,52/g na tabela; R$ 2,27/g avulso em 04/12; R$ 1,98/g no Leve 2 testado"
             ],
             [
               "Ollie Mineral Fluido, 40 g",
@@ -369294,8 +369320,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama, mesmo com os 10% do código na BioBio: R$ 2,48 contra R$ 2,52. Em 28/11, sem código e levando um tubo, a Ollie seguiu na frente, por R$ 0,14 o grama; no Leve 2, a BioBio já saía a R$ 2,00, e com o EMCASABIOBIO o tubo avulso passou a R$ 2,01. Os bastões, de 15 e 17 g, custam bem mais por grama.",
-          "O [cupom BioBio](/cupons/biobio) soma com o preço da campanha e com o cashback da loja: segundo a página de cashback, a BioBio devolve 10% para a próxima compra em pedidos a partir de R$ 99,90, com 45 dias para usar. Esse valor vira saldo para outra compra e não entra no desconto do código. Na campanha, a ficha informava frete de R$ 9,99 para todo o Brasil a partir de R$ 199 e grátis no Sul e no Sudeste acima de R$ 279; na Ollie, a faixa do site falava em frete grátis acima de R$ 118."
+          "No preço de tabela, o Mineral Fluido da Ollie sai mais barato por grama mesmo com os 10% do código na BioBio: R$ 2,48/g contra R$ 2,52/g. Na nota de 04/12, comprando uma unidade só, a Ollie também ficou abaixo (R$ 2,10/g contra R$ 2,27/g na BioBio com código); a BioBio só virou para R$ 1,98/g no Leve 2 com o EMCASABIOBIO comprovado no checkout (R$ 219,80 por R$ 197,82 antes do frete, o que exige desembolso maior para levar dois tubos. No pico da Black Friday, em 28/11, um tubo avulso havia chegado a R$ 2,01/g). Os bastões, de 15 e 17 g, custam bem mais por grama.",
+          "O [cupom BioBio](/cupons/biobio) soma com a promoção, com o Leve 2 e com o cashback da loja: segundo a página oficial de cashback, pedidos a partir de R$ 99,90 (com o frete contando) devolvem 10% como saldo para a próxima compra, válido por 45 dias. Na BioBio, o frete anunciado é grátis no Sul e no Sudeste acima de R$ 279 e o parcelamento vai até 3x sem juros; na Ollie, a barra do site anunciava frete grátis acima de R$ 118 e até 6x sem juros."
         ],
         "links": [
           {
@@ -369308,7 +369334,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual escolher e como usar o código",
         "paragraphs": [
-          "Para a rotina sem água nem suor, com filtro só mineral e não nano, o Sunnature Facial da BioBio entrega o tubo maior e, em campanha com o código, um grama que empata com o do fluido da Ollie ou fica abaixo. Para treino, praia ou FPS mais alto, a Ollie tem o Mineral Fluido, só mineral e resistente, e os bastões FPS 95, de filtro misto e grama mais caro.",
+          "Para a rotina sem água nem suor, com filtro só mineral e não nano e tubo maior de 50 g, o Sunnature Facial representa a proposta da BioBio, embora custe mais por grama na tabela cheia (só baixando do fluido da Ollie em ofertas como o Leve 2 somado ao código). Para treino, praia, FPS 50 resistente à água ou menor preço por grama avulso, o Mineral Fluido da Ollie leva vantagem, enquanto os bastões FPS 95 entregam formato prático com filtro misto e grama mais caro.",
           "No site da BioBio, coloque o protetor no carrinho, vá ao resumo da compra em seguro.biobio.com.br e digite EMCASABIOBIO no campo Cupom (opcional). Depois de Adicionar, a linha Cupom de desconto mostra os 10%. O [passo a passo do código](/reviews/cupom-biobio-como-usar) mostra cada tela."
         ],
         "bullets": [
@@ -369324,12 +369350,12 @@ const reviewsChunk2: unknown[] = [
           "O protetor facial da BioBio é mineral? É. A ficha do Sunnature Facial FPS 30 declara óxido de zinco e dióxido de titânio não nano como filtros, sem filtro químico.",
           "O protetor em bastão da Ollie é mineral? O Bastão Incolor FPS 95 não é: a composição junta dióxido de titânio e quatro filtros químicos. O protetor só mineral da Ollie é o Mineral Fluido FPS 50.",
           "O Sunnature Facial da BioBio resiste à água? Não. A BioBio declara que ele não resiste à água e pede reaplicação depois de suor ou banho.",
-          "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie. No preço da Black Friday, com o EMCASABIOBIO, o Sunnature da BioBio saiu a R$ 2,01 o grama, contra R$ 2,10 do fluido da Ollie.",
+          "Qual sai mais barato por grama, BioBio ou Ollie? No preço de tabela, o Mineral Fluido da Ollie vence mesmo após os 10% do EMCASABIOBIO na BioBio (R$ 2,48/g contra R$ 2,52/g). Em promoção, comprando uma unidade a Ollie seguiu mais barata na leitura mais recente, e a BioBio só ficou abaixo no combo Leve 2 somado ao código no checkout.",
           "O EMCASABIOBIO vale no protetor solar? Vale: dá 10% OFF no Sunnature Facial. O cashback de 10% é regra da loja, para pedidos a partir de R$ 99,90, e segue valendo junto com o código."
         ]
       }
     ],
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1537,
@@ -386425,7 +386451,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Festa, pele e tom: o que decide a base",
         "paragraphs": [
           "O tom da pele decide a base antes do nome da linha. Nas duas lojas, é na ficha de cada produto que se confere o tom antes de pagar.",
-          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. A BioBio vende a base em bastão em seis tons. O link de cada produto leva à lista de tons."
+          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. Na BioBio, o seletor da base em bastão lista oito tons, com seis descritos na página “Encontre seu tom”. O link de cada produto leva à lista de tons."
         ],
         "images": [
           {
@@ -386456,7 +386482,7 @@ const reviewsChunk3: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços exibidos na releitura de 03/12; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+          "caption": "Preços exibidos nas releituras de 03/12 (Océane) e 04/12 (BioBio); não usamos o preço riscado. O que está entre aspas vem da ficha da loja.",
           "headers": [
             "Produto",
             "Loja",
@@ -386485,13 +386511,13 @@ const reviewsChunk3: unknown[] = [
             [
               "Base Multifuncional em Bastão com Protetor FPS 33, 14 g",
               "BioBio",
-              "R$ 109,90",
+              "R$ 119,90",
               "“FPS 33 e UVA 25”; “Toque seco”"
             ],
             [
               "Protetor Solar 100% Físico e Mineral FPS 30, 50 g",
               "BioBio",
-              "R$ 111,92",
+              "R$ 125,90",
               "“FPS 30 e UVA 16”; “Toque seco”"
             ],
             [
@@ -386503,7 +386529,7 @@ const reviewsChunk3: unknown[] = [
             [
               "Pó Translúcido Facial Sunnature FPS 42",
               "BioBio",
-              "R$ 114,31",
+              "R$ 116,90",
               "Na página da base, a loja diz que ele “reaplica a proteção sem desmanchar a maquiagem”"
             ]
           ]
@@ -386599,7 +386625,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Código e conta: uma loja de cada vez",
         "paragraphs": [
           "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
-          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos — confira sempre o total entregue na sacola. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+          "Em conta de um item só na leitura promocional, o pó FPS 42 da BioBio, de R$ 116,90 (tabela R$ 129,90), sai por R$ 105,21 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Na Océane, o código também somou aos 10% do desconto progressivo em três itens selecionados da campanha de Natal, e o mínimo do frete grátis e dos brindes conta depois dos descontos: confira sempre o total entregue na sacola. Para os dados de cada marca, veja [a Océane é boa?](/reviews/oceane-e-boa) e [BioBio Cosméticos é boa?](/reviews/biobio-e-boa)."
         ],
         "comparisonTable": {
           "headers": [
@@ -386644,12 +386670,12 @@ const reviewsChunk3: unknown[] = [
           "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
           "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
           "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na sacola e também somou ao progressivo de três itens selecionados; como o mínimo de frete grátis e brindes conta depois dos descontos, confira o total na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
-          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
+          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio descreve seis dos oito tons listados no seletor da base (os dois mais escuros seguiam indisponíveis na última leitura).",
           "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": 1619,
